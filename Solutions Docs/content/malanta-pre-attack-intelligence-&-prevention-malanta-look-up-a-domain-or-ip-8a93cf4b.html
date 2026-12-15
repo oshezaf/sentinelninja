@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malanta - Look up a domain or IP &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="malanta---look-up-a-domain-or-ip">Malanta - Look up a domain or IP</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<p>On-demand Malanta lookup of one domain or IP address, without an incident: the same live Malanta API details as Malanta-EnrichIncident (verdict, clusters with members and which other members your logs show contact with, DNS records, WHOIS registration, latest certificate, flagged co-hosted domains, malicious code repositories). Started from the Malanta workbook's Look up button (or any call to its HTTP trigger through Azure Resource Manager). Results are written to MalantaPlaybookAudit_CL and re</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Playbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Malanta%20Pre-Attack%20Intelligence%20%26%20Prevention/Playbooks/Malanta-EnrichIndicator/azuredeploy.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="logic-app-connectors">Logic App Connectors</h2>
+<p>This playbook uses <strong>1</strong> Logic App connector / built-in action:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector / Action</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:center">Connections</th>
+  <th style="text-align:center">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/builtin-http.html"><code>http</code></a></td>
+  <td style="text-align:left">Built-in</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">13</td>
+</tr>
+</tbody>
+</table>
+<details><summary>Action parameters (URLs, paths, function IDs)</summary>
+
+<h4 id="http"><a href="../logic-apps/builtin-http.html"><code>http</code></a> (Built-in)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_Malanta_API_key</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('KeyVaultSecretAddress')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">IP_reputation</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/ips/@{encodeUriComponent(items('For_each_entity')?['value'])}/reputation</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Domain_reputation</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/domains/@{encodeUriComponent(variables('LookupName'))}/reputation</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Clusters_call</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/clusters?indicator=@{encodeUriComponent(variables('LookupName'))}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Sightings_query</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('LogQueryEndpoint')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">DNS_call</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/domains/@{encodeUriComponent(variables('LookupName'))}/dns-records</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Whois_call</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/domains/@{encodeUriComponent(variables('LookupName'))}/whois</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Certificates_call</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/domains/@{encodeUriComponent(variables('LookupName'))}/certificates?history=true&amp;limit=1</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Cohosted_call</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/domains/@{encodeUriComponent(variables('LookupName'))}/co-hosted-domains?limit=100</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Cohosted_reputation</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/domains/reputation</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Repos_call</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/domains/@{encodeUriComponent(variables('LookupName'))}/code-repos?include_evidence=false&amp;limit=20</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Repos_reputation</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/code-repos/reputation</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Write_audit</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('AuditEndpoint')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Malanta%20Pre-Attack%20Intelligence%20%26%20Prevention/Playbooks/Malanta-EnrichIndicator/readme.md">Malanta-EnrichIndicator/readme.md</a></em></p>
+</blockquote>
+<p>Looks one domain or IP address up in Malanta on demand, without an incident. It runs the same live Malanta API lookups as Malanta-EnrichIncident:</p>
+<ul>
+<li>verdict, classes and source-provided attribution;</li>
+<li>clusters with their members, and which other members your DNS, web, network and Defender for Endpoint data shows contact with;</li>
+<li>for domains: Malanta's latest DNS records, WHOIS registration, latest certificate, flagged co-hosted domains and malicious code repositories.</li>
+</ul>
+<p>The result is written to <code>MalantaPlaybookAudit_CL</code> (one <code>enrich</code> row, no incident). Read it with <code>MalantaEnrichment(&quot;&lt;indicator&gt;&quot;)</code>, or as a graph with <code>MalantaClusterEdges(&quot;&lt;domain&gt;&quot;)</code>, or on the workbook's <strong>Look up</strong> tab. The playbook comments on nothing and changes nothing outside the workspace. The record carries the <code>TlpLevel</code> parameter (default <code>AMBER</code>) as <code>tlp</code>, and the Look up tab shows it with the result and in <strong>Result as JSON</strong>. The audit fields are the same as for Malanta-EnrichIncident (see its readme).</p>
+<h2 id="starting-a-lookup">Starting a lookup</h2>
+<ul>
+<li><strong>From the workbook:</strong> Malanta Pre-Attack Intelligence &amp; Prevention -&gt; <strong>Look up</strong> tab: type the domain or IP in <strong>Indicator</strong> and press <strong>Look up</strong>. Alternatively, select a row on the <strong>Matches</strong> tab and press <strong>Look up the selected indicator</strong>. Refresh after about a minute.</li>
+<li><strong>From anything else:</strong> run the playbook's <code>manual</code> trigger through Azure Resource Manager with the body <code>{&quot;indicator&quot;: &quot;example.com&quot;}</code>. An optional <code>&quot;type&quot;</code> of <code>&quot;domain&quot;</code> or <code>&quot;ip&quot;</code> overrides detection (digits and dots, or a colon, mean an IP address).</li>
+<li><strong>The trigger's callback URL</strong> (shown in the Logic App designer) also starts the playbook, without Azure sign-in: treat it as a secret and don't share it.</li>
+<li><strong>Run history:</strong> the Malanta API key never appears in it, but the lookup results the playbook copies into its comment, variables and audit rows do. They are Malanta intelligence (TLP:AMBER): give access to the playbook's run history as you would to the incidents.</li>
+</ul>
+<h2 id="permissions">Permissions</h2>
+<ul>
+<li><strong>Users who press Look up</strong> need permission to run the playbook's trigger (<code>Microsoft.Logic/workflows/triggers/run/action</code>), for example <strong>Logic App Contributor</strong> on this playbook. Without it, the button shows an authorization error.</li>
+<li><strong>The playbook's managed identity</strong> gets Log Analytics Reader (workspace), Key Vault Secrets User (vault) and Monitoring Metrics Publisher (audit data collection rule) from the template. It has no Microsoft Sentinel role: it doesn't read or change incidents.</li>
+</ul>
+<h2 id="prerequisites">Prerequisites</h2>
+<ul>
+<li>An Azure Key Vault in the playbook's resource group, using the Azure RBAC permission model, with the Malanta API key as a secret (default name <code>malanta-api-key</code>).</li>
+<li>The Microsoft Sentinel workspace in the same resource group.</li>
+</ul>
+<h2 id="settings">Settings</h2>
+<p><code>IncludeInfrastructure</code> (true), <code>IncludeCodeRepos</code> (true), <code>MaxClusterMembers</code> (5), <code>SightingDays</code> (14; 0 turns the search off).</p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="playbooks.html">Back to Playbooks</a> · <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Back to Malanta Pre-Attack Intelligence &amp; Prevention</a></p>
+
+</div>
+
+</body>
+</html>

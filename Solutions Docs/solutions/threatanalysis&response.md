@@ -16,11 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Threat Protection,Security - Others,Compliance |
-| **Version** | 3.0.1 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2021-10-20 |
+| **Last Updated** | 2026-11-03 |
 | **Solution Folder** | [ThreatAnalysis&Response](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ThreatAnalysis%26Response) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-mitreattck) · Popularity: 🔵 Medium (67%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-mitreattck) · Popularity: ⚪ Very Low (0%) |
 
 MITRE ATT&CK® is a globally-accessible knowledge base of adversary tactics and techniques based on real-world observations. The ATT&CK knowledge base is used as a foundation for the development of specific threat models and methodologies in the private sector, in government, and in the cybersecurity product and service community. The MITRE ATT&CK Cloud Matrix provides tactics and techniques representing the MITRE ATT&CK® Matrix for Enterprise covering cloud-based techniques. The Matrix contains information for the following platforms: Microsoft Entra ID, Office 365, SaaS, IaaS. For more information, see the 💡 [MITRE ATT&CK: Cloud Matrix](https://attack.mitre.org/matrices/enterprise/cloud/)
 
@@ -45,8 +46,8 @@ This solution queries **6 table(s)** from its content items:
 |-------|----------------|
 | [`AzureActivity`](../tables/azureactivity.md) | Workbooks |
 | [`AzureDiagnostics`](../tables/azurediagnostics.md) | Workbooks |
-| [`SecurityBaseline`](../tables/securitybaseline.md) | Workbooks |
-| [`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) | Workbooks |
+| [`DeviceTvmSecureConfigurationAssessment`](../tables/devicetvmsecureconfigurationassessment.md) | Workbooks |
+| [`GCP_IAM_CL`](../tables/gcp-iam-cl.md) | Workbooks |
 | [`SigninLogs`](../tables/signinlogs.md) | Workbooks |
 | [`Usage`](../tables/usage.md) | Workbooks |
 
@@ -71,7 +72,7 @@ This solution includes **2 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [DynamicThreatModeling&Response](../content/threatanalysis&response-dynamicthreatmodeling&response-54123c47.md) | [`AzureActivity`](../tables/azureactivity.md)<br>[`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`SecurityBaseline`](../tables/securitybaseline.md)<br>[`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
+| [DynamicThreatModeling&Response](../content/threatanalysis&response-dynamicthreatmodeling&response-54123c47.md) | [`AzureActivity`](../tables/azureactivity.md)<br>[`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`DeviceTvmSecureConfigurationAssessment`](../tables/devicetvmsecureconfigurationassessment.md)<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
 | [ThreatAnalysis&Response](../content/threatanalysis&response-threatanalysis&response-56e66291.md) | [`Usage`](../tables/usage.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) |
 
 ## Additional Documentation
@@ -112,6 +113,7 @@ You can deploy the solution by clicking on the buttons below:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**    |
 |-------------|--------------------------------|-----------------------|
+| 3.2.2       | 29-10-2026                     | Added 2 Defender XDR **Workbooks** (`ThreatAnalysis&Response`, `DynamicThreatModeling&Response`) and updated **Workbooks** visibility parameter scoping. |
 | 3.0.1       | 01-09-2025                     | Updated the Threat Analysis & Response workbook to view in graphical view.  |
 | 3.0.0       | 11-11-2023                     | Modified text as there is rebranding from Azure Active Directory to Microsoft Entra ID. |
 

@@ -24,7 +24,7 @@ Reference for DynamicSummary table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AzureTenantId | string | The AAD tenant ID to which this DynamicSummary table belongs. |
 | CreatedBy | dynamic | The JSON object with the user who created summary, including: object ID, email and name. |
 | CreatedTimeUTC | datetime | The time (UTC) when the summary was created. |
@@ -39,7 +39,7 @@ Reference for DynamicSummary table in Azure Monitor Logs.
 | RelationName | string | The original data source name. |
 | SearchKey | string | SearchKey is used to optimize query performance when using DynamicSummary for joins with other data. For example, enable a column with IP addresses to be the designated SearchKey field, then use this field to join in other event tables by IP address. |
 | SourceInfo | dynamic | The JSON object with the data producer info, including source, name, version. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | SummaryDataType | string | This flag is used to tell if the record is either a summary level or a summary item level record. |
 | SummaryDescription | string | The description provided by user. |
 | SummaryId | string | Summary unique ID. |

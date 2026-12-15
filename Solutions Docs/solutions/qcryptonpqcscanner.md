@@ -16,10 +16,10 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://www.qcrypton.com/contact.html](https://www.qcrypton.com/contact.html) |
 | **Categories** | Security - Cloud Security,Security - Threat Protection,Compliance |
-| **Version** | 3.0.0 |
+| **Version** | 3.0.1 |
 | **Author** | QCrypton, Inc. |
 | **First Published** | 2026-09-07 |
-| **Last Updated** | 2026-10-29 |
+| **Last Updated** | 2026-11-20 |
 | **Solution Folder** | [QCryptonPQCScanner](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/QCryptonPQCScanner) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/qcryptoninc1788706847984.qcrypton-pqc-scanner-sentinel) · Popularity: ⚪ Very Low (0%) |
 
@@ -76,7 +76,7 @@ This solution includes **8 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [QCryptonPQReadiness](../content/qcryptonpqcscanner-qcryptonpqreadiness-803dfec5.md) | [`PQReadiness_CL`](../tables/pqreadiness-cl.md) |
+| [QCryptonPQCScanner](../content/qcryptonpqcscanner-qcryptonpqcscanner-a65bee13.md) | [`PQReadiness_CL`](../tables/pqreadiness-cl.md) |
 
 ### Playbooks
 
@@ -86,9 +86,10 @@ This solution includes **8 content item(s)**:
 
 ## Release Notes
 
-| **Version** | **Date Modified (DD-MM-YYYY)** | **Change History** |
-|-------------|--------------------------------|-------------|
-| 3.0.0       | 17-09-2026                     | Initial release of the QCrypton PQC Scanner solution. Includes: 1 data connector (Codeless Connector Framework — RestApiPoller, `PQReadiness_CL`); 6 scheduled analytic rules (Key Vault vulnerable keys, Entra ID quantum-vulnerable certificates, App Gateway/Front Door classical TLS certs, App Service legacy TLS, long-lived certs signed classically, new vulnerable resource detection); 1 workbook (PQ Readiness posture overview with black & white preview images); 1 playbook (Teams notification on incident). Fixed logo and solution path references; added workbook preview images, playbook README, and WorkbooksMetadata entry. |
+| **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                                 |
+|-------------|--------------------------------|------------------------------------------------------------------------------------|
+| 3.0.1       | 13-11-2026                     | Version bump and repackaging of the solution. |
+| 3.0.0       | 04-11-2026                     | Initial release of the QCrypton PQC Scanner solution. Includes: 1 **Data Connector** (Codeless Connector Framework — RestApiPoller, `PQReadiness_CL`); 6 scheduled **Analytic Rules** (Key Vault vulnerable keys, Entra ID quantum-vulnerable certificates, App Gateway/Front Door classical TLS certs, App Service legacy TLS, long-lived certs signed classically, new vulnerable resource detection); 1 **Workbook** (PQ Readiness posture overview); 1 **Playbook** (Teams notification on incident). |
 
 ---
 

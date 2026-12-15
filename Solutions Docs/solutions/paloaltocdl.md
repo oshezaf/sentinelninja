@@ -16,18 +16,19 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Cloud Security |
-| **Version** | 3.0.3 |
+| **Version** | 3.2.3 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2021-10-23 |
+| **Last Updated** | 2026-11-12 |
 | **Solution Folder** | [PaloAltoCDL](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PaloAltoCDL) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-paloaltocdl) · Popularity: 🟡 Low (38%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-paloaltocdl) · Popularity: ⚪ Very Low (0%) |
 | **Pre-requisites** | [Common Event Format](common-event-format.md) |
 
 The [Palo Alto Networks CDL](https://www.paloaltonetworks.com/cortex/cortex-data-lake) solution provides the capability to ingest [CDL logs](https://docs.paloaltonetworks.com/strata-logging-service/log-reference/log-forwarding-schema-overview) into Microsoft Sentinel.
 
 This solution is dependent on the Common Event Format solution containing the CEF via AMA connector to collect the logs. The CEF solution will be installed as part of this solution installation.
 
-**NOTE:** Microsoft recommends installation of CEF via AMA Connector. The existing connectors are about to be deprecated by **Aug 31, 2024**.
+**NOTE:** Microsoft recommends installation of CEF via AMA Connector. The existing connectors were deprecated on **Aug 31, 2024**.
 
 ## Contents
 
@@ -123,6 +124,8 @@ This solution includes **22 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                 |
 |-------------|--------------------------------|--------------------------------------------------------------------|
+| 3.2.3       | 11-11-2026                     | Updated **Analytic Rules**, **XDR Detections**, and **Parser** and repackaged **Solution** |
+| 3.2.2       | 20-04-2026                     | Migrated **Analytic Rules** and **Workbooks** to Defender XDR      |
 | 3.0.3       | 12-11-2024                     | Removed Deprecated **Data Connector**                              |
 | 3.0.2       | 12-07-2024                     | Deprecated **Data Connector**                                      |
 | 3.0.1       | 12-06-2024                     | Optimized parser                                                   |

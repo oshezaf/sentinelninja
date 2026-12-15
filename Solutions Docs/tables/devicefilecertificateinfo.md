@@ -33,7 +33,7 @@ Certificate information of signed files obtained from certificate verification e
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | CertificateCountersignatureTime | datetime | Date and time (UTC) the certificate was countersigned. |
 | CertificateCreationTime | datetime | Date and time (UTC) the certificate was created. |
 | CertificateExpirationTime | datetime | Certificate expiry date and time (UTC). |
@@ -52,7 +52,7 @@ Certificate information of signed files obtained from certificate verification e
 | SignatureType | string | Indicates whether signature information was read as embedded content in the file itself or read from an external catalog file. |
 | Signer | string | Information about the signer of the file. |
 | SignerHash | string | Unique hash value identifying the signer. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Date and time the event was recorded by the MDE agent on the endpoint. |
 | Type | string | The name of the table |

@@ -8,7 +8,7 @@ Parsers are KQL functions that transform and normalize log data for easier query
 
 ---
 
-**745 parsers** (36 legacy, 682 solution, 27 discovered). See [📊 Statistics](../statistics.md) for detailed breakdowns.
+**769 parsers** (36 legacy, 706 solution, 27 discovered). See [📊 Statistics](../statistics.md) for detailed breakdowns.
 
 *Legacy parsers are located in the top-level `/Parsers` folder. Solution parsers are included within specific solution packages.*
 
@@ -16,7 +16,7 @@ Parsers are KQL functions that transform and normalize log data for easier query
 
 ---
 
-**Jump to:** [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [J](#j) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [Z](#z)
+**Jump to:** [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [J](#j) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [X](#x) | [Z](#z)
 
 > **Source:** 📦 Solution | 📂 Legacy
 
@@ -97,6 +97,7 @@ Parsers are KQL functions that transform and normalize log data for easier query
 | [ApigeeXv2](apigeexv2.md) | 📦 [Google Apigee](../solutions/google-apigee.md) | ApigeeXV2_CL |
 | [ArmisActivities](armisactivities.md) | 📦 [Armis](../solutions/armis.md) | Armis_Activities_CL |
 | [ArmisAlerts](armisalerts.md) | 📦 [Armis](../solutions/armis.md) | Armis_Alerts_CL |
+| [ArmisAuditLogs](armisauditlogs.md) | 📦 [Armis](../solutions/armis.md) | ArmisAuditLog_CL |
 | [ArmisDevice](armisdevice.md) | 📦 [Armis](../solutions/armis.md) | Armis_Devices_CL |
 | [ArubaClearPass](arubaclearpass.md) | 📦 [Aruba ClearPass](../solutions/aruba-clearpass.md) | CommonSecurityLog |
 | [ASimAuditEventAirlockDigital](asimauditeventairlockdigital.md) | 📦 [AirlockDigital](../solutions/airlockdigital.md) | AirlockDigitalServerActivities_CL |
@@ -122,6 +123,7 @@ Parsers are KQL functions that transform and normalize log data for easier query
 
 | Parser | Source | Tables |
 |:-------|:-------|:-------|
+| [BigIDDSPMCases](bigiddspmcases.md) | 📦 [BigID](../solutions/bigid.md) | BigIDDSPMCaseClassifiers_CL, BigIDDSPMCases_CL |
 | [Bitglass](bitglass.md) | 📦 [Bitglass](../solutions/bitglass.md) | BitglassLogs_CL |
 | [BitSightAlerts](bitsightalerts.md) | 📦 [BitSight](../solutions/bitsight.md) | BitSightAlerts_CL, BitsightAlerts_data_CL |
 | [BitSightBreaches](bitsightbreaches.md) | 📦 [BitSight](../solutions/bitsight.md) | BitSightBreaches_CL, BitsightBreaches_data_CL |
@@ -150,6 +152,8 @@ Parsers are KQL functions that transform and normalize log data for easier query
 | [CBS_MalwareLogs](cbs-malwarelogs.md) | 📦 [CTM360](../solutions/ctm360.md) | CBS_MalwareLogs_AzureV2_CL, CBS_MalwareLogs_CL |
 | [CBS_SubdomainInfringement](cbs-subdomaininfringement.md) | 📦 [CTM360](../solutions/ctm360.md) | CBS_SubdomainInfringement_AzureV2_CL, CBS_SubdomainInfringement_CL |
 | [CBSLog](cbslog.md) | 📦 [CTM360](../solutions/ctm360.md) | CBSLog_AzureV2_CL, CBSLog_Azure_1_CL |
+| [CensysRiskEvents](censysriskevents.md) | 📦 [Censys Supplier Risk](../solutions/censys-supplier-risk.md) | CensysRiskEvents_CL |
+| [CensysRisks](censysrisks.md) | 📦 [Censys Supplier Risk](../solutions/censys-supplier-risk.md) | ? |
 | [CGFWFirewallActivity](cgfwfirewallactivity.md) | 📦 [Barracuda CloudGen Firewall](../solutions/barracuda-cloudgen-firewall.md) | Syslog |
 | [CheckPointEmailSecAntiPhishingExceptions](checkpointemailsecantiphishingexceptions.md) | 📦 [Checkpoint Email Security](../solutions/checkpoint-email-security.md) | CheckPointEmailSecAntiPhishingExceptions_CL |
 | [CheckPointEmailSecuritySpamExceptions](checkpointemailsecurityspamexceptions.md) | 📦 [Checkpoint Email Security](../solutions/checkpoint-email-security.md) | CheckPointEmailSecuritySpamExceptions_CL |
@@ -407,7 +411,6 @@ Parsers are KQL functions that transform and normalize log data for easier query
 | [corelight_x509_red](corelight-x509-red.md) | 📦 [Corelight](../solutions/corelight.md) | Corelight_v3_x509_red_CL |
 | [corelight_yara_corelight](corelight-yara-corelight.md) | 📦 [Corelight](../solutions/corelight.md) | Corelight_v3_yara_corelight_CL |
 | [corelight_zeek_doctor](corelight-zeek-doctor.md) | 📦 [Corelight](../solutions/corelight.md) | Corelight_v3_zeek_doctor_CL |
-| [CortexXDR_Incidents_CL](cortexxdr-incidents-cl.md) | 📦 [Cortex XDR](../solutions/cortex-xdr.md) | CortexXDR_Incidents_CL, PaloAltoCortexXDR_Incidents_CL |
 | [CPEMAlerts](cpemalerts.md) | 📦 [Check Point Cyberint Alerts](../solutions/check-point-cyberint-alerts.md) | argsentdc_CL |
 | [CriblAccess](criblaccess.md) | 📦 [Cribl](../solutions/cribl.md) | CriblAccess_CL |
 | [CriblAudit](criblaudit.md) | 📦 [Cribl](../solutions/cribl.md) | CriblAudit_CL |
@@ -418,12 +421,14 @@ Parsers are KQL functions that transform and normalize log data for easier query
 | [CrowdStrikeReplicator](crowdstrikereplicator.md) | 📦 [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md) | CrowdStrikeReplicatorV2, CrowdstrikeReplicatorLogs_CL |
 | [CrowdStrikeReplicator](crowdstrikereplicator.md) ⚠️ | 📦 [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md) | CrowdStrikeReplicatorV2, CrowdstrikeReplicatorLogs_CL |
 | [CrowdStrikeReplicatorV2](crowdstrikereplicatorv2.md) | 📦 [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md) | ASimAuditEventLogs, ASimAuthenticationEventLogs, ... |
+| [CSEEvents](cseevents.md) | 📦 [SonicWall Cloud Secure Edge](../solutions/sonicwall-cloud-secure-edge.md) | CSEEvents_CL |
 | [CyberArkEPM](cyberarkepm.md) | 📦 [CyberArkEPM](../solutions/cyberarkepm.md) | CyberArkEPM_Events_CL |
-| [CybleThreatIntel](cyblethreatintel.md) | 📂 *Legacy* | ThreatIntelIndicators |
+| [Cyble Threat Intelligence Parser](cyble-threat-intelligence-parser.md) | 📂 *Legacy* | ThreatIntelIndicators |
 | [CyjaxCorrelate](cyjaxcorrelate.md) | 📦 [Cyjax](../solutions/cyjax.md) | ThreatIntelIndicators |
 | [CyjaxThreatIndicator](cyjaxthreatindicator.md) | 📦 [Cyjax](../solutions/cyjax.md) | ThreatIntelIndicators |
 | [CylancePROTECT](cylanceprotect.md) | 📦 [Blackberry CylancePROTECT](../solutions/blackberry-cylanceprotect.md) | Syslog, syslog |
 | [CylancePROTECT-old](cylanceprotect-old.md) ⚠️ | 📦 [Blackberry CylancePROTECT](../solutions/blackberry-cylanceprotect.md) | Syslog |
+| [CylusOneAlerts](cylusonealerts.md) | 📦 [Cylus](../solutions/cylus.md) | CommonSecurityLog |
 | [CymruScoutAccountUsage](cymruscoutaccountusage.md) | 📦 [Team Cymru Scout](../solutions/team-cymru-scout.md) | Cymru_Scout_Account_Usage_Data_CL |
 | [CymruScoutCommunicationsData](cymruscoutcommunicationsdata.md) | 📦 [Team Cymru Scout](../solutions/team-cymru-scout.md) | Communication_Data_CL |
 | [CymruScoutCorrelate](cymruscoutcorrelate.md) | 📦 [Team Cymru Scout](../solutions/team-cymru-scout.md) | ThreatIntelligenceIndicator |
@@ -506,6 +511,7 @@ Parsers are KQL functions that transform and normalize log data for easier query
 | Parser | Source | Tables |
 |:-------|:-------|:-------|
 | [FieldEffect](fieldeffect.md) | 📦 [FieldEffectMDR](../solutions/fieldeffectmdr.md) | FieldEffectAROAlerts_CL |
+| [FilewallM365EmailAttachmentEvent](filewallm365emailattachmentevent.md) | 📦 [Filewall for Microsoft 365](../solutions/filewall-for-microsoft-365.md) | ? |
 | [FilewallM365ExchangeEvent](filewallm365exchangeevent.md) | 📦 [Filewall for Microsoft 365](../solutions/filewall-for-microsoft-365.md) | FilewallExchange_CL |
 | [FilewallM365FileEvent](filewallm365fileevent.md) | 📦 [Filewall for Microsoft 365](../solutions/filewall-for-microsoft-365.md) | FilewallFile_CL |
 | [FireEyeNXEvent](fireeyenxevent.md) | 📦 [FireEye Network Security](../solutions/fireeye-network-security.md) | CommonSecurityLog |
@@ -635,6 +641,14 @@ Parsers are KQL functions that transform and normalize log data for easier query
 
 | Parser | Source | Tables |
 |:-------|:-------|:-------|
+| [MalantaClusterEdges](malantaclusteredges.md) | 📦 [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) | MalantaPlaybookAudit_CL |
+| [MalantaClusterMembership](malantaclustermembership.md) | 📦 [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) | ThreatIntelObjects |
+| [MalantaClusters](malantaclusters.md) | 📦 [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) | ? |
+| [MalantaEnrichment](malantaenrichment.md) | 📦 [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) | MalantaPlaybookAudit_CL |
+| [MalantaIndicators](malantaindicators.md) | 📦 [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) | ThreatIntelIndicators |
+| [MalantaMatches](malantamatches.md) | 📦 [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) | DeviceNetworkEvents, EmailUrlInfo |
+| [MalantaMTTP](malantamttp.md) | 📦 [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) | MalantaPlaybookAudit_CL |
+| [MalantaResponseDecision](malantaresponsedecision.md) | 📦 [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) | MalantaPlaybookAudit_CL, SecurityAlert |
 | [MapNetflowUsername](mapnetflowusername.md) ⚠️ | 📦 [Cisco SD-WAN](../solutions/cisco-sd-wan.md) | ? |
 | [MarkLogicAudit](marklogicaudit.md) | 📦 [MarkLogicAudit](../solutions/marklogicaudit.md) | MarkLogicAudit_CL |
 | [McAfeeCommonSecurityLog](mcafeecommonsecuritylog.md) | 📂 *Legacy* | CommonSecurityLog |
@@ -656,6 +670,10 @@ Parsers are KQL functions that transform and normalize log data for easier query
 | [MimecastDLP](mimecastdlp.md) | 📦 [Mimecast](../solutions/mimecast.md) | Seg_Dlp_CL |
 | [MimecastDLP](mimecastdlp.md) | 📦 [MimecastEvents-CCF](../solutions/mimecastevents-ccf.md) | MimecastEvents_CL |
 | [MimecastEvents](mimecastevents.md) | 📦 [MimecastEvents-CCF](../solutions/mimecastevents-ccf.md) | MimecastEvents_CL |
+| [MimecastHumanRiskAttacks](mimecasthumanriskattacks.md) | 📦 [Mimecast](../solutions/mimecast.md) | MimecastHumanRisk_Attacks_CL |
+| [MimecastHumanRiskBehaviors](mimecasthumanriskbehaviors.md) | 📦 [Mimecast](../solutions/mimecast.md) | MimecastHumanRisk_Behaviors_CL |
+| [MimecastHumanRiskIndividuals](mimecasthumanriskindividuals.md) | 📦 [Mimecast](../solutions/mimecast.md) | MimecastHumanRisk_Individuals_CL |
+| [MimecastHumanRiskOrganization](mimecasthumanriskorganization.md) | 📦 [Mimecast](../solutions/mimecast.md) | MimecastHumanRisk_Organization_CL |
 | [MimecastTTPAttachment](mimecastttpattachment.md) | 📦 [Mimecast](../solutions/mimecast.md) | Ttp_Attachment_CL |
 | [MimecastTTPAttachment](mimecastttpattachment.md) | 📦 [MimecastEvents-CCF](../solutions/mimecastevents-ccf.md) | MimecastEvents_CL |
 | [MimecastTTPImpersonation](mimecastttpimpersonation.md) | 📦 [Mimecast](../solutions/mimecast.md) | Ttp_Impersonation_CL |
@@ -668,7 +686,7 @@ Parsers are KQL functions that transform and normalize log data for easier query
 | [MSBizAppsOrgSettings](msbizappsorgsettings.md) | 📦 [Microsoft Business Applications](../solutions/microsoft-business-applications.md) | ? |
 | [MSBizAppsTerminatedEmployees](msbizappsterminatedemployees.md) | 📦 [Microsoft Business Applications](../solutions/microsoft-business-applications.md) | ? |
 | [MSBizAppsVIPUsers](msbizappsvipusers.md) | 📦 [Microsoft Business Applications](../solutions/microsoft-business-applications.md) | ? |
-| [MuleSoftCloudhub](mulesoftcloudhub.md) | 📦 [Mulesoft](../solutions/mulesoft.md) | MuleSoftCloudhubLogs_CL, MuleSoft_Cloudhub_CL, ... |
+| [MuleSoftCloudhub](mulesoftcloudhub.md) | 📦 [Mulesoft](../solutions/mulesoft.md) | Alerts_CL, MuleSoftCloudhubLogs_CL, ... |
 
 ## N
 
@@ -710,6 +728,7 @@ Parsers are KQL functions that transform and normalize log data for easier query
 | [NetworkSessionEssentialsCustomParser](networksessionessentialscustomparser.md) | 📦 [Network Session Essentials](../solutions/network-session-essentials.md) | NetworkCustomAnalyticsV1_CL, NetworkCustomAnalytics_CL, ... |
 | [NetwrixAuditor](netwrixauditor.md) | 📦 [Netwrix Auditor](../solutions/netwrix-auditor.md) | CommonSecurityLog |
 | [NGINXHTTPServer](nginxhttpserver.md) | 📦 [NGINX HTTP Server](../solutions/nginx-http-server.md) | NGINX_CL |
+| [NordPassActivities](nordpassactivities.md) | 📦 [NordPass](../solutions/nordpass.md) | NordPassEventLogs_CL |
 | [NozomiNetworksEvents](nozominetworksevents.md) | 📦 [NozomiNetworks](../solutions/nozominetworks.md) | CommonSecurityLog |
 
 ## O
@@ -797,6 +816,10 @@ Parsers are KQL functions that transform and normalize log data for easier query
 
 | Parser | Source | Tables |
 |:-------|:-------|:-------|
+| [TajAppsAndroidC2](tajappsandroidc2.md) | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) | TajAppsAndroidC2_CL |
+| [TajAppsAndroidC2Delivery](tajappsandroidc2delivery.md) | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) | TajAppsAndroidC2_CL, ThreatIntelIndicators |
+| [TajAppsAndroidC2Historical](tajappsandroidc2historical.md) | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) | TajAppsAndroidC2Historical_CL |
+| [TajAppsAndroidC2Indicators](tajappsandroidc2indicators.md) | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) | TajAppsAndroidC2_CL, ThreatIntelIndicators |
 | [TenableIOAssets](tenableioassets.md) ⚠️ | 📦 [TenableIO](../solutions/tenableio.md) | Tenable_IO_Assets_CL |
 | [TenableIOVulnerabilities](tenableiovulnerabilities.md) ⚠️ | 📦 [TenableIO](../solutions/tenableio.md) | Tenable_IO_Vuln_CL |
 | [TenableVMAssets](tenablevmassets.md) | 📦 [Tenable App](../solutions/tenable-app.md) | Tenable_VM_Asset_CL |
@@ -808,7 +831,7 @@ Parsers are KQL functions that transform and normalize log data for easier query
 | [TrellixEvents](trellixevents.md) | 📦 [Trellix](../solutions/trellix.md) | TrellixEvents_CL |
 | [TrendAIOAT_Complete](trendaioat-complete.md) | 📦 [TrendAI Vision One(CCF)](../solutions/trendai-vision-one-ccf.md) | TrendAI_XDR_OAT_V2_CL, TrendMicro_XDR_OAT_CL |
 | [TrendAIWorkbench_Complete](trendaiworkbench-complete.md) | 📦 [TrendAI Vision One(CCF)](../solutions/trendai-vision-one-ccf.md) | TrendAI_XDR_WORKBENCH_V2_CL, TrendMicro_XDR_WORKBENCH_CL |
-| [TrendMicroCAS](trendmicrocas.md) | 📦 [Trend Micro Cloud App Security](../solutions/trend-micro-cloud-app-security.md) | TrendMicroCASV2_CL, TrendMicroCAS_CL |
+| [TrendMicroCAS](trendmicrocas.md) | 📦 [Trend Micro Cloud App Security](../solutions/trend-micro-cloud-app-security.md) | ? |
 | [TrendMicroDeepSecurity](trendmicrodeepsecurity.md) | 📦 [Trend Micro Deep Security](../solutions/trend-micro-deep-security.md) | CommonSecurityLog |
 | [TrendMicroTippingPoint](trendmicrotippingpoint.md) | 📦 [Trend Micro TippingPoint](../solutions/trend-micro-tippingpoint.md) | CommonSecurityLog |
 
@@ -870,6 +893,12 @@ Parsers are KQL functions that transform and normalize log data for easier query
 | [WatchGuardFirebox](watchguardfirebox.md) ⚠️ | 📦 [Watchguard Firebox](../solutions/watchguard-firebox.md) | Syslog |
 | [WebSessionEssentialsCustomParser](websessionessentialscustomparser.md) | 📦 [Web Session Essentials](../solutions/web-session-essentials.md) | WebSession_Summarized_DstIPV1_CL, WebSession_Summarized_DstIP_CL, ... |
 | [Workplace_Facebook](workplace-facebook.md) ⚠️ | 📦 [Workplace from Facebook](../solutions/workplace-from-facebook.md) | Workplace_Facebook_CL |
+
+## X
+
+| Parser | Source | Tables |
+|:-------|:-------|:-------|
+| [XposedOrNotBreachExposures](xposedornotbreachexposures.md) | 📦 [XposedOrNot](../solutions/xposedornot.md) | XposedOrNotBreachCatalog_CL |
 
 ## Z
 

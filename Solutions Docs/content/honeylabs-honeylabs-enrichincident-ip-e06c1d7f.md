@@ -31,7 +31,7 @@ This playbook uses **2** Logic App connectors / built-in actions:
 |:-------|:-------|:---------|:------|
 | Entities_-_Get_IPs | post | `/entities/ip` | — |
 | Add_comment_to_incident | post | `/Incidents/Comment` | — |
-| Add_HoneyLabs_tag | put | `/Incidents/Label` | — |
+| Add_HoneyLabs_tag | put | `/Incidents` | — |
 | Set_incident_severity_High | put | `/Incidents` | — |
 
 #### [`http`](../logic-apps/builtin-http.md) (Built-in)
@@ -54,10 +54,14 @@ comment with:
 
 - the verdict (exploitation, scanning, probing, or recognized research scanner)
   and its confidence,
-- total events and events in the last 7 days against the HoneyLabs sensor
-  network,
+- first-contact events and interactive sessions, each in total and in the
+  last 7 days,
 - first seen and last seen timestamps,
 - a link to the full report (payloads, CVEs probed, ports, fingerprints).
+
+It also tags the incident `HoneyLabs: <verdict>` and raises a Low, Medium or
+Informational incident to High when the verdict is malicious. An address
+HoneyLabs has never seen gets no comment.
 
 ## Prerequisites
 

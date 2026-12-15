@@ -100,38 +100,54 @@
 <blockquote>
 <p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
 </blockquote>
-<p><strong>1. API Configuration</strong></p>
-<p>Configure your Trellix ePO API connection.</p>
+<p><strong>1. Upgrade an existing connection</strong></p>
+<p>Disconnect the legacy Trellix connection before upgrading.</p>
+<ol>
+<li>Before upgrading, open the legacy Trellix connector page, select <strong>Disconnect Connector</strong>, and confirm the legacy connection is disconnected.</li>
+<li>Upgrade the Trellix solution.</li>
+<li>Select <strong>Add Trellix connection</strong> and reconnect using a unique <strong>Connection Alias</strong>.</li>
+<li>In Microsoft Sentinel Logs, verify that new events from your Trellix instance are arriving in <code>TrellixEvents_CL</code>.
+If you've already upgraded, an empty grid does not mean the legacy connection stopped. Do not add a connection for the same Trellix instance until you confirm the legacy connection is disconnected.</li>
+</ol>
+<p><strong>2. Trellix Connections</strong></p>
+<p>Add a connection for each Trellix instance or domain. Delete only the selected connection from the grid.
+<strong>Connector Management Interface</strong></p>
+<p>This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.</p>
+<p>📊 <strong>View Existing Collectors</strong>: A management table displays all currently configured data collectors with the following information:</p>
 <ul>
-<li><strong>API Base URL</strong>: https://api.manage.trellix.com</li>
+<li><strong>Connection Alias</strong></li>
+<li><strong>API Base URL</strong></li>
+</ul>
+<p>➕ <strong>Add New Collector</strong>: Click the &quot;Add new collector&quot; button to configure a new data collector (see configuration form below).</p>
+<p>🔧 <strong>Manage Collectors</strong>: Use the actions menu to delete or modify existing collectors.</p>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration interface is only available when viewing the connector in the Microsoft Sentinel portal. You cannot configure data collectors through this static documentation.</p>
+</blockquote>
+<p><strong>Add Trellix connection</strong></p>
+<p><em>Configure a new connection</em></p>
+<p>When you click the &quot;Add Connection&quot; button in the portal, a configuration form will open. You'll need to provide:</p>
+<p><em>Connection settings</em></p>
+<ul>
+<li><strong>Connection Alias</strong> (required): Enter a unique alias for this connection</li>
+<li><strong>API Base URL</strong> (required): https://api.manage.trellix.com</li>
 </ul>
 <h2 id="authentication">Authentication</h2>
 <p>Provide your API key for authentication. This will be sent in the x-api-key header.</p>
 <ul>
-<li><strong>API Key</strong>: (password field)</li>
-</ul>
-<p>ℹ️ The API key will be securely stored and used for authentication with the Trellix ePO API.</p>
-<p><strong>2. Authentication Configuration</strong></p>
-<p>Configure OAuth2 authentication credentials.</p>
-<ul>
-<li><strong>Token endpoint</strong>: https://iam.cloud.trellix.com/iam/v1.0/token</li>
+<li><strong>API Key</strong> (required): Enter your API key</li>
+<li><strong>Token endpoint</strong> (required): https://iam.cloud.trellix.com/iam/v1.0/token</li>
 </ul>
 <h3 id="oauth2-configuration">OAuth2 Configuration</h3>
 <p>Configure OAuth2 client credentials for API access. Read about the Trellix API authorization model at https://developer.manage.trellix.com/public/mvision/docs/umam</p>
 <ul>
-<li><strong>Client ID</strong>: Your client ID</li>
-<li><strong>Client Secret</strong>: (password field)</li>
+<li><strong>Client ID</strong> (required): Your client ID</li>
+<li><strong>Client Secret</strong> (required): Your client secret</li>
 </ul>
-<p>ℹ️ OAuth2 authentication provides secure access to your API endpoints.</p>
-<p><strong>3. Enable Connector</strong></p>
-<p>Activate the Trellix Endpoint Security connector</p>
 <h3 id="connector-activation">Connector Activation</h3>
 <p>Review your configuration and enable the connector to start collecting security events.</p>
-<ul>
-<li>Click 'Connect Trellix Endpoint Security' to establish connection</li>
-</ul>
-<h3 id="post-connection">Post-Connection</h3>
-<p>After connecting, monitor the connector status in the <strong>Data connectors</strong> page. Data should begin appearing within 5-10 minutes.</p>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration form is only available in the Microsoft Sentinel portal.</p>
+</blockquote>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>

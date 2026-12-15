@@ -50,8 +50,9 @@
 <li><a href="#solutions">Solutions</a></li>
 <li><a href="#connectors">Connectors</a></li>
 <li><a href="#content-items-using-this-table">Content Items</a></li>
+<li><a href="#parsers-using-this-table">Parsers</a></li>
 </ul>
-<h2 id="schema">Schema (9 columns)</h2>
+<h2 id="schema">Schema (17 columns)</h2>
 <p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/.script/tests/KqlvalidationsTests/CustomTables/NordPassEventLogs_CL.json">KQL validation test schema</a></p>
 <table id="schema-table">
 <thead>
@@ -66,7 +67,23 @@
   <td style="text-align:left">string</td>
 </tr>
 <tr>
-  <td style="text-align:left">event_Type</td>
+  <td style="text-align:left">application</td>
+  <td style="text-align:left">dynamic</td>
+</tr>
+<tr>
+  <td style="text-align:left">category</td>
+  <td style="text-align:left">string</td>
+</tr>
+<tr>
+  <td style="text-align:left">client_type</td>
+  <td style="text-align:left">string</td>
+</tr>
+<tr>
+  <td style="text-align:left">device</td>
+  <td style="text-align:left">dynamic</td>
+</tr>
+<tr>
+  <td style="text-align:left">event_type</td>
   <td style="text-align:left">string</td>
 </tr>
 <tr>
@@ -74,12 +91,28 @@
   <td style="text-align:left">string</td>
 </tr>
 <tr>
+  <td style="text-align:left">inserted_at</td>
+  <td style="text-align:left">long</td>
+</tr>
+<tr>
+  <td style="text-align:left">ip_address</td>
+  <td style="text-align:left">string</td>
+</tr>
+<tr>
   <td style="text-align:left">metadata</td>
   <td style="text-align:left">dynamic</td>
 </tr>
 <tr>
+  <td style="text-align:left">mode</td>
+  <td style="text-align:left">string</td>
+</tr>
+<tr>
   <td style="text-align:left">organization_uuid</td>
   <td style="text-align:left">string</td>
+</tr>
+<tr>
+  <td style="text-align:left">schema_version</td>
+  <td style="text-align:left">int</td>
 </tr>
 <tr>
   <td style="text-align:left">TimeGenerated</td>
@@ -126,7 +159,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (11)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (9)</h2>
 <h3 id="analytic-rules">Analytic Rules (9)</h3>
 <p><strong>In solution <a href="../solutions/nordpass.html">NordPass</a>:</strong></p>
 <table>
@@ -138,70 +171,57 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/nordpass-nordpass-activity-token-revocation-800314a6-759a-4575-93e2-1e080b1d33f9-4469b0a8.html">NordPass - Activity token revocation</a></td>
+  <td style="text-align:left"><a href="../content/nordpass-nordpass-activity-token-revoked-800314a6-759a-4575-93e2-1e080b1d33f9-240568f9.html">NordPass - Activity token revoked</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/nordpass-nordpass-declined-invitation-283d7506-f3c6-419a-ae9c-d9afe6a15d6d-905a2cf5.html">NordPass - Declined invitation</a></td>
+  <td style="text-align:left"><a href="../content/nordpass-nordpass-bulk-item-deletion-f72f630f-c890-49fe-b747-80f4fb3b6348-0ae9933e.html">NordPass - Bulk item deletion</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/nordpass-nordpass-deleting-items-of-deleted-member-0068dca4-dea0-46a3-a970-655e067a145f-3d5122fd.html">NordPass - Deleting items of deleted member</a></td>
+  <td style="text-align:left"><a href="../content/nordpass-nordpass-domain-found-in-breach-e3f2b6c9-df0c-4b36-a376-bb2762e4dbdc-d950cecb.html">NordPass - Domain found in breach</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/nordpass-nordpass-domain-data-detected-in-breach-e3f2b6c9-df0c-4b36-a376-bb2762e4dbdc-374248c3.html">NordPass - Domain data detected in breach</a></td>
+  <td style="text-align:left"><a href="../content/nordpass-nordpass-invitation-declined-283d7506-f3c6-419a-ae9c-d9afe6a15d6d-1433e25a.html">NordPass - Invitation declined</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/nordpass-nordpass-manual-invitation,-suspension,-or-deletion-693c5217-e840-427f-9661-3fa0ef266040-050ce107.html">NordPass - Manual invitation, suspension, or deletion</a></td>
+  <td style="text-align:left"><a href="../content/nordpass-nordpass-member-data-found-in-breach-c4d2eb42-a4ab-4db6-a270-3d2ed7e057a0-b1f16f4b.html">NordPass - Member data found in breach</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/nordpass-nordpass-user-data-detected-in-breach-c4d2eb42-a4ab-4db6-a270-3d2ed7e057a0-7d9dfaf4.html">NordPass - User data detected in breach</a></td>
+  <td style="text-align:left"><a href="../content/nordpass-nordpass-member-status-changed-693c5217-e840-427f-9661-3fa0ef266040-8e2bdfd1.html">NordPass - Member status changed</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/nordpass-nordpass-user-deletes-items-in-bulk-f72f630f-c890-49fe-b747-80f4fb3b6348-63e3aff5.html">NordPass - User deletes items in bulk</a></td>
+  <td style="text-align:left"><a href="../content/nordpass-nordpass-repeated-login-failure-27b261dc-68f3-489a-944f-bc252e0c1960-bcf05432.html">NordPass - Repeated login failure</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/nordpass-nordpass-user-fails-authentication-27b261dc-68f3-489a-944f-bc252e0c1960-90f54b58.html">NordPass - User fails authentication</a></td>
+  <td style="text-align:left"><a href="../content/nordpass-nordpass-unassigned-items-deleted-0068dca4-dea0-46a3-a970-655e067a145f-8e94fc84.html">NordPass - Unassigned items deleted</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/nordpass-nordpass-vault-export-c7f14b43-7625-4516-b137-30b7fda65bcf-aff9055e.html">NordPass - Vault export</a></td>
+  <td style="text-align:left"><a href="../content/nordpass-nordpass-vault-exported-c7f14b43-7625-4516-b137-30b7fda65bcf-92f8b27b.html">NordPass - Vault exported</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (2)</h3>
-<p><strong>In solution <a href="../solutions/nordpass.html">NordPass</a>:</strong></p>
+<h2 id="parsers-using-this-table">Parsers Using This Table (1)</h2>
+<h3 id="other-parsers">Other Parsers (1)</h3>
 <table>
 <thead>
 <tr>
-  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Parser</th>
+  <th style="text-align:left">Solution</th>
   <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/nordpass-nordpass-9080f186.html">NordPass</a></td>
-  <td style="text-align:left"></td>
-</tr>
-</tbody>
-</table>
-<p><strong>GitHub Only:</strong></p>
-<table>
-<thead>
-<tr>
-  <th style="text-align:left">Workbook</th>
-  <th style="text-align:left">Selection Criteria</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-nordpass-d00813f6.html">NordPass</a></td>
+  <td style="text-align:left"><a href="../parsers/nordpassactivities.html">NordPassActivities</a></td>
+  <td style="text-align:left"><a href="../solutions/nordpass.html">NordPass</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>

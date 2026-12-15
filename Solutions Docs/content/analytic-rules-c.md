@@ -1,6 +1,6 @@
 # Analytic Rules - C
 
-**387 analytic rules** starting with 'C'.
+**394 analytic rules** starting with 'C'.
 
 **Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
@@ -20,6 +20,7 @@
 | [Cayosoft Guardian - Cloud Application Security Threats](cayosoft-guardian-cayosoft-guardian-cloud-application-security-threats-e6f6c71c-f1fd-473b-9129-249db5d7462c-429092f9.md) | Medium | 📦 [Cayosoft Guardian](../solutions/cayosoft-guardian.md) |
 | [Cayosoft Guardian - Core Identity and Infrastructure Threats](cayosoft-guardian-cayosoft-guardian-core-identity-and-infrastructure-threats-4720d7a5-6845-4ce4-aa45-79334e1a1176-0f15a2e7.md) | Medium | 📦 [Cayosoft Guardian](../solutions/cayosoft-guardian.md) |
 | [CDM_ContinuousDiagnostics&Mitigation_PostureChanged](continuousdiagnostics&mitigation-cdm-continuousdiagnostics&mitigation-posturechanged-fd950af9-d9db-4879-a60a-7267cc041beb-ff19a723.md) | Medium | 📦 [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md) |
+| [Censys SR - Risk State Change](censys-supplier-risk-censys-sr-risk-state-change-8a208922-5ef7-4721-ad8b-7f69e2163d79-b1e5f92b.md) | Medium | 📦 [Censys Supplier Risk](../solutions/censys-supplier-risk.md) |
 | [Certificate expiring after 2030 still uses classical signature](qcryptonpqcscanner-certificate-expiring-after-2030-still-uses-classical-signature-5e4d3c2b-1a9f-4e8d-7c6b-5a4d3f2e1c0b-cea40d5c.md) | High | 📦 [QCryptonPQCScanner](../solutions/qcryptonpqcscanner.md) |
 | [Certified Pre-Owned - backup of CA private key - rule 1](falconfriday-certified-pre-owned-backup-of-ca-private-key-rule-1-aa5eaac7-1264-4833-b620-8f062be75541-ac010cd6.md) | Medium | 📦 [FalconFriday](../solutions/falconfriday.md) |
 | [Certified Pre-Owned - backup of CA private key - rule 2](falconfriday-certified-pre-owned-backup-of-ca-private-key-rule-2-88f8fbc0-345d-458e-85f6-f73921d5ef50-fbc7bd12.md) | Medium | 📦 [FalconFriday](../solutions/falconfriday.md) |
@@ -123,6 +124,7 @@
 | [Claroty - Suspicious activity](claroty-claroty-suspicious-activity-99ad9f3c-304c-44c5-a61f-3a17f8b58218-64471eca.md) | High | 📦 [Claroty](../solutions/claroty.md) |
 | [Claroty - Suspicious file transfer](claroty-claroty-suspicious-file-transfer-5cf35bad-677f-4c23-8927-1611e7ff6f28-b144365c.md) | High | 📦 [Claroty](../solutions/claroty.md) |
 | [Claroty - Threat detected](claroty-claroty-threat-detected-731e5ac4-7fe1-4b06-9941-532f2e008bb3-84acea52.md) | High | 📦 [Claroty](../solutions/claroty.md) |
+| [Classical fallback - PQC VPN tunnel established without quantum protection](qcryptonpqcvpnoverlay-classical-fallback-pqc-vpn-tunnel-established-without-quantum-protection-3c4d5e6f-7a8b-4c9d-0e1f-aabbccddeef3-ef94fe24.md) | Medium | 📦 [QCryptonPQCVPNOverlay](../solutions/qcryptonpqcvpnoverlay.md) |
 | [Clearing of forensic evidence from event logs using wevtutil](microsoft-defender-xdr-clearing-of-forensic-evidence-from-event-logs-using-wevtutil-515d0bba-b297-4f83-8280-20ff7f27ecb1-b91bc0f3.md) | High | 📦 [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md) |
 | [ClientDeniedAccess](symantec-vip-clientdeniedaccess-a9956d3a-07a9-44a6-a279-081a85020cae-b3aec064.md) | Medium | 📦 [Symantec VIP](../solutions/symantec-vip.md) |
 | [Cloud Gateway Deleted](veeam-cloud-gateway-deleted-72239d5b-ef96-4f15-896f-6cdcd9c53ca7-b39fbbe7.md) | Informational | 📦 [Veeam](../solutions/veeam.md) |
@@ -217,12 +219,12 @@
 | [Corelight - Possible Webshell (Rare PUT or POST)](corelight-corelight-possible-webshell-rare-put-or-post-db662e49-6e34-4d10-9d3c-5d04b5479658-85d9b33d.md) | Medium | 📦 [Corelight](../solutions/corelight.md) |
 | [Corelight - SMTP Email containing NON Ascii Characters within the Subject](corelight-corelight-smtp-email-containing-non-ascii-characters-within-the-subject-50c61708-9824-46f3-87cf-22490796fae2-fc7b03e6.md) | Low | 📦 [Corelight](../solutions/corelight.md) |
 | [Correlate Unfamiliar sign-in properties & atypical travel alerts](microsoft-entra-id-protection-correlate-unfamiliar-sign-in-properties-&-atypical-travel-alerts-a3df4a32-4805-4c6d-8699-f3c888af2f67-965fe5ef.md) | High | 📦 [Microsoft Entra ID Protection](../solutions/microsoft-entra-id-protection.md) |
-| [Cortex XDR Incident - High](cortex-xdr-cortex-xdr-incident-high-f96728eb-9802-4522-b715-47fb66c2ecf5-bb6320e4.md) | High | 📦 [Cortex XDR](../solutions/cortex-xdr.md) |
 | [Cortex XDR Incident - High](palo-alto-cortex-xdr-cortex-xdr-incident-high-06263265-ff65-43ff-8b15-6ac82325a672-38ff1458.md) | High | 📦 [Palo Alto Cortex XDR](../solutions/palo-alto-cortex-xdr.md) |
-| [Cortex XDR Incident - Low](cortex-xdr-cortex-xdr-incident-low-1426bbcf-a9ae-4aa5-9da6-abbf48f04115-5efdbb9e.md) | Low | 📦 [Cortex XDR](../solutions/cortex-xdr.md) |
 | [Cortex XDR Incident - Low](palo-alto-cortex-xdr-cortex-xdr-incident-low-0d3fbeba-f9c9-40c7-9b71-8afb1816d7b2-8a53b87c.md) | Low | 📦 [Palo Alto Cortex XDR](../solutions/palo-alto-cortex-xdr.md) |
-| [Cortex XDR Incident - Medium](cortex-xdr-cortex-xdr-incident-medium-2b05823b-ee15-4b92-a642-b13170e37c35-674c5fb1.md) | Medium | 📦 [Cortex XDR](../solutions/cortex-xdr.md) |
 | [Cortex XDR Incident - Medium](palo-alto-cortex-xdr-cortex-xdr-incident-medium-2e638f3d-611f-4281-81b1-1fd4aa240ffb-e5042f93.md) | Medium | 📦 [Palo Alto Cortex XDR](../solutions/palo-alto-cortex-xdr.md) |
+| [Create Incident for Classification events for non DSPM license users](rubriksecuritycloud-create-incident-for-classification-events-for-non-dspm-license-users-9563dc15-ea0a-438a-9d50-7ab243378241-56b33746.md) | Medium | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
+| [Create Incident for Data Security Violation events for DSPM license users](rubriksecuritycloud-create-incident-for-data-security-violation-events-for-dspm-license-users-5b70b78e-397c-474c-a556-f6c37fccbb18-9b5b2cab.md) | Medium | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
+| [Create Incident for Identity Security Violation and Identity Alerts events for IR violations](rubriksecuritycloud-create-incident-for-identity-security-violation-and-identity-alerts-events-for-ir-vi-77e7519f-be7e-41fc-8f02-76bb0a7d5496-9309d2bd.md) | Medium | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | [Create Incident for XDR Alerts](trend-micro-vision-one-create-incident-for-xdr-alerts-0febd8cc-1b8d-45ed-87b3-e1e8a57d14cd-cbe34215.md) | High | 📦 [Trend Micro Vision One](../solutions/trend-micro-vision-one.md) |
 | [Create Incidents from IronDefense](ironnet-irondefense-create-incidents-from-irondefense-3cf46cb9-99d5-42ee-a43c-7bd88ea394a1-25613242.md) | Medium | 📦 [IronNet IronDefense](../solutions/ironnet-irondefense.md) |
 | [Creation of expensive computes in Azure](azure-activity-creation-of-expensive-computes-in-azure-9736e5f1-7b6e-4bfb-a708-e53ff1d182c3-ceac9b06.md) | Low | 📦 [Azure Activity](../solutions/azure-activity.md) |
@@ -271,6 +273,11 @@
 | [CTERA Mass Permissions Changes Detection Analytic](ctera-ctera-mass-permissions-changes-detection-analytic-90502ac9-19a2-41f0-ba81-e352de90b61b-15e26af2.md) | High | 📦 [CTERA](../solutions/ctera.md) |
 | [CyberBlindSpot - Any Issue Detected](ctm360-cyberblindspot-any-issue-detected-abe1a662-d00d-482e-aa68-9394622ae02e-cd8c88d0.md) | Informational | 📦 [CTM360](../solutions/ctm360.md) |
 | [Cyble Advisory Alerts Advisory](cyble-vision-cyble-advisory-alerts-advisory-1932dcfd-a32e-49f9-a212-5bcd084fbd78-26eb1bc8.md) ⚠️ | Low | 📦 [Cyble Vision](../solutions/cyble-vision.md) |
+| [Cyble IOC - Domain](cyble-vision-cyble-ioc-domain-8c4f1e2d-3a5b-4c6d-8e7f-9a0b1c2d3e82-7a3f1dcb.md) | Medium | 📦 [Cyble Vision](../solutions/cyble-vision.md) |
+| [Cyble IOC - Email](cyble-vision-cyble-ioc-email-9e2b4c6d-8f1a-4b3c-a5d7-1f2a3b4c5da4-1b4a50e3.md) | Medium | 📦 [Cyble Vision](../solutions/cyble-vision.md) |
+| [Cyble IOC - File Hash](cyble-vision-cyble-ioc-file-hash-3f6c8a1e-2b4d-4e9f-8c7a-5b6c7d8e9fb5-fa992a81.md) | Medium | 📦 [Cyble Vision](../solutions/cyble-vision.md) |
+| [Cyble IOC - IP](cyble-vision-cyble-ioc-ip-5b0e2c1a-7d34-4f6e-9a1b-2c3d4e5f6a71-58e001e5.md) | Medium | 📦 [Cyble Vision](../solutions/cyble-vision.md) |
+| [Cyble IOC - URL](cyble-vision-cyble-ioc-url-1d7a3b9c-5e2f-4a8b-b6c4-0e1f2a3b4c93-b80d5da7.md) | Medium | 📦 [Cyble Vision](../solutions/cyble-vision.md) |
 | [Cyble Vision Alerts Assets](cyble-vision-cyble-vision-alerts-assets-0012714c-c595-4dcd-8949-4a5c1d49aaa8-26bf60ce.md) | Low | 📦 [Cyble Vision](../solutions/cyble-vision.md) |
 | [Cyble Vision Alerts Bitbucket](cyble-vision-cyble-vision-alerts-bitbucket-f3c25011-4509-41c8-be27-35d891531c39-c74f9461.md) | Low | 📦 [Cyble Vision](../solutions/cyble-vision.md) |
 | [Cyble Vision Alerts Cloud Storage](cyble-vision-cyble-vision-alerts-cloud-storage-db417cee-529c-4eac-b7b9-36eb0166800a-3cda9e05.md) | Low | 📦 [Cyble Vision](../solutions/cyble-vision.md) |

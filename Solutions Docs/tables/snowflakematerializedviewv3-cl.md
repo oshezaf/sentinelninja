@@ -8,9 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✗ No |
+| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
+| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -27,17 +27,17 @@
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
-| CreditsUsed | string |  |
-| DatabaseId | string |  |
-| DatabaseName | string |  |
-| EndTime | string |  |
-| SchemaId | string |  |
-| SchemaName | string |  |
+| CreditsUsed | string | Snowflake credits consumed by the refresh. |
+| DatabaseId | string | Internal identifier of the database containing the materialized view. |
+| DatabaseName | string | Database containing the materialized view. |
+| EndTime | string | Time the materialized view refresh completed. |
+| SchemaId | string | Internal identifier of the schema containing the materialized view. |
+| SchemaName | string | Schema containing the materialized view. |
 | SnowflakeAccountIdentifier | string | Snowflake account identifier configured for this connection; hard-coded on every record so it can be differentiated. |
-| StartTime | string |  |
-| TableId | string |  |
-| TableName | string |  |
-| TimeGenerated | datetime |  |
+| StartTime | string | Time the materialized view refresh began. |
+| TableId | string | Internal identifier of the materialized view that was refreshed. |
+| TableName | string | Name of the materialized view that was refreshed. |
+| TimeGenerated | datetime | Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time. |
 
 ## Schema References
 

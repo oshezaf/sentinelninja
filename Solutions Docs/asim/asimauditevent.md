@@ -15,8 +15,8 @@
 | **Schema** | AuditEvent |
 | **Schema Version** | 0.1.0 |
 | **Parser Type** | 📦 Union (schema-level) |
-| **Parser Version** | 0.1.13 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEvent.md)) |
-| **Last Updated** | Oct 23, 2026 |
+| **Parser Version** | 0.1.14 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEvent.md)) |
+| **Last Updated** | Oct 30, 2026 |
 | **Source File** | [Parsers\ASimAuditEvent\Parsers\ASimAuditEvent.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimAuditEvent/Parsers/ASimAuditEvent.yaml) |
 
 ## Description
@@ -29,7 +29,7 @@ This union parser includes parsers for the following products:
 
 | Product | Source Parser | Solutions |
 |:--------|:--------------|:----------|
-| AWS CloudTrail | [_ASim_AuditEvent_AWSCloudTrail](asimauditeventawscloudtrail.md) | [Amazon Web Services](../solutions/amazon-web-services.md) |
+| AWS CloudTrail | [_ASim_AuditEvent_AWSCloudTrail](asimauditeventawscloudtrail.md) |  |
 | Alibaba Cloud ActionTrail | [_ASim_AuditEvent_AlibabaCloudActionTrail](asimauditeventalibabacloudactiontrail.md) | [Alibaba Cloud ActionTrail](../solutions/alibaba-cloud-actiontrail.md) |
 | Microsoft Azure | [_ASim_AuditEvent_AzureActivity](asimauditeventazureactivity.md) | [Azure Activity](../solutions/azure-activity.md) |
 | Azure Key Vault | [_ASim_AuditEvent_AzureKeyVault](asimauditeventazurekeyvault.md) |  |
@@ -50,6 +50,7 @@ This union parser includes parsers for the following products:
 | Oracle Cloud Infrastructure | [_ASim_AuditEvent_OracleOCI](asimauditeventoracleoci.md) | [Oracle Cloud Infrastructure](../solutions/oracle-cloud-infrastructure.md) |
 | SQLSecurityAudit Logs | [_ASim_AuditEvent_SQLSecurityAudit](asimauditeventsqlsecurityaudit.md) |  |
 | Salesforce Audit Trail | [_ASim_AuditEvent_SalesforceAuditTrail](asimauditeventsalesforceaudittrail.md) | [Salesforce Service Cloud](../solutions/salesforce-service-cloud.md) |
+| Salesforce Real-Time Event Monitoring | [_ASim_AuditEvent_SalesforceRealTimeEventMonitoring](asimauditeventsalesforcerealtimeeventmonitoring.md) | [Salesforce Service Cloud](../solutions/salesforce-service-cloud.md) |
 | SentinelOne | [_ASim_AuditEvent_SentinelOne](asimauditeventsentinelone.md) | [SentinelOne (legacy connector)](../solutions/sentinelone.md) |
 | VMware Carbon Black Cloud | [_ASim_AuditEvent_VMwareCarbonBlackCloud](asimauditeventvmwarecarbonblackcloud.md) | [VMware Carbon Black Cloud (legacy connector)](../solutions/vmware-carbon-black-cloud.md) |
 | Vectra | [_ASim_AuditEvent_VectraXDRAudit](asimauditeventvectraxdraudit.md) | [Vectra XDR](../solutions/vectra-xdr.md) |

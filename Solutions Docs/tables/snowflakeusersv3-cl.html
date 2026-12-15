@@ -31,7 +31,7 @@
 <tbody>
 <tr>
   <td style="text-align:left"><strong>Supports Transformations</strong></td>
-  <td style="text-align:left">✗ No</td>
+  <td style="text-align:left">✓ Yes</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Ingestion API Supported</strong></td>
@@ -39,7 +39,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Lake-Only Ingestion</strong></td>
-  <td style="text-align:left">✗ No (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
+  <td style="text-align:left">✓ Yes (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -66,177 +66,177 @@
 <tr>
   <td style="text-align:left">BypassMfaUntil</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time until which multi-factor authentication is temporarily bypassed.</td>
 </tr>
 <tr>
   <td style="text-align:left">Comment</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Free-text comment recorded against the user.</td>
 </tr>
 <tr>
   <td style="text-align:left">CreatedOn</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the user account was created.</td>
 </tr>
 <tr>
   <td style="text-align:left">DatabaseId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier of the database associated with the account.</td>
 </tr>
 <tr>
   <td style="text-align:left">DatabaseName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Database associated with the account.</td>
 </tr>
 <tr>
   <td style="text-align:left">DefaultNamespace</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Database and schema used for the user's sessions when none is specified.</td>
 </tr>
 <tr>
   <td style="text-align:left">DefaultRole</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Role activated for the user's sessions when none is specified.</td>
 </tr>
 <tr>
   <td style="text-align:left">DefaultSecondaryRole</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Secondary roles activated for the user's sessions by default.</td>
 </tr>
 <tr>
   <td style="text-align:left">DefaultWarehouse</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Warehouse used for the user's sessions when none is specified.</td>
 </tr>
 <tr>
   <td style="text-align:left">DeletedOn</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the user account was dropped, if it no longer exists.</td>
 </tr>
 <tr>
   <td style="text-align:left">Disabled</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether the account is disabled and cannot authenticate.</td>
 </tr>
 <tr>
   <td style="text-align:left">DisplayName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Name shown for the user in the Snowflake interface.</td>
 </tr>
 <tr>
   <td style="text-align:left">Email</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Email address recorded for the user.</td>
 </tr>
 <tr>
   <td style="text-align:left">ExpiresAt</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time at which the account expires.</td>
 </tr>
 <tr>
   <td style="text-align:left">ExtAuthnDuo</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether Duo external multi-factor authentication is enabled for the account.</td>
 </tr>
 <tr>
   <td style="text-align:left">ExtAuthnUid</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Identifier used for the account in the external authentication provider.</td>
 </tr>
 <tr>
   <td style="text-align:left">FirstName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Given name recorded for the user.</td>
 </tr>
 <tr>
   <td style="text-align:left">HasMfa</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether multi-factor authentication is enrolled on the account.</td>
 </tr>
 <tr>
   <td style="text-align:left">HasPassword</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether a password credential is set on the account.</td>
 </tr>
 <tr>
   <td style="text-align:left">HasPat</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether a programmatic access token is issued for the account.</td>
 </tr>
 <tr>
   <td style="text-align:left">HasRsaPublicKey</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether an RSA public key is registered for key-pair authentication.</td>
 </tr>
 <tr>
   <td style="text-align:left">HasWorkloadIdentity</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether a workload identity is configured for the account.</td>
 </tr>
 <tr>
   <td style="text-align:left">IsEmailVerified</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether the recorded email address has been verified.</td>
 </tr>
 <tr>
   <td style="text-align:left">IsFromOrganizationUser</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether the account originates from an organization-level user.</td>
 </tr>
 <tr>
   <td style="text-align:left">LastName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Family name recorded for the user.</td>
 </tr>
 <tr>
   <td style="text-align:left">LastSuccessLogin</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time of the most recent successful sign-in by the user.</td>
 </tr>
 <tr>
   <td style="text-align:left">LockedUntilTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time until which the account remains locked.</td>
 </tr>
 <tr>
   <td style="text-align:left">LoginName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Name the user supplies when signing in.</td>
 </tr>
 <tr>
   <td style="text-align:left">MustChangePassword</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether the user must change their password at next sign-in.</td>
 </tr>
 <tr>
   <td style="text-align:left">Name</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Name of the user account.</td>
 </tr>
 <tr>
   <td style="text-align:left">Owner</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Role that owns the user object.</td>
 </tr>
 <tr>
   <td style="text-align:left">PasswordLastSetTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the account password was last changed.</td>
 </tr>
 <tr>
   <td style="text-align:left">ProvisionedBy</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Mechanism that provisioned the account, such as SCIM.</td>
 </tr>
 <tr>
   <td style="text-align:left">SchemaId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier of the schema associated with the account.</td>
 </tr>
 <tr>
   <td style="text-align:left">SchemaName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Schema associated with the account.</td>
 </tr>
 <tr>
   <td style="text-align:left">SnowflakeAccountIdentifier</td>
@@ -246,22 +246,22 @@
 <tr>
   <td style="text-align:left">SnowflakeLock</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether Snowflake has locked the account, typically after repeated failed sign-ins.</td>
 </tr>
 <tr>
   <td style="text-align:left">TimeGenerated</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier Snowflake assigned to the user.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Category of the account, such as PERSON, SERVICE or LEGACY_SERVICE.</td>
 </tr>
 </tbody>
 </table>

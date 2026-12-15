@@ -23,7 +23,7 @@ This content item queries data from the following tables:
 | [`Event`](../tables/event.md) |  | ✓ | ✓ | ✗ |
 | [`Heartbeat`](../tables/heartbeat.md) |  | ✗ | ✗ | ✗ |
 | [`SecurityEvent`](../tables/securityevent.md) | `Activity has "privileged"`<br>`Activity has_any "An account failed to log on"`<br>`SubjectUserName !has "$"` | ✓ | ✓ | ✓ |
-| [`Syslog`](../tables/syslog.md) | `SyslogMessage contains "Oracle Unified Audit"` | ✓ | ✓ | ✓ |
+| [`Syslog`](../tables/syslog.md) |  | ✓ | ✓ | ✓ |
 | [`Watchlist`](../tables/watchlist.md) |  | ✓ | ✗ | ✗ |
 
 ---

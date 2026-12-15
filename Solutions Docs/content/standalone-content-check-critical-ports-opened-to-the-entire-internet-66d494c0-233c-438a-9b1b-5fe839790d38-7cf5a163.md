@@ -6,7 +6,7 @@
 
 ---
 
-Discover all critical ports from a list having rules like 'Any' for sourceIp, which means that they are opened to everyone. Critial ports should not be opened to everyone, and should be filtered.
+Discover all critical ports from a list having rules like 'Any' for sourceIp, which means that they are opened to everyone. Critical ports should not be opened to everyone, and should be filtered.
 
 | Attribute | Value |
 |:----------|:------|

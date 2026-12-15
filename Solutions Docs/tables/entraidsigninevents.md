@@ -20,6 +20,7 @@ Microsoft Entra interactive and non-interactive sign-ins
 
 - [Schema](#schema)
 - [Schema References](#schema-references)
+- [Solutions](#solutions)
 - [Content Items](#content-items-using-this-table)
 
 ## Schema (52 columns)
@@ -47,7 +48,7 @@ Microsoft Entra interactive and non-interactive sign-ins
 | DeviceTrustType | string | Indicates the trust type of the device that signed in. For managed device scenarios only. Possible values are Workplace, AzureAd, and ServerAd. |
 | EndpointCall | string | Information about the Microsoft Entra ID endpoint that the request was sent to and the type of request sent during sign in |
 | EntraIdDeviceId | string | Unique identifier for the device in Microsoft Entra ID |
-| ErrorCode | int | Contains the error code if a sign-in error occurs. To find a description of a specific error code, visithttps://aka.ms/AADsigninsErrorCodes. |
+| ErrorCode | int | Contains the error code if a sign-in error occurs. To find a description of a specific error code, visit https://aka.ms/AADsigninsErrorCodes. |
 | GatewayJA4 | string | JA4 fingerprint derived from the TLS Client Hello request that identifies the client's TLS configuration |
 | IPAddress | string | IP address assigned to the device during communication |
 | IsCompliant | int | Indicates whether the device that initiated the sign-in is compliant (1) or non-compliant (0) |
@@ -87,11 +88,24 @@ Official Microsoft Learn documentation for field/column information:
 
 - [EntraIdSignInEvents Schema Reference (Defender XDR)](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-entraidsigninevents-table)
 
+## Solutions (1)
+
+This table is used by the following solutions:
+
+- [Standalone Content](../solutions/standalone-content.md)
+
 ---
 
 ## Content Items Using This Table (11)
 
 ### Hunting Queries (11)
+
+**Standalone Content:**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [Risky Sign-in with Device Registration](../content/standalone-content-risky-sign-in-with-device-registration-ce2b03f8-92a4-4ec7-b55b-e9fa562fafa4-9d63df93.md) |  |
+| [Risky Sign-in with new MFA method](../content/standalone-content-risky-sign-in-with-new-mfa-method-0f57238b-e764-4246-b101-f78bf8c942a7-f7edbdb7.md) |  |
 
 **GitHub Only:**
 
@@ -101,9 +115,7 @@ Official Microsoft Learn documentation for field/column information:
 | [Email containing malware accessed on a unmanaged device](../content/github-only-email-containing-malware-accessed-on-a-unmanaged-device-439f817c-845c-4dda-a8d9-5c1f6831cee9-2e5f8871.md) |  |
 | [EncodedDomainURL [Nobelium]](../content/github-only-encodeddomainurl-[nobelium]-c561bf69-6a6c-4d0a-960a-b69e0e7c8f51-72f5ce64.md) |  |
 | [Possible device code phishing attempts](../content/github-only-possible-device-code-phishing-attempts-ad76e484-f159-4d23-99ee-e734f0b8b60b-15c72fc2.md) |  |
-| [Risky Sign-in with Device Registration](../content/github-only-risky-sign-in-with-device-registration-ce2b03f8-92a4-4ec7-b55b-e9fa562fafa4-dede1503.md) |  |
 | [Risky Sign-in with ElevateAccess](../content/github-only-risky-sign-in-with-elevateaccess-158b565b-411b-4dec-81de-2d2bcaf0c34c-455b10c6.md) | `ErrorCode == "0"`<br>`RiskLevelDuringSignIn in "100,50"` |
-| [Risky Sign-in with new MFA method](../content/github-only-risky-sign-in-with-new-mfa-method-0f57238b-e764-4246-b101-f78bf8c942a7-1eead4d6.md) |  |
 | [Risky sign-in attempt from a non-managed device](../content/github-only-risky-sign-in-attempt-from-a-non-managed-device-8d298b5c-feca-4add-bd42-e43e0a317a88-78c04c24.md) | `ClientAppUsed == "Browser"`<br>`IsCompliant != "1"`<br>`IsManaged != "1"`<br>`RiskLevelDuringSignIn in "100,50"` |
 | [Suspicious sign-in attempts from QR code phishing campaigns](../content/github-only-suspicious-sign-in-attempts-from-qr-code-phishing-campaigns-3131d0ba-32c9-483e-a25c-82e26a07e116-57676ddf.md) |  |
 | [Unusual volume of file deletion by user.](../content/github-only-unusual-volume-of-file-deletion-by-user.-611ebbc2-c789-42ad-93e3-6dc02bfa5e3d-b849c152.md) |  |

@@ -1,6 +1,6 @@
-# ⚠️ Cybereinforce
+# Cybereinforce for Microsoft Sentinel
 
-> ⚠️ **Unpublished:** This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.
+*Solution: Cybereinforce*
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/Cybereinforce/Logo/cybereinforce-logo.png" alt="Cybereinforce Logo" width="75" height="75">
 
@@ -16,13 +16,14 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://cybereinforce.com/support.html](https://cybereinforce.com/support.html) |
 | **Categories** | Security - Threat Intelligence |
-| **Version** | 3.0.0 |
+| **Version** | 3.1.0 |
 | **Author** | Cybeurope - support@cybeurope.com |
 | **First Published** | 2026-08-11 |
-| **Last Updated** | 2026-08-12 |
+| **Last Updated** | 2026-11-30 |
 | **Solution Folder** | [Cybereinforce](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cybereinforce) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/93934030.cybereinforce-sentinel-solution) · Popularity: ⚪ Very Low (0%) |
 
-The [Cybereinforce Threat Enforcement](https://cybereinforce.com) solution for Microsoft Sentinel ingests browser-level URL blocking, threat-intelligence match, and audit/administration events via a scheduled Logic App and the Azure Monitor Logs Ingestion API. It includes a data connector with deployment instructions, a workbook for SOC operational visibility, and analytics rules covering URL enforcement, threat-intel matches, device risk patterns, and license/capacity health.
+The [Cybereinforce](https://cybereinforce.com) solution for Microsoft Sentinel brings events from every Cybereinforce product into Sentinel: Browser protection (URL blocks, threat-intelligence matches, devices, rules), Email Security, Host Enforcement, Brand Protection and platform audit events, told apart by the Product column. The data connector lets Microsoft Sentinel collect new events every 5 minutes with a single Cybereinforce MicrosoftToken. The solution also includes a workbook for SOC operational visibility and analytics rules covering URL enforcement, threat-intel matches, device risk patterns, and license/capacity health.
 
 ## Contents
 
@@ -35,7 +36,7 @@ The [Cybereinforce Threat Enforcement](https://cybereinforce.com) solution for M
 
 This solution provides **1 data connector(s)**:
 
-- [Cybereinforce Threat Enforcement (CTE)](../connectors/cybereinforce-cte.md)
+- [Cybereinforce (via Codeless Connector Platform)](../connectors/cybereinforcecteconnectordefinition.md)
 
 ## Tables Used
 
@@ -43,7 +44,7 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`CybereinforceCTE_CL`](../tables/cybereinforcecte-cl.md) | [Cybereinforce Threat Enforcement (CTE)](../connectors/cybereinforce-cte.md) | Analytics, Workbooks |
+| [`CybereinforceCTE_CL`](../tables/cybereinforcecte-cl.md) | [Cybereinforce (via Codeless Connector Platform)](../connectors/cybereinforcecteconnectordefinition.md) | Analytics, Workbooks |
 
 ## Content Items
 
@@ -92,13 +93,13 @@ This solution includes **20 content item(s)** (19 in solution, 1 discovered 🔍
 
 # Cybereinforce Threat Enforcement (CTE) for Microsoft Sentinel
 
-[Cybereinforce Threat Enforcement](https://cybereinforce.com) enforces Microsoft Defender threat intelligence directly at the browser (Chrome, Firefox, Safari) on enrolled endpoints, blocking access to known-malicious and policy-restricted URLs before they load.
+[Cybereinforce](https://cybereinforce.com) enforces Microsoft Defender and Cybereinforce threat intelligence at the browser, in the inbox and on the host.
 
-This solution brings Cybereinforce's enforcement and audit activity into Microsoft Sentinel for SOC investigation, hunting, and alerting.
+This solution brings events from every Cybereinforce product into Microsoft Sentinel for SOC investigation, hunting, and alerting: Browser protection (URL blocks, threat-intelligence matches, devices, rules), Email Security, Host Enforcement, Brand Protection and platform audit events. The `Product` column tells them apart.
 
 ## Contents
 
-- **Data Connectors**: 1 - scheduled Logic App that polls the Cybereinforce API and ingests events into the `CybereinforceCTE_CL` custom table via the Azure Monitor Logs Ingestion API.
+- **Data Connectors**: 1 - Codeless Connector Platform (RestApiPoller): Microsoft Sentinel collects new events every 5 minutes from the Cybereinforce API into the `CybereinforceCTE_CL` custom table. The only value to enter is a Cybereinforce MicrosoftToken.
 - **Workbooks**: 1 - ingestion health, URL blocks, audit activity, and IOC synchronization.
 - **Analytic Rules**: 18 - covering URL enforcement, threat-intelligence matches, device risk patterns (repeated/spiking blocks, suspected compromise, company-wide campaigns), administrative/audit activity, and license/rule capacity health.
 
@@ -106,7 +107,7 @@ This solution brings Cybereinforce's enforcement and audit activity into Microso
 
 - An active Cybereinforce Threat Enforcement subscription.
 - A Microsoft Sentinel workspace.
-- Admin access to the [Cybereinforce Admin portal](https://cybereinforce.com/admin/) to generate a MicrosoftToken (see the data connector's in-product deployment instructions).
+- Tenant Administration access to the [Cybereinforce admin console](https://cybereinforce.com/admin/) to generate a MicrosoftToken (Deployment -> Tokens & Deployment).
 
 ## Support
 
@@ -118,6 +119,7 @@ See [ReleaseNotes.md](./ReleaseNotes.md) for version history.
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                 |
 |-------------|--------------------------------|----------------------------------------------------|
+| 3.1.0       | 26-11-2026                     | Added the Cybereinforce data connector (Codeless Connector Framework, RestApiPoller): Microsoft Sentinel collects events from all Cybereinforce products (Browser, Email Security, Host Enforcement, Brand Protection, platform audit) every 5 minutes with only a Cybereinforce MicrosoftToken. New Product column on CybereinforceCTE_CL. Replaces the scheduled Logic App connector (Logic Apps already deployed keep working). |
 | 3.0.0       | 14-08-2026                     | Corrected solution package structure (content package registration), registered custom table schema for KQL validation, added MITRE ATT&CK tactics and techniques to the 11 attack-detection rules (the remaining 7 rules are operational/capacity alerts - license expiry, device/rule quota, enrollment on-hold - with no corresponding adversary technique, so left unmapped by design), added workbook preview images and logo.|
 
 ---

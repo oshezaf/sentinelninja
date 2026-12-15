@@ -19,7 +19,7 @@
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
 <hr />
-<p>Silent Push IPs export with enrichment</p>
+<p>Silent Push IPs export with enrichment. Flow: Every 24 hours -&gt; Export (needs user input) -&gt; Enrich (first 100 only, results not saved)</p>
 <table>
 <thead>
 <tr>
@@ -43,7 +43,7 @@
 </tbody>
 </table>
 <h2 id="logic-app-connectors">Logic App Connectors</h2>
-<p>This playbook uses <strong>2</strong> Logic App connectors / built-in actions:</p>
+<p>This playbook uses <strong>3</strong> Logic App connectors / built-in actions:</p>
 <table>
 <thead>
 <tr>
@@ -59,6 +59,12 @@
   <td style="text-align:left">Managed</td>
   <td style="text-align:center">0</td>
   <td style="text-align:center">2</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/custom-silentpush-api.html"><code>SilentPush-API</code></a></td>
+  <td style="text-align:left">Custom</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">0</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../logic-apps/builtin-http.html"><code>http</code></a></td>
@@ -82,9 +88,9 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left">Export_IOFA</td>
+  <td style="text-align:left">Export_IP</td>
   <td style="text-align:left">get</td>
-  <td style="text-align:left"><code>/api/v1/export/@{encodeURIComponent('iofa-exports')}/@{encodeURIComponent('all_iofas_ips.txt')}/</code></td>
+  <td style="text-align:left"><code>/api/v1/export/@{encodeURIComponent('')}/@{encodeURIComponent('')}/</code></td>
   <td style="text-align:left">—</td>
 </tr>
 <tr>
@@ -116,6 +122,49 @@
 </table>
 </details>
 
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SilentPush/Playbooks/SilentPush-IPExportEnrichment-Sample/readme.md">SilentPush-IPExportEnrichment-Sample/readme.md</a></em></p>
+</blockquote>
+<h2 id="summary">Summary</h2>
+<p>Runs every 24 hours, downloads a Silent Push export of IPs that you choose, takes the first 100 IPs and bulk-enriches them with Silent Push. It is a starting point to build your own playbook: it does not write the results anywhere.</p>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;Every 24 hours&quot;] --&gt; B[&quot;Export (needs user input)&lt;br/&gt;download the chosen&lt;br/&gt;Silent Push export&quot;]
+    B --&gt; C[&quot;Enrich&lt;br/&gt;first 100 only,&lt;br/&gt;results not saved&quot;]
+</code></pre>
+<h3 id="prerequisites">Prerequisites</h3>
+<ol>
+<li>A Silent Push API key (<a href="https://app.silentpush.com">sign up</a>).</li>
+<li><strong>Deploy the <a href="../../Connector/SilentPushCustomConnector">Silent Push custom connector</a> first.</strong> Installing the solution from Content Hub / Marketplace does <strong>not</strong> create it, and the connector does not appear under <em>Playbook templates</em>. Deploy it into the <strong>same resource group</strong> where you will create this playbook and keep its name as <code>SilentPush-API</code>. Otherwise <em>Create playbook</em> fails with &quot;Connector 'SilentPush-API' not found&quot;. Deploy it here:</li>
+</ol>
+<p><a href="https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FAzure-Sentinel%2Fmaster%2FSolutions%2FSilentPush%2FConnector%2FSilentPushCustomConnector%2Fazuredeploy.json"><img src="https://aka.ms/deploytoazurebutton" alt="Deploy to Azure" /></a> <a href="https://portal.azure.us/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FAzure-Sentinel%2Fmaster%2FSolutions%2FSilentPush%2FConnector%2FSilentPushCustomConnector%2Fazuredeploy.json"><img src="https://aka.ms/deploytoazuregovernbutton" alt="Deploy to Azure Gov" /></a></p>
+<h3 id="deployment-instructions">Deployment instructions</h3>
+<ol>
+<li>Click <strong>Deploy to Azure</strong> below. This opens the ARM template deployment wizard.</li>
+<li>Fill in the parameters:<ul>
+<li><strong>PlaybookName</strong>: name of the playbook (default <code>SilentPush-IPExportEnrichment-Sample</code>).</li>
+<li><strong>CustomConnectorName</strong>: name of the Silent Push custom connector deployed as a prerequisite above (default <code>SilentPush-API</code>).</li>
+</ul>
+</li>
+</ol>
+<p><a href="https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FAzure-Sentinel%2Fmaster%2FSolutions%2FSilentPush%2FPlaybooks%2FSilentPush-IPExportEnrichment-Sample%2Fazuredeploy.json"><img src="https://aka.ms/deploytoazurebutton" alt="Deploy to Azure" /></a> <a href="https://portal.azure.us/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FAzure-Sentinel%2Fmaster%2FSolutions%2FSilentPush%2FPlaybooks%2FSilentPush-IPExportEnrichment-Sample%2Fazuredeploy.json"><img src="https://aka.ms/deploytoazuregovernbutton" alt="Deploy to Azure Gov" /></a></p>
+<h3 id="post-deployment-instructions">Post-deployment instructions</h3>
+<h4 id="a-authorize-the-silent-push-connection">a. Authorize the Silent Push connection</h4>
+<p>The playbook deploys with an empty API key for the Silent Push connection.</p>
+<ol>
+<li>Open the deployed Logic App and go to <strong>API connections</strong>.</li>
+<li>Select the <code>&lt;PlaybookName&gt;</code> connection.</li>
+<li>Go to <strong>General &gt; Edit API connection</strong>.</li>
+<li>Enter your Silent Push API key and click <strong>Save</strong>.</li>
+</ol>
+<h4 id="b-choose-the-export-to-process">b. Choose the export to process</h4>
+<ol>
+<li>Open the playbook in the <strong>Logic app designer</strong> and select the <strong>Export IP</strong> action.</li>
+<li>Fill in <strong>export_category</strong> and <strong>file_name</strong> with the Silent Push export you want to process.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<h4 id="c-enable-the-playbook">c. Enable the playbook</h4>
+<p>The playbook is deployed <strong>Disabled</strong>. Enable it once the connection is authorized and the export is set.</p>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="playbooks.html">Back to Playbooks</a> · <a href="../solutions/silentpush.html">Back to SilentPush</a></p>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LumuEventsCL &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+<link href="https://cdn.datatables.net/1.13.8/css/dataTables.bootstrap5.min.css" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#tables" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="lumuevents_cl">LumuEvents_CL</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#tables">Back to Tables Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Ingestion API Supported</strong></td>
+  <td style="text-align:left">✓ Yes</td>
+</tr>
+</tbody>
+</table>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#schema">Schema</a></li>
+<li><a href="#schema-references">Schema References</a></li>
+<li><a href="#solutions">Solutions</a></li>
+<li><a href="#connectors">Connectors</a></li>
+</ul>
+<h2 id="schema">Schema (19 columns)</h2>
+<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Lumu%20Defender%5CData%20Connectors%5CLumuDefender_ccf/LumuDefender_table.json">Connector definition</a></p>
+<table id="schema-table">
+<thead>
+<tr>
+  <th style="text-align:left">Column Name</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">affectedEndpoints</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Number of endpoints affected by the Lumu detected incident</td>
+</tr>
+<tr>
+  <td style="text-align:left">affectedUsers</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Number of users affected by the Lumu detected incident</td>
+</tr>
+<tr>
+  <td style="text-align:left">comment</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Comment added to the Lumu incident, if any</td>
+</tr>
+<tr>
+  <td style="text-align:left">companyName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Name of the company / Lumu tenant reporting the event</td>
+</tr>
+<tr>
+  <td style="text-align:left">description</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Short description of the incident reported by Lumu</td>
+</tr>
+<tr>
+  <td style="text-align:left">environmentDistribution</td>
+  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">Incident event's distribution across Lumu labels</td>
+</tr>
+<tr>
+  <td style="text-align:left">events</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Number of related events with the Lumu incident</td>
+</tr>
+<tr>
+  <td style="text-align:left">eventType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">The event type reported by the Lumu integration</td>
+</tr>
+<tr>
+  <td style="text-align:left">groupingFields</td>
+  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">Fields used to group the anomaly detected and reported by Lumu</td>
+</tr>
+<tr>
+  <td style="text-align:left">hasPlaybackEvents</td>
+  <td style="text-align:left">bool</td>
+  <td style="text-align:left">Indicates if the incident was detected by Lumu Playback's Retrospective Threat Hunting</td>
+</tr>
+<tr>
+  <td style="text-align:left">incidentId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Unique incident identifier in Lumu</td>
+</tr>
+<tr>
+  <td style="text-align:left">incidentTypes</td>
+  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">List of the matching incident types reported by Lumu</td>
+</tr>
+<tr>
+  <td style="text-align:left">lastEvent</td>
+  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">Details of the last event associated with the incident</td>
+</tr>
+<tr>
+  <td style="text-align:left">offenders</td>
+  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">List of offenders associated with the activity detected and reported by Lumu</td>
+</tr>
+<tr>
+  <td style="text-align:left">otherAffectedEntities</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Number of other affected entities by the Lumu detected incident</td>
+</tr>
+<tr>
+  <td style="text-align:left">status</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Status of the incident in Lumu</td>
+</tr>
+<tr>
+  <td style="text-align:left">targets</td>
+  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">Entities targeted by the Lumu detected incident</td>
+</tr>
+<tr>
+  <td style="text-align:left">TimeGenerated</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">The time when the event was ingested by Microsoft Sentinel</td>
+</tr>
+<tr>
+  <td style="text-align:left">timestamp</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">The time when the event occurred in Lumu</td>
+</tr>
+</tbody>
+</table>
+<h2 id="schema-references">Schema References</h2>
+<p>Official Microsoft Learn documentation for field/column information:</p>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference">Data Source Schema Reference</a></li>
+</ul>
+<h2 id="solutions">Solutions (1)</h2>
+<p>This table is used by the following solutions:</p>
+<ul>
+<li><a href="../solutions/lumu-defender.html">Lumu Defender</a></li>
+</ul>
+<h2 id="connectors">Connectors (1)</h2>
+<p>This table is ingested by the following connectors:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../connectors/lumudefender.html">Lumu Defender</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#tables">Back to Tables Index</a></p>
+
+</div>
+<script>
+$(function() {
+    var t = $('#schema-table');
+    if (!t.length) return;
+    // Add filter row to thead
+    var hdr = t.find('thead');
+    var cols = hdr.find('tr:first th').length;
+    var fr = $('<tr class="filters"></tr>');
+    for (var i = 0; i < cols; i++) fr.append('<th><input type="text" placeholder="Filter…"></th>');
+    hdr.append(fr);
+    // Init DataTable
+    var dt = t.DataTable({
+        paging: false,
+        info: true,
+        orderCellsTop: true,
+        dom: 'frti',
+    });
+    // Per-column filter
+    hdr.find('tr.filters input').each(function(i) {
+        $(this).on('keyup change', function() {
+            dt.column(i).search(this.value).draw();
+        });
+    });
+});
+</script>
+</body>
+</html>

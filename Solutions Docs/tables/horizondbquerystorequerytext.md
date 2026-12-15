@@ -30,7 +30,7 @@ Reference for HorizonDBQueryStoreQueryText table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Location | string | Location of Azure HorizonDB replica. |
@@ -39,7 +39,7 @@ Reference for HorizonDBQueryStoreQueryText table in Azure Monitor Logs.
 | QueryId | string | Unique query ID of the statement that is an internal hash code, computed from the statement's parse tree. |
 | QueryText | string | Text of the query. |
 | Role | string | Role of the replica. Possible values are Unknown, ReadWrite, and ReadOnly. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Timestamp (UTC) of when the event is generated. |
 | Type | string | The name of the table |

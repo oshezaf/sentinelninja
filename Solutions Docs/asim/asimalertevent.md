@@ -13,10 +13,10 @@
 | **Parser Name** | `ASimAlertEvent` (parameter-less) · `imAlertEvent` (filtering) |
 | **Built-in Parser** | `_ASim_AlertEvent` (parameter-less) · `_Im_AlertEvent` (filtering) |
 | **Schema** | AlertEvent |
-| **Schema Version** | 0.1.0 |
+| **Schema Version** | 1.0.0 |
 | **Parser Type** | 📦 Union (schema-level) |
-| **Parser Version** | 0.2.1 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAlertEvent/CHANGELOG/ASimAlertEvent.md)) |
-| **Last Updated** | Oct 5, 2026 |
+| **Parser Version** | 0.2.5 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAlertEvent/CHANGELOG/ASimAlertEvent.md)) |
+| **Last Updated** | Dec 03, 2026 |
 | **Source File** | [Parsers\ASimAlertEvent\Parsers\ASimAlertEvent.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimAlertEvent/Parsers/ASimAlertEvent.yaml) |
 
 ## Description
@@ -33,11 +33,14 @@ This union parser includes parsers for the following products:
 | Bitdefender | [_ASim_AlertEvent_BitdefenderGravityZone](asimalerteventbitdefendergravityzone.md) | [GravityZone](../solutions/gravityzone.md) |
 | Cisco Secure Endpoint | [_ASim_AlertEvent_CiscoSecureEndpoint](asimalerteventciscosecureendpoint.md) | [Cisco Secure Endpoint](../solutions/cisco-secure-endpoint.md) |
 | CrowdStrike Falcon | [_ASim_AlertEvent_CrowdStrikeFalcon](asimalerteventcrowdstrikefalcon.md) |  |
+| Google Cloud Security Command Center | [_ASim_AlertEvent_GoogleCloudSCC](asimalerteventgooglecloudscc.md) | [Google Cloud Platform Security Command Center](../solutions/google-cloud-platform-security-command-center.md) |
 | Google SecOps | [_ASim_AlertEvent_GoogleSecOps](asimalerteventgooglesecops.md) | [GoogleSecOps](../solutions/googlesecops.md) |
 | Google Threat Intelligence | [_ASim_AlertEvent_GoogleThreatIntelligence](asimalerteventgooglethreatintelligence.md) | [Google Threat Intelligence](../solutions/google-threat-intelligence.md) |
 | Microsoft Defender XDR | [_ASim_AlertEvent_MicrosoftDefenderXDR](asimalerteventmicrosoftdefenderxdr.md) |  |
+| Native | [_ASim_AlertEvent_Native](asimalerteventnative.md) | [SynqlyIntegrationConnector](../solutions/synqlyintegrationconnector.md) |
 | Netskope Security Cloud | [_ASim_AlertEvent_NetskopeSecurityCloud](asimalerteventnetskopesecuritycloud.md) | [Netskopev2](../solutions/netskopev2.md) |
-| Palo Alto XDR | [_ASim_AlertEvent_PaloAltoXDR](asimalerteventpaloaltoxdr.md) | [Cortex XDR](../solutions/cortex-xdr.md) |
+| Palo Alto XDR | [_ASim_AlertEvent_PaloAltoXDR](asimalerteventpaloaltoxdr.md) | [Palo Alto Cortex XDR](../solutions/palo-alto-cortex-xdr.md) |
+| Salesforce Real-Time Event Monitoring | [_ASim_AlertEvent_SalesforceRealTimeEventMonitoring](asimalerteventsalesforcerealtimeeventmonitoring.md) | [Salesforce Service Cloud](../solutions/salesforce-service-cloud.md) |
 | SentinelOne | [_ASim_AlertEvent_SentinelOneSingularity](asimalerteventsentinelonesingularity.md) | [SentinelOne (legacy connector)](../solutions/sentinelone.md) |
 | SentinelOne | [_ASim_AlertEvent_SentinelOneSingularityAlerts](asimalerteventsentinelonesingularityalerts.md) | [SentinelOne (legacy connector)](../solutions/sentinelone.md) |
 | Wiz Cloud | [_ASim_AlertEvent_WizCloud](asimalerteventwizcloud.md) | [Wiz](../solutions/wiz.md) |

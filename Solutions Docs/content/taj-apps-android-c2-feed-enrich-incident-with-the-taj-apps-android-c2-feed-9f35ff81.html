@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enrich incident with the TAJ APPS Android C2 Feed &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="enrich-incident-with-the-taj-apps-android-c2-feed">Enrich incident with the TAJ APPS Android C2 Feed</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<p>When an incident is created, looks up every IP address, domain, URL and file hash entity of the incident in the TAJ APPS Android C2 Feed (GET /v1/indicator/{value}) and adds a comment with each match: the indicator (defanged) and its type (C2, delivery site or payload), live or historical, malware family, confidence, first seen, valid until, sample SHA-256, TLP, the brands and countries targeted, and the campaign chain (delivery site, payload, C2s, sister sites) when the feed returns links. Tags</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Playbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/TAJ%20APPS%20Android%20C2%20Feed/Playbooks/TajAppsAndroidC2-EnrichIncident/azuredeploy.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="logic-app-connectors">Logic App Connectors</h2>
+<p>This playbook uses <strong>3</strong> Logic App connectors / built-in actions:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector / Action</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:center">Connections</th>
+  <th style="text-align:center">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">5</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-keyvault.html"><code>keyvault</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/builtin-http.html"><code>http</code></a></td>
+  <td style="text-align:left">Built-in</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">2</td>
+</tr>
+</tbody>
+</table>
+<details><summary>Action parameters (URLs, paths, function IDs)</summary>
+
+<h4 id="azuresentinel"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Add_key_failed_comment</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_feed_comment</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_incident_tag</td>
+  <td style="text-align:left">put</td>
+  <td style="text-align:left"><code>/Incidents</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_Defender_comment</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_not_found_comment</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="keyvault"><a href="../logic-apps/managed-keyvault.html"><code>keyvault</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_feed_API_key</td>
+  <td style="text-align:left">get</td>
+  <td style="text-align:left"><code>[concat('/secrets/@{encodeURIComponent(''', parameters('KeyVaultSecretName'), ''')}/value')]</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="http"><a href="../logic-apps/builtin-http.html"><code>http</code></a> (Built-in)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Look_up_in_feed</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('FeedApiBaseUrl')}/v1/indicator/@{encodeUriComponent(items('For_each_entity_value'))}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Submit_Defender_indicator</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>https://api.securitycenter.microsoft.com/api/indicators</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/TAJ%20APPS%20Android%20C2%20Feed/Playbooks/TajAppsAndroidC2-EnrichIncident/readme.md">TajAppsAndroidC2-EnrichIncident/readme.md</a></em></p>
+</blockquote>
+<h2 id="summary">Summary</h2>
+<p>When a Microsoft Sentinel incident is created, this playbook looks up every IP address, domain, URL
+and file hash entity of the incident (up to 15) in the TAJ APPS Android C2 Feed with
+<code>GET https://feed.tajapps.com/v1/indicator/{value}</code> and adds one comment to the incident:</p>
+<ul>
+<li>for each match: the indicator (defanged) and its type (<strong>C2</strong>, <strong>delivery site</strong> that hands out the
+APK, or <strong>payload</strong>, the APK's SHA-256), whether it is <strong>live</strong> or <strong>historical</strong> (historical
+indicators are for hunting, not blocking), the malware family, confidence, first seen, valid until,
+the sample SHA-256 and how many samples share it, the TLP marking, once released the ThreatFox IOC
+id, and the brands and countries the campaign targets;</li>
+<li>the <strong>campaign chain</strong> when the feed returns links (since 3.3.0): for each matched record, the
+delivery sites that served the payload, the payload hash, the C2s it contacts and sister sites of
+the same campaign, all defanged;</li>
+<li>when nothing matches: that none of the incident's entities is in the feed.</li>
+</ul>
+<p>It adds the tag <strong>TajApps Android C2</strong> when a live indicator is found (parameter <code>AddIncidentTag</code>).</p>
+<p><strong>Optional Defender for Endpoint step (off by default).</strong> With <code>EnableDefenderStep = true</code>, live
+feed C2s and delivery sites of the incident with at least <code>DefenderMinConfidence</code> (default 80) are
+added to Microsoft Defender for Endpoint as custom indicators with the action <code>DefenderAction</code>
+(default <strong>Audit</strong>, or <strong>Block</strong>), the feed's expiry date (delivery sites: 14 days when the feed
+gives none) and the title <code>TajApps Android C2: &lt;sample SHA-256&gt;</code> (<code>... delivery site ...</code> for
+delivery sites). Domains and URLs qualify from the minimum confidence; IP addresses only at
+confidence 100, because an IP indicator has no port and covers the whole server. Historical and
+revoked indicators are never sent, payload hashes are never sent (file indicators do not act on
+Android phones), and a shared platform (code hosting, file sharing, link shorteners; workflow
+parameter <code>SharedHosts</code>, comma-separated, editable in the designer) is never sent as a domain, only
+as a URL. If you
+use the TAJ APPS Defender integration on app.tajapps.com, leave this step off: the platform already
+keeps your Defender indicators in sync and removes revoked ones within one hour.</p>
+<p><img src="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/TAJ%20APPS%20Android%20C2%20Feed/Playbooks/TajAppsAndroidC2-EnrichIncident/images/designer-light.png" alt="The playbook in the Logic Apps designer (deployed in a test workspace, 2026-12-09)" /></p>
+<h2 id="prerequisites">Prerequisites</h2>
+<ol>
+<li>A subscription to the <strong>Android Malware C2 Threat Intelligence Feed</strong> (Microsoft Marketplace, free
+trial available) and a feed API key created at
+<a href="https://app.tajapps.com/dashboard/c2feed">app.tajapps.com/dashboard/c2feed</a>. The key starts with <code>tcf_</code>.</li>
+<li>An Azure Key Vault with the Azure RBAC permission model, holding the key as a secret (default name
+<code>TajAppsAndroidC2FeedApiKey</code>). Paste the key itself, without <code>Bearer</code>, in the portal (Key Vault &gt;
+Secrets &gt; Generate/Import). Never put the key in a template parameter.</li>
+<li>Optional Defender step only: Microsoft Defender for Endpoint with <strong>Network Protection in block
+mode</strong> and the advanced feature <strong>Custom network indicators</strong> turned on.</li>
+</ol>
+<h2 id="deployment">Deployment</h2>
+<ol>
+<li>Select <strong>Deploy to Azure</strong> in <a href="../../index.html">the playbooks overview</a>, or install the playbook
+template from the solution in Content hub.</li>
+<li>Fill in <code>KeyVaultName</code> (and <code>KeyVaultSecretName</code> if you chose another name). Leave
+<code>FeedApiBaseUrl</code> at <code>https://feed.tajapps.com</code>.</li>
+</ol>
+<h2 id="post-deployment">Post-deployment</h2>
+<ol>
+<li><p><strong>Key Vault</strong>: on the vault, Access control (IAM) &gt; Add role assignment &gt; <strong>Key Vault Secrets
+User</strong> &gt; Managed identity &gt; Logic app &gt; this playbook.</p>
+</li>
+<li><p><strong>Microsoft Sentinel</strong>: on the workspace's resource group, give the same managed identity
+<strong>Microsoft Sentinel Responder</strong> (comments and tags).</p>
+</li>
+<li><p><strong>Automation rule</strong>: Microsoft Sentinel &gt; Automation &gt; Create &gt; Automation rule, trigger <em>When
+incident is created</em>, condition <em>Analytic rule name contains &quot;TAJ APPS Android C2 Feed&quot;</em>, action
+<em>Run playbook</em>. The Microsoft Sentinel service account needs <strong>Microsoft Sentinel Automation
+Contributor</strong> on the playbook's resource group. You can also run the playbook by hand on any incident.</p>
+</li>
+<li><p><strong>Optional Defender step</strong>: give the managed identity the application permission
+<code>Ti.ReadWrite.All</code> of the WindowsDefenderATP API (an administrator runs this once in PowerShell):</p>
+<pre><code class="language-powershell">Connect-MgGraph -Scopes &quot;AppRoleAssignment.ReadWrite.All&quot;,&quot;Application.Read.All&quot;
+$mi  = Get-MgServicePrincipal -Filter &quot;displayName eq 'TajAppsAndroidC2-EnrichIncident'&quot;
+$mde = Get-MgServicePrincipal -Filter &quot;appId eq 'fc780465-2017-40d4-a0c5-307022471b92'&quot;
+$role = $mde.AppRoles | Where-Object { $_.Value -eq &quot;Ti.ReadWrite.All&quot; }
+New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $mi.Id -PrincipalId $mi.Id -ResourceId $mde.Id -AppRoleId $role.Id
+</code></pre>
+</li>
+</ol>
+<p><em>[Content truncated...]</em></p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="playbooks.html">Back to Playbooks</a> · <a href="../solutions/taj-apps-android-c2-feed.html">Back to TAJ APPS Android C2 Feed</a></p>
+
+</div>
+
+</body>
+</html>

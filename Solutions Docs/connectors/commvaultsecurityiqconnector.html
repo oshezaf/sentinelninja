@@ -71,7 +71,7 @@
 </tr>
 </tbody>
 </table>
-<p>The Commvault Security IQ data connector ingests anomaly detection events from Commvault environments into Microsoft Sentinel, enabling detection and response for threats targeting backup infrastructure such as ransomware and suspicious file operations. Events are stored in the <code>CommvaultAlertsCCF_CL</code> table.</p>
+<p>The Commvault Security IQ data connector ingests threat indicator anomaly events from Commvault environments into Microsoft Sentinel, enabling detection and response for threats targeting backup infrastructure such as ransomware and suspicious file operations. Events are stored in the <code>CommvaultAlertsCCF_CL</code> table.</p>
 <h2 id="tables-ingested">Tables Ingested</h2>
 <p>This connector ingests data into the following tables:</p>
 <table>
@@ -111,7 +111,7 @@
 <p><strong>1. Connector Management</strong></p>
 <p>Manage your Commvault Security IQ connector instances. Each instance connects to one Commvault environment.</p>
 <h2 id="commvault-security-iq-connector-instances">Commvault Security IQ Connector Instances</h2>
-<p>This connector polls Commvault every 30 minutes and ingests threat anomaly events into the <code>CommvaultAlertsCCF_CL</code> table.
+<p>This connector polls Commvault every 30 minutes and ingests threat indicator anomaly events into the <code>CommvaultAlertsCCF_CL</code> table.
 <strong>Connector Management Interface</strong></p>
 <p>This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.</p>
 <p>📊 <strong>View Existing Collectors</strong>: A management table displays all currently configured data collectors with the following information:</p>
@@ -131,6 +131,11 @@
 <ul>
 <li><strong>Commvault Environment Endpoint URL</strong> (required): https://your-environment.metallic.io/commandcenter/api</li>
 <li><strong>API token</strong> (required): Enter your Commvault API token</li>
+<li><strong>Ingestion Mode</strong> (required): Select from available options<ul>
+<li>Incremental (Time Window)</li>
+<li>All Active Threat Indicator Anomalies (No Time Window)</li>
+</ul>
+</li>
 </ul>
 <blockquote>
 <p>💡 <strong>Portal-Only Feature</strong>: This configuration form is only available in the Microsoft Sentinel portal.</p>

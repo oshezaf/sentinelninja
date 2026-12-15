@@ -16,12 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com/](https://support.microsoft.com/) |
 | **Categories** | Application,Cloud Provider |
-| **Version** | 3.2.1 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2023-04-04 |
-| **Last Updated** | 2026-10-22 |
+| **Last Updated** | 2026-11-05 |
 | **Solution Folder** | [SAP BTP](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SAP%20BTP) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/sentinel4sap.sap_btp_sentinel_solution) · Popularity: 🔵 Medium (76%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/sentinel4sap.sap_btp_sentinel_solution) · Popularity: ⚪ Very Low (0%) |
 
 SAP Business Technology Platform (BTP) is SAP's platform-as-a-service for building, extending, and integrating SAP and third-party applications. It brings together services such as Cloud Integration (CPI), Cloud Identity Services, Business Application Studio, and Build Work Zone that organizations rely on to run business-critical processes.
 
@@ -99,6 +99,7 @@ This solution includes **18 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                  |
 |-------------|--------------------------------|---------------------------------------------------------------------|
+| 3.2.2       | 03-11-2026                     | Added Microsoft Defender XDR Custom Detections and Defender XDR Workbook (`SAPBTPActivity.json`), and repackaged the solution using V3.1 tooling. |
 | 3.2.1       | 21-10-2026                     | Improved the AVL vulnerability rule to alert on name-matched interactive XSUAA logins to apps with high or critical findings; same-space audit activity is separate context only. Lowered severity to Medium, aggregated findings per app, extended the lookback to 14 days for weekly scans, added account and vulnerability context, and used ingestion time to break equal finding timestamps where available. |
 | 3.2.0       | 28-09-2026                     | Added SAP BTP AVL connector for SAP Application Vulnerability Report Service findings (`SAPBTPAVL_CL`). Added an analytic rule for critical vulnerability findings in custom apps, with incident grouping per app and subaccount. Added an "Application Vulnerabilities" workbook tab and a vulnerability posture KPI on the Overview tab. |
 | 3.1.1       | 22-07-2026                     |New analytic rule: detect unaudited custom apps with login-only activity. Renamed analytic rules with `SAP BTP` prefix for improved discoverability.|

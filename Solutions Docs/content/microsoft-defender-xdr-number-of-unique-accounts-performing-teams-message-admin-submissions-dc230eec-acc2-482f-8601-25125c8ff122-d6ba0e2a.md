@@ -6,7 +6,7 @@
 
 ---
 
-This query visualises number of unqiue accounts performing Teams message admin submissions as false negatives or false positives
+This query visualises number of unique accounts performing Teams message admin submissions as false negatives or false positives
 
 | Attribute | Value |
 |:----------|:------|

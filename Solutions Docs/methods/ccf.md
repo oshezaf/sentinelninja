@@ -18,10 +18,10 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 
 | Metric | Count |
 |:-------|------:|
-| Total Connectors | **251** |
-| Active | 218 |
+| Total Connectors | **274** |
+| Active | 233 |
 | Deprecated 🚫 | 5 |
-| Unpublished ⚠️ | 28 |
+| Unpublished ⚠️ | 36 |
 
 ## Connectors Using This Method
 
@@ -34,6 +34,7 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | [Airlock Digital (Poll - SaaS)](../connectors/airlockdigitalsaas.md) | Airlock Digital | 2 | [AirlockDigital](../solutions/airlockdigital.md) |
 | [Airlock Digital (Poll)](../connectors/airlockdigitalpoll.md) | Airlock Digital | 2 | [AirlockDigital](../solutions/airlockdigital.md) |
 | [Airlock Digital connector (via Codeless Connector Framework)](../connectors/airlockdigitalconnector.md) ⚠️ | Microsoft | 3 | [AirlockDigital](../solutions/airlockdigital.md) |
+| [Akamai DataStream 2 Web Logs (Using Blob Container) (via Codeless Connector Framework)](../connectors/akamaidatastreamdefinition.md) ⚠️ | Obrela | 1 | [Akamai DataStream CCF](../solutions/akamai-datastream-ccf.md) |
 | [Akamai Guardicore](../connectors/akamaiguardicore.md) | Akamai | 4 | [Akamai Guardicore](../solutions/akamai-guardicore.md) |
 | [Akamai Security Events (via Codeless Connector Framework)](../connectors/akamaisiemconnector.md) | Akamai | 1 | [Akamai DDOS Protection](../solutions/akamai-ddos-protection.md) |
 | [Alibaba Cloud ActionTrail (via Codeless Connector Framework)](../connectors/alicloudactiontrailccpdefinition.md) | Microsoft | 1 | [Alibaba Cloud ActionTrail](../solutions/alibaba-cloud-actiontrail.md) |
@@ -46,6 +47,7 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | [Amazon Web Services S3 WAF](../connectors/awss3wafccpdefinition.md) ➕ | Microsoft | 1 | [Amazon Web Services](../solutions/amazon-web-services.md) |
 | [Anvilogic](../connectors/anvilogicccfdefinition.md) | Anvilogic | 1 | [Anvilogic](../solutions/anvilogic.md) |
 | [Application Vulnerability Report for SAP BTP](../connectors/sapbtpavl.md) | Microsoft | 1 | [SAP BTP](../solutions/sap-btp.md) |
+| [Armis Audit Logs (via Codeless Connector Framework)](../connectors/armisauditlogccpconnectordefinition.md) | Armis | 1 | [Armis](../solutions/armis.md) |
 | [Atlassian Confluence](../connectors/atlassianconfluence.md) ⚠️ | Atlassian | 1 | [AtlassianConfluenceAudit](../solutions/atlassianconfluenceaudit.md) |
 | [Atlassian Confluence Audit (via Codeless Connector Framework)](../connectors/atlassianconfluenceconnector.md) | Microsoft | 1 | [AtlassianConfluenceAudit](../solutions/atlassianconfluenceaudit.md) |
 | [Atlassian Jira Audit (via Codeless Connector Framework)](../connectors/jiraauditccpdefinition.md) | Microsoft | 1 | [AtlassianJiraAudit](../solutions/atlassianjiraaudit.md) |
@@ -55,7 +57,7 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | [AWS S3 Server Access Logs (via Codeless Connector Framework)](../connectors/awss3serveraccesslogsdefinition.md) ➕ | Microsoft | 1 | [AWS_AccessLogs](../solutions/aws-accesslogs.md) |
 | [AWS Security Hub Findings (via Codeless Connector Framework)](../connectors/awssecurityhubfindingsccpdefinition.md) ➕ | Microsoft | 1 | [AWS Security Hub](../solutions/aws-security-hub.md) |
 | [Azure DevOps Audit Logs (via Codeless Connector Framework)](../connectors/azuredevopsauditlogs.md) | Microsoft | 1 | [AzureDevOpsAuditing](../solutions/azuredevopsauditing.md) |
-| [BigID DSPM connector](../connectors/bigiddspmlogsconnectordefinition.md) | BigID | 2 | [BigID](../solutions/bigid.md) |
+| [BigID DSPM connector](../connectors/bigiddspmcasesconnectordefinition.md) | BigID | 3 | [BigID](../solutions/bigid.md) |
 | [BitSight Security Events (via Codeless Connector Framework)](../connectors/bitsighteventsconnector.md) | Microsoft | 3 | [BitSight](../solutions/bitsight.md) |
 | [BitSight Security Statistics (via Codeless Connector Framework)](../connectors/bitsightstatisticsconnector.md) | Microsoft | 8 | [BitSight](../solutions/bitsight.md) |
 | [Bitwarden Event Logs](../connectors/bitwardeneventlogs.md) | Bitwarden Inc | 3 | [Bitwarden](../solutions/bitwarden.md) |
@@ -79,13 +81,14 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | [Cloudflare (Using Blob Container) (via Codeless Connector Framework)](../connectors/cloudflaredefinition.md) | Microsoft | 1 | [Cloudflare](../solutions/cloudflare.md) |
 | [Commvault Security IQ (via Codeless Connector Framework)](../connectors/commvaultsecurityiqconnector.md) | Commvault | 1 | [Commvault Security IQ](../solutions/commvault-security-iq.md) |
 | [ContraForce Events](../connectors/contraforceevents.md) | ContraForce | 1 | [ContraForce](../solutions/contraforce.md) |
-| [Cortex XDR - Incidents](../connectors/cortexxdrincidents.md) | DEFEND Ltd. | 1 | [Cortex XDR](../solutions/cortex-xdr.md) |
 | [CrowdStrike API Data Connector (via Codeless Connector Framework)](../connectors/crowdstrikeapiconnector.md) | Microsoft | 5 | [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md) |
 | [CrowdStrike Falcon Data Replicator (User Managed AWS-S3) (via Codeless Connector Framework)](../connectors/crowdstrikefalcons3ccpdefinition.md) | Microsoft | 10 | [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md) |
 | [CTM360 CyberBlindSpot (Serverless)](../connectors/ctm360cbsconnectordefinition.md) | CTM360 | 6 | [CTM360](../solutions/ctm360.md) |
 | [CTM360 HackerView (Serverless)](../connectors/ctm360hackerviewconnectordefinition.md) | CTM360 | 1 | [CTM360](../solutions/ctm360.md) |
+| [Cybereinforce (via Codeless Connector Platform)](../connectors/cybereinforcecteconnectordefinition.md) | Cybeurope | 1 | [Cybereinforce](../solutions/cybereinforce.md) |
 | [Cybersixgill Actionable Alerts (via Codeless Connector Framework)](../connectors/cybersixgillalertsccfconnector.md) | Microsoft | 1 | [Cybersixgill-Actionable-Alerts](../solutions/cybersixgill-actionable-alerts.md) |
 | [Cyble Vision Alerts](../connectors/cyblevisionalerts.md) | Cyble | 1 | [Cyble Vision](../solutions/cyble-vision.md) |
+| [Cyble Vision IOC](../connectors/cyblevisionioc.md) | Cyble | 1 | [Cyble Vision](../solutions/cyble-vision.md) |
 | [Cyera DSPM Microsoft Sentinel Data Connector](../connectors/cyeradspmccf.md) | Cyera Inc | 5 | [CyeraDSPM](../solutions/cyeradspm.md) |
 | [CYFIRMA Attack Surface](../connectors/cyfirmaattacksurfacealertsconnector.md) | Microsoft | 6 | [Cyfirma Attack Surface](../solutions/cyfirma-attack-surface.md) |
 | [CYFIRMA Brand Intelligence](../connectors/cyfirmabrandintelligencealertsdc.md) | Microsoft | 5 | [Cyfirma Brand Intelligence](../solutions/cyfirma-brand-intelligence.md) |
@@ -93,9 +96,11 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | [CYFIRMA Cyber Intelligence](../connectors/cyfirmacyberintelligencedc.md) | Microsoft | 4 | [Cyfirma Cyber Intelligence](../solutions/cyfirma-cyber-intelligence.md) |
 | [CYFIRMA Digital Risk](../connectors/cyfirmadigitalriskalertsconnector.md) | Microsoft | 7 | [Cyfirma Digital Risk](../solutions/cyfirma-digital-risk.md) |
 | [CYFIRMA Vulnerabilities Intelligence](../connectors/cyfirmavulnerabilitiesinteldc.md) | Microsoft | 1 | [Cyfirma Vulnerabilities Intel](../solutions/cyfirma-vulnerabilities-intel.md) |
+| [Cyolo Activity](../connectors/cyoloactivityccfdefinition.md) ⚠️ | Cyolo | 1 | [Cyolo](../solutions/cyolo.md) |
+| [Cyolo Audit](../connectors/cyoloauditccfdefinition.md) ⚠️ | Cyolo | 1 | [Cyolo](../solutions/cyolo.md) |
 | [Cyren Threat Intelligence](../connectors/cyrenthreatintel.md) 🔶 | Cyren | 1 | [CyrenThreatIntelligence](../solutions/cyrenthreatintelligence.md) |
 | [D3 Smart SOAR Incidents](../connectors/d3soarconnectordefinition.md) | D3 Security | 1 | [D3SmartSOAR](../solutions/d3smartsoar.md) |
-| [Datadog Logs (via Codeless Connector Framework)](../connectors/datadogconnector.md) ⚠️ | Microsoft | 3 | [Datadog](../solutions/datadog.md) |
+| [Datadog Logs (via Codeless Connector Framework)](../connectors/datadogconnector.md) | Microsoft | 3 | [Datadog](../solutions/datadog.md) |
 | [Delinea Platform Audit Events](../connectors/delineaplatformconnector.md) | Delinea | 1 | [Delinea Platform](../solutions/delinea-platform.md) |
 | [DomainTools Threat Intelligence Domain Feed](../connectors/domaintoolsccfdefinition.md) | DomainTools | 1 | [DomainTools CCF](../solutions/domaintools-ccf.md) |
 | [Dragon Copilot](../connectors/dragoncopilotnative.md) | Microsoft | 1 | [DragonCopilot](../solutions/dragoncopilot.md) |
@@ -155,15 +160,22 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | [Island Enterprise Browser Admin Events (Legacy)](../connectors/island-admin-polling.md) | Island | 1 | [Island](../solutions/island.md) |
 | [Island Enterprise Browser User Events (Legacy)](../connectors/island-user-polling.md) | Island | 1 | [Island](../solutions/island.md) |
 | [Island Enterprise Browser V2](../connectors/islandv2.md) | Island | 3 | [Island](../solutions/island.md) |
-| [KnowBe4 Defend](../connectors/knowbe4defendpolling.md) ⚠️ 🔶 | KnowBe4 | 2 | [KnowBe4 Defend](../solutions/knowbe4-defend.md) |
+| [KELA - Brand Control Connector](../connectors/kelabrandcontrolccfconnector.md) ⚠️ | KELA Cyber | 1 | [KELABrandControl](../solutions/kelabrandcontrol.md) |
+| [KELA - Identity Guard Connector](../connectors/kelaidentityguardccfconnector.md) ⚠️ | KELA Cyber | 1 | [KELAIdentityGuard](../solutions/kelaidentityguard.md) |
+| [KELA - Monitor Connector](../connectors/kelamonitorccfconnector.md) ⚠️ | KELA Cyber | 1 | [KELAMonitor](../solutions/kelamonitor.md) |
+| [KnowBe4 Defend](../connectors/knowbe4defendpolling.md) 🔶 | KnowBe4 | 2 | [KnowBe4 Defend](../solutions/knowbe4-defend.md) |
 | [LastPass Enterprise - Reporting (Polling CCP)](../connectors/lastpass-polling.md) 🔶 | The Collective Consulting BV | 1 | [Lastpass Enterprise Activity Monitoring](../solutions/lastpass-enterprise-activity-monitoring.md) |
-| [Lookout Mobile Threat Detection Connector (via Codeless Connector Framework) (Preview)](../connectors/lookoutstreaming-definition.md) | Microsoft | 1 | [Lookout](../solutions/lookout.md) |
+| [Lookout Mobile Threat Detection Connector (via Codeless Connector Framework)](../connectors/lookoutstreaming-definition.md) | Lookout | 1 | [Lookout](../solutions/lookout.md) |
 | [MailRisk by Secure Practice](../connectors/securepracticemailriskconnector.md) | Secure Practice | 1 | [MailRisk](../solutions/mailrisk.md) |
 | [meshStack Event Logs](../connectors/meshstackeventlogsdefinition.md) | meshcloud | 1 | [meshStack](../solutions/meshstack.md) |
 | [Microsoft 365 Audit.DLP](../connectors/m365auditdlpccpdefinition.md) ⚠️ | Marko Lauren | 1 | [Microsoft 365 Audit General and DLP](../solutions/microsoft-365-audit-general-and-dlp.md) |
 | [Microsoft 365 Audit.General](../connectors/m365auditgeneralccpdefinition.md) ⚠️ | Marko Lauren | 1 | [Microsoft 365 Audit General and DLP](../solutions/microsoft-365-audit-general-and-dlp.md) |
 | [Microsoft Copilot](../connectors/microsoftcopilot.md) | Microsoft | 1 | [Microsoft Copilot](../solutions/microsoft-copilot.md) |
+| [Microsoft Dataverse](../connectors/dataverse.md) | Microsoft | 1 | [Microsoft Business Applications](../solutions/microsoft-business-applications.md) |
 | [Microsoft Defender XDR (XdrLogRaider)](../connectors/[parameters-'connectordefinitionname'-].md) ⚠️ | Alex Kefallonitis | 11 | [XdrLogRaider](../solutions/xdrlograider.md) |
+| [Microsoft Power Automate](../connectors/powerautomate.md) | Microsoft | 1 | [Microsoft Business Applications](../solutions/microsoft-business-applications.md) |
+| [Microsoft Power Platform Admin Activity](../connectors/powerplatformadmin.md) | Microsoft | 1 | [Microsoft Business Applications](../solutions/microsoft-business-applications.md) |
+| [Mimecast Human Risk (via Codeless Connector Framework)](../connectors/mimecasthumanriskccf.md) | Mimecast | 4 | [Mimecast](../solutions/mimecast.md) |
 | [Miro AI Interaction Logs (Beta) (Enterprise Plan + Enterprise Guard)](../connectors/miroaiinteractionlogsdataconnector.md) | Miro | 1 | [Miro](../solutions/miro.md) |
 | [Miro Audit Logs (Enterprise Plan)](../connectors/miroauditlogsdataconnector.md) | Miro | 1 | [Miro](../solutions/miro.md) |
 | [Miro Content Logs (Enterprise Plan + Enterprise Guard)](../connectors/mirocontentlogsdataconnector.md) | Miro | 1 | [Miro](../solutions/miro.md) |
@@ -179,7 +191,7 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | [OneLogin IAM Platform (via Codeless Connector Framework)](../connectors/oneloginiamlogsccpdefinition.md) | Microsoft | 2 | [OneLoginIAM](../solutions/oneloginiam.md) |
 | [OpenAI (via Codeless Connector Framework)](../connectors/openaiconnector.md) | Microsoft | 2 | [OpenAI](../solutions/openai.md) |
 | [Oracle Cloud Infrastructure (via Codeless Connector Framework)](../connectors/oraclecloudinfraconnector.md) 🔶 | Microsoft | 1 | [Oracle Cloud Infrastructure](../solutions/oracle-cloud-infrastructure.md) |
-| [Palo Alto Cortex XDR](../connectors/cortexxdrdataconnector.md) | Microsoft | 5 | [Cortex XDR](../solutions/cortex-xdr.md) |
+| [Palo Alto Cortex XDR (via Codeless Connector Framework)](../connectors/cortexxdrdataconnector.md) | Microsoft | 5 | [Palo Alto Cortex XDR](../solutions/palo-alto-cortex-xdr.md) |
 | [Palo Alto Cortex Xpanse (via Codeless Connector Framework)](../connectors/paloaltoexpanseccpdefinition.md) | Microsoft | 1 | [Palo Alto Cortex Xpanse CCF](../solutions/palo-alto-cortex-xpanse-ccf.md) |
 | [Palo Alto Prisma Cloud CSPM (via Codeless Connector Framework)](../connectors/paloaltoprismacloudcspmccpdefinition.md) | Microsoft | 2 | [PaloAltoPrismaCloud](../solutions/paloaltoprismacloud.md) |
 | [Palo Alto Prisma Cloud CWPP (using REST API)](../connectors/paloaltoprismacloudcwpp.md) 🔶 | Microsoft | 1 | [Palo Alto Prisma Cloud CWPP](../solutions/palo-alto-prisma-cloud-cwpp.md) |
@@ -187,12 +199,19 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | [Panorays (Manual)](../connectors/[resourceid-'microsoft.operationalinsights-workspaces-providers-dataconnectordefinitions',-parameters-'workspacename'-,-'microsoft.securityinsights',-variables-'connectordefinitionname'-].md) ⚠️ | Panorays | 1 | [Panorays](../solutions/panorays.md) |
 | [Phosphorus Devices](../connectors/phosphorus-polling.md) | Phosphorus Inc. | 1 | [Phosphorus](../solutions/phosphorus.md) |
 | [Ping One (via Codeless Connector Framework)](../connectors/pingoneauditlogsccpdefinition.md) | Microsoft | 1 | [PingOne](../solutions/pingone.md) |
+| [PolySwarm Curated Feed](../connectors/polyswarmfeedccfdefinition.md) ⚠️ | PolySwarm | 1 | [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm Hunting](../connectors/polyswarmhuntingccfdefinition.md) ⚠️ | PolySwarm | 1 | [PolySwarm](../solutions/polyswarm.md) |
+| [Privara Unmask](../connectors/privaraunmaskccfdefinition.md) | TAJ APPS | 2 | [Privara Unmask](../solutions/privara-unmask.md) |
 | [PRODAFT USTA - Account Takeover Prevention (via Codeless Connector Framework)](../connectors/prodaftustaatpccpdefinition.md) | PRODAFT | 1 | [PRODAFT USTA - Account Takeover Prevention](../solutions/prodaft-usta-account-takeover-prevention.md) |
 | [PRODAFT USTA - Payment Card Fraud Intelligence (via Codeless Connector Framework)](../connectors/prodaftustapcficcpdefinition.md) | PRODAFT | 1 | [PRODAFT USTA - Payment Card Fraud Intelligence](../solutions/prodaft-usta-payment-card-fraud-intelligence.md) |
 | [Proofpoint On Demand Email Security (via Codeless Connector Platform)](../connectors/proofpointccpdefinition.md) | Proofpoint | 2 | [Proofpoint On demand(POD) Email Security](../solutions/proofpoint-on-demand-pod-email-security.md) |
 | [Proofpoint TAP (via Codeless Connector Platform)](../connectors/proofpointtapv2.md) | Proofpoint | 4 | [ProofPointTap](../solutions/proofpointtap.md) |
 | [Pulumi Cloud Audit Logs](../connectors/pulumiauditlogsdefinition.md) 🔶 | Pulumi | 1 | [PulumiCloudAuditLogs](../solutions/pulumicloudauditlogs.md) |
+| [QCrypton PQC Engine](../connectors/qcryptonpqcengineccpdefinition.md) | QCrypton, Inc. | 1 | [QCryptonPQCEngine](../solutions/qcryptonpqcengine.md) |
+| [QCrypton PQC Proxy (via Codeless Connector Framework)](../connectors/qcryptonpqcproxyccpdefinition.md) | QCrypton, Inc. | 1 | [QCryptonPQCProxy](../solutions/qcryptonpqcproxy.md) |
 | [QCrypton PQC Scanner (via Codeless Connector Framework)](../connectors/qcryptonpqcscannerccpdefinition.md) | QCrypton, Inc. | 1 | [QCryptonPQCScanner](../solutions/qcryptonpqcscanner.md) |
+| [QCrypton PQC Scanner Agent](../connectors/qcryptonpqcscanneragentccpdefinition.md) | QCrypton, Inc. | 1 | [QCryptonPQCScannerAgent](../solutions/qcryptonpqcscanneragent.md) |
+| [QCrypton PQC VPN Overlay (via Codeless Connector Framework)](../connectors/qcryptonpqcvpnoverlayccpdefinition.md) | QCrypton, Inc. | 1 | [QCryptonPQCVPNOverlay](../solutions/qcryptonpqcvpnoverlay.md) |
 | [QscoutAppEventsConnector (via Codeless Connector Framework)](../connectors/qscoutappeventsccfdefinition.md) | Quokka | 1 | [Quokka](../solutions/quokka.md) |
 | [Qualys Knowledge Base (via Codeless Connector Framework)](../connectors/qualyskbconnector.md) | Qualys | 1 | [Qualys VM Knowledgebase](../solutions/qualys-vm-knowledgebase.md) |
 | [Qualys Vulnerability Management (via Codeless Connector Framework)](../connectors/qualysvmlogsccpdefinition.md) | Microsoft | 1 | [QualysVM](../solutions/qualysvm.md) |
@@ -201,7 +220,6 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | [Recorded Future Identity - Credential Exposure Importer](../connectors/recordedfutureidentityv3.md) ⚠️ | Recorded Future | 3 | [Recorded Future Identity](../solutions/recorded-future-identity.md) |
 | [Recorded Future Identity - Playbook Alert Importer](../connectors/recordedfutureidentityalertimporter.md) | Recorded Future | 1 | [Recorded Future Identity](../solutions/recorded-future-identity.md) |
 | [RSA ID Plus Admin Logs Connector](../connectors/rsaidplus-adminglogs-connector.md) | RSA | 1 | [RSAIDPlus_AdminLogs_Connector](../solutions/rsaidplus-adminlogs-connector.md) |
-| [Rubrik Security Cloud Protection Status (using Codeless Connector Framework)](../connectors/rubrikprotectionstatus.md) | Rubrik, Inc | 1 | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | [SailPoint Identity Security Cloud (via Codeless Connector Framework)](../connectors/sailpointidentitynowconnector.md) | Microsoft | 1 | [SailPointIdentityNow](../solutions/sailpointidentitynow.md) |
 | [Salesforce Audit Logs (via Codeless Connector Framework)](../connectors/salesforceauditlogsconnector.md) | Microsoft | 2 | [Salesforce Service Cloud](../solutions/salesforce-service-cloud.md) |
 | [Salesforce Marketing Cloud (via Codeless Connector Framework)](../connectors/salesforcemktcloudconnector.md) | Microsoft | 2 | [Salesforce Service Cloud](../solutions/salesforce-service-cloud.md) |
@@ -223,14 +241,16 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | [SlackAudit (via Codeless Connector Framework)](../connectors/slackauditlogsccpdefinition.md) | Microsoft | 1 | [SlackAudit](../solutions/slackaudit.md) |
 | [Snowflake (via Codeless Connector Framework)](../connectors/snowflakeconnector.md) | Microsoft | 10 | [Snowflake](../solutions/snowflake.md) |
 | [SOC Prime Platform Audit Logs Data Connector](../connectors/socprimeauditlogsdataconnector.md) | Microsoft | 1 | [SOC Prime CCF](../solutions/soc-prime-ccf.md) |
+| [SonicWall Cloud Secure Edge Events](../connectors/sonicwallcseevents.md) | SonicWall | 1 | [SonicWall Cloud Secure Edge](../solutions/sonicwall-cloud-secure-edge.md) |
 | [Sophos Endpoint Protection (via Codeless Connector Platform)](../connectors/sophosendpointprotectionccpdefinition.md) | Microsoft | 2 | [Sophos Endpoint Protection](../solutions/sophos-endpoint-protection.md) |
-| [Speculus Threat Intelligence](../connectors/speculusthreatintel.md) ⚠️ | Speculus | 1 | [Speculus Threat Intelligence](../solutions/speculus-threat-intelligence.md) |
+| [Speculus Threat Intelligence](../connectors/speculusthreatintel.md) | Speculus | 1 | [Speculus Threat Intelligence](../solutions/speculus-threat-intelligence.md) |
 | [SpyCloud Enterprise Threat Protection Connector](../connectors/spycloudenterpriseprotectionccf.md) ⚠️ | SpyCloud | 5 | [SpyCloud Enterprise Protection CCF](../solutions/spycloud-enterprise-protection-ccf.md) |
 | [Strider Shield](../connectors/stridershieldccf.md) ⚠️ | NVISO | 5 | [Strider Shield](../solutions/strider-shield.md) |
 | [StyxView Alerts (via Codeless Connector Platform)](../connectors/styxviewendpointconnectordefinition.md) ⚠️ | Styx Intelligence | 1 | [Styx Intelligence](../solutions/styx-intelligence.md) |
-| [TacitRed Compromised Credentials](../connectors/tacitredthreatintel.md) 🔶 | TacitRed | 1 | [TacitRedThreatIntelligence](../solutions/tacitredthreatintelligence.md) |
+| [TacitRed Compromised Credentials](../connectors/tacitredthreatintel.md) ⚠️ 🔶 | TacitRed | 1 | [TacitRedThreatIntelligence](../solutions/tacitredthreatintelligence.md) |
 | [Tailscale Premium (CCF)](../connectors/tailscalepremiumccf.md) ⚠️ | Community | 9 | [Tailscale (CCF)](../solutions/tailscale-ccf.md) |
 | [Tailscale Standard (CCF)](../connectors/tailscaleccf.md) ⚠️ | Community | 7 | [Tailscale (CCF)](../solutions/tailscale-ccf.md) |
+| [TAJ APPS Android C2 Feed](../connectors/tajappsandroidc2feedccfdefinition.md) ⚠️ | TAJ APPS | 2 | [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
 | [TheHive (via Codeless Connector Framework)](../connectors/thehiveconnector.md) | TheHive | 1 | [TheHive](../solutions/thehive.md) |
 | [Thinkst Canary](../connectors/thinkstcanary.md) | Thinkst Engineering | 1 | [ThinkstCanary](../solutions/thinkstcanary.md) |
 | [Transmit Security Data Connector (via Codeless Connector Framework)](../connectors/transmitsecurityconnectordefinition.md) | Transmit Security | 1 | [TransmitSecurity](../solutions/transmitsecurity.md) |
@@ -249,11 +269,14 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | [Vectra RUX Security Data Connector (via Codeless Connector Framework)](../connectors/vectraruxconnector.md) | Vectra AI | 3 | [Vectra XDR](../solutions/vectra-xdr.md) |
 | [VersasecCms](../connectors/versaseccmsccpdefinition.md) | Versasec AB | 2 | [VersasecCMS](../solutions/versaseccms.md) |
 | [Visa Threat Intelligence](../connectors/visathreatintelligenceccp.md) ⚠️ | Microsoft | 1 | [Visa Threat Intelligence (VTI)](../solutions/visa-threat-intelligence-vti.md) |
+| [Vision Feeds](../connectors/visionfeedsccfdefinition.md) | Vision | 1 | [Elliot by Vision](../solutions/elliot-by-vision.md) |
 | [VMware Carbon Black Cloud via AWS S3 (via Codeless Connector Framework)](../connectors/carbonblackawss3.md) | Microsoft | 7 | [VMware Carbon Black Cloud](../solutions/vmware-carbon-black-cloud.md) |
 | [VMware Workspace ONE (via Codeless Connector Framework)](../connectors/vmwareworkspaceoneconnector.md) | Microsoft | 2 | [VMware Workspace ONE](../solutions/vmware-workspace-one.md) |
 | [WhoisFreaks Threat & NRD Feeds (via Codeless Connector Framework)](../connectors/whoisfreaks.md) | Whoisfreaks | 3 | [WhoisFreaks](../solutions/whoisfreaks.md) |
+| [WhoisXML API Domain Feeds (via Codeless Connector Framework)](../connectors/whoisxmlapifeeds.md) | WhoisXML API | 3 | [WhoisXML API](../solutions/whoisxml-api.md) |
 | [WithSecure Elements (CCF)](../connectors/withsecureelementsccf.md) | WithSecure | 1 | [WithSecureElementsCCF](../solutions/withsecureelementsccf.md) |
 | [Workday User Activity (via Codeless Connector Framework)](../connectors/workdayccpdefinition.md) | Microsoft | 1 | [Workday](../solutions/workday.md) |
+| [XposedOrNot Breach Intelligence (via Codeless Connector Framework)](../connectors/xposedornot.md) ⚠️ | XposedOrNot | 2 | [XposedOrNot](../solutions/xposedornot.md) |
 | [Zero Networks Segment Audit](../connectors/znsegmentauditccpdefinition.md) | Zero Networks | 1 | [ZeroNetworks](../solutions/zeronetworks.md) |
 | [Zero Networks Segment Audit](../connectors/zeronetworkssegmentauditnativepoller.md) ⚠️ | Zero Networks | 1 | [ZeroNetworks](../solutions/zeronetworks.md) |
 | [ZeroFox Enterprise - Advanced Dark Web](../connectors/zerofoxadvanceddarkwebdefinition.md) | ZeroFox Enterprise | 1 | [ZeroFox Threat Intelligence](../solutions/zerofox-threat-intelligence.md) |

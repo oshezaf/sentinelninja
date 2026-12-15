@@ -6,7 +6,7 @@
 
 ---
 
-This query visualises the total ammount of user false negative or false positive submissions by the verdict of the submission grading.
+This query visualises the total amount of user false negative or false positive submissions by the verdict of the submission grading.
 
 | Attribute | Value |
 |:----------|:------|

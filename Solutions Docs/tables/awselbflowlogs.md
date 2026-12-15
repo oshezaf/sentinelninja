@@ -31,7 +31,7 @@ Reference for AWSELBFlowLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AccountId | string | The AWS account ID that owns the network interface. |
 | Action | string | Indicates whether the traffic was accepted or rejected. |
 | Bytes | string | The number of bytes transferred during the flow. |
@@ -45,7 +45,7 @@ Reference for AWSELBFlowLogs table in Azure Monitor Logs.
 | Protocol | string | The IANA protocol number of the traffic (e.g., 6 for TCP, 17 for UDP). |
 | SourceAddress | string | The source IP address of the traffic. |
 | SourcePort | string | The source port of the traffic. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | SStartTime | datetime | The start time of the flow in Unix seconds. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The timestamp when the log was collected or ingested. |

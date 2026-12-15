@@ -32,7 +32,7 @@ Reference for Anomalies table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | ActivityInsights | dynamic | Insights about the activites corresponding to the generated anomaly as JSON. |
 | AnomalyDetails | dynamic | JSON object containing general information about the rule and algorithm that generated the anomaly as well as explanations for the anomaly. |
 | AnomalyReasons | dynamic | The detailed explanation of the generated anomaly as JSON. |
@@ -57,7 +57,7 @@ Reference for Anomalies table in Azure Monitor Logs.
 | SourceDevice | string | The source device for which the anomaly was generated. |
 | SourceIpAddress | string | The source ip address for which the anomaly was generated. |
 | SourceLocation | dynamic | Info about the source location for which the anomaly was generated as JSON. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | StartTime | datetime | The time (UTC) when the anomaly started. |
 | Tactics | string | List of MITRE ATT&CK tactics (strings) corresponding to the anomaly. |
 | Techniques | string | List MITRE ATT&CK techniques (strings) corresponding to the anomaly. |

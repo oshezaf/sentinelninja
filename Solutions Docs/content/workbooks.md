@@ -8,9 +8,9 @@
 
 Workbooks are interactive dashboards that visualize security data from Microsoft Sentinel. They combine charts, tables, and text to provide insights into your security posture, help monitor key metrics, and support investigation with drill-down capabilities. [Learn more](https://learn.microsoft.com/azure/sentinel/monitor-your-data)
 
-**637 workbooks** across all Microsoft Sentinel solutions.
+**656 workbooks** across all Microsoft Sentinel solutions.
 
-**Jump to:** [#](##) | [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [J](#j) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [Z](#z)
+**Jump to:** [#](##) | [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [J](#j) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [X](#x) | [Z](#z)
 
 > **Source:** 📦 Solution | 📄 Standalone | 🔗 GitHub Only
 
@@ -119,6 +119,7 @@ Workbooks are interactive dashboards that visualize security data from Microsoft
 | [BETTER_MTD_Workbook](better-mobile-threat-defense-mtd-better-mtd-workbook-e3655f79.md) | 📦 [BETTER Mobile Threat Defense (MTD)](../solutions/better-mobile-threat-defense-mtd.md) |
 | [BETTER_MTD_Workbook](github-only-better-mtd-workbook-59bbe47f.md) | 🔗 GitHub Only |
 | [BeyondTrustPMCloud](beyondtrustpmcloud-beyondtrustpmcloud-3d8fe28b.md) | 📦 [BeyondTrustPMCloud](../solutions/beyondtrustpmcloud.md) |
+| [BigIDDSPMOverview](bigid-bigiddspmoverview-bc448c44.md) | 📦 [BigID](../solutions/bigid.md) |
 | [Bitglass](bitglass-bitglass-1a09746b.md) | 📦 [Bitglass](../solutions/bitglass.md) |
 | [BitSightWorkbook](bitsight-bitsightworkbook-85beb528.md) | 📦 [BitSight](../solutions/bitsight.md) |
 | [BitwardenEventLogsAuthentication](bitwarden-bitwardeneventlogsauthentication-7af40b22.md) | 📦 [Bitwarden](../solutions/bitwarden.md) |
@@ -142,6 +143,7 @@ Workbooks are interactive dashboards that visualize security data from Microsoft
 |:-----|:-------|
 | [CEFOverviewWorkbook](common-event-format-cefoverviewworkbook-a335b98c.md) | 📦 [Common Event Format](../solutions/common-event-format.md) |
 | [Censys](censys-censys-21c23ffd.md) | 📦 [Censys](../solutions/censys.md) |
+| [CensysSupplierRisk](censys-supplier-risk-censyssupplierrisk-2c0c2489.md) | 📦 [Censys Supplier Risk](../solutions/censys-supplier-risk.md) |
 | [CheckPoint](check-point-checkpoint-2a6f42ae.md) | 📦 [Check Point](../solutions/check-point.md) |
 | [CheckPoint](github-only-checkpoint-b1258523.md) | 🔗 GitHub Only |
 | [Cisco](ciscoasa-cisco-87e00b58.md) | 📦 [CiscoASA](../solutions/ciscoasa.md) |
@@ -248,6 +250,7 @@ Workbooks are interactive dashboards that visualize security data from Microsoft
 | Name | Source |
 |:-----|:-------|
 | [EatonForeseerHealthAndAccess](eatonforeseer-eatonforeseerhealthandaccess-aeaee6f8.md) | 📦 [EatonForeseer](../solutions/eatonforeseer.md) |
+| [ElliotByVision](elliot-by-vision-elliotbyvision-086de240.md) | 📦 [Elliot by Vision](../solutions/elliot-by-vision.md) |
 | [ESETPROTECT](esetprotect-esetprotect-083ee366.md) | 📦 [ESETPROTECT](../solutions/esetprotect.md) |
 | [esetSMCWorkbook](eset-security-management-center-esetsmcworkbook-7ed61bc1.md) | 📦 [Eset Security Management Center](../solutions/eset-security-management-center.md) |
 | [esetSMCWorkbook](github-only-esetsmcworkbook-b5480ebc.md) | 🔗 GitHub Only |
@@ -298,6 +301,7 @@ Workbooks are interactive dashboards that visualize security data from Microsoft
 | [GCP_IAM](googlecloudplatformiam-gcp-iam-59739972.md) | 📦 [GoogleCloudPlatformIAM](../solutions/googlecloudplatformiam.md) |
 | [GCPAuditLogs](google-cloud-platform-audit-logs-gcpauditlogs-72261135.md) | 📦 [Google Cloud Platform Audit Logs](../solutions/google-cloud-platform-audit-logs.md) |
 | [GCPDNS](googlecloudplatformdns-gcpdns-15de76e5.md) | 📦 [GoogleCloudPlatformDNS](../solutions/googlecloudplatformdns.md) |
+| [GCPSecurityCommandCenter](google-cloud-platform-security-command-center-gcpsecuritycommandcenter-9721ba4c.md) | 📦 [Google Cloud Platform Security Command Center](../solutions/google-cloud-platform-security-command-center.md) |
 | [GDPRComplianceAndDataSecurity](gdpr-compliance-&-data-security-gdprcomplianceanddatasecurity-a0958a9a.md) | 📦 [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md) |
 | [Gigamon](gigamon-connector-gigamon-07ba033c.md) | 📦 [Gigamon Connector](../solutions/gigamon-connector.md) |
 | [GitHub](github-github-87916f66.md) | 📦 [GitHub](../solutions/github.md) |
@@ -390,6 +394,7 @@ Workbooks are interactive dashboards that visualize security data from Microsoft
 | Name | Source |
 |:-----|:-------|
 | [LastPassWorkbook](lastpass-enterprise-activity-monitoring-lastpassworkbook-a0d8c4ef.md) | 📦 [Lastpass Enterprise Activity Monitoring](../solutions/lastpass-enterprise-activity-monitoring.md) |
+| [LicensingGovernance](github-only-licensinggovernance-1b6deb80.md) | 🔗 GitHub Only |
 | [LinuxMachines](syslog-linuxmachines-b765d65a.md) | 📦 [Syslog](../solutions/syslog.md) |
 | [LinuxMachines](github-only-linuxmachines-637c38c6.md) | 🔗 GitHub Only |
 | [Log4jImpactAssessment](apache-log4j-vulnerability-detection-log4jimpactassessment-68e9e1d6.md) | 📦 [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md) |
@@ -409,7 +414,8 @@ Workbooks are interactive dashboards that visualize security data from Microsoft
 | Name | Source |
 |:-----|:-------|
 | [M365SecurityPosture](github-only-m365securityposture-c0d92b62.md) | 🔗 GitHub Only |
-| [MailGuard365Dashboard](mailguard-365-mailguard365dashboard-efc0fa81.md) ⚠️ | 📦 [MailGuard 365](../solutions/mailguard-365.md) |
+| [MailGuard365Dashboard](mailguard-365-mailguard365dashboard-efc0fa81.md) | 📦 [MailGuard 365](../solutions/mailguard-365.md) |
+| [MalantaThreatIntelligence](malanta-pre-attack-intelligence-&-prevention-malantathreatintelligence-d42afbf5.md) | 📦 [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) |
 | [MalwareProtectionEssentialsWorkbook](malware-protection-essentials-malwareprotectionessentialsworkbook-df9a8a0a.md) | 📦 [Malware Protection Essentials](../solutions/malware-protection-essentials.md) |
 | [ManualSentinelIncident](github-only-manualsentinelincident-5f181298.md) | 🔗 GitHub Only |
 | [MaturityModelForEventLogManagement_M2131](maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagement-m2131-12ca6fed.md) | 📦 [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md) |
@@ -448,9 +454,11 @@ Workbooks are interactive dashboards that visualize security data from Microsoft
 | [Mimecast_Audit_Workbook](mimecast-mimecast-audit-workbook-2c0dd88f.md) | 📦 [Mimecast](../solutions/mimecast.md) |
 | [Mimecast_Awareness_Training_Workbook](mimecast-mimecast-awareness-training-workbook-daf0a27a.md) | 📦 [Mimecast](../solutions/mimecast.md) |
 | [Mimecast_Cloud_Integrated_Workbook](mimecast-mimecast-cloud-integrated-workbook-5bb9e2b3.md) | 📦 [Mimecast](../solutions/mimecast.md) |
+| [Mimecast_HumanRisk_Workbook](mimecast-mimecast-humanrisk-workbook-79f3f8c5.md) | 📦 [Mimecast](../solutions/mimecast.md) |
 | [Mimecast_SEG_Workbook](mimecast-mimecast-seg-workbook-c2026bf1.md) | 📦 [Mimecast](../solutions/mimecast.md) |
 | [Mimecast_TTP_Workbook](mimecast-mimecast-ttp-workbook-c40cabd0.md) | 📦 [Mimecast](../solutions/mimecast.md) |
 | [MimecastAudit](mimecastaudit-mimecastaudit-98d680e6.md) | 📦 [MimecastAudit](../solutions/mimecastaudit.md) |
+| [MimecastSecurityEventsDashboard](mimecastevents-ccf-mimecastsecurityeventsdashboard-53af9c53.md) | 📦 [MimecastEvents-CCF](../solutions/mimecastevents-ccf.md) |
 | [MimecastSEGworkbook](mimecastseg-mimecastsegworkbook-d46e4786.md) | 📦 [MimecastSEG](../solutions/mimecastseg.md) |
 | [MimecastTIRegional](mimecasttiregional-mimecasttiregional-91528c77.md) | 📦 [MimecastTIRegional](../solutions/mimecasttiregional.md) |
 | [MimecastTTPWorkbook](mimecastttp-mimecastttpworkbook-22b40acb.md) | 📦 [MimecastTTP](../solutions/mimecastttp.md) |
@@ -489,8 +497,6 @@ Workbooks are interactive dashboards that visualize security data from Microsoft
 | [NetworkSessionEssentialsV2](network-session-essentials-networksessionessentialsv2-9408ac84.md) | 📦 [Network Session Essentials](../solutions/network-session-essentials.md) |
 | [NGINX](nginx-http-server-nginx-b8b7e921.md) | 📦 [NGINX HTTP Server](../solutions/nginx-http-server.md) |
 | [NISTSP80053](nistsp80053-nistsp80053-1f654213.md) | 📦 [NISTSP80053](../solutions/nistsp80053.md) |
-| [NordPass](nordpass-nordpass-9080f186.md) | 📦 [NordPass](../solutions/nordpass.md) |
-| [NordPass](github-only-nordpass-d00813f6.md) | 🔗 GitHub Only |
 | [NormalizedNetworkEvents](github-only-normalizednetworkevents-24273c1e.md) | 🔗 GitHub Only |
 | [NSSAuditLogs](zscaler-internet-access-nssauditlogs-87498814.md) | 📦 [Zscaler Internet Access](../solutions/zscaler-internet-access.md) |
 | [NSSCASBActivityLogs](zscaler-internet-access-nsscasbactivitylogs-0f33695f.md) | 📦 [Zscaler Internet Access](../solutions/zscaler-internet-access.md) |
@@ -547,9 +553,12 @@ Workbooks are interactive dashboards that visualize security data from Microsoft
 | [PhishingAnalysis](github-only-phishinganalysis-8b6323cf.md) | 🔗 GitHub Only |
 | [PingFederate](pingfederate-pingfederate-c26986d3.md) | 📦 [PingFederate](../solutions/pingfederate.md) |
 | [PlaybookHealth](github-only-playbookhealth-6ce06262.md) | 🔗 GitHub Only |
+| [PolySwarmStatus](polyswarm-polyswarmstatus-3bcb742f.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarmStatus](github-only-polyswarmstatus-e3dff4dd.md) | 🔗 GitHub Only |
 | [PrancerSentinelAnalytics](prancer-pensuiteai-integration-prancersentinelanalytics-cba49168.md) | 📦 [Prancer PensuiteAI Integration](../solutions/prancer-pensuiteai-integration.md) |
 | [PrancerSentinelAnalytics](github-only-prancersentinelanalytics-43012f16.md) | 🔗 GitHub Only |
 | [PreventWorkbook](egress-iris-preventworkbook-e3444c6a.md) | 📦 [Egress Iris](../solutions/egress-iris.md) |
+| [PrivaraUnmask](privara-unmask-privaraunmask-3dacf0ab.md) | 📦 [Privara Unmask](../solutions/privara-unmask.md) |
 | [PRODAFTUstaATPOverview](prodaft-usta-account-takeover-prevention-prodaftustaatpoverview-23fe73af.md) | 📦 [PRODAFT USTA - Account Takeover Prevention](../solutions/prodaft-usta-account-takeover-prevention.md) |
 | [PRODAFTUstaIoCOverview](prodaft-usta-ioc-threat-intelligence-prodaftustaiocoverview-c05c3e08.md) | 📦 [PRODAFT USTA - IoC Threat Intelligence](../solutions/prodaft-usta-ioc-threat-intelligence.md) |
 | [PRODAFTUstaPCFIOverview](prodaft-usta-payment-card-fraud-intelligence-prodaftustapcfioverview-314477da.md) | 📦 [PRODAFT USTA - Payment Card Fraud Intelligence](../solutions/prodaft-usta-payment-card-fraud-intelligence.md) |
@@ -565,7 +574,14 @@ Workbooks are interactive dashboards that visualize security data from Microsoft
 
 | Name | Source |
 |:-----|:-------|
-| [QCryptonPQReadiness](qcryptonpqcscanner-qcryptonpqreadiness-803dfec5.md) | 📦 [QCryptonPQCScanner](../solutions/qcryptonpqcscanner.md) |
+| [QCryptonPQCEnginePosture](qcryptonpqcengine-qcryptonpqcengineposture-012c5a64.md) | 📦 [QCryptonPQCEngine](../solutions/qcryptonpqcengine.md) |
+| [QCryptonPQCEnginePosture](github-only-qcryptonpqcengineposture-13477d46.md) | 🔗 GitHub Only |
+| [QCryptonPQCProxyPosture](qcryptonpqcproxy-qcryptonpqcproxyposture-4c4e32d4.md) | 📦 [QCryptonPQCProxy](../solutions/qcryptonpqcproxy.md) |
+| [QCryptonPQCProxyPosture](github-only-qcryptonpqcproxyposture-47eacd20.md) | 🔗 GitHub Only |
+| [QCryptonPQCScanner](qcryptonpqcscanner-qcryptonpqcscanner-a65bee13.md) | 📦 [QCryptonPQCScanner](../solutions/qcryptonpqcscanner.md) |
+| [QCryptonPQCScannerAgentPosture](qcryptonpqcscanneragent-qcryptonpqcscanneragentposture-695357f6.md) | 📦 [QCryptonPQCScannerAgent](../solutions/qcryptonpqcscanneragent.md) |
+| [QCryptonPQCVPNOverlayPosture](qcryptonpqcvpnoverlay-qcryptonpqcvpnoverlayposture-a6fd0e56.md) | 📦 [QCryptonPQCVPNOverlay](../solutions/qcryptonpqcvpnoverlay.md) |
+| [QCryptonPQCVPNOverlayPosture](github-only-qcryptonpqcvpnoverlayposture-d96b1cbe.md) | 🔗 GitHub Only |
 | [QCryptonPQReadiness](github-only-qcryptonpqreadiness-16c9ff3b.md) | 🔗 GitHub Only |
 | [QscoutDashboards](quokka-qscoutdashboards-03cf0a2b.md) | 📦 [Quokka](../solutions/quokka.md) |
 | [QualysVM](github-only-qualysvm-4c30cec1.md) | 🔗 GitHub Only |
@@ -587,6 +603,7 @@ Workbooks are interactive dashboards that visualize security data from Microsoft
 | [RedRaysSAPSecurityFindings](redrays-sap-security-findings-redrayssapsecurityfindings-23093b9e.md) | 📦 [RedRays SAP Security Findings](../solutions/redrays-sap-security-findings.md) |
 | [RedRaysSAPSecurityFindings](github-only-redrayssapsecurityfindings-04753d3b.md) | 🔗 GitHub Only |
 | [ReversingLabs-CapabilitiesOverview](reversinglabs-reversinglabs-capabilitiesoverview-cf6695da.md) | 📦 [ReversingLabs](../solutions/reversinglabs.md) |
+| [RSAIDPlusAdminLogsDashboard](rsaidplus-adminlogs-connector-rsaidplusadminlogsdashboard-492ef7f8.md) | 📦 [RSAIDPlus_AdminLogs_Connector](../solutions/rsaidplus-adminlogs-connector.md) |
 
 ## S
 
@@ -630,9 +647,9 @@ Workbooks are interactive dashboards that visualize security data from Microsoft
 | [SOCProcessFramework](github-only-socprocessframework-84c05ae1.md) | 🔗 GitHub Only |
 | [SOCRadar-Dashboard](socradar-socradar-dashboard-df56f072.md) | 📦 [SOCRadar](../solutions/socradar.md) |
 | [SolarWindsPostCompromiseHunting](github-only-solarwindspostcompromisehunting-09062974.md) | 🔗 GitHub Only |
+| [SonicWallCSEEvents](sonicwall-cloud-secure-edge-sonicwallcseevents-8dfda6af.md) | 📦 [SonicWall Cloud Secure Edge](../solutions/sonicwall-cloud-secure-edge.md) |
 | [SonicWallFirewall](sonicwall-firewall-sonicwallfirewall-108e460f.md) | 📦 [SonicWall Firewall](../solutions/sonicwall-firewall.md) |
 | [SonicWallFirewall](github-only-sonicwallfirewall-7b4c1651.md) | 🔗 GitHub Only |
-| [Sonrai](sonraisecurity-sonrai-6abc78da.md) | 📦 [SonraiSecurity](../solutions/sonraisecurity.md) |
 | [SophosXGFirewall](sophos-xg-firewall-sophosxgfirewall-c77fae3a.md) | 📦 [Sophos XG Firewall](../solutions/sophos-xg-firewall.md) |
 | [SophosXGFirewall](github-only-sophosxgfirewall-ecabbd5c.md) | 🔗 GitHub Only |
 | [SOXITCompliance](sox-it-compliance-soxitcompliance-6426e0a3.md) | 📦 [SOX IT Compliance](../solutions/sox-it-compliance.md) |
@@ -659,6 +676,7 @@ Workbooks are interactive dashboards that visualize security data from Microsoft
 | [TacitRedSecOpsWorkbook](tacitredthreatintelligence-tacitredsecopsworkbook-52402f02.md) | 📦 [TacitRedThreatIntelligence](../solutions/tacitredthreatintelligence.md) |
 | [TailscalePremiumOperations](tailscale-ccf-tailscalepremiumoperations-5218a067.md) | 📦 [Tailscale (CCF)](../solutions/tailscale-ccf.md) |
 | [TailscaleStandardOperations](tailscale-ccf-tailscalestandardoperations-76dbc0de.md) | 📦 [Tailscale (CCF)](../solutions/tailscale-ccf.md) |
+| [TajAppsAndroidC2Feed](taj-apps-android-c2-feed-tajappsandroidc2feed-87467840.md) | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
 | [TalonInsights](talon-taloninsights-a46f557d.md) | 📦 [Talon](../solutions/talon.md) |
 | [TalonInsights](github-only-taloninsights-c91cfb4a.md) | 🔗 GitHub Only |
 | [TaniumWorkbook](tanium-taniumworkbook-97052723.md) | 📦 [Tanium](../solutions/tanium.md) |
@@ -757,6 +775,12 @@ Workbooks are interactive dashboards that visualize security data from Microsoft
 | [WorkbooksMetadata](whisper-workbooksmetadata-4425a2d3.md) ⚠️ | 📦 [Whisper](../solutions/whisper.md) |
 | [WorkspaceAuditing](github-only-workspaceauditing-b4e840dd.md) | 🔗 GitHub Only |
 | [WorkspaceUsage](github-only-workspaceusage-97e7cfa7.md) | 🔗 GitHub Only |
+
+## X
+
+| Name | Source |
+|:-----|:-------|
+| [XposedOrNotBreachIntelligence](xposedornot-xposedornotbreachintelligence-085e0ed8.md) | 📦 [XposedOrNot](../solutions/xposedornot.md) |
 
 ## Z
 

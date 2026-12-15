@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ Databricks &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#solutions" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="databricks">⚠️ Databricks</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Azure_Sentinel.svg" alt="Databricks Logo" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">David Broggy, LevelBlue</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Tier</strong></td>
+  <td style="text-align:left">Community</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Link</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/issues">https://github.com/Azure/Azure-Sentinel/issues</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Categories</strong></td>
+  <td style="text-align:left">Security - Cloud Security,Platform,Application</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">3.0.0</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Author</strong></td>
+  <td style="text-align:left">David Broggy - david.broggy@levelblue.com</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>First Published</strong></td>
+  <td style="text-align:left">2026-10-08</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Last Updated</strong></td>
+  <td style="text-align:left">2026-10-08</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution Folder</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Databricks">Databricks</a></td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="https://www.databricks.com/">Databricks</a> solution for Microsoft Sentinel ingests the account and workspace <a href="https://docs.databricks.com/aws/en/admin/account-settings/audit-logs">audit logs</a> that Databricks on AWS delivers to Amazon S3, using the Codeless Connector Framework S3 poller. No Function App or AWS access keys are needed.</p>
+<p><strong>Underlying Microsoft Technologies used:</strong></p>
+<p>a. <a href="https://learn.microsoft.com/azure/sentinel/create-codeless-connector">Codeless Connector Framework</a></p>
+<p><strong>Pre-requisites:</strong></p>
+<ol>
+<li><p>Databricks Premium or Enterprise tier with audit log delivery to S3 (JSON).</p>
+</li>
+<li><p>Rights to deploy the solution's two CloudFormation templates and add an S3 event notification.</p>
+</li>
+</ol>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#content-items">Content Items</a></li>
+<li><a href="#additional-documentation">Additional Documentation</a></li>
+</ul>
+<h2 id="data-connectors">Data Connectors</h2>
+<p>This solution provides <strong>1 data connector(s)</strong>:</p>
+<ul>
+<li><a href="../connectors/databricksauditlogs.html">Databricks Audit Logs via Amazon S3 (via Codeless Connector Framework)</a></li>
+</ul>
+<h2 id="tables-used">Tables Used</h2>
+<p>This solution uses <strong>1 table(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/databricksaudit-cl.html"><code>DatabricksAudit_CL</code></a></td>
+  <td><a href="../connectors/databricksauditlogs.html">Databricks Audit Logs via Amazon S3 (via Codeless Connector Framework)</a></td>
+  <td>Analytics, Hunting</td>
+</tr>
+</tbody>
+</table>
+<h2 id="content-items">Content Items</h2>
+<p>This solution includes <strong>7 content item(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Type</th>
+  <th style="text-align:left">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">4</td>
+</tr>
+<tr>
+  <td style="text-align:left">Hunting Queries</td>
+  <td style="text-align:left">3</td>
+</tr>
+</tbody>
+</table>
+<h3 id="analytic-rules">Analytic Rules</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Severity</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/databricks-databricks-account-or-workspace-admin-privilege-granted-9e2d4c7a-3b1f-4e8d-a6c5-2d9f0b1e7c43-72b44434.html">Databricks - Account or workspace admin privilege granted</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">PrivilegeEscalation, Persistence</td>
+  <td style="text-align:left"><a href="../tables/databricksaudit-cl.html"><code>DatabricksAudit_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/databricks-databricks-ip-access-list-or-network-setting-changed-c1f7a9d3-6e4b-4a2c-8f1d-5b3e9c0a7d26-f5d838ba.html">Databricks - IP access list or network setting changed</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">DefenseEvasion</td>
+  <td style="text-align:left"><a href="../tables/databricksaudit-cl.html"><code>DatabricksAudit_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/databricks-databricks-multiple-failed-logins-from-a-single-ip-4b8f6b1e-5a3c-4d7e-9c2a-1f0e8d7c6b5a-2d07e304.html">Databricks - Multiple failed logins from a single IP</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CredentialAccess</td>
+  <td style="text-align:left"><a href="../tables/databricksaudit-cl.html"><code>DatabricksAudit_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/databricks-databricks-personal-access-token-created-with-long-or-no-expiry-7a5c3e1b-9d2f-4b6a-8c4e-0f1d7b9a3e58-78edfd30.html">Databricks - Personal access token created with long or no expiry</a></td>
+  <td style="text-align:left">Low</td>
+  <td style="text-align:left">Persistence, CredentialAccess</td>
+  <td style="text-align:left"><a href="../tables/databricksaudit-cl.html"><code>DatabricksAudit_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="hunting-queries">Hunting Queries</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/databricks-databricks-notebook-exports-and-large-result-downloads-8c1b3d5f-7e9a-4f2c-a1d6-3b5e7c9f0a12-489cabeb.html">Databricks - Notebook exports and large result downloads</a></td>
+  <td style="text-align:left">Exfiltration, Collection</td>
+  <td style="text-align:left"><a href="../tables/databricksaudit-cl.html"><code>DatabricksAudit_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/databricks-databricks-secret-reads-outside-business-hours-2d6e8f1a-4c7b-4e9d-b3a5-6f0c1e2d9b74-30631f33.html">Databricks - Secret reads outside business hours</a></td>
+  <td style="text-align:left">CredentialAccess</td>
+  <td style="text-align:left"><a href="../tables/databricksaudit-cl.html"><code>DatabricksAudit_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/databricks-databricks-user-activity-from-a-source-ip-not-seen-in-the-previous-14-days-5f3a7c9e-1b4d-4e6f-9a2c-8d0b2f4e6a91-cdc1c03a.html">Databricks - User activity from a source IP not seen in the previous 14 days</a></td>
+  <td style="text-align:left">InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/databricksaudit-cl.html"><code>DatabricksAudit_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Databricks/README.md">Databricks/README.md</a></em></p>
+</blockquote>
+<h1 id="databricks-audit-logs-for-microsoft-sentinel">Databricks audit logs for Microsoft Sentinel</h1>
+<p>Ingests the account and workspace audit logs that Databricks on AWS delivers to an Amazon S3 bucket into the custom table <code>DatabricksAudit_CL</code>, using the Codeless Connector Framework and Microsoft Sentinel's Amazon S3 poller. Nothing runs in your subscription; no AWS keys are stored.</p>
+<p>Azure Databricks is not covered by this solution. It writes to Log Analytics through diagnostic settings.</p>
+<h2 id="what-is-in-the-solution">What is in the solution</h2>
+<table>
+<thead>
+<tr>
+  <th>Item</th>
+  <th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Data connector <code>DatabricksAuditLogs_CCF</code></td>
+  <td>Gallery tile, &quot;Add new collector&quot; form, S3 poller, data collection rule with transform, and the <code>DatabricksAudit_CL</code> table</td>
+</tr>
+<tr>
+  <td><code>Data Connectors/CloudFormationTemplates/</code></td>
+  <td>Two templates for the AWS side: the OpenID Connect provider for Microsoft Sentinel, and the IAM role, SQS queue, dead-letter queue and queue policy</td>
+</tr>
+<tr>
+  <td>Analytic rules (4)</td>
+  <td>Failed logins from one IP, admin privilege granted, IP access list changed, long-lived token created</td>
+</tr>
+<tr>
+  <td>Hunting queries (3)</td>
+  <td>Secret reads outside business hours, notebook exports and result downloads, new source IP per user</td>
+</tr>
+</tbody>
+</table>
+<h2 id="setup">Setup</h2>
+<p>See <code>Data Connectors/README.md</code>. In short:</p>
+<ol>
+<li>Databricks: enable audit log delivery to S3 (Premium or Enterprise tier), output format JSON, optionally with a delivery path prefix.</li>
+<li>AWS: deploy <code>OIDCWebIdProvider.json</code> (once per account) and <code>DatabricksAuditLogsResources.json</code> with your Workspace ID, bucket and prefix (empty if there is none). Add an ObjectCreated notification on the bucket to the queue, filtered on the stack output <code>NotificationPrefix</code>, if the bucket already exists.</li>
+<li>Microsoft Sentinel: install the solution, open the connector page, click <strong>Add new collector</strong>, paste the Role ARN and Queue URL.</li>
+</ol>
+<p>Rows appear within 5 to 15 minutes of the next Databricks file landing in S3. Objects that were already in the bucket are not read.</p>
+<h2 id="table">Table</h2>
+<p><code>DatabricksAudit_CL</code> has one row per audit event. <code>EventTime</code> is the Databricks timestamp. <code>TimeGenerated</code> equals <code>EventTime</code> when the event is less than 47 hours old at ingestion, otherwise the ingestion time (Log Analytics does not accept older <code>TimeGenerated</code> values on custom tables). Query on <code>EventTime</code> for historical analysis.</p>
+<table>
+<thead>
+<tr>
+  <th>Column</th>
+  <th>From</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>ServiceName, ActionName</td>
+  <td><code>serviceName</code>, <code>actionName</code></td>
+</tr>
+<tr>
+  <td>UserEmail, UserSubjectName, UserIdentity</td>
+  <td><code>userIdentity.email</code>, <code>userIdentity.subjectName</code>, <code>userIdentity</code></td>
+</tr>
+<tr>
+  <td>SourceIPAddress, UserAgent, SessionId, RequestId</td>
+  <td>same names</td>
+</tr>
+<tr>
+  <td>WorkspaceId, OrgId, AccountId, ShardName, AuditLevel, SchemaVersion</td>
+  <td><code>workspaceId</code> (or <code>orgId</code> when empty), <code>orgId</code>, <code>accountId</code>, <code>shardName</code>, <code>auditLevel</code>, <code>version</code></td>
+</tr>
+<tr>
+  <td>RequestParams, ResponseStatusCode, ResponseErrorMessage, ResponseResult</td>
+  <td><code>requestParams</code>, <code>response.statusCode</code>, <code>response.errorMessage</code>, <code>response.result</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="validation">Validation</h2>
+<p><em>[Content truncated...]</em></p>
+<h2 id="release-notes">Release Notes</h2>
+<table>
+<thead>
+<tr>
+  <th><strong>Version</strong></th>
+  <th><strong>Date Modified (DD-MM-YYYY)</strong></th>
+  <th><strong>Change History</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>3.0.0</td>
+  <td>09-12-2026</td>
+  <td>Initial Solution Release. New CCF <strong>Data Connector</strong> 'DatabricksAuditLogs_CCF' for Databricks on AWS audit logs delivered to Amazon S3; 4 <strong>Analytic Rules</strong>; 3 <strong>Hunting Queries</strong>.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+
+</div>
+
+</body>
+</html>

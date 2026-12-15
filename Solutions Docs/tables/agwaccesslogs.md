@@ -32,7 +32,7 @@ Reference for AGWAccessLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AdvancedRoutingConditionSetName | string | The advanced routing condition set associated with the given request log. |
@@ -65,7 +65,7 @@ Reference for AGWAccessLogs table in Azure Monitor Logs.
 | ServerResponseLatency | real | Latency of the response (in seconds) from the backend server. |
 | ServerRouted | string | The backend server that application gateway routes the request to. |
 | ServerStatus | int | HTTP status code of the backend server. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | SslCipher | string | Cipher suite being used for TLS communication (if TLS is enabled). |
 | SslClientCertificateFingerprint | string | Fingerprint of the SSL client certificate. |
 | SslClientCertificateIssuerName | string | Issuer name of the SSL client certificate. |

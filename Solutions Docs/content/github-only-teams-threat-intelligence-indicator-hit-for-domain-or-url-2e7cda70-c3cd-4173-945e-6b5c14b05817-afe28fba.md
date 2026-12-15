@@ -34,12 +34,14 @@ The following connectors provide data for this content item:
 
 | Connector | Solution |
 |:----------|:---------|
+| [CognyteLuminar](../connectors/cognyteluminar.md) | [CognyteLuminar](../solutions/cognyteluminar.md) |
 | [InfobloxDataConnector](../connectors/infobloxdataconnector.md) | [Infoblox](../solutions/infoblox.md) |
 | [MicrosoftDefenderThreatIntelligence](../connectors/microsoftdefenderthreatintelligence.md) | [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md) |
 | [ThreatIntelligenceTaxii](../connectors/threatintelligencetaxii.md) | [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md) |
 | [ThreatIntelligenceUploadIndicatorsAPI](../connectors/threatintelligenceuploadindicatorsapi.md) | [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md) |
+| [VisionFeedsCCFDefinition](../connectors/visionfeedsccfdefinition.md) | [Elliot by Vision](../solutions/elliot-by-vision.md) |
 
-**Solutions:** [Infoblox](../solutions/infoblox.md), [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md)
+**Solutions:** [CognyteLuminar](../solutions/cognyteluminar.md), [Elliot by Vision](../solutions/elliot-by-vision.md), [Infoblox](../solutions/infoblox.md), [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md)
 
 ---
 

@@ -241,13 +241,17 @@ This table is ingested by the following connectors:
 
 ---
 
-## Parsers Using This Table (2)
+## Parsers Using This Table (6)
 
-### ASIM Parsers (2)
+### ASIM Parsers (6)
 
 | Parser | Schema | Product | Selection Criteria |
 |:-------|:-------|:--------|:-------------------|
+| [ASimAlertEventSalesforceRealTimeEventMonitoring](../asim/asimalerteventsalesforcerealtimeeventmonitoring.md) | AlertEvent | Salesforce Real-Time Event Monitoring |  |
+| [ASimAuditEventSalesforceRealTimeEventMonitoring](../asim/asimauditeventsalesforcerealtimeeventmonitoring.md) | AuditEvent | Salesforce Real-Time Event Monitoring |  |
 | [ASimAuthenticationSalesforceRealTimeEventMonitoring](../asim/asimauthenticationsalesforcerealtimeeventmonitoring.md) | Authentication | Salesforce Real-Time Event Monitoring |  |
+| [ASimFileEventSalesforceRealTimeEventMonitoring](../asim/asimfileeventsalesforcerealtimeeventmonitoring.md) | FileEvent | Salesforce Real-Time Event Monitoring |  |
+| [ASimUserManagementSalesforceRealTimeEventMonitoring](../asim/asimusermanagementsalesforcerealtimeeventmonitoring.md) | UserManagement | Salesforce Real-Time Event Monitoring |  |
 | [ASimWebSessionSalesforceRealTimeEventMonitoring](../asim/asimwebsessionsalesforcerealtimeeventmonitoring.md) | WebSession | Salesforce Real-Time Event Monitoring |  |
 
 ---

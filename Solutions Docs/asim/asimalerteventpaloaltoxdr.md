@@ -46,9 +46,9 @@ The following connectors provide data for this parser:
 
 | Connector | Solution |
 |:----------|:---------|
-| [CortexXDRDataConnector](../connectors/cortexxdrdataconnector.md) | [Cortex XDR](../solutions/cortex-xdr.md) |
+| [CortexXDRDataConnector](../connectors/cortexxdrdataconnector.md) | [Palo Alto Cortex XDR](../solutions/palo-alto-cortex-xdr.md) |
 
-**Solutions:** [Cortex XDR](../solutions/cortex-xdr.md)
+**Solutions:** [Palo Alto Cortex XDR](../solutions/palo-alto-cortex-xdr.md)
 
 ## References
 

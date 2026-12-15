@@ -21,7 +21,7 @@
 | **First Published** | 2026-07-06 |
 | **Last Updated** | 2026-10-26 |
 | **Solution Folder** | [AtlassianOrganizationAudit](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/AtlassianOrganizationAudit) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-atlassianorganizationaudit) · Popularity: 🟢 High (83%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-atlassianorganizationaudit) · Popularity: 🟡 Low (13%) |
 
 The Atlassian Organization Audit solution for Microsoft Sentinel enables ingestion of organization audit events from Atlassian Cloud into Microsoft Sentinel through the Codeless Connector Framework (CCF). It provides comprehensive security monitoring and compliance auditing across Atlassian Cloud products including Jira, Confluence, Bitbucket, Trello, Opsgenie, Statuspage, and Loom. Audit events cover user management, authentication activity, group changes, product access modifications, administrative actions, and policy changes. For more information about the Atlassian Organization Events API, see the official Atlassian documentation: https://developer.atlassian.com/cloud/admin/organization/rest/
 

@@ -8,9 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✗ No |
+| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
+| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -27,27 +27,27 @@
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
-| AuthorizingIntegrationName | string |  |
-| ClientIp | string |  |
-| ClientPrivateLinkId | string |  |
-| Connection | string |  |
-| ErrorCode | string |  |
-| ErrorMessage | string |  |
-| EventId | string |  |
-| EventTimestamp | string |  |
-| EventType | string |  |
-| FirstAuthenticationFactor | string |  |
-| FirstAuthenticationFactorId | string |  |
-| IsSuccess | string |  |
-| LoginDetails | string |  |
-| RelatedEventId | string |  |
-| ReportedClientType | string |  |
-| ReportedClientVersion | string |  |
-| SecondAuthenticationFactor | string |  |
-| SecondAuthenticationFactorId | string |  |
+| AuthorizingIntegrationName | string | Security integration that authorized the sign-in, such as an OAuth or SAML integration. |
+| ClientIp | string | Source IP address the authentication attempt originated from. |
+| ClientPrivateLinkId | string | Private link identifier of the client when the connection arrived over private connectivity. |
+| Connection | string | Named connection used for the authentication attempt. |
+| ErrorCode | string | Snowflake error code returned when authentication failed. |
+| ErrorMessage | string | Reason the authentication attempt failed. |
+| EventId | string | Internal identifier Snowflake assigned to this authentication event. |
+| EventTimestamp | string | Time at which the authentication attempt occurred in Snowflake. |
+| EventType | string | Category of the authentication event, such as LOGIN. |
+| FirstAuthenticationFactor | string | Method used for the first authentication factor, such as PASSWORD or OAUTH_ACCESS_TOKEN. |
+| FirstAuthenticationFactorId | string | Internal identifier of the credential used as the first factor. |
+| IsSuccess | string | Whether the authentication attempt succeeded. |
+| LoginDetails | string | Additional detail Snowflake recorded about the authentication attempt. |
+| RelatedEventId | string | Identifier linking this record to a related authentication event. |
+| ReportedClientType | string | Client application reported by the driver, such as JDBC, ODBC or SNOWFLAKE_UI. |
+| ReportedClientVersion | string | Version of the client application reported by the driver. |
+| SecondAuthenticationFactor | string | Method used for the second factor when multi-factor authentication applies. |
+| SecondAuthenticationFactorId | string | Internal identifier of the credential used as the second factor. |
 | SnowflakeAccountIdentifier | string | Snowflake account identifier configured for this connection; hard-coded on every record so it can be differentiated. |
-| TimeGenerated | datetime |  |
-| UserName | string |  |
+| TimeGenerated | datetime | Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time. |
+| UserName | string | Snowflake user that attempted to authenticate. |
 
 ## Schema References
 

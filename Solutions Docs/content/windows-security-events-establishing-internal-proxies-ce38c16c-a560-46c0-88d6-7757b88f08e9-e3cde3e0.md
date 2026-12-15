@@ -13,7 +13,7 @@ This hunting query helps to detect attempts to create proxies on compromised sys
 | **Type** | Hunting Query |
 | **Solution** | [Windows Security Events](../solutions/windows-security-events.md) |
 | **ID** | `ce38c16c-a560-46c0-88d6-7757b88f08e9` |
-| **Tactics** | CommandandControl |
+| **Tactics** | CommandAndControl |
 | **Techniques** | T1090 |
 | **Required Connectors** | [WindowsSecurityEvents](../connectors/windowssecurityevents.md), [WindowsForwardedEvents](../connectors/windowsforwardedevents.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Windows%20Security%20Events/Hunting%20Queries/InternalProxies.yaml) |

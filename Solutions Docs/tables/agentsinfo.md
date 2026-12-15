@@ -24,14 +24,14 @@ Information about AI agents and their properties from various platforms
 - [Schema References](#schema-references)
 - [Content Items](#content-items-using-this-table)
 
-## Schema (40 columns)
+## Schema (41 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/agentsinfo)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AgentId | string | Unique identifier for the agent |
 | Availability | string | The deployment scope of the agent (that is, whether deployed to all users, specific groups, or individual users). |
 | Capabilities | dynamic | The intents, actions, skills, and orchestrations of the agent. |
@@ -53,6 +53,7 @@ Information about AI agents and their properties from various platforms
 | McpServers | dynamic | The Model Context Protocol (MCP) servers connected to the agent, including server URLs and credential configuration. |
 | Memory | dynamic | The agent's declarative memory store configuration. |
 | Model | string | The AI model powering the agent. |
+| Name | string | Display name of the agent. |
 | ObservabilityID | dynamic | Unique identifier used to correlate the agent with its usage and activity data in Microsoft Agent 365. |
 | Owners | dynamic | Primary owners of the agent. |
 | Permissions | dynamic | Permissions record of the agent, including those that have been requested and granted, their approval state, and consent enumeration. |
@@ -62,7 +63,7 @@ Information about AI agents and their properties from various platforms
 | SharedWith | dynamic | The users and security groups the agent has been shared with. |
 | Skills | dynamic | Skills attached to the agent. |
 | SourceAgentId | string | Native identifier assigned by the platform where the agent originated. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Date and time the event was recorded by the MDE agent on the endpoint. |
 | Timestamp | datetime | Date and time the agent information was recorded. |

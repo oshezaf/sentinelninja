@@ -47,7 +47,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.0.2</td>
+  <td style="text-align:left">3.2.2</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -59,7 +59,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-03-06</td>
+  <td style="text-align:left">2026-12-07</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -67,11 +67,17 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-gkelogs-api">Azure Marketplace</a> · Popularity: 🟡 Low (25%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-gkelogs-api">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
 </tr>
 </tbody>
 </table>
 <p>The Google Cloud Platform (GCP) Kubernetes Engine data connector allows you to monitor containerized applications, track performance metrics, and detect potential threats across your GKE environment.</p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#additional-documentation">Additional Documentation</a></li>
+</ul>
 <h2 id="data-connectors">Data Connectors</h2>
 <p>This solution provides <strong>1 data connector(s)</strong>:</p>
 <ul>
@@ -120,6 +126,19 @@
 </tr>
 </tbody>
 </table>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Google%20Kubernetes%20Engine/README.md">Google Kubernetes Engine/README.md</a></em></p>
+</blockquote>
+<h1 id="google-kubernetes-engine-for-microsoft-sentinel">Google Kubernetes Engine for Microsoft Sentinel</h1>
+<p>The GKE connector uses <strong>one collector per Pub/Sub subscription</strong> and a shared DCR input (<code>Custom-GKELogs</code>) to route logs to six existing Log Analytics tables. See the <a href="DESIGN.html">one-page design report</a> for the architecture, migration tradeoffs, and lab evidence.</p>
+<h2 id="prepare-a-test-deployment">Prepare a test deployment</h2>
+<ol>
+<li>Use a non-production GKE cluster and a lab Log Analytics workspace. For an existing connector, keep the GCP sink, topic, subscription, and identity. In Sentinel, install the updated content, disconnect all legacy collectors for that subscription, and connect one <strong>GKE Logs Collector</strong> to the existing subscription. Verify that the connected collector targets the updated DCR and <code>Custom-GKELogs</code>. Do not pull from the connector's subscription to test it.</li>
+<li>In Google Cloud Console, select the cluster's project. Go to <strong>IAM &amp; Admin &gt; Audit Logs</strong>, select <strong>Kubernetes Engine API</strong>, enable <strong>Admin Read</strong> and <strong>Data Read</strong>, and save. <strong>Data Write</strong> is not needed for this test. Make sure the test identity is not exempt from those audit types. Go to <strong>Kubernetes Engine &gt; Clusters &gt; your cluster &gt; Details &gt; Features &gt; Logging</strong>. Retain existing settings and enable <strong>System, Workload, API server, Scheduler, Controller manager</strong>, and <strong>HPA decision</strong> logs as needed. Review <a href="https://docs.cloud.google.com/kubernetes-engine/docs/how-to/view-logs">GKE logs</a> and the <a href="https://docs.cloud.google.com/kubernetes-engine/docs/how-to/view-horizontalpodautoscaling-events">HPA logging requirements</a> first: changing control-plane logging can restart the control plane, and extra logging can incur costs.</li>
+<li>Give the account that will run <code>gcloud logging read</code> access to Data Access logs. In the project that stores the logs, an IAM administrator can use <strong>IAM &amp; Admin &gt; IAM &gt; Grant access</strong> to grant <strong>Private Logs Viewer</strong> (<code>roles/logging.privateLogViewer</code>) for <code>_Default</code> log storage, or provide access to an approved filtered log view instead. This is separate from the connector identity and from enabling audit logging. See <a href="https://docs.cloud.google.com/logging/docs/access-control">Cloud Logging IAM</a>.</li>
+<li>After audit settings propagate, run the <a href="../../index.html">connector test runbook</a> to generate fresh GKE activity and verify the actual Log Analytics rows. Enabling audit logging does not backfill old events.</li>
+</ol>
 <h2 id="release-notes">Release Notes</h2>
 <table>
 <thead>
@@ -130,6 +149,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.2.2</td>
+  <td>03-12-2026</td>
+  <td>Updated the GKE <strong>Data Connector</strong> to use one collector per Pub/Sub subscription, route logs to the six existing tables, and populate <code>GKEAudit.logName</code> for new records. Disconnect legacy collectors before connecting the replacement; the connector UI warns against subscription sharing and recommends using the provided Terraform scripts.</td>
+</tr>
 <tr>
   <td>3.0.2</td>
   <td>27-02-2026</td>

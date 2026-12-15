@@ -20,14 +20,14 @@ This content item queries data from the following tables:
 |:------|:-------------|:---------------:|:-------------:|:---------:|
 | [`AWSCloudTrail`](../tables/awscloudtrail.md) |  | ✓ | ✓ | ✓ |
 | [`AuditLogs`](../tables/auditlogs.md) | `AdditionalDetails contains "fraud"` | ✓ | ✗ | ✓ |
-| [`AzureActivity`](../tables/azureactivity.md) |  | ✗ | ✗ | ✗ |
+| [`AzureActivity`](../tables/azureactivity.md) | `OperationName == "Consent to application"`<br>`OperationName == "Disable Strong Authentication"`<br>`OperationName contains "password"` | ✗ | ✗ | ✗ |
 | [`BehaviorAnalytics`](../tables/behavioranalytics.md) |  | ✓ | ✗ | ✗ |
 | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |  | ✓ | ✓ | ✓ |
 | [`DeviceLogonEvents`](../tables/devicelogonevents.md) |  | ✓ | ✗ | ✓ |
 | [`DnsEvents`](../tables/dnsevents.md) | `ResultCode == "0"` | ✓ | ✗ | ✓ |
 | [`HuntingBookmark`](../tables/huntingbookmark.md) |  | ✓ | ✗ | ✗ |
 | [`IdentityInfo`](../tables/identityinfo.md) |  | ✓ | ✗ | ✓ |
-| [`OfficeActivity`](../tables/officeactivity.md) | `Operation in "New-InboxRule,Set-Mailbox"`<br>`OperationName == "Consent to application"`<br>`OperationName == "Disable Strong Authentication"`<br>`OperationName contains "password"` | ✓ | ✗ | ✓ |
+| [`OfficeActivity`](../tables/officeactivity.md) | `Operation in "New-InboxRule,Set-Mailbox"` | ✓ | ✗ | ✓ |
 | [`Operation`](../tables/operation.md) |  | ✗ | ✗ | ✗ |
 | [`ProtectionStatus`](../tables/protectionstatus.md) |  | ✓ | ✗ | ✗ |
 | [`SecurityAlert`](../tables/securityalert.md) |  | ✓ | ✗ | ✓ |

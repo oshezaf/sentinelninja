@@ -14,12 +14,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Cloud Security |
-| **Version** | 3.2.2 |
+| **Version** | 3.2.5 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2023-09-11 |
-| **Last Updated** | 2026-10-26 |
+| **Last Updated** | 2026-12-11 |
 | **Solution Folder** | [Google Cloud Platform Security Command Center](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Google%20Cloud%20Platform%20Security%20Command%20Center) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-gcpscclogs-api) · Popularity: 🟡 Low (42%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-gcpscclogs-api) · Popularity: ⚪ Very Low (0%) |
 
 The Google Cloud Platform (GCP) Security Command Center is a comprehensive security and risk management platform for Google Cloud, ingested from Sentinel's connector. It offers features such as asset inventory and discovery, vulnerability and threat detection, and risk mitigation and remediation to help you gain insight into your organization's security and data attack surface. This integration enables you to perform tasks related to findings and assets more effectively.
 
@@ -45,16 +45,17 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`GoogleCloudSCC`](../tables/googlecloudscc.md) | [Google Security Command Center](../connectors/googlesccdefinition.md) | Analytics, Hunting |
+| [`GoogleCloudSCC`](../tables/googlecloudscc.md) | [Google Security Command Center](../connectors/googlesccdefinition.md) | Analytics, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **10 content item(s)**:
+This solution includes **11 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 5 |
 | Hunting Queries | 5 |
+| Workbooks | 1 |
 
 ### Analytic Rules
 
@@ -76,10 +77,19 @@ This solution includes **10 content item(s)**:
 | [Identify GCP User-Managed Service Account Keys](../content/google-cloud-platform-security-command-center-identify-gcp-user-managed-service-account-keys-47375801-ba85-4296-a548-7d748e3c7601-2fe8ed87.md) | CredentialAccess | [`GoogleCloudSCC`](../tables/googlecloudscc.md) |
 | [Identify Public GCP Storage Buckets](../content/google-cloud-platform-security-command-center-identify-public-gcp-storage-buckets-86b3c2e5-9f44-4f7a-9d2d-2f1a3b4c5d6e-443b5d30.md) | Exfiltration, Discovery | [`GoogleCloudSCC`](../tables/googlecloudscc.md) |
 
+### Workbooks
+
+| Name | Tables Used |
+|:-----|:------------|
+| [GCPSecurityCommandCenter](../content/google-cloud-platform-security-command-center-gcpsecuritycommandcenter-9721ba4c.md) | [`GoogleCloudSCC`](../tables/googlecloudscc.md) |
+
 ## Release Notes
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                             |
 |-------------|--------------------------------|------------------------------------------------|
+| 3.2.5       | 03-12-2026                     | Added CCF **Data Connector** source files (`GoogleSCC_CCP`), migrated **Workbook** to Defender XDR (`XDR Workbooks/GCPSecurityCommandCenter.json`), and synchronized V3.1 hybrid package for version 3.2.5. |
+| 3.2.4       | 01-12-2026                     | Updated **Data Connector** to CCF (`GoogleSCC_CCP`), restoring workspace resource ID and deployment-context parameter definitions from package 3.0.7 to fix undefined ARM references. Added **Workbook** for unified monitoring and visibility. |
+| 3.2.3       | 19-11-2026                     | Updated Data Connector UI type from static to generic. |
 | 3.2.2       | 22-10-2026                     | Added Defender XDR custom detections and V3.1 hybrid solution package. |
 | 3.0.7       | 11-11-2025                     | Add New **Analytic Rules** and **Hunting Queries** |
 | 3.0.6       | 12-11-2024                     | Modified datatype query for **Data Connector** |

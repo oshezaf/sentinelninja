@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malanta - Enrich incident &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="malanta---enrich-incident">Malanta - Enrich incident</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<p>Adds Malanta context to a Microsoft Sentinel incident, from the live Malanta API: for each IP, domain, URL host and host FQDN (up to 20, de-duplicated), the verdict, score band, IOPA/IOC classes, first and last observed times and source-provided attribution; the infrastructure clusters it belongs to (type, confidence, status, actor names, members) and which other members your DNS, network, web and Defender for Endpoint data shows contact with; and, for domains, the latest DNS records, WHOIS regi</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Playbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Malanta%20Pre-Attack%20Intelligence%20%26%20Prevention/Playbooks/Malanta-EnrichIncident/azuredeploy.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="logic-app-connectors">Logic App Connectors</h2>
+<p>This playbook uses <strong>2</strong> Logic App connectors / built-in actions:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector / Action</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:center">Connections</th>
+  <th style="text-align:center">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">6</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/builtin-http.html"><code>http</code></a></td>
+  <td style="text-align:left">Built-in</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">14</td>
+</tr>
+</tbody>
+</table>
+<details><summary>Action parameters (URLs, paths, function IDs)</summary>
+
+<h4 id="azuresentinel"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Entities_-_Get_IPs</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/entities/ip</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Entities_-_Get_DNS</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/entities/dnsresolution</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Entities_-_Get_URLs</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/entities/url</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Entities_-_Get_Hosts</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/entities/host</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Post_comment</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_tag</td>
+  <td style="text-align:left">put</td>
+  <td style="text-align:left"><code>/Incidents</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="http"><a href="../logic-apps/builtin-http.html"><code>http</code></a> (Built-in)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_Malanta_API_key</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('KeyVaultSecretAddress')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Already_enriched</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('LogQueryEndpoint')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">IP_reputation</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/ips/@{encodeUriComponent(items('For_each_entity')?['value'])}/reputation</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Domain_reputation</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/domains/@{encodeUriComponent(variables('LookupName'))}/reputation</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Clusters_call</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/clusters?indicator=@{encodeUriComponent(variables('LookupName'))}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Sightings_query</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('LogQueryEndpoint')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">DNS_call</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/domains/@{encodeUriComponent(variables('LookupName'))}/dns-records</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Whois_call</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/domains/@{encodeUriComponent(variables('LookupName'))}/whois</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Certificates_call</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/domains/@{encodeUriComponent(variables('LookupName'))}/certificates?history=true&amp;limit=1</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Cohosted_call</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/domains/@{encodeUriComponent(variables('LookupName'))}/co-hosted-domains?limit=100</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Cohosted_reputation</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/domains/reputation</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Repos_call</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/domains/@{encodeUriComponent(variables('LookupName'))}/code-repos?include_evidence=false&amp;limit=20</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Repos_reputation</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('MalantaBaseUrl')}/code-repos/reputation</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Write_audit</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('AuditEndpoint')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Malanta%20Pre-Attack%20Intelligence%20%26%20Prevention/Playbooks/Malanta-EnrichIncident/readme.md">Malanta-EnrichIncident/readme.md</a></em></p>
+</blockquote>
+<p>Adds Malanta context to a Microsoft Sentinel incident, in one comment per run.</p>
+<p>For each domain, URL host and public IP address in the incident (up to <code>MaxEntities</code>, default 20, de-duplicated, domains first), the comment shows, from the live Malanta API:</p>
+<ul>
+<li><strong>Verdict:</strong> verdict and score band, IOPA/IOC classes, first observed, last observed and last classified times, and source-provided attribution (Malanta <code>apt_names</code>).</li>
+<li><strong>Clusters</strong> (up to 3; infrastructure groupings, not actors): type, class, confidence, status, member count, actor names, and the first members with their classes (<code>MaxClusterMembers</code>, default 5). IP addresses have clusters too.</li>
+<li><strong>Seen in your environment:</strong> which other members of those clusters appear in your DNS (ASIM), web and network sessions (ASIM) and Defender for Endpoint network events in the last <code>SightingDays</code> days (default 14; 0 turns it off), with the number of hosts and the last date.</li>
+<li>For domains (<code>IncludeInfrastructure</code>, on by default):<ul>
+<li><strong>DNS:</strong> Malanta's latest A, AAAA, CNAME, NS and MX records, with the date last seen.</li>
+<li><strong>WHOIS:</strong> registration date, expiry, registrar and name servers. Registrant contacts are never shown.</li>
+<li><strong>Certificate:</strong> the latest certificate Malanta observed (subject, issuer, validity, number of SAN names, self-signed, SHA-256 fingerprint), marked if expired. The SHA-256 fingerprint can be searched in public Certificate Transparency logs and in Malanta's API.</li>
+<li><strong>Co-hosted domains:</strong> how many domains share the domain's IP addresses, and how many of the first 100 Malanta flags, with examples.</li>
+</ul>
+</li>
+<li><strong>Malicious code repositories</strong> (<code>IncludeCodeRepos</code>, on by default): public repositories that contain the domain and that Malanta's repository verdict flags as malicious. Repositories that merely mention the domain (for example blocklists) are counted but not listed.</li>
+</ul>
+<p>Each section says &quot;n/a (HTTP ...)&quot; when a lookup fails, and the comment ends with the time of the lookup. The same details are written to <code>MalantaPlaybookAudit_CL</code> (<code>Detail</code>) for the workbook and hunting.</p>
+<ul>
+<li><strong>Subdomains:</strong> Malanta answers for registrable domains. When a subdomain is rejected, the playbook strips one label at a time (up to four) and labels the result as an apex-level verdict.</li>
+<li><strong>UNKNOWN</strong> is shown as &quot;not flagged by Malanta&quot;, never as benign.</li>
+<li><strong>Re-runs:</strong> entities already enriched for the incident are skipped (from <code>MalantaPlaybookAudit_CL</code>), so re-runs don't repeat comments; a lookup that failed is tried again on the next run.</li>
+<li><strong>What leaves your tenant:</strong> only domains and public IP addresses. Private, loopback, link-local and carrier-grade NAT addresses and single-label names are never sent to Malanta, and neither are your machines' host names unless you turn on <code>IncludeHostNames</code>.</li>
+<li><strong>Run history:</strong> the Malanta API key never appears in it, but the lookup results the playbook copies into its comment, variables and audit rows do. They are Malanta intelligence (TLP:AMBER): give access to the playbook's run history as you would to the incidents.</li>
+<li>The comment starts with a TLP banner and is capped at 30,000 characters.</li>
+<li>The playbook tags the incident <code>Malanta-Enriched</code> and never closes or downgrades an incident.</li>
+<li><strong>Malanta API calls per domain:</strong> up to 9 read-only calls (reputation, clusters, DNS records, WHOIS, certificates, co-hosted domains, code repositories, and two batch reputation checks), plus up to 4 more reputation lookups when a subdomain is reduced to its registrable domain; about 10-25 seconds per domain.</li>
+</ul>
+<h2 id="audit-record">Audit record (<code>MalantaPlaybookAudit_CL</code>, <code>Action == &quot;enrich&quot;</code>)</h2>
+<p>One row per entity and run. <code>Result</code> is the Malanta verdict (or <code>HTTP &lt;code&gt;</code> when the lookup failed); <code>Detail</code> holds:</p>
+<table>
+<thead>
+<tr>
+  <th>Field</th>
+  <th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>lookupName</code></td>
+  <td>The name looked up: the entity itself, or the registrable domain of a host name</td>
+</tr>
+<tr>
+  <td><code>status</code></td>
+  <td>HTTP status of the reputation lookup</td>
+</tr>
+<tr>
+  <td><code>tlp</code></td>
+  <td>The playbook's <code>TlpLevel</code> (for example <code>AMBER</code>): the handling level for this record and anything copied from it</td>
+</tr>
+<tr>
+  <td><code>scoreBand</code>, <code>labels</code></td>
+  <td>Malanta score band and classes (IOPA, IOC)</td>
+</tr>
+<tr>
+  <td><code>clusters</code></td>
+  <td>Up to 3 clusters: <code>id</code>, <code>type</code>, <code>class</code>, <code>confidenceBand</code>, <code>members</code> (count), <code>actors</code> (source-provided actor names), <code>membersShown</code> (the listed members: <code>value</code>, <code>labels</code>)</td>
+</tr>
+<tr>
+  <td><code>seenMembers</code></td>
+  <td>Other members of those clusters seen in your logs: one <code>[member, hosts, sources, lastSeen]</code> entry each (<code>sources</code> like <code>DNS/Defender</code>, <code>lastSeen</code> as yyyy-MM-dd)</td>
+</tr>
+<tr>
+  <td><code>seenStatus</code></td>
+  <td>The search behind <code>seenMembers</code>: <code>ok</code> (ran; an empty list means none seen), <code>failed</code> (the query failed), <code>not run</code> (no other members, or <code>SightingDays</code> is 0)</td>
+</tr>
+<tr>
+  <td><code>dnsRecords</code></td>
+  <td>Malanta's latest A, AAAA, CNAME, NS and MX records, as <code>TYPE value</code></td>
+</tr>
+<tr>
+  <td><code>registeredAt</code></td>
+  <td>WHOIS registration date</td>
+</tr>
+</tbody>
+</table>
+<p><em>[Content truncated...]</em></p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="playbooks.html">Back to Playbooks</a> · <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Back to Malanta Pre-Attack Intelligence &amp; Prevention</a></p>
+
+</div>
+
+</body>
+</html>

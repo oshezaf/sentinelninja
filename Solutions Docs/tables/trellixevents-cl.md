@@ -18,7 +18,7 @@
 - [Connectors](#connectors)
 - [Parsers](#parsers-using-this-table)
 
-## Schema (43 columns)
+## Schema (44 columns)
 
 **Source:** [Connector definition](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Trellix%5CData%20Connectors%5CTrellix_CCF/TrellixEvents_Table.json)
 
@@ -67,6 +67,7 @@
 | ThreatType | string | Type of the threat. |
 | TimeGenerated | datetime | The timestamp (in UTC) when the event was generated. |
 | Timestamp | datetime | Timestamp of the event. |
+| TrellixApiBaseUrl | string | Base URL of the Trellix instance that produced the event. |
 
 ## Schema References
 

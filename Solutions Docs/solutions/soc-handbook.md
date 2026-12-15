@@ -16,12 +16,12 @@
 | **Support Tier** | Community |
 | **Support Link** | [https://github.com/Azure/Azure-Sentinel/issues](https://github.com/Azure/Azure-Sentinel/issues) |
 | **Categories** | Security - Others |
-| **Version** | 3.0.7 |
+| **Version** | 3.2.3 |
 | **Author** | Community |
 | **First Published** | 2022-11-30 |
-| **Last Updated** | 2026-01-15 |
+| **Last Updated** | 2026-12-11 |
 | **Solution Folder** | [SOC Handbook](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SOC%20Handbook) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/microsoftsentinelcommunity.azure-sentinel-solution-sochandbook) · Rating: ★★★★★ 5.0/5 (1 ratings) · Popularity: 🔵 Medium (68%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/microsoftsentinelcommunity.azure-sentinel-solution-sochandbook) · Rating: ★★★★★ 5.0/5 (1 ratings) · Popularity: ⚪ Very Low (2%) |
 
 The SOC Handbook solution for Microsoft Sentinel provides a collection of resources that enable and empower SOC Analysts to get better visibility and understanding of point-in-time security posture of organizational resources.
 
@@ -48,11 +48,11 @@ This solution queries **26 table(s)** from its content items:
 | [`AWSCloudTrail`](../tables/awscloudtrail.md) | Workbooks |
 | [`AuditLogs`](../tables/auditlogs.md) | Workbooks |
 | [`AzureActivity`](../tables/azureactivity.md) | Workbooks |
-| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Workbooks |
 | [`CommonSecurityLog`](../tables/commonsecuritylog.md) | Workbooks |
 | [`DeviceEvents`](../tables/deviceevents.md) | Workbooks |
 | [`DeviceLogonEvents`](../tables/devicelogonevents.md) | Workbooks |
 | [`DnsEvents`](../tables/dnsevents.md) | Workbooks |
+| [`Heartbeat`](../tables/heartbeat.md) | Workbooks |
 | [`HuntingBookmark`](../tables/huntingbookmark.md) | Workbooks |
 | [`OfficeActivity`](../tables/officeactivity.md) | Workbooks |
 | [`Operation`](../tables/operation.md) | Workbooks |
@@ -100,7 +100,7 @@ This solution includes **13 content item(s)**:
 | [AnomaliesVisualization](../content/soc-handbook-anomaliesvisualization-8cb75567.md) | *Internal use:*<br>[`Anomalies`](../tables/anomalies.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
 | [AnomalyData](../content/soc-handbook-anomalydata-44d72d0f.md) | [`HuntingBookmark`](../tables/huntingbookmark.md)<br>*Internal use:*<br>[`Anomalies`](../tables/anomalies.md)<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
 | [AttackSurfaceReduction](../content/soc-handbook-attacksurfacereduction-52743d4b.md) | [`DeviceEvents`](../tables/deviceevents.md) |
-| [AzureSentinelCost](../content/soc-handbook-azuresentinelcost-81caaf3b.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`Usage`](../tables/usage.md) |
+| [AzureSentinelCost](../content/soc-handbook-azuresentinelcost-81caaf3b.md) | [`Heartbeat`](../tables/heartbeat.md)<br>[`Usage`](../tables/usage.md) |
 | [AzureSentinelSecurityAlerts](../content/soc-handbook-azuresentinelsecurityalerts-8f5f1c6c.md) | *Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) |
 | [IncidentOverview](../content/soc-handbook-incidentoverview-c120b199.md) | *Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
 | [IntsightsIOCWorkbook](../content/soc-handbook-intsightsiocworkbook-5df8c818.md) | [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) |
@@ -114,6 +114,9 @@ This solution includes **13 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                                  |
 |-------------|--------------------------------|-------------------------------------------------------------------------------------|
+| 3.2.3       | 06-11-2026                     | Updated the *AzureSentinelCost* **Workbook** (version 1.6.0) and corresponding Defender **XDR Workbook** with default-on Help tips, read-only retention planning, clearer cost and eligibility guidance, accurate partial-window usage allocation, UTC-day grant caps, and improved data-lake and commitment-tier estimates. |
+| 3.2.2       | 20-04-2026                     | Added Defender **XDR Workbooks** (*AnomaliesVisualization*, *AttackSurfaceReduction*, *AzureSentinelCost*, *AzureSentinelSecurityAlerts*, *IntsightsIOCWorkbook*, *MITREAttack*, and *SecurityOperationsEfficiency*) and repackaged **Solution** with V3.1. |
+| 3.0.8       | 31-08-2026                     | Reorganized *AzureSentinelCost* **Workbook** into collapsible sections and added Free Sentinel Data, Retention, Commitment Tier, and Data Lake cost estimates. Charts now scale their time grain to the selected range, license grants are prorated per interval, the commitment tier recommendation is withheld with a countdown until 31 days of data are available, and Logic App scoping was corrected to use explicit resource IDs.|
 | 3.0.7       | 21-07-2026                     | Fixed bugs in *AnalyticsEfficiency* **Workbook** (typo fixes, added MITRE ATT&CK tactics, removed hardcoded timeContext overrides), rebranded 'Azure Sentinel' to 'Microsoft Sentinel' across *SentinelCentral*, *AzureSentinelSecurityAlerts*, and *AnalyticsEfficiency* **Workbooks**, fixed layout issues in *IntsightsIOCWorkbook*, and updated *MITREAttack* **Workbook** tactic mappings.|
 | 3.0.6       | 13-01-2026                     | Updated *IncidentOverview* **Workbook** to correct the incident render issue by using ProviderIncidentId with IncidentNumber|
 | 3.0.5       | 24-09-2025                     | Updated *SecurityOperationsEfficiency* to fix Mean time to triage |

@@ -52,7 +52,7 @@
 <li><a href="#content-items-using-this-table">Content Items</a></li>
 <li><a href="#parsers-using-this-table">Parsers</a></li>
 </ul>
-<h2 id="schema">Schema (44 columns)</h2>
+<h2 id="schema">Schema (46 columns)</h2>
 <p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ZoomReports%5CData%20Connectors%5CZoomReports_ccf/table_ZoomV2.json">Connector definition</a></p>
 <table id="schema-table">
 <thead>
@@ -66,7 +66,7 @@
 <tr>
   <td style="text-align:left">Action</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Action</td>
+  <td style="text-align:left">Operation performed by the user, as reported by Zoom.</td>
 </tr>
 <tr>
   <td style="text-align:left">ActivityType</td>
@@ -89,9 +89,14 @@
   <td style="text-align:left">The client interface type using which the activity was performed</td>
 </tr>
 <tr>
+  <td style="text-align:left">ConnectionName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Configured connection name; empty for legacy connections.</td>
+</tr>
+<tr>
   <td style="text-align:left">CountryName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Country name</td>
+  <td style="text-align:left">Country associated with the dial-in number in the telephony report.</td>
 </tr>
 <tr>
   <td style="text-align:left">CreateTime</td>
@@ -161,7 +166,7 @@
 <tr>
   <td style="text-align:left">IpAddress</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">IP address</td>
+  <td style="text-align:left">Network address recorded by Zoom for the user activity.</td>
 </tr>
 <tr>
   <td style="text-align:left">LastClientVersion</td>
@@ -181,7 +186,7 @@
 <tr>
   <td style="text-align:left">MeetingMinutes</td>
   <td style="text-align:left">real</td>
-  <td style="text-align:left">Meeting minutes</td>
+  <td style="text-align:left">Total meeting duration in minutes reported by Zoom for the host.</td>
 </tr>
 <tr>
   <td style="text-align:left">Meetings</td>
@@ -191,7 +196,7 @@
 <tr>
   <td style="text-align:left">MeetingType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Meeting type</td>
+  <td style="text-align:left">Zoom classification of the meeting associated with the telephony record.</td>
 </tr>
 <tr>
   <td style="text-align:left">NewUsers</td>
@@ -251,7 +256,7 @@
 <tr>
   <td style="text-align:left">TimeGenerated</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left">Time generated</td>
+  <td style="text-align:left">UTC timestamp assigned when the record is processed by the ingestion transform.</td>
 </tr>
 <tr>
   <td style="text-align:left">Total</td>
@@ -282,6 +287,11 @@
   <td style="text-align:left">Version</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">Zoom client version of the user</td>
+</tr>
+<tr>
+  <td style="text-align:left">ZoomAccountId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Configured Zoom account ID; empty for legacy connections.</td>
 </tr>
 </tbody>
 </table>

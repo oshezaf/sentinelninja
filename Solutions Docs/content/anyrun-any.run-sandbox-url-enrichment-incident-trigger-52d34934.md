@@ -61,7 +61,7 @@ This playbook uses **3** Logic App connectors / built-in actions:
 
 # ANY.RUN — Sandbox URL
 
-![ANY.RUN](https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/ANYRUN.svg)
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/ANYRUN.svg" width="200"/>
 
 ## Summary
 
@@ -154,8 +154,6 @@ Description of the default parameters:
 | auto_confirm_uac | Enables automatic confirmation of Windows UAC requests (changing this is not recommended). |
 
 > Note:  
-> You can add more parameters for analysis. To see the full list of available parameters and their values, visit our [API documentation](https://any.run/api-documentation/).
-
 
 *[Content truncated...]*
 

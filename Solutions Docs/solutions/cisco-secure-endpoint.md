@@ -16,10 +16,10 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Threat Protection,Networking |
-| **Version** | 3.0.2 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2021-10-28 |
-| **Last Updated** | 2022-02-02 |
+| **Last Updated** | 2026-11-03 |
 | **Solution Folder** | [Cisco Secure Endpoint](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cisco%20Secure%20Endpoint) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-ciscosecureendpoint) · Rating: ★★★★★ 5.0/5 (1 ratings) · Popularity: ⚪ Very Low (0%) |
 
@@ -118,8 +118,9 @@ This solution includes **23 content item(s)**:
 
 ## Release Notes
 
-| **Version** | **Date Modified (DD-MM-YYYY)**| **ChangeHistory**                             |
-|-------------|-------------------------------|-----------------------------------------------|
+| **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                            |
+|-------------|--------------------------------|-----------------------------------------------|
+| 3.2.2       | 28-10-2026                     | Migrated 11 Analytic Rules to XDR Detections and 1 Workbook to XDR Workbooks. |
 | 3.0.2       | 14-08-2025                    | Cisco Secure Endpoint **CCF Connector** moving to GA. |
 | 3.0.1       | 23-06-2025                    | Adding a new **CCF Data Connector** - *Cisco Secure Endpoint*  and updated the **Parser** to handle the newly introduced table.  	   |
 | 3.0.0       | 28-08-2024                    | Updated the python runtime version to 3.11.    |

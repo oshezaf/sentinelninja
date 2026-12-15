@@ -23,6 +23,7 @@ Reference for DataverseActivity table in Azure Monitor Logs.
 - [Schema References](#schema-references)
 - [Additional Information](#additional-information)
 - [Solutions](#solutions)
+- [Connectors](#connectors)
 - [Content Items](#content-items-using-this-table)
 
 ## Schema (32 columns)
@@ -32,7 +33,7 @@ Reference for DataverseActivity table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | ClientIp | string | The IP address of the device that was used when the activity was logged. |
 | CorrelationId | string | A unique value used to associate related rows. |
 | CrmOrganizationUniqueName | string | Unique name of the organization. |
@@ -53,7 +54,7 @@ Reference for DataverseActivity table in Azure Monitor Logs.
 | ServiceContextIdType | string | Application defined token to define context use. |
 | ServiceName | string | Name of the Service generating the log. |
 | SourceRecordId | string | Unique identifier of an audit record. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | SystemUserId | string | Unique identifier of the user GUID in the organization. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The date and time in (UTC) when the user performed the activity. |
@@ -80,6 +81,14 @@ This table is used by the following solutions:
 
 - [Microsoft Business Applications](../solutions/microsoft-business-applications.md)
 
+## Connectors (1)
+
+This table is ingested by the following connectors:
+
+| Connector | Selection Criteria |
+|:----------|:-------------------|
+| [Microsoft Dataverse](../connectors/dataverse.md) |  |
+
 ---
 
 ## Content Items Using This Table (38)
@@ -92,7 +101,7 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [Dataverse - Anomalous application user activity](../content/microsoft-business-applications-dataverse-anomalous-application-user-activity-0820da12-e895-417f-9175-7c256fcfb33e-25e83157.md) |  |
 | [Dataverse - Audit log data deletion](../content/microsoft-business-applications-dataverse-audit-log-data-deletion-f1634822-b7e9-44f5-95ac-fa4a04f14513-cd7a11d3.md) | `Message in "DeleteAuditData,DeleteRecordChangeHistory"` |
-| [Dataverse - Audit logging disabled](../content/microsoft-business-applications-dataverse-audit-logging-disabled-ea07523b-e6b8-469b-9e25-cdef1ae6fb45-1a78c3d9.md) | `Message in "Update,UpdateAuditSettings"` |
+| [Dataverse - Audit logging disabled](../content/microsoft-business-applications-dataverse-audit-logging-disabled-ea07523b-e6b8-469b-9e25-cdef1ae6fb45-1a78c3d9.md) | `Message in "Disable Organization Audit,Update,UpdateAuditSettings"` |
 | [Dataverse - Bulk record ownership re-assignment or sharing](../content/microsoft-business-applications-dataverse-bulk-record-ownership-re-assignment-or-sharing-6e480329-84bc-409a-b97b-22e8102af3ca-962cb9c9.md) | `Message in "Assign,GrantAccess,ModifyAccess"` |
 | [Dataverse - Export activity from terminated or notified employee](../content/microsoft-business-applications-dataverse-export-activity-from-terminated-or-notified-employee-0881b209-62c9-4b15-9f9a-e0c1d1b1eb7b-d925cc5f.md) |  |
 | [Dataverse - Hierarchy security manipulation](../content/microsoft-business-applications-dataverse-hierarchy-security-manipulation-2df0adf5-92a8-4ee0-a123-3eb5be1eed02-f5cc5237.md) |  |
@@ -152,7 +161,7 @@ References by type: 0 connectors, 17 content items, 0 ASIM parsers, 0 other pars
 | `Message == "UserSignIn"` | - | 4 | - | - | **4** |
 | `EntityName == "organization"`<br>`Message == "Update"` | - | 2 | - | - | **2** |
 | `Message in "DeleteAuditData,DeleteRecordChangeHistory"` | - | 1 | - | - | **1** |
-| `Message in "Update,UpdateAuditSettings"` | - | 1 | - | - | **1** |
+| `Message in "Disable Organization Audit,Update,UpdateAuditSettings"` | - | 1 | - | - | **1** |
 | `Message in "Assign,GrantAccess,ModifyAccess"` | - | 1 | - | - | **1** |
 | `Message == "BulkDelete"` | - | 1 | - | - | **1** |
 | `Message == "Update"` | - | 1 | - | - | **1** |
@@ -186,6 +195,7 @@ References by type: 0 connectors, 17 content items, 0 ASIM parsers, 0 other pars
 | `Create` | - | 2 | - | - | **2** |
 | `DeleteAuditData` | - | 1 | - | - | **1** |
 | `DeleteRecordChangeHistory` | - | 1 | - | - | **1** |
+| `Disable Organization Audit` | - | 1 | - | - | **1** |
 | `UpdateAuditSettings` | - | 1 | - | - | **1** |
 | `Assign` | - | 1 | - | - | **1** |
 | `GrantAccess` | - | 1 | - | - | **1** |

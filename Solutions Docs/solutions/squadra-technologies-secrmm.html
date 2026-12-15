@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.0.0</td>
+  <td style="text-align:left">3.2.2</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -60,7 +60,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-01-19</td>
+  <td style="text-align:left">2026-12-14</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -80,15 +80,19 @@
 <li><a href="#content-items">Content Items</a></li>
 </ul>
 <h2 id="data-connectors">Data Connectors</h2>
-<p>This solution provides <strong>1 data connector(s)</strong>:</p>
+<p>This solution provides <strong>1 data connector(s)</strong> (plus 1 discovered⚠️):</p>
 <ul>
-<li><a href="../connectors/squadratechnologiessecrmm.html">Squadra Technologies secRMM</a> 🔶</li>
+<li><a href="../connectors/squadratechnologiessecrmm.html">Squadra Technologies secRMM</a> ⚠️ 🔶</li>
+<li><a href="../connectors/squadratechnologiessecrmmpush.html">Squadra Technologies secRMM (via Codeless Connector Framework)</a> 🔶</li>
 </ul>
+<blockquote>
+<p>🔍 <strong>Discovered:</strong> This item was discovered by scanning the solution folder but is not listed in the Solution JSON file.</p>
+</blockquote>
 <blockquote>
 <p>🔶 <strong>CLv1:</strong> This connector ingests into a table that uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="tables-used">Tables Used</h2>
-<p>This solution uses <strong>1 table(s)</strong>:</p>
+<p>This solution uses <strong>2 table(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -99,8 +103,13 @@
 </thead>
 <tbody>
 <tr>
+  <td><a href="../tables/event.html"><code>Event</code></a></td>
+  <td>-</td>
+  <td>Workbooks</td>
+</tr>
+<tr>
   <td><a href="../tables/secrmm-cl.html"><code>secRMM_CL</code></a> 🔶</td>
-  <td><a href="../connectors/squadratechnologiessecrmm.html">Squadra Technologies secRMM</a></td>
+  <td><a href="../connectors/squadratechnologiessecrmm.html">Squadra Technologies secRMM</a>, <a href="../connectors/squadratechnologiessecrmmpush.html">Squadra Technologies secRMM (via Codeless Connector Framework)</a></td>
   <td>Analytics, Workbooks</td>
 </tr>
 </tbody>
@@ -158,7 +167,7 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/squadra-technologies-secrmm-azuresentinelworkbookforremovablestoragesecurityevents-c1ab5ac4.html">AzureSentinelWorkbookForRemovableStorageSecurityEvents</a></td>
-  <td style="text-align:left"><a href="../tables/secrmm-cl.html"><code>secRMM_CL</code></a></td>
+  <td style="text-align:left"><a href="../tables/event.html"><code>Event</code></a><br><a href="../tables/secrmm-cl.html"><code>secRMM_CL</code></a></td>
 </tr>
 </tbody>
 </table>
@@ -172,6 +181,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.2.2</td>
+  <td>09-12-2026</td>
+  <td>Replaced the <strong>Data Connector</strong> with a Codeless Connector Framework (CCF) Push connector that uses the Logs Ingestion API (supports Microsoft Sentinel data lake). The previous Azure Function / HTTP Data Collector API connector is no longer part of the solution. Updated the <strong>Workbook</strong>: tabs for charts, all events, writes, online/offline, devices, authorization failures, administration changes, encryption, models and users; time range, computer and user filters; fixed the Microsoft Defender query.</td>
+</tr>
 <tr>
   <td>3.0.0</td>
   <td>15-11-2025</td>

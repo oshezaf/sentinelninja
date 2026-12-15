@@ -14,7 +14,7 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com/](https://support.microsoft.com/) |
 | **Categories** | Security - Vulnerability Management |
-| **Version** | 3.1.4 |
+| **Version** | 3.2.0 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-05-17 |
 | **Last Updated** | 2026-07-23 |
@@ -69,6 +69,7 @@ This solution includes **1 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                                                                                                |
 | ----------- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 3.2.0       | 08-12-2026                     | Added multi-instance support to the **CCF Data Connector** with a connections grid, unique connection aliases, independent credentials and filters, legacy connection upgrade guidance, and a sample Knowledge Base query. Quoted the workspace placeholder in connection resource names for portal substitution. |
 | 3.1.4       | 11-09-2026                     | Updated the CCF Data Connector to use the QualysKnowledgeBase schema, explicit table queries, configurable discovery and patchability filters, current Qualys API documentation links, and simplified migration guidance; restored a meaningful All discovery-method key while omitting that optional API filter. Enhanced the QualysKB Parser to normalize all 22 fields and deduplicate record versions by QID and last modification time. |
 | 3.1.3       | 17-07-2026                     | **CCF connector** - fix incomplete data ingestion. |
 | 3.1.2       | 29-04-2026                     | Moving Connector to GA. |

@@ -50,8 +50,8 @@
 <li><a href="#solutions">Solutions</a></li>
 <li><a href="#connectors">Connectors</a></li>
 </ul>
-<h2 id="schema">Schema (10 columns)</h2>
-<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cortex%20XDR%5CData%20Connectors%5CCortexXDR_ccp/table_endpoint.json">Connector definition</a></p>
+<h2 id="schema">Schema (16 columns)</h2>
+<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Palo%20Alto%20Cortex%20XDR%5CData%20Connectors%5CCortexXDR_ccp/table_endpoint.json">Connector definition</a></p>
 <table id="schema-table">
 <thead>
 <tr>
@@ -64,52 +64,82 @@
 <tr>
   <td style="text-align:left">AgentId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Unique identifier for the Cortex XDR agent installed on the endpoint.</td>
+  <td style="text-align:left">Agent id</td>
 </tr>
 <tr>
   <td style="text-align:left">AgentStatus</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Current status of the Cortex XDR agent (e.g., active, inactive, disconnected).</td>
+  <td style="text-align:left">Agent status</td>
 </tr>
 <tr>
   <td style="text-align:left">AgentType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Type of Cortex XDR agent (e.g., Windows, macOS, Linux).</td>
+  <td style="text-align:left">Agent type</td>
+</tr>
+<tr>
+  <td style="text-align:left">ConnectorName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Connector name</td>
+</tr>
+<tr>
+  <td style="text-align:left">EndpointVersion</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Endpoint version</td>
 </tr>
 <tr>
   <td style="text-align:left">HostName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Name of the host machine where the Cortex XDR agent is installed.</td>
+  <td style="text-align:left">Host name</td>
 </tr>
 <tr>
   <td style="text-align:left">IpAddress</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">IP address of the host machine, stored as a dynamic object.</td>
+  <td style="text-align:left">Ip address</td>
+</tr>
+<tr>
+  <td style="text-align:left">LastOriginIp</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Last origin ip</td>
 </tr>
 <tr>
   <td style="text-align:left">LastSeen</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left">Timestamp of when the agent was last seen active, in Unix epoch format.</td>
+  <td style="text-align:left">Last seen</td>
+</tr>
+<tr>
+  <td style="text-align:left">MacAddress</td>
+  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">Mac address</td>
 </tr>
 <tr>
   <td style="text-align:left">OperationalStatus</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Operational state of the endpoint (e.g., online, offline).</td>
+  <td style="text-align:left">Operational status</td>
+</tr>
+<tr>
+  <td style="text-align:left">OsType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Os type</td>
+</tr>
+<tr>
+  <td style="text-align:left">OsVersion</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Os version</td>
 </tr>
 <tr>
   <td style="text-align:left">Tags</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">Tags or labels associated with the endpoint, stored as a dynamic object.</td>
+  <td style="text-align:left">Tags</td>
 </tr>
 <tr>
   <td style="text-align:left">TimeGenerated</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left">The timestamp (UTC) reflecting the time in which the event was generated.</td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left">Users</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">List of users associated with the endpoint, stored as a dynamic object.</td>
+  <td style="text-align:left">Users</td>
 </tr>
 </tbody>
 </table>
@@ -118,10 +148,9 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference">Data Source Schema Reference</a></li>
 </ul>
-<h2 id="solutions">Solutions (2)</h2>
+<h2 id="solutions">Solutions (1)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
-<li><a href="../solutions/cortex-xdr.html">Cortex XDR</a></li>
 <li><a href="../solutions/palo-alto-cortex-xdr.html">Palo Alto Cortex XDR</a></li>
 </ul>
 <h2 id="connectors">Connectors (1)</h2>
@@ -135,7 +164,7 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../connectors/cortexxdrdataconnector.html">Palo Alto Cortex XDR</a></td>
+  <td style="text-align:left"><a href="../connectors/cortexxdrdataconnector.html">Palo Alto Cortex XDR (via Codeless Connector Framework)</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>

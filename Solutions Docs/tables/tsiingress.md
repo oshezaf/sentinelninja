@@ -30,7 +30,7 @@ Reference for TSIIngress table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Category | string | Category of the log event. |
@@ -43,7 +43,7 @@ Reference for TSIIngress table in Azure Monitor Logs.
 | Message | string | The message associated with the error. Includes details on what went wrong and how to mitigate the error. |
 | OperationName | string | Operation name of the event. |
 | ResultDescription | string | Description of the result of the operation, such as 'Received forbidden error'. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Time (UTC) at which this event is generated. |
 | Type | string | The name of the table |

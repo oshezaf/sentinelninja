@@ -17,6 +17,8 @@
 <div class="doc-content">
 <h1 id="mailguard-365-for-microsoft-sentinel">MailGuard 365 for Microsoft Sentinel</h1>
 <p><em>Solution: MailGuard 365</em></p>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/MailGuard365_logo.svg" alt="MailGuard 365 Logo" width="75" height="75">
+
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
 <hr />
@@ -45,12 +47,20 @@
   <td style="text-align:left">Security - Threat Protection</td>
 </tr>
 <tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">3.0.1</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Author</strong></td>
+  <td style="text-align:left">MailGuard 365 - support@mailguard365.com</td>
+</tr>
+<tr>
   <td style="text-align:left"><strong>First Published</strong></td>
   <td style="text-align:left">2023-05-09</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-05-12</td>
+  <td style="text-align:left">2026-11-26</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -62,7 +72,7 @@
 </tr>
 </tbody>
 </table>
-<p>Integrate MailGuard 365 with Microsoft Sentinel to accelerate threat detection and response</p>
+<p>Strengthen your Microsoft 365 email security against advanced zero-day phishing, ransomware &amp; BEC attacks with MailGuard 365 enhanced email security. This Microsoft Sentinel Solution enables you to ingest threat data from MailGuard 365 via the Azure Monitor Logs Ingestion API, using a dedicated Entra application.</p>
 <h2 id="contents">Contents</h2>
 <ul>
 <li><a href="#data-connectors">Data Connectors</a></li>
@@ -72,11 +82,8 @@
 <h2 id="data-connectors">Data Connectors</h2>
 <p>This solution provides <strong>1 data connector(s)</strong>:</p>
 <ul>
-<li><a href="../connectors/mailguard365.html">MailGuard 365</a> 🔶</li>
+<li><a href="../connectors/mailguard365.html">MailGuard 365 Connector (Push)</a></li>
 </ul>
-<blockquote>
-<p>🔶 <strong>CLv1:</strong> This connector ingests into a table that uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
-</blockquote>
 <h2 id="tables-used">Tables Used</h2>
 <p>This solution uses <strong>1 table(s)</strong>:</p>
 <table>
@@ -89,38 +96,29 @@
 </thead>
 <tbody>
 <tr>
-  <td><a href="../tables/mailguard365-threats-cl.html"><code>MailGuard365_Threats_CL</code></a> 🔶</td>
-  <td><a href="../connectors/mailguard365.html">MailGuard 365</a></td>
+  <td><a href="../tables/mg365threatdata-cl.html"><code>MG365ThreatData_CL</code></a></td>
+  <td><a href="../connectors/mailguard365.html">MailGuard 365 Connector (Push)</a></td>
   <td>Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
-<blockquote>
-<p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
-</blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>4 content item(s)</strong> (0 in solution, 4 discovered 🔍):</p>
+<p>This solution includes <strong>4 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Content Type</th>
-  <th style="text-align:right">Total</th>
-  <th style="text-align:right">In Solution</th>
-  <th style="text-align:right">Discovered</th>
+  <th style="text-align:left">Count</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left">Hunting Queries</td>
-  <td style="text-align:right">3</td>
-  <td style="text-align:right">0</td>
-  <td style="text-align:right">3</td>
+  <td style="text-align:left">3</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
-  <td style="text-align:right">1</td>
-  <td style="text-align:right">0</td>
-  <td style="text-align:right">1</td>
+  <td style="text-align:left">1</td>
 </tr>
 </tbody>
 </table>
@@ -135,19 +133,19 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/mailguard-365-mailguard-365-high-confidence-threats-5e3aa1a5-5b69-421e-a3ac-32b04cb10353-07810d8b.html">MailGuard 365 - High Confidence Threats</a> ⚠️</td>
+  <td style="text-align:left"><a href="../content/mailguard-365-mailguard-365-high-confidence-threats-5e3aa1a5-5b69-421e-a3ac-32b04cb10353-07810d8b.html">MailGuard 365 - High Confidence Threats</a></td>
   <td style="text-align:left">Reconnaissance</td>
-  <td style="text-align:left"><a href="../tables/mailguard365-threats-cl.html"><code>MailGuard365_Threats_CL</code></a></td>
+  <td style="text-align:left"><a href="../tables/mg365threatdata-cl.html"><code>MG365ThreatData_CL</code></a></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/mailguard-365-mailguard-365-malware-threats-daaae6ad-1fd0-4efa-b571-116689e67a20-d7393225.html">MailGuard 365 - Malware Threats</a> ⚠️</td>
+  <td style="text-align:left"><a href="../content/mailguard-365-mailguard-365-malware-threats-daaae6ad-1fd0-4efa-b571-116689e67a20-d7393225.html">MailGuard 365 - Malware Threats</a></td>
   <td style="text-align:left">InitialAccess, Reconnaissance</td>
-  <td style="text-align:left"><a href="../tables/mailguard365-threats-cl.html"><code>MailGuard365_Threats_CL</code></a></td>
+  <td style="text-align:left"><a href="../tables/mg365threatdata-cl.html"><code>MG365ThreatData_CL</code></a></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/mailguard-365-mailguard-365-phishing-threats-ee15ed10-d355-474e-b8ad-a8bbb76f6d38-26ed447a.html">MailGuard 365 - Phishing Threats</a> ⚠️</td>
-  <td style="text-align:left">InitialAccess, Reconnaissance, Credential Access</td>
-  <td style="text-align:left"><a href="../tables/mailguard365-threats-cl.html"><code>MailGuard365_Threats_CL</code></a></td>
+  <td style="text-align:left"><a href="../content/mailguard-365-mailguard-365-phishing-threats-ee15ed10-d355-474e-b8ad-a8bbb76f6d38-26ed447a.html">MailGuard 365 - Phishing Threats</a></td>
+  <td style="text-align:left">InitialAccess, Reconnaissance, CredentialAccess</td>
+  <td style="text-align:left"><a href="../tables/mg365threatdata-cl.html"><code>MG365ThreatData_CL</code></a></td>
 </tr>
 </tbody>
 </table>
@@ -161,14 +159,11 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/mailguard-365-mailguard365dashboard-efc0fa81.html">MailGuard365Dashboard</a> ⚠️</td>
-  <td style="text-align:left"><a href="../tables/mailguard365-threats-cl.html"><code>MailGuard365_Threats_CL</code></a></td>
+  <td style="text-align:left"><a href="../content/mailguard-365-mailguard365dashboard-efc0fa81.html">MailGuard365Dashboard</a></td>
+  <td style="text-align:left"><a href="../tables/mg365threatdata-cl.html"><code>MG365ThreatData_CL</code></a></td>
 </tr>
 </tbody>
 </table>
-<blockquote>
-<p>⚠️ Items marked with ⚠️ are not listed in the Solution JSON file. They were discovered by scanning the solution folder and may be legacy items, under development, or excluded from the official solution package.</p>
-</blockquote>
 <h2 id="release-notes">Release Notes</h2>
 <table>
 <thead>
@@ -179,6 +174,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.0.1</td>
+  <td>14-09-2026</td>
+  <td>Migrated data connector from the deprecated HTTP Data Collector API to the Azure Monitor Logs Ingestion API (Codeless Connector Framework Push pattern). Data now lands in the <code>MG365ThreatData_CL</code> table via a Data Collection Rule; the legacy <code>MailGuard365_Threats_CL</code> table is no longer written to. Updated workbook and hunting queries to the new schema.</td>
+</tr>
 <tr>
   <td>3.0.0</td>
   <td>31-08-2023</td>

@@ -24,7 +24,7 @@ Reference for PreAuthenticationDiscoveryLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AADTenantId | string | The AADTenantId GUID that's associated with the logs |
 | ApplicationId | string | The ID of the application. |
 | CallerIpAddress | string | Provides the IP address of the caller. |
@@ -37,7 +37,7 @@ Reference for PreAuthenticationDiscoveryLogs table in Azure Monitor Logs.
 | RequestType | string | The type of the request. |
 | ResourceGroup | string | Resource group for the logs. |
 | ResultDescription | string | Provides the error description for the sign-in operation. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The date and time of the event in UTC. |
 | Type | string | The name of the table |

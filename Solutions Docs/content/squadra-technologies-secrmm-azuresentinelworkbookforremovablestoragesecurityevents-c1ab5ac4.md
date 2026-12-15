@@ -18,6 +18,7 @@ This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
+| [`Event`](../tables/event.md) | ✓ | ✓ | ✗ |
 | [`secRMM_CL`](../tables/secrmm-cl.md) 🔶 | ? | ✓ | ? |
 
 ---

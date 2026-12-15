@@ -13,7 +13,7 @@ Hunts for commonly utilized Microsoft programs (Word, Excel, Publisher, etc) and
 | **Type** | Hunting Query |
 | **Solution** | [Cyborg Security HUNTER](../solutions/cyborg-security-hunter.md) |
 | **ID** | `fc36d683-385a-4ec2-842d-2982dbed97a4` |
-| **Tactics** | CommandandControl |
+| **Tactics** | CommandAndControl |
 | **Techniques** | T1102 |
 | **Required Connectors** | [SecurityEvent](../connectors/securityevent.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cyborg%20Security%20HUNTER/Hunting%20Queries/Prohibited%20Applications%20Spawning%20cmd.exe%20or%20powershell.exe.yaml) |

@@ -34,7 +34,7 @@ Reference for SigninLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AADTenantId | string |  |
 | Agent | dynamic | The agentic property for sign in logs. Includes the agentType and the parentAppId when the type is AgenticInstance. |
 | AlternateSignInName | string | The identification that the user provided to sign in. It may be the userPrincipalName but it's also populated when a user signs in using other identifiers. |
@@ -101,7 +101,7 @@ Reference for SigninLogs table in Azure Monitor Logs.
 | ResourceTenantId | string | The tenant identifier of the resource referenced in the sign in. |
 | ResultDescription | string | Provides the error message or the reason for failure for the corresponding sign-in activity. |
 | ResultSignature | string |  |
-| ResultType | string | Provides the 5-6 digit error code that's generated during a sign-in event. 0 indicates success; other values are failures. You can find more information using the Azure AD Error Codes documentation orhttps://login.microsoftonline.com/error. |
+| ResultType | string | Provides the 5-6 digit error code that's generated during a sign-in event. 0 indicates success; other values are failures. You can find more information using the Azure AD Error Codes documentation or `https://login.microsoftonline.com/error`. |
 | RiskDetail | string | The reason behind a specific state of a risky user, sign-in, or a risk event. Possible values: none, adminGeneratedTemporaryPassword, userPerformedSecuredPasswordChange, userPerformedSecuredPasswordReset, adminConfirmedSigninSafe, aiConfirmedSigninSafe, userPassedMFADrivenByRiskBasedPolicy, adminDismissedAllRiskForUser, or adminConfirmedSigninCompromised. The value none means that no action has been performed on the user or sign-in so far. Note: Details for this property are only available for Azure AD Premium P2 customers. All other customers are returned hidden. |
 | RiskEventTypes | string | This property is deprecated. |
 | RiskEventTypes_V2 | string | The list of risk event types associated with the sign-in. Possible values: unlikelyTravel, anonymizedIPAddress, maliciousIPAddress, unfamiliarFeatures, malwareInfectedIPAddress, suspiciousIPAddress, leakedCredentials, investigationsThreatIntelligence, or generic. |
@@ -117,7 +117,7 @@ Reference for SigninLogs table in Azure Monitor Logs.
 | SignInIdentifier | string | The identification that the user provided to sign in. It may be the userPrincipalName but it's also populated when a user signs in using other identifiers. |
 | SignInIdentifierType | string | The type of sign in identifier. Possible values are: userPrincipalName, phoneNumber, proxyAddress, qrCode, onPremisesUserPrincipalName. |
 | SourceAppClientId | string | The Source App's Client ID for Target Identities. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | Status | dynamic | The sign-in status. Includes the error code and description of the error (in case of a sign-in failure). |
 | TimeGenerated | datetime |  |
 | TokenIssuerName | string | The name of the identity provider. For example, sts.microsoft.com. |
@@ -137,7 +137,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [SigninLogs Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/signinlogs)
 
-## Solutions (39)
+## Solutions (41)
 
 This table is used by the following solutions:
 
@@ -149,6 +149,7 @@ This table is used by the following solutions:
 - [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md)
 - [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md)
 - [DPDP Compliance](../solutions/dpdp-compliance.md)
+- [Elliot by Vision](../solutions/elliot-by-vision.md)
 - [FalconFriday](../solutions/falconfriday.md)
 - [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md)
 - [GitLab](../solutions/gitlab.md)
@@ -158,6 +159,7 @@ This table is used by the following solutions:
 - [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md)
 - [Lastpass Enterprise Activity Monitoring](../solutions/lastpass-enterprise-activity-monitoring.md)
 - [Lumen Defender Threat Feed](../solutions/lumen-defender-threat-feed.md)
+- [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md)
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [Microsoft 365](../solutions/microsoft-365.md)
 - [Microsoft Business Applications](../solutions/microsoft-business-applications.md)
@@ -191,9 +193,9 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (179)
+## Content Items Using This Table (189)
 
-### Analytic Rules (48)
+### Analytic Rules (50)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
 
@@ -201,6 +203,12 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Log4j vulnerability exploit aka Log4Shell IP IOC](../content/apache-log4j-vulnerability-detection-log4j-vulnerability-exploit-aka-log4shell-ip-ioc-6e575295-a7e6-464c-8192-3e1d8fd6a990-c6cdb809.md) |  |
 | [User agent search for log4j exploitation attempt](../content/apache-log4j-vulnerability-detection-user-agent-search-for-log4j-exploitation-attempt-29283b22-a1c0-4d16-b0a9-3460b655a46a-d67cde36.md) |  |
+
+**In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [Vision - sign-in from flagged infrastructure (Entra ID)](../content/elliot-by-vision-vision-sign-in-from-flagged-infrastructure-entra-id-7a0bc7b1-5e64-4594-bde2-aafa4df4d807-cbeeb12c.md) |  |
 
 **In solution [FalconFriday](../solutions/falconfriday.md):**
 
@@ -233,6 +241,12 @@ This table is ingested by the following connectors:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [Lumen TI IPAddress in SigninLogs](../content/lumen-defender-threat-feed-lumen-ti-ipaddress-in-signinlogs-1425aea5-a9e5-4288-886e-934b90664a91-470061c8.md) |  |
+
+**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [Malanta - Sign-in from a Malanta-flagged IP address](../content/malanta-pre-attack-intelligence-&-prevention-malanta-sign-in-from-a-malanta-flagged-ip-address-3e4df7e6-6dad-4f05-8dc6-02afacad13d6-c345f11c.md) |  |
 
 **In solution [Microsoft Business Applications](../solutions/microsoft-business-applications.md):**
 
@@ -328,7 +342,7 @@ This table is ingested by the following connectors:
 | [Suspicious Login from deleted guest account](../content/standalone-content-suspicious-login-from-deleted-guest-account-defe4855-0d33-4362-9557-009237623976-9a77037a.md) | `OperationName == "Delete user"` |
 | [URL Added to Application from Unknown Domain](../content/standalone-content-url-added-to-application-from-unknown-domain-017e095a-94d8-430c-a047-e51a11fb737b-9b989540.md) | `OperationName == "Update Application"` |
 
-### Hunting Queries (85)
+### Hunting Queries (91)
 
 **In solution [Business Email Compromise - Financial Fraud](../solutions/business-email-compromise-financial-fraud.md):**
 
@@ -351,12 +365,18 @@ This table is ingested by the following connectors:
 | [Sign-ins from Nord VPN Providers](../content/cloud-identity-threat-protection-essentials-sign-ins-from-nord-vpn-providers-cdc9b092-8a16-4559-9e5e-831877e8209a-d746cc8d.md) | `ResultType == "0"` |
 | [Suspicious Sign-ins to Privileged Account](../content/cloud-identity-threat-protection-essentials-suspicious-sign-ins-to-privileged-account-a73c52f2-b3a5-4fe4-be7d-4d59b8558590-502c7b31.md) |  |
 
+**In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [Vision - sign-ins from infrastructure in the context watchlist](../content/elliot-by-vision-vision-sign-ins-from-infrastructure-in-the-context-watchlist-5b7d3e92-8f1a-4c6d-b0e4-6d2a8c1f7e35-c94b2d3f.md) |  |
+
 **In solution [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md):**
 
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
 | [Federated Identity Provider Added to Tenant](../content/hybrid-attack-cloud-&-identity-federated-identity-provider-added-to-tenant-f15d8548-1af1-43d3-a726-1ffefb87b303-577b7ffc.md) | `OperationName in "Set domain authentication,Set federation settings on domain"` |
-| [MFA Method Added on Risky Account](../content/hybrid-attack-cloud-&-identity-mfa-method-added-on-risky-account-d99ec2df-bcaf-4195-be29-9dd92e8d5e93-90d79d47.md) |  |
+| [MFA Method Added on Risky Account](../content/hybrid-attack-cloud-&-identity-mfa-method-added-on-risky-account-d99ec2df-bcaf-4195-be29-9dd92e8d5e93-90d79d47.md) | `OperationName in "Admin deleted security info,Admin registered security info,Admin updated security info,User changed default security info,User deleted security info,User registered security info,User updated security info"` |
 | [Novel identity then Key Vault secret burst](../content/hybrid-attack-cloud-&-identity-novel-identity-then-key-vault-secret-burst-7d8e22b3-2f90-4f2d-ae4d-bf2e8059cb11-ea7a919e.md) |  |
 | [Novel sign-in context followed by IAM reconnaissance burst](../content/hybrid-attack-cloud-&-identity-novel-sign-in-context-followed-by-iam-reconnaissance-burst-a7e1e6bf-7a91-4ec7-91b2-13322089e3d8-737590ad.md) |  |
 | [Risky Successful Sign-in to VPN or Network Access Application](../content/hybrid-attack-cloud-&-identity-risky-successful-sign-in-to-vpn-or-network-access-application-482a1615-5bc6-4b23-b2c5-97a4c3179240-5cf359b4.md) |  |
@@ -429,13 +449,15 @@ This table is ingested by the following connectors:
 | [Anomalous sign-in location by user account and authenticating application - with sign-in details](../content/standalone-content-anomalous-sign-in-location-by-user-account-and-authenticating-application-with-sign-i-7f6e8f14-62fa-4ce6-a490-c07f1d9888ba-4c892312.md) |  |
 | [Anomalous sign-in locations increase](../content/standalone-content-anomalous-sign-in-locations-increase-2c67a0a5-62f1-4eab-8a6c-e93a27f2c3e8-cf456f72.md) |  |
 | [Break-glass account sign-in detected](../content/standalone-content-break-glass-account-sign-in-detected-1685c69b-d03b-4e71-8171-879d6fefad2d-81b84672.md) |  |
-| [Bulk role assignments performed by the same actor in a short window](../content/standalone-content-bulk-role-assignments-performed-by-the-same-actor-in-a-short-window-8d2cc40f-f0e0-49bf-8983-164f7be3975d-39bbfebc.md) | `OperationName == "Add member to role."` |
+| [Bulk role assignments performed by the same actor in a short window](../content/standalone-content-bulk-role-assignments-performed-by-the-same-actor-in-a-short-window-8d2cc40f-f0e0-49bf-8983-164f7be3975d-39bbfebc.md) | `OperationName in "Add member to role,Add member to role."` |
+| [Copilot - Copilot used to access data shortly after a risky sign-in](../content/standalone-content-copilot-copilot-used-to-access-data-shortly-after-a-risky-sign-in-938f3d2c-39de-4c4d-93fd-0db621a41b86-9f84c319.md) |  |
 | [Daily location trend per user or app in SignInLogs](../content/standalone-content-daily-location-trend-per-user-or-app-in-signinlogs-2d38f19f-dc97-4f4f-b27f-f093594ab10a-6697723a.md) |  |
 | [Daily sign-in location trend per user and app](../content/standalone-content-daily-sign-in-location-trend-per-user-and-app-3e85edb0-2c62-4ad8-94a6-9610410e949c-4630f185.md) |  |
 | [Device code authentication from unseen autonomous system](../content/standalone-content-device-code-authentication-from-unseen-autonomous-system-562647c0-5edb-4a47-afa2-fa662efa89bf-e5288b77.md) | `AuthenticationDetails has "deviceCode"`<br>`ResultType == "0"` |
 | [Disabled accounts using Squid proxy](../content/standalone-content-disabled-accounts-using-squid-proxy-959fe0f0-7ac0-467c-944f-5b8c6fdc9e72-ec4ae627.md) |  |
 | [Dormant privileged identities with no recent sign-ins](../content/standalone-content-dormant-privileged-identities-with-no-recent-sign-ins-0a70fd03-6f58-4df3-ab39-f9d123d538cd-c3ea19c2.md) | `ResultType == "0"` |
 | [Entra ID rare user agent per app](../content/standalone-content-entra-id-rare-user-agent-per-app-d190464d-83ac-4734-9953-2cf19826a28f-38ccddb6.md) |  |
+| [Entra ID successful sign-in after account disabled](../content/standalone-content-entra-id-successful-sign-in-after-account-disabled-a48850af-8d89-4f31-9a6c-d0217f5ea4f6-d92c8d4e.md) |  |
 | [Failed Login Attempt by Expired account](../content/standalone-content-failed-login-attempt-by-expired-account-562900b1-39c4-4baf-a050-9cad1641db35-d62dcff7.md) |  |
 | [Failed attempt to access Azure Portal](../content/standalone-content-failed-attempt-to-access-azure-portal-cf83633e-5dfd-4887-993b-c910452439da-614be104.md) | `AppDisplayName contains "Azure Portal"`<br>`ResultType in "50020,50126"` |
 | [Failed service logon attempt by user account with available AuditData](../content/standalone-content-failed-service-logon-attempt-by-user-account-with-available-auditdata-22f33a4c-e60f-4817-bbfe-9e2ed33cb596-0585369b.md) |  |
@@ -446,6 +468,7 @@ This table is ingested by the following connectors:
 | [MFA Spamming](../content/standalone-content-mfa-spamming-7f87c43a-6aff-44fe-907f-651986cbf956-1ec9d2a3.md) | `AuthenticationRequirement == "multiFactorAuthentication"` |
 | [MFA method registered from an IP address not seen in user sign-in history](../content/standalone-content-mfa-method-registered-from-an-ip-address-not-seen-in-user-sign-in-history-3d36b19f-cd62-4522-8869-23cdd9cc0c9f-5f452383.md) | `OperationName == "User registered security info"` |
 | [Microsoft Entra ID sign-in burst from multiple locations](../content/standalone-content-microsoft-entra-id-sign-in-burst-from-multiple-locations-745a22ec-fed8-49b9-9f62-4570b7709da4-246c7446.md) |  |
+| [Password spray at a fixed machine rhythm](../content/standalone-content-password-spray-at-a-fixed-machine-rhythm-e7b201a4-74da-5018-b569-0125ba753c3e-9a838e21.md) |  |
 | [Privileged Entra ID account sign-in via legacy authentication protocol](../content/standalone-content-privileged-entra-id-account-sign-in-via-legacy-authentication-protocol-57579898-8421-42a9-a7a1-bf7c777bd355-4f0eb826.md) | `OperationName in "Add member to role,Add member to role."` |
 | [Rare domains seen in Cloud Logs](../content/standalone-content-rare-domains-seen-in-cloud-logs-66fb97d1-55c3-4268-ac22-b9742d0fdccc-81d64f4e.md) |  |
 | [Same User - Successful logon for a given App and failure on another App within 1m and low distribution](../content/standalone-content-same-user-successful-logon-for-a-given-app-and-failure-on-another-app-within-1m-and-l-bc17381e-07ee-48a2-931f-06a3d9e149c9-2d59aad0.md) |  |
@@ -453,16 +476,18 @@ This table is ingested by the following connectors:
 | [Short-window sign-in mismatch between interactive and non-interactive activity](../content/standalone-content-short-window-sign-in-mismatch-between-interactive-and-non-interactive-activity-868599d4-84f7-4c31-ba00-d2a2c87efaab-1195d0e0.md) |  |
 | [Sign-in from new country followed by sensitive operation within one hour](../content/standalone-content-sign-in-from-new-country-followed-by-sensitive-operation-within-one-hour-271f4bf9-e387-48ef-a537-654bd53ca8e8-d3920a50.md) |  |
 | [Sign-in from unseen IP within 60 minutes of MFA disabled for account](../content/standalone-content-sign-in-from-unseen-ip-within-60-minutes-of-mfa-disabled-for-account-3140d3e9-f87c-48aa-8d81-1b78b6c5d7bf-214ee023.md) | `OperationName in "Disable Strong Authentication,User deleted security info"` |
+| [Sign-ins after employee termination date](../content/standalone-content-sign-ins-after-employee-termination-date-e31cdf89-afae-4fec-ae33-10cfb44cc990-7a203968.md) |  |
 | [Signin Logs with expanded Conditional Access Policies](../content/standalone-content-signin-logs-with-expanded-conditional-access-policies-4eb6d052-9873-4092-b989-66eae780e203-95b234ca.md) |  |
 | [Tracking Password Changes](../content/standalone-content-tracking-password-changes-bac44fe4-c0bc-4e90-aa48-2e346fda803f-28bae834.md) |  |
 | [Tracking Privileged Account Rare Activity](../content/standalone-content-tracking-privileged-account-rare-activity-431cccd3-2dff-46ee-b34b-61933e45f556-2c02c0bd.md) |  |
+| [Users completing MFA with SMS text message](../content/standalone-content-users-completing-mfa-with-sms-text-message-5338fc52-a928-4971-99b0-0e87e4c42e7f-4d93ee86.md) |  |
 
 **GitHub Only:**
 
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
 | [Administrators Authenticating to Another Microsoft Entra ID Tenant](../content/github-only-administrators-authenticating-to-another-microsoft-entra-id-tenant-3a0447c1-7f43-43d0-aeac-d5e1247964a8-2f7868c7.md) | `ResultType == "0"`<br>`RiskLevelAggregated != "none"` |
-| [Anomolous Sign Ins Based on Time](../content/github-only-anomolous-sign-ins-based-on-time-8ed5b8f1-a43a-49dc-847c-e44d7a590c17-7db3ce6c.md) |  |
+| [Anomalous Sign Ins Based on Time](../content/github-only-anomalous-sign-ins-based-on-time-8ed5b8f1-a43a-49dc-847c-e44d7a590c17-dc2eb175.md) |  |
 | [Dormant Service Principal Update Creds and Logs In](../content/github-only-dormant-service-principal-update-creds-and-logs-in-e7cdfacc-d112-45c7-9e8f-2b52948d075c-2b79fa66.md) |  |
 | [Dormant User Update MFA and Logs In](../content/github-only-dormant-user-update-mfa-and-logs-in-a67834b0-3359-40be-bf11-71faac93b509-e1f0ddc9.md) | `OperationName == "User registered security info"` |
 | [Dormant User Update MFA and Logs In - UEBA](../content/github-only-dormant-user-update-mfa-and-logs-in-ueba-6adc74fb-37f9-4187-ba7c-84269b09a485-ad8c1897.md) |  |
@@ -475,12 +500,12 @@ This table is ingested by the following connectors:
 | [Smart Lockouts](../content/github-only-smart-lockouts-02e86bf2-172c-4444-ae8e-e94c5ce2bea3-cf06fb78.md) | `ResultType == "50053"` |
 | [Spike in failed sign-in events](../content/github-only-spike-in-failed-sign-in-events-51f4faf9-c3b1-4e9f-9c90-5d6afd191552-ac3569e5.md) |  |
 | [Storage Account Key Enumeration](../content/github-only-storage-account-key-enumeration-f19f913f-292a-41ed-9ac0-f3ea5e703d36-1724f133.md) | `AppDisplayName !in "Office 365 Exchange Online,Skype for Business Online,Office 365 SharePoint Online"` |
-| [Successful Sign-In From Non-Compliant Device with bulk download activity](../content/github-only-successful-sign-in-from-non-compliant-device-with-bulk-download-activity-a5bb38e3-5ee2-47fe-a65d-c3c9341112ef-2c20eff5.md) | `ConditionalAccessStatus == "success"`<br>`OperationName has_any "Download group members,Download groups,Download user registeration details,Download users"` |
+| [Successful Sign-In From Non-Compliant Device with bulk download activity](../content/github-only-successful-sign-in-from-non-compliant-device-with-bulk-download-activity-a5bb38e3-5ee2-47fe-a65d-c3c9341112ef-2c20eff5.md) | `ConditionalAccessStatus == "success"`<br>`OperationName has_any "Download group members,Download groups,Download user registration details,Download users"` |
 | [Unfamiliar Signin Correlation with AzurePortal Signin Attempts and AuditLogs](../content/github-only-unfamiliar-signin-correlation-with-azureportal-signin-attempts-and-auditlogs-6962473c-bcb8-421d-a0db-826078cad280-15192c3c.md) | `AppDisplayName == "Azure Portal"`<br>`OperationName has_any "Add member to role"` |
 | [User Account Linked to Storage Account File Upload](../content/github-only-user-account-linked-to-storage-account-file-upload-bee57113-7b9d-4158-958c-a7f3d534c6c4-d30a8c48.md) | `OperationName in "PutBlob,PutRange"` |
 | [Users Authenticating to Other Microsoft Entra ID Tenants](../content/github-only-users-authenticating-to-other-microsoft-entra-id-tenants-9b4a1f38-2fae-44dd-9e85-685a2e4b9bb5-c7672be4.md) | `ResultType == "0"`<br>`RiskLevelAggregated != "none"` |
 
-### Workbooks (46)
+### Workbooks (48)
 
 **In solution [1Password](../solutions/1password.md):**
 
@@ -506,7 +531,7 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-d91b4b8c.md) |  |
 
-**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):** `AuthenticationRequirement == "multiFactorAuthentication"`
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):** `AuthenticationRequirement == "multiFactorAuthentication"`<br>`UserPrincipalName !contains "["`
 
 | Workbook |
 |:-------------|
@@ -517,6 +542,12 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [DPDPCompliance](../content/dpdp-compliance-dpdpcompliance-18571e87.md) |  |
+
+**In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [ElliotByVision](../content/elliot-by-vision-elliotbyvision-086de240.md) |  |
 
 **In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):**
 
@@ -565,7 +596,7 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [AzureActiveDirectorySignins](../content/microsoft-entra-id-azureactivedirectorysignins-97204667.md) |  |
-| [ConditionalAccessSISM](../content/microsoft-entra-id-conditionalaccesssism-90abe712.md) |  |
+| [ConditionalAccessSISM](../content/microsoft-entra-id-conditionalaccesssism-90abe712.md) | `OperationName in "Add conditional access policy,Add member to group,Add member to restricted management administrative unit,Delete conditional access policy,Remove member from group,Remove member from restricted management administrative unit,Update conditional access policy,Update group"` |
 
 **In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):** `AppDisplayName contains "Portal"`
 
@@ -624,18 +655,19 @@ This table is ingested by the following connectors:
 | [AzureActiveDirectorySignins](../content/github-only-azureactivedirectorysignins-f7e08e18.md) |  |
 | [AzureAuditActivityAndSignin](../content/github-only-azureauditactivityandsignin-17768883.md) |  |
 | [AzureLogCoverage](../content/github-only-azurelogcoverage-05245bb5.md) |  |
-| [ConditionalAccessTrendsandChanges](../content/github-only-conditionalaccesstrendsandchanges-114c89ab.md) |  |
+| [ConditionalAccessTrendsandChanges](../content/github-only-conditionalaccesstrendsandchanges-114c89ab.md) | `OperationName in "Add conditional access policy,Add member to group,Delete conditional access policy,Update conditional access policy"`<br>`OperationName contains "group"` |
 | [CopilotforSecurityMonitoring](../content/github-only-copilotforsecuritymonitoring-b67b6028.md) |  |
 | [DSTIMWorkbook](../content/github-only-dstimworkbook-062fa645.md) |  |
 | [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) | `AuthenticationRequirement in "multiFactorAuthentication,singleFactorAuthentication"`<br>`ConditionalAccessStatus == "notApplied"`<br>`NetworkLocationDetails == "[]"` |
 | [InsecureProtocols](../content/github-only-insecureprotocols-bd42e6f8.md) | `ClientAppUsed !in "Browser,Mobile Apps`<br>`Desktop clients"`<br>`ResultType == "0"` |
 | [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) | `AppDisplayName == "Windows Sign In"` |
+| [LicensingGovernance](../content/github-only-licensinggovernance-1b6deb80.md) | `ResultType == "0"` |
 | [Log4jPostCompromiseHunting](../content/github-only-log4jpostcompromisehunting-7193cd47.md) |  |
 | [MicrosoftSecurityLicenseUtilization](../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.md) |  |
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
 | [MicrosoftTeams](../content/github-only-microsoftteams-429824b1.md) | `AppDisplayName startswith "Microsoft Teams"`<br>`ResultType == "0"`<br>`ResultType !in "0,50140"` |
 | [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
-| [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) | `TokenIssuerType == "AzureAD"` |
+| [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) | `OperationName == "Add member to group"`<br>`OperationName in "Set domain authentication,Set federation settings on domain"`<br>`OperationName has_any "Add service principal,Certificates`<br>`secrets management"`<br>`TokenIssuerType == "AzureAD"` |
 | [UserMap](../content/github-only-usermap-db59dcfa.md) |  |
 | [User_Analytics_Workbook](../content/github-only-user-analytics-workbook-b95f3e5a.md) |  |
 | [WindowsFirewall](../content/github-only-windowsfirewall-e0440cb8.md) | `ResultType == "0"`<br>`ResultType != "0"` |
@@ -657,18 +689,19 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.graph/tenants`
 
-## Selection Criteria Summary (48 criteria, 66 total references)
+## Selection Criteria Summary (50 criteria, 68 total references)
 
-References by type: 0 connectors, 66 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 68 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `ResultType == "0"` | - | 10 | - | - | **10** |
-| `AuthenticationRequirement == "multiFactorAuthentication"` | - | 4 | - | - | **4** |
+| `AuthenticationRequirement == "multiFactorAuthentication"` | - | 3 | - | - | **3** |
 | `AppDisplayName == "Windows Sign In"` | - | 2 | - | - | **2** |
 | `ResultType in "0,50057"` | - | 2 | - | - | **2** |
 | `ResultType == "50057"` | - | 2 | - | - | **2** |
 | `ResultType == "0"`<br>`RiskLevelAggregated != "none"` | - | 2 | - | - | **2** |
+| `OperationName in "Add member to role,Add member to role."` | - | 2 | - | - | **2** |
 | `OperationName == "User registered security info"` | - | 2 | - | - | **2** |
 | `ResultType == "50053"` | - | 2 | - | - | **2** |
 | `ResourceIdentity == "00000007-0000-0000-c000-000000000000"` | - | 1 | - | - | **1** |
@@ -687,17 +720,16 @@ References by type: 0 connectors, 66 content items, 0 ASIM parsers, 0 other pars
 | `OperationName == "Update user"` | - | 1 | - | - | **1** |
 | `AppDisplayName == "Office 365 Exchange Online"`<br>`ConditionalAccessStatus == "success"` | - | 1 | - | - | **1** |
 | `OperationName in "Set domain authentication,Set federation settings on domain"` | - | 1 | - | - | **1** |
+| `OperationName in "Admin deleted security info,Admin registered security info,Admin updated security info,User changed default security info,User deleted security info,User registered security info,User updated security info"` | - | 1 | - | - | **1** |
 | `ResultType in "50125,50140,70043,70044"` | - | 1 | - | - | **1** |
 | `ResourceIdentity == "00000007-0000-0000-c000-000000000000"`<br>`ResultType == "0"` | - | 1 | - | - | **1** |
 | `AuthenticationRequirement == "singleFactorAuthentication"`<br>`ResourceIdentity == "00000007-0000-0000-c000-000000000000"`<br>`ResultType == "0"` | - | 1 | - | - | **1** |
 | `RiskDetail != "none"` | - | 1 | - | - | **1** |
 | `OperationName in "PutBlob,PutRange"` | - | 1 | - | - | **1** |
-| `OperationName == "Add member to role."` | - | 1 | - | - | **1** |
 | `AuthenticationDetails has "deviceCode"`<br>`ResultType == "0"` | - | 1 | - | - | **1** |
 | `NetworkLocationDetails == "[]"`<br>`OperationName in "Register device,User registered security info"`<br>`RiskLevelDuringSignIn == "high"` | - | 1 | - | - | **1** |
 | `OperationName in "Disable Strong Authentication,User deleted security info"` | - | 1 | - | - | **1** |
-| `ConditionalAccessStatus == "success"`<br>`OperationName has_any "Download group members,Download groups,Download user registeration details,Download users"` | - | 1 | - | - | **1** |
-| `OperationName in "Add member to role,Add member to role."` | - | 1 | - | - | **1** |
+| `ConditionalAccessStatus == "success"`<br>`OperationName has_any "Download group members,Download groups,Download user registration details,Download users"` | - | 1 | - | - | **1** |
 | `AppDisplayName !in "Office 365 Exchange Online,Skype for Business Online,Office 365 SharePoint Online"` | - | 1 | - | - | **1** |
 | `AppDisplayName == "Azure Portal"`<br>`OperationName has_any "Add member to role"` | - | 1 | - | - | **1** |
 | `OperationName == "Sign-in activity"` | - | 1 | - | - | **1** |
@@ -705,13 +737,15 @@ References by type: 0 connectors, 66 content items, 0 ASIM parsers, 0 other pars
 | `ResultType in "0,50057,50074,50126,51004"` | - | 1 | - | - | **1** |
 | `OperationName == "Add registered owner to device"` | - | 1 | - | - | **1** |
 | `AppDisplayName contains "Azure Portal"`<br>`ResultType in "50020,50126"` | - | 1 | - | - | **1** |
+| `AuthenticationRequirement == "multiFactorAuthentication"`<br>`UserPrincipalName !contains "["` | - | 1 | - | - | **1** |
 | `AppDisplayName in "Azure Active Directory PowerShell,Microsoft Azure CLI"`<br>`AppDisplayName contains "ACOM"`<br>`AppDisplayName contains "CLI"`<br>`AppDisplayName contains "PowerShell"`<br>`AppDisplayName contains "command"`<br>`AppDisplayName contains "graph"` | - | 1 | - | - | **1** |
+| `OperationName in "Add conditional access policy,Add member to group,Add member to restricted management administrative unit,Delete conditional access policy,Remove member from group,Remove member from restricted management administrative unit,Update conditional access policy,Update group"` | - | 1 | - | - | **1** |
 | `AppDisplayName contains "Portal"` | - | 1 | - | - | **1** |
 | `OperationName has_any "Add directory role member,Add member to role,Add user,Create user,Role assignment,Update user"`<br>`OperationName has_any "directory write,policy update,role assignment,role update"` | - | 1 | - | - | **1** |
 | `AppDisplayName startswith "Microsoft Teams"`<br>`ResultType == "0"`<br>`ResultType !in "0,50140"` | - | 1 | - | - | **1** |
 | `ResultType == "0"`<br>`ResultType != "0"` | - | 1 | - | - | **1** |
 | `AppDisplayName has_any "teams"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **66** | **0** | **0** | **66** |
+| **Total** | **0** | **68** | **0** | **0** | **68** |
 
 ### AppDisplayName
 
@@ -767,7 +801,9 @@ References by type: 0 connectors, 66 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `User registered security info` | - | 3 | - | - | **3** |
+| `User registered security info` | - | 4 | - | - | **4** |
+| `User deleted security info` | - | 2 | - | - | **2** |
+| `Add member to role` | - | 2 | - | - | **2** |
 | `Add member to role.` | - | 2 | - | - | **2** |
 | `has_any Add member to role` | - | 2 | - | - | **2** |
 | `Add unverified domain` | - | 1 | - | - | **1** |
@@ -776,19 +812,30 @@ References by type: 0 connectors, 66 content items, 0 ASIM parsers, 0 other pars
 | `Update user` | - | 1 | - | - | **1** |
 | `Set domain authentication` | - | 1 | - | - | **1** |
 | `Set federation settings on domain` | - | 1 | - | - | **1** |
+| `Admin deleted security info` | - | 1 | - | - | **1** |
+| `Admin registered security info` | - | 1 | - | - | **1** |
+| `Admin updated security info` | - | 1 | - | - | **1** |
+| `User changed default security info` | - | 1 | - | - | **1** |
+| `User updated security info` | - | 1 | - | - | **1** |
 | `PutBlob` | - | 1 | - | - | **1** |
 | `PutRange` | - | 1 | - | - | **1** |
 | `Register device` | - | 1 | - | - | **1** |
 | `Disable Strong Authentication` | - | 1 | - | - | **1** |
-| `User deleted security info` | - | 1 | - | - | **1** |
 | `has_any Download group members` | - | 1 | - | - | **1** |
 | `has_any Download groups` | - | 1 | - | - | **1** |
-| `has_any Download user registeration details` | - | 1 | - | - | **1** |
+| `has_any Download user registration details` | - | 1 | - | - | **1** |
 | `has_any Download users` | - | 1 | - | - | **1** |
-| `Add member to role` | - | 1 | - | - | **1** |
 | `Sign-in activity` | - | 1 | - | - | **1** |
 | `Add user` | - | 1 | - | - | **1** |
 | `Add registered owner to device` | - | 1 | - | - | **1** |
+| `Add conditional access policy` | - | 1 | - | - | **1** |
+| `Add member to group` | - | 1 | - | - | **1** |
+| `Add member to restricted management administrative unit` | - | 1 | - | - | **1** |
+| `Delete conditional access policy` | - | 1 | - | - | **1** |
+| `Remove member from group` | - | 1 | - | - | **1** |
+| `Remove member from restricted management administrative unit` | - | 1 | - | - | **1** |
+| `Update conditional access policy` | - | 1 | - | - | **1** |
+| `Update group` | - | 1 | - | - | **1** |
 | `has_any Add directory role member` | - | 1 | - | - | **1** |
 | `has_any Add user` | - | 1 | - | - | **1** |
 | `has_any Create user` | - | 1 | - | - | **1** |
@@ -848,6 +895,12 @@ References by type: 0 connectors, 66 content items, 0 ASIM parsers, 0 other pars
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `atRisk` | - | 2 | - | - | **2** |
+
+### UserPrincipalName
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `!contains [` | - | 1 | - | - | **1** |
 
 ---
 

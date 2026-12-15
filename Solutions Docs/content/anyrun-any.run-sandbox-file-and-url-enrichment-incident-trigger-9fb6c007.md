@@ -121,7 +121,7 @@ This playbook uses **7** Logic App connectors / built-in actions:
 
 # ANY.RUN — Sandbox File Defender
 
-![ANY.RUN](https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/ANYRUN.svg)
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/ANYRUN.svg" width="200"/>
 
 ## Summary
 
@@ -222,7 +222,6 @@ Enable the following settings: **Live Response**, **Live Response for Servers**,
 ### Upload Helper Scripts to the Local Library of Your Endpoints
 
 Open your MDE portal.  
-Navigate to **Assets** > **Devices**.  
 
 *[Content truncated...]*
 

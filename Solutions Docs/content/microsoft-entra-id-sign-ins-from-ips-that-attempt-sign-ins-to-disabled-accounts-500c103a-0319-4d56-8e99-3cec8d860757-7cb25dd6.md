@@ -17,7 +17,7 @@
 | **Status** | Available |
 | **Kind** | Scheduled |
 | **Tactics** | InitialAccess, Persistence |
-| **Techniques** | T1078, T1098 |
+| **Techniques** | T1078, T1078.004, T1098 |
 | **Required Connectors** | [AzureActiveDirectory](../connectors/azureactivedirectory.md), [AzureActiveDirectory](../connectors/azureactivedirectory.md), [BehaviorAnalytics](../connectors/behavioranalytics.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Microsoft%20Entra%20ID/Analytic%20Rules/SigninAttemptsByIPviaDisabledAccounts.yaml) |
 

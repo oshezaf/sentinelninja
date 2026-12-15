@@ -8,7 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
+| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
+| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -35,7 +37,7 @@
 | Message | string | Log message content |
 | Region | string | CloudHub region |
 | Thread | string | Thread name that generated the log |
-| TimeGenerated | datetime |  |
+| TimeGenerated | datetime | UTC timestamp of the application log event, or the ingestion transformation time when EventTime is unavailable. |
 | WorkerId | string | Worker identifier (e.g., worker-0) |
 
 ## Schema References

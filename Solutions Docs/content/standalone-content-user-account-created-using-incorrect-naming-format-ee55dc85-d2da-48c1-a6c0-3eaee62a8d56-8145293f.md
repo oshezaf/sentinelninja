@@ -6,7 +6,7 @@
 
 ---
 
-'This query looks for accounts being created where the name does not match a defined pattern.   Attackers may attempt to add accounts as a means of establishing persistant access to an environment, looking for anomalies in created accounts may help identify illegitimately created accounts.   Created accounts should be investigated to ensure they were legitimated created.   The user_regex field in the query needs to be populated with the expected pattern for the environment before deployment.   R
+'This query looks for accounts being created where the name does not match a defined pattern.   Attackers may attempt to add accounts as a means of establishing persistent access to an environment, looking for anomalies in created accounts may help identify illegitimately created accounts.   Created accounts should be investigated to ensure they were legitimated created.   The user_regex field in the query needs to be populated with the expected pattern for the environment before deployment.   R
 
 | Attribute | Value |
 |:----------|:------|

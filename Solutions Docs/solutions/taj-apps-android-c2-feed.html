@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ TAJ APPS Android C2 Feed &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#solutions" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="taj-apps-android-c2-feed">⚠️ TAJ APPS Android C2 Feed</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/TajAppsAndroidC2Feed.svg" alt="TAJ APPS Android C2 Feed Logo" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">TAJ APPS</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Tier</strong></td>
+  <td style="text-align:left">Partner</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Link</strong></td>
+  <td style="text-align:left"><a href="https://tajapps.com/feed/">https://tajapps.com/feed/</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Categories</strong></td>
+  <td style="text-align:left">Security - Threat Intelligence,Security - Threat Protection</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">3.3.0</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Author</strong></td>
+  <td style="text-align:left">TAJ APPS - support@tajapps.com</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>First Published</strong></td>
+  <td style="text-align:left">2026-12-09</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution Folder</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/TAJ%20APPS%20Android%20C2%20Feed">TAJ APPS Android C2 Feed</a></td>
+</tr>
+</tbody>
+</table>
+<p>The <strong><a href="https://tajapps.com/feed/">Android Malware C2 Threat Intelligence Feed</a></strong> by TAJ APPS delivers command-and-control (C2) servers of Android malware, recovered by detonating each sample in a sandbox on virtual devices that look like real phones, together with the sites that hand out the malware (delivery sites) and the SHA-256 of each APK (payloads), linked into campaigns with the countries and brands they target. Each C2 carries the malware family, a confidence score, first and last seen times, whether the C2 answered at discovery, the SHA-256 of the sample and how many samples share it. A C2 that was on none of the public lists TAJ APPS checks (abuse.ch ThreatFox, URLhaus and Feodo Tracker) when TAJ APPS found it is marked <strong>first found by TAJ APPS</strong>. The C2s TAJ APPS finds first, and the APK hashes, reach subscribers 7 days before TAJ APPS publishes them on abuse.ch ThreatFox and MalwareBazaar; delivery sites are shared at once. Shared infrastructure is filtered out and false positives are revoked within one hour. A historical collection of dead C2s is included free with every plan, for hunting only.</p>
+<p>This solution puts the feed to work in Microsoft Sentinel:</p>
+<ul>
+<li><strong>Data connector</strong> (Codeless Connector Framework): the live and historical collections into <code>TajAppsAndroidC2_CL</code> and <code>TajAppsAndroidC2Historical_CL</code> with a feed API key. The recommended primary path, the threat intelligence push into <code>ThreatIntelIndicators</code>, is set up on <a href="https://app.tajapps.com/dashboard/c2feed">app.tajapps.com</a> with one admin consent.</li>
+<li><strong>Analytics rules</strong>: network sessions, DNS queries and web requests (ASIM), Microsoft Defender for Endpoint network events and CommonSecurityLog firewall and proxy events that reach a live feed C2, severity from the feed confidence, plus a fallback rule on the feed table; a user or device that reached a delivery site (including email link clicks), an email that carries a link to one, the APK seen on a device or as an email attachment, and a new delivery site that impersonates your own brand (watchlist <code>TajAppsBrandWatch</code>). Historical indicators are never used in rules.</li>
+<li><strong>Hunting queries</strong>: hits by family, new C2s of the last 24 hours, sources contacting several families, a 30-day retro hunt, top families, non-standard ports, delivery site to C2 chains seen in your environment, contacts by target country and by brand, sister sites of contacted delivery sites, new delivery sites for your countries, and three historical hunting queries (90-day retro hunt, revived C2s, historical hits by family).</li>
+<li><strong>Workbook</strong>: feed health and delivery status (including how many live C2s were first found by TAJ APPS), matches in your environment, top families, live indicators, delivery sites, campaigns (delivery site, payload, C2), countries and brands, and a historical tab for hunting.</li>
+<li><strong>Playbook</strong>: enrich an incident with the feed record and campaign chain of its IP, domain, URL and file hash entities; optional Microsoft Defender for Endpoint step for C2s and delivery sites, off by default.</li>
+<li><strong>Parsers</strong>: <code>TajAppsAndroidC2</code>, <code>TajAppsAndroidC2Delivery</code>, <code>TajAppsAndroidC2Historical</code> and <code>TajAppsAndroidC2Indicators</code>.</li>
+</ul>
+<p><strong>Prerequisites:</strong> a subscription to the Android Malware C2 Threat Intelligence Feed in Microsoft Marketplace (free trial available) and a feed API key from <a href="https://app.tajapps.com/dashboard/c2feed">app.tajapps.com/dashboard/c2feed</a>.</p>
+<p><strong>Underlying Microsoft Technologies used:</strong></p>
+<p>This solution takes a dependency on the following technologies, and some of these dependencies either may be in <a href="https://azure.microsoft.com/support/legal/preview-supplemental-terms/">Preview</a> state or might result in additional ingestion or operational costs:</p>
+<p>a. <a href="https://learn.microsoft.com/azure/sentinel/create-codeless-connector">Codeless Connector Framework (CCF)</a></p>
+<p>b. <a href="https://learn.microsoft.com/azure/sentinel/stix-objects-api">Threat intelligence upload API (Preview)</a>, used by TAJ APPS for the push</p>
+<p>c. <a href="https://aka.ms/AboutASIM">Advanced Security Information Model (ASIM)</a></p>
+<p>d. <a href="https://azure.microsoft.com/pricing/details/logic-apps/">Azure Logic Apps</a></p>
+<p>e. <a href="https://azure.microsoft.com/pricing/details/key-vault/">Azure Key Vault</a></p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#content-items">Content Items</a></li>
+</ul>
+<h2 id="data-connectors">Data Connectors</h2>
+<p>This solution provides <strong>1 data connector(s)</strong>:</p>
+<ul>
+<li><a href="../connectors/tajappsandroidc2feedccfdefinition.html">TAJ APPS Android C2 Feed</a></li>
+</ul>
+<h2 id="tables-used">Tables Used</h2>
+<p>This solution uses <strong>10 table(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+  <td>-</td>
+  <td>Analytics</td>
+</tr>
+<tr>
+  <td><a href="../tables/devicefileevents.html"><code>DeviceFileEvents</code></a></td>
+  <td>-</td>
+  <td>Analytics</td>
+</tr>
+<tr>
+  <td><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting</td>
+</tr>
+<tr>
+  <td><a href="../tables/emailattachmentinfo.html"><code>EmailAttachmentInfo</code></a></td>
+  <td>-</td>
+  <td>Analytics</td>
+</tr>
+<tr>
+  <td><a href="../tables/emailevents.html"><code>EmailEvents</code></a></td>
+  <td>-</td>
+  <td>Analytics</td>
+</tr>
+<tr>
+  <td><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a></td>
+  <td>-</td>
+  <td>Analytics</td>
+</tr>
+<tr>
+  <td><a href="../tables/tajappsandroidc2historical-cl.html"><code>TajAppsAndroidC2Historical_CL</code></a></td>
+  <td><a href="../connectors/tajappsandroidc2feedccfdefinition.html">TAJ APPS Android C2 Feed</a></td>
+  <td>Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a></td>
+  <td><a href="../connectors/tajappsandroidc2feedccfdefinition.html">TAJ APPS Android C2 Feed</a></td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/urlclickevents.html"><code>UrlClickEvents</code></a></td>
+  <td>-</td>
+  <td>Analytics</td>
+</tr>
+</tbody>
+</table>
+<h3 id="internal-tables">Internal Tables</h3>
+<p>The following <strong>1 table(s)</strong> are used internally by this solution's content items:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+</tbody>
+</table>
+<h2 id="content-items">Content Items</h2>
+<p>This solution includes <strong>30 content item(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Type</th>
+  <th style="text-align:left">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Hunting Queries</td>
+  <td style="text-align:left">14</td>
+</tr>
+<tr>
+  <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">10</td>
+</tr>
+<tr>
+  <td style="text-align:left">Parsers</td>
+  <td style="text-align:left">4</td>
+</tr>
+<tr>
+  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Playbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="analytic-rules">Analytic Rules</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Severity</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-android-malware-apk-seen-on-a-device-or-in-an-email-at-a8060d02-c089-4b26-93f0-e998279af9b3-6517e898.html">TAJ APPS Android C2 Feed - Android malware APK seen on a device or in an email attachment</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">Execution, InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/devicefileevents.html"><code>DeviceFileEvents</code></a><br><a href="../tables/emailattachmentinfo.html"><code>EmailAttachmentInfo</code></a><br><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-contact-with-an-android-malware-c2-from-the-feed-table-490933e4-17ed-4854-86b9-4f0920b618b0-31b7ef0b.html">TAJ APPS Android C2 Feed - Contact with an Android malware C2 from the feed table (ASIM, fallback)</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-dns-query-for-an-android-malware-c2-domain-asim-dns-4a8e21b6-0062-464f-8b69-fd464ba6f503-b782180f.html">TAJ APPS Android C2 Feed - DNS query for an Android malware C2 domain (ASIM DNS)</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-device-connected-to-an-android-malware-c2-microsoft-de-211c9f0e-9d81-4817-8476-8864577804c9-c38e875d.html">TAJ APPS Android C2 Feed - Device connected to an Android malware C2 (Microsoft Defender for Endpoint)</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-email-with-a-link-to-an-android-malware-delivery-site-37256e88-625b-4633-9d71-d1e6e87adae3-07f9adab.html">TAJ APPS Android C2 Feed - Email with a link to an Android malware delivery site</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/emailevents.html"><code>EmailEvents</code></a><br><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a><br><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-firewall-or-proxy-traffic-to-an-android-malware-c2-com-082a0271-c18a-44da-96ee-73a74308007a-fafa0cdb.html">TAJ APPS Android C2 Feed - Firewall or proxy traffic to an Android malware C2 (CommonSecurityLog)</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-network-connection-to-an-android-malware-c2-ip-address-879be53c-3527-4d27-bb80-4d2cc73bc2a7-6dbf550b.html">TAJ APPS Android C2 Feed - Network connection to an Android malware C2 IP address (ASIM Network Session)</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-new-android-malware-delivery-site-impersonating-your-b-b19199bf-f8d3-477b-9fd0-37938d54d69e-b4c95393.html">TAJ APPS Android C2 Feed - New Android malware delivery site impersonating your brand (watchlist)</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">ResourceDevelopment, InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-user-or-device-reached-an-android-malware-delivery-sit-3923ef28-a329-4d8c-bec0-17229cc21a3d-921c3b02.html">TAJ APPS Android C2 Feed - User or device reached an Android malware delivery site</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">InitialAccess, Execution</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a><br><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a><br><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><a href="../tables/urlclickevents.html"><code>UrlClickEvents</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-web-request-to-an-android-malware-c2-url-or-domain-asi-5385c772-79d7-49b0-be86-2f94d50c55af-18877690.html">TAJ APPS Android C2 Feed - Web request to an Android malware C2 URL or domain (ASIM Web Session)</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="hunting-queries">Hunting Queries</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-historical-historical-android-c2-hits-by-malware-famil-563bbf17-5016-4f1f-88f4-7b3da0f9d598-a3dd2d75.html">TAJ APPS Android C2 Feed (historical) - Historical Android C2 hits by malware family</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2historical-cl.html"><code>TajAppsAndroidC2Historical_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-historical-retro-hunt-of-devices-that-contacted-a-hist-2e0675ff-b833-4286-9f66-6b36b74fde18-9537c17b.html">TAJ APPS Android C2 Feed (historical) - Retro hunt of devices that contacted a historical Android C2 in the last 90 days</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2historical-cl.html"><code>TajAppsAndroidC2Historical_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-historical-revived-android-c2s-and-who-contacted-them--b50fd50c-f00b-4495-b6bb-649ef6a75311-73cf7bbd.html">TAJ APPS Android C2 Feed (historical) - Revived Android C2s and who contacted them before and after</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2historical-cl.html"><code>TajAppsAndroidC2Historical_CL</code></a><br><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-android-c2-hits-by-malware-family-06ce7419-32b4-426e-85a5-c9100884ff07-53954ab1.html">TAJ APPS Android C2 Feed - Android C2 hits by malware family</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-contact-with-android-c2s-on-non-standard-ports-e584d03e-df4b-4733-b96b-c47cd02c269c-2d2a0e40.html">TAJ APPS Android C2 Feed - Contact with Android C2s on non-standard ports</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-contacts-with-android-malware-infrastructure-by-impers-7a0aec4e-1904-47ac-b969-52962b39eb5c-fb5e2d81.html">TAJ APPS Android C2 Feed - Contacts with Android malware infrastructure by impersonated brand</a></td>
+  <td style="text-align:left">InitialAccess, CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-contacts-with-android-malware-infrastructure-by-target-ba1b2ede-ef0b-47e7-ab4c-2d091303b3cf-29c7657b.html">TAJ APPS Android C2 Feed - Contacts with Android malware infrastructure by target country</a></td>
+  <td style="text-align:left">InitialAccess, CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-delivery-site-to-c2-chains-seen-in-your-environment-7fc6bc10-9b35-4378-84e7-103b03f405d4-165013cc.html">TAJ APPS Android C2 Feed - Delivery site to C2 chains seen in your environment</a></td>
+  <td style="text-align:left">InitialAccess, CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-new-android-c2s-of-the-last-24-hours-and-any-contact-w-241cca81-863d-43dc-bbcc-fe923f0b69a2-5e3a10da.html">TAJ APPS Android C2 Feed - New Android C2s of the last 24 hours and any contact with them</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-new-android-malware-delivery-sites-of-the-last-24-hour-ab084f4f-25d8-4432-83a0-b2bcb101cd82-6d5f4ed9.html">TAJ APPS Android C2 Feed - New Android malware delivery sites of the last 24 hours for your countries</a></td>
+  <td style="text-align:left">InitialAccess, ResourceDevelopment</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-retro-hunt-of-contact-with-android-c2s-in-the-last-30--2a296f97-12fd-450c-b974-85f866de747b-c823a531.html">TAJ APPS Android C2 Feed - Retro hunt of contact with Android C2s in the last 30 days</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a><br><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-sister-sites-of-android-malware-delivery-sites-contact-5a4e1b19-5364-42f9-b0fe-1d5b84ebf593-4732bc7a.html">TAJ APPS Android C2 Feed - Sister sites of Android malware delivery sites contacted from your network</a></td>
+  <td style="text-align:left">InitialAccess, ResourceDevelopment</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-sources-contacting-c2s-of-several-android-malware-fami-9f5d0ea8-e445-4fee-9b15-1f6052386574-0c24a9a7.html">TAJ APPS Android C2 Feed - Sources contacting C2s of several Android malware families</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-top-android-malware-families-in-the-feed-5f952e43-f55d-4473-b2b7-ff2c931394a1-288e32c7.html">TAJ APPS Android C2 Feed - Top Android malware families in the feed</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="workbooks">Workbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-tajappsandroidc2feed-87467840.html">TajAppsAndroidC2Feed</a></td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2historical-cl.html"><code>TajAppsAndroidC2Historical_CL</code></a><br><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a><br><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="playbooks">Playbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-enrich-incident-with-the-taj-apps-android-c2-feed-9f35ff81.html">Enrich incident with the TAJ APPS Android C2 Feed</a></td>
+  <td style="text-align:left">When an incident is created, looks up every IP address, domain, URL and file hash entity of the inci...</td>
+  <td style="text-align:left">-</td>
+</tr>
+</tbody>
+</table>
+<h3 id="parsers">Parsers</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../parsers/tajappsandroidc2.html">TajAppsAndroidC2</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/tajappsandroidc2delivery.html">TajAppsAndroidC2Delivery</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/tajappsandroidc2historical.html">TajAppsAndroidC2Historical</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2historical-cl.html"><code>TajAppsAndroidC2Historical_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/tajappsandroidc2indicators.html">TajAppsAndroidC2Indicators</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-notes">Release Notes</h2>
+<table>
+<thead>
+<tr>
+  <th><strong>Version</strong></th>
+  <th><strong>Date Modified (DD-MM-YYYY)</strong></th>
+  <th><strong>Change History</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>3.3.0</td>
+  <td>10-12-2026</td>
+  <td>Initial release: data connector (Codeless Connector Framework), 10 analytics rules, 14 hunting queries, a workbook, 4 parsers and an incident enrichment playbook.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+
+</div>
+
+</body>
+</html>

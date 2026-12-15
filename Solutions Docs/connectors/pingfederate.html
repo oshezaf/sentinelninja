@@ -57,7 +57,7 @@
 </tr>
 </tbody>
 </table>
-<p>The <a href="https://www.pingidentity.com/en/software/pingfederate.html">PingFederate</a> data connector provides the capability to ingest <a href="https://docs.pingidentity.com/bundle/pingfederate-102/page/lly1564002980532.html">PingFederate events</a> into Microsoft Sentinel. Refer to <a href="https://docs.pingidentity.com/bundle/pingfederate-102/page/tle1564002955874.html">PingFederate documentation</a> for more information.</p>
+<p>The <a href="https://www.pingidentity.com/en/pingone/pingfederate.html">PingFederate</a> data connector provides the capability to ingest <a href="https://docs.pingidentity.com/pingfederate/latest/administrators_reference_guide/pf_security_audit_logging.html">PingFederate events</a> into Microsoft Sentinel. Refer to <a href="https://docs.pingidentity.com/pingfederate/latest/introduction_to_pingfederate/pf_intro_to_pf.html">PingFederate documentation</a> for more information.</p>
 <h2 id="tables-ingested">Tables Ingested</h2>
 <p>This connector ingests data into the following tables:</p>
 <table>
@@ -119,7 +119,7 @@
 <li><strong>Run the following command to install and apply the CEF collector:</strong>: <code>sudo wget -O cef_installer.py https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/DataConnectors/CEF/cef_installer.py&amp;&amp;sudo python cef_installer.py {0} {1}</code>
 <strong>2. Forward Common Event Format (CEF) logs to Syslog agent</strong></li>
 </ul>
-<p><a href="https://docs.pingidentity.com/bundle/pingfederate-102/page/gsn1564002980953.html">Follow these steps</a> to configure PingFederate sending audit log via syslog in CEF format.</p>
+<p><a href="https://docs.pingidentity.com/pingfederate/latest/administrators_reference_guide/pf_writin_audit_log_cef.html">Follow these steps</a> to configure PingFederate sending audit log via syslog in CEF format.</p>
 <p><strong>3. Validate connection</strong></p>
 <p>Follow the instructions to validate your connectivity:</p>
 <p>Open Log Analytics to check if the logs are received using the CommonSecurityLog schema.</p>

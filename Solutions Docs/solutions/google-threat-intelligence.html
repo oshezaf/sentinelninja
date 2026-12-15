@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.3.1</td>
+  <td style="text-align:left">3.3.2</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -60,7 +60,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-09-01</td>
+  <td style="text-align:left">2026-12-10</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/virustotalsl1681486227461.azure-sentinel-solution-google">Azure Marketplace</a> · Popularity: 🟡 Low (44%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/virustotalsl1681486227461.azure-sentinel-solution-google">Azure Marketplace</a> · Popularity: 🟡 Low (32%)</td>
 </tr>
 </tbody>
 </table>
@@ -442,6 +442,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.3.2</td>
+  <td>03-11-2026</td>
+  <td>- Updated <strong>Playbook</strong> <em>GTI Threat List</em>: the hourly request now uses the threat list generated 2 hours before the current UTC time (T-2h) as required by the Threat List API, replacing the time zone based offset. <br/>- Added the <code>WorkspaceName</code> parameter to the <strong>Playbook</strong> <em>GTI Threat List</em> and passed the resolved workspace ID to the <em>Upload STIX Objects</em> action.</td>
+</tr>
 <tr>
   <td>3.3.1</td>
   <td>07-10-2026</td>

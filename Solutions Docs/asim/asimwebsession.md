@@ -13,10 +13,10 @@
 | **Parser Name** | `ASimWebSession` (parameter-less) · `imWebSession` (filtering) |
 | **Built-in Parser** | `_ASim_WebSession` (parameter-less) · `_Im_WebSession` (filtering) |
 | **Schema** | WebSession |
-| **Schema Version** | 0.2.7 |
+| **Schema Version** | 1.0.0 |
 | **Parser Type** | 📦 Union (schema-level) |
-| **Parser Version** | 0.5.9 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimWebSession/CHANGELOG/ASimWebSession.md)) |
-| **Last Updated** | Oct 26, 2026 |
+| **Parser Version** | 0.5.10 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimWebSession/CHANGELOG/ASimWebSession.md)) |
+| **Last Updated** | Dec 03, 2026 |
 | **Source File** | [Parsers\ASimWebSession\Parsers\ASimWebSession.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimWebSession/Parsers/ASimWebSession.yaml) |
 
 ## Description
@@ -35,7 +35,7 @@ This union parser includes parsers for the following products:
 | Barracuda WAF | [_ASim_WebSession_BarracudaCEF](asimwebsessionbarracudacef.md) | [Barracuda WAF (legacy connector)](../solutions/barracuda-waf.md)<br>[Common Event Format](../solutions/common-event-format.md)<br>[VirtualMetric DataStream](../solutions/virtualmetric-datastream.md) |
 | Barracuda WAF | [_ASim_WebSession_BarracudaWAF](asimwebsessionbarracudawaf.md) |  |
 | Cisco Firepower | [_ASim_WebSession_CiscoFirepower](asimwebsessionciscofirepower.md) | [Common Event Format](../solutions/common-event-format.md)<br>[VirtualMetric DataStream](../solutions/virtualmetric-datastream.md) |
-| Cisco Meraki | [_ASim_WebSession_CiscoMeraki](asimwebsessionciscomeraki.md) | [Cisco SD-WAN](../solutions/cisco-sd-wan.md)<br>[Cisco UCS (legacy connector)](../solutions/cisco-ucs.md)<br>[Citrix ADC (legacy connector)](../solutions/citrix-adc.md)<br>[CustomLogsAma](../solutions/customlogsama.md)<br>[Forescout (Legacy)](../solutions/forescout-legacy.md)<br>[RSA SecurID (legacy connector)](../solutions/rsa-securid.md)<br>[Watchguard Firebox (legacy connector)](../solutions/watchguard-firebox.md) |
+| Cisco Meraki | [_ASim_WebSession_CiscoMeraki](asimwebsessionciscomeraki.md) | [Cisco SD-WAN](../solutions/cisco-sd-wan.md)<br>[Cisco UCS (legacy connector)](../solutions/cisco-ucs.md)<br>[Citrix ADC (legacy connector)](../solutions/citrix-adc.md)<br>[CustomLogsAma](../solutions/customlogsama.md)<br>[Digital Guardian Data Loss Prevention (legacy connector)](../solutions/digital-guardian-data-loss-prevention.md)<br>[Forescout (Legacy)](../solutions/forescout-legacy.md)<br>[RSA SecurID (legacy connector)](../solutions/rsa-securid.md)<br>[Watchguard Firebox (legacy connector)](../solutions/watchguard-firebox.md) |
 | Cisco Umbrella | [_ASim_WebSession_CiscoUmbrella](asimwebsessionciscoumbrella.md) | [CiscoUmbrella](../solutions/ciscoumbrella.md) |
 | Citrix NetScaler | [_ASim_WebSession_CitrixNetScaler](asimwebsessioncitrixnetscaler.md) | [Common Event Format](../solutions/common-event-format.md)<br>[VirtualMetric DataStream](../solutions/virtualmetric-datastream.md) |
 | Cloudflare One | [_ASim_WebSession_CloudflareOne](asimwebsessioncloudflareone.md) | [Cloudflare](../solutions/cloudflare.md) |

@@ -21,7 +21,7 @@
 | **First Published** | 2026-10-02 |
 | **Last Updated** | 2026-10-26 |
 | **Solution Folder** | [NetcraftIntegrationGateway](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/NetcraftIntegrationGateway) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/netcraft.azure-sentinel-solution-netcraft-igw) · Popularity: 🟡 Low (18%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/netcraft.azure-sentinel-solution-netcraft-igw) · Popularity: ⚪ Very Low (0%) |
 
 Netcraft is a global leader in cybercrime detection and takedown, protecting the world's biggest brands and their customers from phishing, scams and online fraud.
 

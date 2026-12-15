@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conditional Access Emergency Access Safeguard &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="conditional-access-emergency-access-safeguard">Conditional Access Emergency Access Safeguard</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<p>Runs daily and checks every Microsoft Entra Conditional Access policy. If either of the two designated emergency access (break-glass) accounts is not excluded from a policy, the playbook adds the missing exclusion through Microsoft Graph, re-reads the policy to verify the change, and emails a verified or failed result to the designated recipient.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Playbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/conditionalaccessemergencyaccesssafeguard.html">ConditionalAccessEmergencyAccessSafeguard</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ConditionalAccessEmergencyAccessSafeguard/Playbooks/CA-EmergencyAccessSafeguard/azuredeploy.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="logic-app-connectors">Logic App Connectors</h2>
+<p>This playbook uses <strong>2</strong> Logic App connectors / built-in actions:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector / Action</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:center">Connections</th>
+  <th style="text-align:center">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-office365.html"><code>office365</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/builtin-http.html"><code>http</code></a></td>
+  <td style="text-align:left">Built-in</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">3</td>
+</tr>
+</tbody>
+</table>
+<details><summary>Action parameters (URLs, paths, function IDs)</summary>
+
+<h4 id="office365"><a href="../logic-apps/managed-office365.html"><code>office365</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Send_an_email_(V2)</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/v2/Mail</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Send_an_email_(V2)_1</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/v2/Mail</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="http"><a href="../logic-apps/builtin-http.html"><code>http</code></a> (Built-in)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">HTTP</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('GraphEndpoint')}/v1.0/identity/conditionalAccess/policies</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_1</td>
+  <td style="text-align:left">PATCH</td>
+  <td style="text-align:left"><code>@concat(parameters('GraphEndpoint'),'/v1.0/identity/conditionalAccess/policies/',items('For_each')?['id'])</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_2</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@concat(parameters('GraphEndpoint'),'/v1.0/identity/conditionalAccess/policies/',items('For_each')?['id'])</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ConditionalAccessEmergencyAccessSafeguard/Playbooks/CA-EmergencyAccessSafeguard/readme.md">CA-EmergencyAccessSafeguard/readme.md</a></em></p>
+</blockquote>
+<h1 id="ca-emergencyaccesssafeguard">CA-EmergencyAccessSafeguard</h1>
+<h2 id="summary">Summary</h2>
+<p>This playbook runs once a day and checks every Microsoft Entra Conditional Access policy. If either of your two emergency access (break-glass) accounts is not excluded from a policy, the playbook:</p>
+<ol>
+<li>Adds the missing exclusion through Microsoft Graph.</li>
+<li>Waits 15 seconds and re-reads the policy to confirm the change.</li>
+<li>Emails a <strong>remediation verified</strong> or <strong>remediation verification failed</strong> message to the recipient you choose.</li>
+</ol>
+<p>Policies that already exclude both accounts are left unchanged.</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<ol>
+<li>Two emergency access accounts in Microsoft Entra ID, and the object ID of each.</li>
+<li>A mailbox to receive notifications.</li>
+<li>Permission to grant Microsoft Graph application permissions to a managed identity (Privileged Role Administrator or Global Administrator).</li>
+</ol>
+<h2 id="deployment">Deployment</h2>
+<p><a href="https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FAzure-Sentinel%2Fmaster%2FSolutions%2FConditionalAccessEmergencyAccessSafeguard%2FPlaybooks%2FCA-EmergencyAccessSafeguard%2Fazuredeploy.json"><img src="https://aka.ms/deploytoazurebutton" alt="Deploy to Azure" /></a>
+<a href="https://portal.azure.us/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FAzure-Sentinel%2Fmaster%2FSolutions%2FConditionalAccessEmergencyAccessSafeguard%2FPlaybooks%2FCA-EmergencyAccessSafeguard%2Fazuredeploy.json"><img src="https://aka.ms/deploytoazuregovbutton" alt="Deploy to Azure Gov" /></a></p>
+<table>
+<thead>
+<tr>
+  <th>Parameter</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>PlaybookName</td>
+  <td>Name of the Logic App.</td>
+</tr>
+<tr>
+  <td>BreakGlassAccountId1</td>
+  <td>Object ID of the first emergency access account.</td>
+</tr>
+<tr>
+  <td>BreakGlassAccountId2</td>
+  <td>Object ID of the second emergency access account.</td>
+</tr>
+<tr>
+  <td>NotificationEmail</td>
+  <td>Email address that receives results.</td>
+</tr>
+<tr>
+  <td>GraphEndpoint</td>
+  <td><code>https://graph.microsoft.com</code> (Commercial/GCC), <code>https://graph.microsoft.us</code> (GCC High) or <code>https://dod-graph.microsoft.us</code> (DoD).</td>
+</tr>
+</tbody>
+</table>
+<h2 id="post-deployment">Post-deployment</h2>
+<ol>
+<li><strong>Grant Graph permissions to the managed identity.</strong> Assign <code>Policy.Read.All</code> and <code>Policy.ReadWrite.ConditionalAccess</code> (application permissions) to the playbook's system-assigned managed identity. Example:</li>
+</ol>
+<pre><code class="language-powershell">Connect-MgGraph -Scopes &quot;AppRoleAssignment.ReadWrite.All&quot;,&quot;Application.Read.All&quot;
+$mi    = Get-MgServicePrincipal -Filter &quot;displayName eq '&lt;PlaybookName&gt;'&quot;
+$graph = Get-MgServicePrincipal -Filter &quot;appId eq '00000003-0000-0000-c000-000000000000'&quot;
+foreach ($perm in &quot;Policy.Read.All&quot;,&quot;Policy.ReadWrite.ConditionalAccess&quot;) {
+  $role = $graph.AppRoles | Where-Object { $_.Value -eq $perm }
+  New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $mi.Id -PrincipalId $mi.Id -ResourceId $graph.Id -AppRoleId $role.Id
+}
+</code></pre>
+<ol start="2">
+<li><p><strong>Authorize the Office 365 connection.</strong> Open the <code>Office365-&lt;PlaybookName&gt;</code> API connection, select <strong>Edit API connection</strong>, select <strong>Authorize</strong>, sign in and save.</p>
+</li>
+<li><p><strong>Test safely.</strong> Remove one emergency access exclusion from a Report-only or disabled test policy, run the playbook manually, and confirm the exclusion is restored and the verification email arrives.</p>
+</li>
+</ol>
+<h2 id="considerations">Considerations</h2>
+<ul>
+<li>The playbook updates <strong>every</strong> Conditional Access policy that is missing either exclusion, including Report-only and disabled policies. Review your policies before enabling it in production.</li>
+<li>If you have a policy that deliberately targets your emergency access accounts (for example, to require phishing-resistant MFA for them), this playbook will add the exclusion to that policy too. Review those policies and adjust before deploying.</li>
+<li>Policies are read from a single Graph page. Very large tenants may need paging support.</li>
+</ul>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="playbooks.html">Back to Playbooks</a> · <a href="../solutions/conditionalaccessemergencyaccesssafeguard.html">Back to ConditionalAccessEmergencyAccessSafeguard</a></p>
+
+</div>
+
+</body>
+</html>

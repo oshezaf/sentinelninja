@@ -89,7 +89,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">_ResourceId</td>
@@ -149,7 +149,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">SyslogMessage</td>
@@ -173,7 +173,7 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/syslog">Syslog Schema Reference (Azure Monitor)</a></li>
 </ul>
-<h2 id="solutions">Solutions (57)</h2>
+<h2 id="solutions">Solutions (58)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a></li>
@@ -189,6 +189,7 @@
 <li><a href="../solutions/ciscowsa.html">CiscoWSA</a></li>
 <li><a href="../solutions/citrix-adc.html">Citrix ADC</a></li>
 <li><a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a></li>
+<li><a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a></li>
 <li><a href="../solutions/dpdp-compliance.html">DPDP Compliance</a></li>
 <li><a href="../solutions/digital-guardian-data-loss-prevention.html">Digital Guardian Data Loss Prevention</a></li>
 <li><a href="../solutions/esetprotect.html">ESETPROTECT</a></li>
@@ -290,7 +291,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../connectors/digitalguardiandlp.html">[Deprecated] Digital Guardian Data Loss Prevention</a></td>
-  <td style="text-align:left"><code>SyslogMessage contains &quot;managed_device_id&quot;</code><br><code>SyslogMessage contains &quot;number_of_incidents&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../connectors/esetprotect.html">[Deprecated] ESET PROTECT</a></td>
@@ -399,7 +400,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (392)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (396)</h2>
 <h3 id="analytic-rules">Analytic Rules (246)</h3>
 <p><strong>In solution <a href="../solutions/ctera.html">CTERA</a>:</strong></p>
 <table>
@@ -546,43 +547,54 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/digital-guardian-data-loss-prevention.html">Digital Guardian Data Loss Prevention</a>:</strong> <code>SyslogMessage contains &quot;managed_device_id&quot;</code><br><code>SyslogMessage contains &quot;number_of_incidents&quot;</code></p>
+<p><strong>In solution <a href="../solutions/digital-guardian-data-loss-prevention.html">Digital Guardian Data Loss Prevention</a>:</strong></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-bulk-exfiltration-to-external-domain-5f75a873-b524-4ba5-a3b8-2c20db517148-16d27910.html">Digital Guardian - Bulk exfiltration to external domain</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-to-external-domain-a19885c8-1e44-47e3-81df-d1d109f5c92d-fb713a44.html">Digital Guardian - Exfiltration to external domain</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-to-online-fileshare-f7b6ddef-c1e9-46f0-8539-dbba7fb8a5b8-696301bd.html">Digital Guardian - Exfiltration to online fileshare</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-to-private-email-edead9b5-243a-466b-ae78-2dae32ab1117-71788af9.html">Digital Guardian - Exfiltration to private email</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-using-dns-protocol-39e25deb-49bb-4cdb-89c1-c466d596e2bd-9c7b7098.html">Digital Guardian - Exfiltration using DNS protocol</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-incident-with-not-blocked-action-07bca129-e7d6-4421-b489-32abade0b6a7-499ad258.html">Digital Guardian - Incident with not blocked action</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-multiple-incidents-from-user-e8901dac-2549-4948-b793-5197a5ed697a-e1d240c6.html">Digital Guardian - Multiple incidents from user</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-possible-smtp-protocol-abuse-a374a933-f6c4-4200-8682-70402a9054dd-001679b1.html">Digital Guardian - Possible SMTP protocol abuse</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-sensitive-data-transfer-over-insecure-channel-b52cda18-c1af-40e5-91f3-1fcbf9fa267e-0175d970.html">Digital Guardian - Sensitive data transfer over insecure channel</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-unexpected-protocol-a14f2f95-bbd2-4036-ad59-e3aff132b296-acbf8917.html">Digital Guardian - Unexpected protocol</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -1476,7 +1488,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="hunting-queries">Hunting Queries (84)</h3>
+<h3 id="hunting-queries">Hunting Queries (87)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
 <table>
 <thead>
@@ -1615,43 +1627,54 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/digital-guardian-data-loss-prevention.html">Digital Guardian Data Loss Prevention</a>:</strong> <code>SyslogMessage contains &quot;managed_device_id&quot;</code><br><code>SyslogMessage contains &quot;number_of_incidents&quot;</code></p>
+<p><strong>In solution <a href="../solutions/digital-guardian-data-loss-prevention.html">Digital Guardian Data Loss Prevention</a>:</strong></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-files-sent-by-users-66dd7ab7-bbc0-48b7-a3b9-4e71e610df48-fff8bb41.html">Digital Guardian - Files sent by users</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-incident-domains-444c91d4-e4b8-4adc-9b05-61fe908441b8-770c2898.html">Digital Guardian - Incident domains</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-insecure-file-transfer-sources-196930a4-bd79-4800-b2bb-582a8f1c8dd4-173dbc52.html">Digital Guardian - Insecure file transfer sources</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-inspected-files-e459b709-55f7-48b6-8afc-0ae1062d3584-7b579b48.html">Digital Guardian - Inspected files</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-new-incidents-ae482a2c-b4e7-46fc-aeb7-744f7aad27ea-17962b79.html">Digital Guardian - New incidents</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-rare-urls-b9a69da9-1ca0-4e09-a24f-5d88d57e0402-94010434.html">Digital Guardian - Rare Urls</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-rare-destination-ports-82cba92e-fe2f-4bba-9b46-647040b24090-ebe03fc4.html">Digital Guardian - Rare destination ports</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-rare-network-protocols-8ab2f0db-baa1-495c-a8dd-718b81d0b8c7-37c677d6.html">Digital Guardian - Rare network protocols</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-urls-used-310433ca-67aa-406d-bbdf-c167a474b0a0-6a1b384a.html">Digital Guardian - Urls used</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-users%27-incidents-83d5652c-025c-4cee-9f33-3bc114648859-8c54f914.html">Digital Guardian - Users' incidents</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -1879,12 +1902,24 @@
   <td style="text-align:left"><code>ProcessName contains &quot;squid&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/standalone-content-first-ssh-password-logon-for-an-account-on-a-host-17c67860-20da-4eea-adc4-78d9e69d9f9e-9a1211c7.html">First SSH password logon for an account on a host</a></td>
+  <td style="text-align:left"><code>ProcessName startswith &quot;sshd&quot;</code><br><code>SyslogMessage startswith &quot;Accepted keyboard-interactive&quot;</code><br><code>SyslogMessage startswith &quot;Accepted password for&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-root-command-after-ssh-logon-to-a-password-disabled-account-2e08acac-326e-4068-98b7-467f277cf543-7789a766.html">Root command after SSH logon to a password-disabled account</a></td>
+  <td style="text-align:left"><code>ProcessName == &quot;sudo&quot;</code><br><code>ProcessName startswith &quot;sshd&quot;</code><br><code>SyslogMessage has &quot;COMMAND=&quot;</code><br><code>SyslogMessage has &quot;ran command&quot;</code><br><code>SyslogMessage startswith &quot;Accepted keyboard-interactive&quot;</code><br><code>SyslogMessage startswith &quot;Accepted password for&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-ssh-password-logon-for-a-password-disabled-account-928b860d-f424-4bde-a95f-18f12ef2ad9b-e9e9b9a8.html">SSH password logon for a password-disabled account</a></td>
+  <td style="text-align:left"><code>ProcessName startswith &quot;sshd&quot;</code><br><code>SyslogMessage startswith &quot;Accepted keyboard-interactive&quot;</code><br><code>SyslogMessage startswith &quot;Accepted password for&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/standalone-content-tracking-password-changes-bac44fe4-c0bc-4e90-aa48-2e346fda803f-28bae834.html">Tracking Password Changes</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (62)</h3>
+<h3 id="workbooks">Workbooks (63)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong> <code>Facility == &quot;user&quot;</code><br><code>SyslogMessage has &quot;AUOMS_EXECVE&quot;</code><br><code>SyslogMessage has &quot;jndi&quot;</code><br><code>SyslogMessage has_any &quot;corba,dns,iiop,ldap,nds,nis,rmi&quot;</code></p>
 <table>
 <thead>
@@ -1995,6 +2030,21 @@
 </tr>
 </tbody>
 </table>
+<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmcv2-34fb58b0.html">CybersecurityMaturityModelCertification_CMMCV2</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/dpdp-compliance.html">DPDP Compliance</a>:</strong></p>
 <table>
 <thead>
@@ -2010,16 +2060,18 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/digital-guardian-data-loss-prevention.html">Digital Guardian Data Loss Prevention</a>:</strong> <code>SyslogMessage contains &quot;managed_device_id&quot;</code><br><code>SyslogMessage contains &quot;number_of_incidents&quot;</code></p>
+<p><strong>In solution <a href="../solutions/digital-guardian-data-loss-prevention.html">Digital Guardian Data Loss Prevention</a>:</strong></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digitalguardian-b2733981.html">DigitalGuardian</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -2089,16 +2141,18 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/infoblox-nios.html">Infoblox NIOS</a>:</strong> <code>SyslogMessage startswith &quot;DHCPACK&quot;</code></p>
+<p><strong>In solution <a href="../solutions/infoblox-nios.html">Infoblox NIOS</a>:</strong></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/infoblox-nios-infoblox-workbook-v2-a1f70727.html">Infoblox-Workbook-V2</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -2169,16 +2223,18 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/pci-dss-compliance.html">PCI DSS Compliance</a>:</strong> <code>SyslogMessage contains &quot;Oracle Unified Audit&quot;</code></p>
+<p><strong>In solution <a href="../solutions/pci-dss-compliance.html">PCI DSS Compliance</a>:</strong></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/pci-dss-compliance-pcidsscompliance-b201eb3d.html">PCIDSSCompliance</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -2335,7 +2391,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/veeam-veeamsecurityactivities-f559a349.html">VeeamSecurityActivities</a></td>
-  <td style="text-align:left"><code>SyslogMessage has &quot;instanceId&quot;</code><br><code>SyslogMessage has &quot;predefined_alarm_id&quot;</code><br><code>SyslogMessage has &quot;instanceId&quot;</code></td>
+  <td style="text-align:left"><code>SyslogMessage has &quot;instanceId&quot;</code><br><code>SyslogMessage has &quot;predefined_alarm_id&quot;</code><br><code>SyslogMessage has &quot;predefined_alarm_id&quot;</code></td>
 </tr>
 </tbody>
 </table>
@@ -2706,7 +2762,7 @@
 <tr>
   <td style="text-align:left"><a href="../parsers/digitalguardiandlpevent.html">DigitalGuardianDLPEvent</a></td>
   <td style="text-align:left"><a href="../solutions/digital-guardian-data-loss-prevention.html">Digital Guardian Data Loss Prevention</a></td>
-  <td style="text-align:left"><code>SyslogMessage contains &quot;managed_device_id&quot;</code><br><code>SyslogMessage contains &quot;number_of_incidents&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../parsers/esetprotect.html">ESETPROTECT</a></td>
@@ -3026,8 +3082,8 @@
 <li><code>microsoft.compute/virtualmachinescalesets</code></li>
 <li><code>microsoft.hybridcontainerservice/provisionedclusters</code></li>
 </ul>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (101 criteria, 450 total references)</h2>
-<p>References by type: 30 connectors, 339 content items, 22 ASIM parsers, 59 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (102 criteria, 428 total references)</h2>
+<p>References by type: 29 connectors, 319 content items, 22 ASIM parsers, 58 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -3057,14 +3113,6 @@
   <td style="text-align:center"><strong>27</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ProcessName contains &quot;EPOEvents&quot;</code><br><code>SyslogMessage contains &quot;&lt;EPOevent&gt;&quot;</code><br><code>SyslogMessage contains &quot;&lt;UpdateEvents&gt;&quot;</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">25</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>27</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>ProcessName has_any &quot;CISE,CSCO&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">21</td>
@@ -3073,12 +3121,12 @@
   <td style="text-align:center"><strong>27</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>SyslogMessage contains &quot;Oracle Unified Audit&quot;</code></td>
+  <td style="text-align:left"><code>ProcessName contains &quot;EPOEvents&quot;</code><br><code>SyslogMessage contains &quot;&lt;EPOevent&gt;&quot;</code><br><code>SyslogMessage contains &quot;&lt;UpdateEvents&gt;&quot;</code></td>
   <td style="text-align:center">1</td>
-  <td style="text-align:center">22</td>
+  <td style="text-align:center">25</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center"><strong>25</strong></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>27</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>ProcessName == &quot;cisco_wsa&quot;</code></td>
@@ -3089,12 +3137,12 @@
   <td style="text-align:center"><strong>24</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>SyslogMessage contains &quot;managed_device_id&quot;</code><br><code>SyslogMessage contains &quot;number_of_incidents&quot;</code></td>
+  <td style="text-align:left"><code>SyslogMessage contains &quot;Oracle Unified Audit&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">21</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>23</strong></td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center"><strong>24</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>SyslogMessage has &quot;illumio_pce/agent&quot;</code></td>
@@ -3153,23 +3201,15 @@
   <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Facility == &quot;local5&quot;</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>5</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ProcessName == &quot;SymantecServer&quot;</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>5</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>Facility == &quot;local7&quot;</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Facility == &quot;local5&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -3182,6 +3222,14 @@
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ProcessName == &quot;SymantecServer&quot;</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
   <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
@@ -3249,7 +3297,15 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ProcessName == &quot;RT_FLOW&quot;</code><br><code>ProcessName in &quot;RT_IDS,sshd&quot;</code><br><code>ProcessName !in &quot;sshd,RT_IDS,RT_FLOW&quot;</code></td>
+  <td style="text-align:left"><code>SyslogMessage has &quot;Stealthwatch&quot;</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ProcessName == &quot;SyslogAlertForwarderNSP&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -3265,14 +3321,6 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>SyslogMessage has &quot;Stealthwatch&quot;</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>SyslogMessage contains &quot;SYSTEM_MSG&quot;</code><br><code>SyslogMessage contains &quot;%LOG_LOCAL&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -3281,7 +3329,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ProcessName == &quot;SyslogAlertForwarderNSP&quot;</code></td>
+  <td style="text-align:left"><code>ProcessName == &quot;RT_FLOW&quot;</code><br><code>ProcessName in &quot;RT_IDS,sshd&quot;</code><br><code>ProcessName !in &quot;sshd,RT_IDS,RT_FLOW&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -3313,11 +3361,11 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>SyslogMessage startswith &quot;DHCPACK&quot;</code></td>
+  <td style="text-align:left"><code>ProcessName startswith &quot;sshd&quot;</code><br><code>SyslogMessage startswith &quot;Accepted keyboard-interactive&quot;</code><br><code>SyslogMessage startswith &quot;Accepted password for&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
@@ -3505,6 +3553,14 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>ProcessName == &quot;sudo&quot;</code><br><code>ProcessName startswith &quot;sshd&quot;</code><br><code>SyslogMessage has &quot;COMMAND=&quot;</code><br><code>SyslogMessage has &quot;ran command&quot;</code><br><code>SyslogMessage startswith &quot;Accepted keyboard-interactive&quot;</code><br><code>SyslogMessage startswith &quot;Accepted password for&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>Facility == &quot;user&quot;</code><br><code>SyslogMessage has &quot;AUOMS_EXECVE&quot;</code><br><code>SyslogMessage has &quot;jndi&quot;</code><br><code>SyslogMessage has_any &quot;corba,dns,iiop,ldap,nds,nis,rmi&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -3553,7 +3609,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>SyslogMessage has &quot;instanceId&quot;</code><br><code>SyslogMessage has &quot;predefined_alarm_id&quot;</code><br><code>SyslogMessage has &quot;instanceId&quot;</code></td>
+  <td style="text-align:left"><code>SyslogMessage has &quot;instanceId&quot;</code><br><code>SyslogMessage has &quot;predefined_alarm_id&quot;</code><br><code>SyslogMessage has &quot;predefined_alarm_id&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -3729,6 +3785,14 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>SyslogMessage startswith &quot;DHCPACK&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>SyslogMessage has &quot;Added&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -3850,11 +3914,11 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
-  <td style="text-align:center"><strong>30</strong></td>
-  <td style="text-align:center"><strong>339</strong></td>
+  <td style="text-align:center"><strong>29</strong></td>
+  <td style="text-align:center"><strong>319</strong></td>
   <td style="text-align:center"><strong>22</strong></td>
-  <td style="text-align:center"><strong>59</strong></td>
-  <td style="text-align:center"><strong>450</strong></td>
+  <td style="text-align:center"><strong>58</strong></td>
+  <td style="text-align:center"><strong>428</strong></td>
 </tr>
 </tbody>
 </table>
@@ -3901,15 +3965,6 @@
 </tr>
 <tr>
   <td style="text-align:left"></td>
-  <td style="text-align:left"><code>contains EPOEvents</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">25</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>27</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"></td>
   <td style="text-align:left"><code>has_any CISE</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">21</td>
@@ -3923,6 +3978,15 @@
   <td style="text-align:center">1</td>
   <td style="text-align:center">21</td>
   <td style="text-align:center">4</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>27</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>contains EPOEvents</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">25</td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center"><strong>27</strong></td>
 </tr>
@@ -3990,6 +4054,15 @@
   <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>local7</code></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>local5</code></td>
   <td style="text-align:left"></td>
   <td style="text-align:center">1</td>
@@ -4001,15 +4074,6 @@
 <tr>
   <td style="text-align:left"></td>
   <td style="text-align:left"><code>SymantecServer</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>5</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>local7</code></td>
-  <td style="text-align:left"></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -4035,15 +4099,6 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>local7</code></td>
-  <td style="text-align:left"><code>GitLab-Application-Logs</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>3</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>!= cron</code></td>
   <td style="text-align:left"></td>
   <td style="text-align:center">3</td>
@@ -4062,6 +4117,15 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>local7</code></td>
+  <td style="text-align:left"><code>GitLab-Application-Logs</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>authpriv</code></td>
   <td style="text-align:left"></td>
   <td style="text-align:center">-</td>
@@ -4069,6 +4133,42 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>startswith sshd</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>SyslogAlertForwarderNSP</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>openvpn</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>local7</code></td>
+  <td style="text-align:left"><code>GitLab-Access-Logs</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"></td>
@@ -4117,33 +4217,6 @@
 </tr>
 <tr>
   <td style="text-align:left"></td>
-  <td style="text-align:left"><code>openvpn</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>local7</code></td>
-  <td style="text-align:left"><code>GitLab-Access-Logs</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"></td>
-  <td style="text-align:left"><code>SyslogAlertForwarderNSP</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"></td>
   <td style="text-align:left"><code>has sftp</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
@@ -4166,6 +4239,15 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>sudo</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
@@ -4235,15 +4317,6 @@
 <tr>
   <td style="text-align:left"></td>
   <td style="text-align:left"><code>su</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"></td>
-  <td style="text-align:left"><code>sudo</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -4502,10 +4575,10 @@
 <tr>
   <td style="text-align:left"><code>has instanceId</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">114</td>
+  <td style="text-align:center">113</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
-  <td style="text-align:center"><strong>117</strong></td>
+  <td style="text-align:center"><strong>116</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains &lt;EPOevent&gt;</code></td>
@@ -4526,26 +4599,10 @@
 <tr>
   <td style="text-align:left"><code>contains Oracle Unified Audit</code></td>
   <td style="text-align:center">1</td>
-  <td style="text-align:center">22</td>
+  <td style="text-align:center">21</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
-  <td style="text-align:center"><strong>25</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains managed_device_id</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">21</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>23</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains number_of_incidents</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">21</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>23</strong></td>
+  <td style="text-align:center"><strong>24</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has AUOMS_EXECVE</code></td>
@@ -4636,6 +4693,54 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>startswith Accepted keyboard-interactive</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>startswith Accepted password for</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has predefined_alarm_id</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Stealthwatch</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains SYSTEM_MSG</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains %LOG_LOCAL</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>contains HTTP</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -4677,30 +4782,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>has_any PUT</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has Stealthwatch</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains SYSTEM_MSG</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains %LOG_LOCAL</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -4820,11 +4901,11 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>startswith DHCPACK</code></td>
+  <td style="text-align:left"><code>has COMMAND=</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
@@ -4857,14 +4938,6 @@
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has predefined_alarm_id</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
@@ -5125,6 +5198,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>contains CMD</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has ran command</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -5524,14 +5605,6 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>has COMMAND=</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>has TTY=</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -5789,6 +5862,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>has_any gss_accept_sec_context</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>startswith DHCPACK</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>

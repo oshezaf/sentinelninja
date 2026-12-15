@@ -77,7 +77,13 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [ProofpointTAP](../content/proofpointtap-proofpointtap-d0be2a01.md) |  |
 
-## Parsers Using This Table (1)
+## Parsers Using This Table (2)
+
+### ASIM Parsers (1)
+
+| Parser | Schema | Product | Selection Criteria |
+|:-------|:-------|:--------|:-------------------|
+| [ASimEmailEventProofpointTAPClicksBlocked](../asim/asimemaileventproofpointtapclicksblocked.md) | EmailEvent | Proofpoint Targeted Attack Protection |  |
 
 ### Other Parsers (1)
 

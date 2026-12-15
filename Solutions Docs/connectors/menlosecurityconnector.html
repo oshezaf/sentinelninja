@@ -53,6 +53,10 @@
   <td style="text-align:left"><strong>Ingestion API</strong></td>
   <td style="text-align:left"><a href="../methods/log-ingestion-api.html">Log Ingestion API</a> | <a href="../methods/http-data-collector-api.html">HTTP Data Collector API</a> — <em>Sibling ARM template declares DCR / Log Ingestion API resources; Connector definition requires workspace key (SharedKey pattern)</em></td>
 </tr>
+<tr>
+  <td style="text-align:left"><strong>Microsoft Learn</strong></td>
+  <td style="text-align:left"><a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference#menlo-security">View on Learn</a></td>
+</tr>
 </tbody>
 </table>
 <p>The <a href="https://www.menlosecurity.com">Menlo Security</a> connector uses the Menlo Security Logs API to ingest Audit, Bandwidth, and Web proxy logs into Microsoft Sentinel. It runs as three timer-triggered Azure Functions, each polling the API every 3 minutes and writing events to custom Log Analytics tables (<code>MenloAudit_CL</code>, <code>MenloBandwidth_CL</code>, <code>MenloWeb_CL</code>).</p>
@@ -70,21 +74,21 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../tables/menloaudit-cl.html"><code>MenloAudit_CL</code></a></td>
-  <td style="text-align:center">?</td>
+  <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">?</td>
+  <td style="text-align:center">✗</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../tables/menlobandwidth-cl.html"><code>MenloBandwidth_CL</code></a></td>
-  <td style="text-align:center">?</td>
+  <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">?</td>
+  <td style="text-align:center">✗</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../tables/menloweb-cl.html"><code>MenloWeb_CL</code></a></td>
-  <td style="text-align:center">?</td>
+  <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">?</td>
+  <td style="text-align:center">✗</td>
 </tr>
 </tbody>
 </table>

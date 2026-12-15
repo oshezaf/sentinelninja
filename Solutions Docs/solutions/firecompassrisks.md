@@ -21,7 +21,7 @@
 | **First Published** | 2026-08-05 |
 | **Last Updated** | 2026-10-05 |
 | **Solution Folder** | [FireCompassRisks](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/FireCompassRisks) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/firecompass.firecompass-risks) · Popularity: 🟡 Low (48%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/firecompass.firecompass-risks) · Popularity: ⚪ Very Low (0%) |
 
 The **FireCompass Risks** solution provides a Codeless Connector Framework (CCF) data connector that pulls risk findings from the FireCompass platform REST API into Microsoft Sentinel. Risk records are ingested into the FCRisks_CL custom table for analysis, correlation with endpoint telemetry, and closed-loop remediation.
 

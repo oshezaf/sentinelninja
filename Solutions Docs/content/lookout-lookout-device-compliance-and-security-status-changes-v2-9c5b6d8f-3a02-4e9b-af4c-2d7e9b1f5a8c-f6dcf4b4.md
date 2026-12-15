@@ -6,7 +6,7 @@
 
 ---
 
-Monitors device compliance status changes and security posture degradation using Lookout Mobile Risk API v2 enhanced device fields. Detects devices becoming non-compliant, security status changes, and potential device compromise indicators with detailed device context and MDM integration data.
+Detects mobile devices moving into a degraded security state reported by the Lookout Mobile Risk API v2: high-severity threats present, Lookout protection disconnected, or device deactivated. A device alerts when its posture changes compared with its previous state in the last 7 days, not on every check-in. Platform, OS version, patch level and MDM context are included.
 
 | Attribute | Value |
 |:----------|:------|
@@ -18,7 +18,7 @@ Monitors device compliance status changes and security posture degradation using
 | **Kind** | Scheduled |
 | **Tactics** | Discovery, DefenseEvasion, Persistence |
 | **Techniques** | T1418, T1629, T1655 |
-| **Required Connectors** | [LookoutAPI](../connectors/lookoutapi.md) |
+| **Required Connectors** | [LookoutStreaming_Definition](../connectors/lookoutstreaming-definition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Lookout/Analytic%20Rules/LookoutDeviceComplianceV2.yaml) |
 
 ## Tables Used

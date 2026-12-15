@@ -88,7 +88,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">ActionType</td>
@@ -383,7 +383,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">TenantId</td>
@@ -408,7 +408,7 @@
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/devicefileevents">DeviceFileEvents Schema Reference (Azure Monitor)</a></li>
 <li><a href="https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicefileevents-table">DeviceFileEvents Schema Reference (Defender XDR)</a></li>
 </ul>
-<h2 id="solutions">Solutions (17)</h2>
+<h2 id="solutions">Solutions (20)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/anyrun.html">ANYRUN</a></li>
@@ -416,13 +416,16 @@
 <li><a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a></li>
 <li><a href="../solutions/dora-compliance.html">DORA Compliance</a></li>
 <li><a href="../solutions/falconfriday.html">FalconFriday</a></li>
+<li><a href="../solutions/filewall-for-microsoft-365.html">Filewall for Microsoft 365</a></li>
 <li><a href="../solutions/hipaa-compliance.html">HIPAA Compliance</a></li>
 <li><a href="../solutions/legacy-ioc-based-threat-protection.html">Legacy IOC based Threat Protection</a></li>
 <li><a href="../solutions/lumen-defender-threat-feed.html">Lumen Defender Threat Feed</a></li>
 <li><a href="../solutions/microsoft-business-applications.html">Microsoft Business Applications</a></li>
 <li><a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a></li>
 <li><a href="../solutions/nistsp80053.html">NISTSP80053</a></li>
+<li><a href="../solutions/polyswarm.html">PolySwarm</a></li>
 <li><a href="../solutions/standalone-content.html">Standalone Content</a></li>
+<li><a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a></li>
 <li><a href="../solutions/threat-intelligence.html">Threat Intelligence</a></li>
 <li><a href="../solutions/threat-intelligence-new.html">Threat Intelligence (NEW)</a></li>
 <li><a href="../solutions/visa-threat-intelligence-vti.html">Visa Threat Intelligence (VTI)</a></li>
@@ -446,8 +449,8 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (129)</h2>
-<h3 id="analytic-rules">Analytic Rules (22)</h3>
+<h2 id="content-items-using-this-table">Content Items Using This Table (142)</h2>
+<h3 id="analytic-rules">Analytic Rules (25)</h3>
 <p><strong>In solution <a href="../solutions/falconfriday.html">FalconFriday</a>:</strong></p>
 <table>
 <thead>
@@ -463,10 +466,25 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/falconfriday-hijack-execution-flow-dll-side-loading-3084b487-fad6-4000-9544-6085b9657290-16d7660f.html">Hijack Execution Flow - DLL Side-Loading</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType in &quot;FileCreated,FileModified&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/falconfriday-ingress-tool-transfer-certutil-f0be11a9-ec48-4df6-801d-479556044d4e-e41d03ca.html">Ingress Tool Transfer - Certutil</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/filewall-for-microsoft-365.html">Filewall for Microsoft 365</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/filewall-for-microsoft-365-filewall-file-filewall-blocked-as-malicious-or-suspicious-seen-on-a-device-c75ef60d-c480-42ce-9dcf-5806bbec8e4a-14a84160.html">Filewall - File Filewall blocked as malicious or suspicious seen on a device</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -501,7 +519,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-potential-build-process-compromise-mde-1bf6e165-5e32-420e-ab4f-0da8558a8be2-c676927e.html">Potential Build Process Compromise - MDE</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType in &quot;FileCreated,FileModified&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-rare-process-as-a-service-91a451e3-178f-41b2-9e5d-da97d75b9971-365d2f3a.html">Rare Process as a Service</a></td>
@@ -514,6 +532,36 @@
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-sunburst-and-supernova-backdoor-hashes-a3c144f9-8051-47d4-ac29-ffb0c312c910-6f0d9998.html">SUNBURST and SUPERNOVA backdoor hashes</a></td>
   <td style="text-align:left"><code>MD5 == &quot;5&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/polyswarm.html">PolySwarm</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/polyswarm-polyswarm-malicious-file-observed-8c1ad849-0d24-429f-9b6e-aeb1baa2b470-197a39f1.html">PolySwarm malicious file observed</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-android-malware-apk-seen-on-a-device-or-in-an-email-at-a8060d02-c089-4b26-93f0-e998279af9b3-6517e898.html">TAJ APPS Android C2 Feed - Android malware APK seen on a device or in an email attachment</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -635,7 +683,22 @@
 </tr>
 </tbody>
 </table>
-<h3 id="hunting-queries">Hunting Queries (94)</h3>
+<h3 id="hunting-queries">Hunting Queries (104)</h3>
+<p><strong>In solution <a href="../solutions/filewall-for-microsoft-365.html">Filewall for Microsoft 365</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/filewall-for-microsoft-365-filewall-original-of-a-file-filewall-sanitized-seen-on-a-device-5eec737b-2efd-4aa4-b2a7-3be10b62ddc2-253b8cfb.html">Filewall - Original of a file Filewall sanitized seen on a device</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/legacy-ioc-based-threat-protection.html">Legacy IOC based Threat Protection</a>:</strong></p>
 <table>
 <thead>
@@ -731,12 +794,40 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><a href="../content/standalone-content-ai-coding-agent-startup-hook-executing-a-script-or-download-e247384b-24d8-42fe-b61a-83b3e92f6552-43d1e055.html">AI coding agent startup hook executing a script or download</a></td>
+  <td style="text-align:left"><code>ActionType in &quot;FileCreated,FileModified,FileRenamed&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-cairn-server,-dispatcher-and-worker-containers-on-a-host-c21e77f5-a337-5183-b55d-630a9e90348c-1bc2a34a.html">Cairn - server, dispatcher and worker containers on a host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-cyberstrikeai-implant-persistence-and-file-names-c2199b61-7e0f-5de2-8902-eb8a8c73242c-f81db4c9.html">CyberStrikeAI - implant persistence and file names</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/standalone-content-gentlemen-ransomware-payload-execution-and-staging-95ba7476-e617-47fe-a3d8-20904ce721a0-e39b570e.html">Gentlemen Ransomware payload execution and staging</a></td>
   <td style="text-align:left"><code>InitiatingProcessMD5 == &quot;5&quot;</code><br><code>InitiatingProcessSHA1 == &quot;1&quot;</code><br><code>InitiatingProcessSHA256 == &quot;256&quot;</code><br><code>MD5 == &quot;5&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/standalone-content-hermes-agent-set-up-for-attack-on-a-host-26e95714-4b60-54cd-a21a-932c83053911-d95b8a19.html">Hermes Agent - set up for attack on a host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-hexstrike-tool-server-on-a-host-25348092-6772-56bf-9dc3-663ab2800d0f-6a46b95e.html">HexStrike - tool server on a host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-iis-module-installed-via-registration,-config-change,-a-dll-written-by-w3wp.exe,-or-a-3a6a1215-b682-469d-b72a-82c3c135070a-ee801448.html">IIS module installed via registration, config change, a DLL written by w3wp.exe, or an unusual DLL load (T1505.004)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/standalone-content-lockbit-and-related-tool-hash-iocs-076b86d3-eaff-4cd9-af47-118e79e31e7c-f7442850.html">LockBit and related tool hash IoCs</a></td>
   <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-mcp-client-configuration-written-by-an-unexpected-process-0224ae5f-e049-4c9c-8c22-48015b6fc599-7afb5fcb.html">MCP client configuration written by an unexpected process</a></td>
+  <td style="text-align:left"><code>ActionType in &quot;FileCreated,FileModified,FileRenamed&quot;</code><br><code>InitiatingProcessCommandLine contains &quot;@anthropic-ai/claude-code/cli.&quot;</code><br><code>InitiatingProcessFileName in &quot;node,node.exe&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-mde-browserextensioninstalled-73871df7-f708-4fe7-8fb9-a62bd5072ef9-8664bc22.html">MDE_BrowserExtensionInstalled</a></td>
@@ -752,6 +843,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-mde-showusbmountedandfilescopied-ca4cf47f-6dfd-487a-a759-01d97120bfe2-66f21ec5.html">MDE_ShowUSBMountedandfilescopied</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-nemesiis-cve-2026-142748-exploitation-iis-worker-runs-marker,-discovery,-secret-searc-0e0df822-ad34-4d8d-b6a1-850462b4b217-c49afbdd.html">NemesIIS (CVE-2026-142748) exploitation - IIS worker runs marker, discovery, secret-search or download commands</a></td>
+  <td style="text-align:left"><code>ActionType in &quot;FileCreated,FileModified,FileRenamed&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-strix-ai-penetration-testing-agent-on-a-host-533042e3-ce3e-5e0f-ac10-88facbc7ac39-7fc6d07e.html">Strix - AI penetration testing agent on a host</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -803,7 +902,7 @@
 | <a href="../content/github-only-detect-bluekeep-related-mining-2bf77176-1b8a-4466-9b64-6b9fd4023fa5-d96a0d55.html">detect-bluekeep-related-mining</a> | <code>FolderPath endswith &quot;spool\\svchost.exe&quot;</code> |
 | <a href="../content/github-only-detect-cve-2019-1053-sandboxescape-exploit-c176e100-03cc-4b02-873b-d9686f354330-7a841f28.html">detect-cve-2019-1053-sandboxescape-exploit</a> |  |
 | <a href="../content/github-only-detect-cve-2019-1069-bearlpe-exploit-d82cdd92-4818-4f55-9e14-68021c154cdb-40fccba2.html">detect-cve-2019-1069-bearlpe-exploit</a> | <code>InitiatingProcessCommandLine !contains &quot;/S&quot;</code><br><code>InitiatingProcessCommandLine !contains &quot;/SD&quot;</code><br><code>InitiatingProcessCommandLine !contains &quot;/ST&quot;</code><br><code>InitiatingProcessCommandLine contains &quot;/RP&quot;</code><br><code>InitiatingProcessCommandLine contains &quot;/RU&quot;</code><br><code>InitiatingProcessCommandLine contains &quot;/TN&quot;</code><br><code>InitiatingProcessCommandLine contains &quot;/change&quot;</code><br><code>InitiatingProcessIntegrityLevel !in &quot;High,System&quot;</code> |
-| <a href="../content/github-only-detect-impacket-psexec-module-6e6e6486-1bfc-4de0-bcbe-1ed88dfee2a1-ba6e359d.html">detect-impacket-psexec-module</a> |  |
+| <a href="../content/github-only-detect-impacket-psexec-module-6e6e6486-1bfc-4de0-bcbe-1ed88dfee2a1-ba6e359d.html">detect-impacket-psexec-module</a> | <code>ActionType == &quot;FileCreated&quot;</code> |
 | <a href="../content/github-only-detect-jscript-file-creation-7913cb78-0e5a-4c4c-ab5b-31ef823ba25b-0fb9d2ff.html">detect-jscript-file-creation</a> |  |
 | <a href="../content/github-only-detect-nbtscan-activity-28ebbb87-535b-4ba0-80f4-6fbf80b7c55a-2d50bb55.html">detect-nbtscan-activity</a> |  |
 | <a href="../content/github-only-detect-prifou-pua-62bc4944-46dd-4c2f-ba04-72837bbfec3f-6e8f169c.html">detect-prifou-pua</a> |  |
@@ -827,7 +926,7 @@
 | <a href="../content/github-only-qakbot-campaign-outlook-221ba640-3727-4b48-b30c-f5bb7398be7b-b74f08a4.html">qakbot-campaign-outlook</a> | <code>FolderPath has &quot;Outlook&quot;</code> |
 | <a href="../content/github-only-ransom-note-creation-macos-fbe63fdf-142f-4b0a-b73e-8f16aaf46be7-72efc9f8.html">ransom-note-creation-macos</a> |  |
 | <a href="../content/github-only-rare-sch-task-with-activity-ce76992a-8cd6-4605-9f45-cde9aae87244-3f342058.html">rare_sch_task_with_activity</a> |  |
-| <a href="../content/github-only-regsvr32-rundll32-abnormal-image-loads-69eb9fb7-fe0d-4c34-8c81-3a828fc12abd-b77ab5f2.html">regsvr32-rundll32-abnormal-image-loads</a> |  |
+| <a href="../content/github-only-regsvr32-rundll32-abnormal-image-loads-69eb9fb7-fe0d-4c34-8c81-3a828fc12abd-b77ab5f2.html">regsvr32-rundll32-abnormal-image-loads</a> | <code>ActionType in &quot;FileCreated,FileRenamed&quot;</code> |
 | <a href="../content/github-only-remote-file-creation-with-psexec-8b1d8f83-08f3-44fb-8328-1229521f109c-c59300e9.html">remote-file-creation-with-psexec</a> | <code>FolderPath has &quot;\\\\&quot;</code><br><code>InitiatingProcessCommandLine !has &quot;.ps1&quot;</code><br><code>InitiatingProcessCommandLine has &quot;.bat&quot;</code><br><code>InitiatingProcessCommandLine has &quot;accepteula&quot;</code> |
 | <a href="../content/github-only-reverse-shell-ransomware-macos-936d985d-f44c-4ec7-81ae-7aa1995f940d-5fee050e.html">reverse-shell-ransomware-macos</a> |  |
 | <a href="../content/github-only-robbinhood-driver-cd718abb-96e4-436e-9a6c-63c09d40cc5c-337420a5.html">robbinhood-driver</a> |  |
@@ -959,7 +1058,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-solarwindspostcompromisehunting-09062974.html">SolarWindsPostCompromiseHunting</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType == &quot;RemoteInteractiveLogon&quot;</code><br><code>ActionType == &quot;LdapSearch&quot;</code></td>
 </tr>
 </tbody>
 </table>
@@ -981,24 +1080,26 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (44 criteria, 55 total references)</h2>
-<p>References by type: 0 connectors, 54 content items, 1 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (45 criteria, 62 total references)</h2>
+<p>References by type: 0 connectors, 61 content items, 1 ASIM parsers, 0 other parsers.</p>
 <p>| Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| <code>ActionType in &quot;FileCreated,FileModified&quot;</code> | - | 3 | - | - | <strong>3</strong> |
 | <code>ActionType in &quot;FileCreated,UsbDriveMounted&quot;</code> | - | 3 | - | - | <strong>3</strong> |
 | <code>FolderPath has &quot;\\\\&quot;</code><br><code>InitiatingProcessCommandLine !has &quot;.ps1&quot;</code><br><code>InitiatingProcessCommandLine has &quot;.bat&quot;</code><br><code>InitiatingProcessCommandLine has &quot;accepteula&quot;</code> | - | 3 | - | - | <strong>3</strong> |
+| <code>ActionType in &quot;FileCreated,FileRenamed&quot;</code> | - | 3 | - | - | <strong>3</strong> |
+| <code>ActionType in &quot;FileCreated,FileModified,FileRenamed&quot;</code> | - | 3 | - | - | <strong>3</strong> |
+| <code>ActionType == &quot;FileCreated&quot;</code> | - | 3 | - | - | <strong>3</strong> |
 | <code>ActionType == &quot;FileCreated&quot;</code><br><code>FolderPath has &quot;C:\\Windows\\System32\\spool\\drivers\\color\\&quot;</code> | - | 2 | - | - | <strong>2</strong> |
 | <code>ActionType == &quot;FileCreated&quot;</code><br><code>FolderPath startswith &quot;C:\\WINDOWS\\SYSTEM32\\SPOOL\\drivers&quot;</code> | - | 2 | - | - | <strong>2</strong> |
 | <code>ActionType == &quot;FileCreated&quot;</code><br><code>FolderPath startswith &quot;C:\\WINDOWS\\SYSTEM32\\SPOOL\\drivers\\x64\\\3\\&quot;</code><br><code>FolderPath startswith &quot;C:\\WINDOWS\\SYSTEM32\\SPOOL\\drivers\\x64\\\4\\&quot;</code> | - | 2 | - | - | <strong>2</strong> |
-| <code>ActionType in &quot;FileCreated,FileRenamed&quot;</code> | - | 2 | - | - | <strong>2</strong> |
 | <code>InitiatingProcessFileName != &quot;certutil.exe&quot;</code><br><code>InitiatingProcessFileName != &quot;cmd.exe&quot;</code> | - | 2 | - | - | <strong>2</strong> |
-| <code>ActionType == &quot;FileCreated&quot;</code> | - | 2 | - | - | <strong>2</strong> |
 | <code>FolderPath has &quot;Outlook&quot;</code> | - | 2 | - | - | <strong>2</strong> |
 | <code>ActionType == &quot;FileRenamed&quot;</code><br><code>InitiatingProcessFileName in &quot;excel.exe,outlook.exe,powerpnt.exe,winword.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>MD5 == &quot;5&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>FolderPath !endswith &quot;.ini&quot;</code><br><code>FolderPath !endswith &quot;.js&quot;</code><br><code>FolderPath !endswith &quot;.json&quot;</code><br><code>FolderPath !endswith &quot;.log&quot;</code><br><code>FolderPath !endswith &quot;.tmp&quot;</code><br><code>FolderPath !endswith &quot;.vb&quot;</code><br><code>FolderPath !endswith &quot;.xml&quot;</code><br><code>FolderPath has_any &quot;\\wwwroot\\&quot;</code><br><code>InitiatingProcessCommandLine contains &quot;MSExchange&quot;</code><br><code>InitiatingProcessFileName == &quot;w3wp.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
-| <code>ActionType in &quot;FileCreated,FileModified,FileRenamed&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>InitiatingProcessFileName == &quot;UMWorkerProcess.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>ActionType in &quot;FileCreated,FileModified,FileRenamed&quot;</code><br><code>InitiatingProcessCommandLine contains &quot;@anthropic-ai/claude-code/cli.&quot;</code><br><code>InitiatingProcessFileName in &quot;node,node.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>InitiatingProcessFileName in &quot;browser_broker.exe,chrome.exe,firefox.exe,iexplore.exe,outlook.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>FolderPath has &quot;ds7002.lnk&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>InitiatingProcessCommandLine has_all &quot;IEX&quot;</code><br><code>InitiatingProcessCommandLine has_any &quot;Unrestricted&quot;</code><br><code>InitiatingProcessFileName == &quot;powershell.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
@@ -1008,7 +1109,6 @@
 | <code>ActionType in &quot;BrowserLaunchedToOpenUrl,SmartScreenAppWarning,SmartScreenUserOverride&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>DeviceName == &quot;EndpointNameHere&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>FolderPath endswith &quot;spool\\svchost.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
-| <code>ActionType in &quot;FileCreated,FileModified&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>InitiatingProcessFileName in &quot;7z.exe,7zG.exe,AxCrypt.exe,BitLocker.exe,Diskcryptor.exe,GNUPrivacyGuard.exe,GPG4Win.exe,PeaZip.exe,VeraCrypt.exe,WinRAR.exe,WinZip.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>ActionType == &quot;PnpDeviceConnected&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>FolderPath contains &quot;\\Start Menu\\Programs\\Startup&quot;</code><br><code>InitiatingProcessFileName == &quot;acrord32.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
@@ -1029,7 +1129,7 @@
 | <code>ActionType in &quot;Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>ActionType in &quot;AntivirusDetection,FileCreated,UsbDriveMounted&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>FolderPath startswith &quot;/&quot;</code> | - | - | 1 | - | <strong>1</strong> |
-| <strong>Total</strong> | <strong>0</strong> | <strong>54</strong> | <strong>1</strong> | <strong>0</strong> | <strong>55</strong> |</p>
+| <strong>Total</strong> | <strong>0</strong> | <strong>61</strong> | <strong>1</strong> | <strong>0</strong> | <strong>62</strong> |</p>
 <h3 id="actiontype">ActionType</h3>
 <table>
 <thead>
@@ -1046,18 +1146,26 @@
 <tr>
   <td style="text-align:left"><code>FileCreated</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">18</td>
+  <td style="text-align:center">25</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>18</strong></td>
+  <td style="text-align:center"><strong>25</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>FileRenamed</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">8</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>8</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>FileModified</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">7</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>UsbDriveMounted</code></td>
@@ -1066,14 +1174,6 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>FileModified</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>BrowserLaunchedToOpenUrl</code></td>
@@ -1575,6 +1675,14 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>contains @anthropic-ai/claude-code/cli.</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>has_all IEX</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -1855,6 +1963,22 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>UMWorkerProcess.exe</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>node</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>node.exe</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

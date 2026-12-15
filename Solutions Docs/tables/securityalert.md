@@ -34,7 +34,7 @@ Reference for SecurityAlert table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AlertLink | string |  |
 | AlertName | string |  |
 | AlertSeverity | string |  |
@@ -80,7 +80,7 @@ Official Microsoft Learn documentation for field/column information:
 
 📖 **Related Documentation:** [Security alert schema reference](https://learn.microsoft.com/azure/sentinel/security-alert-schema) - Describes the SecurityAlert table schema and field definitions
 
-## Solutions (51)
+## Solutions (55)
 
 This table is used by the following solutions:
 
@@ -99,6 +99,7 @@ This table is used by the following solutions:
 - [DPDP Compliance](../solutions/dpdp-compliance.md)
 - [Dragos](../solutions/dragos.md)
 - [Dynatrace](../solutions/dynatrace.md)
+- [Elliot by Vision](../solutions/elliot-by-vision.md)
 - [ExtraHop](../solutions/extrahop.md)
 - [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md)
 - [GreyNoiseThreatIntelligence](../solutions/greynoisethreatintelligence.md)
@@ -108,6 +109,7 @@ This table is used by the following solutions:
 - [IoTOTThreatMonitoringwithDefenderforIoT](../solutions/iototthreatmonitoringwithdefenderforiot.md)
 - [Legacy IOC based Threat Protection](../solutions/legacy-ioc-based-threat-protection.md)
 - [Lumen Defender Threat Feed](../solutions/lumen-defender-threat-feed.md)
+- [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md)
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [Microsoft Active Directory Tier Model](../solutions/microsoft-active-directory-tier-model.md)
 - [Microsoft Business Applications](../solutions/microsoft-business-applications.md)
@@ -121,6 +123,7 @@ This table is used by the following solutions:
 - [Multi Cloud Attack Coverage Essentials - Resource Abuse](../solutions/multi-cloud-attack-coverage-essentials-resource-abuse.md)
 - [NISTSP80053](../solutions/nistsp80053.md)
 - [Network Session Essentials](../solutions/network-session-essentials.md)
+- [PolySwarm](../solutions/polyswarm.md)
 - [ReversingLabs](../solutions/reversinglabs.md)
 - [SAP BTP](../solutions/sap-btp.md)
 - [SOC Handbook](../solutions/soc-handbook.md)
@@ -133,14 +136,15 @@ This table is used by the following solutions:
 - [Vectra XDR](../solutions/vectra-xdr.md)
 - [Web Session Essentials](../solutions/web-session-essentials.md)
 - [Web Shells Threat Protection](../solutions/web-shells-threat-protection.md)
+- [WhoisXML API](../solutions/whoisxml-api.md)
 - [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md)
 - [Zinc Open Source](../solutions/zinc-open-source.md)
 
 ---
 
-## Content Items Using This Table (178)
+## Content Items Using This Table (189)
 
-### Analytic Rules (56)
+### Analytic Rules (63)
 
 **In solution [AzureDevOpsAuditing](../solutions/azuredevopsauditing.md):** `ProviderName == "IPC"`
 
@@ -153,6 +157,14 @@ This table is used by the following solutions:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [Dragos Notifications](../content/dragos-dragos-notifications-9a74fe72-4c21-4ac5-80d9-37434e809721-264e8545.md) |  |
+
+**In solution [Elliot by Vision](../solutions/elliot-by-vision.md):** `AlertName startswith "Vision"`
+
+| Analytic Rule |
+|:-------------|
+| [Vision - DNS resolution of flagged domain (ASIM DNS)](../content/elliot-by-vision-vision-dns-resolution-of-flagged-domain-asim-dns-57b8111f-0f79-4c3f-b43d-df647336b036-dcce7ad2.md) |
+| [Vision - network contact with flagged infrastructure (ASIM Network Session)](../content/elliot-by-vision-vision-network-contact-with-flagged-infrastructure-asim-network-session-3e74924a-c54c-4128-8f61-d59acfaf7a79-9478b0af.md) |
+| [Vision - sign-in from flagged infrastructure (Entra ID)](../content/elliot-by-vision-vision-sign-in-from-flagged-infrastructure-entra-id-7a0bc7b1-5e64-4594-bde2-aafa4df4d807-cbeeb12c.md) |
 
 **In solution [IoTOTThreatMonitoringwithDefenderforIoT](../solutions/iototthreatmonitoringwithdefenderforiot.md):**
 
@@ -173,6 +185,12 @@ This table is used by the following solutions:
 | [Unauthorized PLC changes (Microsoft Defender for IoT)](../content/iototthreatmonitoringwithdefenderforiot-unauthorized-plc-changes-microsoft-defender-for-iot-c2fb27c7-5f67-49c4-aaf3-d82934234a69-06e12e1b.md) | `ProviderName == "IoTSecurity"` |
 | [Unauthorized device in the network (Microsoft Defender for IoT)](../content/iototthreatmonitoringwithdefenderforiot-unauthorized-device-in-the-network-microsoft-defender-for-iot-f4c71e55-6192-47ca-92e2-0856ae502a46-c1fb4a17.md) | `AlertName in "Abnormal usage of MAC Addresses,Field Device Discovered Unexpectedly,New Asset Detected,New LLDP Device Configuration"`<br>`ProviderName == "IoTSecurity"` |
 | [Unauthorized remote access to the network (Microsoft Defender for IoT)](../content/iototthreatmonitoringwithdefenderforiot-unauthorized-remote-access-to-the-network-microsoft-defender-for-1ff4fa3d-150b-4c87-b733-26c289af0d49-1d4743ff.md) | `AlertName == "Unauthorized SSH Access"`<br>`ProviderName == "IoTSecurity"` |
+
+**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):** `AlertName !has "not blocked within"`<br>`AlertName startswith "Malanta"`
+
+| Analytic Rule |
+|:-------------|
+| [Malanta - IoPA contact not blocked within 24 hours](../content/malanta-pre-attack-intelligence-&-prevention-malanta-iopa-contact-not-blocked-within-24-hours-0f74d49b-3623-4aec-958d-21792b341bb9-43a83ae2.md) |
 
 **In solution [Microsoft Business Applications](../solutions/microsoft-business-applications.md):**
 
@@ -252,6 +270,14 @@ This table is used by the following solutions:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [Malicious web application requests linked with Microsoft Defender for Endpoint (formerly Microsoft Defender ATP) alerts](../content/web-shells-threat-protection-malicious-web-application-requests-linked-with-microsoft-defender-for-endpo-fbfbf530-506b-49a4-81ad-4030885a195c-8a9494a2.md) |  |
+
+**In solution [WhoisXML API](../solutions/whoisxml-api.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [WhoisXML API - Lookalike of your brand resolved by internal host](../content/whoisxml-api-whoisxml-api-lookalike-of-your-brand-resolved-by-internal-host-ea7fe4e0-c9a5-47b8-ac0d-08cc22cd43f5-294c6de6.md) |  |
+| [WhoisXML API - Newly registered domain resolved by internal host](../content/whoisxml-api-whoisxml-api-newly-registered-domain-resolved-by-internal-host-d8ff49bd-f76d-43de-8256-bdb84683965b-6e152573.md) |  |
+| [WhoisXML API - User clicked link to newly registered domain](../content/whoisxml-api-whoisxml-api-user-clicked-link-to-newly-registered-domain-b2f6c507-a28a-40d2-a6de-f5482ce484a3-43d556c1.md) |  |
 
 **In solution [Zinc Open Source](../solutions/zinc-open-source.md):**
 
@@ -351,7 +377,7 @@ This table is used by the following solutions:
 | [Storage Alerts Correlation with CommonSecurityLogs & AuditLogs](../content/github-only-storage-alerts-correlation-with-commonsecuritylogs-&-auditlogs-860a8df2-8d19-4c60-bf61-de1c02422797-30bd1fb3.md) | `AlertName has_any "Access from  a suspicious IP to a storage file share"` |
 | [Unfamiliar Signin Correlation with AzurePortal Signin Attempts and AuditLogs](../content/github-only-unfamiliar-signin-correlation-with-azureportal-signin-attempts-and-auditlogs-6962473c-bcb8-421d-a0db-826078cad280-15192c3c.md) | `AlertName == "Unfamiliar sign-in properties"` |
 
-### Workbooks (73)
+### Workbooks (77)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
 
@@ -419,6 +445,12 @@ This table is used by the following solutions:
 |:-------------|
 | [DPDPCompliance](../content/dpdp-compliance-dpdpcompliance-18571e87.md) |
 
+**In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [ElliotByVision](../content/elliot-by-vision-elliotbyvision-086de240.md) |  |
+
 **In solution [ExtraHop](../solutions/extrahop.md):** `ProductName == "ExtraHop"`
 
 | Workbook |
@@ -461,6 +493,12 @@ This table is used by the following solutions:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [Lumen-Threat-Feed-Overview](../content/lumen-defender-threat-feed-lumen-threat-feed-overview-139c887c.md) |  |
+
+**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):** `AlertName !has "not blocked within"`<br>`AlertName !startswith "Malanta feed:"`<br>`AlertName startswith "Malanta"`
+
+| Workbook |
+|:-------------|
+| [MalantaThreatIntelligence](../content/malanta-pre-attack-intelligence-&-prevention-malantathreatintelligence-d42afbf5.md) |
 
 **In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
@@ -511,6 +549,12 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [NetworkSessionEssentials](../content/network-session-essentials-networksessionessentials-5de17c97.md) |  |
 | [NetworkSessionEssentialsV2](../content/network-session-essentials-networksessionessentialsv2-9408ac84.md) |  |
+
+**In solution [PolySwarm](../solutions/polyswarm.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [PolySwarmStatus](../content/polyswarm-polyswarmstatus-3bcb742f.md) |  |
 
 **In solution [ReversingLabs](../solutions/reversinglabs.md):**
 
@@ -597,6 +641,7 @@ This table is used by the following solutions:
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) | `DisplayName has "Playbooks health"` |
 | [OptimizationWorkbook](../content/github-only-optimizationworkbook-7387c8bb.md) |  |
 | [PhishingAnalysis](../content/github-only-phishinganalysis-8b6323cf.md) |  |
+| [PolySwarmStatus](../content/github-only-polyswarmstatus-e3dff4dd.md) |  |
 | [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
 | [Sentinel_Central](../content/github-only-sentinel-central-2a36f7ae.md) | `DisplayName has "Incident"`<br>`DisplayName has "Investigation"`<br>`DisplayName has "Security operations efficiency"` |
 | [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) | `ProviderName in "Azure Security Center,MDATP"` |
@@ -606,14 +651,15 @@ This table is used by the following solutions:
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `AlertName contains "unsanctioned"`<br>`ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` |
 | [microsoftdefenderforidentity](../content/github-only-microsoftdefenderforidentity-215ba93a.md) |  |
 
-## Parsers Using This Table (2)
+## Parsers Using This Table (3)
 
-### Other Parsers (2)
+### Other Parsers (3)
 
 | Parser | Solution | Selection Criteria |
 |:-------|:---------|:-------------------|
 | [DragosNotificationsToSentinel](../parsers/dragosnotificationstosentinel.md) | [Dragos](../solutions/dragos.md) |  |
 | [DragosPullNotificationsToSentinel](../parsers/dragospullnotificationstosentinel.md) | [Dragos](../solutions/dragos.md) |  |
+| [MalantaResponseDecision](../parsers/malantaresponsedecision.md) | [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) |  |
 
 ## Resource Types
 
@@ -621,15 +667,16 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/securityinsights`
 
-## Selection Criteria Summary (45 criteria, 59 total references)
+## Selection Criteria Summary (48 criteria, 64 total references)
 
-References by type: 0 connectors, 59 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 64 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `ProviderName == "MDATP"` | - | 5 | - | - | **5** |
 | `ProviderName == "IPC"` | - | 4 | - | - | **4** |
 | `ProviderName == "IoTSecurity"` | - | 4 | - | - | **4** |
+| `AlertName startswith "Vision"` | - | 3 | - | - | **3** |
 | `ProductName == "Microsoft 365 Insider Risk Management"` | - | 2 | - | - | **2** |
 | `AlertName contains "PII"`<br>`AlertName contains "confidential"`<br>`AlertName contains "intellectual"`<br>`AlertName contains "leak"`<br>`AlertName contains "sensitive"`<br>`AlertName contains "spill"`<br>`AlertName contains "steal"`<br>`AlertName contains "theft"`<br>`Tactics contains "exfil"` | - | 2 | - | - | **2** |
 | `ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` | - | 2 | - | - | **2** |
@@ -645,6 +692,7 @@ References by type: 0 connectors, 59 content items, 0 ASIM parsers, 0 other pars
 | `AlertName in "Abnormal usage of MAC Addresses,Field Device Discovered Unexpectedly,New Asset Detected,New LLDP Device Configuration"`<br>`ProviderName == "IoTSecurity"` | - | 1 | - | - | **1** |
 | `AlertName == "Device Failed to Receive a Dynamic IP Address"`<br>`ProviderName == "IoTSecurity"` | - | 1 | - | - | **1** |
 | `AlertName == "Unauthorized SSH Access"`<br>`ProviderName == "IoTSecurity"` | - | 1 | - | - | **1** |
+| `AlertName !has "not blocked within"`<br>`AlertName startswith "Malanta"` | - | 1 | - | - | **1** |
 | `Entities has "Type"` | - | 1 | - | - | **1** |
 | `ProductName !in "Azure Sentinel"` | - | 1 | - | - | **1** |
 | `AlertName in "Multiple failed user log on attempts to an app,Password Spray"`<br>`ProductName in "Azure Active Directory Identity Protection,Microsoft Cloud App Security"` | - | 1 | - | - | **1** |
@@ -667,17 +715,19 @@ References by type: 0 connectors, 59 content items, 0 ASIM parsers, 0 other pars
 | `ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management,Microsoft Defender Advanced Threat Protection"` | - | 1 | - | - | **1** |
 | `AlertName has_any "Backup Failure"`<br>`AlertName has_any "Blocked"`<br>`AlertName has_any "Compliance Violation"`<br>`AlertName has_any "Credential Access"`<br>`AlertName has_any "Data Exfiltration"`<br>`AlertName has_any "Incident Reported"`<br>`AlertName has_any "Malware"`<br>`AlertName has_any "Policy Change"`<br>`AlertName has_any "Service Outage"`<br>`AlertName has_any "Suspicious Login"`<br>`AlertName has_any "TLPT"`<br>`AlertName has_any "Third-Party"`<br>`AlertName has_any "Threat Intelligence"`<br>`AlertName has_any "Unauthorized Access"`<br>`AlertName has_any "Vulnerability Exploitation"` | - | 1 | - | - | **1** |
 | `ProductName == "ExtraHop"` | - | 1 | - | - | **1** |
+| `AlertName !has "not blocked within"`<br>`AlertName !startswith "Malanta feed:"`<br>`AlertName startswith "Malanta"` | - | 1 | - | - | **1** |
 | `AlertType has "DISCOVERY"`<br>`ProductName == "Microsoft Cloud App Security"` | - | 1 | - | - | **1** |
 | `AlertName contains "PII"`<br>`AlertName contains "anomal"`<br>`AlertName contains "confidential"`<br>`AlertName contains "data"`<br>`AlertName contains "fusion"`<br>`AlertName contains "intellectual"`<br>`AlertName contains "leak"`<br>`AlertName contains "sensitive"`<br>`AlertName contains "spill"`<br>`AlertName contains "steal"`<br>`AlertName contains "theft"`<br>`ProductName == "Microsoft 365 Insider Risk Management"`<br>`Tactics contains "exfil"` | - | 1 | - | - | **1** |
 | `Entities has "SAP BTP"` | - | 1 | - | - | **1** |
 | `DisplayName has "Incident"`<br>`DisplayName has "Investigation"`<br>`DisplayName has "Security operations efficiency"` | - | 1 | - | - | **1** |
 | `AlertName contains "mal"`<br>`Entities contains "Fail"`<br>`Entities contains "inbound"`<br>`Entities contains "outbound"`<br>`ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **59** | **0** | **0** | **59** |
+| **Total** | **0** | **64** | **0** | **0** | **64** |
 
 ### AlertName
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `startswith Vision` | - | 3 | - | - | **3** |
 | `contains PII` | - | 3 | - | - | **3** |
 | `contains confidential` | - | 3 | - | - | **3** |
 | `contains intellectual` | - | 3 | - | - | **3** |
@@ -686,6 +736,8 @@ References by type: 0 connectors, 59 content items, 0 ASIM parsers, 0 other pars
 | `contains spill` | - | 3 | - | - | **3** |
 | `contains steal` | - | 3 | - | - | **3** |
 | `contains theft` | - | 3 | - | - | **3** |
+| `!has not blocked within` | - | 2 | - | - | **2** |
+| `startswith Malanta` | - | 2 | - | - | **2** |
 | `Suspicion of Denial Of Service Attack` | - | 1 | - | - | **1** |
 | `Excessive Login Attempts` | - | 1 | - | - | **1** |
 | `Excessive Number of Sessions` | - | 1 | - | - | **1** |
@@ -734,6 +786,7 @@ References by type: 0 connectors, 59 content items, 0 ASIM parsers, 0 other pars
 | `has_any Threat Intelligence` | - | 1 | - | - | **1** |
 | `has_any Unauthorized Access` | - | 1 | - | - | **1** |
 | `has_any Vulnerability Exploitation` | - | 1 | - | - | **1** |
+| `!startswith Malanta feed:` | - | 1 | - | - | **1** |
 | `contains anomal` | - | 1 | - | - | **1** |
 | `contains data` | - | 1 | - | - | **1** |
 | `contains fusion` | - | 1 | - | - | **1** |

@@ -6,7 +6,7 @@
 
 ---
 
-This query visualises the total ammount of user false negative submission by submission type, including the phish simulations reported emails
+This query visualises the total amount of user false negative submission by submission type, including the phish simulations reported emails
 
 | Attribute | Value |
 |:----------|:------|

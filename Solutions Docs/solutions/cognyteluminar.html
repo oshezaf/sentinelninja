@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.0.2</td>
+  <td style="text-align:left">3.2.2</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -64,15 +64,25 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/cognytetechnologiesisraelltd.microsoft-sentinel-solution-cognyte-luminar">Azure Marketplace</a> · Popularity: 🟡 Low (23%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/cognytetechnologiesisraelltd.microsoft-sentinel-solution-cognyte-luminar">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
 </tr>
 </tbody>
 </table>
-<p>Luminar IOCs and Leaked Credentials connector allows integration of intelligence-based IOC data and customer-related leaked records identified by Luminar.</p>
+<p>The <a href="https://www.cognyte.com/">Cognyte Luminar</a> solution for Microsoft Sentinel ingests Luminar threat intelligence from the IOCs and Cyber Feeds collections as STIX 2.1 indicators, threat actors, identities and relationships. Indicators from Cyber Feeds are enriched with context from Luminar reports, and expired indicators are skipped. The data lands in the ThreatIntelIndicators and ThreatIntelObjects tables for use by threat intelligence analytics rules, hunting and investigation.</p>
+<p><strong>Underlying Microsoft Technologies used:</strong></p>
+<p>This solution takes a dependency on the following technologies, and some of these dependencies either may be in <a href="https://azure.microsoft.com/support/legal/preview-supplemental-terms/">Preview</a> state or might result in additional ingestion or operational costs:</p>
+<p>a. <a href="https://learn.microsoft.com/azure/sentinel/stix-objects-api">Microsoft Sentinel threat intelligence upload API</a></p>
+<p>b. <a href="https://azure.microsoft.com/services/functions/#overview">Azure Functions</a></p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#additional-documentation">Additional Documentation</a></li>
+</ul>
 <h2 id="data-connectors">Data Connectors</h2>
 <p>This solution provides <strong>1 data connector(s)</strong>:</p>
 <ul>
-<li><a href="../connectors/cognyteluminar.html">Luminar IOCs and Leaked Credentials</a></li>
+<li><a href="../connectors/cognyteluminar.html">Cognyte Luminar Threat Intelligence</a></li>
 </ul>
 <h2 id="tables-used">Tables Used</h2>
 <p>This solution uses <strong>1 table(s)</strong>:</p>
@@ -86,12 +96,107 @@
 </thead>
 <tbody>
 <tr>
-  <td><a href="../tables/threatintelligenceindicator.html"><code>ThreatIntelligenceIndicator</code></a></td>
-  <td><a href="../connectors/cognyteluminar.html">Luminar IOCs and Leaked Credentials</a></td>
+  <td><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a></td>
+  <td><a href="../connectors/cognyteluminar.html">Cognyte Luminar Threat Intelligence</a></td>
   <td>-</td>
 </tr>
 </tbody>
 </table>
+<h3 id="internal-tables">Internal Tables</h3>
+<p>The following <strong>1 table(s)</strong> are used internally by this solution's content items:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+  <td><a href="../connectors/cognyteluminar.html">Cognyte Luminar Threat Intelligence</a></td>
+  <td>-</td>
+</tr>
+</tbody>
+</table>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/CognyteLuminar/README.md">CognyteLuminar/README.md</a></em></p>
+</blockquote>
+<h1 id="cognyte-luminar-threat-intelligence-for-microsoft-sentinel">Cognyte Luminar Threat Intelligence for Microsoft Sentinel</h1>
+<p>Version 3.2.2</p>
+<p>This solution brings Cognyte Luminar threat intelligence into Microsoft Sentinel. An Azure Function pulls indicators of compromise and their threat context from Luminar and uploads them through the <a href="https://learn.microsoft.com/azure/sentinel/stix-objects-api">Microsoft Sentinel threat intelligence upload API</a>. The data lands in the <code>ThreatIntelIndicators</code> and <code>ThreatIntelObjects</code> tables. From there, threat intelligence analytics rules, the Threat intelligence page and your own queries can use it.</p>
+<p><strong>What is ingested</strong></p>
+<ul>
+<li><strong>IOCs collection.</strong> URL and IPv4 indicators, with Luminar's confidence score, labels and expiry date.</li>
+<li><strong>Cyber Feeds collection.</strong> File-hash, IPv4 and domain indicators, the threat actors and targeted organisations around them, and the relationships between them. Indicators are tagged with related malware, actors and campaigns from Luminar reports.</li>
+<li><strong>Not ingested.</strong> Expired indicators are skipped. Leaked Records are not sent, because that collection describes compromised accounts rather than indicators.</li>
+</ul>
+<h2 id="before-you-start">Before you start</h2>
+<p>You need:</p>
+<ul>
+<li>A Log Analytics workspace with Microsoft Sentinel enabled.</li>
+<li>A Luminar API account. For access, contact luminar@cognyte.com.</li>
+<li>Permission to register an application in Microsoft Entra ID.</li>
+<li><strong>Owner</strong>, <strong>User Access Administrator</strong> or <strong>Role Based Access Control Administrator</strong> on the workspace, to assign a role to that application. Contributor is not enough.</li>
+<li><strong>Contributor</strong> on the resource group where the Function App will be created.</li>
+</ul>
+<p>Steps 1 to 3 collect the values that the deployment template asks for in step 5. Note each one as you go:</p>
+<table>
+<thead>
+<tr>
+  <th>Value</th>
+  <th>Where you get it</th>
+  <th>Template parameter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Workspace ID</td>
+  <td>Step 1</td>
+  <td><code>WorkspaceID</code></td>
+</tr>
+<tr>
+  <td>Workspace resource ID</td>
+  <td>Step 1</td>
+  <td><code>AppInsightsWorkspaceResourceID</code></td>
+</tr>
+<tr>
+  <td>Directory (tenant) ID</td>
+  <td>Step 2</td>
+  <td><code>TenantID</code></td>
+</tr>
+<tr>
+  <td>Application (client) ID</td>
+  <td>Step 2</td>
+  <td><code>ApplicationID</code></td>
+</tr>
+<tr>
+  <td>Client secret value</td>
+  <td>Step 2</td>
+  <td><code>ClientSecret</code></td>
+</tr>
+<tr>
+  <td>Luminar Account ID, Client ID and Client Secret</td>
+  <td>Cognyte</td>
+  <td><code>LuminarAPIAccountID</code>, <code>LuminarAPIClientID</code>, <code>LuminarAPIClientSecret</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="step-1-identify-the-microsoft-sentinel-workspace">Step 1. Identify the Microsoft Sentinel workspace</h2>
+<ol>
+<li>In the Azure portal, open <strong>Log Analytics workspaces</strong> and select the workspace that Microsoft Sentinel uses.</li>
+<li>On the <strong>Overview</strong> page, copy the <strong>Workspace ID</strong>. It is a GUID.</li>
+<li>Still on the Overview page, select <strong>JSON View</strong> and copy the <strong>Resource ID</strong>. It starts with <code>/subscriptions/</code>.</li>
+</ol>
+<h2 id="step-2-register-a-microsoft-entra-application">Step 2. Register a Microsoft Entra application</h2>
+<ol>
+<li>Open <strong>Microsoft Entra ID &gt; App registrations &gt; New registration</strong>.</li>
+<li>Enter a name, for example <code>CognyteLuminar-Sentinel</code>. Keep the default account type, leave the redirect URI empty, and select <strong>Register</strong>.</li>
+<li>On the application's <strong>Overview</strong> page, copy the <strong>Application (client) ID</strong> and the <strong>Directory (tenant) ID</strong>.</li>
+</ol>
+<p><em>[Content truncated...]</em></p>
 <h2 id="release-notes">Release Notes</h2>
 <table>
 <thead>
@@ -102,6 +207,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.2.2</td>
+  <td>25-11-2026</td>
+  <td>Moved ingestion from the retired Microsoft Graph tiIndicators API to the Microsoft Sentinel STIX objects upload API (ThreatIntelIndicators / ThreatIntelObjects). Native STIX 2.1 pass-through for the <code>iocs</code> and <code>cyberfeeds</code> collections, including threat actors, identities and relationships; Cyber Feeds indicators enriched from Luminar reports. Expired indicators are no longer uploaded. Per-collection checkpoints saved after each uploaded batch, with a 25-minute run budget per execution. New settings: WorkspaceID, LuminarBaseURL, LuminarCollections, DefaultIndicatorValidityDays, DefaultConfidence, TLPLevel. The Entra app now needs the Microsoft Sentinel Contributor role on the workspace instead of a Graph permission. Leaked records are no longer converted into indicators.</td>
+</tr>
 <tr>
   <td>3.0.2</td>
   <td>15-04-2025</td>

@@ -30,7 +30,7 @@ Reference for APIMDevPortalAuditDiagnosticLog table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | ActivityId | string | An unique identifier represented as a GUID (Globally Unique Identifier). It serves as a globally distinctive label for tracking and correlating activities or events across systems and applications. |
@@ -44,7 +44,7 @@ Reference for APIMDevPortalAuditDiagnosticLog table in Azure Monitor Logs.
 | ResponseCode | int | The field indicates the HTTP status code associated with the server's response to a client's request. |
 | ResultType | string | This field signifies the outcome or type of result associated with this operation. It has two values: Succeeded or Failed |
 | ServiceName | string | API Management service name |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Represents the date and time when the associated event or record was generated. |
 | Type | string | The name of the table |

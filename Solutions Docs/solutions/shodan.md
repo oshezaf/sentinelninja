@@ -14,11 +14,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Automation (SOAR) |
-| **Version** | 3.0.0 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2023-02-20 |
+| **Last Updated** | 2026-11-03 |
 | **Solution Folder** | [Shodan](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Shodan) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-shodan) · Popularity: ⚪ Very Low (0%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-shodan) · Popularity: 🟡 Low (34%) |
 
 [Shodan](https://www.shodan.io/) is the search engine for Internet-connected devices. Discover how Internet intelligence can help you make better decisions. Its Beyond The Web platform helps to discover everything from power plants, mobile phones, refrigerators and Minecraft servers. Integrating this solution with Microsoft Sentinel will help enriching the IOT incidents using Shodan's search engine.
 
@@ -48,6 +49,7 @@ This solution includes **3 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                          |
 |-------------|--------------------------------|---------------------------------------------|
+| 3.2.2       | 20-04-2026                     | Repackaged the **Solution** to V3.1 version 3.2.2 and added Marketplace trackingId in **SolutionMetadata.json**. |
 | 3.0.0       | 11-07-2023                     | Initial Solution Package with Playbooks. |
 
 ---

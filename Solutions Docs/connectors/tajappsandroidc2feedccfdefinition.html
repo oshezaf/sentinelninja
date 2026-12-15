@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ TAJ APPS Android C2 Feed &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#connectors" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="taj-apps-android-c2-feed">⚠️ TAJ APPS Android C2 Feed</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/TajAppsAndroidC2Feed.svg" alt="" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Connector ID</strong></td>
+  <td style="text-align:left"><code>TajAppsAndroidC2FeedCCFDefinition</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">TAJ APPS</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Used in Solutions</strong></td>
+  <td style="text-align:left"><a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Collection Method</strong></td>
+  <td style="text-align:left"><a href="../methods/ccf.html">CCF</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Connector Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/TAJ%20APPS%20Android%20C2%20Feed/Data%20Connectors/TajAppsAndroidC2Feed_ccf/TajAppsAndroidC2_ConnectorDefinition.json">TajAppsAndroidC2_ConnectorDefinition.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DCR Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/TAJ%20APPS%20Android%20C2%20Feed/Data%20Connectors/TajAppsAndroidC2Feed_ccf/TajAppsAndroidC2_DCR.json">TajAppsAndroidC2_DCR.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Configuration</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/TAJ%20APPS%20Android%20C2%20Feed/Data%20Connectors/TajAppsAndroidC2Feed_ccf/TajAppsAndroidC2_PollerConfig.json">TajAppsAndroidC2_PollerConfig.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Capabilities</strong></td>
+  <td style="text-align:left"><code>APIKey</code>, <code>Paging</code></td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>Android Malware C2 Threat Intelligence Feed</strong> by TAJ APPS delivers command-and-control (C2) servers of Android malware, recovered by detonating each sample in a sandbox on virtual devices that look like real phones, together with the sites that hand out the malware (delivery sites) and the SHA-256 of each APK (payloads), linked into campaigns (delivery site, payload, C2) with the countries and brands they target. Every C2 comes with the malware family, a confidence score, first and last seen times, whether the C2 answered at discovery, the SHA-256 of the sample and how many samples share it. A C2 that was on none of the public lists TAJ APPS checks (abuse.ch ThreatFox, URLhaus and Feodo Tracker) when TAJ APPS found it is marked <strong>first found by TAJ APPS</strong> (<code>PubliclyKnown</code> false, label <code>first-found</code>). The C2s TAJ APPS finds first, and the APK hashes, reach subscribers 7 days before TAJ APPS publishes them on abuse.ch ThreatFox and MalwareBazaar (TLP:AMBER during those 7 days, TLP:CLEAR after); delivery sites are shared at once, because they infect people now. Shared infrastructure (Firebase, Google, GitHub, CDNs, public DNS, Telegram and similar services) is filtered out, and false positives are revoked within one hour.</p>
+<p><strong>Two ways to receive the feed. Use both.</strong></p>
+<ol>
+<li><p><strong>Threat intelligence push (recommended, primary).</strong> Sign in at <a href="https://app.tajapps.com/dashboard/c2feed">app.tajapps.com/dashboard/c2feed</a>, select <strong>Connect with Microsoft</strong>, grant admin consent and give the TAJ APPS app the <strong>Microsoft Sentinel Contributor</strong> role on this workspace. TAJ APPS then uploads every live indicator to Microsoft Sentinel threat intelligence (table <code>ThreatIntelIndicators</code>, source <strong>TAJ APPS Android C2 Feed</strong>) every 15 minutes with the STIX upload API, and removes revoked ones. The dashboard shows the connection status and the last delivery. The analytics rules of this solution and Microsoft's own threat intelligence rules use these indicators.</p>
+</li>
+<li><p><strong>This data connector.</strong> It reads the feed's REST API with your feed API key and writes two tables:</p>
+<ul>
+<li><p><strong>TajAppsAndroidC2_CL</strong>: the live collection (changes every 5 minutes, the full active set once a day; column <code>PollType</code> says which, and an indicator missing from the latest full set is no longer counted as live), with all feed fields including the indicator class, target countries, brands and links, for the workbook, the hunting queries and the analytics rules.</p>
+</li>
+<li><p><strong>TajAppsAndroidC2Historical_CL</strong>: the historical collection (C2s that are no longer live), included free with every plan, <strong>for hunting and incident response only, never for blocking</strong>. Dead C2 addresses are often handed to someone else, so this table is used only by the historical hunting queries and the workbook's historical tab, never by an analytics rule, and it never reaches <code>ThreatIntelIndicators</code> as an active indicator.</p>
+</li>
+</ul>
+</li>
+</ol>
+<p>Indicator values are live malware infrastructure. The tables keep the raw value for matching (<code>Value</code>) and a defanged form for display (<code>Defanged</code>): show <code>Defanged</code> to people.</p>
+<p>Microsoft Sentinel bills the data it ingests. The feed adds well under 5 MB a day.</p>
+<h2 id="tables-ingested">Tables Ingested</h2>
+<p>This connector ingests data into the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2historical-cl.html"><code>TajAppsAndroidC2Historical_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/tajappsandroidc2-cl.html"><code>TajAppsAndroidC2_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>Tip:</strong> Tables with Ingestion API support allow data ingestion via the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Data Collector API</a>, which also enables custom transformations during ingestion.</p>
+</blockquote>
+<h2 id="permissions">Permissions</h2>
+<p><strong>Resource Provider Permissions:</strong></p>
+<ul>
+<li><strong>Workspace</strong> (Workspace): Read and write permissions on the workspace are required.</li>
+</ul>
+<p><strong>Custom Permissions:</strong></p>
+<ul>
+<li><strong>Feed subscription and API key</strong>: A subscription to the <strong>Android Malware C2 Threat Intelligence Feed</strong> (Microsoft Marketplace, free trial available) and a feed API key, created at <a href="https://app.tajapps.com/dashboard/c2feed">app.tajapps.com/dashboard/c2feed</a>. The key starts with <code>tcf_</code> and only reads the feed.</li>
+<li><strong>Threat intelligence push (optional, recommended)</strong>: An administrator who can grant tenant-wide admin consent, and Owner or User Access Administrator on the workspace to give the TAJ APPS app the <strong>Microsoft Sentinel Contributor</strong> role. Nothing else is installed in your tenant.</li>
+</ul>
+<h2 id="setup-instructions">Setup Instructions</h2>
+<blockquote>
+<p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
+</blockquote>
+<p><strong>1. Create a feed API key</strong></p>
+<ol>
+<li>Subscribe to the <strong>Android Malware C2 Threat Intelligence Feed</strong> in Microsoft Marketplace (or start the free trial) and activate it.</li>
+<li>Sign in at <a href="https://app.tajapps.com/dashboard/c2feed">app.tajapps.com/dashboard/c2feed</a> and create an API key named, for example, <strong>Microsoft Sentinel</strong>.</li>
+<li>Copy the key. It starts with <code>tcf_</code> and is shown only once. You can revoke it on the same page at any time.</li>
+</ol>
+<p><strong>2. Recommended: push live indicators to Microsoft Sentinel threat intelligence</strong></p>
+<p>On <a href="https://app.tajapps.com/dashboard/c2feed">app.tajapps.com/dashboard/c2feed</a>:</p>
+<ol>
+<li>Select <strong>Connect with Microsoft</strong> and sign in with an administrator of this tenant. Review and accept the consent screen of the <strong>TAJ APPS Android C2 Feed</strong> app.</li>
+<li>In the Azure portal open this workspace, <strong>Access control (IAM)</strong> &gt; <strong>Add role assignment</strong> &gt; <strong>Microsoft Sentinel Contributor</strong> &gt; assign it to the <strong>TAJ APPS Android C2 Feed</strong> app.</li>
+<li>Back on the dashboard, pick this workspace. The page shows the connection status, the last delivery and any error.</li>
+</ol>
+<p>TAJ APPS uploads live indicators every 15 minutes (source <strong>TAJ APPS Android C2 Feed</strong> in Threat intelligence) and removes revoked ones within one hour. Historical indicators are never uploaded as active indicators. Check it in Logs:</p>
+<p><code>ThreatIntelIndicators | where SourceSystem == &quot;TAJ APPS Android C2 Feed&quot; | summarize Indicators = dcount(Id), LastIngestion = max(TimeGenerated)</code></p>
+<p><strong>3. Connect the feed tables</strong></p>
+<p>Paste the key below and select <strong>Connect</strong>. Leave <strong>Feed address</strong> empty to use <code>https://feed.tajapps.com</code>; fill it in only if TAJ APPS support gave you another one (no trailing slash).</p>
+<p><strong>Target countries (optional)</strong>: a comma-separated list of ISO 3166 two-letter codes, for example <code>IN,BR</code>. The tables then receive the indicators of campaigns that target those countries plus every indicator without a known target country (most C2s). Leave it empty to receive everything. To change it later, disconnect and connect again.</p>
+<ul>
+<li><strong>Feed API key</strong>: (password field)</li>
+<li><strong>Feed address (optional)</strong>: https://feed.tajapps.com</li>
+<li><strong>Target countries (optional)</strong>: IN,BR (empty = all)</li>
+<li>Click 'Connect' to establish connection</li>
+</ul>
+<p><strong>1. What to expect</strong></p>
+<p><strong>The key field is empty again after you connect.</strong> That is normal: Azure never shows a saved secret.</p>
+<p><strong>First data.</strong> Live changes arrive every 5 minutes and the full set of active live indicators once a day, starting within 24 hours of connecting. The full historical collection arrives once a day (the first copy when you connect) and its changes every hour.</p>
+<p><strong>Check the data</strong> in Logs:</p>
+<p><code>TajAppsAndroidC2_CL | summarize arg_max(TimeGenerated, *) by IndicatorId | project FirstSeen, Defanged, Family, Confidence, Collection</code></p>
+<p><strong>Nothing arrives.</strong> Usually the key is wrong, revoked or the subscription has ended. Disconnect, create a new key and connect again. To see connector errors, turn on health monitoring for the workspace and run:</p>
+<p><code>SentinelHealth | where SentinelResourceType == &quot;Data connector&quot; and SentinelResourceName has &quot;TajAppsAndroidC2&quot;</code></p>
+<p><strong>Help.</strong> <a href="https://tajapps.com/feed/">tajapps.com/feed</a> or support@tajapps.com.</p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+
+</div>
+
+</body>
+</html>

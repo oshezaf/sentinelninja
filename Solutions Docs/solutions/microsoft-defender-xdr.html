@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.2.2</td>
+  <td style="text-align:left">3.2.4</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -60,7 +60,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-10-16</td>
+  <td style="text-align:left">2026-12-10</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-microsoft365defender">Azure Marketplace</a> · Rating: ★★☆☆☆ 2.0/5 (3 ratings) · Popularity: 🟢 High (97%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-microsoft365defender">Azure Marketplace</a> · Rating: ★★☆☆☆ 2.0/5 (3 ratings) · Popularity: 🟢 High (85%)</td>
 </tr>
 </tbody>
 </table>
@@ -287,7 +287,7 @@
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>449 content item(s)</strong> (431 in solution, 18 discovered 🔍):</p>
+<p>This solution includes <strong>450 content item(s)</strong> (432 in solution, 18 discovered 🔍):</p>
 <table>
 <thead>
 <tr>
@@ -300,8 +300,8 @@
 <tbody>
 <tr>
   <td style="text-align:left">Hunting Queries</td>
-  <td style="text-align:right">405</td>
-  <td style="text-align:right">388</td>
+  <td style="text-align:right">406</td>
+  <td style="text-align:right">389</td>
   <td style="text-align:right">17</td>
 </tr>
 <tr>
@@ -1643,7 +1643,7 @@
   <td style="text-align:left"><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-qakbot-discovery-activies-e18109aa-f252-48ec-b115-1b7c16e1174f-741aed07.html">Qakbot Discovery Activies</a></td>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-qakbot-discovery-activities-e18109aa-f252-48ec-b115-1b7c16e1174f-3eebc714.html">Qakbot Discovery Activities</a></td>
   <td style="text-align:left">DefenseEvasion, Discovery, Execution</td>
   <td style="text-align:left"><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a></td>
 </tr>
@@ -2068,7 +2068,7 @@
   <td style="text-align:left"><a href="../tables/emailevents.html"><code>EmailEvents</code></a></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-external-senders-sending-teams-phishing-messsages-0bd46e27-9d5a-4abd-889b-829a8b4d29a4-edd7c5d4.html">Top 10 External senders sending Teams phishing messsages</a></td>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-external-senders-sending-teams-phishing-messages-0bd46e27-9d5a-4abd-889b-829a8b4d29a4-b811cb28.html">Top 10 External senders sending Teams phishing messages</a></td>
   <td style="text-align:left">DefenseEvasion</td>
   <td style="text-align:left"><a href="../tables/messageevents.html"><code>MessageEvents</code></a></td>
 </tr>
@@ -2608,6 +2608,11 @@
   <td style="text-align:left"><a href="../tables/emailevents.html"><code>EmailEvents</code></a></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-detect-remote-code-execution-via-wmi-tasks-services-304c5b69-0f17-47bf-8f76-0e79c284cd5b-4b47f29c.html">detect-remote-code-execution-via-wmi-tasks-services</a></td>
+  <td style="text-align:left">Execution, Persistence, PrivilegeEscalation</td>
+  <td style="text-align:left"><a href="../tables/identitydirectoryevents.html"><code>IdentityDirectoryEvents</code></a></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-referral-phish-emails-cdc4da1c-64a1-4941-be59-1f5cc85481ab-d35aa01d.html">referral-phish-emails</a></td>
   <td style="text-align:left">InitialAccess</td>
   <td style="text-align:left"><a href="../tables/emailevents.html"><code>EmailEvents</code></a></td>
@@ -2667,6 +2672,16 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.2.4</td>
+  <td>11-12-2026</td>
+  <td>Added new <strong>Hunting Query</strong> <code>DetectRemoteCodeExecutionViaWmiTasksAndServices.yaml</code> and optimized KQL query performance in <strong>Analytic Rule</strong> <code>RareProcessAsService.yaml</code>.</td>
+</tr>
+<tr>
+  <td>3.2.3</td>
+  <td>09-12-2026</td>
+  <td>Replaced retired URLhaus IOC feed URLs in <strong>Hunting Queries</strong>, fixed registry key path in <strong>Analytic Rule</strong> and <strong>Hunting Query</strong> <code>MosaicLoader.yaml</code>, aligned <code>instanceId</code> with <code>contentId</code> in <strong>XDR Workbooks</strong>, and fixed typos in <strong>Analytic Rule</strong> and <strong>Hunting Queries</strong> names and descriptions.</td>
+</tr>
 <tr>
   <td>3.2.2</td>
   <td>15-10-2026</td>

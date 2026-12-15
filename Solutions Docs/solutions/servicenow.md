@@ -16,11 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com/](https://support.microsoft.com/) |
 | **Categories** | IT Operations |
-| **Version** | 2.0.2 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-09-19 |
+| **Last Updated** | 2026-11-03 |
 | **Solution Folder** | [Servicenow](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Servicenow) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-servicenow) · Popularity: 🟢 High (81%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-servicenow) · Popularity: 🟡 Low (37%) |
 
 The ServiceNow ITSM solution for Microsoft Sentinel makes it easy to synchronize incidents between Microsoft Sentinel and [ServiceNow IT Service Management (ITSM)](https://www.servicenow.com/products/itsm.html). This can be achieved by either one of the following two options - 
 
@@ -63,6 +64,13 @@ This solution includes **3 content item(s)**:
 | [Create And Update ServiceNow Record](../content/servicenow-create-and-update-servicenow-record-eba2d6d2.md) | This playbook will create or update incident in ServiceNow. When incident is created, playbook will ... | - |
 | [Create ServiceNow record - Alert trigger](../content/servicenow-create-servicenow-record-alert-trigger-d48b2cd6.md) | This playbook will open a Service Now incident when a new incident is opened in Microsoft Sentinel. | - |
 | [Create ServiceNow record - Incident trigger](../content/servicenow-create-servicenow-record-incident-trigger-5d6de699.md) | This playbook will open a Service Now incident when a new incident is opened in Microsoft Sentinel. | - |
+
+## Release Notes
+
+| **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                          |
+|-------------|--------------------------------|---------------------------------------------|
+| 3.2.2       | 20-04-2026                     | Repackaged the **Solution** to V3.1 version 3.2.2 and added Marketplace trackingId in **SolutionMetadata.json**. |
+| 3.0.0       | 11-07-2023                     | Initial Solution Package with **Playbooks**. |
 
 ---
 

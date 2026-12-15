@@ -20,7 +20,7 @@ This content item queries data from the following tables:
 |:------|:---------------:|:-------------:|:---------:|
 | [`SecurityScorecardFactorHistory_CL`](../tables/securityscorecardfactorhistory-cl.md) | ✗ | ✓ | ✗ |
 | [`SecurityScorecardFactor_CL`](../tables/securityscorecardfactor-cl.md) 🔶 | ✗ | ✓ | ✗ |
-| [`SecurityScorecardIssuesHistory_CL`](../tables/securityscorecardissueshistory-cl.md) | ✗ | ✓ | ✗ |
+| [`SecurityScorecardIssuesHistory_CL`](../tables/securityscorecardissueshistory-cl.md) | ✓ | ✓ | ✓ |
 | [`SecurityScorecardIssues_CL`](../tables/securityscorecardissues-cl.md) 🔶 | ✗ | ✓ | ✗ |
 | [`SecurityScorecardRatingsHistory_CL`](../tables/securityscorecardratingshistory-cl.md) | ✗ | ✓ | ✗ |
 | [`SecurityScorecardRatings_CL`](../tables/securityscorecardratings-cl.md) 🔶 | ✗ | ✓ | ✗ |

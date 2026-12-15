@@ -112,18 +112,42 @@
 <p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
 </blockquote>
 <p>Follow the instructions to configure the Rapid7 InsightVM connector.</p>
-<p>ℹ️ <strong>Note:</strong> This data connector depends on a parsers based on a Kusto Function to work as expected <strong><a href="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/Rapid7InsightVM/Parsers/InsightVMAssets.yaml">InsightVMAssets</a></strong> and <strong><a href="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/Rapid7InsightVM/Parsers/InsightVMVulnerabilities.yaml">InsightVMVulnerabilities</a></strong> which is deployed with the Microsoft Sentinel Solution.</p>
-<p><strong>1. Configuration steps for Rapid7 Insight VM cloud</strong>
-<a href="https://docs.rapid7.com/insight/managing-platform-api-keys/">Follow the instructions</a> to obtain the credentials.</p>
+<p>ℹ️ <strong>Note:</strong> This data connector depends on a parsers based on a Kusto Function to work as expected <strong><a href="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/Rapid7InsightVM/Parsers/InsightVMAssets.yaml">InsightVMAssets</a></strong> and <strong><a href="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/Rapid7InsightVM/Parsers/InsightVMVulnerabilities.yaml">InsightVMVulnerabilities</a></strong> which is deployed with the Microsoft Sentinel Solution.
+<strong>Important:</strong> The Rapid7 v4 API endpoint may not consistently return all expected logs. To improve results, set the query window with an appropriate buffer beyond your scan interval. For example, if scans run every 60 minutes, set the query window to 75 minutes. The optimal buffer depends on your environment and should be adjusted as needed. We are actively working with the Rapid7 support team to address this API reliability issue.</p>
+<p><strong>2. Existing connections</strong>
+This connector now supports multiple instances. Existing pollers continue running but may not appear in the grid. We recommend disconnecting the old version and connect this new version for proper operation. Verify ingestion by querying the <code>Rapid7InsightVMCloudAssets</code> and <code>Rapid7InsightVMCloudVulnerabilities</code> tables in Log Analytics.</p>
+<p><strong>3. Rapid7 Insight VM connections</strong></p>
+<p>Add a connection for each Rapid7 instance or account. Each connection has an Assets and a Vulnerabilities row. To remove a whole connection, select both of its rows and delete them. Deleting a row removes only that poller.
+<strong>Connector Management Interface</strong></p>
+<p>This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.</p>
+<p>📊 <strong>View Existing Collectors</strong>: A management table displays all currently configured data collectors with the following information:</p>
+<ul>
+<li><strong>Connection Alias</strong></li>
+<li><strong>Region</strong></li>
+<li><strong>Data Type</strong></li>
+<li><strong>API Endpoint</strong></li>
+</ul>
+<p>➕ <strong>Add New Collector</strong>: Click the &quot;Add new collector&quot; button to configure a new data collector (see configuration form below).</p>
+<p>🔧 <strong>Manage Collectors</strong>: Use the actions menu to delete or modify existing collectors.</p>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration interface is only available when viewing the connector in the Microsoft Sentinel portal. You cannot configure data collectors through this static documentation.</p>
+</blockquote>
+<p><strong>Add Rapid7 Insight VM connection</strong></p>
+<p><em>Configure a new connection</em></p>
+<p>When you click the &quot;Add Connection&quot; button in the portal, a configuration form will open. You'll need to provide:</p>
+<p><em>Connection settings</em></p>
+<ul>
+<li><strong>Connection Alias</strong> (required): Enter a unique alias for this connection
+<a href="https://docs.rapid7.com/insight/managing-platform-api-keys/">Follow the instructions</a> to obtain the credentials.</li>
+</ul>
 <ol>
 <li>In Rapid7 InsightVM, generate an <strong>API Key</strong>.</li>
 <li>Note your <strong>Region</strong> and <strong>API Key</strong>.</li>
 </ol>
 <ul>
-<li><strong>Region</strong>: us, eu, etc.</li>
-<li><strong>API Key</strong>: (password field)
-<strong>Important:</strong> The Rapid7 v4 API endpoint may not consistently return all expected logs. To improve results, set the query window with an appropriate buffer beyond your scan interval. For example, if scans run every 60 minutes, set the query window to 75 minutes. The optimal buffer depends on your environment and should be adjusted as needed. We are actively working with the Rapid7 support team to address this API reliability issue.</li>
-<li><strong>Query window (minutes)</strong> (select)<ul>
+<li><strong>Region</strong> (required): us, eu, etc.</li>
+<li><strong>API Key</strong> (required): API Key</li>
+<li><strong>Query window (minutes)</strong> (required): Select from available options<ul>
 <li>15 mins</li>
 <li>40 mins</li>
 <li>1 hour + 15 mins</li>
@@ -131,11 +155,9 @@
 </ul>
 </li>
 </ul>
-<p><strong>2. Connect</strong></p>
-<p>Enable the Rapid7 Insight VM connector.</p>
-<ul>
-<li>Click 'Connect' to establish connection</li>
-</ul>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration form is only available in the Microsoft Sentinel portal.</p>
+</blockquote>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>

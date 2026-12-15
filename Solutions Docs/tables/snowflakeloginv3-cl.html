@@ -31,7 +31,7 @@
 <tbody>
 <tr>
   <td style="text-align:left"><strong>Supports Transformations</strong></td>
-  <td style="text-align:left">✗ No</td>
+  <td style="text-align:left">✓ Yes</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Ingestion API Supported</strong></td>
@@ -39,7 +39,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Lake-Only Ingestion</strong></td>
-  <td style="text-align:left">✗ No (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
+  <td style="text-align:left">✓ Yes (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -66,92 +66,92 @@
 <tr>
   <td style="text-align:left">AuthorizingIntegrationName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Security integration that authorized the sign-in, such as an OAuth or SAML integration.</td>
 </tr>
 <tr>
   <td style="text-align:left">ClientIp</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Source IP address the authentication attempt originated from.</td>
 </tr>
 <tr>
   <td style="text-align:left">ClientPrivateLinkId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Private link identifier of the client when the connection arrived over private connectivity.</td>
 </tr>
 <tr>
   <td style="text-align:left">Connection</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Named connection used for the authentication attempt.</td>
 </tr>
 <tr>
   <td style="text-align:left">ErrorCode</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Snowflake error code returned when authentication failed.</td>
 </tr>
 <tr>
   <td style="text-align:left">ErrorMessage</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Reason the authentication attempt failed.</td>
 </tr>
 <tr>
   <td style="text-align:left">EventId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier Snowflake assigned to this authentication event.</td>
 </tr>
 <tr>
   <td style="text-align:left">EventTimestamp</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time at which the authentication attempt occurred in Snowflake.</td>
 </tr>
 <tr>
   <td style="text-align:left">EventType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Category of the authentication event, such as LOGIN.</td>
 </tr>
 <tr>
   <td style="text-align:left">FirstAuthenticationFactor</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Method used for the first authentication factor, such as PASSWORD or OAUTH_ACCESS_TOKEN.</td>
 </tr>
 <tr>
   <td style="text-align:left">FirstAuthenticationFactorId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier of the credential used as the first factor.</td>
 </tr>
 <tr>
   <td style="text-align:left">IsSuccess</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether the authentication attempt succeeded.</td>
 </tr>
 <tr>
   <td style="text-align:left">LoginDetails</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Additional detail Snowflake recorded about the authentication attempt.</td>
 </tr>
 <tr>
   <td style="text-align:left">RelatedEventId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Identifier linking this record to a related authentication event.</td>
 </tr>
 <tr>
   <td style="text-align:left">ReportedClientType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Client application reported by the driver, such as JDBC, ODBC or SNOWFLAKE_UI.</td>
 </tr>
 <tr>
   <td style="text-align:left">ReportedClientVersion</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Version of the client application reported by the driver.</td>
 </tr>
 <tr>
   <td style="text-align:left">SecondAuthenticationFactor</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Method used for the second factor when multi-factor authentication applies.</td>
 </tr>
 <tr>
   <td style="text-align:left">SecondAuthenticationFactorId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier of the credential used as the second factor.</td>
 </tr>
 <tr>
   <td style="text-align:left">SnowflakeAccountIdentifier</td>
@@ -161,12 +161,12 @@
 <tr>
   <td style="text-align:left">TimeGenerated</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Snowflake user that attempted to authenticate.</td>
 </tr>
 </tbody>
 </table>

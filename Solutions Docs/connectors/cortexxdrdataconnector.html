@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Palo Alto Cortex XDR &mdash; Solutions Analyzer</title>
+<title>Palo Alto Cortex XDR via Codeless Connector Framework &mdash; Solutions Analyzer</title>
 <link rel="stylesheet" href="../../css/page.css">
 
 </head>
@@ -15,7 +15,7 @@
     </div>
 </nav>
 <div class="doc-content">
-<h1 id="palo-alto-cortex-xdr">Palo Alto Cortex XDR</h1>
+<h1 id="palo-alto-cortex-xdr">Palo Alto Cortex XDR (via Codeless Connector Framework)</h1>
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/CortexXDR_Logo.svg" alt="" width="75" height="75">
 
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
@@ -39,7 +39,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Used in Solutions</strong></td>
-  <td style="text-align:left"><a href="../solutions/cortex-xdr.html">Cortex XDR</a>, <a href="../solutions/palo-alto-cortex-xdr.html">Palo Alto Cortex XDR</a></td>
+  <td style="text-align:left"><a href="../solutions/palo-alto-cortex-xdr.html">Palo Alto Cortex XDR</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Collection Method</strong></td>
@@ -47,19 +47,19 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Connector Definition Files</strong></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cortex%20XDR/Data%20Connectors/CortexXDR_ccp/DataConnectorDefinition.json">DataConnectorDefinition.json</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Palo%20Alto%20Cortex%20XDR/Data%20Connectors/CortexXDR_ccp/DataConnectorDefinition.json">DataConnectorDefinition.json</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>DCR Definition Files</strong></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cortex%20XDR/Data%20Connectors/CortexXDR_ccp/DCR.json">DCR.json</a>, <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Palo%20Alto%20Cortex%20XDR/Data%20Connectors/CortexXDR_ccp/DCR.json">DCR.json</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Palo%20Alto%20Cortex%20XDR/Data%20Connectors/CortexXDR_ccp/DCR.json">DCR.json</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>CCF Configuration</strong></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cortex%20XDR/Data%20Connectors/CortexXDR_ccp/PollingConfig.json">PollingConfig.json</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Palo%20Alto%20Cortex%20XDR/Data%20Connectors/CortexXDR_ccp/PollingConfig.json">PollingConfig.json</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>CCF Capabilities</strong></td>
-  <td style="text-align:left"><code>APIKey</code>, <code>Paging</code>, <code>POST</code></td>
+  <td style="text-align:left"><code>APIKey</code>, <code>Paging</code>, <code>POST</code>, <code>Nested</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Microsoft Learn</strong></td>
@@ -67,7 +67,7 @@
 </tr>
 </tbody>
 </table>
-<p>The <a href="https://cortex-panw.stoplight.io/docs/cortex-xdr/branches/main/09agw06t5dpvw-cortex-xdr-rest-api">Palo Alto Cortex XDR</a> data connector allows ingesting logs from the Palo Alto Cortex XDR API into Microsoft Sentinel. The data connector is built on Microsoft Sentinel Codeless Connector Platform. It uses the Palo Alto Cortex XDR API to fetch logs and it supports DCR-based <a href="https://docs.microsoft.com/azure/azure-monitor/logs/custom-logs-overview">ingestion time transformations</a> that parses the received security data into a custom table so that queries don't need to parse it again, thus resulting in better performance.</p>
+<p>Ingests Palo Alto Cortex XDR incidents, alerts, endpoint inventory, agent audit and management audit logs. Endpoint inventory is enriched with Get Endpoint details, including Last Origin IP.</p>
 <h2 id="tables-ingested">Tables Ingested</h2>
 <p>This connector ingests data into the following tables:</p>
 <table>
@@ -124,26 +124,39 @@
 <blockquote>
 <p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
 </blockquote>
-<h4 id="configuration-steps-for-the-palo-alto-cortex-xdr-api">Configuration steps for the Palo Alto Cortex XDR API</h4>
-<p>Follow the instructions to obtain the credentials. you can also follow this <a href="https://cortex-panw.stoplight.io/docs/cortex-xdr/branches/main/3u3j0e7hcx8t1-get-started-with-cortex-xdr-ap-is">guide</a> to generate API key.</p>
+<p><strong>1. Configuration steps for the Palo Alto Cortex XDR API</strong></p>
+<p>Follow the instructions below to obtain your API URL and API Token.
+For more information, see the <a href="https://cortex-docs.paloaltonetworks.com/xdr-3-api/get-started-with-cortex-xdr-apis">Cortex XDR API guide</a>.</p>
 <h4 id="1-retrieve-api-url">1. Retrieve API URL</h4>
-<p>1.1. Log in to the Palo Alto Cortex XDR [<strong>Management Console</strong>] with Admin user credentials
-1.2. In the [<strong>Management Console</strong>], click [<strong>Settings</strong>] -&gt; [<strong>Configurations</strong>]
-1.3. Under [<strong>Integrations</strong>] click on [<strong>API Keys</strong>].
-1.4. In the [<strong>Settings</strong>] Page click on [<strong>Copy API URL</strong>] in the top right corner.</p>
+<p>Log in to your Cortex XDR console. Navigate to <strong>Settings &gt; Configurations &gt; Integrations &gt; API Keys</strong> and select <strong>Copy API URL</strong>.</p>
 <h4 id="2-retrieve-api-token">2. Retrieve API Token</h4>
-<p>2.1. Log in to the Palo Alto Cortex XDR [<strong>Management Console</strong>] with Admin user credentials
-2.2. In the [<strong>Management Console</strong>], click [<strong>Settings</strong>] -&gt; [<strong>Configurations</strong>]
-2.3. Under [<strong>Integrations</strong>] click on [<strong>API Keys</strong>].
-2.4. In the [<strong>Settings</strong>] Page click on [<strong>New Key</strong>] in the top right corner.
-2.5. Choose security level, role, choose Standard and click on [<strong>Generate</strong>]
-2.6. Copy the API Token, once it generated the [<strong>API Token ID</strong>] can be found under the ID column</p>
+<p>On the <strong>API Keys</strong> page, select <strong>New Key</strong>, choose <strong>Standard</strong>, and select <strong>Generate</strong>. Copy the API Token and its API Key ID. Give the key read access to incidents, alerts, endpoints and audits.</p>
+<p><strong>Standard keys only:</strong> Advanced keys are not supported.
+<strong>Connector Management Interface</strong></p>
+<p>This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.</p>
+<p>📊 <strong>View Existing Collectors</strong>: A management table displays all currently configured data collectors with the following information:</p>
 <ul>
-<li><strong>Base API URL</strong>: https://api-example.xdr.au.paloaltonetworks.com</li>
-<li><strong>API Key ID</strong>: API ID</li>
-<li><strong>API Token</strong>: (password field)</li>
-<li>Click 'Connect' to establish connection</li>
+<li><strong>Connection Name</strong></li>
+<li><strong>Feed</strong></li>
+<li><strong>API Endpoint</strong></li>
 </ul>
+<p>➕ <strong>Add New Collector</strong>: Click the &quot;Add new collector&quot; button to configure a new data collector (see configuration form below).</p>
+<p>🔧 <strong>Manage Collectors</strong>: Use the actions menu to delete or modify existing collectors.</p>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration interface is only available when viewing the connector in the Microsoft Sentinel portal. You cannot configure data collectors through this static documentation.</p>
+</blockquote>
+<p><strong>Add Cortex XDR connection</strong></p>
+<p>When you click the &quot;Add connection&quot; button in the portal, a configuration form will open. You'll need to provide:</p>
+<p><em>Connection settings</em></p>
+<ul>
+<li><strong>Connection Name</strong> (required): Unique name for this Cortex XDR connection</li>
+<li><strong>Base API URL</strong> (required): API URL copied from the Cortex XDR console</li>
+<li><strong>API Key ID</strong> (required): API ID</li>
+<li><strong>API Token</strong> (required): API Token</li>
+</ul>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration form is only available in the Microsoft Sentinel portal.</p>
+</blockquote>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>

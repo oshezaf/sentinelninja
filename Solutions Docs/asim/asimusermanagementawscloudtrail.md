@@ -13,11 +13,11 @@
 | **Parser Name** | `ASimUserManagementAWSCloudTrail` |
 | **Built-in Parser** | `_ASim_UserManagement_AWSCloudTrail` |
 | **Schema** | UserManagement |
-| **Schema Version** | 0.1.2 |
+| **Schema Version** | 1.0.0 |
 | **Parser Type** | 🔌 Source (product-specific) |
 | **Product** | AWS Cloud Trail |
-| **Parser Version** | 0.1.1 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimUserManagement/CHANGELOG/ASimUserManagementAWSCloudTrail.md)) |
-| **Last Updated** | Oct 23, 2026 |
+| **Parser Version** | 0.1.2 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimUserManagement/CHANGELOG/ASimUserManagementAWSCloudTrail.md)) |
+| **Last Updated** | Dec 09, 2026 |
 | **Unifying Parser** | [ASimUserManagement](asimusermanagement.md) |
 | **Source File** | [Parsers\ASimUserManagement\Parsers\ASimUserManagementAWSCloudTrail.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimUserManagement/Parsers/ASimUserManagementAWSCloudTrail.yaml) |
 
@@ -39,6 +39,7 @@ This parser reads from the following tables:
 |:-----|:-----|:--------|
 | `disabled` | bool | False |
 | `pack` | bool | False |
+| `cutofftime` | datetime | datetime(null) |
 
 ## Associated Connectors
 

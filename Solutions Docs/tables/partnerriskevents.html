@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PartnerRiskEvents &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+<link href="https://cdn.datatables.net/1.13.8/css/dataTables.bootstrap5.min.css" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#tables" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="partnerriskevents">PartnerRiskEvents</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#tables">Back to Tables Index</a></p>
+<hr />
+<p>Reference for PartnerRiskEvents table in Azure Monitor Logs.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Category</strong></td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Basic Logs Eligible</strong></td>
+  <td style="text-align:left">✓ Yes (<a href="https://learn.microsoft.com/azure/azure-monitor/reference/tables-features">source</a>)</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Supports Transformations</strong></td>
+  <td style="text-align:left">✓ Yes (<a href="https://learn.microsoft.com/azure/azure-monitor/reference/tables-features">source</a>)</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Ingestion API Supported</strong></td>
+  <td style="text-align:left">✓ Yes</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Lake-Only Ingestion</strong></td>
+  <td style="text-align:left">✓ Yes</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Azure Monitor Tables Reference</strong></td>
+  <td style="text-align:left"><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/partnerriskevents">View Documentation</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Azure Monitor Logs Ingestion API</strong></td>
+  <td style="text-align:left"><a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">View Documentation</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#schema">Schema</a></li>
+<li><a href="#schema-references">Schema References</a></li>
+<li><a href="#solutions">Solutions</a></li>
+<li><a href="#connectors">Connectors</a></li>
+</ul>
+<h2 id="schema">Schema (78 columns)</h2>
+<p><strong>Source:</strong> <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/partnerriskevents">Azure Monitor documentation</a></p>
+<table id="schema-table">
+<thead>
+<tr>
+  <th style="text-align:left">Column Name</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">_BilledSize</td>
+  <td style="text-align:left">real</td>
+  <td style="text-align:left">The record size in bytes</td>
+</tr>
+<tr>
+  <td style="text-align:left">_IsBillable</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+</tr>
+<tr>
+  <td style="text-align:left">ActorUserId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">ID of the user who initiated or authorized the activity.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ActorUserIdType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Type of ActorUserId. Use EntraObjectId. Required when ActorUserId is set.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ActorUsername</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Username of the user who initiated or authorized the activity.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AdditionalFields</td>
+  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">Additional partner-specific fields in JSON format.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AgentBlueprintId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Agent blueprint identifier, where relevant.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AgentName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Agent display name.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AgentPlatform</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Platform that hosts the agent, for example MicrosoftCopilotStudio or MicrosoftFoundry.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AgentResourceUri</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Authoritative agent resource locator.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AlertName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Display title. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AlertOriginalStatus</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Original partner status.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AlertStatus</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Normalized alert status: Active or Closed. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AlertStatusChangedTime</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">Time the alert status last changed, in UTC. Required when AlertStatus changes.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AlertStatusReason</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Closure or status-change explanation.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AlertVerdict</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">TruePositive, FalsePositive, BenignPositive, or Unknown.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AttackRemediationSteps</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Partner-recommended remediation.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AttackTactics</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">One or more MITRE ATT&amp;CK tactics without spaces, comma-separated, for example CredentialAccess.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AttackTechniques</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">MITRE ATT&amp;CK technique context.</td>
+</tr>
+<tr>
+  <td style="text-align:left">CustomerTenantId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Microsoft Entra tenant ID of the agent or user in this alert. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">DataClassification</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Classification such as regulated PII.</td>
+</tr>
+<tr>
+  <td style="text-align:left">DetectionId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">The partner's stable ID for the detection type, for example vendor.runtime.unauthorized_tool. Same for every alert of that type. Not the alert ID. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">DetectionMethod</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">ASIM detection-method enum. Example values: EDR, Behavioral Analytics, Reputation, Threat Intelligence, Intrusion Detection, Automated Investigation, Antivirus, Data Loss Prevention, User Defined Blocked List, Cloud Security Posture Management, Cloud Application Security, Scheduled Alerts, Other.</td>
+</tr>
+<tr>
+  <td style="text-align:left">DvcEntraId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Microsoft Entra device identifier.</td>
+</tr>
+<tr>
+  <td style="text-align:left">DvcId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Primary device identifier.</td>
+</tr>
+<tr>
+  <td style="text-align:left">DvcIdType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Type of the primary device identifier. Example values: AzureResourceId, MDEid, MD4IoTid, VMConnectionId, AwsVpcId, VectraId, AppGateId, FQDN, Other.</td>
+</tr>
+<tr>
+  <td style="text-align:left">DvcMDEid</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Microsoft Defender device identifier.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EntityId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Authoritative entity ID. For agent signals, the authoritative agent or AVID GUID. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EntityIdType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Type of EntityId. For agent signals, an AgentIdType value such as MicrosoftCopilotStudio, MicrosoftFoundry, MicrosoftCopilot, or GitHubCopilot. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EntityName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Human-readable entity name.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EntityOriginalId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Partner's own identifier for the entity or agent.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EntityOriginalIdType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Type of EntityOriginalId, for example PartnerAgentId.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EntityType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Type of the primary entity. For agent signals: ai-agent. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventCount</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Number of events represented by the record. Fixed: 1. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventEndTime</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">Actual activity window end in UTC. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventMessage</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Human-readable description and impact. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventOriginalRequestDetails</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Redacted prompt or request evidence.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventOriginalResultDetails</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Redacted response or result evidence.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventOriginalSeverity</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Original severity reported by the partner before normalization.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventOriginalUid</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Original partner alert instance ID. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventProduct</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Partner product. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventReportUrl</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Partner investigation URL for the alert.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventSchema</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Fixed: AlertEvent. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventSchemaVersion</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Fixed: 0.1. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventSessionId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Conversation or session identifier associated with the activity.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventSeverity</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Informational, Low, Medium, or High. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventStartTime</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">Actual activity window start in UTC. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventSubType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Threat, Suspicious Activity, Anomaly, or Compliance Violation. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Fixed: Alert. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventUid</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Stable ID of the alert. Same value on every update of the alert. The row with the latest SourceUpdatedTime is the current state. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventVendor</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Partner name. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">IdentityType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Identity classification of the entity. For agent signals: UserAgenticObo (for virtual/on-behalf-of scenarios), AgenticUser, AgenticServicePrincipal, or AgenticBlueprintServicePrincipal.</td>
+</tr>
+<tr>
+  <td style="text-align:left">PartnerSchemaVersion</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Contract version, initially 1.0.0. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">RawData</td>
+  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">Original partner JSON payload. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">RiskLevel</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Partner risk classification: Informational, Low, Medium, or High. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">RuleDescription</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Description of the partner rule that generated the alert.</td>
+</tr>
+<tr>
+  <td style="text-align:left">RuleName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Name of the partner rule that generated the alert.</td>
+</tr>
+<tr>
+  <td style="text-align:left">SignalCategory</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Signal category, for example RuntimeRisk. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">SourceSystem</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+</tr>
+<tr>
+  <td style="text-align:left">SourceUpdatedTime</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">Latest source-system update in UTC. Required.</td>
+</tr>
+<tr>
+  <td style="text-align:left">SrcIpAddr</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">User or activity source IP.</td>
+</tr>
+<tr>
+  <td style="text-align:left">TargetResourceId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Identifier of the affected data, application, or cloud resource.</td>
+</tr>
+<tr>
+  <td style="text-align:left">TargetResourceName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Name of the affected resource.</td>
+</tr>
+<tr>
+  <td style="text-align:left">TargetResourceType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Type of the affected resource.</td>
+</tr>
+<tr>
+  <td style="text-align:left">TenantId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">The Log Analytics workspace ID</td>
+</tr>
+<tr>
+  <td style="text-align:left">ThreatCategory</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Normalized threat/policy category. Example values: Malware, Ransomware, Trojan, Virus, Worm, Adware, Spyware, Rootkit, Cryptominer, Phishing, Spam, MaliciousUrl, Spoofing, Security Policy Violation, Unknown.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ThreatConfidence</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Partner confidence normalized to 0-100.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ThreatRiskLevel</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Partner numeric score normalized to 0-100.</td>
+</tr>
+<tr>
+  <td style="text-align:left">TimeGenerated</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">The date and time of the event in UTC.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ToolArguments</td>
+  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">Redacted tool arguments; sensitive.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ToolDescription</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Description of the tool involved in the activity.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ToolId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Identifier of the tool involved in the activity.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ToolName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Name of the tool involved in the activity.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Type</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">The name of the table</td>
+</tr>
+<tr>
+  <td style="text-align:left">UserId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Microsoft Entra object ID (GUID) of the user associated with the activity. Required for virtual/on-behalf-of agent scenarios.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UserIdType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Type of UserId. Use EntraObjectId. Required when UserId is set.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Username</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">UPN or other normalized username.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UsernameType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Type of Username. Example values: UPN, Windows, DN, Simple, AWSId.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="schema-references">Schema References</h2>
+<p>Official Microsoft Learn documentation for field/column information:</p>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/partnerriskevents">PartnerRiskEvents Schema Reference (Azure Monitor)</a></li>
+</ul>
+<h2 id="solutions">Solutions (1)</h2>
+<p>This table is used by the following solutions:</p>
+<ul>
+<li><a href="../solutions/check-point-ai-agent-security.html">Check Point AI Agent Security</a></li>
+</ul>
+<h2 id="connectors">Connectors (1)</h2>
+<p>This table is ingested by the following connectors:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../connectors/checkpointaiagentsecurity.html">Check Point AI Agent Security</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#tables">Back to Tables Index</a></p>
+
+</div>
+<script>
+$(function() {
+    var t = $('#schema-table');
+    if (!t.length) return;
+    // Add filter row to thead
+    var hdr = t.find('thead');
+    var cols = hdr.find('tr:first th').length;
+    var fr = $('<tr class="filters"></tr>');
+    for (var i = 0; i < cols; i++) fr.append('<th><input type="text" placeholder="Filter…"></th>');
+    hdr.append(fr);
+    // Init DataTable
+    var dt = t.DataTable({
+        paging: false,
+        info: true,
+        orderCellsTop: true,
+        dom: 'frti',
+    });
+    // Per-column filter
+    hdr.find('tr.filters input').each(function(i) {
+        $(this).on('keyup change', function() {
+            dt.column(i).search(this.value).draw();
+        });
+    });
+});
+</script>
+</body>
+</html>

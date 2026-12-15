@@ -16,12 +16,12 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://www.illumio.com/support/support](https://www.illumio.com/support/support) |
 | **Categories** | Security - Network,Security - Threat Protection |
-| **Version** | 3.4.0 |
+| **Version** | 3.4.3 |
 | **Author** | app-integrations@illumio.com |
 | **First Published** | 2024-05-13 |
-| **Last Updated** | 2026-06-05 |
+| **Last Updated** | 2026-12-09 |
 | **Solution Folder** | [IllumioSaaS](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/IllumioSaaS) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/illumioinc1629822633689.illumio_sentinel) · Popularity: 🟡 Low (18%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/illumioinc1629822633689.illumio_sentinel) · Popularity: 🟡 Low (28%) |
 
 **1. Azure Function App: **
 
@@ -108,6 +108,8 @@ This solution includes **15 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                     				 |
 |-------------|--------------------------------|---------------------------------------------------------|
+| 3.4.3       | 25-11-2026                     | Upgraded **Playbook Function App** runtime to **Node.js 22** and refreshed dependencies to remediate CVE-2026-111497. <br/> Rebuilt **IllumioEventsConn** and **IllumioQueueTrigger** function packages with refreshed **requirements.txt** (aiobotocore 2.26.0 / urllib3 >=2.8.0) and removed bundled dev artifacts to fully clear urllib3 vulnerability findings (CVE-2026-97687, CVE-2026-97689). |
+| 3.4.2       | 27-10-2026                     | Upgraded **aiobotocore** to 2.26.0 to remediate urllib3 vulnerabilities (CVE-2026-97687, CVE-2026-97689). |
 | 3.4.1       | 13-03-2026                     | Update **function app** to use Managed Identity.        |
 | 3.4.0       | 03-02-2025                     | Added 2 new **Parser**. <br/> Added new connectorid SyslogAma to **Analytic Rules**. <br/> Resolved **Playbook** deployment error.<br/> Made minor visualization changes to **Workbooks**.          |
 | 3.3.0       | 12-12-2024                     | Version fixed 3.2.3 to 3.3.0.                           |

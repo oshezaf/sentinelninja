@@ -59,7 +59,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>CCF Capabilities</strong></td>
-  <td style="text-align:left"><code>APIKey</code>, <code>Paging</code>, <code>POST</code>, <code>MvExpand</code></td>
+  <td style="text-align:left"><code>OAuth2</code>, <code>Paging</code>, <code>POST</code>, <code>MvExpand</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Microsoft Learn</strong></td>
@@ -82,63 +82,63 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../tables/snowflakeloadv3-cl.html"><code>SnowflakeLoadV3_CL</code></a></td>
-  <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../tables/snowflakeloginv3-cl.html"><code>SnowflakeLoginV3_CL</code></a></td>
-  <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../tables/snowflakematerializedviewv3-cl.html"><code>SnowflakeMaterializedViewV3_CL</code></a></td>
-  <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../tables/snowflakequeryv3-cl.html"><code>SnowflakeQueryV3_CL</code></a></td>
-  <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../tables/snowflakerolegrantv3-cl.html"><code>SnowflakeRoleGrantV3_CL</code></a></td>
-  <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../tables/snowflakerolesv3-cl.html"><code>SnowflakeRolesV3_CL</code></a></td>
-  <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../tables/snowflaketablestoragemetricsv3-cl.html"><code>SnowflakeTableStorageMetricsV3_CL</code></a></td>
-  <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../tables/snowflaketablesv3-cl.html"><code>SnowflakeTablesV3_CL</code></a></td>
-  <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../tables/snowflakeusergrantv3-cl.html"><code>SnowflakeUserGrantV3_CL</code></a></td>
-  <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../tables/snowflakeusersv3-cl.html"><code>SnowflakeUsersV3_CL</code></a></td>
-  <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
 </tr>
 </tbody>
 </table>
@@ -161,9 +161,9 @@
 To gather data from Snowflake, you need to provide the following resources</p>
 <h4 id="1-account-identifier">1. Account Identifier</h4>
 <p>To gather data from Snowflake, you'll need Snowflake Account Identifier.</p>
-<h4 id="2-programmatic-access-token">2. Programmatic Access Token</h4>
-<p>To gather data from Snowflake, you'll need the Snowflake Programmatic Access Token
-For detailed instructions on retrieving the Account Identifier and Programmatic Access Token, please refer to the <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Snowflake/Data%20Connectors/Readme.md">Connector Tutorial</a>.
+<h4 id="2-snowflake-oauth">2. Snowflake OAuth (custom client)</h4>
+<p>To gather data from Snowflake, create a Snowflake OAuth security integration (<code>TYPE = OAUTH</code>, <code>OAUTH_CLIENT = CUSTOM</code>, <code>OAUTH_CLIENT_TYPE = 'CONFIDENTIAL'</code>, <code>OAUTH_ISSUE_REFRESH_TOKENS = TRUE</code>) with <code>OAUTH_REDIRECT_URI = 'https://portal.azure.com/TokenAuthorize/ExtensionName/Microsoft_Azure_Security_Insights'</code>. Retrieve the client ID and secret with <code>SELECT SYSTEM$SHOW_OAUTH_CLIENT_SECRETS('&lt;integration_name&gt;');</code>. Sign in with a user whose default role is not ACCOUNTADMIN, SECURITYADMIN or ORGADMIN (these roles are blocked for Snowflake OAuth) and that can read SNOWFLAKE.ACCOUNT_USAGE and use its default warehouse.
+For detailed instructions on retrieving the Account Identifier and configuring Snowflake OAuth, please refer to the <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Snowflake/Data%20Connectors/Readme.md">Connector Tutorial</a> and <a href="https://docs.snowflake.com/en/user-guide/oauth-custom">Configure Snowflake OAuth for custom clients</a>.
 <strong>Connector Management Interface</strong></p>
 </blockquote>
 <p>This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.</p>
@@ -193,7 +193,7 @@ For detailed instructions on retrieving the Account Identifier and Programmatic 
 </ul>
 </li>
 <li><strong>Snowflake Account Identifier</strong> (required): Enter Snowflake Account Identifier</li>
-<li><strong>Snowflake PAT</strong> (required): Enter Snowflake PAT</li>
+<li><strong>Snowflake OAuth Authorization URL</strong> (required): https://&lt;account_identifier&gt;.snowflakecomputing.com/oauth/authorize</li>
 </ul>
 <blockquote>
 <p>💡 <strong>Portal-Only Feature</strong>: This configuration form is only available in the Microsoft Sentinel portal.</p>

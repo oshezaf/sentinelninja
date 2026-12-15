@@ -16,12 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Automation (SOAR),Security - Network |
-| **Version** | 3.0.11 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2021-08-09 |
-| **Last Updated** | 2026-01-14 |
+| **Last Updated** | 2026-11-04 |
 | **Solution Folder** | [PaloAlto-PAN-OS](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PaloAlto-PAN-OS) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-paloaltopanos) · Popularity: 🟢 High (90%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-paloaltopanos) · Popularity: 🟢 High (87%) |
 | **Pre-requisites** | [Common Event Format](common-event-format.md) |
 
 The [Palo Alto Networks (Firewall)](https://www.paloaltonetworks.com/network-security/next-generation-firewall) Solution for Microsoft Sentinel allows you to easily connect your Palo Alto Networks Firewall logs with Microsoft Sentinel, to view dashboards, create custom alerts, and improve investigation. This gives you more insight into your organization's network and improves your security operation capabilities. This solution also contains playbooks to help in automated remediation.
@@ -118,6 +118,7 @@ This solution includes **16 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                 |
 |-------------|--------------------------------|--------------------------------------------------------------------|
+| 3.2.2       | 03-11-2026                     | Added Defender XDR **Custom Detections** and **XDR Workbooks** for PaloAlto-PAN-OS migration, and repackaged the V3.1 solution. |
 | 3.0.11      | 13-01-2026                     | Updated non-functional link from PaloAlto-NetworkBeaconing **Analytic rule** |
 | 3.0.10      | 13-11-2025                     |   Adding New Detection Rule for Nmap Top 100 Port Scan             |
 | 3.0.9       | 06-01-2025                     |   Removing Custom Entity mappings from **Analytic Rule**           |

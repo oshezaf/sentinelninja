@@ -78,13 +78,13 @@ This table is ingested by the following connectors:
 
 | Connector | Selection Criteria |
 |:----------|:-------------------|
-| [Lookout Mobile Threat Detection Connector (via Codeless Connector Framework) (Preview)](../connectors/lookoutstreaming-definition.md) |  |
+| [Lookout Mobile Threat Detection Connector (via Codeless Connector Framework)](../connectors/lookoutstreaming-definition.md) |  |
 
 ---
 
-## Content Items Using This Table (10)
+## Content Items Using This Table (11)
 
-### Analytic Rules (4)
+### Analytic Rules (5)
 
 **In solution [Lookout](../solutions/lookout.md):**
 
@@ -94,6 +94,7 @@ This table is ingested by the following connectors:
 | [Lookout - Critical Smishing and Phishing Alerts (v2)](../content/lookout-lookout-critical-smishing-and-phishing-alerts-v2-7a3e5f9b-4c8d-4a2e-9f1b-6d8e2a4c7f9e-766d3a1e.md) |  |
 | [Lookout - Device Compliance and Security Status Changes (v2)](../content/lookout-lookout-device-compliance-and-security-status-changes-v2-9c5b6d8f-3a02-4e9b-af4c-2d7e9b1f5a8c-f6dcf4b4.md) |  |
 | [Lookout - High Severity Mobile Threats Detected (v2)](../content/lookout-lookout-high-severity-mobile-threats-detected-v2-8b4a5c7e-2f91-4d8a-9e3b-1c6f8a2d4e9f-6f91a43d.md) |  |
+| [Lookout - Mobile Threat Defense connector not ingesting data (v2)](../content/lookout-lookout-mobile-threat-defense-connector-not-ingesting-data-v2-8384f1df-d854-45b3-adb4-0d4d3e62c3cc-d8c5b871.md) |  |
 
 ### Hunting Queries (1)
 

@@ -30,7 +30,7 @@ Reference for HorizonDBAutovacuumStats table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Analyze | long | Number of times tables have been manually analyzed in this schema. |
@@ -53,7 +53,7 @@ Reference for HorizonDBAutovacuumStats table in Azure Monitor Logs.
 | RowsUpdated | long | Number of rows updated from all tables in this schema (includes HOT updated rows). |
 | Schema | string | Name of the schema the statistics were collected from. |
 | SequentialScans | long | Number of sequential scans initiated on all tables in this schema. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | Tables | long | Number of tables in this schema. |
 | TablesAnalyzed | long | Number of tables that were manually analyzed in this schema. |
 | TablesAutoanalyzed | long | Number of tables that were analyzed by the autovacuum daemon in this schema. |

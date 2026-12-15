@@ -1,6 +1,4 @@
-# ⚠️ Speculus Threat Intelligence
-
-> ⚠️ **Unpublished:** This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.
+# Speculus Threat Intelligence
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/speculus_logo.svg" alt="Speculus Threat Intelligence Logo" width="75" height="75">
 
@@ -19,7 +17,9 @@
 | **Version** | 3.0.0 |
 | **Author** | Speculus - dev@speculus.co |
 | **First Published** | 2026-07-01 |
+| **Last Updated** | 2026-12-09 |
 | **Solution Folder** | [Speculus Threat Intelligence](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Speculus%20Threat%20Intelligence) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/speculus1782945253859.azure-sentinel-solution-speculus-ti) · Popularity: ⚪ Very Low (0%) |
 
 The [Speculus Threat Intelligence](https://speculus.co) solution ingests STIX 2.1 IP indicators from the Speculus TAXII 2.1 server into Microsoft Sentinel using the Codeless Connector Framework (CCF). Indicators carry risk scoring, named attribution, scanner/Tor/proxy classification, and geo/network enrichment. The solution deploys a REST API poller connector, a custom log table, a data collection rule, analytics rules for matching indicators against network and sign-in telemetry, and an incident-enrichment playbook that looks up IP entities against the Speculus REST API on demand.
 

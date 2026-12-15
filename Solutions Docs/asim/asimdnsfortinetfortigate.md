@@ -13,11 +13,11 @@
 | **Parser Name** | `ASimDnsFortinetFortiGate` |
 | **Built-in Parser** | `_ASim_Dns_FortinetFortiGate` |
 | **Schema** | Dns |
-| **Schema Version** | 0.1.7 |
+| **Schema Version** | 1.0.0 |
 | **Parser Type** | 🔌 Source (product-specific) |
 | **Product** | Fortinet FortiGate |
-| **Parser Version** | 0.1.2 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimDns/CHANGELOG/ASimDnsFortinetFortiGate.md)) |
-| **Last Updated** | Dec 8, 2025 |
+| **Parser Version** | 0.1.3 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimDns/CHANGELOG/ASimDnsFortinetFortiGate.md)) |
+| **Last Updated** | Dec 01, 2026 |
 | **Unifying Parser** | [ASimDns](asimdns.md) |
 | **Source File** | [Parsers\ASimDns\Parsers\ASimDnsFortinetFortigate.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimDns/Parsers/ASimDnsFortinetFortigate.yaml) |
 
@@ -38,6 +38,7 @@ This parser reads from the following tables:
 | Name | Type | Default |
 |:-----|:-----|:--------|
 | `disabled` | bool | False |
+| `cutofftime` | datetime | datetime(null) |
 
 ## Associated Connectors
 

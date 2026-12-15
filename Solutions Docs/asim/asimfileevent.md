@@ -13,10 +13,10 @@
 | **Parser Name** | `ASimFileEvent` (parameter-less) · `imFileEvent` (filtering) |
 | **Built-in Parser** | `_ASim_FileEvent` (parameter-less) · `_Im_FileEvent` (filtering) |
 | **Schema** | FileEvent |
-| **Schema Version** | 0.2.1 |
+| **Schema Version** | 1.0.0 |
 | **Parser Type** | 📦 Union (schema-level) |
-| **Parser Version** | 0.1.6 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimFileEvent/CHANGELOG/ASimFileEvent.md)) |
-| **Last Updated** | Oct 26, 2026 |
+| **Parser Version** | 0.1.8 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimFileEvent/CHANGELOG/ASimFileEvent.md)) |
+| **Last Updated** | Dec 03, 2026 |
 | **Source File** | [Parsers\ASimFileEvent\Parsers\ASimFileEvent.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimFileEvent/Parsers/ASimFileEvent.yaml) |
 
 ## Description
@@ -45,6 +45,7 @@ This union parser includes parsers for the following products:
 | Windows Sysmon | [_ASim_FileEvent_MicrosoftSysmonWindowsEvent](asimfileeventmicrosoftsysmonwindowsevent.md) | [Windows Forwarded Events](../solutions/windows-forwarded-events.md) |
 | Microsoft Windows Events | [_ASim_FileEvent_MicrosoftWindowsEvents](asimfileeventmicrosoftwindowsevents.md) | [Windows Forwarded Events](../solutions/windows-forwarded-events.md) |
 | Native | [_ASim_FileEvent_Native](asimfileeventnative.md) | [SynqlyIntegrationConnector](../solutions/synqlyintegrationconnector.md) |
+| Salesforce Real-Time Event Monitoring | [_ASim_FileEvent_SalesforceRealTimeEventMonitoring](asimfileeventsalesforcerealtimeeventmonitoring.md) | [Salesforce Service Cloud](../solutions/salesforce-service-cloud.md) |
 | SentinelOne | [_ASim_FileEvent_SentinelOne](asimfileeventsentinelone.md) | [SentinelOne (legacy connector)](../solutions/sentinelone.md) |
 | VMware Carbon Black Cloud | [_ASim_FileEvent_VMwareCarbonBlackCloud](asimfileeventvmwarecarbonblackcloud.md) | [VMware Carbon Black Cloud (legacy connector)](../solutions/vmware-carbon-black-cloud.md) |
 

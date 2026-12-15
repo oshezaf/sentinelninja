@@ -6,7 +6,7 @@
 
 ---
 
-This query idenifies when rundll32.exe executes a specific set of inline VBScript commands  References: https://www.microsoft.com/security/blog/2021/03/04/goldmax-goldfinder-sibot-analyzing-nobelium-malware/
+This query identifies when rundll32.exe executes a specific set of inline VBScript commands  References: https://www.microsoft.com/security/blog/2021/03/04/goldmax-goldfinder-sibot-analyzing-nobelium-malware/
 
 | Attribute | Value |
 |:----------|:------|

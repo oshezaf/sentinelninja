@@ -6,7 +6,7 @@
 
 ---
 
-This query looks for an account being created from a domain that is not regularly seen in a tenant.   Attackers may attempt to add accounts from these sources as a means of establishing persistant access to an environment.   Created accounts should be investigated to confirm expected creation.   Ref: https://docs.microsoft.com/azure/active-directory/fundamentals/security-operations-user-accounts#short-lived-accounts
+This query looks for an account being created from a domain that is not regularly seen in a tenant.   Attackers may attempt to add accounts from these sources as a means of establishing persistent access to an environment.   Created accounts should be investigated to confirm expected creation.   Ref: https://docs.microsoft.com/azure/active-directory/fundamentals/security-operations-user-accounts#short-lived-accounts
 
 | Attribute | Value |
 |:----------|:------|

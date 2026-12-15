@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malanta - Preventive response Defender for Endpoint &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="malanta---preventive-response">Malanta - Preventive response (Defender for Endpoint)</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<p>Decides, per domain or IP in an incident, whether Malanta intelligence justifies a preventive Microsoft Defender for Endpoint indicator, using the MalantaResponseDecision function (active, fresh, allowed class, score, TLP, allowlist, internal match, no existing action, daily cap). Modes: Recommend (default: comment only), Approval (acts when a user adds the approval tag; the approver is recorded), Auto (acts on incident creation). DryRun is on by default: nothing is created in Defender for Endpo</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Playbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Malanta%20Pre-Attack%20Intelligence%20%26%20Prevention/Playbooks/Malanta-PreventiveResponse-MDE/azuredeploy.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="logic-app-connectors">Logic App Connectors</h2>
+<p>This playbook uses <strong>2</strong> Logic App connectors / built-in actions:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector / Action</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:center">Connections</th>
+  <th style="text-align:center">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">6</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/builtin-http.html"><code>http</code></a></td>
+  <td style="text-align:left">Built-in</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">8</td>
+</tr>
+</tbody>
+</table>
+<details><summary>Action parameters (URLs, paths, function IDs)</summary>
+
+<h4 id="azuresentinel"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Entities_-_Get_IPs</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/entities/ip</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Entities_-_Get_DNS</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/entities/dnsresolution</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Entities_-_Get_URLs</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/entities/url</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Entities_-_Get_Hosts</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/entities/host</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Post_comment</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_tag</td>
+  <td style="text-align:left">put</td>
+  <td style="text-align:left"><code>/Incidents</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="http"><a href="../logic-apps/builtin-http.html"><code>http</code></a> (Built-in)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Decide_indicator</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('LogQueryEndpoint')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Find_existing_MDE_indicator</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MdeApiUrl')}/api/indicators?$filter=@{encodeUriComponent(outputs('Mde_filter'))}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Create_MDE_indicator</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('MdeApiUrl')}/api/indicators</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Find_existing_MDE_indicator_auto</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('MdeApiUrl')}/api/indicators?$filter=@{encodeUriComponent(outputs('Mde_filter_auto'))}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Create_MDE_indicator_auto</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('MdeApiUrl')}/api/indicators</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Active_actions</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('LogQueryEndpoint')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Delete_MDE_indicator</td>
+  <td style="text-align:left">DELETE</td>
+  <td style="text-align:left"><code>@{parameters('MdeApiUrl')}/api/indicators/@{encodeUriComponent(string(items('For_each_rollback')?[1]))}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Write_audit</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('AuditEndpoint')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Malanta%20Pre-Attack%20Intelligence%20%26%20Prevention/Playbooks/Malanta-PreventiveResponse-MDE/readme.md">Malanta-PreventiveResponse-MDE/readme.md</a></em></p>
+</blockquote>
+<p>Decides, for each domain and public IP address in an incident (up to <code>MaxIndicators</code>, default 5, domains first), whether Malanta intelligence justifies a preventive Microsoft Defender for Endpoint indicator. Where allowed, it creates one. It doesn't call the Malanta API: the decision uses the intelligence already in the workspace.</p>
+<h2 id="decision">Decision</h2>
+<p>The <code>MalantaResponseDecision</code> function (part of this solution) runs in the workspace through the Log Analytics query API. It returns <strong>act</strong> only when every check passes:</p>
+<ul>
+<li>the indicator is active (not withdrawn by Malanta, revoked or deleted);</li>
+<li>Malanta observed it within <code>MaxAgeDays</code> (default 30);</li>
+<li>its class is allowed (default IOPA; an indicator carrying any allowed class passes, so IOPA+IOC does too);</li>
+<li>its score is at least <code>MinScore</code> (default 0.75);</li>
+<li>its TLP is allowed (RED never is);</li>
+<li>it isn't in the <code>MalantaAllowlist</code> watchlist;</li>
+<li>a Malanta alert matched it internally in the last 14 days, or the incident itself has a Malanta alert (<code>RequireInternalMatch</code>);</li>
+<li>no active action from this playbook exists for it;</li>
+<li>the daily action cap isn't reached.</li>
+</ul>
+<p>Every skipped indicator is listed in the comment with its reasons.</p>
+<h2 id="modes">Modes</h2>
+<table>
+<thead>
+<tr>
+  <th>Mode</th>
+  <th>Behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Recommend (default)</td>
+  <td>Comments the decisions. No action. An approval tag added in this mode is answered with a comment that it was ignored.</td>
+</tr>
+<tr>
+  <td>Approval</td>
+  <td>On creation, comments the decisions. When a <strong>user</strong> adds the <code>Malanta-ApproveBlock</code> tag, it acts on the indicators marked act and records the approver (taken from the incident update, <code>incidentUpdates.updatedBy</code>). Tags added by automation or playbooks are ignored.</td>
+</tr>
+<tr>
+  <td>Auto</td>
+  <td>Acts on incident creation.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>DryRun</strong> is on by default: the comment and audit rows show what would be created, and nothing is created in Defender for Endpoint.</li>
+<li><strong>Indicators:</strong> created with action <code>Audit</code> by default (<code>Warn</code> or <code>Block</code> by configuration), expiring after 30 days, optionally scoped to device groups (<code>RbacGroupNames</code>). A device that contacts the indicator raises a Defender alert with severity <code>MdeAlertSeverity</code> (default Medium). The description carries the Malanta evidence and a link to the incident in the Microsoft Defender portal (<code>DefenderPortalUrl</code>), or in the Azure portal for incidents not synced with Defender XDR.</li>
+<li><strong>Rollback:</strong> a user adding <code>Malanta-RollbackBlock</code> deletes the Defender for Endpoint indicators this playbook created for the incident's domains and IPs (whichever incident they were created for). The comment lists each delete and whether it succeeded; a failed delete is recorded as <code>mde-delete-failed</code>, and that indicator stays active.</li>
+<li><strong>Audit and tags:</strong> every decision and action is written to <code>MalantaPlaybookAudit_CL</code> (a Defender call that fails or times out is recorded as <code>mde-create-failed</code> or <code>mde-delete-failed</code>, so it neither blocks a later attempt nor counts toward the cap), and the incident is tagged <code>Malanta-Response-*</code> (<code>Recommended</code>, <code>DryRun</code>, <code>Actioned</code>, <code>NoAction</code>, <code>RolledBack</code> or <code>ApprovalIgnored</code>).</li>
+<li>The playbook never closes or downgrades an incident.</li>
+</ul>
+<h2 id="prerequisites">Prerequisites</h2>
+<ul>
+<li>Microsoft Defender for Endpoint Plan 2 or Microsoft Defender for Business, with <strong>Custom network indicators</strong> turned on (Defender portal -&gt; <strong>Settings</strong> -&gt; <strong>Endpoints</strong> -&gt; <strong>Advanced features</strong>) and network protection in block mode on devices. Without them, domain and IP indicators are created but not enforced.</li>
+<li>The workspace in the playbook's resource group, with the Malanta solution's <code>MalantaResponseDecision</code> function.</li>
+<li>No Key Vault: this playbook doesn't use the Malanta API key.</li>
+</ul>
+<h2 id="after-deployment">After deployment</h2>
+<ol>
+<li><p>As an Application Administrator, Cloud Application Administrator or Privileged Role Administrator (Microsoft Entra roles; a Global Administrator also can), run in Cloud Shell (PowerShell):</p>
+<pre><code class="language-powershell">Invoke-WebRequest -OutFile Grant-MdePermission.ps1 -Uri &quot;https://github.com/Azure/Azure-Sentinel/raw/master/Solutions/Malanta%20Pre-Attack%20Intelligence%20%26%20Prevention/Playbooks/Malanta-PreventiveResponse-MDE/Grant-MdePermission.ps1&quot;
+./Grant-MdePermission.ps1 -ResourceGroupName &lt;resource group&gt;
+</code></pre>
+<p>It grants the managed identity the Defender for Endpoint <code>Ti.ReadWrite.All</code> application permission; the portal has no option for this. <code>-WhatIf</code> shows what it would do.</p>
+</li>
+<li><p>In the Microsoft Defender portal, <strong>Settings</strong> -&gt; <strong>Microsoft Sentinel</strong> -&gt; <strong>Playbook permissions</strong>, allow Microsoft Sentinel to run playbooks in this resource group (the setup form does this for you).</p>
+</li>
+<li><p>Create automation rules:</p>
+<ul>
+<li>one on incident creation (Malanta rules) that runs the playbook;</li>
+<li>for Approval mode and rollback, one on incident update when a tag is added, also running the playbook.</li>
+</ul>
+</li>
+<li><p>Keep <code>DryRun</code> true until the comments show the decisions you expect, then set it to false.</p>
+</li>
+</ol>
+<h2 id="limits">Limits</h2>
+<p><em>[Content truncated...]</em></p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="playbooks.html">Back to Playbooks</a> · <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Back to Malanta Pre-Attack Intelligence &amp; Prevention</a></p>
+
+</div>
+
+</body>
+</html>

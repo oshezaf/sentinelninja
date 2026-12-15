@@ -68,7 +68,7 @@
 <li><a href="#connectors">Connectors</a></li>
 <li><a href="#content-items-using-this-table">Content Items</a></li>
 </ul>
-<h2 id="schema">Schema (21 columns)</h2>
+<h2 id="schema">Schema (22 columns)</h2>
 <p><strong>Source:</strong> <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailattachmentinfo">Azure Monitor documentation</a></p>
 <table id="schema-table">
 <thead>
@@ -87,7 +87,12 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+</tr>
+<tr>
+  <td style="text-align:left">AdditionalFields</td>
+  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">Additional information about the attachment.</td>
 </tr>
 <tr>
   <td style="text-align:left">DetectionMethods</td>
@@ -157,7 +162,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">TenantId</td>
@@ -192,12 +197,13 @@
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailattachmentinfo">EmailAttachmentInfo Schema Reference (Azure Monitor)</a></li>
 <li><a href="https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-emailattachmentinfo-table">EmailAttachmentInfo Schema Reference (Defender XDR)</a></li>
 </ul>
-<h2 id="solutions">Solutions (4)</h2>
+<h2 id="solutions">Solutions (5)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a></li>
 <li><a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a></li>
 <li><a href="../solutions/microsoft-defender-for-office-365.html">Microsoft Defender for Office 365</a></li>
+<li><a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a></li>
 <li><a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a></li>
 </ul>
 <h2 id="connectors">Connectors (1)</h2>
@@ -217,7 +223,23 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (23)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (24)</h2>
+<h3 id="analytic-rules">Analytic Rules (1)</h3>
+<p><strong>In solution <a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-android-malware-apk-seen-on-a-device-or-in-an-email-at-a8060d02-c089-4b26-93f0-e998279af9b3-6517e898.html">TAJ APPS Android C2 Feed - Android malware APK seen on a device or in an email attachment</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries (17)</h3>
 <p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong></p>
 <table>

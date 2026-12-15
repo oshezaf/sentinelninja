@@ -31,7 +31,7 @@ Reference for Usage table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AvgLatencyInSeconds | real | Deprecated |
 | BatchesCapped | long | Deprecated |
 | BatchesOutsideSla | long | Deprecated |
@@ -48,7 +48,7 @@ Reference for Usage table in Azure Monitor Logs.
 | QuantityUnit | string | Value is alwais Mbytes. |
 | ResourceUri | string | The URI of the workspace. This will be same for all records in this table in workspace. |
 | Solution | string | Solution about which usage is being reported. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | StartTime | datetime | Start time of the 1 hour aggregation window (same as TimeGenerated). |
 | TimeGenerated | datetime | Date and time the record was created. |
 | TotalBatches | long | Deprecated |
@@ -60,12 +60,13 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Usage Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/usage)
 
-## Solutions (9)
+## Solutions (10)
 
 This table is used by the following solutions:
 
+- [BigID](../solutions/bigid.md)
 - [Corelight](../solutions/corelight.md)
-- [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md)
+- [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md)
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [NISTSP80053](../solutions/nistsp80053.md)
 - [SOC Handbook](../solutions/soc-handbook.md)
@@ -76,7 +77,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (35)
+## Content Items Using This Table (36)
 
 ### Analytic Rules (1)
 
@@ -97,7 +98,13 @@ This table is used by the following solutions:
 | [M2131_RecommendedDatatableNotLogged_EL2](../content/maturitymodelforeventlogmanagementm2131-m2131-recommendeddatatablenotlogged-el2-76326a24-1223-4066-88a3-3826e3768932-869d983c.md) |  |
 | [M2131_RecommendedDatatableNotLogged_EL3](../content/maturitymodelforeventlogmanagementm2131-m2131-recommendeddatatablenotlogged-el3-8b415f2d-44c1-4edb-8ca6-ddf7d2d28b20-0cceb968.md) |  |
 
-### Workbooks (28)
+### Workbooks (29)
+
+**In solution [BigID](../solutions/bigid.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [BigIDDSPMOverview](../content/bigid-bigiddspmoverview-bc448c44.md) |  |
 
 **In solution [Corelight](../solutions/corelight.md):**
 
@@ -105,11 +112,11 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [Corelight_Operations](../content/corelight-corelight-operations-90113242.md) |  |
 
-**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):**
+**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):** `DataType in "ThreatIntelIndicators,ThreatIntelObjects"`
 
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [CybersecurityMaturityModelCertification_CMMCV2](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmcv2-34fb58b0.md) |  |
+| Workbook |
+|:-------------|
+| [MalantaThreatIntelligence](../content/malanta-pre-attack-intelligence-&-prevention-malantathreatintelligence-d42afbf5.md) |
 
 **In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
@@ -127,7 +134,7 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AzureSentinelCost](../content/soc-handbook-azuresentinelcost-81caaf3b.md) | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,MDCFileIntegrityMonitoringEvents,McasShadowItReporting,ProtectionStatus,SecurityAlert,SecurityBaseline,SecurityBaselineSummary,SecurityDetection,SecurityEvent,SigninLogs,WindowsFirewall"` |
+| [AzureSentinelCost](../content/soc-handbook-azuresentinelcost-81caaf3b.md) |  |
 | [InvestigationInsights](../content/soc-handbook-investigationinsights-6227a80b.md) |  |
 | [MITREAttack](../content/soc-handbook-mitreattack-3fb92d64.md) |  |
 
@@ -178,49 +185,15 @@ References by type: 0 connectors, 1 content items, 0 ASIM parsers, 0 other parse
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,MDCFileIntegrityMonitoringEvents,McasShadowItReporting,ProtectionStatus,SecurityAlert,SecurityBaseline,SecurityBaselineSummary,SecurityDetection,SecurityEvent,SigninLogs,WindowsFirewall"` | - | 1 | - | - | **1** |
+| `DataType in "ThreatIntelIndicators,ThreatIntelObjects"` | - | 1 | - | - | **1** |
 | **Total** | **0** | **1** | **0** | **0** | **1** |
 
 ### DataType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `AADManagedIdentitySignInLogs` | - | 1 | - | - | **1** |
-| `AADNonInteractiveUserSignInLogs` | - | 1 | - | - | **1** |
-| `AADProvisioningLogs` | - | 1 | - | - | **1** |
-| `AADServicePrincipalSignInLogs` | - | 1 | - | - | **1** |
-| `ADFSSignInLogs` | - | 1 | - | - | **1** |
-| `AlertEvidence` | - | 1 | - | - | **1** |
-| `AuditLogs` | - | 1 | - | - | **1** |
-| `CloudAppEvents` | - | 1 | - | - | **1** |
-| `DeviceEvents` | - | 1 | - | - | **1** |
-| `DeviceFileCertificateInfo` | - | 1 | - | - | **1** |
-| `DeviceFileEvents` | - | 1 | - | - | **1** |
-| `DeviceImageLoadEvents` | - | 1 | - | - | **1** |
-| `DeviceInfo` | - | 1 | - | - | **1** |
-| `DeviceLogonEvents` | - | 1 | - | - | **1** |
-| `DeviceNetworkEvents` | - | 1 | - | - | **1** |
-| `DeviceNetworkInfo` | - | 1 | - | - | **1** |
-| `DeviceProcessEvents` | - | 1 | - | - | **1** |
-| `DeviceRegistryEvents` | - | 1 | - | - | **1** |
-| `EmailAttachmentInfo` | - | 1 | - | - | **1** |
-| `EmailEvents` | - | 1 | - | - | **1** |
-| `EmailPostDeliveryEvents` | - | 1 | - | - | **1** |
-| `EmailUrlInfo` | - | 1 | - | - | **1** |
-| `IdentityDirectoryEvents` | - | 1 | - | - | **1** |
-| `IdentityLogonEvents` | - | 1 | - | - | **1** |
-| `IdentityQueryEvents` | - | 1 | - | - | **1** |
-| `InformationProtectionLogs_CL` | - | 1 | - | - | **1** |
-| `MDCFileIntegrityMonitoringEvents` | - | 1 | - | - | **1** |
-| `McasShadowItReporting` | - | 1 | - | - | **1** |
-| `ProtectionStatus` | - | 1 | - | - | **1** |
-| `SecurityAlert` | - | 1 | - | - | **1** |
-| `SecurityBaseline` | - | 1 | - | - | **1** |
-| `SecurityBaselineSummary` | - | 1 | - | - | **1** |
-| `SecurityDetection` | - | 1 | - | - | **1** |
-| `SecurityEvent` | - | 1 | - | - | **1** |
-| `SigninLogs` | - | 1 | - | - | **1** |
-| `WindowsFirewall` | - | 1 | - | - | **1** |
+| `ThreatIntelIndicators` | - | 1 | - | - | **1** |
+| `ThreatIntelObjects` | - | 1 | - | - | **1** |
 
 ---
 

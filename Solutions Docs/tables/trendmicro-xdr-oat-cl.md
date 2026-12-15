@@ -638,7 +638,7 @@ This table is ingested by the following connectors:
 
 | Connector | Selection Criteria |
 |:----------|:-------------------|
-| [Trend Vision One](../connectors/trendmicroxdr.md) |  |
+| [TrendAI Vision One™](../connectors/trendmicroxdr.md) |  |
 
 ---
 

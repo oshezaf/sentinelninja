@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ PolySwarm Hunting &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#connectors" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="polyswarm-hunting">⚠️ PolySwarm Hunting</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/PolySwarm.svg" alt="" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Connector ID</strong></td>
+  <td style="text-align:left"><code>PolySwarmHuntingCCFDefinition</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">PolySwarm</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Used in Solutions</strong></td>
+  <td style="text-align:left"><a href="../solutions/polyswarm.html">PolySwarm</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Collection Method</strong></td>
+  <td style="text-align:left"><a href="../methods/ccf.html">CCF</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Connector Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm/Data%20Connectors/PolySwarmHunting_CCF/PolySwarmHunting_CCF_DataConnectorDefinition.json">PolySwarmHunting_CCF_DataConnectorDefinition.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DCR Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm/Data%20Connectors/PolySwarmHunting_CCF/PolySwarmHunting_CCF_DCR.json">PolySwarmHunting_CCF_DCR.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Configuration</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm/Data%20Connectors/PolySwarmHunting_CCF/PolySwarmHunting_CCF_PollerConfig.json">PolySwarmHunting_CCF_PollerConfig.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Capabilities</strong></td>
+  <td style="text-align:left"><code>APIKey</code>, <code>Paging</code></td>
+</tr>
+</tbody>
+</table>
+<p>Brings the files your PolySwarm hunts find into Microsoft Sentinel as threat indicators.</p>
+<p>A hunt is a YARA rule you set up at <a href="https://polyswarm.network">polyswarm.network</a>. Every time a file anywhere on PolySwarm matches one of your rules, this connector adds that file's SHA-256, SHA-1 and MD5 to the <a href="https://learn.microsoft.com/azure/azure-monitor/reference/tables/threatintelindicators">ThreatIntelIndicators</a> table. Microsoft Sentinel's built-in threat intelligence matching, the PolySwarm analytics rules and the hunting queries then use them like any other indicator.</p>
+<p>You need live hunts in PolySwarm first. Without them this connector has nothing to bring in, and that is normal.</p>
+<h2 id="tables-ingested">Tables Ingested</h2>
+<p>This connector ingests data into the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:left">Selection Criteria</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+  <td style="text-align:left"><code>LastUpdateMethod == &quot;PolySwarm hunting&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>Tip:</strong> Tables with Ingestion API support allow data ingestion via the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Data Collector API</a>, which also enables custom transformations during ingestion.</p>
+</blockquote>
+<h2 id="permissions">Permissions</h2>
+<p><strong>Resource Provider Permissions:</strong></p>
+<ul>
+<li><strong>Workspace</strong> (Workspace): Read and write permissions are required.</li>
+</ul>
+<p><strong>Custom Permissions:</strong></p>
+<ul>
+<li><strong>PolySwarm API access</strong>: You need a PolySwarm API key. You find it in your account settings at polyswarm.network. Your hunts must be in the public community or in a private community whose short name you know.</li>
+</ul>
+<h2 id="setup-instructions">Setup Instructions</h2>
+<blockquote>
+<p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
+</blockquote>
+<p><strong>1. Connect PolySwarm Hunting</strong></p>
+<ol>
+<li>Sign in at <a href="https://polyswarm.network">polyswarm.network</a>, open your account settings and copy your API key.</li>
+<li>Paste the key into <strong>PolySwarm API Key</strong> below.</li>
+<li>Leave <strong>Community</strong> as <code>public</code> unless your hunts run in a private community. For a private community, type its short name (lowercase, no spaces, for example <code>acme</code>), not its display name. PolySwarm support can tell you the short name.</li>
+<li>Leave <strong>Polling window</strong> at 15 minutes unless you have a reason to change it.</li>
+<li>Select <strong>Connect</strong>.</li>
+</ol>
+<ul>
+<li><strong>PolySwarm API Key</strong>: (password field)</li>
+<li><strong>Community</strong>: public, or your private community short name</li>
+<li><strong>Polling window (minutes)</strong>: 15</li>
+<li>Click 'Connect' to establish connection</li>
+</ul>
+<p><strong>2. What to expect after you connect</strong></p>
+<p><strong>The fields look empty after you connect.</strong> That is normal: Azure never shows a saved key.</p>
+<p><strong>Connected, nothing yet.</strong> This is normal for a new connection. Either none of your hunts has matched a file yet, or the first check has not run (it runs every 15 minutes by default). Nothing is wrong.</p>
+<p><strong>Data arriving.</strong> Run this query in Logs to see your hunt results:</p>
+<p><code>ThreatIntelIndicators | where SourceSystem == &quot;PolySwarm&quot; and LastUpdateMethod == &quot;PolySwarm hunting&quot;</code></p>
+<p><strong>Something went wrong.</strong> Usually the API key or the community name is wrong. Disconnect, check both, and connect again. To check for errors, turn on health monitoring in your workspace settings, then run this query in Logs:</p>
+<p><code>SentinelHealth | where SentinelResourceType == &quot;Data connector&quot; and SentinelResourceName contains &quot;PolySwarm&quot;</code></p>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: [PolySwarm\Data Connectors\PolySwarmHunting_CCF\readme.md](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm\Data Connectors\PolySwarmHunting_CCF\readme.md)</em></p>
+</blockquote>
+<h1 id="polyswarmhunting_ccf">PolySwarmHunting_CCF</h1>
+<p>A Codeless Connector Framework (CCF) <code>RestApiPoller</code> connector that polls your
+PolySwarm live hunt results (<code>/v3/hunt/live/list</code>) and writes each result as a native
+indicator into Microsoft Sentinel's <code>ThreatIntelIndicators</code> table. Because the
+indicators are native, Microsoft's threat intelligence matching rules that read
+<code>ThreatIntelIndicators</code> can use them, alongside this solution's analytics rules.
+Connector id
+<code>PolySwarmHuntingCCFDefinition</code>. Requires the live hunting entitlement on your
+PolySwarm account.</p>
+<p>Files: <code>PolySwarmHunting_CCF_DataConnectorDefinition.json</code>,
+<code>PolySwarmHunting_CCF_DCR.json</code>, <code>PolySwarmHunting_CCF_PollerConfig.json</code>.</p>
+<h2 id="summary">Summary</h2>
+<p>Each hunt result becomes one file-hash indicator per digest it carries (SHA-256, SHA-1
+and MD5), because most customer logs carry MD5 or SHA-1 rather than SHA-256. The
+<code>Pattern</code> is <code>[file:hashes.'SHA-256' = '&lt;value&gt;']</code>, <code>[file:hashes.'SHA-1' = '&lt;value&gt;']</code>
+or <code>[file:hashes.'MD5' = '&lt;value&gt;']</code>, with the digest lowercased. <code>Confidence</code> comes from
+PolyScore, <code>SourceSystem</code> is <code>PolySwarm</code>, <code>LastUpdateMethod</code> is <code>PolySwarm hunting</code>,
+labels come from malware family and tags, and <code>AdditionalFields</code> carries <code>polyscore, family, rule_name, community, permalink, tags, detections, digest_type, stixIdHex</code> (the
+last is the hash seed used to build the deterministic <code>indicator--</code> id, kept for
+traceability). The id is derived from digest type, digest value, community and rule
+name, so the same digest from the same rule always lands on the same id. A result that
+carries only some digests produces only those indicators. Hunt results carry <code>sha256</code>, <code>sha1</code> and <code>md5</code> on every row. The permalink is constructed
+(<code>https://polyswarm.network/scan/results/file/&lt;sha256&gt;/&lt;instance_id&gt;</code>), not returned
+by the API; it uses the hunt row's own <code>instance_id</code> and the result's SHA-256 (empty if
+the result has no SHA-256), and has not been click-verified in a browser.</p>
+<p>The DCR has three data flows on the same input stream, each writing to
+<code>Microsoft-ThreatIntelIndicators</code>: one per digest (SHA-256, SHA-1, MD5). Each flow's
+transform keeps only rows where its digest is non-empty and emits a single indicator for
+it. They use only <code>where</code>, <code>extend</code> and <code>project</code> and functions the reference CCF
+transforms already use, deliberately avoiding <code>mv-expand</code>, whose support in transforms
+is unconfirmed. All three flows writing to the same table was confirmed in a live workspace in October
+2026.</p>
+<p>Query indicators from this connector with:</p>
+<pre><code>ThreatIntelIndicators | where SourceSystem == &quot;PolySwarm&quot; and LastUpdateMethod == &quot;PolySwarm hunting&quot;
+</code></pre>
+<h2 id="live-api-facts-this-connectors-design-is-built-on">Live API facts this connector's design is built on</h2>
+<ul>
+<li><code>/v3/hunt/live/list</code> accepts only a relative <code>since</code> parameter in minutes.
+<code>start</code>/<code>end</code>/<code>start_date</code>/<code>end_date</code> are silently ignored (confirmed live: a
+2020-01-01 end date still returned current results identical to no filter). This
+connector's <code>since</code> window is bound to the same <code>queryWindowInMin</code> parameter that
+sets the CCF poll interval, since there is no CCF macro for &quot;elapsed minutes&quot; the
+way there is for absolute window timestamps.</li>
+<li><code>community</code> and <code>rule_name</code> are real, server-validated filters (an unknown
+community returns HTTP 400; an unmatched rule name returns HTTP 204).
+<code>min_polyscore</code> could not be proven to filter server-side in black-box testing; it
+is exposed as a connector input because the spec calls for it and <code>0</code> is a safe
+no-op, but do not rely on it enforcing a minimum without a live Azure-side check.</li>
+<li>Paging uses <code>{&quot;has_more&quot;: bool, &quot;limit&quot;: int, &quot;offset&quot;: &quot;&lt;opaque token&gt;&quot;, &quot;result&quot;: [...]}</code>. <code>offset</code> is an opaque token to echo back, not an integer skip-count. A
+window with zero results returns HTTP 204 with an empty body. Wired as CCF's
+<code>NextPageUrl</code> paging type, <code>nextPageTokenJsonPath: $.offset</code>, <code>nextPageParaName: offset</code>, <code>hasNextFlagJsonPath: $.has_more</code>.</li>
+<li>Authentication: the live <code>Authorization</code> header takes the raw key with no prefix.
+CCF's APIKey auth defaults <code>ApiKeyIdentifier</code> to the literal string <code>&quot;token&quot;</code> when
+not otherwise specified, which would have produced <code>Authorization: token &lt;key&gt;</code>
+(wrong). The connector sets <code>&quot;ApiKeyName&quot;: &quot;Authorization&quot;</code> with no <code>ApiKeyIdentifier</code>.
+An empty <code>ApiKeyName</code> is rejected by Azure at Connect (&quot;The ApiKeyName field is
+required&quot;, lab 2026-10-16). Whether a prefix is added is confirmed by the first poll:
+PolySwarm answers 401 to a prefixed key.</li>
+</ul>
+<h2 id="lag-margin-and-overlap">Lag margin and overlap</h2>
+<p><code>/v3/hunt/live/list</code> only accepts a relative <code>since</code> in minutes, so each poll asks for
+the polling window plus a fixed lag margin of 10 minutes (the constant <code>10</code> in the
+<code>since</code> expression of <code>PolySwarmHunting_CCF_PollerConfig.json</code>). A poll that runs late
+therefore still reaches back to the end of the previous window and cannot open a gap.
+The overlap is harmless: every indicator id is derived from the digest type and value
+(plus community and rule name), so a hit seen twice updates the same indicator instead
+of adding a duplicate.</p>
+<h2 id="what-you-see-on-the-connector-page">What you see on the connector page</h2>
+<p>The connector page tells the customer which of three states applies. Not configured:
+no key entered yet, nothing expected. Configured but nothing has arrived yet: normal on
+a new connection, usually because there are no live hunt rules in PolySwarm or none has
+matched in the window, or because the first poll is pending (up to the polling
+interval, 15 minutes by default). Error: check the <code>SentinelHealth</code> table. The
+connectivity criterion is <code>HasDataConnectors</code>, which reports connected once the
+connector is deployed and never raises an error or warning merely because no data has
+arrived.</p>
+<p>The connector in the data connectors list, filtered to PolySwarm:</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/data-connectors-polyswarm-dark.png"><img alt="The data connectors list filtered to the two PolySwarm connectors" src="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm%5CData%20Connectors%5CPolySwarmHunting_CCF/images/data-connectors-polyswarm.png"></picture></p>
+<p>The side pane:</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/hunting-side-pane-dark.png"><img alt="The PolySwarm Hunting side pane" src="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm%5CData%20Connectors%5CPolySwarmHunting_CCF/images/hunting-side-pane.png"></picture></p>
+<p>The connector page after connecting:</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/hunting-page-connected-dark.png"><img alt="The PolySwarm Hunting connector page after connecting" src="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm%5CData%20Connectors%5CPolySwarmHunting_CCF/images/hunting-page-connected.png"></picture></p>
+<p>The bottom of the page, explaining what to expect:</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/hunting-what-to-expect-dark.png"><img alt="The bottom of the connector page, explaining what to expect after you connect" src="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm%5CData%20Connectors%5CPolySwarmHunting_CCF/images/hunting-what-to-expect.png"></picture></p>
+<p>When both PolySwarm connectors are connected, both show a green bar in the data connectors list, as in the screenshot above.</p>
+<h2 id="empty-responses">Empty responses (HTTP 204)</h2>
+<p>An empty hunt window, an unmatched rule name and a lookup with no result are all
+answered with HTTP 204 and an empty body (measured; see the recorded fixtures). That
+is the API's not-found answer, so it must produce zero rows and no error. The poller
+config sets nothing for this: no reference CCF connector in Microsoft's public
+solutions repository (including the other threat intelligence CCF connectors) sets any option for empty responses, and no such
+setting is known, so none is invented. In a live workspace, polls with nothing new produced no rows
+and the connector stayed connected.</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<ul>
+<li>A Microsoft Sentinel workspace.</li>
+<li>A PolySwarm Team API key with the live hunting entitlement.</li>
+<li>At least one live PolySwarm hunt rule configured and producing results; a connector
+with no hunt results has nothing to poll, and the connector page says so.</li>
+</ul>
+<h2 id="configuration-fields">Configuration fields (connector UI)</h2>
+<table>
+<thead>
+<tr>
+  <th>Field</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>PolySwarm API Key</td>
+  <td>Password field. Your PolySwarm Team API key.</td>
+</tr>
+<tr>
+  <td>Community</td>
+  <td>Required text, default <code>public</code>. A private community's short name, never its display name (a display name returns 400).</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+
+</div>
+
+</body>
+</html>

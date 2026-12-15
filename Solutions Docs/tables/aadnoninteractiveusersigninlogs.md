@@ -33,7 +33,7 @@ Reference for AADNonInteractiveUserSignInLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AADTenantId | string | The AADTenantId GUID that's associated with the logs |
 | Agent | string | Details of agentic sign-in. |
 | AlternateSignInName | string | Provides the on-premises UPN of the user sign-ing into Azure AD.e.g. Phone number sign-in. |
@@ -105,7 +105,7 @@ Reference for AADNonInteractiveUserSignInLogs table in Azure Monitor Logs.
 | SessionLifetimePolicies | string | Policies and settings that applied to the sign-in that enforced or revoked a session lifetime. |
 | SignInEventTypes | string | The types that are associated with the sign-in. Examples include "interactive", "refreshToken", "managedIdentity", "continuousAccessEvaluation" and many more. |
 | SignInIdentifierType | string | The type of sign in identifier. Possible values are: userPrincipalName, phoneNumber, proxyAddress, qrCode, onPremisesUserPrincipalName, unknownFutureValue. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | Status | string | Details of the sign-in status. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The date and time of the event in UTC. |
@@ -126,19 +126,20 @@ Official Microsoft Learn documentation for field/column information:
 
 - [AADNonInteractiveUserSignInLogs Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/aadnoninteractiveusersigninlogs)
 
-## Solutions (15)
+## Solutions (16)
 
 This table is used by the following solutions:
 
 - [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md)
 - [AzureSecurityBenchmark](../solutions/azuresecuritybenchmark.md)
-- [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md)
 - [DPDP Compliance](../solutions/dpdp-compliance.md)
+- [Elliot by Vision](../solutions/elliot-by-vision.md)
 - [FalconFriday](../solutions/falconfriday.md)
 - [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md)
 - [HoneyLabs](../solutions/honeylabs.md)
 - [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md)
 - [Lumen Defender Threat Feed](../solutions/lumen-defender-threat-feed.md)
+- [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md)
 - [Microsoft Entra ID](../solutions/microsoft-entra-id.md)
 - [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md)
 - [Standalone Content](../solutions/standalone-content.md)
@@ -156,9 +157,9 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (45)
+## Content Items Using This Table (51)
 
-### Analytic Rules (16)
+### Analytic Rules (18)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
 
@@ -166,6 +167,12 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Log4j vulnerability exploit aka Log4Shell IP IOC](../content/apache-log4j-vulnerability-detection-log4j-vulnerability-exploit-aka-log4shell-ip-ioc-6e575295-a7e6-464c-8192-3e1d8fd6a990-c6cdb809.md) |  |
 | [User agent search for log4j exploitation attempt](../content/apache-log4j-vulnerability-detection-user-agent-search-for-log4j-exploitation-attempt-29283b22-a1c0-4d16-b0a9-3460b655a46a-d67cde36.md) |  |
+
+**In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [Vision - sign-in from flagged infrastructure (Entra ID)](../content/elliot-by-vision-vision-sign-in-from-flagged-infrastructure-entra-id-7a0bc7b1-5e64-4594-bde2-aafa4df4d807-cbeeb12c.md) |  |
 
 **In solution [FalconFriday](../solutions/falconfriday.md):**
 
@@ -185,6 +192,12 @@ This table is ingested by the following connectors:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [Lumen TI IPAddress in IdentityLogonEvents](../content/lumen-defender-threat-feed-lumen-ti-ipaddress-in-identitylogonevents-a7cd18cd-1503-47ec-8dca-65d750540637-db253b1e.md) |  |
+
+**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [Malanta - Sign-in from a Malanta-flagged IP address](../content/malanta-pre-attack-intelligence-&-prevention-malanta-sign-in-from-a-malanta-flagged-ip-address-3e4df7e6-6dad-4f05-8dc6-02afacad13d6-c345f11c.md) |  |
 
 **In solution [Microsoft Entra ID](../solutions/microsoft-entra-id.md):**
 
@@ -221,7 +234,13 @@ This table is ingested by the following connectors:
 | [Authentication Attempt from New Country](../content/standalone-content-authentication-attempt-from-new-country-ef895ada-e8e8-4cf0-9313-b1ab67fab69f-340ffa85.md) |  |
 | [Malformed user agent](../content/standalone-content-malformed-user-agent-a357535e-f722-4afe-b375-cff362b2b376-cf52b023.md) |  |
 
-### Hunting Queries (9)
+### Hunting Queries (13)
+
+**In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [Vision - sign-ins from infrastructure in the context watchlist](../content/elliot-by-vision-vision-sign-ins-from-infrastructure-in-the-context-watchlist-5b7d3e92-8f1a-4c6d-b0e4-6d2a8c1f7e35-c94b2d3f.md) |  |
 
 **In solution [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md):**
 
@@ -239,8 +258,11 @@ This table is ingested by the following connectors:
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
 | [Entra ID rare user agent per app](../content/standalone-content-entra-id-rare-user-agent-per-app-d190464d-83ac-4734-9953-2cf19826a28f-38ccddb6.md) |  |
+| [Entra ID successful sign-in after account disabled](../content/standalone-content-entra-id-successful-sign-in-after-account-disabled-a48850af-8d89-4f31-9a6c-d0217f5ea4f6-d92c8d4e.md) |  |
+| [Password spray at a fixed machine rhythm](../content/standalone-content-password-spray-at-a-fixed-machine-rhythm-e7b201a4-74da-5018-b569-0125ba753c3e-9a838e21.md) |  |
 | [Short-window IP failure burst followed by successful sign-in](../content/standalone-content-short-window-ip-failure-burst-followed-by-successful-sign-in-5c3a480b-d7a8-4a9c-a6b5-5bb2e3ebac89-8986ee67.md) |  |
 | [Short-window sign-in mismatch between interactive and non-interactive activity](../content/standalone-content-short-window-sign-in-mismatch-between-interactive-and-non-interactive-activity-868599d4-84f7-4c31-ba00-d2a2c87efaab-1195d0e0.md) |  |
+| [Sign-ins after employee termination date](../content/standalone-content-sign-ins-after-employee-termination-date-e31cdf89-afae-4fec-ae33-10cfb44cc990-7a203968.md) |  |
 
 ### Workbooks (20)
 
@@ -256,17 +278,17 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [AzureSecurityBenchmark](../content/azuresecuritybenchmark-azuresecuritybenchmark-d011d364.md) |  |
 
-**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [CybersecurityMaturityModelCertification_CMMCV2](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmcv2-34fb58b0.md) |  |
-
 **In solution [DPDP Compliance](../solutions/dpdp-compliance.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [DPDPCompliance](../content/dpdp-compliance-dpdpcompliance-18571e87.md) |  |
+
+**In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [ElliotByVision](../content/elliot-by-vision-elliotbyvision-086de240.md) |  |
 
 **In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):**
 

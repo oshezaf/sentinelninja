@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ XposedOrNot &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#solutions" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="xposedornot">⚠️ XposedOrNot</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/XposedOrNot.svg" alt="XposedOrNot Logo" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">XposedOrNot</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Tier</strong></td>
+  <td style="text-align:left">Partner</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Link</strong></td>
+  <td style="text-align:left"><a href="https://plus.xposedornot.com/contact">https://plus.xposedornot.com/contact</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Categories</strong></td>
+  <td style="text-align:left">Security - Threat Intelligence,Identity</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">3.0.0</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Author</strong></td>
+  <td style="text-align:left">XposedOrNot - help@xposedornot.com</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>First Published</strong></td>
+  <td style="text-align:left">2026-11-11</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Last Updated</strong></td>
+  <td style="text-align:left">2026-11-11</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution Folder</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/XposedOrNot">XposedOrNot</a></td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="https://xposedornot.com">XposedOrNot</a> solution for Microsoft Sentinel ingests breach exposure data for your verified domains and raises incidents when new exposures appear, so compromised accounts can be remediated before they are abused.</p>
+<p><strong>Key Features:</strong></p>
+<ul>
+<li>Breach exposure monitoring for every domain verified in your XposedOrNot account</li>
+<li>Incidents for new breach exposures, with severity raised for plaintext and easy to crack passwords</li>
+<li>Configurable refresh schedule and API key entry on the data connector page</li>
+<li>Workbook for breach exposure analytics, risk breakdown and trends</li>
+</ul>
+<p><strong>Underlying Microsoft Technologies used:</strong></p>
+<p>This solution takes a dependency on the following technologies, and some of these dependencies either may be in <a href="https://azure.microsoft.com/support/legal/preview-supplemental-terms/">Preview</a> state or might result in additional ingestion or operational costs:</p>
+<p>a. <a href="https://learn.microsoft.com/azure/sentinel/create-codeless-connector">Codeless Connector Framework (CCF)</a></p>
+<p>b. <a href="https://learn.microsoft.com/azure/azure-monitor/essentials/data-collection-rule-overview">Azure Monitor Data Collection Rules</a></p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#content-items">Content Items</a></li>
+<li><a href="#additional-documentation">Additional Documentation</a></li>
+</ul>
+<h2 id="data-connectors">Data Connectors</h2>
+<p>This solution provides <strong>1 data connector(s)</strong>:</p>
+<ul>
+<li><a href="../connectors/xposedornot.html">XposedOrNot Breach Intelligence (via Codeless Connector Framework)</a></li>
+</ul>
+<h2 id="tables-used">Tables Used</h2>
+<p>This solution uses <strong>2 table(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/xposedornotbreachcatalog-cl.html"><code>XposedOrNotBreachCatalog_CL</code></a></td>
+  <td><a href="../connectors/xposedornot.html">XposedOrNot Breach Intelligence (via Codeless Connector Framework)</a></td>
+  <td>Analytics, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/xposedornotexposures-cl.html"><code>XposedOrNotExposures_CL</code></a></td>
+  <td><a href="../connectors/xposedornot.html">XposedOrNot Breach Intelligence (via Codeless Connector Framework)</a></td>
+  <td>Analytics</td>
+</tr>
+</tbody>
+</table>
+<h2 id="content-items">Content Items</h2>
+<p>This solution includes <strong>3 content item(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Type</th>
+  <th style="text-align:left">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Parsers</td>
+  <td style="text-align:left">1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="analytic-rules">Analytic Rules</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Severity</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/xposedornot-xposedornot-new-breach-exposure-detected-4fefb861-f370-4196-a9fd-07fe1ddbdcfc-b4b8f9c7.html">XposedOrNot - New Breach Exposure Detected</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">InitialAccess, CredentialAccess</td>
+  <td style="text-align:left"><a href="../tables/xposedornotbreachcatalog-cl.html"><code>XposedOrNotBreachCatalog_CL</code></a><br><a href="../tables/xposedornotexposures-cl.html"><code>XposedOrNotExposures_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="workbooks">Workbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/xposedornot-xposedornotbreachintelligence-085e0ed8.html">XposedOrNotBreachIntelligence</a></td>
+  <td style="text-align:left"><a href="../tables/xposedornotbreachcatalog-cl.html"><code>XposedOrNotBreachCatalog_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="parsers">Parsers</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../parsers/xposedornotbreachexposures.html">XposedOrNotBreachExposures</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/xposedornotbreachcatalog-cl.html"><code>XposedOrNotBreachCatalog_CL</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/XposedOrNot/README.md">XposedOrNot/README.md</a></em></p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/XposedOrNot.svg" alt="XposedOrNot Logo" width="75" height="75">
+
+<h2 id="overview">Overview</h2>
+<p>The XposedOrNot solution for Microsoft Sentinel ingests breach exposure data for your verified domains and raises incidents when new exposures appear.</p>
+<p><a href="https://xposedornot.com">XposedOrNot</a> tracks exposed records across verified data breaches. Any domain you verify in your XposedOrNot account is monitored automatically on the next poll.</p>
+<h2 id="solution-contents">Solution Contents</h2>
+<table>
+<thead>
+<tr>
+  <th>Content Type</th>
+  <th>Name</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Data Connector</strong></td>
+  <td>XposedOrNot Breach Intelligence</td>
+  <td>Codeless Connector Framework (CCF) connector that polls the XposedOrNot API on the schedule you choose</td>
+</tr>
+<tr>
+  <td><strong>Parser</strong></td>
+  <td>XposedOrNotBreachExposures</td>
+  <td>Joins exposed email addresses with breach details and returns one row per email and breach</td>
+</tr>
+<tr>
+  <td><strong>Analytic Rule</strong></td>
+  <td>XposedOrNot - New Breach Exposure Detected</td>
+  <td>Creates an incident for each new breach affecting a monitored domain</td>
+</tr>
+<tr>
+  <td><strong>Workbook</strong></td>
+  <td>XposedOrNot Breach Intelligence</td>
+  <td>Exposure analytics, risk breakdown and timeline views</td>
+</tr>
+</tbody>
+</table>
+<h2 id="prerequisites">Prerequisites</h2>
+<ul>
+<li>Microsoft Sentinel-enabled Log Analytics workspace</li>
+<li>XposedOrNot API key:<ul>
+<li><strong>Community (free)</strong>: <a href="https://xposedornot.com/dashboard">XposedOrNot dashboard</a></li>
+<li><strong>Enterprise</strong>: <a href="https://plus.xposedornot.com">plus.xposedornot.com</a></li>
+<li>Help: <a href="https://xposedornot.com/faq#collapse102">how to get an API key for domain breach data</a></li>
+</ul>
+</li>
+<li>At least one domain verified in your XposedOrNot account</li>
+</ul>
+<h2 id="setup">Setup</h2>
+<ol>
+<li>In <strong>Microsoft Sentinel</strong> &gt; <strong>Content hub</strong>, search for &quot;XposedOrNot&quot; and select <strong>Install</strong>.</li>
+<li>Open <strong>Data connectors</strong> &gt; <strong>XposedOrNot Breach Intelligence</strong> &gt; <strong>Open connector page</strong>.</li>
+<li>Enter your API key, choose a refresh schedule (every hour, 6 hours, 12 hours or day) and select <strong>Connect</strong>.</li>
+<li>In <strong>Analytics</strong> &gt; <strong>Rule templates</strong>, create a rule from <strong>XposedOrNot - New Breach Exposure Detected</strong>. The rule is installed as a template and raises no incidents until you create it.</li>
+<li>In <strong>Workbooks</strong> &gt; <strong>Templates</strong>, save <strong>XposedOrNot Breach Intelligence</strong> to view the dashboard.</li>
+</ol>
+<p>The first data can take up to 30 minutes to appear after you connect. Exposures are refreshed on the schedule you choose; the breach catalog is refreshed once a day.</p>
+<p>To change the API key or the refresh schedule, disconnect and connect again.</p>
+<h2 id="how-alerting-works">How alerting works</h2>
+<ul>
+<li>The first sync of each domain is a baseline and raises no incidents.</li>
+<li>After that, every breach that newly affects a monitored domain raises one alert listing the number of exposed email addresses.</li>
+<li>Breaches added to XposedOrNot in the last 7 days are always reported, including on the first sync.</li>
+<li>Severity is High when the breach exposed plaintext or easy to crack passwords, otherwise Medium.</li>
+</ul>
+<h2 id="data-schema">Data Schema</h2>
+<p><strong>Table:</strong> <code>XposedOrNotExposures_CL</code></p>
+<table>
+<thead>
+<tr>
+  <th>Column</th>
+  <th>Type</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>TimeGenerated</td>
+  <td>datetime</td>
+  <td>Ingestion timestamp</td>
+</tr>
+</tbody>
+</table>
+<p><em>[Content truncated...]</em></p>
+<h2 id="release-notes">Release Notes</h2>
+<table>
+<thead>
+<tr>
+  <th><strong>Version</strong></th>
+  <th><strong>Date Modified (DD-MM-YYYY)</strong></th>
+  <th><strong>Change History</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>3.0.0</td>
+  <td>11-11-2026</td>
+  <td>Initial Solution Release with <strong>CCF Data Connector</strong>, <strong>Parser</strong>, <strong>Analytic Rule</strong> and <strong>Workbook</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+
+</div>
+
+</body>
+</html>

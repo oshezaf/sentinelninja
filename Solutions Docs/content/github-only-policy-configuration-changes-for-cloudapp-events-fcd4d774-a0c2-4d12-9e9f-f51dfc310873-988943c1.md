@@ -14,7 +14,7 @@ This query searches for any action type with high frequency that involves adding
 | **Solution** | GitHub Only |
 | **ID** | `fcd4d774-a0c2-4d12-9e9f-f51dfc310873` |
 | **Kind** | Scheduled |
-| **Tactics** | DomainPolicyModification |
+| **Tactics** | DefenseEvasion, PrivilegeEscalation |
 | **Techniques** | T1484 |
 | **Required Connectors** | [MicrosoftThreatProtection](../connectors/microsoftthreatprotection.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Hunting Queries/CloudAppEvents/SetPolicyConfigInCloudAppEvents.yaml) |

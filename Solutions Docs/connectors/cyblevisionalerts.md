@@ -55,6 +55,13 @@ Once logged in, go to the left-hand panel and scroll down to **Utilities**. Clic
 Return to Microsoft Sentinel and open the **Cyble Vision Alerts** data connector configuration page. Paste your Cyble API Token into the **API Token** field under 'API Details'.
 - **API Token**: (password field)
 - **Query Interval (in minutes)**: Enter Time in Minutes (e.g., 10)
+- **Services** (multi-select)
+  - Asset SSL Expiry
+  - Assets
+  - BotShield
+  - Cloud Storage
+  - Code Analysis - Bitbucket
+  - ... and 48 more options
 - Click 'Connect' to establish connection
 
 ---

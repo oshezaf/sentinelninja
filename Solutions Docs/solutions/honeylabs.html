@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>⚠️ HoneyLabs &mdash; Solutions Analyzer</title>
+<title>HoneyLabs Threat Intelligence for Microsoft Sentinel &mdash; Solutions Analyzer</title>
 <link rel="stylesheet" href="../../css/page.css">
 
 </head>
@@ -15,10 +15,8 @@
     </div>
 </nav>
 <div class="doc-content">
-<h1 id="honeylabs">⚠️ HoneyLabs</h1>
-<blockquote>
-<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
-</blockquote>
+<h1 id="honeylabs-threat-intelligence-for-microsoft-sentinel">HoneyLabs Threat Intelligence for Microsoft Sentinel</h1>
+<p><em>Solution: HoneyLabs</em></p>
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/HoneyLabs.svg" alt="HoneyLabs Logo" width="75" height="75">
 
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
@@ -38,7 +36,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Support Tier</strong></td>
-  <td style="text-align:left">Community</td>
+  <td style="text-align:left">Partner</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Support Link</strong></td>
@@ -50,19 +48,27 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.0.0</td>
+  <td style="text-align:left">3.0.1</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
-  <td style="text-align:left">HoneyLabs - info@honeylabs.net</td>
+  <td style="text-align:left">HoneyLabs - support@honeylabs.net</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>First Published</strong></td>
   <td style="text-align:left">2026-07-16</td>
 </tr>
 <tr>
+  <td style="text-align:left"><strong>Last Updated</strong></td>
+  <td style="text-align:left">2026-12-02</td>
+</tr>
+<tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
   <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/HoneyLabs">HoneyLabs</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Marketplace</strong></td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/honeylabsnet.azure-sentinel-solution-honeylabs">Azure Marketplace</a> · Popularity: 🟡 Low (21%)</td>
 </tr>
 </tbody>
 </table>
@@ -319,7 +325,7 @@ place of its charts.</p>
 </table>
 <h2 id="fields-on-each-indicator">Fields on each indicator</h2>
 <p><code>Confidence</code> grades the evidence behind an indicator: 90 means 100 or more observed attacks, 60
-means a single sighting. It is there so you can pick an alerting threshold rather than mute the
+means one or two. It is there so you can pick an alerting threshold rather than mute the
 feed. Labels carry the source network (<code>asn:ASxxxx</code>), origin (<code>country:XX</code>) and the indicator</p>
 <p><em>[Content truncated...]</em></p>
 <h2 id="release-notes">Release Notes</h2>
@@ -333,9 +339,14 @@ feed. Labels carry the source network (<code>asn:ASxxxx</code>), origin (<code>c
 </thead>
 <tbody>
 <tr>
+  <td>3.0.1</td>
+  <td>26-11-2026</td>
+  <td>Playbook comments on addresses seen only by interactive sensors and tags incidents again; workbook labels confidence 50 (Mozi peer URLs); new logo.</td>
+</tr>
+<tr>
   <td>3.0.0</td>
-  <td>14-08-2026</td>
-  <td>Initial Solution Release. Includes the <strong>HoneyLabs Threat Intelligence</strong> workbook | v 1.0.0, four <strong>Analytic Rules</strong> matching HoneyLabs indicators against sign-in, CEF and normalised network logs | v 1.0.0, four <strong>Hunting Queries</strong> | v 1.0.0, and the <strong>HoneyLabs-EnrichIncident-IP</strong> playbook | v 1.0. Indicators are ingested with Microsoft Sentinel's built-in <strong>Threat Intelligence - TAXII</strong> data connector, so the solution does not ship a data connector of its own. Setup values are in the solution README and in the workbook.</td>
+  <td>12-11-2026</td>
+  <td>Initial Solution Release.</td>
 </tr>
 </tbody>
 </table>

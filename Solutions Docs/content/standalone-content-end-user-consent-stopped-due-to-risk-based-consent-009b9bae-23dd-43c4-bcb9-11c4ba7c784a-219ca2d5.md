@@ -6,7 +6,7 @@
 
 ---
 
-Detects a user's consent to an OAuth application being blocked due to it being too risky.   These events should be investigated to understand why the user attempted to consent to the applicaiton and what other applicaitons they may have consented to.   Ref: https://docs.microsoft.com/azure/active-directory/fundamentals/security-operations-applications#end-user-stopped-due-to-risk-based-consent
+Detects a user's consent to an OAuth application being blocked due to it being too risky.   These events should be investigated to understand why the user attempted to consent to the application and what other applications they may have consented to.   Ref: https://docs.microsoft.com/azure/active-directory/fundamentals/security-operations-applications#end-user-stopped-due-to-risk-based-consent
 
 | Attribute | Value |
 |:----------|:------|

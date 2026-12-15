@@ -35,7 +35,7 @@ Reference for SecurityEvent table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AccessMask | string | Hexadecimal mask for the requested or performed operation. |
@@ -206,10 +206,10 @@ Reference for SecurityEvent table in Azure Monitor Logs.
 | ServiceType | string | Indicates the type of service that was registered with the Service Control Manager. |
 | SessionName | string | The name of the session to which the user was reconnected. |
 | ShareLocalPath | string | The local path of accessed network share. |
-| ShareName | string | The name of accessed network share. The format is: \*\SHARE_NAME. |
+| ShareName | string | The name of accessed network share. The format is: \\*\SHARE_NAME. |
 | SidHistory | string | Contains previous SIDs used for the object if the object was moved from another domain. |
 | SourceComputerId | string | Unique identifier assigned to each computer in a Windows domain. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | Status | string | The reason why logon failed. For this event, it typically has '0xC0000234' value. The most common status codes are listed in Table 12. Windows logon status codes. |
 | StorageAccount | string | Sets the storage account access key. |
 | SubcategoryGuid | string | The unique GUID of changed subcategory. |
@@ -251,10 +251,10 @@ Reference for SecurityEvent table in Azure Monitor Logs.
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The time stamp when the event was generated on the computer. |
 | TokenElevationType | string | Type of token that was assigned to a new process in accordance with User Account Control Policy. |
-| TransmittedServices | string | The list of transmitted services. Transmitted services are populated if the logon was a result of a S4U (Service For User) logon process. S4U is a Microsoft extension to the Kerberos Protocol to allow an application service to obtain a Kerberos service ticket on behalf of a user - most commonly done by a front-end website to access an internal resource on behalf of a user. For more information about S4U, seehttps://msdn.microsoft.com/library/cc246072.aspx. |
+| TransmittedServices | string | The list of transmitted services. Transmitted services are populated if the logon was a result of a S4U (Service For User) logon process. S4U is a Microsoft extension to the Kerberos Protocol to allow an application service to obtain a Kerberos service ticket on behalf of a user - most commonly done by a front-end website to access an internal resource on behalf of a user. For more information about S4U, see https://msdn.microsoft.com/library/cc246072.aspx. |
 | Type | string | The name of the table |
 | UserAccountControl | string | Shows the list of changes in userAccountControl attribute. You will see a line of text for each change. |
-| UserParameters | string | If you change any setting using Active Directory Users and Computers management console in Dial-in tab of user's account properties, then you will see <value changed, but not displayed> in this field. For local accounts, this field is not applicable and always has <value not set> value. |
+| UserParameters | string | If you change any setting using Active Directory Users and Computers management console in Dial-in tab of user's account properties, then you will see &lt;value changed, but not displayed&gt; in this field. For local accounts, this field is not applicable and always has &lt;value not set&gt; value. |
 | UserPrincipalName | string | Internet-style login name for the account, based on the Internet standard RFC 822. By convention this should map to the account's email name. |
 | UserWorkstations | string | Contains the list of NetBIOS or DNS names of the computers from which the user can logon. Each computer name is separated by a comma. The name of a computer is the sAMAccountName property of a computer object. |
 | VendorIds | string | 'Hardware Ids' attribute of device. To see device properties, start Device Manager, open specific device properties, and click 'Details'. |
@@ -269,13 +269,14 @@ Official Microsoft Learn documentation for field/column information:
 
 - [SecurityEvent Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/securityevent)
 
-## Solutions (34)
+## Solutions (36)
 
 This table is used by the following solutions:
 
 - [Attacker Tools Threat Protection Essentials](../solutions/attacker-tools-threat-protection-essentials.md)
 - [AzureSecurityBenchmark](../solutions/azuresecuritybenchmark.md)
 - [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md)
+- [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md)
 - [Cyborg Security HUNTER](../solutions/cyborg-security-hunter.md)
 - [DPDP Compliance](../solutions/dpdp-compliance.md)
 - [Dev 0270 Detection and Hunting](../solutions/dev-0270-detection-and-hunting.md)
@@ -295,6 +296,7 @@ This table is used by the following solutions:
 - [NISTSP80053](../solutions/nistsp80053.md)
 - [Network Threat Protection Essentials](../solutions/network-threat-protection-essentials.md)
 - [PCI DSS Compliance](../solutions/pci-dss-compliance.md)
+- [PolySwarm](../solutions/polyswarm.md)
 - [SAP LogServ](../solutions/sap-logserv.md)
 - [SOC Handbook](../solutions/soc-handbook.md)
 - [SOX IT Compliance](../solutions/sox-it-compliance.md)
@@ -324,9 +326,9 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (267)
+## Content Items Using This Table (270)
 
-### Analytic Rules (107)
+### Analytic Rules (109)
 
 **In solution [Attacker Tools Threat Protection Essentials](../solutions/attacker-tools-threat-protection-essentials.md):**
 
@@ -406,6 +408,12 @@ This table is ingested by the following connectors:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [Network endpoint to host executable correlation](../content/network-threat-protection-essentials-network-endpoint-to-host-executable-correlation-01f64465-b1ef-41ea-a7f5-31553a11ad43-f4ed06da.md) |  |
+
+**In solution [PolySwarm](../solutions/polyswarm.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [PolySwarm malicious file observed](../content/polyswarm-polyswarm-malicious-file-observed-8c1ad849-0d24-429f-9b6e-aeb1baa2b470-197a39f1.md) |  |
 
 **In solution [Semperis Directory Services Protector](../solutions/semperis-directory-services-protector.md):**
 
@@ -505,6 +513,7 @@ This table is ingested by the following connectors:
 | [Service Principal Name (SPN) Assigned to User Account](../content/standalone-content-service-principal-name-spn-assigned-to-user-account-875d0eb1-883a-4191-bd0e-dbfdeb95a464-6875f39b.md) | `EventID == "5136"` |
 | [Silk Typhoon New UM Service Child Process](../content/standalone-content-silk-typhoon-new-um-service-child-process-95a15f39-d9cc-4667-8cdd-58f3113691c9-5ebb271f.md) |  |
 | [Solorigate Named Pipe](../content/standalone-content-solorigate-named-pipe-11b4c19d-2a79-4da3-af38-b067e1273dee-7c9da0a1.md) |  |
+| [Uncommon package loaded by LSA or SAM](../content/standalone-content-uncommon-package-loaded-by-lsa-or-sam-2d920e74-687d-4639-952a-8021297a5e66-db60a3e1.md) | `EventID in "4610,4614,4622"` |
 | [Unusual identity creation using exchange powershell](../content/standalone-content-unusual-identity-creation-using-exchange-powershell-0a3f4f4f-46ad-4562-acd6-f17730a5aef4-15284931.md) |  |
 | [User account added to built in domain local or global group](../content/standalone-content-user-account-added-to-built-in-domain-local-or-global-group-a35f2c18-1b97-458f-ad26-e033af18eb99-fb766415.md) |  |
 | [User account created and deleted within 10 mins](../content/standalone-content-user-account-created-and-deleted-within-10-mins-4b93c5af-d20b-4236-b696-a28b8c51407f-630c51ec.md) |  |
@@ -684,7 +693,7 @@ This table is ingested by the following connectors:
 | [Suspicious command line tokens in LolBins or LolScripts](../content/github-only-suspicious-command-line-tokens-in-lolbins-or-lolscripts-4a6030de-c11c-4206-b4ea-cd005ebf80a2-42ab652c.md) | `EventID == "4688"`<br>`SubjectUserName != "SYSTEM"`<br>`SubjectUserName !endswith "$"` |
 | [Users Opening and Reading the Local Device Identity Key](../content/github-only-users-opening-and-reading-the-local-device-identity-key-9feddda0-6f46-43b4-a54f-5921e2b136b8-8ee3fb2f.md) | `Activity == "5058 - Key file operation."` |
 
-### Workbooks (43)
+### Workbooks (44)
 
 **In solution [AzureSecurityBenchmark](../solutions/azuresecuritybenchmark.md):** `Account !contains "ANONYMOUS LOGON"`<br>`AuthenticationPackageName == "NTLM"`<br>`EventID in "2889,3000,4624,4768,4769,4776"`<br>`LmPackageName == "NTLM V1"`<br>`PackageName contains "WDigest"`
 
@@ -697,6 +706,12 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-d91b4b8c.md) |  |
+
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [CybersecurityMaturityModelCertification_CMMCV2](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmcv2-34fb58b0.md) |  |
 
 **In solution [DPDP Compliance](../solutions/dpdp-compliance.md):**
 
@@ -850,9 +865,9 @@ This table collects data from the following Azure resource types:
 - `microsoft.scvmm/virtualmachines`
 - `microsoft.compute/virtualmachinescalesets`
 
-## Selection Criteria Summary (132 criteria, 184 total references)
+## Selection Criteria Summary (133 criteria, 185 total references)
 
-References by type: 1 connectors, 177 content items, 5 ASIM parsers, 1 other parsers.
+References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -910,6 +925,7 @@ References by type: 1 connectors, 177 content items, 5 ASIM parsers, 1 other par
 | `EventID == "501"` | - | 1 | - | - | **1** |
 | `EventData contains "<Data Name=\"`<br>`EventID == "5136"` | - | 1 | - | - | **1** |
 | `EventID == "4720"` | - | 1 | - | - | **1** |
+| `EventID in "4610,4614,4622"` | - | 1 | - | - | **1** |
 | `NewValue contains "CreateObject"`<br>`NewValue contains "Execute("`<br>`NewValue contains "RegRead"`<br>`NewValue contains "RunHTMLApplication"`<br>`NewValue contains "jscript"`<br>`NewValue contains "mshtml"`<br>`NewValue contains "mshtml,"`<br>`NewValue contains "vbscript"`<br>`NewValue contains "window.close"`<br>`ObjectName !has "\\Run"`<br>`ObjectName has "\\CurrentVersion"` | - | 1 | - | - | **1** |
 | `NewProcessName has_any "arp.exe"` | - | 1 | - | - | **1** |
 | `NewProcessName endswith "werfault.exe"`<br>`ObjectName endswith "lsass.exe"` | - | 1 | - | - | **1** |
@@ -988,7 +1004,7 @@ References by type: 1 connectors, 177 content items, 5 ASIM parsers, 1 other par
 | `EventID == "4689"` | - | - | 1 | - | **1** |
 | `EventID in "4657,4663"`<br>`ObjectType == "Key"` | - | - | 1 | - | **1** |
 | `EventID in "4744,4748,4749,4753,4759,4763"` | - | - | 1 | - | **1** |
-| **Total** | **1** | **177** | **5** | **1** | **184** |
+| **Total** | **1** | **178** | **5** | **1** | **185** |
 
 ### AccessMask
 
@@ -1181,6 +1197,9 @@ References by type: 1 connectors, 177 content items, 5 ASIM parsers, 1 other par
 | `412` | - | 1 | - | - | **1** |
 | `4697` | - | 1 | - | - | **1** |
 | `4662` | - | 1 | - | - | **1** |
+| `4610` | - | 1 | - | - | **1** |
+| `4614` | - | 1 | - | - | **1** |
+| `4622` | - | 1 | - | - | **1** |
 | `4727` | - | 1 | - | - | **1** |
 | `4731` | - | 1 | - | - | **1** |
 | `4729` | - | 1 | - | - | **1** |

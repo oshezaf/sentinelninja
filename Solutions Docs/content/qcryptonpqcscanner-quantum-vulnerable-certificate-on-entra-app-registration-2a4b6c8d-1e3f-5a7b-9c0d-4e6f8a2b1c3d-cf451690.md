@@ -18,7 +18,7 @@ An Entra ID (Azure AD) app registration or service principal has a certificate c
 | **Kind** | Scheduled |
 | **Tactics** | CredentialAccess |
 | **Techniques** | T1552 |
-| **Required Connectors** | [QCryptonPQCScanner](../connectors/qcryptonpqcscanner.md) |
+| **Required Connectors** | [QCryptonPQCScannerCCPDefinition](../connectors/qcryptonpqcscannerccpdefinition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/QCryptonPQCScanner/Analytic%20Rules/QuantumVulnerableEntraCert.yaml) |
 
 ## Tables Used
@@ -27,7 +27,7 @@ This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`PQReadiness_CL`](../tables/pqreadiness-cl.md) | ? | ✓ | ? |
+| [`PQReadiness_CL`](../tables/pqreadiness-cl.md) | ✗ | ✓ | ✗ |
 
 ---
 

@@ -16,10 +16,10 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Threat Protection |
-| **Version** | 3.0.5 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2021-06-23 |
-| **Last Updated** | 2026-06-22 |
+| **Last Updated** | 2026-11-06 |
 | **Solution Folder** | [CiscoSEG](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/CiscoSEG) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-ciscoseg) · Popularity: ⚪ Very Low (0%) |
 | **Pre-requisites** | [Common Event Format](common-event-format.md) |
@@ -125,12 +125,13 @@ This solution includes **23 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                 |
 |-------------|--------------------------------|--------------------------------------------------------------------|
+| 3.2.2       | 28-10-2026                     | Migrated 11 Analytic Rules to XDR Detections and 1 Workbook to XDR Workbooks. |
 | 3.0.5       | 02-12-2024                     | Added Missed Column **Parser**                                     |
 | 3.0.4       | 14-11-2024                     | Removed Deprecated **Data Connector**                              |
-| 3.0.3       | 08-07-2024                     | Deprecated **Data Connector**   								    |
+| 3.0.3       | 08-07-2024                     | Deprecated **Data Connector**                                      |
 | 3.0.2       | 03-05-2024                     | Repackaged for parser issue fix on reinstall                       |
 | 3.0.1       | 30-04-2024                     | Updated the **Data Connector** to fix conectivity criteria query   |
-| 3.0.0       | 28-09-2023                     | Addition of new CiscoSEG AMA **Data Connector**                 | 	                                                            |
+| 3.0.0       | 28-09-2023                     | Addition of new CiscoSEG AMA **Data Connector**                    |
 
 ---
 

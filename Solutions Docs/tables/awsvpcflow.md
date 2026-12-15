@@ -34,7 +34,7 @@ Reference for AWSVPCFlow table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AccountId | string | The AWS account ID of the owner of the source network interface for which traffic is recorded. If the network interface is created by an AWS service, for example when creating a VPC endpoint or Network Load Balancer, the record may display unknown for this field. |
 | Action | string | The action that is associated with the traffic. |
 | AzId | string | The ID of the Availability Zone. |
@@ -63,7 +63,7 @@ Reference for AWSVPCFlow table in Azure Monitor Logs.
 | PktSrcAwsService | string | The name of the subset of IP address ranges for the PktSrcAddr field, if the source IP address is for an AWS service. |
 | Protocol | int | The IANA protocol number of the traffic. |
 | Region | string | The Region that contains the network interface for which traffic is recorded. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | SrcAddr | string | The source address for incoming traffic. |
 | SrcPort | int | The source port of the traffic. |
 | Start | datetime | The remote ip of the request. |

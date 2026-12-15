@@ -7,8 +7,8 @@
 | Attribute | Value |
 |:----------|:------|
 | **Type** | Managed |
-| **Playbooks using** | 73 |
-| **Solutions** | 20 |
+| **Playbooks using** | 77 |
+| **Solutions** | 22 |
 | **Microsoft Learn** | [View Documentation](https://learn.microsoft.com/en-us/connectors/office365/) |
 
 ## Playbooks Using This Connector
@@ -30,6 +30,7 @@
 | [Block Microsoft Entra ID user - Entity trigger](../content/microsoft-entra-id-block-microsoft-entra-id-user-entity-trigger-b252354c.md) | [Microsoft Entra ID](../solutions/microsoft-entra-id.md) | 1 | 1 |
 | [Block_IPs_on_MDATP_Using_GraphSecurity](../content/standalone-content-block-ips-on-mdatp-using-graphsecurity-819877d5.md) | 📄 Standalone | 1 | 0 |
 | [BlockADOnPremUser](../content/standalone-content-blockadonpremuser-7e53e210.md) | 📄 Standalone | 1 | 2 |
+| [Conditional Access Emergency Access Safeguard](../content/conditionalaccessemergencyaccesssafeguard-conditional-access-emergency-access-safeguard-949d1cac.md) | [ConditionalAccessEmergencyAccessSafeguard](../solutions/conditionalaccessemergencyaccesssafeguard.md) | 1 | 2 |
 | [ConnectorHealthApp](../content/github-only-connectorhealthapp-c0769e26.md) | 🔗 GitHub Only | 1 | 1 |
 | [Create Incident From Microsoft Forms Response](../content/sentinelsoaressentials-create-incident-from-microsoft-forms-response-cc74d315.md) | [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) | 1 | 2 |
 | [Create Incident From Shared Mailbox](../content/sentinelsoaressentials-create-incident-from-shared-mailbox-8066f5fe.md) | [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) | 1 | 3 |
@@ -65,6 +66,9 @@
 | [Notify-LogManagementTeam](../content/maturitymodelforeventlogmanagementm2131-notify-logmanagementteam-5e7b07e3.md) | [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md) | 1 | 1 |
 | [Notify_GovernanceComplianceTeam](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-notify-governancecomplianceteam-16ba9fc1.md) | [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md) | 1 | 1 |
 | [Notify_GovernanceComplianceTeam](../content/nistsp80053-notify-governancecomplianceteam-64744e2e.md) | [NISTSP80053](../solutions/nistsp80053.md) | 1 | 1 |
+| [PolySwarm - Sandbox Defender File Detonation - Entity Triggered (Preview)](../content/polyswarm-polyswarm-sandbox-defender-file-detonation-entity-triggered-preview-0329075f.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 0 |
+| [PolySwarm - Sandbox Defender File Detonation - Incident Triggered (Preview)](../content/polyswarm-polyswarm-sandbox-defender-file-detonation-incident-triggered-preview-5e36130f.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 0 |
+| [PolySwarm - Sandbox Outlook Attachment Detonation - Incident Triggered (Preview)](../content/polyswarm-polyswarm-sandbox-outlook-attachment-detonation-incident-triggered-preview-2a2faac0.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
 | [Prompt User - Alert](../content/microsoft-entra-id-prompt-user-alert-4762e6ab.md) | [Microsoft Entra ID](../solutions/microsoft-entra-id.md) | 1 | 0 |
 | [Prompt User - Incident](../content/microsoft-entra-id-prompt-user-incident-2db81db3.md) | [Microsoft Entra ID](../solutions/microsoft-entra-id.md) | 1 | 0 |
 | [Reset Microsoft Entra ID User Password - Alert Trigger](../content/microsoft-entra-id-reset-microsoft-entra-id-user-password-alert-trigger-84321225.md) | [Microsoft Entra ID](../solutions/microsoft-entra-id.md) | 1 | 1 |

@@ -30,8 +30,16 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><strong>Supports Transformations</strong></td>
+  <td style="text-align:left">✗ No</td>
+</tr>
+<tr>
   <td style="text-align:left"><strong>Ingestion API Supported</strong></td>
   <td style="text-align:left">✓ Yes</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Lake-Only Ingestion</strong></td>
+  <td style="text-align:left">✗ No (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -151,12 +159,13 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference">Data Source Schema Reference</a></li>
 </ul>
-<h2 id="solutions">Solutions (1)</h2>
+<h2 id="solutions">Solutions (2)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/qcryptonpqcscanner.html">QCryptonPQCScanner</a></li>
+<li><a href="../solutions/qcryptonpqcscanneragent.html">QCryptonPQCScannerAgent</a></li>
 </ul>
-<h2 id="connectors">Connectors (1)</h2>
+<h2 id="connectors">Connectors (2)</h2>
 <p>This table is ingested by the following connectors:</p>
 <table>
 <thead>
@@ -167,14 +176,18 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><a href="../connectors/qcryptonpqcscanneragentccpdefinition.html">QCrypton PQC Scanner Agent</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../connectors/qcryptonpqcscannerccpdefinition.html">QCrypton PQC Scanner (via Codeless Connector Framework)</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (8)</h2>
-<h3 id="analytic-rules">Analytic Rules (6)</h3>
+<h2 id="content-items-using-this-table">Content Items Using This Table (15)</h2>
+<h3 id="analytic-rules">Analytic Rules (12)</h3>
 <p><strong>In solution <a href="../solutions/qcryptonpqcscanner.html">QCryptonPQCScanner</a>:</strong></p>
 <table>
 <thead>
@@ -210,7 +223,42 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (2)</h3>
+<p><strong>In solution <a href="../solutions/qcryptonpqcscanneragent.html">QCryptonPQCScannerAgent</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcscanneragent-appliance-certificate-expiring-within-30-days-with-classical-algorithm-f6a7b8c9-d0e1-4f2a-3b4c-5d6e7f8a9b0c-a1110611.html">Appliance certificate expiring within 30 days with classical algorithm</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcscanneragent-high-risk-internal-endpoint-with-critical-quantum-vulnerability-e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b-48dc05b0.html">High-risk internal endpoint with critical quantum vulnerability</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcscanneragent-internal-endpoint-using-tls-protocol-below-1.3-b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e-1173c37a.html">Internal endpoint using TLS protocol below 1.3</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcscanneragent-network-appliance-serving-quantum-vulnerable-certificate-a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d-d11ffd07.html">Network appliance serving quantum-vulnerable certificate</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcscanneragent-new-quantum-vulnerable-appliance-or-internal-resource-appeared-c3d4e5f6-a7b8-4c9d-0e1f-2a3b4c5d6e7f-13e63990.html">New quantum-vulnerable appliance or internal resource appeared</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcscanneragent-pqc-ready-appliance-detected-quantum-safe-posture-confirmed-d4e5f6a7-b8c9-4d0e-1f2a-3b4c5d6e7f8a-05b4ef52.html">PQC-ready appliance detected -- quantum-safe posture confirmed</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="workbooks">Workbooks (3)</h3>
 <p><strong>In solution <a href="../solutions/qcryptonpqcscanner.html">QCryptonPQCScanner</a>:</strong></p>
 <table>
 <thead>
@@ -221,7 +269,22 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/qcryptonpqcscanner-qcryptonpqreadiness-803dfec5.html">QCryptonPQReadiness</a></td>
+  <td style="text-align:left"><a href="../content/qcryptonpqcscanner-qcryptonpqcscanner-a65bee13.html">QCryptonPQCScanner</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/qcryptonpqcscanneragent.html">QCryptonPQCScannerAgent</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcscanneragent-qcryptonpqcscanneragentposture-695357f6.html">QCryptonPQCScannerAgentPosture</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>

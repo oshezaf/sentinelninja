@@ -16,16 +16,18 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://cyble.com/talk-to-sales/](https://cyble.com/talk-to-sales/) |
 | **Categories** | Security - Threat Protection |
-| **Version** | 3.0.1 |
+| **Version** | 3.0.5 |
 | **Author** | Cyble Inc |
 | **First Published** | 2025-05-05 |
-| **Last Updated** | 2026-01-16 |
+| **Last Updated** | 2026-12-10 |
 | **Solution Folder** | [Cyble Vision](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cyble%20Vision) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/cybleinc1737472004964.cybleinc1737472004964-azure-sentinel-offerid) · Popularity: ⚪ Very Low (0%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/cybleinc1737472004964.cybleinc1737472004964-azure-sentinel-offerid) · Popularity: 🟡 Low (21%) |
 
 This Solution provides Playbooks for Cyble Vision Threat Intelligence ingestion and IOC enrichment, integrating Cyble APIs.
 
- This Solution also includes a CCF Conenctor which enables Alerts ingestion from Cyble Platform to Microsoft Sentinel Workspace.
+ It also includes two CCF Connectors: one for ingesting alerts from the Cyble Platform into the Microsoft Sentinel Workspace, and another for ingesting IOCs from Cyble Vision into the ThreatIntelIndicators table.
+
+ Additionally, the Solution includes Analytics Rules to generate incidents based on Threat Intelligence (TI) matches and alerts ingested from the Cyble Platform, enabling the creation of both TI-related incidents and alert-related incidents in Microsoft Sentinel.
 
 ## Contents
 
@@ -35,9 +37,10 @@ This Solution provides Playbooks for Cyble Vision Threat Intelligence ingestion 
 
 ## Data Connectors
 
-This solution provides **1 data connector(s)**:
+This solution provides **2 data connector(s)**:
 
 - [Cyble Vision Alerts](../connectors/cyblevisionalerts.md)
+- [Cyble Vision IOC](../connectors/cyblevisionioc.md)
 
 ## Tables Used
 
@@ -47,14 +50,22 @@ This solution uses **1 table(s)**:
 |-------|-------------------|----------------|
 | [`CybleVisionAlerts_CL`](../tables/cyblevisionalerts-cl.md) | [Cyble Vision Alerts](../connectors/cyblevisionalerts.md) | Analytics, Workbooks |
 
+### Internal Tables
+
+The following **1 table(s)** are used internally by this solution's content items:
+
+| Table | Used By Connectors | Used By Content |
+|-------|-------------------|----------------|
+| [`ThreatIntelIndicators`](../tables/threatintelindicators.md) | [Cyble Vision IOC](../connectors/cyblevisionioc.md) | Analytics |
+
 ## Content Items
 
-This solution includes **93 content item(s)** (92 in solution, 1 discovered 🔍):
+This solution includes **98 content item(s)** (97 in solution, 1 discovered 🔍):
 
 | Content Type | Total | In Solution | Discovered |
 |:-------------|------:|------------:|-----------:|
+| Analytic Rules | 49 | 48 | 1 |
 | Parsers | 45 | 45 | - |
-| Analytic Rules | 44 | 43 | 1 |
 | Playbooks | 3 | 3 | - |
 | Workbooks | 1 | 1 | - |
 
@@ -63,6 +74,11 @@ This solution includes **93 content item(s)** (92 in solution, 1 discovered 🔍
 | Name | Severity | Tactics | Tables Used |
 |:-----|:---------|:--------|:------------|
 | [Cyble Advisory Alerts Advisory](../content/cyble-vision-cyble-advisory-alerts-advisory-1932dcfd-a32e-49f9-a212-5bcd084fbd78-26eb1bc8.md) ⚠️ | Low | Reconnaissance, ResourceDevelopment | [`CybleVisionAlerts_CL`](../tables/cyblevisionalerts-cl.md) |
+| [Cyble IOC - Domain](../content/cyble-vision-cyble-ioc-domain-8c4f1e2d-3a5b-4c6d-8e7f-9a0b1c2d3e82-7a3f1dcb.md) | Medium | CommandAndControl, ResourceDevelopment | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
+| [Cyble IOC - Email](../content/cyble-vision-cyble-ioc-email-9e2b4c6d-8f1a-4b3c-a5d7-1f2a3b4c5da4-1b4a50e3.md) | Medium | InitialAccess | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
+| [Cyble IOC - File Hash](../content/cyble-vision-cyble-ioc-file-hash-3f6c8a1e-2b4d-4e9f-8c7a-5b6c7d8e9fb5-fa992a81.md) | Medium | Execution | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
+| [Cyble IOC - IP](../content/cyble-vision-cyble-ioc-ip-5b0e2c1a-7d34-4f6e-9a1b-2c3d4e5f6a71-58e001e5.md) | Medium | CommandAndControl, Reconnaissance | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
+| [Cyble IOC - URL](../content/cyble-vision-cyble-ioc-url-1d7a3b9c-5e2f-4a8b-b6c4-0e1f2a3b4c93-b80d5da7.md) | Medium | InitialAccess | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
 | [Cyble Vision Alerts Assets](../content/cyble-vision-cyble-vision-alerts-assets-0012714c-c595-4dcd-8949-4a5c1d49aaa8-26bf60ce.md) | Low | Reconnaissance | [`CybleVisionAlerts_CL`](../tables/cyblevisionalerts-cl.md) |
 | [Cyble Vision Alerts Bitbucket](../content/cyble-vision-cyble-vision-alerts-bitbucket-f3c25011-4509-41c8-be27-35d891531c39-c74f9461.md) | Low | CredentialAccess, Exfiltration, Discovery | [`CybleVisionAlerts_CL`](../tables/cyblevisionalerts-cl.md) |
 | [Cyble Vision Alerts Cloud Storage](../content/cyble-vision-cyble-vision-alerts-cloud-storage-db417cee-529c-4eac-b7b9-36eb0166800a-3cda9e05.md) | Low | Exfiltration, Discovery | [`CybleVisionAlerts_CL`](../tables/cyblevisionalerts-cl.md) |
@@ -177,6 +193,8 @@ This solution includes **93 content item(s)** (92 in solution, 1 discovered 🔍
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                     |
 |-------------|--------------------------------|--------------------------------------------------------|
+| 3.0.5       |04-12-2026                      |Add optional region, industry, and country filters to the **IOC Connector**.<br/>Add a multi-select Services setting and use the selected services to filter ingested alerts in **Alerts Connector**. | 
+| 3.0.4      |16-11-2026                      |Added new **CCF Data Connector- Cyble Vision IOC**.<br/> Added new **Analytic Rules** for IOC to raise incidents. <br/> Added querywindow parameter.| 
 | 3.0.3       | 12-01-2026                     | Updated API endpoint for **CCF Data Connector**.<br/> Minor descriptive changes to **Analytic Rule** and **Playbook**.Updated **Playbook** API Body. |
 | 3.0.2       | 14-12-2025                     | Added new **CCF data connector**.<br/> Added new **Parsers** to Parse data message of each service.<br/> Added **Analytic Rules** to generate incidents based on Services.                      |
 | 3.0.1       | 10-06-2025                     | *Cyble-ThreatIntelligence-Ingest* **Playbook**, including fixes for de-duplication of IoCs, optimized KQL query load, and pagination support. |

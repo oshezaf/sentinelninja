@@ -20,7 +20,7 @@
 | **Collection Method** | [AMA](../methods/ama.md) |
 | **Connector Definition Files** | [template_PingFederateAMA.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PingFederate/Data%20Connectors/template_PingFederateAMA.json) |
 
-The [PingFederate](https://www.pingidentity.com/en/software/pingfederate.html) data connector provides the capability to ingest [PingFederate events](https://docs.pingidentity.com/bundle/pingfederate-102/page/lly1564002980532.html) into Microsoft Sentinel. Refer to [PingFederate documentation](https://docs.pingidentity.com/bundle/pingfederate-102/page/tle1564002955874.html) for more information.
+The [PingFederate](https://www.pingidentity.com/en/pingone/pingfederate.html) data connector provides the capability to ingest [PingFederate events](https://docs.pingidentity.com/pingfederate/latest/administrators_reference_guide/pf_security_audit_logging.html) into Microsoft Sentinel. Refer to [PingFederate documentation](https://docs.pingidentity.com/pingfederate/latest/introduction_to_pingfederate/pf_intro_to_pf.html) for more information.
 
 ## Tables Ingested
 
@@ -63,7 +63,7 @@ This connector ingests data into the following tables:
 
   **Step B. Forward Common Event Format (CEF) logs to Syslog agent**
 
-  [Follow these steps](https://docs.pingidentity.com/bundle/pingfederate-102/page/gsn1564002980953.html) to configure PingFederate sending audit log via syslog in CEF format.
+  [Follow these steps](https://docs.pingidentity.com/pingfederate/latest/administrators_reference_guide/pf_writin_audit_log_cef.html) to configure PingFederate sending audit log via syslog in CEF format.
 
   **Step C. Validate connection**
 

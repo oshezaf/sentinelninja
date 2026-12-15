@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.2.4</td>
+  <td style="text-align:left">3.2.7</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -60,7 +60,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-10-28</td>
+  <td style="text-align:left">2026-11-30</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/sentinel4dynamics365.powerplatform">Azure Marketplace</a> · Popularity: 🟢 High (81%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/sentinel4dynamics365.powerplatform">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
 </tr>
 </tbody>
 </table>
@@ -93,9 +93,12 @@
 <li><a href="#content-items">Content Items</a></li>
 </ul>
 <h2 id="data-connectors">Data Connectors</h2>
-<p>This solution provides <strong>1 data connector(s)</strong>:</p>
+<p>This solution provides <strong>4 data connector(s)</strong>:</p>
 <ul>
+<li><a href="../connectors/dataverse.html">Microsoft Dataverse</a></li>
 <li><a href="../connectors/dynamics365finance.html">Dynamics 365 Finance and Operations</a></li>
+<li><a href="../connectors/powerautomate.html">Microsoft Power Automate</a></li>
+<li><a href="../connectors/powerplatformadmin.html">Microsoft Power Platform Admin Activity</a></li>
 </ul>
 <h2 id="tables-used">Tables Used</h2>
 <p>This solution uses <strong>13 table(s)</strong>:</p>
@@ -115,7 +118,7 @@
 </tr>
 <tr>
   <td><a href="../tables/dataverseactivity.html"><code>DataverseActivity</code></a></td>
-  <td>-</td>
+  <td><a href="../connectors/dataverse.html">Microsoft Dataverse</a></td>
   <td>Analytics, Hunting, Workbooks</td>
 </tr>
 <tr>
@@ -150,12 +153,12 @@
 </tr>
 <tr>
   <td><a href="../tables/powerautomateactivity.html"><code>PowerAutomateActivity</code></a></td>
-  <td>-</td>
+  <td><a href="../connectors/powerautomate.html">Microsoft Power Automate</a></td>
   <td>Analytics</td>
 </tr>
 <tr>
   <td><a href="../tables/powerplatformadminactivity.html"><code>PowerPlatformAdminActivity</code></a></td>
-  <td>-</td>
+  <td><a href="../connectors/powerplatformadmin.html">Microsoft Power Platform Admin Activity</a></td>
   <td>Analytics, Hunting</td>
 </tr>
 <tr>
@@ -724,6 +727,16 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.2.6</td>
+  <td>26-11-2026</td>
+  <td>Improved Dataverse audit-disable detection to cover organization-level audit disable events</td>
+</tr>
+<tr>
+  <td>3.2.5</td>
+  <td>26-10-2026</td>
+  <td>Restored <strong>Power Automate</strong>, <strong>Dataverse</strong>, and <strong>Power Platform Admin</strong> CCF <strong>Data Connectors</strong> and repackaged the solution.</td>
+</tr>
 <tr>
   <td>3.2.4</td>
   <td>25-10-2026</td>

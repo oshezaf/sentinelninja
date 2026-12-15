@@ -13,8 +13,8 @@
 | Title | Parser for OneLogin |
 | Location | Solution |
 | Solution | [OneLoginIAM](../solutions/oneloginiam.md) |
-| Version | 1.0.1 |
-| Last Updated | 2023-09-25 |
+| Version | 1.0.2 |
+| Last Updated | 2026-11-23 |
 | Category | Microsoft Sentinel Parser |
 | File Type | .yaml |
 | Source | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/OneLoginIAM/Parsers/OneLogin.yaml) |

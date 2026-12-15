@@ -14,12 +14,12 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://support.armis.com/](https://support.armis.com/) |
 | **Categories** | Security - Network |
-| **Version** | 3.2.0 |
-| **Author** | {Armis - support@armis.com} |
+| **Version** | 3.3.0 |
+| **Author** | Armis - support@armis.com |
 | **First Published** | 2022-08-02 |
-| **Last Updated** | 2026-06-29 |
+| **Last Updated** | 2026-12-01 |
 | **Solution Folder** | [Armis](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Armis) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/armisinc1668090987837.armis-solution) · Popularity: 🟢 High (83%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/armisinc1668090987837.armis-solution) · Popularity: 🟡 Low (41%) |
 
 The [Armis](https://www.armis.com/) Solution gives the capability to ingest Armis Devices, Alerts and device Activities into Microsoft Sentinel through the Armis REST API.
 
@@ -31,32 +31,34 @@ The [Armis](https://www.armis.com/) Solution gives the capability to ingest Armi
 
 ## Data Connectors
 
-This solution provides **2 data connector(s)** (plus 2 discovered⚠️):
+This solution provides **3 data connector(s)** (plus 2 discovered⚠️):
 
 - [Armis Activities](../connectors/armisactivities.md) ⚠️
 - [Armis Alerts](../connectors/armisalerts.md) ⚠️
 - [Armis Alerts Activities](../connectors/armisalertsactivities.md)
+- [Armis Audit Logs (via Codeless Connector Framework)](../connectors/armisauditlogccpconnectordefinition.md)
 - [Armis Devices](../connectors/armisdevices.md)
 
 > 🔍 **Discovered:** This item was discovered by scanning the solution folder but is not listed in the Solution JSON file.
 
 ## Tables Used
 
-This solution uses **3 table(s)**:
+This solution uses **4 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
+| [`ArmisAuditLog_CL`](../tables/armisauditlog-cl.md) | [Armis Audit Logs (via Codeless Connector Framework)](../connectors/armisauditlogccpconnectordefinition.md) | - |
 | [`Armis_Activities_CL`](../tables/armis-activities-cl.md) | [Armis Activities](../connectors/armisactivities.md), [Armis Alerts Activities](../connectors/armisalertsactivities.md) | - |
 | [`Armis_Alerts_CL`](../tables/armis-alerts-cl.md) | [Armis Alerts](../connectors/armisalerts.md), [Armis Alerts Activities](../connectors/armisalertsactivities.md) | - |
 | [`Armis_Devices_CL`](../tables/armis-devices-cl.md) | [Armis Devices](../connectors/armisdevices.md) | - |
 
 ## Content Items
 
-This solution includes **4 content item(s)**:
+This solution includes **5 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
-| Parsers | 3 |
+| Parsers | 4 |
 | Playbooks | 1 |
 
 ### Playbooks
@@ -71,12 +73,14 @@ This solution includes **4 content item(s)**:
 |:-----|:------------|:------------|
 | [ArmisActivities](../parsers/armisactivities.md) | - | [`Armis_Activities_CL`](../tables/armis-activities-cl.md) *(read)* |
 | [ArmisAlerts](../parsers/armisalerts.md) | - | [`Armis_Alerts_CL`](../tables/armis-alerts-cl.md) *(read)* |
+| [ArmisAuditLogs](../parsers/armisauditlogs.md) | - | [`ArmisAuditLog_CL`](../tables/armisauditlog-cl.md) *(read)* |
 | [ArmisDevice](../parsers/armisdevice.md) | - | [`Armis_Devices_CL`](../tables/armis-devices-cl.md) *(read)* |
 
 ## Release Notes
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                          |
 |-------------|--------------------------------|---------------------------------------------|
+| 3.3.0       | 23-10-2026                     | Added Armis Audit Logs data connector (via Codeless Connector Framework) (Preview).|
 | 3.2.0       | 05-12-2025                     | Log Ingestion Support.|
 | 3.1.1       | 19-05-2025                     | Updated Armis AlertActivity and Armis Device Data connectors to add keyvault for storing Armis Access Token and Severity parameter in AlertActivity.|
 | 3.1.0       | 11-09-2024                     | Updated Armis Alerts Data connector to ingest Armis Activities associated with only Armis Alerts.|

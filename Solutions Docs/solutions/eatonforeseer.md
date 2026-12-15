@@ -16,13 +16,14 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Internet of Things (IoT),Application |
-| **Version** | 2.0.0 |
+| **Version** | 3.2.3 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-06-28 |
+| **Last Updated** | 2026-11-04 |
 | **Solution Folder** | [EatonForeseer](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/EatonForeseer) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-eatonforeseer) · Popularity: 🟡 Low (14%) |
 
-[Eaton Foreseer](https://www.eaton.com/in/en-us/catalog/services/foreseer.html) OT application generates logs into Microsoft Sentinel using MMA or AMA, use the Analytics template for creating Analytic Rules on unauthorized login attempts into the application and gain insights into login activity using the provided workbooks.
+[Eaton Foreseer](https://www.eaton.com/us/en-us/digital/brightlayer/brightlayer-data-centers-suite.html) OT application generates logs into Microsoft Sentinel using MMA or AMA, use the Analytics template for creating Analytic Rules on unauthorized login attempts into the application and gain insights into login activity using the provided workbooks.
 
 ## Contents
 
@@ -64,6 +65,13 @@ This solution includes **2 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [EatonForeseerHealthAndAccess](../content/eatonforeseer-eatonforeseerhealthandaccess-aeaee6f8.md) | [`SecurityEvent`](../tables/securityevent.md) |
+
+## Release Notes
+
+| **Version** | **Date Modified (DD-MM-YYYY)** | **Change History** |
+|---|---|---|
+| 3.2.3 | 17-04-2026 | Added **XDR Detections** and repackaged **Solution** for Defender XDR migration |
+| 2.0.0 | 01-01-2023 | Initial **Solution** release with **Analytical Rule** |
 
 ---
 

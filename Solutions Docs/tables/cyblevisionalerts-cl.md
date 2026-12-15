@@ -25,80 +25,80 @@
 
 **Source:** [Connector definition](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cyble%20Vision%5CData%20Connectors%5CCybleVisionAlerts_CCF/CybleVision_Table.json)
 
-| Column Name | Type |
-|:------------|:-----|
-| Alert_Type | string |
-| Application_Name | string |
-| ArchiveDate | string |
-| Article_Name | string |
-| Asset | string |
-| AssigneeID | string |
-| AssignmentDate | string |
-| Breach_Date | string |
-| Breach_Source | string |
-| BucketID | int |
-| BucketName | string |
-| Category | string |
-| Channel_Name | string |
-| Chat_Title | string |
-| CompanyID | int |
-| Compromised_Date | string |
-| Content_Added_On | string |
-| Content_Updated_On | string |
-| Created_At | datetime |
-| CreatedBy | string |
-| CVE | string |
-| Data | string |
-| DataID | string |
-| Deleted_At | string |
-| Description | string |
-| Discussion_By | string |
-| Discussion_Date | string |
-| Domain | string |
-| EntityID | int |
-| EntityType | int |
-| Extension | string |
-| Filename | string |
-| First_Seen_On | string |
-| Host | string |
-| ID | string |
-| IOC | string |
-| IP | dynamic |
-| KeywordName | string |
-| Last_Detected_At | string |
-| Last_Seen_On | string |
-| LLMExplanation | string |
-| LLMProcessed | bool |
-| Market_Source | string |
-| Marketplace | string |
-| Name | string |
-| New_Risk_Score | string |
-| Old_Risk_Score | string |
-| OwnerName | string |
-| Port | int |
-| RepositoryName | string |
-| RiskScore_c | string |
-| RiskScore_e | string |
-| RiskScore_s | string |
-| Search_Engine | string |
-| Sentiment | string |
-| Server_Name | string |
-| Service | string |
-| Severity | string |
-| Source | string |
-| Source_Name | string |
-| Status | string |
-| Stealer | string |
-| Subdomain | string |
-| Tags | dynamic |
-| TimeGenerated | datetime |
-| Topic_Name | string |
-| TruePositive | bool |
-| Updated_At | datetime |
-| UpdatedBy | string |
-| Uploaded_At | string |
-| Username | string |
-| UserSeverity | string |
+| Column Name | Type | Description |
+|:------------|:-----|:------------|
+| Alert_Type | string | Sub type of the alert within its service. |
+| Application_Name | string | Name of the web or mobile application involved in the alert. |
+| ArchiveDate | string | Time the alert was archived. |
+| Article_Name | string | Title of the news article or advisory related to the alert. |
+| Asset | string | Organization asset affected by the alert, such as a domain, host or application. |
+| AssigneeID | string | Identifier of the user the alert is assigned to. |
+| AssignmentDate | string | Time the alert was assigned to a user. |
+| Breach_Date | string | Date the data breach occurred or was published. |
+| Breach_Source | string | Source where the data breach was discovered. |
+| BucketID | int | Identifier of the alert bucket or category grouping. |
+| BucketName | string | Name of the cloud storage bucket involved in the alert. |
+| Category | string | Category assigned to the alert content. |
+| Channel_Name | string | Name of the chat channel where the mention was found. |
+| Chat_Title | string | Title of the Telegram or other chat group where the mention was found. |
+| CompanyID | int | Identifier of the customer organization in Cyble Vision. |
+| Compromised_Date | string | Date the data or endpoint was compromised. |
+| Content_Added_On | string | Time the source content was first added or published. |
+| Content_Updated_On | string | Time the source content was last updated. |
+| Created_At | datetime | Time the alert was created in Cyble Vision. |
+| CreatedBy | string | User or system process that created the alert. |
+| CVE | string | CVE identifier of the vulnerability referenced by the alert. |
+| Data | string | Raw alert payload from Cyble Vision. |
+| DataID | string | Identifier of the underlying data record that triggered the alert. |
+| Deleted_At | string | Time the alert was deleted in Cyble Vision, if applicable. |
+| Description | string | Human readable summary of the alert. |
+| Discussion_By | string | Author or handle that posted the discussion. |
+| Discussion_Date | string | Date of the forum or chat discussion that triggered the alert. |
+| Domain | string | Domain associated with the alert. |
+| EntityID | int | Identifier of the monitored entity associated with the alert. |
+| EntityType | int | Numeric type code of the monitored entity. |
+| Extension | string | File extension of the leaked or exposed file. |
+| Filename | string | Name of the file involved in the alert, such as a leaked or exposed file. |
+| First_Seen_On | string | Time the item was first observed. |
+| Host | string | Host name associated with the alert. |
+| ID | string | Unique identifier of the alert in Cyble Vision. |
+| IOC | string | Indicator of compromise referenced by the alert. |
+| IP | dynamic | IP addresses associated with the alert. |
+| KeywordName | string | Monitored keyword or asset that matched and triggered the alert. |
+| Last_Detected_At | string | Time the issue or exposure was last detected. |
+| Last_Seen_On | string | Time the item was most recently observed. |
+| LLMExplanation | string | AI generated explanation of the alert context and impact. |
+| LLMProcessed | bool | Indicates whether the alert was enriched by Cyble AI analysis. |
+| Market_Source | string | Dark web marketplace or app store where the listing was found. |
+| Marketplace | string | Name of the dark web marketplace where the listing was found. |
+| Name | string | Name of the item the alert refers to, such as a product, threat actor or file. |
+| New_Risk_Score | string | Risk score after the change that triggered the alert. |
+| Old_Risk_Score | string | Risk score before the change that triggered the alert. |
+| OwnerName | string | Owner of the repository or resource where the exposure was found. |
+| Port | int | Network port associated with the alert, for example a newly opened port. |
+| RepositoryName | string | Name of the code repository where the exposure was found. |
+| RiskScore_c | string | Composite risk score for the alert. |
+| RiskScore_e | string | Risk score for the exposure finding. |
+| RiskScore_s | string | Risk score from the security posture assessment. |
+| Search_Engine | string | Search engine or OSINT source that surfaced the result. |
+| Sentiment | string | Sentiment classification of the content, for example positive, neutral or negative. |
+| Server_Name | string | Name of the chat server, for example a Discord server, where the mention was found. |
+| Service | string | Cyble Vision service that generated the alert, for example darkweb_ransomware or stealer_logs. |
+| Severity | string | Severity assigned to the alert by Cyble Vision. |
+| Source | string | Origin of the alert data, such as a URL, forum or feed. |
+| Source_Name | string | Name of the site or feed where the content was found. |
+| Status | string | Current workflow status of the alert, for example UNREVIEWED or FALSE_POSITIVE. |
+| Stealer | string | Name of the information stealer malware family that captured the data. |
+| Subdomain | string | Subdomain discovered or affected by the alert. |
+| Tags | dynamic | Tags applied to the alert. |
+| TimeGenerated | datetime | Time the alert record was ingested into the Log Analytics workspace. |
+| Topic_Name | string | Title of the forum thread or discussion topic. |
+| TruePositive | bool | Indicates whether the alert was confirmed as a true positive. |
+| Updated_At | datetime | Time the alert was last updated in Cyble Vision. |
+| UpdatedBy | string | User who last updated the alert. |
+| Uploaded_At | string | Time the content or file was uploaded to the source. |
+| Username | string | Username or handle associated with the alert, such as the poster or a leaked account. |
+| UserSeverity | string | Severity set by the analyst, which overrides the platform severity. |
 
 ## Schema References
 

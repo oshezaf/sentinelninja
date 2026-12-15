@@ -47,7 +47,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.2.2</td>
+  <td style="text-align:left">3.2.5</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -59,7 +59,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-10-26</td>
+  <td style="text-align:left">2026-12-11</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -67,7 +67,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-gcpscclogs-api">Azure Marketplace</a> · Popularity: 🟡 Low (42%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-gcpscclogs-api">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
 </tr>
 </tbody>
 </table>
@@ -99,12 +99,12 @@
 <tr>
   <td><a href="../tables/googlecloudscc.html"><code>GoogleCloudSCC</code></a></td>
   <td><a href="../connectors/googlesccdefinition.html">Google Security Command Center</a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>10 content item(s)</strong>:</p>
+<p>This solution includes <strong>11 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -120,6 +120,10 @@
 <tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">5</td>
+</tr>
+<tr>
+  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
 </tr>
 </tbody>
 </table>
@@ -203,6 +207,21 @@
 </tr>
 </tbody>
 </table>
+<h3 id="workbooks">Workbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/google-cloud-platform-security-command-center-gcpsecuritycommandcenter-9721ba4c.html">GCPSecurityCommandCenter</a></td>
+  <td style="text-align:left"><a href="../tables/googlecloudscc.html"><code>GoogleCloudSCC</code></a></td>
+</tr>
+</tbody>
+</table>
 <h2 id="release-notes">Release Notes</h2>
 <table>
 <thead>
@@ -213,6 +232,21 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.2.5</td>
+  <td>03-12-2026</td>
+  <td>Added CCF <strong>Data Connector</strong> source files (<code>GoogleSCC_CCP</code>), migrated <strong>Workbook</strong> to Defender XDR (<code>XDR Workbooks/GCPSecurityCommandCenter.json</code>), and synchronized V3.1 hybrid package for version 3.2.5.</td>
+</tr>
+<tr>
+  <td>3.2.4</td>
+  <td>01-12-2026</td>
+  <td>Updated <strong>Data Connector</strong> to CCF (<code>GoogleSCC_CCP</code>), restoring workspace resource ID and deployment-context parameter definitions from package 3.0.7 to fix undefined ARM references. Added <strong>Workbook</strong> for unified monitoring and visibility.</td>
+</tr>
+<tr>
+  <td>3.2.3</td>
+  <td>19-11-2026</td>
+  <td>Updated Data Connector UI type from static to generic.</td>
+</tr>
 <tr>
   <td>3.2.2</td>
   <td>22-10-2026</td>

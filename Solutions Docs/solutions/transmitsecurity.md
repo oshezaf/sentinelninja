@@ -16,12 +16,12 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://transmitsecurity.com/support](https://transmitsecurity.com/support) |
 | **Categories** | Security - Threat Protection |
-| **Version** | 3.0.2 |
+| **Version** | 3.0.3 |
 | **Author** | Transmit Security |
 | **First Published** | 2024-06-10 |
-| **Last Updated** | 2026-08-10 |
+| **Last Updated** | 2026-11-03 |
 | **Solution Folder** | [TransmitSecurity](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/TransmitSecurity) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/transmitsecurity.microsoft-sentinel-solution-transmitsecurity) · Popularity: 🟡 Low (42%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/transmitsecurity.microsoft-sentinel-solution-transmitsecurity) · Popularity: ⚪ Very Low (0%) |
 
 The [Transmit Security] data connector provides the capability to ingest common Transmit Security API events into Microsoft Sentinel through the REST API. [Refer to API documentation for more information](https://developer.transmitsecurity.com/). The connector provides ability to get events which helps to examine potential security risks, analyze your team's use of collaboration, diagnose configuration problems and more.
 
@@ -53,6 +53,7 @@ This solution uses **2 table(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** |                 **Change History**                  |
 |-------------|--------------------------------|-----------------------------------------------------|
+| 3.0.3       | 20-10-2026                     | Added the `StepInvocationId` field (`step_invocation_id`) to the CCF data connector |
 | 3.0.2       | 13-07-2026                     | Update data connector from the deprecated Azure Function connector to CCF | 
 | 3.0.1       | 03-09-2024                     | Updated the python runtime version to 3.11          |
 | 3.0.0       | 11-07-2024                     | Initial Solution Release                            |

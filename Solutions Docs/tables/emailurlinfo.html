@@ -67,6 +67,7 @@
 <li><a href="#solutions">Solutions</a></li>
 <li><a href="#connectors">Connectors</a></li>
 <li><a href="#content-items-using-this-table">Content Items</a></li>
+<li><a href="#parsers-using-this-table">Parsers</a></li>
 </ul>
 <h2 id="schema">Schema (13 columns)</h2>
 <p><strong>Source:</strong> <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailurlinfo">Azure Monitor documentation</a></p>
@@ -87,7 +88,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">NetworkMessageId</td>
@@ -102,7 +103,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">TenantId</td>
@@ -152,16 +153,19 @@
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailurlinfo">EmailUrlInfo Schema Reference (Azure Monitor)</a></li>
 <li><a href="https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-emailurlinfo-table">EmailUrlInfo Schema Reference (Defender XDR)</a></li>
 </ul>
-<h2 id="solutions">Solutions (8)</h2>
+<h2 id="solutions">Solutions (11)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
+<li><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></li>
 <li><a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a></li>
 <li><a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a></li>
 <li><a href="../solutions/microsoft-defender-for-office-365.html">Microsoft Defender for Office 365</a></li>
 <li><a href="../solutions/standalone-content.html">Standalone Content</a></li>
+<li><a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a></li>
 <li><a href="../solutions/threat-intelligence.html">Threat Intelligence</a></li>
 <li><a href="../solutions/threat-intelligence-new.html">Threat Intelligence (NEW)</a></li>
 <li><a href="../solutions/visa-threat-intelligence-vti.html">Visa Threat Intelligence (VTI)</a></li>
+<li><a href="../solutions/whoisxml-api.html">WhoisXML API</a></li>
 <li><a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a></li>
 </ul>
 <h2 id="connectors">Connectors (1)</h2>
@@ -181,8 +185,38 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (46)</h2>
-<h3 id="analytic-rules">Analytic Rules (6)</h3>
+<h2 id="content-items-using-this-table">Content Items Using This Table (50)</h2>
+<h3 id="analytic-rules">Analytic Rules (9)</h3>
+<p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-email-containing-a-malanta-domain-or-url-ee3cada7-7594-4a1b-b740-ee67411fa5f6-146df908.html">Malanta - Email containing a Malanta domain or URL</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-email-with-a-link-to-an-android-malware-delivery-site-37256e88-625b-4633-9d71-d1e6e87adae3-07f9adab.html">TAJ APPS Android C2 Feed - Email with a link to an Android malware delivery site</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/threat-intelligence.html">Threat Intelligence</a>:</strong></p>
 <table>
 <thead>
@@ -232,6 +266,21 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/visa-threat-intelligence-vti-vti-high-severity-domain-collision-detection-7be47078-657a-43cf-9c93-b4705a9f6134-72918c13.html">VTI - High Severity Domain Collision Detection</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/whoisxml-api.html">WhoisXML API</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-newly-registered-domain-linked-in-delivered-email-bd394636-d5f2-4011-9c94-e2eb9c0fb3b2-39e67e64.html">WhoisXML API - Newly registered domain linked in delivered email</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -417,7 +466,22 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (7)</h3>
+<h3 id="workbooks">Workbooks (8)</h3>
+<p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malantathreatintelligence-d42afbf5.html">MalantaThreatIntelligence</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a>:</strong></p>
 <table>
 <thead>
@@ -497,6 +561,24 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.html">MicrosoftSentinelDeploymentandMigrationTracker</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<h2 id="parsers-using-this-table">Parsers Using This Table (1)</h2>
+<h3 id="other-parsers">Other Parsers (1)</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Parser</th>
+  <th style="text-align:left">Solution</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../parsers/malantamatches.html">MalantaMatches</a></td>
+  <td style="text-align:left"><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>

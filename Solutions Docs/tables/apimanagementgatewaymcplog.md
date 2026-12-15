@@ -30,11 +30,11 @@ Reference for ApiManagementGatewayMCPLog table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | ApiType | string | Field denotes the specific API type used for the request, like passthrough or mcp backend. |
-| AuthenticationMethod | string | Field denotes the specific authentication method used for the request (e.g. oauth2 | api_key | cert | none). |
+| AuthenticationMethod | string | Field denotes the specific authentication method used for the request (e.g. oauth2 |
 | ClientName | string | Field denotes the specific client name who is making the request. |
 | ClientVersion | string | Field denotes the specific client version who is making the request. |
 | CorrelationId | string | Unique id corresponding with the same field in ApiManagementGatewayLogs. |
@@ -48,7 +48,7 @@ Reference for ApiManagementGatewayMCPLog table in Azure Monitor Logs.
 | ServerName | string | Field denotes the mcp server name handling the request. |
 | ServerVersion | string | Field denotes the mcp server version handling the request. |
 | SessionId | string | Field denotes id from AI conversation / agent chat session. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Date and time when request processing started. |
 | ToolCount | int | Field denotes the number of MCP tools discovered by the client. |

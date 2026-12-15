@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WhoisXML API Domain Feeds for Microsoft Sentinel &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#solutions" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="whoisxml-api-domain-feeds-for-microsoft-sentinel">WhoisXML API Domain Feeds for Microsoft Sentinel</h1>
+<p><em>Solution: WhoisXML API</em></p>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/whoisxmlapi.svg" alt="WhoisXML API Logo" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">WhoisXML API</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Tier</strong></td>
+  <td style="text-align:left">Partner</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Link</strong></td>
+  <td style="text-align:left"><a href="https://whoisxmlapi.com/contact-us">https://whoisxmlapi.com/contact-us</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Categories</strong></td>
+  <td style="text-align:left">Security - Threat Intelligence</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">3.0.0</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Author</strong></td>
+  <td style="text-align:left">WhoisXML API - support@whoisxmlapi.com</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>First Published</strong></td>
+  <td style="text-align:left">2026-11-25</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Last Updated</strong></td>
+  <td style="text-align:left">2026-12-07</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution Folder</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/WhoisXML%20API">WhoisXML API</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Marketplace</strong></td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/whoisapiinc1761643950029.azure-sentinel-solution-whoisxmlapi">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
+</tr>
+</tbody>
+</table>
+<p>The WhoisXML API solution for Microsoft Sentinel ingests three WhoisXML API feeds (Newly Registered Domains 2.0, Threat Intelligence and Bulk Registration Risk) and matches them against your DNS, web proxy, endpoint and email logs.</p>
+<p><strong>Underlying Microsoft Technologies used:</strong></p>
+<p>This solution takes a dependency on the following technologies, and some of these dependencies either may be in <a href="https://azure.microsoft.com/support/legal/preview-supplemental-terms/">Preview</a> state or might result in additional ingestion or operational costs:</p>
+<p>a. <a href="https://learn.microsoft.com/azure/sentinel/create-codeless-connector">Codeless Connector Framework</a></p>
+<p>b. <a href="https://learn.microsoft.com/azure/azure-monitor/essentials/data-collection-rule-overview">Data Collection Rules</a></p>
+<p><strong>Prerequisites:</strong> a WhoisXML API key with a subscription to the feeds you enable. Rules use the ASIM DNS and Web Session parsers and Microsoft Defender XDR tables where present.</p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#content-items">Content Items</a></li>
+<li><a href="#additional-documentation">Additional Documentation</a></li>
+</ul>
+<h2 id="data-connectors">Data Connectors</h2>
+<p>This solution provides <strong>1 data connector(s)</strong>:</p>
+<ul>
+<li><a href="../connectors/whoisxmlapifeeds.html">WhoisXML API Domain Feeds (via Codeless Connector Framework)</a></li>
+</ul>
+<h2 id="tables-used">Tables Used</h2>
+<p>This solution uses <strong>8 table(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+  <td>-</td>
+  <td>Analytics</td>
+</tr>
+<tr>
+  <td><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a></td>
+  <td>-</td>
+  <td>Analytics</td>
+</tr>
+<tr>
+  <td><a href="../tables/emailevents.html"><code>EmailEvents</code></a></td>
+  <td>-</td>
+  <td>Analytics</td>
+</tr>
+<tr>
+  <td><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a></td>
+  <td>-</td>
+  <td>Analytics</td>
+</tr>
+<tr>
+  <td><a href="../tables/urlclickevents.html"><code>UrlClickEvents</code></a></td>
+  <td>-</td>
+  <td>Analytics</td>
+</tr>
+<tr>
+  <td><a href="../tables/whoisxmlnrd-cl.html"><code>WhoisXMLNRD_CL</code></a></td>
+  <td><a href="../connectors/whoisxmlapifeeds.html">WhoisXML API Domain Feeds (via Codeless Connector Framework)</a></td>
+  <td>Analytics, Hunting</td>
+</tr>
+<tr>
+  <td><a href="../tables/whoisxmlthreatdomains-cl.html"><code>WhoisXMLThreatDomains_CL</code></a></td>
+  <td><a href="../connectors/whoisxmlapifeeds.html">WhoisXML API Domain Feeds (via Codeless Connector Framework)</a></td>
+  <td>Analytics</td>
+</tr>
+<tr>
+  <td><a href="../tables/whoisxmltyposquatting-cl.html"><code>WhoisXMLTyposquatting_CL</code></a></td>
+  <td><a href="../connectors/whoisxmlapifeeds.html">WhoisXML API Domain Feeds (via Codeless Connector Framework)</a></td>
+  <td>Analytics, Hunting</td>
+</tr>
+</tbody>
+</table>
+<h3 id="internal-tables">Internal Tables</h3>
+<p>The following <strong>1 table(s)</strong> are used internally by this solution's content items:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
+  <td>-</td>
+  <td>Analytics</td>
+</tr>
+</tbody>
+</table>
+<h2 id="content-items">Content Items</h2>
+<p>This solution includes <strong>12 content item(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Type</th>
+  <th style="text-align:left">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">6</td>
+</tr>
+<tr>
+  <td style="text-align:left">Hunting Queries</td>
+  <td style="text-align:left">3</td>
+</tr>
+<tr>
+  <td style="text-align:left">Watchlists</td>
+  <td style="text-align:left">3</td>
+</tr>
+</tbody>
+</table>
+<h3 id="analytic-rules">Analytic Rules</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Severity</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-connection-to-threat-intelligence-domain-from-endpoint-or-proxy-4f0bbc9b-ad3b-4649-8535-1b5e4e9dacd7-4aef1785.html">WhoisXML API - Connection to threat intelligence domain from endpoint or proxy</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl, InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a><br><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a><br><a href="../tables/whoisxmlthreatdomains-cl.html"><code>WhoisXMLThreatDomains_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-lookalike-of-your-brand-resolved-by-internal-host-ea7fe4e0-c9a5-47b8-ac0d-08cc22cd43f5-294c6de6.html">WhoisXML API - Lookalike of your brand resolved by internal host</a></td>
+  <td style="text-align:left">High</td>
+  <td style="text-align:left">InitialAccess, ResourceDevelopment</td>
+  <td style="text-align:left"><a href="../tables/whoisxmltyposquatting-cl.html"><code>WhoisXMLTyposquatting_CL</code></a><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-newly-registered-domain-linked-in-delivered-email-bd394636-d5f2-4011-9c94-e2eb9c0fb3b2-39e67e64.html">WhoisXML API - Newly registered domain linked in delivered email</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">InitialAccess, ResourceDevelopment</td>
+  <td style="text-align:left"><a href="../tables/emailevents.html"><code>EmailEvents</code></a><br><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a><br><a href="../tables/whoisxmlnrd-cl.html"><code>WhoisXMLNRD_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-newly-registered-domain-resolved-by-internal-host-d8ff49bd-f76d-43de-8256-bdb84683965b-6e152573.html">WhoisXML API - Newly registered domain resolved by internal host</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl, InitialAccess, ResourceDevelopment</td>
+  <td style="text-align:left"><a href="../tables/whoisxmlnrd-cl.html"><code>WhoisXMLNRD_CL</code></a><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-threat-intelligence-domain-resolved-by-internal-host-01629fe7-a28a-49c3-9ef6-e06fc7af7e83-c3e18bd6.html">WhoisXML API - Threat intelligence domain resolved by internal host</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl, InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/whoisxmlthreatdomains-cl.html"><code>WhoisXMLThreatDomains_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-user-clicked-link-to-newly-registered-domain-b2f6c507-a28a-40d2-a6de-f5482ce484a3-43d556c1.html">WhoisXML API - User clicked link to newly registered domain</a></td>
+  <td style="text-align:left">High</td>
+  <td style="text-align:left">InitialAccess, Execution</td>
+  <td style="text-align:left"><a href="../tables/urlclickevents.html"><code>UrlClickEvents</code></a><br><a href="../tables/whoisxmlnrd-cl.html"><code>WhoisXMLNRD_CL</code></a><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="hunting-queries">Hunting Queries</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-bulk-registration-groups-resolved-from-your-estate-a12e8e34-d2a7-4003-8e01-926e3dd7bb70-426d6333.html">WhoisXML API - Bulk registration groups resolved from your estate</a></td>
+  <td style="text-align:left">ResourceDevelopment, InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/whoisxmltyposquatting-cl.html"><code>WhoisXMLTyposquatting_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-dns-lookups-that-preceded-a-domain%27s-listing-as-newly-registered-eaccce72-968c-43a8-aa51-3f2dc7dd0474-8c0c571e.html">WhoisXML API - DNS lookups that preceded a domain's listing as newly registered</a></td>
+  <td style="text-align:left">CommandAndControl, InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/whoisxmlnrd-cl.html"><code>WhoisXMLNRD_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-lookalikes-of-your-brand-in-the-typosquatting-feed-e472307f-dee6-4a17-9ffa-f2bb9613aa2b-d0f22937.html">WhoisXML API - Lookalikes of your brand in the typosquatting feed</a></td>
+  <td style="text-align:left">ResourceDevelopment</td>
+  <td style="text-align:left"><a href="../tables/whoisxmltyposquatting-cl.html"><code>WhoisXMLTyposquatting_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="watchlists">Watchlists</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxmlbrandkeywords-98ca86c1.html">WhoisXMLBrandKeywords</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxmldomainallowlist-115e3982.html">WhoisXMLDomainAllowlist</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxmlhostingplatforms-3090f3b4.html">WhoisXMLHostingPlatforms</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left">-</td>
+</tr>
+</tbody>
+</table>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/WhoisXML%20API/README.md">WhoisXML API/README.md</a></em></p>
+</blockquote>
+<p>This solution brings three WhoisXML API domain feeds into Microsoft Sentinel and matches them against your own DNS, web proxy, endpoint and email logs:</p>
+<ul>
+<li><strong>Newly Registered Domains 2.0</strong> (NRD): domains registered in the last day or so.</li>
+<li><strong>Threat Intelligence</strong>: domains WhoisXML API lists as malicious, with a threat type.</li>
+<li><strong>Bulk Registration Risk</strong> (typosquatting): groups of similar domains that started to resolve on the same day.</li>
+</ul>
+<p>It installs a codeless data connector, three custom tables, six analytics rules, three hunting queries, two example watchlists and a list of hosting platforms.</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<ul>
+<li>A WhoisXML API key with a subscription to each feed you enable. For Newly Registered Domains 2.0, you also need to know your subscription tier (Lite, Basic, Professional, Enterprise or Ultimate).</li>
+<li>For the rules: the ASIM DNS and Web Session parsers, and Microsoft Defender XDR tables where you have them. Each rule uses only the log sources it names below.</li>
+</ul>
+<h2 id="how-the-connector-works">How the connector works</h2>
+<p>The connector polls WhoisXML API's feed service at <code>feeds-api.whoisxmlapi.com</code> once an hour per feed. Your API key travels in the <code>X-Api-Key</code> header. Before the service returns any rows, it checks your key with WhoisXML API's download server for the exact files those rows come from, so you receive only the feeds and tier your subscription includes. The service does not store your key.</p>
+<p>Each feed is released once a day. Rows usually reach your tables 15 to 90 minutes after WhoisXML API releases them.</p>
+<p><strong>IP allowlist.</strong> If your WhoisXML API account restricts its API key to an IP allowlist, add the feed service's address to that allowlist before you connect. The connector page shows the address. Requests reach WhoisXML API from that address on your behalf, so once it is on your allowlist, anyone who holds your key can retrieve your feeds through this connector. Keep the key secret. WhoisXML API will tell you before the address changes. The feed service's public status page, <code>https://feeds-api.whoisxmlapi.com/v1/status</code>, lists the current addresses and the latest release of each feed.</p>
+<h2 id="connect-change-or-stop-feeds">Connect, change or stop feeds</h2>
+<ol>
+<li>In Microsoft Sentinel, open <strong>Data connectors</strong>, then <strong>WhoisXML API Domain Feeds (via Codeless Connector Framework)</strong>.</li>
+<li>Enter your API key, select the feeds your subscription includes and your Newly Registered Domains 2.0 tier, then select <strong>Connect</strong>.</li>
+</ol>
+<p>The connector page does not read your feed and tier selections back after the page reloads. The <strong>Data received</strong> chart shows one line per feed. To change feeds or tier, or to stop a feed's ingestion, select <strong>Disconnect</strong>, change the selections, then select <strong>Connect</strong>. Disconnecting stops new rows; rows already ingested stay until their retention ends.</p>
+<h2 id="tables">Tables</h2>
+<p><em>[Content truncated...]</em></p>
+<h2 id="release-notes">Release Notes</h2>
+<table>
+<thead>
+<tr>
+  <th><strong>Version</strong></th>
+  <th><strong>Date Modified (DD-MM-YYYY)</strong></th>
+  <th><strong>Change History</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>3.0.0</td>
+  <td>25-11-2026</td>
+  <td>Initial release: CCF data connector for Newly Registered Domains 2.0, Threat Intelligence and Bulk Registration Risk; 6 analytic rules matching them against DNS, web proxy, endpoint and email logs; 3 hunting queries; 3 watchlists.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+
+</div>
+
+</body>
+</html>

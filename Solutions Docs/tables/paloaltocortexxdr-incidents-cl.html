@@ -52,8 +52,8 @@
 <li><a href="#content-items-using-this-table">Content Items</a></li>
 <li><a href="#parsers-using-this-table">Parsers</a></li>
 </ul>
-<h2 id="schema">Schema (37 columns)</h2>
-<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cortex%20XDR%5CData%20Connectors%5CCortexXDR_ccp/table_incidents.json">Connector definition</a></p>
+<h2 id="schema">Schema (38 columns)</h2>
+<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Palo%20Alto%20Cortex%20XDR%5CData%20Connectors%5CCortexXDR_ccp/table_incidents.json">Connector definition</a></p>
 <table id="schema-table">
 <thead>
 <tr>
@@ -66,187 +66,192 @@
 <tr>
   <td style="text-align:left">AlertCategories</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">The alert grouping status.</td>
+  <td style="text-align:left">Alert categories</td>
 </tr>
 <tr>
   <td style="text-align:left">AlertCount</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">The number of alerts regarding the incident.</td>
+  <td style="text-align:left">Alert count</td>
 </tr>
 <tr>
   <td style="text-align:left">AlertsGroupingStatus</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The alert grouping status.</td>
+  <td style="text-align:left">Alerts grouping status</td>
 </tr>
 <tr>
   <td style="text-align:left">AssignedUserMail</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The assigned user mail address.</td>
+  <td style="text-align:left">Assigned user mail</td>
 </tr>
 <tr>
   <td style="text-align:left">assignedUserPrettyName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The assign user display name.</td>
+  <td style="text-align:left">Assigned user pretty name</td>
+</tr>
+<tr>
+  <td style="text-align:left">ConnectorName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Connector name</td>
 </tr>
 <tr>
   <td style="text-align:left">CreationTime</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left">The time which the incident was created.</td>
+  <td style="text-align:left">Creation time</td>
 </tr>
 <tr>
   <td style="text-align:left">CriticalSeverityAlertCount</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">The number of critical severity alerts regarding the incident.</td>
+  <td style="text-align:left">Critical severity alert count</td>
 </tr>
 <tr>
   <td style="text-align:left">Description</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The description of the incident.</td>
+  <td style="text-align:left">Description</td>
 </tr>
 <tr>
   <td style="text-align:left">DetectionTime</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left">The time which the incident was detected.</td>
+  <td style="text-align:left">Detection time</td>
 </tr>
 <tr>
   <td style="text-align:left">HighSeverityAlertCount</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">The number of high severity alerts regarding the incident.</td>
+  <td style="text-align:left">High severity alert count</td>
 </tr>
 <tr>
   <td style="text-align:left">HostCount</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">The host count regarding the incident.</td>
+  <td style="text-align:left">Host count</td>
 </tr>
 <tr>
   <td style="text-align:left">Hosts</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">The hosts regarding the incident.</td>
+  <td style="text-align:left">Hosts</td>
 </tr>
 <tr>
   <td style="text-align:left">IncidentId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The unique identifier for the incident.</td>
+  <td style="text-align:left">Incident id</td>
 </tr>
 <tr>
   <td style="text-align:left">IncidentName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The name of the incident</td>
+  <td style="text-align:left">Incident name</td>
 </tr>
 <tr>
   <td style="text-align:left">IncidentSources</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">The sources regarding the incident.</td>
+  <td style="text-align:left">Incident sources</td>
 </tr>
 <tr>
   <td style="text-align:left">LowSeverityAlertCount</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">The number of low severity alerts regarding the incident.</td>
+  <td style="text-align:left">Low severity alert count</td>
 </tr>
 <tr>
   <td style="text-align:left">ManualDescription</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Any comments associated with the event.</td>
+  <td style="text-align:left">Manual description</td>
 </tr>
 <tr>
   <td style="text-align:left">ManualScore</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">The manual score of the incident.</td>
+  <td style="text-align:left">Manual score</td>
 </tr>
 <tr>
   <td style="text-align:left">ManualSeverity</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The severity applied manually regarding the incident.</td>
+  <td style="text-align:left">Manual severity</td>
 </tr>
 <tr>
   <td style="text-align:left">MedSeverityAlertCount</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">The number of medium severity alerts regarding the incident.</td>
+  <td style="text-align:left">Med severity alert count</td>
 </tr>
 <tr>
   <td style="text-align:left">MitreTacticsIdsAndNames</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">Mitre tactics ids and names.</td>
+  <td style="text-align:left">Mitre tactics ids and names</td>
 </tr>
 <tr>
   <td style="text-align:left">MitreTechniquesIdsAndNames</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">Mitre techniques ids and names.</td>
+  <td style="text-align:left">Mitre techniques ids and names</td>
 </tr>
 <tr>
   <td style="text-align:left">ModificationTime</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left">The time which the incident was updated.</td>
+  <td style="text-align:left">Modification time</td>
 </tr>
 <tr>
   <td style="text-align:left">Notes</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The notes regarding the incident.</td>
+  <td style="text-align:left">Notes</td>
 </tr>
 <tr>
   <td style="text-align:left">OriginalTags</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">The original tags of the incident.</td>
+  <td style="text-align:left">Original tags</td>
 </tr>
 <tr>
   <td style="text-align:left">ResolveComment</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The resolve comment writen in the incident.</td>
+  <td style="text-align:left">Resolve comment</td>
 </tr>
 <tr>
   <td style="text-align:left">ResolvedTimestamp</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left">The timestemp when the incident has been resolved.</td>
+  <td style="text-align:left">Resolved timestamp</td>
 </tr>
 <tr>
   <td style="text-align:left">RuleBasedScore</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">The rule base score of the incident.</td>
+  <td style="text-align:left">Rule based score</td>
 </tr>
 <tr>
   <td style="text-align:left">Severity</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The severity of the incident.</td>
+  <td style="text-align:left">Severity</td>
 </tr>
 <tr>
   <td style="text-align:left">Starred</td>
   <td style="text-align:left">bool</td>
-  <td style="text-align:left">Is the incident starred.</td>
+  <td style="text-align:left">Starred</td>
 </tr>
 <tr>
   <td style="text-align:left">Status</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The status of the incident.</td>
+  <td style="text-align:left">Status</td>
 </tr>
 <tr>
   <td style="text-align:left">Tags</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">The tags of the incident.</td>
+  <td style="text-align:left">Tags</td>
 </tr>
 <tr>
   <td style="text-align:left">TimeGenerated</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left">The timestamp (UTC) reflecting the time in which the event was generated.</td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left">UserCount</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">The user count regarding the incident.</td>
+  <td style="text-align:left">User count</td>
 </tr>
 <tr>
   <td style="text-align:left">Users</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">Any comments associated with the event.</td>
+  <td style="text-align:left">Users</td>
 </tr>
 <tr>
   <td style="text-align:left">WildfireHits</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">The wild fire hits.</td>
+  <td style="text-align:left">Wildfire hits</td>
 </tr>
 <tr>
   <td style="text-align:left">XdrUrl</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The link of the incident.</td>
+  <td style="text-align:left">Xdr url</td>
 </tr>
 </tbody>
 </table>
@@ -255,13 +260,12 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference">Data Source Schema Reference</a></li>
 </ul>
-<h2 id="solutions">Solutions (2)</h2>
+<h2 id="solutions">Solutions (1)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
-<li><a href="../solutions/cortex-xdr.html">Cortex XDR</a></li>
 <li><a href="../solutions/palo-alto-cortex-xdr.html">Palo Alto Cortex XDR</a></li>
 </ul>
-<h2 id="connectors">Connectors (2)</h2>
+<h2 id="connectors">Connectors (1)</h2>
 <p>This table is ingested by the following connectors:</p>
 <table>
 <thead>
@@ -272,41 +276,14 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../connectors/cortexxdrdataconnector.html">Palo Alto Cortex XDR</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../connectors/cortexxdrincidents.html">Cortex XDR - Incidents</a></td>
+  <td style="text-align:left"><a href="../connectors/cortexxdrdataconnector.html">Palo Alto Cortex XDR (via Codeless Connector Framework)</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (6)</h2>
-<h3 id="analytic-rules">Analytic Rules (6)</h3>
-<p><strong>In solution <a href="../solutions/cortex-xdr.html">Cortex XDR</a>:</strong></p>
-<table>
-<thead>
-<tr>
-  <th style="text-align:left">Analytic Rule</th>
-  <th style="text-align:left">Selection Criteria</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:left"><a href="../content/cortex-xdr-cortex-xdr-incident-high-f96728eb-9802-4522-b715-47fb66c2ecf5-bb6320e4.html">Cortex XDR Incident - High</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/cortex-xdr-cortex-xdr-incident-low-1426bbcf-a9ae-4aa5-9da6-abbf48f04115-5efdbb9e.html">Cortex XDR Incident - Low</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/cortex-xdr-cortex-xdr-incident-medium-2b05823b-ee15-4b92-a642-b13170e37c35-674c5fb1.html">Cortex XDR Incident - Medium</a></td>
-  <td style="text-align:left"></td>
-</tr>
-</tbody>
-</table>
+<h2 id="content-items-using-this-table">Content Items Using This Table (3)</h2>
+<h3 id="analytic-rules">Analytic Rules (3)</h3>
 <p><strong>In solution <a href="../solutions/palo-alto-cortex-xdr.html">Palo Alto Cortex XDR</a>:</strong></p>
 <table>
 <thead>
@@ -330,8 +307,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="parsers-using-this-table">Parsers Using This Table (2)</h2>
-<h3 id="other-parsers">Other Parsers (2)</h3>
+<h2 id="parsers-using-this-table">Parsers Using This Table (1)</h2>
+<h3 id="other-parsers">Other Parsers (1)</h3>
 <table>
 <thead>
 <tr>
@@ -341,11 +318,6 @@
 </tr>
 </thead>
 <tbody>
-<tr>
-  <td style="text-align:left"><a href="../parsers/cortexxdr-incidents-cl.html">CortexXDR_Incidents_CL</a></td>
-  <td style="text-align:left"><a href="../solutions/cortex-xdr.html">Cortex XDR</a></td>
-  <td style="text-align:left"></td>
-</tr>
 <tr>
   <td style="text-align:left"><a href="../parsers/paloaltocortexxdr-incidents.html">PaloAltoCortexXDR_Incidents</a></td>
   <td style="text-align:left"><a href="../solutions/palo-alto-cortex-xdr.html">Palo Alto Cortex XDR</a></td>

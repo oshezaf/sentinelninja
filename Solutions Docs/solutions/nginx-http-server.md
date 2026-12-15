@@ -16,11 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Network,Networking,DevOps |
-| **Version** | 3.0.1 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2021-12-16 |
+| **Last Updated** | 2026-11-04 |
 | **Solution Folder** | [NGINX HTTP Server](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/NGINX%20HTTP%20Server) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-nginx) · Popularity: 🔵 Medium (75%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-nginx) · Popularity: 🔵 Medium (60%) |
 | **Pre-requisites** | [CustomLogsAma](customlogsama.md) |
 
 The [NGINX](https://nginx.org/) HTTP Server data connector provides the capability to ingest [NGINX HTTP Server](https://nginx.org/#basic_http_features) events into Microsoft Sentinel. Refer to [NGINX Logs documentation](https://nginx.org/en/docs/http/ngx_http_log_module.html) for more information.
@@ -142,6 +143,7 @@ This solution includes **22 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                          |
 |-------------|--------------------------------|---------------------------------------------|
+| 3.2.2       |  02-11-2026                    | Added Defender XDR **Custom Detections** and **XDR Workbook** for NGINX HTTP Server migration, and repackaged the V3.1 solution. |
 | 3.0.1       |  13-12-2024                    | Removed Deprecated **Data connector**       |
 | 3.0.0       |  08-08-2024                    | Deprecating data connectors                 |
 

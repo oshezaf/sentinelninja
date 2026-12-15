@@ -31,7 +31,7 @@ Reference for Operation table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Computer | string | Name of a physical or virtual machine having membership with Log Analytics agent. |
@@ -45,7 +45,7 @@ Reference for Operation table in Azure Monitor Logs.
 | OperationStatus | string | Operation status description. Ccommon values include Warning Succeeded Failed Error. |
 | Solution | string | Name of the managed solution that produced the record. Can also include other sources such as RestAPI. |
 | SourceComputerId | string | Unique GUID identifier for a computer. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TimeGenerated | datetime | Date and time that the record was created. |
 | Type | string | The name of the table |
 
@@ -55,12 +55,13 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Operation Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/operation)
 
-## Solutions (13)
+## Solutions (14)
 
 This table is used by the following solutions:
 
 - [AirlockDigital](../solutions/airlockdigital.md)
 - [Azure SQL Database solution for sentinel](../solutions/azure-sql-database-solution-for-sentinel.md)
+- [BigID](../solutions/bigid.md)
 - [DPDP Compliance](../solutions/dpdp-compliance.md)
 - [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md)
 - [Global Secure Access](../solutions/global-secure-access.md)
@@ -75,7 +76,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (28)
+## Content Items Using This Table (29)
 
 ### Analytic Rules (1)
 
@@ -94,7 +95,7 @@ This table is used by the following solutions:
 | [Permutations on logon attempts by UserPrincipalNames indicating potential brute force](../content/standalone-content-permutations-on-logon-attempts-by-userprincipalnames-indicating-potential-brute-force-472e83d6-ccec-47b8-b1cd-75500f936981-b5d1e233.md) |  |
 | [User Granted Access and created resources](../content/standalone-content-user-granted-access-and-created-resources-b6baa3bb-a231-4e50-8ad1-4e28a958a0d3-539e3d9e.md) |  |
 
-### Workbooks (25)
+### Workbooks (26)
 
 **In solution [AirlockDigital](../solutions/airlockdigital.md):**
 
@@ -107,6 +108,12 @@ This table is used by the following solutions:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [Workbook-AzureSQLSecurity](../content/azure-sql-database-solution-for-sentinel-workbook-azuresqlsecurity-2448278c.md) |  |
+
+**In solution [BigID](../solutions/bigid.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [BigIDDSPMOverview](../content/bigid-bigiddspmoverview-bc448c44.md) |  |
 
 **In solution [DPDP Compliance](../solutions/dpdp-compliance.md):**
 

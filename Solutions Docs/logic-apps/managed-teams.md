@@ -7,8 +7,8 @@
 | Attribute | Value |
 |:----------|:------|
 | **Type** | Managed |
-| **Playbooks using** | 103 |
-| **Solutions** | 34 |
+| **Playbooks using** | 110 |
+| **Solutions** | 38 |
 | **Microsoft Learn** | [View Documentation](https://learn.microsoft.com/en-us/connectors/teams/) |
 
 ## Playbooks Using This Connector
@@ -79,6 +79,10 @@
 | [Prompt Okta user](../content/okta-single-sign-on-prompt-okta-user-beec822e.md) | [Okta Single Sign-On](../solutions/okta-single-sign-on.md) | 1 | 0 |
 | [Prompt User - Alert](../content/microsoft-entra-id-prompt-user-alert-4762e6ab.md) | [Microsoft Entra ID](../solutions/microsoft-entra-id.md) | 1 | 1 |
 | [Prompt User - Incident](../content/microsoft-entra-id-prompt-user-incident-2db81db3.md) | [Microsoft Entra ID](../solutions/microsoft-entra-id.md) | 1 | 1 |
+| [QCrypton PQC Engine — notify on policy block or vulnerable algorithm alert](../content/qcryptonpqcengine-qcrypton-pqc-engine-—-notify-on-policy-block-or-vulnerable-algorithm-alert-25f0a69c.md) | [QCryptonPQCEngine](../solutions/qcryptonpqcengine.md) | 1 | 1 |
+| [QCrypton PQC Proxy — notify on PQC downgrade or certificate alert](../content/qcryptonpqcproxy-qcrypton-pqc-proxy-—-notify-on-pqc-downgrade-or-certificate-alert-b7949603.md) | [QCryptonPQCProxy](../solutions/qcryptonpqcproxy.md) | 1 | 1 |
+| [QCrypton PQC Scanner Agent — notify on vulnerable appliance finding](../content/qcryptonpqcscanneragent-qcrypton-pqc-scanner-agent-—-notify-on-vulnerable-appliance-finding-f0a85a74.md) | [QCryptonPQCScannerAgent](../solutions/qcryptonpqcscanneragent.md) | 1 | 1 |
+| [QCrypton PQC VPN Overlay — notify on handshake failure or policy block](../content/qcryptonpqcvpnoverlay-qcrypton-pqc-vpn-overlay-—-notify-on-handshake-failure-or-policy-block-fc8d01c1.md) | [QCryptonPQCVPNOverlay](../solutions/qcryptonpqcvpnoverlay.md) | 1 | 1 |
 | [QCrypton PQC — notify on new vulnerable finding](../content/qcryptonpqcscanner-qcrypton-pqc-—-notify-on-new-vulnerable-finding-91da7c15.md) | [QCryptonPQCScanner](../solutions/qcryptonpqcscanner.md) | 1 | 1 |
 | [Rapid7 Insight VM - Run scan](../content/rapid7insightvm-rapid7-insight-vm-run-scan-939c1740.md) | [Rapid7InsightVM](../solutions/rapid7insightvm.md) | 1 | 0 |
 | [Remediate assets on prisma cloud](../content/paloaltoprismacloud-remediate-assets-on-prisma-cloud-25186c76.md) | [PaloAltoPrismaCloud](../solutions/paloaltoprismacloud.md) | 1 | 3 |
@@ -87,8 +91,11 @@
 | [Rubrik Advanced Threat Hunt](../content/rubriksecuritycloud-rubrik-advanced-threat-hunt-f99aa45a.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
 | [Rubrik Anomaly Generate Downloadable Link](../content/rubriksecuritycloud-rubrik-anomaly-generate-downloadable-link-81d9c2dd.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
 | [Rubrik Anomaly Incident Response](../content/rubriksecuritycloud-rubrik-anomaly-incident-response-1cd87630.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
+| [Rubrik DSPM Violation Remediation](../content/rubriksecuritycloud-rubrik-dspm-violation-remediation-dd445d4a.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 3 |
 | [Rubrik File Object Context Analysis](../content/rubriksecuritycloud-rubrik-file-object-context-analysis-30d5a377.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
 | [Rubrik Fileset Ransomware Discovery](../content/rubriksecuritycloud-rubrik-fileset-ransomware-discovery-b9e9d03e.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
+| [Rubrik IR Violation](../content/rubriksecuritycloud-rubrik-ir-violation-35c16a06.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 1 |
+| [Rubrik Quarantine Files](../content/rubriksecuritycloud-rubrik-quarantine-files-2c378d2b.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
 | [Rubrik Ransomware Discovery and File Recovery](../content/rubriksecuritycloud-rubrik-ransomware-discovery-and-file-recovery-ed889b97.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
 | [Rubrik Ransomware Discovery and VM Recovery](../content/rubriksecuritycloud-rubrik-ransomware-discovery-and-vm-recovery-d3cd3154.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
 | [Rubrik Turbo Threat Hunt](../content/rubriksecuritycloud-rubrik-turbo-threat-hunt-1e54eed3.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |

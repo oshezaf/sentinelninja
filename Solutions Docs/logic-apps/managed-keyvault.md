@@ -7,8 +7,8 @@
 | Attribute | Value |
 |:----------|:------|
 | **Type** | Managed |
-| **Playbooks using** | 171 |
-| **Solutions** | 28 |
+| **Playbooks using** | 192 |
+| **Solutions** | 31 |
 | **Microsoft Learn** | [View Documentation](https://learn.microsoft.com/en-us/connectors/keyvault/) |
 
 ## Playbooks Using This Connector
@@ -99,6 +99,8 @@
 | [Enrich Dynatrace Application Security Attack with related Microsoft Defender XDR insights](../content/dynatrace-enrich-dynatrace-application-security-attack-with-related-microsoft-defender-xdr-insights-92196b5f.md) | [Dynatrace](../solutions/dynatrace.md) | 1 | 1 |
 | [Enrich Dynatrace Application Security Attack with related Microsoft Sentinel Security Alerts](../content/dynatrace-enrich-dynatrace-application-security-attack-with-related-microsoft-sentinel-security-alerts-55a24730.md) | [Dynatrace](../solutions/dynatrace.md) | 1 | 1 |
 | [Enrich file hash entities - Intezer Analyze](../content/standalone-content-enrich-file-hash-entities-intezer-analyze-de32bdd5.md) | 📄 Standalone | 1 | 1 |
+| [Enrich incident with Privara Unmask](../content/privara-unmask-enrich-incident-with-privara-unmask-3845769c.md) | [Privara Unmask](../solutions/privara-unmask.md) | 1 | 1 |
+| [Enrich incident with the TAJ APPS Android C2 Feed](../content/taj-apps-android-c2-feed-enrich-incident-with-the-taj-apps-android-c2-feed-9f35ff81.md) | [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) | 1 | 1 |
 | [Fetch IP Details From Entrust](../content/entrust-identity-as-service-fetch-ip-details-from-entrust-00a3a40f.md) | [Entrust identity as Service](../solutions/entrust-identity-as-service.md) | 0 | 1 |
 | [Fetch IP Details From Entrust - Entity](../content/entrust-identity-as-service-fetch-ip-details-from-entrust-entity-2644ec86.md) | [Entrust identity as Service](../solutions/entrust-identity-as-service.md) | 0 | 1 |
 | [Fetch Security Posture from Prisma Cloud](../content/paloaltoprismacloud-fetch-security-posture-from-prisma-cloud-f913dc33.md) | [PaloAltoPrismaCloud](../solutions/paloaltoprismacloud.md) | 0 | 1 |
@@ -116,6 +118,7 @@
 | [Google Threat Intelligence - URLScan Entity Enrichment](../content/google-threat-intelligence-google-threat-intelligence-urlscan-entity-enrichment-b9dab17e.md) | [Google Threat Intelligence](../solutions/google-threat-intelligence.md) | 1 | 1 |
 | [Google Threat Intelligence - URLScan Incident Enrichment](../content/google-threat-intelligence-google-threat-intelligence-urlscan-incident-enrichment-a6d3049c.md) | [Google Threat Intelligence](../solutions/google-threat-intelligence.md) | 1 | 1 |
 | [Google Threat Intelligence - Vulnerability Enrichment](../content/google-threat-intelligence-google-threat-intelligence-vulnerability-enrichment-94284269.md) | [Google Threat Intelligence](../solutions/google-threat-intelligence.md) | 1 | 1 |
+| [Import Privara Unmask C2 to Threat Intelligence](../content/privara-unmask-import-privara-unmask-c2-to-threat-intelligence-124acd81.md) | [Privara Unmask](../solutions/privara-unmask.md) | 1 | 1 |
 | [Ingest Microsoft Defender XDR insights into Dynatrace](../content/dynatrace-ingest-microsoft-defender-xdr-insights-into-dynatrace-d6ce2895.md) | [Dynatrace](../solutions/dynatrace.md) | 1 | 1 |
 | [Ingest Microsoft Sentinel Security Alerts into Dynatrace](../content/dynatrace-ingest-microsoft-sentinel-security-alerts-into-dynatrace-c03a9bfe.md) | [Dynatrace](../solutions/dynatrace.md) | 1 | 1 |
 | [Intel 471 Malware Intelligence to Sentinel](../content/intel471-intel-471-malware-intelligence-to-sentinel-ba1ab213.md) | [Intel471](../solutions/intel471.md) | 1 | 2 |
@@ -126,6 +129,21 @@
 | [O365 - Block Spam Domain](../content/microsoft-defender-for-office-365-o365-block-spam-domain-87d2a630.md) | [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md) | 0 | 1 |
 | [O365 - Block Suspicious Sender](../content/microsoft-defender-for-office-365-o365-block-suspicious-sender-a4f1718c.md) | [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md) | 0 | 1 |
 | [O365 - Delete All Malicious Inbox Rule](../content/microsoft-defender-for-office-365-o365-delete-all-malicious-inbox-rule-c33bc467.md) | [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md) | 0 | 1 |
+| [PolySwarm - Check Quota](../content/polyswarm-polyswarm-check-quota-33cea5fd.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
+| [PolySwarm - Domain Association Enrichment - Entity Triggered](../content/polyswarm-polyswarm-domain-association-enrichment-entity-triggered-c7d77589.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
+| [PolySwarm - Domain Association Enrichment - Incident Triggered](../content/polyswarm-polyswarm-domain-association-enrichment-incident-triggered-b277aeb4.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
+| [PolySwarm - FileHash Enrichment - Entity Triggered](../content/polyswarm-polyswarm-filehash-enrichment-entity-triggered-b46651be.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
+| [PolySwarm - FileHash Enrichment - Incident Triggered](../content/polyswarm-polyswarm-filehash-enrichment-incident-triggered-125af72c.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
+| [PolySwarm - IP Association Enrichment - Entity Triggered](../content/polyswarm-polyswarm-ip-association-enrichment-entity-triggered-a5f8a12e.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
+| [PolySwarm - IP Association Enrichment - Incident Triggered](../content/polyswarm-polyswarm-ip-association-enrichment-incident-triggered-981206d1.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
+| [PolySwarm - Sandbox Defender File Detonation - Entity Triggered (Preview)](../content/polyswarm-polyswarm-sandbox-defender-file-detonation-entity-triggered-preview-0329075f.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
+| [PolySwarm - Sandbox Defender File Detonation - Incident Triggered (Preview)](../content/polyswarm-polyswarm-sandbox-defender-file-detonation-incident-triggered-preview-5e36130f.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
+| [PolySwarm - Sandbox Outlook Attachment Detonation - Incident Triggered (Preview)](../content/polyswarm-polyswarm-sandbox-outlook-attachment-detonation-incident-triggered-preview-2a2faac0.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
+| [PolySwarm - Sandbox Storage Blob Detonation - Incident Triggered](../content/polyswarm-polyswarm-sandbox-storage-blob-detonation-incident-triggered-9b61906e.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
+| [PolySwarm - Sandbox URL Detonation - Entity Triggered](../content/polyswarm-polyswarm-sandbox-url-detonation-entity-triggered-31225268.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
+| [PolySwarm - Sandbox URL Detonation - Incident Triggered](../content/polyswarm-polyswarm-sandbox-url-detonation-incident-triggered-99b9209a.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
+| [PolySwarm - URL Enrichment - Entity Triggered](../content/polyswarm-polyswarm-url-enrichment-entity-triggered-577ff949.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
+| [PolySwarm - URL Enrichment - Incident Triggered](../content/polyswarm-polyswarm-url-enrichment-incident-triggered-270d0d95.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
 | [Pure Storage FlashBlade File System Snapshot](../content/pure-storage-pure-storage-flashblade-file-system-snapshot-2cf3736e.md) | [Pure Storage](../solutions/pure-storage.md) | 1 | 2 |
 | [Pure Storage Protection Group Snapshot](../content/pure-storage-pure-storage-protection-group-snapshot-9fcd6aff.md) | [Pure Storage](../solutions/pure-storage.md) | 1 | 2 |
 | [Pure Storage User Deletion](../content/pure-storage-pure-storage-user-deletion-9d7757a4.md) | [Pure Storage](../solutions/pure-storage.md) | 1 | 1 |
@@ -137,9 +155,12 @@
 | [Rubrik Advanced Threat Hunt](../content/rubriksecuritycloud-rubrik-advanced-threat-hunt-f99aa45a.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 2 |
 | [Rubrik Anomaly Analysis](../content/rubriksecuritycloud-rubrik-anomaly-analysis-bb96264b.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
 | [Rubrik Data Object Discovery](../content/rubriksecuritycloud-rubrik-data-object-discovery-a4b676ba.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
+| [Rubrik DSPM Violation Remediation](../content/rubriksecuritycloud-rubrik-dspm-violation-remediation-dd445d4a.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 2 |
 | [Rubrik File Object Context Analysis](../content/rubriksecuritycloud-rubrik-file-object-context-analysis-30d5a377.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 2 |
 | [Rubrik IOC Scan](../content/rubriksecuritycloud-rubrik-ioc-scan-bb9c8030.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
+| [Rubrik IR Violation](../content/rubriksecuritycloud-rubrik-ir-violation-35c16a06.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 2 |
 | [Rubrik Poll Async Result](../content/rubriksecuritycloud-rubrik-poll-async-result-e7e4eb05.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
+| [Rubrik Quarantine Files](../content/rubriksecuritycloud-rubrik-quarantine-files-2c378d2b.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 2 |
 | [Rubrik Ransomware Discovery and File Recovery](../content/rubriksecuritycloud-rubrik-ransomware-discovery-and-file-recovery-ed889b97.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
 | [Rubrik Ransomware Discovery and VM Recovery](../content/rubriksecuritycloud-rubrik-ransomware-discovery-and-vm-recovery-d3cd3154.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
 | [Rubrik Turbo Threat Hunt](../content/rubriksecuritycloud-rubrik-turbo-threat-hunt-1e54eed3.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 2 |

@@ -16,12 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Storage,Application |
-| **Version** | 3.1.7 |
+| **Version** | 3.2.0 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-05-20 |
 | **Last Updated** | 2026-10-28 |
 | **Solution Folder** | [Box](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Box) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-box) · Rating: ★☆☆☆☆ 1.0/5 (1 ratings) · Popularity: 🔵 Medium (76%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-box) · Rating: ★☆☆☆☆ 1.0/5 (1 ratings) · Popularity: 🟡 Low (47%) |
 
 The [Box](https://developer.box.com/guides/events/enterprise-events/for-enterprise/) solution connector provides the capability to ingest [Box enterprise's events](https://developer.box.com/guides/events/#admin-events) into Microsoft Sentinel using the Box REST API 
  
@@ -76,7 +76,7 @@ This solution includes **22 content item(s)**:
 
 | Name | Severity | Tactics | Tables Used |
 |:-----|:---------|:--------|:------------|
-| [Box - Abmormal user activity](../content/box-box-abmormal-user-activity-1139230c-cf10-45db-b616-fed0d1415c05-d050017d.md) | Medium | Collection | [`BoxEventsV2_CL`](../tables/boxeventsv2-cl.md)<br>[`BoxEvents_CL`](../tables/boxevents-cl.md) |
+| [Box - Abnormal user activity](../content/box-box-abnormal-user-activity-1139230c-cf10-45db-b616-fed0d1415c05-778df172.md) | Medium | Collection | [`BoxEventsV2_CL`](../tables/boxeventsv2-cl.md)<br>[`BoxEvents_CL`](../tables/boxevents-cl.md) |
 | [Box - Executable file in folder](../content/box-box-executable-file-in-folder-b91ec98d-5747-45c8-b2f6-a07bf47068f0-524e216a.md) | Medium | InitialAccess | [`BoxEventsV2_CL`](../tables/boxeventsv2-cl.md)<br>[`BoxEvents_CL`](../tables/boxevents-cl.md) |
 | [Box - File containing sensitive data](../content/box-box-file-containing-sensitive-data-266746ae-5eaf-4068-a980-5d630f435c46-bb951f6a.md) | Medium | Exfiltration | [`BoxEventsV2_CL`](../tables/boxeventsv2-cl.md)<br>[`BoxEvents_CL`](../tables/boxevents-cl.md) |
 | [Box - Forbidden file type downloaded](../content/box-box-forbidden-file-type-downloaded-8889e69c-2161-412a-94a6-76c1b2d9daa7-190c2323.md) | Medium | InitialAccess | [`BoxEventsV2_CL`](../tables/boxeventsv2-cl.md)<br>[`BoxEvents_CL`](../tables/boxevents-cl.md) |
@@ -118,6 +118,9 @@ This solution includes **22 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                 |
 |-------------|--------------------------------|--------------------------------------------------------------------|
+| 3.2.0       | 10-12-2026                     | Added multi-enterprise support to the Box CCF Data Connector with independent connections and Enterprise ID attribution for new connections; existing connections continue collecting unchanged. The connection pane submits client credentials directly and uses the Add connection button label. |
+| 3.1.9       | 07-12-2026                     | Fixed **CCF Data Connector** Enterprise ID parameterization during OAuth2 authentication and aligned the DCR session_id type with the BoxEventsV2_CL destination table schema. |
+| 3.1.8       | 02-12-2026                     | Updated **Analytic Rule** Box - Abnormal user activity so it compares each user's last hour with their own hourly baseline over the previous 14 days. |
 | 3.1.7       | 19-10-2026                     | Updated rule to compare the new user's email domain with the corporate domain from SrcUserUpn, normalizing both to lowercase. |
 | 3.1.6       | 11-08-2026                     | Added top-level action_by ingestion and exposed recorded_at through the parser. |
 | 3.1.5       | 09-07-2026                     | Updated **Parser** and **CCF Data Connector** DCR. |

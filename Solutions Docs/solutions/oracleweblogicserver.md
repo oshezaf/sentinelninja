@@ -16,11 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | IT Operations |
-| **Version** | 3.0.2 |
+| **Version** | 3.2.3 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-01-06 |
+| **Last Updated** | 2026-11-03 |
 | **Solution Folder** | [OracleWebLogicServer](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/OracleWebLogicServer) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-oracleweblogicserver) · Popularity: 🔵 Medium (76%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-oracleweblogicserver) · Popularity: ⚪ Very Low (0%) |
 | **Pre-requisites** | [CustomLogsAma](customlogsama.md) |
 
 The [Oracle](https://www.oracle.com/index.html) WebLogic Server solution for Microsoft Sentinel provides the capability to ingest [Oracle Web Logic Server](https://docs.oracle.com/en/middleware/standalone/weblogic-server/index.html) events into Microsoft Sentinel. Oracle WebLogic Server is a server for building and deploying enterprise Java EE applications with support for new features for lowering cost of operations, improving performance, enhancing scalability, and supporting the Oracle Applications portfolio.
@@ -75,7 +76,7 @@ This solution uses **16 table(s)**:
 | [`PostgreSQL_CL`](../tables/postgresql-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`SecurityBridgeLogs_CL`](../tables/securitybridgelogs-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`SquidProxy_CL`](../tables/squidproxy-cl.md) 🔶 | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
-| [`Tomcat_CL`](../tables/tomcat-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | Workbooks |
+| [`Tomcat_CL`](../tables/tomcat-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`VectraStream_CL`](../tables/vectrastream-cl.md) 🔶 | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`ZPA_CL`](../tables/zpa-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
@@ -130,7 +131,7 @@ This solution includes **22 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [OracleWorkbook](../content/oracleweblogicserver-oracleworkbook-2039f357.md) | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md)<br>[`Tomcat_CL`](../tables/tomcat-cl.md) |
+| [OracleWorkbook](../content/oracleweblogicserver-oracleworkbook-2039f357.md) | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) |
 
 ### Parsers
 
@@ -142,6 +143,7 @@ This solution includes **22 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                           |
 |-------------|--------------------------------|------------------------------------------------------------------------------|
+| 3.2.3       | 17-04-2026                     | Added **XDR Detections** and **XDR Workbooks** and repackaged **Solution** for Defender XDR migration |
 | 3.0.2       | 23-12-2024                     | Removed Deprecated **Data connector**                                        |
 | 3.0.1       | 09-08-2024                     | Deprecating data connectors                                                  |
 | 3.0.0       | 15-12-2023                     | Updated the **Parser** field TreadId to ThreadId                             |

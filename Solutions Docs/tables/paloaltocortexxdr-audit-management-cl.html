@@ -50,8 +50,8 @@
 <li><a href="#solutions">Solutions</a></li>
 <li><a href="#connectors">Connectors</a></li>
 </ul>
-<h2 id="schema">Schema (19 columns)</h2>
-<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cortex%20XDR%5CData%20Connectors%5CCortexXDR_ccp/table_managment.json">Connector definition</a></p>
+<h2 id="schema">Schema (20 columns)</h2>
+<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Palo%20Alto%20Cortex%20XDR%5CData%20Connectors%5CCortexXDR_ccp/table_managment.json">Connector definition</a></p>
 <table id="schema-table">
 <thead>
 <tr>
@@ -64,97 +64,102 @@
 <tr>
   <td style="text-align:left">AuditAssetJSON</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">JSON object containing the audit asset details</td>
+  <td style="text-align:left">Audit asset json</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditAssetNames</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Names of the assets involved in the audit</td>
+  <td style="text-align:left">Audit asset names</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditCaseId</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">Case ID related to the audit event</td>
+  <td style="text-align:left">Audit case id</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditDescription</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Description of the audit event</td>
+  <td style="text-align:left">Audit description</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditEntity</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Entity type associated with the audit event</td>
+  <td style="text-align:left">Audit entity</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditEntitySubtype</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Subtype of the audit entity (e.g., Login)</td>
+  <td style="text-align:left">Audit entity subtype</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditHostName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Host name associated with the audit event</td>
+  <td style="text-align:left">Audit host name</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditId</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">Unique identifier for the audit event</td>
+  <td style="text-align:left">Audit id</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditInsertTime</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left">Time when the audit record was inserted into the system.</td>
+  <td style="text-align:left">Audit insert time</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditOwnerEmail</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Email address of the audit owner</td>
+  <td style="text-align:left">Audit owner email</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditOwnerName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Name of the owner who initiated the audit event</td>
+  <td style="text-align:left">Audit owner name</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditReason</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Reason for the audit event</td>
+  <td style="text-align:left">Audit reason</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditResult</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Result of the audit event (e.g., SUCCESS)</td>
+  <td style="text-align:left">Audit result</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditSessionId</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">Session ID related to the audit event</td>
+  <td style="text-align:left">Audit session id</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditSeverity</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The Severity of the Audit log.</td>
+  <td style="text-align:left">Audit severity</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditSourceIp</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The source Ip of the audit log.</td>
+  <td style="text-align:left">Audit source ip</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditUserAgent</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The User Agent of the audit user.</td>
+  <td style="text-align:left">Audit user agent</td>
 </tr>
 <tr>
   <td style="text-align:left">AuditUserRoles</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">The roles of the audit user.</td>
+  <td style="text-align:left">Audit user roles</td>
+</tr>
+<tr>
+  <td style="text-align:left">ConnectorName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Connector name</td>
 </tr>
 <tr>
   <td style="text-align:left">TimeGenerated</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left">The time when the record was generated</td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -163,10 +168,9 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference">Data Source Schema Reference</a></li>
 </ul>
-<h2 id="solutions">Solutions (2)</h2>
+<h2 id="solutions">Solutions (1)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
-<li><a href="../solutions/cortex-xdr.html">Cortex XDR</a></li>
 <li><a href="../solutions/palo-alto-cortex-xdr.html">Palo Alto Cortex XDR</a></li>
 </ul>
 <h2 id="connectors">Connectors (1)</h2>
@@ -180,7 +184,7 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../connectors/cortexxdrdataconnector.html">Palo Alto Cortex XDR</a></td>
+  <td style="text-align:left"><a href="../connectors/cortexxdrdataconnector.html">Palo Alto Cortex XDR (via Codeless Connector Framework)</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>

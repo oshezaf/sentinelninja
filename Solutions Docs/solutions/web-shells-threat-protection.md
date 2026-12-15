@@ -14,18 +14,19 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com/](https://support.microsoft.com/) |
 | **Categories** | Security - Threat Protection |
-| **Version** | 3.0.4 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-05-22 |
+| **Last Updated** | 2026-11-02 |
 | **Solution Folder** | [Web Shells Threat Protection](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Web%20Shells%20Threat%20Protection) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-webshellsthreatprotection) · Popularity: 🟡 Low (43%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-webshellsthreatprotection) · Popularity: ⚪ Very Low (0%) |
 | **Pre-requisites** | [Microsoft Defender XDR](microsoft-defender-xdr.md), [Windows Security Events](windows-security-events.md), [Azure Web Application Firewall (WAF)](azure-web-application-firewall-waf.md) |
 
 The Web Shells Threat Protection solution contains security content that helps proactive and reactive detection of Web Shells used by attackers. Web Shells are malicious scripts that attackers use to compromise internet facing servers. These are commonly used as a backdoor into the targeted web applications and servers. Microsoft Security Research has highlighted the threat, usage and detection of Web Shells in an enterprise environment in the following blogs: 
 
- - [Web shell attacks continue to rise](https://www.microsoft.com/en-us/security/blog/2021/02/11/web-shell-attacks-continue-to-rise/) 
+ - [Web shell attacks continue to rise](https://www.microsoft.com/security/blog/2021/02/11/web-shell-attacks-continue-to-rise/) 
 
- - [Analyzing attacks taking advantage of the Exchange Server vulnerabilities](https://www.microsoft.com/en-us/security/blog/2021/03/25/analyzing-attacks-taking-advantage-of-the-exchange-server-vulnerabilities/)
+ - [Analyzing attacks taking advantage of the Exchange Server vulnerabilities](https://www.microsoft.com/security/blog/2021/03/25/analyzing-attacks-taking-advantage-of-the-exchange-server-vulnerabilities/)
 
 For details on the required solutions, see the [Pre-requisites](#pre-requisites) section below.
 
@@ -99,8 +100,8 @@ This solution includes **9 content item(s)**:
 |:-----|:--------|:------------|
 | [Exchange IIS Worker Dropping Webshells](../content/web-shells-threat-protection-exchange-iis-worker-dropping-webshells-42e7df5b-80f6-49a5-946a-08026ec24807-918c2a7e.md) | Execution, Persistence | [`DeviceFileEvents`](../tables/devicefileevents.md) |
 | [Possible Webshell usage attempt related to SpringShell(CVE-2022-22965)](../content/web-shells-threat-protection-possible-webshell-usage-attempt-related-to-springshell-cve-2022-22965-6911d1df-4204-43b2-a64c-3cb102551ddd-8605b97e.md) | Execution | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
-| [Possible webshell drop](../content/web-shells-threat-protection-possible-webshell-drop-8f2a256f-c9f1-4f0a-941a-a5a131d4bf3b-5ddc946f.md) | Initial access, Execution, Persistence | [`DeviceFileEvents`](../tables/devicefileevents.md) |
-| [UMWorkerProcess Creating Webshell](../content/web-shells-threat-protection-umworkerprocess-creating-webshell-60d15bd4-1fad-4a70-bc3b-094dc1c5e554-5e3339db.md) | Execution, Persistence, Exploit | [`DeviceFileEvents`](../tables/devicefileevents.md) |
+| [Possible webshell drop](../content/web-shells-threat-protection-possible-webshell-drop-8f2a256f-c9f1-4f0a-941a-a5a131d4bf3b-5ddc946f.md) | InitialAccess, Execution, Persistence | [`DeviceFileEvents`](../tables/devicefileevents.md) |
+| [UMWorkerProcess Creating Webshell](../content/web-shells-threat-protection-umworkerprocess-creating-webshell-60d15bd4-1fad-4a70-bc3b-094dc1c5e554-5e3339db.md) | Execution, Persistence, InitialAccess | [`DeviceFileEvents`](../tables/devicefileevents.md) |
 | [Web Shell Activity](../content/web-shells-threat-protection-web-shell-activity-e0c947c3-fe83-46ff-bbda-a43224a785fd-524bd9eb.md) | Persistence, InitialAccess | [`W3CIISLog`](../tables/w3ciislog.md) |
 | [Webshell Detection](../content/web-shells-threat-protection-webshell-detection-cc087e7c-4db0-4bf9-9e48-287a9c9c3fbc-b4d60786.md) | Persistence, PrivilegeEscalation | [`W3CIISLog`](../tables/w3ciislog.md) |
 
@@ -108,6 +109,7 @@ This solution includes **9 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                            |
 |-------------|--------------------------------|-------------------------------------------------------------------------------|
+| 3.2.2       | 28-10-2026                     | Added 3 Defender XDR Custom Detections (`MaliciousAlertLinkedWebRequests`, `PotentialMercury_Webshell`, and `Supernovawebshell`). |
 | 3.0.4       | 10-06-2024                     | Added missing AMA **Data Connector** reference in **Analytic rules**     |
 | 3.0.3       | 12-04-2024                     | Updated Entity Mapping and Query of **Analytic Rule** Supernovawebshell.yaml and MaliciousAlertLinkedWebRequests.yaml                              |
 | 3.0.2       | 22-02-2024                     | Tagged for dependent Solutions for deployment                                 |

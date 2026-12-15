@@ -14,12 +14,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Identity,Security - Threat Protection |
-| **Version** | 3.0.0 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2026-07-14 |
-| **Last Updated** | 2026-07-31 |
+| **Last Updated** | 2026-11-11 |
 | **Solution Folder** | [Microsoft Active Directory Tier Model](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Microsoft%20Active%20Directory%20Tier%20Model) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-microsoftadtiermodel) · Popularity: 🟡 Low (48%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-microsoftadtiermodel) · Popularity: ⚪ Very Low (0%) |
 
 The Microsoft Active Directory Tier Model solution for Microsoft Sentinel provides detection, triage automation, and reporting for the Active Directory (AD) administrative tier model - Tier 0 (T0), Tier 1 (T1), and Tier 2 (T2) - across Active Directory Domain Services (AD DS / ADDS). It monitors tier-sensitive changes on Domain Controllers, including group membership, object creation and deletion, ACL modifications, Group Policy (GPO) links and enforcement, organizational unit (OU) changes, block inheritance, domain trusts, child-domain promotion, BitLocker recovery keys, and LAPS activity, using Windows Security Event logs.
 
@@ -158,6 +158,7 @@ This solution **monitors an existing Active Directory Tier Model deployment**. W
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**              |
 |-------------|--------------------------------|---------------------------------|
+| 3.2.2       | 09-11-2026                     | Added 19 Defender **XDR Custom Detections** (*TM001*–*TM019*) and repackaged **Solution** with V3.1. |
 | 3.0.0       | 14-07-2026                     | Initial solution release        |
 
 ---

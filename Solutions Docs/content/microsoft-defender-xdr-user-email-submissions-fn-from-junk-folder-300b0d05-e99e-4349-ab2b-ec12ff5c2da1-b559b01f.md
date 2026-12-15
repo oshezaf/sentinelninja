@@ -6,7 +6,7 @@
 
 ---
 
-This query visualises the total ammount of user false negative submissions from the junk folder
+This query visualises the total amount of user false negative submissions from the junk folder
 
 | Attribute | Value |
 |:----------|:------|

@@ -82,7 +82,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">AdditionalData</td>
@@ -207,7 +207,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">Status</td>
@@ -246,7 +246,7 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/securityincident">SecurityIncident Schema Reference (Azure Monitor)</a></li>
 </ul>
-<h2 id="solutions">Solutions (37)</h2>
+<h2 id="solutions">Solutions (39)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a></li>
@@ -259,6 +259,7 @@
 <li><a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a></li>
 <li><a href="../solutions/dora-compliance.html">DORA Compliance</a></li>
 <li><a href="../solutions/dpdp-compliance.html">DPDP Compliance</a></li>
+<li><a href="../solutions/elliot-by-vision.html">Elliot by Vision</a></li>
 <li><a href="../solutions/gdpr-compliance-&amp;-data-security.html">GDPR Compliance &amp; Data Security</a></li>
 <li><a href="../solutions/greynoisethreatintelligence.html">GreyNoiseThreatIntelligence</a></li>
 <li><a href="../solutions/hipaa-compliance.html">HIPAA Compliance</a></li>
@@ -266,6 +267,7 @@
 <li><a href="../solutions/infoblox-soc-insights.html">Infoblox SOC Insights</a></li>
 <li><a href="../solutions/iototthreatmonitoringwithdefenderforiot.html">IoTOTThreatMonitoringwithDefenderforIoT</a></li>
 <li><a href="../solutions/lumen-defender-threat-feed.html">Lumen Defender Threat Feed</a></li>
+<li><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></li>
 <li><a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a></li>
 <li><a href="../solutions/microsoft-active-directory-tier-model.html">Microsoft Active Directory Tier Model</a></li>
 <li><a href="../solutions/microsoft-defender-threat-intelligence.html">Microsoft Defender Threat Intelligence</a></li>
@@ -288,8 +290,23 @@
 <li><a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a></li>
 </ul>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (74)</h2>
-<h3 id="analytic-rules">Analytic Rules (3)</h3>
+<h2 id="content-items-using-this-table">Content Items Using This Table (78)</h2>
+<h3 id="analytic-rules">Analytic Rules (4)</h3>
+<p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-iopa-contact-not-blocked-within-24-hours-0f74d49b-3623-4aec-958d-21792b341bb9-43a83ae2.html">Malanta - IoPA contact not blocked within 24 hours</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/microsoftpurviewinsiderriskmanagement.html">MicrosoftPurviewInsiderRiskManagement</a>:</strong></p>
 <table>
 <thead>
@@ -322,7 +339,20 @@
 </tr>
 </tbody>
 </table>
-<h3 id="hunting-queries">Hunting Queries (1)</h3>
+<h3 id="hunting-queries">Hunting Queries (2)</h3>
+<p><strong>In solution <a href="../solutions/elliot-by-vision.html">Elliot by Vision</a>:</strong> <code>Title has_any &quot;travel&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-location-incidents-with-relay-context,-for-analyst-review-9a4c2f70-1d6b-4b8e-a3f5-2c7e9d0b4a61-2435bad0.html">Vision - location incidents with relay context, for analyst review</a></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/socradar.html">SOCRadar</a>:</strong> <code>Labels has &quot;SOCRadar&quot;</code></p>
 <table>
 <thead>
@@ -336,7 +366,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (62)</h3>
+<h3 id="workbooks">Workbooks (64)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
 <table>
 <thead>
@@ -481,6 +511,19 @@
 </tr>
 </tbody>
 </table>
+<p><strong>In solution <a href="../solutions/elliot-by-vision.html">Elliot by Vision</a>:</strong> <code>Classification in &quot;BenignPositive,FalsePositive,TruePositive&quot;</code><br><code>Classification !in &quot;TruePositive,BenignPositive,FalsePositive&quot;</code><br><code>Title has_any &quot;travel&quot;</code><br><code>Title startswith &quot;VH LAB&quot;</code><br><code>Title startswith &quot;VH TEST&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-elliotbyvision-086de240.html">ElliotByVision</a></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/gdpr-compliance-&amp;-data-security.html">GDPR Compliance &amp; Data Security</a>:</strong></p>
 <table>
 <thead>
@@ -585,6 +628,19 @@
 <tr>
   <td style="text-align:left"><a href="../content/lumen-defender-threat-feed-lumen-threat-feed-overview-139c887c.html">Lumen-Threat-Feed-Overview</a></td>
   <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong> <code>Classification in &quot;BenignPositive,FalsePositive,TruePositive&quot;</code><br><code>Classification has &quot;IOC&quot;</code><br><code>Classification has &quot;IOPA&quot;</code><br><code>Title !has &quot;not blocked within&quot;</code><br><code>Title !startswith &quot;Malanta feed:&quot;</code><br><code>Title has &quot;Malanta&quot;</code><br><code>Title startswith &quot;Malanta&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malantathreatintelligence-d42afbf5.html">MalantaThreatIntelligence</a></td>
 </tr>
 </tbody>
 </table>
@@ -961,8 +1017,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (16 criteria, 17 total references)</h2>
-<p>References by type: 0 connectors, 17 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (19 criteria, 20 total references)</h2>
+<p>References by type: 0 connectors, 20 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -985,6 +1041,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>Labels has &quot;SOCRadar&quot;</code><br><code>Labels has &quot;Synced&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Title has_any &quot;travel&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1024,6 +1088,14 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>Classification in &quot;BenignPositive,FalsePositive,TruePositive&quot;</code><br><code>Classification !in &quot;TruePositive,BenignPositive,FalsePositive&quot;</code><br><code>Title has_any &quot;travel&quot;</code><br><code>Title startswith &quot;VH LAB&quot;</code><br><code>Title startswith &quot;VH TEST&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>Title has &quot;Infoblox - IQ for TD Insight&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -1033,6 +1105,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>AdditionalData contains &quot;T0801&quot;</code><br><code>AdditionalData contains &quot;T0803&quot;</code><br><code>AdditionalData contains &quot;T0806&quot;</code><br><code>AdditionalData contains &quot;T0807&quot;</code><br><code>AdditionalData contains &quot;T0809&quot;</code><br><code>AdditionalData contains &quot;T0811&quot;</code><br><code>AdditionalData contains &quot;T0814&quot;</code><br><code>AdditionalData contains &quot;T0816&quot;</code><br><code>AdditionalData contains &quot;T0817&quot;</code><br><code>AdditionalData contains &quot;T0821&quot;</code><br><code>AdditionalData contains &quot;T0822&quot;</code><br><code>AdditionalData contains &quot;T0826&quot;</code><br><code>AdditionalData contains &quot;T0828&quot;</code><br><code>AdditionalData contains &quot;T0831&quot;</code><br><code>AdditionalData contains &quot;T0836&quot;</code><br><code>AdditionalData contains &quot;T0838&quot;</code><br><code>AdditionalData contains &quot;T0839&quot;</code><br><code>AdditionalData contains &quot;T0842&quot;</code><br><code>AdditionalData contains &quot;T0843&quot;</code><br><code>AdditionalData contains &quot;T0845&quot;</code><br><code>AdditionalData contains &quot;T0846&quot;</code><br><code>AdditionalData contains &quot;T0847&quot;</code><br><code>AdditionalData contains &quot;T0848&quot;</code><br><code>AdditionalData contains &quot;T0849&quot;</code><br><code>AdditionalData contains &quot;T0851&quot;</code><br><code>AdditionalData contains &quot;T0855&quot;</code><br><code>AdditionalData contains &quot;T0857&quot;</code><br><code>AdditionalData contains &quot;T0858&quot;</code><br><code>AdditionalData contains &quot;T0859&quot;</code><br><code>AdditionalData contains &quot;T0861&quot;</code><br><code>AdditionalData contains &quot;T0863&quot;</code><br><code>AdditionalData contains &quot;T0865&quot;</code><br><code>AdditionalData contains &quot;T0866&quot;</code><br><code>AdditionalData contains &quot;T0867&quot;</code><br><code>AdditionalData contains &quot;T0869&quot;</code><br><code>AdditionalData contains &quot;T0871&quot;</code><br><code>AdditionalData contains &quot;T0874&quot;</code><br><code>AdditionalData contains &quot;T0874T0812&quot;</code><br><code>AdditionalData contains &quot;T0881&quot;</code><br><code>AdditionalData contains &quot;T0882&quot;</code><br><code>AdditionalData contains &quot;T0883&quot;</code><br><code>AdditionalData contains &quot;T0884&quot;</code><br><code>AdditionalData contains &quot;T0885&quot;</code><br><code>AdditionalData contains &quot;T0886&quot;</code><br><code>AdditionalData contains &quot;T0889&quot;</code><br><code>Severity in &quot;High,Low,Medium&quot;</code><br><code>Title contains &quot;(MDIoT)&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Classification in &quot;BenignPositive,FalsePositive,TruePositive&quot;</code><br><code>Classification has &quot;IOC&quot;</code><br><code>Classification has &quot;IOPA&quot;</code><br><code>Title !has &quot;not blocked within&quot;</code><br><code>Title !startswith &quot;Malanta feed:&quot;</code><br><code>Title has &quot;Malanta&quot;</code><br><code>Title startswith &quot;Malanta&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1106,10 +1186,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>17</strong></td>
+  <td style="text-align:center"><strong>20</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>17</strong></td>
+  <td style="text-align:center"><strong>20</strong></td>
 </tr>
 </tbody>
 </table>
@@ -1512,29 +1592,69 @@
 <tr>
   <td style="text-align:left"><code>TruePositive</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>BenignPositive</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>FalsePositive</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Undetermined</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Undetermined</code></td>
+  <td style="text-align:left"><code>!= TruePositive</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!= BenignPositive</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!= FalsePositive</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has IOC</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has IOPA</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1781,6 +1901,14 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td style="text-align:left"><code>has_any travel</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
 <tr>
   <td style="text-align:left"><code>contains access</code></td>
   <td style="text-align:center">-</td>
@@ -2310,6 +2438,22 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>startswith VH LAB</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>startswith VH TEST</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>has Infoblox - IQ for TD Insight</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -2319,6 +2463,38 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>contains (MDIoT)</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!has not blocked within</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!startswith Malanta feed:</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Malanta</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>startswith Malanta</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

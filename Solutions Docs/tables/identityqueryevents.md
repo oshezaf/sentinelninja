@@ -33,7 +33,7 @@ Queries for Active Directory objects, such as users, groups, devices, and domain
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AccountDisplayName | string | Name of the account user displayed in the address book |
 | AccountDomain | string | Domain of the account |
 | AccountName | string | User name of the account |
@@ -55,7 +55,7 @@ Queries for Active Directory objects, such as users, groups, devices, and domain
 | QueryTarget | string | Name of user, group, device, domain, or any other entity type being queried |
 | QueryType | string | Type of query, such as QueryGroup, QueryUser, or EnumerateUsers |
 | ReportId | string | Unique identifier for the event |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TargetAccountDisplayName | string | Display name of the account that the recorded action was applied to |
 | TargetAccountUpn | string | User principal name (UPN) of the account that the recorded action was applied to |
 | TargetDeviceName | string | Fully qualified domain name (FQDN) of the device that the recorded action was applied to |
@@ -107,11 +107,11 @@ This table is ingested by the following connectors:
 
 ### Workbooks (4)
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "LogonFailed,LogonSuccess"`
 
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [MicrosoftDefenderForIdentity](../content/microsoft-defender-xdr-microsoftdefenderforidentity-19dcc30d.md) |  |
+| Workbook |
+|:-------------|
+| [MicrosoftDefenderForIdentity](../content/microsoft-defender-xdr-microsoftdefenderforidentity-19dcc30d.md) |
 
 **GitHub Only:**
 
@@ -119,17 +119,18 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
 | [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) |  |
-| [microsoftdefenderforidentity](../content/github-only-microsoftdefenderforidentity-215ba93a.md) |  |
+| [microsoftdefenderforidentity](../content/github-only-microsoftdefenderforidentity-215ba93a.md) | `ActionType in "LogonFailed,LogonSuccess"` |
 
-## Selection Criteria Summary (2 criteria, 8 total references)
+## Selection Criteria Summary (3 criteria, 9 total references)
 
-References by type: 0 connectors, 8 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 9 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `ActionType == "LDAP query"` | - | 6 | - | - | **6** |
 | `ActionType == "DNS query"`<br>`QueryTarget has "appsync-api"`<br>`QueryTarget has "avsvmcloud.com"` | - | 2 | - | - | **2** |
-| **Total** | **0** | **8** | **0** | **0** | **8** |
+| `ActionType in "LogonFailed,LogonSuccess"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **9** | **0** | **0** | **9** |
 
 ### ActionType
 
@@ -137,6 +138,8 @@ References by type: 0 connectors, 8 content items, 0 ASIM parsers, 0 other parse
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `LDAP query` | - | 6 | - | - | **6** |
 | `DNS query` | - | 2 | - | - | **2** |
+| `LogonFailed` | - | 1 | - | - | **1** |
+| `LogonSuccess` | - | 1 | - | - | **1** |
 
 ### QueryTarget
 

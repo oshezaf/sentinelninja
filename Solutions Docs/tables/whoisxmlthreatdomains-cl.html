@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WhoisXMLThreatDomainsCL &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+<link href="https://cdn.datatables.net/1.13.8/css/dataTables.bootstrap5.min.css" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#tables" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="whoisxmlthreatdomains_cl">WhoisXMLThreatDomains_CL</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#tables">Back to Tables Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Ingestion API Supported</strong></td>
+  <td style="text-align:left">✓ Yes</td>
+</tr>
+</tbody>
+</table>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#schema">Schema</a></li>
+<li><a href="#schema-references">Schema References</a></li>
+<li><a href="#solutions">Solutions</a></li>
+<li><a href="#connectors">Connectors</a></li>
+<li><a href="#content-items-using-this-table">Content Items</a></li>
+</ul>
+<h2 id="schema">Schema (10 columns)</h2>
+<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/WhoisXML%20API%5CData%20Connectors%5CWhoisXMLAPI_CCF/WhoisXMLThreatDomains_CL_Table.json">Connector definition</a></p>
+<table id="schema-table">
+<thead>
+<tr>
+  <th style="text-align:left">Column Name</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">ChangeType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">added, removed, or active (a periodic re-send or first-connect history).</td>
+</tr>
+<tr>
+  <td style="text-align:left">DomainName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Listed domain, lower-case.</td>
+</tr>
+<tr>
+  <td style="text-align:left">FeedDate</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">Date of the WhoisXML API snapshot the row was computed from.</td>
+</tr>
+<tr>
+  <td style="text-align:left">FeedVersion</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Version of that day's file: 1, then 2 and up after a republish.</td>
+</tr>
+<tr>
+  <td style="text-align:left">FirstSeen</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">Day WhoisXML API first observed the domain.</td>
+</tr>
+<tr>
+  <td style="text-align:left">IsPublicSuffix</td>
+  <td style="text-align:left">bool</td>
+  <td style="text-align:left">True when the listed domain is itself a public suffix, such as mysynology.net, under which unrelated parties hold names.</td>
+</tr>
+<tr>
+  <td style="text-align:left">LastSeen</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">Day WhoisXML API last observed the domain, as of FeedDate.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ParentRank</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Popularity rank of the listing's registered domain, 0 if unranked.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ThreatType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">WhoisXML API threat type: attack, botnet, c2, malware, phishing, spam, suspicious, tor or generic.</td>
+</tr>
+<tr>
+  <td style="text-align:left">TimeGenerated</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">Time the row was ingested.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="schema-references">Schema References</h2>
+<p>Official Microsoft Learn documentation for field/column information:</p>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference">Data Source Schema Reference</a></li>
+</ul>
+<h2 id="solutions">Solutions (1)</h2>
+<p>This table is used by the following solutions:</p>
+<ul>
+<li><a href="../solutions/whoisxml-api.html">WhoisXML API</a></li>
+</ul>
+<h2 id="connectors">Connectors (1)</h2>
+<p>This table is ingested by the following connectors:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../connectors/whoisxmlapifeeds.html">WhoisXML API Domain Feeds (via Codeless Connector Framework)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="content-items-using-this-table">Content Items Using This Table (2)</h2>
+<h3 id="analytic-rules">Analytic Rules (2)</h3>
+<p><strong>In solution <a href="../solutions/whoisxml-api.html">WhoisXML API</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-connection-to-threat-intelligence-domain-from-endpoint-or-proxy-4f0bbc9b-ad3b-4649-8535-1b5e4e9dacd7-4aef1785.html">WhoisXML API - Connection to threat intelligence domain from endpoint or proxy</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-threat-intelligence-domain-resolved-by-internal-host-01629fe7-a28a-49c3-9ef6-e06fc7af7e83-c3e18bd6.html">WhoisXML API - Threat intelligence domain resolved by internal host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#tables">Back to Tables Index</a></p>
+
+</div>
+<script>
+$(function() {
+    var t = $('#schema-table');
+    if (!t.length) return;
+    // Add filter row to thead
+    var hdr = t.find('thead');
+    var cols = hdr.find('tr:first th').length;
+    var fr = $('<tr class="filters"></tr>');
+    for (var i = 0; i < cols; i++) fr.append('<th><input type="text" placeholder="Filter…"></th>');
+    hdr.append(fr);
+    // Init DataTable
+    var dt = t.DataTable({
+        paging: false,
+        info: true,
+        orderCellsTop: true,
+        dom: 'frti',
+    });
+    // Per-column filter
+    hdr.find('tr.filters input').each(function(i) {
+        $(this).on('keyup change', function() {
+            dt.column(i).search(this.value).draw();
+        });
+    });
+});
+</script>
+</body>
+</html>

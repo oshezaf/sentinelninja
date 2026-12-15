@@ -18,7 +18,7 @@ Detects when multiple emails with large size where sent to the same recipient.
 | **Kind** | Scheduled |
 | **Tactics** | Exfiltration |
 | **Techniques** | T1567 |
-| **Required Connectors** | [ProofpointPOD](../connectors/proofpointpod.md) |
+| **Required Connectors** | [ProofpointCCPDefinition](../connectors/proofpointccpdefinition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Proofpoint%20On%20demand%28POD%29%20Email%20Security/Analytic%20Rules/ProofpointPODMultipleLargeEmailsToSameRecipient.yaml) |
 
 ## Tables Used

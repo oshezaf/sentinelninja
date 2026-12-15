@@ -19,18 +19,27 @@
 - [Solutions](#solutions)
 - [Connectors](#connectors)
 - [Content Items](#content-items-using-this-table)
+- [Parsers](#parsers-using-this-table)
 
-## Schema (9 columns)
+## Schema (17 columns)
 
 **Source:** [KQL validation test schema](https://github.com/Azure/Azure-Sentinel/blob/master/.script/tests/KqlvalidationsTests/CustomTables/NordPassEventLogs_CL.json)
 
 | Column Name | Type |
 |:------------|:-----|
 | action | string |
-| event_Type | string |
+| application | dynamic |
+| category | string |
+| client_type | string |
+| device | dynamic |
+| event_type | string |
 | initiator | string |
+| inserted_at | long |
+| ip_address | string |
 | metadata | dynamic |
+| mode | string |
 | organization_uuid | string |
+| schema_version | int |
 | TimeGenerated | datetime |
 | timestamp | long |
 | user_email | string |
@@ -58,7 +67,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (11)
+## Content Items Using This Table (9)
 
 ### Analytic Rules (9)
 
@@ -66,29 +75,23 @@ This table is ingested by the following connectors:
 
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
-| [NordPass - Activity token revocation](../content/nordpass-nordpass-activity-token-revocation-800314a6-759a-4575-93e2-1e080b1d33f9-4469b0a8.md) |  |
-| [NordPass - Declined invitation](../content/nordpass-nordpass-declined-invitation-283d7506-f3c6-419a-ae9c-d9afe6a15d6d-905a2cf5.md) |  |
-| [NordPass - Deleting items of deleted member](../content/nordpass-nordpass-deleting-items-of-deleted-member-0068dca4-dea0-46a3-a970-655e067a145f-3d5122fd.md) |  |
-| [NordPass - Domain data detected in breach](../content/nordpass-nordpass-domain-data-detected-in-breach-e3f2b6c9-df0c-4b36-a376-bb2762e4dbdc-374248c3.md) |  |
-| [NordPass - Manual invitation, suspension, or deletion](../content/nordpass-nordpass-manual-invitation,-suspension,-or-deletion-693c5217-e840-427f-9661-3fa0ef266040-050ce107.md) |  |
-| [NordPass - User data detected in breach](../content/nordpass-nordpass-user-data-detected-in-breach-c4d2eb42-a4ab-4db6-a270-3d2ed7e057a0-7d9dfaf4.md) |  |
-| [NordPass - User deletes items in bulk](../content/nordpass-nordpass-user-deletes-items-in-bulk-f72f630f-c890-49fe-b747-80f4fb3b6348-63e3aff5.md) |  |
-| [NordPass - User fails authentication](../content/nordpass-nordpass-user-fails-authentication-27b261dc-68f3-489a-944f-bc252e0c1960-90f54b58.md) |  |
-| [NordPass - Vault export](../content/nordpass-nordpass-vault-export-c7f14b43-7625-4516-b137-30b7fda65bcf-aff9055e.md) |  |
+| [NordPass - Activity token revoked](../content/nordpass-nordpass-activity-token-revoked-800314a6-759a-4575-93e2-1e080b1d33f9-240568f9.md) |  |
+| [NordPass - Bulk item deletion](../content/nordpass-nordpass-bulk-item-deletion-f72f630f-c890-49fe-b747-80f4fb3b6348-0ae9933e.md) |  |
+| [NordPass - Domain found in breach](../content/nordpass-nordpass-domain-found-in-breach-e3f2b6c9-df0c-4b36-a376-bb2762e4dbdc-d950cecb.md) |  |
+| [NordPass - Invitation declined](../content/nordpass-nordpass-invitation-declined-283d7506-f3c6-419a-ae9c-d9afe6a15d6d-1433e25a.md) |  |
+| [NordPass - Member data found in breach](../content/nordpass-nordpass-member-data-found-in-breach-c4d2eb42-a4ab-4db6-a270-3d2ed7e057a0-b1f16f4b.md) |  |
+| [NordPass - Member status changed](../content/nordpass-nordpass-member-status-changed-693c5217-e840-427f-9661-3fa0ef266040-8e2bdfd1.md) |  |
+| [NordPass - Repeated login failure](../content/nordpass-nordpass-repeated-login-failure-27b261dc-68f3-489a-944f-bc252e0c1960-bcf05432.md) |  |
+| [NordPass - Unassigned items deleted](../content/nordpass-nordpass-unassigned-items-deleted-0068dca4-dea0-46a3-a970-655e067a145f-8e94fc84.md) |  |
+| [NordPass - Vault exported](../content/nordpass-nordpass-vault-exported-c7f14b43-7625-4516-b137-30b7fda65bcf-92f8b27b.md) |  |
 
-### Workbooks (2)
+## Parsers Using This Table (1)
 
-**In solution [NordPass](../solutions/nordpass.md):**
+### Other Parsers (1)
 
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [NordPass](../content/nordpass-nordpass-9080f186.md) |  |
-
-**GitHub Only:**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [NordPass](../content/github-only-nordpass-d00813f6.md) |  |
+| Parser | Solution | Selection Criteria |
+|:-------|:---------|:-------------------|
+| [NordPassActivities](../parsers/nordpassactivities.md) | [NordPass](../solutions/nordpass.md) |  |
 
 ---
 

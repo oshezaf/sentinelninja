@@ -47,11 +47,11 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.2.0</td>
+  <td style="text-align:left">3.3.0</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
-  <td style="text-align:left">{Armis - support@armis.com}</td>
+  <td style="text-align:left">Armis - support@armis.com</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>First Published</strong></td>
@@ -59,7 +59,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-06-29</td>
+  <td style="text-align:left">2026-12-01</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -67,7 +67,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/armisinc1668090987837.armis-solution">Azure Marketplace</a> · Popularity: 🟢 High (83%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/armisinc1668090987837.armis-solution">Azure Marketplace</a> · Popularity: 🟡 Low (41%)</td>
 </tr>
 </tbody>
 </table>
@@ -79,18 +79,19 @@
 <li><a href="#content-items">Content Items</a></li>
 </ul>
 <h2 id="data-connectors">Data Connectors</h2>
-<p>This solution provides <strong>2 data connector(s)</strong> (plus 2 discovered⚠️):</p>
+<p>This solution provides <strong>3 data connector(s)</strong> (plus 2 discovered⚠️):</p>
 <ul>
 <li><a href="../connectors/armisactivities.html">Armis Activities</a> ⚠️</li>
 <li><a href="../connectors/armisalerts.html">Armis Alerts</a> ⚠️</li>
 <li><a href="../connectors/armisalertsactivities.html">Armis Alerts Activities</a></li>
+<li><a href="../connectors/armisauditlogccpconnectordefinition.html">Armis Audit Logs (via Codeless Connector Framework)</a></li>
 <li><a href="../connectors/armisdevices.html">Armis Devices</a></li>
 </ul>
 <blockquote>
 <p>🔍 <strong>Discovered:</strong> This item was discovered by scanning the solution folder but is not listed in the Solution JSON file.</p>
 </blockquote>
 <h2 id="tables-used">Tables Used</h2>
-<p>This solution uses <strong>3 table(s)</strong>:</p>
+<p>This solution uses <strong>4 table(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -100,6 +101,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td><a href="../tables/armisauditlog-cl.html"><code>ArmisAuditLog_CL</code></a></td>
+  <td><a href="../connectors/armisauditlogccpconnectordefinition.html">Armis Audit Logs (via Codeless Connector Framework)</a></td>
+  <td>-</td>
+</tr>
 <tr>
   <td><a href="../tables/armis-activities-cl.html"><code>Armis_Activities_CL</code></a></td>
   <td><a href="../connectors/armisactivities.html">Armis Activities</a>, <a href="../connectors/armisalertsactivities.html">Armis Alerts Activities</a></td>
@@ -118,7 +124,7 @@
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>4 content item(s)</strong>:</p>
+<p>This solution includes <strong>5 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -129,7 +135,7 @@
 <tbody>
 <tr>
   <td style="text-align:left">Parsers</td>
-  <td style="text-align:left">3</td>
+  <td style="text-align:left">4</td>
 </tr>
 <tr>
   <td style="text-align:left">Playbooks</td>
@@ -175,6 +181,11 @@
   <td style="text-align:left"><a href="../tables/armis-alerts-cl.html"><code>Armis_Alerts_CL</code></a> <em>(read)</em></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../parsers/armisauditlogs.html">ArmisAuditLogs</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/armisauditlog-cl.html"><code>ArmisAuditLog_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../parsers/armisdevice.html">ArmisDevice</a></td>
   <td style="text-align:left">-</td>
   <td style="text-align:left"><a href="../tables/armis-devices-cl.html"><code>Armis_Devices_CL</code></a> <em>(read)</em></td>
@@ -191,6 +202,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.3.0</td>
+  <td>23-10-2026</td>
+  <td>Added Armis Audit Logs data connector (via Codeless Connector Framework) (Preview).</td>
+</tr>
 <tr>
   <td>3.2.0</td>
   <td>05-12-2025</td>

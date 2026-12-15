@@ -20,9 +20,9 @@ Software Inventory by OS
 
 This content item queries data from the following tables:
 
-| Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
-|:------|:-------------|:---------------:|:-------------:|:---------:|
-| [`DeviceTvmSoftwareInventory`](../tables/devicetvmsoftwareinventory.md) | `OSPlatform contains "iOS"` | ✓ | ✗ | ✓ |
+| Table | Transformations | Ingestion API | Lake-Only |
+|:------|:---------------:|:-------------:|:---------:|
+| [`DeviceTvmSoftwareInventory`](../tables/devicetvmsoftwareinventory.md) | ✓ | ✗ | ✓ |
 
 ---
 

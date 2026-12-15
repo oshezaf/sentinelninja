@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elliot by Vision for Microsoft Sentinel &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#solutions" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="elliot-by-vision-for-microsoft-sentinel">Elliot by Vision for Microsoft Sentinel</h1>
+<p><em>Solution: Elliot by Vision</em></p>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/ElliotByVision.svg" alt="Elliot by Vision Logo" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">Vision</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Tier</strong></td>
+  <td style="text-align:left">Partner</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Link</strong></td>
+  <td style="text-align:left"><a href="https://vision.security/">https://vision.security/</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Categories</strong></td>
+  <td style="text-align:left">Security - Threat Intelligence,Security - Automation (SOAR)</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">3.2.2</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Author</strong></td>
+  <td style="text-align:left">Vision - support@vision.security</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>First Published</strong></td>
+  <td style="text-align:left">2026-12-06</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Last Updated</strong></td>
+  <td style="text-align:left">2026-12-14</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution Folder</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Elliot%20by%20Vision">Elliot by Vision</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Marketplace</strong></td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/visionheightltd1781679895530.azure-sentinel-solution-elliot">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Pre-requisites</strong></td>
+  <td style="text-align:left"><a href="threat-intelligence-new.html">Threat Intelligence (NEW)</a></td>
+</tr>
+</tbody>
+</table>
+<p>Elliot by Vision brings Vision's AI analyst into Microsoft Sentinel. Vision is the ground-truth layer for agentic security: live intelligence on the infrastructure behind every IP, domain and certificate, with Pulse Signal flagging attack infrastructure before conventional indicators exist. The Elliot-Triage playbook sends each new incident to Elliot for a triage verdict, labels the incident with the verdict and the infrastructure class behind it (C2, exploit attempts, scanner, anonymizer, residential proxy, Tor, Halo) and writes a dated assessment comment with an entity table and a link to the incident in Elliot; it never closes an incident and never changes severity unless the customer enables it. The Vision Feeds data connector (codeless, part of this solution) imports the Vision feeds the customer selects into the ThreatIntelIndicators table with one API key; the Microsoft Sentinel Threat Intelligence - TAXII connector can be used instead. The Vision Feeds watchlist sets which feeds raise alerts. Analytic rules detect contact with flagged infrastructure on network sessions (ASIM), DNS resolutions (ASIM) and Entra ID sign-ins. Hunting queries cover relay-context review candidates, sign-ins from customer-classified infrastructure and retrospective matches of newly imported indicators. The workbook shows triage verdicts, detections, indicator store health and playbook run health.</p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#pre-requisites">Pre-requisites</a></li>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#content-items">Content Items</a></li>
+<li><a href="#additional-documentation">Additional Documentation</a></li>
+</ul>
+<h2 id="pre-requisites">Pre-requisites</h2>
+<p>This solution depends on <strong>1 other solution(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="threat-intelligence-new.html">Threat Intelligence (NEW)</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="data-connectors">Data Connectors</h2>
+<p>This solution provides <strong>1 data connector(s)</strong>:</p>
+<ul>
+<li><a href="../connectors/visionfeedsccfdefinition.html">Vision Feeds</a></li>
+</ul>
+<p>Connectors from dependency solutions:</p>
+<ul>
+<li><a href="../connectors/microsoftdefenderthreatintelligence.html">Microsoft Defender Threat Intelligence</a> <em>(dependency on <a href="threat-intelligence-new.html">Threat Intelligence (NEW)</a>)</em></li>
+<li><a href="../connectors/threatintelligence.html">Threat Intelligence Platforms</a> <em>(dependency on <a href="threat-intelligence-new.html">Threat Intelligence (NEW)</a>)</em></li>
+<li><a href="../connectors/threatintelligencetaxii.html">Threat intelligence - TAXII</a> <em>(dependency on <a href="threat-intelligence-new.html">Threat Intelligence (NEW)</a>)</em></li>
+<li><a href="../connectors/threatintelligencetaxiiexport.html">Threat intelligence - TAXII Export</a> <em>(dependency on <a href="threat-intelligence-new.html">Threat Intelligence (NEW)</a>)</em></li>
+<li><a href="../connectors/threatintelligenceuploadindicatorsapi.html">Threat Intelligence Upload API (Preview)</a> <em>(dependency on <a href="threat-intelligence-new.html">Threat Intelligence (NEW)</a>)</em></li>
+</ul>
+<h2 id="tables-used">Tables Used</h2>
+<p>This solution uses <strong>9 table(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> 🔶</td>
+  <td>-</td>
+  <td>Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+  <td><a href="../connectors/threatintelligence.html">Threat Intelligence Platforms</a> (dependency)</td>
+  <td>-</td>
+</tr>
+<tr>
+  <td><a href="../tables/event.html"><code>Event</code></a></td>
+  <td>-</td>
+  <td>Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/sentinelhealth.html"><code>SentinelHealth</code></a></td>
+  <td>-</td>
+  <td>Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/threatintelexportoperation.html"><code>ThreatIntelExportOperation</code></a></td>
+  <td><a href="../connectors/threatintelligencetaxiiexport.html">Threat intelligence - TAXII Export</a> (dependency)</td>
+  <td>-</td>
+</tr>
+<tr>
+  <td><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a></td>
+  <td><a href="../connectors/microsoftdefenderthreatintelligence.html">Microsoft Defender Threat Intelligence</a> (dependency), <a href="../connectors/threatintelligence.html">Threat Intelligence Platforms</a> (dependency), <a href="../connectors/threatintelligenceuploadindicatorsapi.html">Threat Intelligence Upload API (Preview)</a> (dependency), <a href="../connectors/threatintelligencetaxii.html">Threat intelligence - TAXII</a> (dependency)</td>
+  <td>-</td>
+</tr>
+<tr>
+  <td><a href="../tables/visionevidence-cl.html"><code>VisionEvidence_CL</code></a></td>
+  <td>-</td>
+  <td>Workbooks</td>
+</tr>
+</tbody>
+</table>
+<h3 id="internal-tables">Internal Tables</h3>
+<p>The following <strong>3 table(s)</strong> are used internally by this solution's content items:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
+  <td>-</td>
+  <td>Analytics, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
+  <td>-</td>
+  <td>Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+  <td><a href="../connectors/microsoftdefenderthreatintelligence.html">Microsoft Defender Threat Intelligence</a> (dependency), <a href="../connectors/threatintelligence.html">Threat Intelligence Platforms</a> (dependency), <a href="../connectors/threatintelligenceuploadindicatorsapi.html">Threat Intelligence Upload API (Preview)</a> (dependency), <a href="../connectors/threatintelligencetaxii.html">Threat intelligence - TAXII</a> (dependency), <a href="../connectors/visionfeedsccfdefinition.html">Vision Feeds</a></td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
+</blockquote>
+<h2 id="content-items">Content Items</h2>
+<p>This solution includes <strong>10 content item(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Type</th>
+  <th style="text-align:left">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">3</td>
+</tr>
+<tr>
+  <td style="text-align:left">Hunting Queries</td>
+  <td style="text-align:left">3</td>
+</tr>
+<tr>
+  <td style="text-align:left">Watchlists</td>
+  <td style="text-align:left">2</td>
+</tr>
+<tr>
+  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Playbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="analytic-rules">Analytic Rules</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Severity</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-dns-resolution-of-flagged-domain-asim-dns-57b8111f-0f79-4c3f-b43d-df647336b036-dcce7ad2.html">Vision - DNS resolution of flagged domain (ASIM DNS)</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl, InitialAccess</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-network-contact-with-flagged-infrastructure-asim-network-session-3e74924a-c54c-4128-8f61-d59acfaf7a79-9478b0af.html">Vision - network contact with flagged infrastructure (ASIM Network Session)</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl, InitialAccess, Reconnaissance</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-sign-in-from-flagged-infrastructure-entra-id-7a0bc7b1-5e64-4594-bde2-aafa4df4d807-cbeeb12c.html">Vision - sign-in from flagged infrastructure (Entra ID)</a></td>
+  <td style="text-align:left">High</td>
+  <td style="text-align:left">InitialAccess, CredentialAccess</td>
+  <td style="text-align:left"><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="hunting-queries">Hunting Queries</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-location-incidents-with-relay-context,-for-analyst-review-9a4c2f70-1d6b-4b8e-a3f5-2c7e9d0b4a61-2435bad0.html">Vision - location incidents with relay context, for analyst review</a></td>
+  <td style="text-align:left">InitialAccess</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-retrospective-match-of-newly-imported-indicators-against-30-days-of-sessions-c3d9f1a8-6b2e-4a7c-9d14-8e5f0b2c7a93-110f700c.html">Vision - retrospective match of newly imported indicators against 30 days of sessions</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-sign-ins-from-infrastructure-in-the-context-watchlist-5b7d3e92-8f1a-4c6d-b0e4-6d2a8c1f7e35-c94b2d3f.html">Vision - sign-ins from infrastructure in the context watchlist</a></td>
+  <td style="text-align:left">InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="workbooks">Workbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-elliotbyvision-086de240.html">ElliotByVision</a></td>
+  <td style="text-align:left"><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a><br><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a><br><a href="../tables/event.html"><code>Event</code></a><br><a href="../tables/sentinelhealth.html"><code>SentinelHealth</code></a><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a><br><a href="../tables/visionevidence-cl.html"><code>VisionEvidence_CL</code></a><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="playbooks">Playbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-elliot-by-vision-incident-triage-a120ec63.html">Elliot by Vision - Incident Triage</a></td>
+  <td style="text-align:left">Runs on incident creation (or manually from an incident). Sends the incident to Elliot, Vision's AI ...</td>
+  <td style="text-align:left">-</td>
+</tr>
+</tbody>
+</table>
+<h3 id="watchlists">Watchlists</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-visionfeeds-69bc2806.html">VisionFeeds</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-visioninfrastructurecontext-ed96c122.html">VisionInfrastructureContext</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left">-</td>
+</tr>
+</tbody>
+</table>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Elliot%20by%20Vision/README.md">Elliot by Vision/README.md</a></em></p>
+</blockquote>
+<h1 id="elliot-by-vision-for-microsoft-sentinel">Elliot by Vision for Microsoft Sentinel</h1>
+<p>Vision is the ground-truth layer for agentic security: live intelligence on the infrastructure behind every IP, domain and certificate, and <strong>Pulse Signal</strong>, which flags attack infrastructure before conventional indicators exist. This solution brings <strong>Elliot</strong>, Vision's AI analyst, into Microsoft Sentinel: every new incident gets a triage verdict, the infrastructure class behind it and a dated assessment comment, and the Vision feeds you connect through the Vision Feeds data connector are matched against your network sessions, DNS resolutions and sign-ins.</p>
+<h2 id="what-is-in-the-solution">What is in the solution</h2>
+<table>
+<thead>
+<tr>
+  <th>Content</th>
+  <th>Name</th>
+  <th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Data connector</td>
+  <td>Vision Feeds</td>
+  <td>Imports the Vision feeds you choose into <code>ThreatIntelIndicators</code> with your Vision API key: each feed is read in full when you connect and then once a day. Codeless, hosted by Microsoft Sentinel; nothing to deploy.</td>
+</tr>
+<tr>
+  <td>Playbook</td>
+  <td><code>Elliot-Triage</code></td>
+  <td>On incident creation (and when alerts are added, or on a manual run): sends the incident to Elliot for a <strong>triage verdict</strong> (True positive / False positive / Needs review, confidence, explanation), looks up every public IP and domain entity, writes the labels <code>Vision: &lt;verdict&gt; (&lt;confidence&gt;)</code> and up to two class labels (<code>Vision: C2 (Sliver)</code>, <code>Vision: Anonymizer (NordVPN)</code>, <code>Vision: Halo (Cloudflare)</code>, ...), and one dated comment with the entity table and the <strong>Open in Elliot</strong> link. Never closes an incident; never changes severity unless enabled. Identity values are stripped or masked before sending (limits apply; see the install guide).</td>
+</tr>
+<tr>
+  <td>Watchlist</td>
+  <td><code>VisionFeeds</code> (Vision Feeds)</td>
+  <td>Which Vision feeds raise alerts: one row per feed by its exact name, <code>Detect</code> true or false. Pulse Signal, C2 and High Risk Domains alert by default; the other managed feeds are context only. Edited in Microsoft Sentinel; read by the rules on every run. When it is empty, the three default feeds alert.</td>
+</tr>
+<tr>
+  <td>Watchlist</td>
+  <td><code>VisionInfrastructureContext</code></td>
+  <td>The customer's own classification of addresses and ranges (corporate egress, partner, CDN, VPN concentrator, public resolver) with approval and expiry columns; read by the enrichment and the hunting queries.</td>
+</tr>
+<tr>
+  <td>Analytic rule</td>
+  <td>Vision - network contact with flagged infrastructure (ASIM Network Session)</td>
+  <td>Hourly match of ASIM network sessions against the indicators of the feeds marked Detect; High for allowed outbound contact, Low for blocked, Medium otherwise.</td>
+</tr>
+<tr>
+  <td>Analytic rule</td>
+  <td>Vision - DNS resolution of flagged domain (ASIM DNS)</td>
+  <td>Hourly match of ASIM DNS queries against the domain indicators of the feeds marked Detect; the alert carries client, count and answers.</td>
+</tr>
+<tr>
+  <td>Analytic rule</td>
+  <td>Vision - sign-in from flagged infrastructure (Entra ID)</td>
+  <td>Hourly match of interactive and non-interactive sign-ins; High on success, Medium on failure.</td>
+</tr>
+</tbody>
+</table>
+<p><em>[Content truncated...]</em></p>
+<h2 id="release-notes">Release Notes</h2>
+<table>
+<thead>
+<tr>
+  <th><strong>Version</strong></th>
+  <th><strong>Date Modified (DD-MM-YYYY)</strong></th>
+  <th><strong>Change History</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>3.2.2</td>
+  <td>07-12-2026</td>
+  <td>Initial Microsoft Sentinel Content Hub release: <strong>Vision Feeds</strong> codeless data connector (one API key and a list of feed IDs; each feed is read when connected and then once a day into <code>ThreatIntelIndicators</code>; the Threat Intelligence - TAXII connector is also supported), 3 analytic rules (ASIM Network Session, ASIM DNS, Microsoft Entra ID sign-ins), 3 hunting queries, the Elliot-Triage playbook (Elliot verdict, labels and an assessment comment on each incident, with its two automation rules), the Vision Feeds and Vision Infrastructure Context watchlists, and an overview workbook.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+
+</div>
+
+</body>
+</html>

@@ -25,7 +25,7 @@ Reference for UCDeviceAlert table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AlertClassification | string | Whether this Alert is an Error, a Warning, or Informational. |
 | AlertData | string | An optional string formatted as a json payload containing metadata for the alert. |
 | AlertId | string | The unique identifier of this Alert. |
@@ -43,7 +43,7 @@ Reference for UCDeviceAlert table in Azure Monitor Logs.
 | Recommendation | string | A localized string translated from RecommendedAction, Message, and other fields (depending on source of Alert) that provides a recommended action. |
 | ResolvedTime | datetime | The time this alert was resolved, else empty. |
 | SCCMClientId | string | A GUID corresponding to the SCCM Client ID on the device. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | StartTime | datetime | The time this alert was activated. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Time at which this event is generated and logged. |

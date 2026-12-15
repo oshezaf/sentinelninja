@@ -32,7 +32,7 @@ Reference for CopilotActivity table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | ActorName | string | User principal name or email address. |
 | ActorUserId | string | Internal user key or GUID. |
 | ActorUserType | string | Type of user (e.g., Regular, Admin, System). |
@@ -48,7 +48,7 @@ Reference for CopilotActivity table in Azure Monitor Logs.
 | OrganizationId | string | Organization GUID. |
 | RecordId | string | Unique identifier for the audit record. |
 | RecordType | string | Normalized record type name (e.g., CopilotInteraction, UpdateCopilotSettings). |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | SrcIpAddr | string | IP address of the client. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Timestamp of the audit event. |
@@ -62,11 +62,12 @@ Official Microsoft Learn documentation for field/column information:
 
 - [CopilotActivity Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/copilotactivity)
 
-## Solutions (1)
+## Solutions (2)
 
 This table is used by the following solutions:
 
 - [Microsoft Copilot](../solutions/microsoft-copilot.md)
+- [Standalone Content](../solutions/standalone-content.md)
 
 ## Connectors (1)
 
@@ -78,7 +79,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (8)
+## Content Items Using This Table (11)
 
 ### Analytic Rules (4)
 
@@ -91,7 +92,7 @@ This table is ingested by the following connectors:
 | [Copilot - Plugin Created by Non-Admin User](../content/microsoft-copilot-copilot-plugin-created-by-non-admin-user-a1b2c3d4-e5f6-47a8-b9c0-d1e2f3a4b5c6-534a022a.md) | `ActorUserType != "Admin"` |
 | [Copilot - Plugin Tampering (Enable and Disable Within 5 Minutes)](../content/microsoft-copilot-copilot-plugin-tampering-enable-and-disable-within-5-minutes-d4e5f6a7-b8c9-40d1-e2f3-a4b5c6d7e8f9-e650fbfe.md) |  |
 
-### Hunting Queries (2)
+### Hunting Queries (5)
 
 **In solution [Microsoft Copilot](../solutions/microsoft-copilot.md):**
 
@@ -99,6 +100,14 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Copilot - Access From External IP Address](../content/microsoft-copilot-copilot-access-from-external-ip-address-f6a7b8c9-d0e1-42f3-a4b5-c6d7e8f9a0b1-76209661.md) | `SrcIpAddr !startswith "10."`<br>`SrcIpAddr !startswith "172."`<br>`SrcIpAddr !startswith "192.168"` |
 | [Copilot - Plugin Enabled After Being Disabled](../content/microsoft-copilot-copilot-plugin-enabled-after-being-disabled-b2c3d4e5-f6a7-48b9-c0d1-e2f3a4b5c6d7-7fec45a8.md) |  |
+
+**Standalone Content:**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [Copilot - Copilot used to access data shortly after a risky sign-in](../content/standalone-content-copilot-copilot-used-to-access-data-shortly-after-a-risky-sign-in-938f3d2c-39de-4c4d-93fd-0db621a41b86-9f84c319.md) |  |
+| [Copilot - Cross-prompt injection (XPIA) from a shared file and the users it reached](../content/standalone-content-copilot-cross-prompt-injection-xpia-from-a-shared-file-and-the-users-it-reached-c80729fd-e3ca-4af4-9e67-52e48f4f5790-c1ac0d88.md) |  |
+| [Copilot - User accesses far more sensitivity-labelled files through Copilot than their own baseline](../content/standalone-content-copilot-user-accesses-far-more-sensitivity-labelled-files-through-copilot-than-their--52dfd67e-dbc5-4281-8af6-707cb733b0b8-e39b3976.md) |  |
 
 ### Workbooks (2)
 

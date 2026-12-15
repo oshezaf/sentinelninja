@@ -16,10 +16,10 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com/](https://support.microsoft.com/) |
 | **Categories** | Application |
-| **Version** | 3.0.11 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-05-23 |
-| **Last Updated** | 2026-06-18 |
+| **Last Updated** | 2026-12-14 |
 | **Solution Folder** | [ZoomReports](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ZoomReports) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-zoomreports) · Popularity: ⚪ Very Low (0%) |
 
@@ -104,6 +104,7 @@ If you run into issues while creating for [Server to Server Oauth App](https://d
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                          |
 |-------------|--------------------------------|---------------------------------------------|
+| 3.2.2       | 04-12-2026                     | Added multi-account support in Zoom Reports CCF connector 3.2.2, with account and connection attribution in `ZoomV2_CL` for new connections. Existing connections continue to collect data without reconfiguration. |
 | 3.0.11      | 15-06-2026                     | Deprecate Zoom Reports (using Azure Function) |
 | 3.0.10      | 29-04-2026                     | Bump version to 3.0.10 for a new publishing, same connector content as the previous one |
 | 3.0.9       | 29-04-2026                     | Update Cloud recording api polling interval to one day with one day delay to reduce duplication |

@@ -13,7 +13,7 @@ This query hunts for suspicious remote execution on hybrid or Entra-joined devic
 | **Type** | Hunting Query |
 | **Solution** | [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md) |
 | **ID** | `638d7a85-0c62-4f9d-9a90-937a7c565e1b` |
-| **Tactics** | LateralMovement, Execution, ValidAccounts |
+| **Tactics** | LateralMovement, Execution, InitialAccess |
 | **Techniques** | T1047, T1021.006, T1569.002, T1078.004 |
 | **Required Connectors** | [MicrosoftThreatProtection](../connectors/microsoftthreatprotection.md), [AzureActiveDirectory](../connectors/azureactivedirectory.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Hybrid%20Attack%20-%20Cloud%20%26%20Identity/Hunting%20Queries/LateralMovement/wmi-remote-exec-on-hybrid-device-followed-by-cloud-signin.yaml) |

@@ -32,7 +32,7 @@ Reference for GCPIDS table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AlertSeverity | string | Severity of the threat. One of INFORMATIONAL, LOW, MEDIUM, HIGH, or CRITICAL. |
 | AlertTime | datetime | Time when the threat was discovered. |
 | Application | string | Suspected traffic's application type-for example, SSH. |
@@ -94,7 +94,7 @@ Reference for GCPIDS table in Azure Monitor Logs.
 | Severity | string | Indicates the severity level of the log entry or event. |
 | SourceIPAddress | string | Suspected traffic's source IP address. |
 | SourcePort | string | The source port of the traffic. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | StartTime | datetime | The time of the session start. |
 | Status | string | Status of the operation or request, such as SUCCESS, FAILURE, or ERROR. |
 | TenantId | string | The Log Analytics workspace ID |

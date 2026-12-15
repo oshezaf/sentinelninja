@@ -13,8 +13,8 @@
 | Title | Parser for TMApexOneEvent |
 | Location | Solution |
 | Solution | [Trend Micro Apex One](../solutions/trend-micro-apex-one.md) |
-| Version | 1.0.0 |
-| Last Updated | 2023-08-23 |
+| Version | 1.0.2 |
+| Last Updated | 2026-11-16 |
 | Category | Microsoft Sentinel Parser |
 | File Type | .yaml |
 | Source | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Trend%20Micro%20Apex%20One/Parsers/TMApexOneEvent.yaml) |

@@ -14,14 +14,15 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Identity |
-| **Version** | 3.0.2 |
+| **Version** | 3.2.3 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-06-01 |
+| **Last Updated** | 2026-11-04 |
 | **Solution Folder** | [PingFederate](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PingFederate) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-pingfederate) · Popularity: ⚪ Very Low (0%) |
 | **Pre-requisites** | [Common Event Format](common-event-format.md) |
 
-The [PingFederate](https://www.pingidentity.com/en/pingone/pingfederate.html) solution provides the capability to ingest [PingFederate](https://docs.pingidentity.com/bundle/pingfederate-102/page/lly1564002980532.html) events into Microsoft Sentinel. Refer to [PingFederate documentation](https://docs.pingidentity.com/bundle/pingfederate-102/page/tle1564002955874.html) for more information.
+The [PingFederate](https://www.pingidentity.com/en/pingone/pingfederate.html) solution provides the capability to ingest [PingFederate](https://docs.pingidentity.com/pingfederate/latest/administrators_reference_guide/pf_security_audit_logging.html) events into Microsoft Sentinel. Refer to [PingFederate documentation](https://docs.pingidentity.com/pingfederate/latest/introduction_to_pingfederate/pf_intro_to_pf.html) for more information.
 
 This solution is dependent on the Common Event Format solution containing the CEF via AMA connector to collect the logs. The CEF solution will be installed as part of this solution installation.
 
@@ -122,6 +123,7 @@ This solution includes **23 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                 |
 |-------------|--------------------------------|--------------------------------------------------------------------|
+| 3.2.3       | 17-04-2026                     | Added **XDR Detections** and **XDR Workbooks** and repackaged **Solution** for Defender XDR migration |
 | 3.0.2       | 22-11-2024                     |    Removed Deprecated **Data Connectors**                           |
 | 3.0.1 	  | 12-07-2024 					   |    Deprecated **Data Connector** 									|
 | 3.0.0       | 04-09-2023                     |	Addition of new PingFederate AMA **Data Connector**             |

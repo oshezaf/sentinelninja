@@ -106,8 +106,9 @@
 </blockquote>
 <p>To enable the Okta Single Sign-On for Microsoft Sentinel, provide the required information below and click on Connect.</p>
 <blockquote>
+<p>Rate-limit handling checks every response with an 85% remaining-quota threshold, using the X-Rate-Limit-Limit, X-Rate-Limit-Remaining, and X-Rate-Limit-Reset response headers. The reset value is interpreted as Unix seconds for retry timing; Retry-After is not required when the reset header is present.
+<strong>Connector Management Interface</strong></p>
 </blockquote>
-<p><strong>Connector Management Interface</strong></p>
 <p>This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.</p>
 <p>📊 <strong>View Existing Collectors</strong>: A management table displays all currently configured data collectors with the following information:</p>
 <ul>

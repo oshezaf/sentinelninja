@@ -8,7 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
+| **Supports Transformations** | ✗ No |
 | **Ingestion API Supported** | ✓ Yes |
+| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -49,25 +51,27 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Data Source Schema Reference](https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference)
 
-## Solutions (1)
+## Solutions (2)
 
 This table is used by the following solutions:
 
 - [QCryptonPQCScanner](../solutions/qcryptonpqcscanner.md)
+- [QCryptonPQCScannerAgent](../solutions/qcryptonpqcscanneragent.md)
 
-## Connectors (1)
+## Connectors (2)
 
 This table is ingested by the following connectors:
 
 | Connector | Selection Criteria |
 |:----------|:-------------------|
+| [QCrypton PQC Scanner Agent](../connectors/qcryptonpqcscanneragentccpdefinition.md) |  |
 | [QCrypton PQC Scanner (via Codeless Connector Framework)](../connectors/qcryptonpqcscannerccpdefinition.md) |  |
 
 ---
 
-## Content Items Using This Table (8)
+## Content Items Using This Table (15)
 
-### Analytic Rules (6)
+### Analytic Rules (12)
 
 **In solution [QCryptonPQCScanner](../solutions/qcryptonpqcscanner.md):**
 
@@ -80,13 +84,30 @@ This table is ingested by the following connectors:
 | [Quantum-vulnerable certificate on Entra app registration](../content/qcryptonpqcscanner-quantum-vulnerable-certificate-on-entra-app-registration-2a4b6c8d-1e3f-5a7b-9c0d-4e6f8a2b1c3d-cf451690.md) |  |
 | [Quantum-vulnerable key detected in Key Vault](../content/qcryptonpqcscanner-quantum-vulnerable-key-detected-in-key-vault-8a1c4f2d-2b3a-4e5f-9c1d-1a2b3c4d5e6f-c419c81e.md) |  |
 
-### Workbooks (2)
+**In solution [QCryptonPQCScannerAgent](../solutions/qcryptonpqcscanneragent.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [Appliance certificate expiring within 30 days with classical algorithm](../content/qcryptonpqcscanneragent-appliance-certificate-expiring-within-30-days-with-classical-algorithm-f6a7b8c9-d0e1-4f2a-3b4c-5d6e7f8a9b0c-a1110611.md) |  |
+| [High-risk internal endpoint with critical quantum vulnerability](../content/qcryptonpqcscanneragent-high-risk-internal-endpoint-with-critical-quantum-vulnerability-e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b-48dc05b0.md) |  |
+| [Internal endpoint using TLS protocol below 1.3](../content/qcryptonpqcscanneragent-internal-endpoint-using-tls-protocol-below-1.3-b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e-1173c37a.md) |  |
+| [Network appliance serving quantum-vulnerable certificate](../content/qcryptonpqcscanneragent-network-appliance-serving-quantum-vulnerable-certificate-a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d-d11ffd07.md) |  |
+| [New quantum-vulnerable appliance or internal resource appeared](../content/qcryptonpqcscanneragent-new-quantum-vulnerable-appliance-or-internal-resource-appeared-c3d4e5f6-a7b8-4c9d-0e1f-2a3b4c5d6e7f-13e63990.md) |  |
+| [PQC-ready appliance detected -- quantum-safe posture confirmed](../content/qcryptonpqcscanneragent-pqc-ready-appliance-detected-quantum-safe-posture-confirmed-d4e5f6a7-b8c9-4d0e-1f2a-3b4c5d6e7f8a-05b4ef52.md) |  |
+
+### Workbooks (3)
 
 **In solution [QCryptonPQCScanner](../solutions/qcryptonpqcscanner.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [QCryptonPQReadiness](../content/qcryptonpqcscanner-qcryptonpqreadiness-803dfec5.md) |  |
+| [QCryptonPQCScanner](../content/qcryptonpqcscanner-qcryptonpqcscanner-a65bee13.md) |  |
+
+**In solution [QCryptonPQCScannerAgent](../solutions/qcryptonpqcscanneragent.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [QCryptonPQCScannerAgentPosture](../content/qcryptonpqcscanneragent-qcryptonpqcscanneragentposture-695357f6.md) |  |
 
 **GitHub Only:**
 

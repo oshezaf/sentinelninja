@@ -33,7 +33,7 @@ Reference for Heartbeat table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Category | string | Value is Direct Agent SCOM Agent or SCOM Management Server. |
@@ -57,7 +57,7 @@ Reference for Heartbeat table in Azure Monitor Logs.
 | ResourceType | string | Type of the Azure resource running the agent. Examples include virtualmachines or managedclusters. |
 | SCAgentChannel | string | Specfies how agent is connected to workspace. Possible values are Direct or SCManagementServer. |
 | Solutions | string | List of solutions deployed on the agent at the moment when Heartbeat was issued. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | SubscriptionId | string | Subscription ID of the Azure resource running the agent |
 | TimeGenerated | datetime | Date and time the record was created. |
 | Type | string | The name of the table |
@@ -70,7 +70,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Heartbeat Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/heartbeat)
 
-## Solutions (11)
+## Solutions (12)
 
 This table is used by the following solutions:
 
@@ -81,6 +81,7 @@ This table is used by the following solutions:
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [NISTSP80053](../solutions/nistsp80053.md)
 - [PCI DSS Compliance](../solutions/pci-dss-compliance.md)
+- [SOC Handbook](../solutions/soc-handbook.md)
 - [SOX IT Compliance](../solutions/sox-it-compliance.md)
 - [Standalone Content](../solutions/standalone-content.md)
 - [VMware SASE](../solutions/vmware-sase.md)
@@ -96,7 +97,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (22)
+## Content Items Using This Table (23)
 
 ### Analytic Rules (3)
 
@@ -113,7 +114,7 @@ This table is ingested by the following connectors:
 | [Missing Domain Controller Heartbeat](../content/standalone-content-missing-domain-controller-heartbeat-b8b8ba09-1e89-45a1-8bd7-691cd23bfa32-3caae499.md) |  |
 | [OMI Vulnerability Exploitation](../content/standalone-content-omi-vulnerability-exploitation-3cc5ccd8-b416-4141-bb2d-4eba370e37a5-f90e5eee.md) |  |
 
-### Workbooks (19)
+### Workbooks (20)
 
 **In solution [DORA Compliance](../solutions/dora-compliance.md):**
 
@@ -150,6 +151,12 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [PCIDSSCompliance](../content/pci-dss-compliance-pcidsscompliance-b201eb3d.md) |  |
+
+**In solution [SOC Handbook](../solutions/soc-handbook.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [AzureSentinelCost](../content/soc-handbook-azuresentinelcost-81caaf3b.md) |  |
 
 **In solution [SOX IT Compliance](../solutions/sox-it-compliance.md):**
 

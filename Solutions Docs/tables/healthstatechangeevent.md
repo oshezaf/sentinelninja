@@ -30,7 +30,7 @@ Reference for HealthStateChangeEvent table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | CurrentMonitorState | string | Current state of the monitor (Critical, Warning, Healthy, Unknown, None). |
@@ -40,13 +40,13 @@ Reference for HealthStateChangeEvent table in Azure Monitor Logs.
 | ImpactStartTimestamp | datetime | Timestamp (UTC) the monitor start change to non-healthy (Critical, Warning) state. |
 | InstrumentationData | dynamic | Current state of the monitor (Critical, Warning, Healthy, Unknown, None). |
 | MonitorConfiguration | dynamic | Configuration for the monitor. Aggregate monitor configuration is an empty string. |
-| MonitoredObject | string | Object the monitor is monitoring. Values only exist for dynamic monitors, e.g. D: for monitor logical-disks|D:|free-space-mb. |
-| MonitorName | string | Name of the monitor, e.g. logical-disks|C:|free-space-mb for Windows platform, filesystems|/var/lib|free-space-mb for Linux platform. |
+| MonitoredObject | string | Object the monitor is monitoring. Values only exist for dynamic monitors, e.g. D: for monitor logical-disks |
+| MonitorName | string | Name of the monitor, e.g. logical-disks |
 | MonitorResourceId | string | ARM resource id of the monitor. |
-| MonitorType | string | Type of the monitor. Same as the monitor name for static monitors, replaces MonitoredObject with * for dynamic monitors. |
-| ParentMonitorName | string | Parent monitor name, e.g. logical-disks|C: for Windows platform, filesystems for Linux platform. |
+| MonitorType | string | Type of the monitor. Same as the monitor name for static monitors, replaces MonitoredObject with \* for dynamic monitors. |
+| ParentMonitorName | string | Parent monitor name, e.g. logical-disks |
 | PreviousMonitorState | string | Previous state of the monitor (Critical, Warning, Healthy, Unknown, None). |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Timestamp (UTC) when the record was generated. |
 | Type | string | The name of the table |

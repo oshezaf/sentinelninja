@@ -13,7 +13,7 @@ This query hunts for successful Entra sign-in activity by a hybrid identity that
 | **Type** | Hunting Query |
 | **Solution** | [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md) |
 | **ID** | `638446a2-8342-43dd-ae70-3308a3319f6f` |
-| **Tactics** | LateralMovement, ValidAccounts |
+| **Tactics** | LateralMovement, InitialAccess, Execution |
 | **Techniques** | T1078.004, T1021.001, T1047 |
 | **Required Connectors** | [AzureActiveDirectory](../connectors/azureactivedirectory.md), [MicrosoftThreatProtection](../connectors/microsoftthreatprotection.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Hybrid%20Attack%20-%20Cloud%20%26%20Identity/Hunting%20Queries/LateralMovement/entra-hybrid-user-signin-followed-by-onprem-lateral-movement.yaml) |

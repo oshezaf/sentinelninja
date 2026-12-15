@@ -116,7 +116,7 @@
 </ul>
 <p><strong>Custom Permissions:</strong></p>
 <ul>
-<li><strong>Check Point Email Security API Credentials</strong>: Two separate Check Point Infinity Portal API keys are required. A <strong>Harmony Email &amp; Collaboration</strong> API key (<strong>Client ID</strong> + <strong>Client Secret</strong>) is used for security events and exceptions. A separate <strong>Logs as a Service</strong> API key (<strong>Audit Client ID</strong> + <strong>Audit Client Secret</strong>) is required for audit logs. Generate both from your Check Point Infinity Portal under Global Settings &gt; API Keys.</li>
+<li><strong>Check Point Email Security API Credentials</strong>: Two separate Check Point Infinity Portal API keys are required. An <strong>Email &amp; Collaboration</strong> service API key (<strong>Client ID</strong> + <strong>Client Secret</strong>) is used for security events and exceptions. A separate <strong>Infinity Portal</strong> service API key (<strong>Audit Client ID</strong> + <strong>Audit Client Secret</strong>) is required for audit logs, not a Logs as a Service key. Generate both from your Check Point Infinity Portal under Global Settings &gt; API Keys.</li>
 </ul>
 <h2 id="setup-instructions">Setup Instructions</h2>
 <blockquote>
@@ -125,11 +125,11 @@
 <p><strong>1. Connect Check Point Email Security to Microsoft Sentinel</strong>
 To gather data from Check Point Email Security, you need to provide the following credentials:
 <strong>1. API Base URL</strong> - The base URL for your Check Point Email Security tenant (region-specific).
-<strong>2. Client ID</strong> - Client ID of the Harmony Email &amp; Collaboration API key (used for security events and exceptions).
-<strong>3. Client Secret</strong> - Secret (access key) of the Harmony Email &amp; Collaboration API key.
-<strong>4. Audit Client ID</strong> - Client ID of a separate <strong>Logs as a Service</strong> API key (used for audit logs).
-<strong>5. Audit Client Secret</strong> - Secret (access key) of the Logs as a Service API key.
-To obtain these credentials, log in to your Check Point Infinity Portal and navigate to the <strong>API Keys</strong> section under <strong>Global Settings</strong>. Create one API key with the <strong>Harmony Email &amp; Collaboration</strong> service for the Client ID/Secret, and a second API key with the <strong>Logs as a Service</strong> service for the Audit Client ID/Secret.</p>
+<strong>2. Client ID</strong> - Client ID of the <strong>Email &amp; Collaboration</strong> service API key (used for security events and exceptions).
+<strong>3. Client Secret</strong> - Secret (access key) of the <strong>Email &amp; Collaboration</strong> service API key.
+<strong>4. Audit Client ID</strong> - Client ID of a separate <strong>Infinity Portal</strong> service API key (used for audit logs, not a Logs as a Service key).
+<strong>5. Audit Client Secret</strong> - Secret (access key) of the <strong>Infinity Portal</strong> service API key.
+To obtain these credentials, log in to your Check Point Infinity Portal and navigate to the <strong>API Keys</strong> section under <strong>Global Settings</strong>. Create one API key with the <strong>Email &amp; Collaboration</strong> service for the Client ID/Secret, and a second API key with the <strong>Infinity Portal</strong> service for the Audit Client ID/Secret. A Logs as a Service key is not used by this connector.</p>
 <blockquote>
 <p><strong>Multi-tenant support:</strong> This connector supports ingesting data from multiple Check Point Email Security tenants in parallel. Click <strong>Add Connection</strong> once per tenant, supplying that tenant's API Base URL and credentials - each connection is tracked and managed independently in the grid below.
 <strong>Connector Management Interface</strong></p>
@@ -152,8 +152,8 @@ To obtain these credentials, log in to your Check Point Infinity Portal and navi
 <li><strong>API Base URL</strong> (required): https://cloudinfra-gw.portal.checkpoint.com</li>
 <li><strong>Client ID</strong> (required): Your Client ID</li>
 <li><strong>Client Secret</strong> (required): Your Client Secret</li>
-<li><strong>Audit Client ID</strong> (required): Your Logs as a Service Client ID</li>
-<li><strong>Audit Client Secret</strong> (required): Your Logs as a Service Client Secret</li>
+<li><strong>Audit Client ID</strong> (required): Your Infinity Portal service Client ID</li>
+<li><strong>Audit Client Secret</strong> (required): Your Infinity Portal service Client Secret</li>
 </ul>
 <blockquote>
 <p>💡 <strong>Portal-Only Feature</strong>: This configuration form is only available in the Microsoft Sentinel portal.</p>

@@ -19,6 +19,7 @@
 | **CCF Configuration** | [RedRaysSAPSecurityFindings_PollerConfig.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/RedRays%20SAP%20Security%20Findings/Data%20Connectors/RedRaysSAPSecurityFindings_PUSH_CCP/RedRaysSAPSecurityFindings_PollerConfig.json) |
 | **CCF Capabilities** | `Push` |
 | **Ingestion API** | [Log Ingestion API](../methods/log-ingestion-api.md) — *CCF Push connectors use DCR-based Log Ingestion API* |
+| **Microsoft Learn** | [View on Learn](https://learn.microsoft.com/azure/sentinel/data-connectors-reference#redrays-sap-security-findings) |
 
 Bring RedRays SAP security findings into Microsoft Sentinel. Review vulnerability assessments, ABAP code findings, BTP security, segregation of duties, profile parameter checks and password security in one workbook, with analytics rules for findings that need attention. RedRays pushes data on a schedule you choose through the Azure Monitor Logs Ingestion API and stays in your existing on-premises or cloud environment. This connector does not collect SAP Security Audit Log events or populate ABAPAuditLog. You need a RedRays license with Microsoft Sentinel integration. Azure ingestion and retention charges apply.
 
@@ -30,7 +31,7 @@ This connector ingests data into the following tables:
 |:------|:---------------:|:-------------:|:---------:|
 | [`RedRaysAbapFindings_CL`](../tables/redraysabapfindings-cl.md) | ? | ✓ | ? |
 | [`RedRaysCloudFindings_CL`](../tables/redrayscloudfindings-cl.md) | ? | ✓ | ? |
-| [`RedRaysExportHealth_CL`](../tables/redraysexporthealth-cl.md) | ? | ✓ | ? |
+| [`RedRaysExportHealth_CL`](../tables/redraysexporthealth-cl.md) | ✗ | ✓ | ✗ |
 | [`RedRaysPasswordFindings_CL`](../tables/redrayspasswordfindings-cl.md) | ? | ✓ | ? |
 | [`RedRaysProfileChecks_CL`](../tables/redraysprofilechecks-cl.md) | ? | ✓ | ? |
 | [`RedRaysScanRuns_CL`](../tables/redraysscanruns-cl.md) | ? | ✓ | ? |

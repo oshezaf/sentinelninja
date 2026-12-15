@@ -21,43 +21,43 @@
 
 **Source:** [Connector definition](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Illumio%20Insight%5CData%20Connectors%5CIllumioInsightsGraph_CCP/table_IllumioInsightsGraph.json)
 
-| Column Name | Type |
-|:------------|:-----|
-| DestCity | string |
-| DestCountry | string |
-| DestIP | string |
-| DestIsWellKnown | bool |
-| DestLabel | string |
-| DestPort | int |
-| DestRegion | string |
-| DestResId | string |
-| DestThreatLevel | int |
-| DestVnetId | string |
-| FlowCount | int |
-| IllumioTenantId | string |
-| IllumioUrl | string |
-| Name | string |
-| Port | int |
-| Proto | string |
-| ResourceInternalId | string |
-| ResourceTenantId | string |
-| Service | string |
-| SourceSystem | string |
-| SrcCity | string |
-| SrcCountry | string |
-| SrcIP | string |
-| SrcIsWellKnown | bool |
-| SrcLabel | string |
-| SrcPort | int |
-| SrcRegion | string |
-| SrcResId | string |
-| SrcThreatLevel | int |
-| SrcVnetId | string |
-| Status | string |
-| TimeGenerated | datetime |
-| TotalReceivedBytes | int |
-| TotalSentBytes | int |
-| UniqueId | string |
+| Column Name | Type | Description |
+|:------------|:-----|:------------|
+| DestCity | string | Destination City |
+| DestCountry | string | Destination Country |
+| DestIP | string | Destination IP |
+| DestIsWellKnown | bool | Destination Severity |
+| DestLabel | string | Illumio Label for Destination Resource ID |
+| DestPort | int | Destination Port |
+| DestRegion | string | Destination Region |
+| DestResId | string | Destination Resource ID |
+| DestThreatLevel | int | Destination Resource/IP threat Level |
+| DestVnetId | string | Destination Vnet ID |
+| FlowCount | int | Total Flows |
+| IllumioTenantId | string | Illumio Assiged Tenant ID |
+| IllumioUrl | string | Illumio URL for the Alert |
+| Name | string | Alert Type |
+| Port | int | Port used for the communication |
+| Proto | string | Protocol used for the communication |
+| ResourceInternalId | string | Internal Resource ID |
+| ResourceTenantId | string | Resource Cloud Tenant ID |
+| Service | string | Service used for the communication |
+| SourceSystem | string | Source name |
+| SrcCity | string | Source City |
+| SrcCountry | string | Source Country |
+| SrcIP | string | Source IP |
+| SrcIsWellKnown | bool | Source Severity |
+| SrcLabel | string | Illumio Label for Source Resource ID |
+| SrcPort | int | Source Port |
+| SrcRegion | string | Source Region |
+| SrcResId | string | Source Resource ID |
+| SrcThreatLevel | int | Source Resource/IP threat Level |
+| SrcVnetId | string | Source Vnet ID |
+| Status | string | Traffic Status |
+| TimeGenerated | datetime | Ingested time for the log. |
+| TotalReceivedBytes | int | Recieved Bytes |
+| TotalSentBytes | int | Sent Bytes |
+| UniqueId | string | uniquq traffic indentifier |
 
 ## Schema References
 

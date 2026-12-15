@@ -24,14 +24,14 @@ Reference for CrowdStrikeDetections table in Azure Monitor Logs.
 - [Schema References](#schema-references)
 - [Parsers](#parsers-using-this-table)
 
-## Schema (111 columns)
+## Schema (112 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/crowdstrikedetections)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AddedPrivileges | dynamic | Privileges added during the detection process. |
 | AdversaryIds | dynamic | List of adversary IDs associated with the detection. |
 | AgentScanId | string | Identifier for the agent scan that detected this threat. |
@@ -81,6 +81,7 @@ Reference for CrowdStrikeDetections table in Azure Monitor Logs.
 | MaxSeverityDisplayName | string | Text representation of the maximum severity level. |
 | Md5 | string | MD5 hash of the detected file. |
 | MitreAttack | dynamic | MITRE ATT&CK tactics and techniques associated with the detection. |
+| Name | string | Name of the detection. |
 | NetworkAccesses | dynamic | List of network connections made by the detected process. |
 | Objective | string | Objective associated with the detection. |
 | OsName | string | Operating system name where the detection occurred. |
@@ -115,7 +116,7 @@ Reference for CrowdStrikeDetections table in Azure Monitor Logs.
 | SourceAccountSamAccountName | string | Source account SAM account name associated with the detection. |
 | SourceAccountUpn | string | Source account UPN associated with the detection. |
 | SourceEventModel | string | Source event model associated with the detection. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | Status | string | Current status of the detection (e.g., new, in_progress, resolved). |
 | Tactic | string | Tactic associated with the detection. |
 | TacticId | string | ID of the tactic associated with the detection. |

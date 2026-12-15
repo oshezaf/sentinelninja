@@ -18,24 +18,33 @@
 - [Connectors](#connectors)
 - [Content Items](#content-items-using-this-table)
 
-## Schema (16 columns)
+## Schema (25 columns)
 
 **Source:** [KQL validation test schema](https://github.com/Azure/Azure-Sentinel/blob/master/.script/tests/KqlvalidationsTests/CustomTables/Samsung_Knox_Application_CL.json)
 
 | Column Name | Type |
 |:------------|:-----|
 | AccessibilityApi | string |
+| AccessTime | datetime |
+| AccessType | string |
+| CreationTime | datetime |
 | DeviceImei1 | string |
 | DeviceImei2 | string |
 | DeviceModel | string |
 | DeviceSerialNumber | string |
 | DeviceWifimac | string |
 | EventGuid | long |
+| FilePath | string |
+| FileSignature | string |
+| Heuristics | dynamic |
+| InstallerPkgName | string |
 | MitreTtp | dynamic |
 | Name | string |
+| ParentAppPkgName | string |
 | PkgName | string |
 | PrimaryImei | string |
 | Profile | string |
+| RawEvents | dynamic |
 | RestrictedPerms | dynamic |
 | Severity | string |
 | TimeGenerated | datetime |
@@ -63,7 +72,15 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (2)
+## Content Items Using This Table (3)
+
+### Analytic Rules (1)
+
+**In solution [Samsung Knox Asset Intelligence](../solutions/samsung-knox-asset-intelligence.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [Samsung Knox - Potential Multistage Attack Detected](../content/samsung-knox-asset-intelligence-samsung-knox-potential-multistage-attack-detected-e9c8ebfd-e5bb-4a9e-9858-12907398cf5d-47d39b03.md) |  |
 
 ### Workbooks (2)
 

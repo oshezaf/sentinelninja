@@ -16,12 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com/](https://support.microsoft.com/) |
 | **Categories** | Security - Automation (SOAR) |
-| **Version** | 3.0.8 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-06-27 |
-| **Last Updated** | 2026-03-11 |
+| **Last Updated** | 2026-11-02 |
 | **Solution Folder** | [SentinelSOARessentials](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SentinelSOARessentials) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-sentinelsoaressentials) · Popularity: 🟢 High (91%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-sentinelsoaressentials) · Popularity: 🟢 High (85%) |
 
 The Microsoft Sentinel SOAR Essentials solution for Microsoft Sentinel contains Playbooks that can help you get started with basic notification and orchestration scenarios for common use cases. These include Playbooks for sending notifications over email and/or collaboration platforms such as MS Teams, Slack, etc.
 
@@ -107,8 +107,9 @@ This solution includes **29 content item(s)** (28 in solution, 1 discovered 🔍
 
 ## Release Notes
 
-| **Version** | **Date Modified (DD-MM-YYY)**  | **Change History**                                                                         |
+| **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                                         |
 |-------------|--------------------------------|--------------------------------------------------------------------------------------------|
+| 3.2.2       | 29-10-2026                     | Migrated 3 **Workbooks** (`AutomationHealth`, `SecurityOperationsEfficiency`, `IncidentTasksWorkbook`) to Microsoft Defender XDR and updated the solution package to V3.1. |
 | 3.0.8       | 05-03-2026                     | Enhanced the *Incident-Trigger-Entity-Analyzer* **Playbook** with intelligent user identifier detection (objectGuid, aadUserId, UPN, and Name+UPNSuffix) for reliable user resolution, and added handling to skip and comment on incidents when no valid user identifier is present. |
 | 3.0.7       | 13-01-2026                     | Removed the redundant *IncidentOverview* **workbook** from SentinelSOAREssentianls |
 | 3.0.6       | 24-12-2025                     | Added new **playbooks** for the incident alerting.|

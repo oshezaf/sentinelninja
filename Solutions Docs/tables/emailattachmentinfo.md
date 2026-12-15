@@ -26,14 +26,15 @@ Information about files attached to emails
 - [Connectors](#connectors)
 - [Content Items](#content-items-using-this-table)
 
-## Schema (21 columns)
+## Schema (22 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailattachmentinfo)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| AdditionalFields | dynamic | Additional information about the attachment. |
 | DetectionMethods | string | Sender email address in the from header, which is visible to email recipients on their email clients. |
 | FileExtension | string | File extension of the attachment. |
 | FileName | string | Name of the file that the recorded action was applied to. |
@@ -47,7 +48,7 @@ Information about files attached to emails
 | SenderFromAddress | string | Sender domain in the from header, which is visible to email recipients on their email clients. |
 | SenderObjectId | string | Sender email address in the from header, which is visible to email recipients on their email clients. |
 | SHA256 | string | SHA-256 of the file that the recorded action was applied to. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | ThreatNames | string | Sender email address in the from header, which is visible to email recipients on their email clients. |
 | ThreatTypes | string | Verdict from the email filtering stack on whether the email contains malware, phishing, or other threats. |
@@ -61,13 +62,14 @@ Official Microsoft Learn documentation for field/column information:
 - [EmailAttachmentInfo Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailattachmentinfo)
 - [EmailAttachmentInfo Schema Reference (Defender XDR)](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-emailattachmentinfo-table)
 
-## Solutions (4)
+## Solutions (5)
 
 This table is used by the following solutions:
 
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md)
 - [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md)
+- [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md)
 - [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md)
 
 ## Connectors (1)
@@ -80,7 +82,15 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (23)
+## Content Items Using This Table (24)
+
+### Analytic Rules (1)
+
+**In solution [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [TAJ APPS Android C2 Feed - Android malware APK seen on a device or in an email attachment](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-android-malware-apk-seen-on-a-device-or-in-an-email-at-a8060d02-c089-4b26-93f0-e998279af9b3-6517e898.md) |  |
 
 ### Hunting Queries (17)
 

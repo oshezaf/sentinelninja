@@ -16,11 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Threat Protection |
-| **Version** | 3.0.5 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-07-01 |
+| **Last Updated** | 2026-11-04 |
 | **Solution Folder** | [Symantec Endpoint Protection](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Symantec%20Endpoint%20Protection) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-symantecendpointprotection) · Popularity: 🔵 Medium (56%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-symantecendpointprotection) · Popularity: ⚪ Very Low (0%) |
 | **Pre-requisites** | [Syslog](syslog.md) |
 
 The [Symantec Endpoint Protection (SEP)](https://www.broadcom.com/products/cyber-security/endpoint/end-user/enterprise) solution allows you to easily connect your SEP logs with Microsoft Sentinel.
@@ -102,6 +103,7 @@ This solution includes **4 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                											      	    |
 |-------------|--------------------------------|----------------------------------------------------------------------------------------|
+| 3.2.2       | 28-10-2026                     | Added Defender **XDR Detections** and **XDR Workbooks** and updated **Analytical Rules** |
 | 3.0.5       | 13-01-2025                     | Removed Custom Entity mappings from **Analytic rules**									|
 | 3.0.4       | 17-12-2024                     | Removed Deprecated **Data connectors**    											  	| 
 | 3.0.3       | 01-08-2024                     | Update **Parser** as part of Syslog migration                         					|

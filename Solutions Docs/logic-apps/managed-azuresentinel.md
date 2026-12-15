@@ -7,8 +7,8 @@
 | Attribute | Value |
 |:----------|:------|
 | **Type** | Managed |
-| **Playbooks using** | 757 |
-| **Solutions** | 134 |
+| **Playbooks using** | 785 |
+| **Solutions** | 143 |
 | **Microsoft Learn** | [View Documentation](https://learn.microsoft.com/en-us/connectors/azuresentinel/) |
 
 ## Playbooks Using This Connector
@@ -264,6 +264,7 @@
 | [DomainTools DNSDB Historical Hosts](../content/domaintools-domaintools-dnsdb-historical-hosts-332ba622.md) | [DomainTools](../solutions/domaintools.md) | 1 | 3 |
 | [DomainTools DNSDB Historical IP Addresses](../content/domaintools-domaintools-dnsdb-historical-ip-addresses-2dabe7ea.md) | [DomainTools](../solutions/domaintools.md) | 1 | 4 |
 | [ElasticSearch-EnrichIncident](../content/elastic-search-elasticsearch-enrichincident-354a23d6.md) | [Elastic Search](../solutions/elastic-search.md) | 1 | 7 |
+| [Elliot by Vision - Incident Triage](../content/elliot-by-vision-elliot-by-vision-incident-triage-a120ec63.md) | [Elliot by Vision](../solutions/elliot-by-vision.md) | 1 | 3 |
 | [Email Address Breach Data - SpyCloud Enterprise](../content/spycloud-enterprise-protection-email-address-breach-data-spycloud-enterprise-8946e9ed.md) | [SpyCloud Enterprise Protection](../solutions/spycloud-enterprise-protection.md) | 1 | 3 |
 | [Endpoint enrichment - Carbon Black](../content/vmware-carbon-black-cloud-endpoint-enrichment-carbon-black-ec9cdcca.md) | [VMware Carbon Black Cloud](../solutions/vmware-carbon-black-cloud.md) | 1 | 2 |
 | [Endpoint enrichment - Crowdstrike](../content/crowdstrike-falcon-endpoint-protection-endpoint-enrichment-crowdstrike-9fdce9cc.md) | [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md) | 1 | 2 |
@@ -275,6 +276,8 @@
 | [Enrich file hashes entities - MalwareBazaar](../content/standalone-content-enrich-file-hashes-entities-malwarebazaar-f4d23036.md) | 📄 Standalone | 1 | 4 |
 | [Enrich Incident - EclecticIQ](../content/eclecticiq-enrich-incident-eclecticiq-aa2623a9.md) | [EclecticIQ](../solutions/eclecticiq.md) | 1 | 6 |
 | [Enrich Incident - Zero Networks Acccess Orchestrator](../content/zeronetworks-enrich-incident-zero-networks-acccess-orchestrator-65bface5.md) | [ZeroNetworks](../solutions/zeronetworks.md) | 1 | 2 |
+| [Enrich incident with Privara Unmask](../content/privara-unmask-enrich-incident-with-privara-unmask-3845769c.md) | [Privara Unmask](../solutions/privara-unmask.md) | 1 | 7 |
+| [Enrich incident with the TAJ APPS Android C2 Feed](../content/taj-apps-android-c2-feed-enrich-incident-with-the-taj-apps-android-c2-feed-9f35ff81.md) | [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) | 1 | 5 |
 | [Enrich Incidents - ShadowByte Aria](../content/shadowbyte-aria-enrich-incidents-shadowbyte-aria-8de6b88b.md) | [ShadowByte Aria](../solutions/shadowbyte-aria.md) | 1 | 2 |
 | [Enrich MD5 and SHA1 entities - CIRCL hashlookup](../content/standalone-content-enrich-md5-and-sha1-entities-circl-hashlookup-6559b135.md) | 📄 Standalone | 1 | 4 |
 | [Enrich multiple entities - AlienVault-OTX](../content/standalone-content-enrich-multiple-entities-alienvault-otx-61725fdf.md) | 📄 Standalone | 1 | 9 |
@@ -417,6 +420,7 @@
 | [Illumio Workload Quarantine Playbook](../content/illumiosaas-illumio-workload-quarantine-playbook-da89ba0e.md) | [IllumioSaaS](../solutions/illumiosaas.md) | 1 | 0 |
 | [Illusive-SentinelIncident-Enrichment](../content/illusive-active-defense-illusive-sentinelincident-enrichment-dde1bbd9.md) | [Illusive Active Defense](../solutions/illusive-active-defense.md) | 1 | 6 |
 | [Illusive-SentinelIncident-Response](../content/illusive-active-defense-illusive-sentinelincident-response-793f8fd5.md) | [Illusive Active Defense](../solutions/illusive-active-defense.md) | 1 | 3 |
+| [Import Privara Unmask C2 to Threat Intelligence](../content/privara-unmask-import-privara-unmask-c2-to-threat-intelligence-124acd81.md) | [Privara Unmask](../solutions/privara-unmask.md) | 1 | 1 |
 | [Incident Assignment Shifts](../content/sentinelsoaressentials-incident-assignment-shifts-da9095cc.md) | [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) | 1 | 2 |
 | [Incident tasks - Microsoft Defender XDR BEC Playbook for SecOps](../content/sentinelsoaressentials-incident-tasks-microsoft-defender-xdr-bec-playbook-for-secops-f4d24d4f.md) | [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) | 1 | 0 |
 | [Incident tasks - Microsoft Defender XDR Phishing Playbook for SecOps](../content/sentinelsoaressentials-incident-tasks-microsoft-defender-xdr-phishing-playbook-for-secops-5f7addaa.md) | [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) | 1 | 0 |
@@ -447,6 +451,7 @@
 | [IP Enrichment - Virus Total Report - Alert Triggered using Log Ingestion API](../content/virustotal-ip-enrichment-virus-total-report-alert-triggered-using-log-ingestion-api-d8973213.md) | [VirusTotal](../solutions/virustotal.md) | 1 | 4 |
 | [IP Enrichment - Virus Total Report - Entity Trigger](../content/virustotal-ip-enrichment-virus-total-report-entity-trigger-6bf78945.md) | [VirusTotal](../solutions/virustotal.md) | 1 | 0 |
 | [IronNet_UpdateSentinelIncidents](../content/ironnet-irondefense-ironnet-updatesentinelincidents-cc18ec68.md) | [IronNet IronDefense](../solutions/ironnet-irondefense.md) | 1 | 3 |
+| [IsMalicious Enrich Incident IPs](../content/standalone-content-ismalicious-enrich-incident-ips-402212d0.md) | 📄 Standalone | 1 | 2 |
 | [Isolate endpoint - Carbon Black](../content/vmware-carbon-black-cloud-isolate-endpoint-carbon-black-f4c26c76.md) | [VMware Carbon Black Cloud](../solutions/vmware-carbon-black-cloud.md) | 1 | 3 |
 | [Isolate endpoint - Crowdstrike](../content/crowdstrike-falcon-endpoint-protection-isolate-endpoint-crowdstrike-8e772c42.md) | [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md) | 1 | 3 |
 | [Isolate endpoint - MDE - Incident Triggered](../content/microsoftdefenderforendpoint-isolate-endpoint-mde-incident-triggered-78f91a30.md) | [MicrosoftDefenderForEndpoint](../solutions/microsoftdefenderforendpoint.md) | 1 | 3 |
@@ -470,6 +475,8 @@
 | [Lookout-DeviceCompliance-Remediation](../content/lookout-lookout-devicecompliance-remediation-91e42a86.md) | [Lookout](../solutions/lookout.md) | 1 | 3 |
 | [Lookout-MobileThreat-NotifyAndEnrich](../content/lookout-lookout-mobilethreat-notifyandenrich-24480cec.md) | [Lookout](../solutions/lookout.md) | 1 | 3 |
 | [Lookout-SmishingAlert-UserNotify](../content/lookout-lookout-smishingalert-usernotify-6368ad8f.md) | [Lookout](../solutions/lookout.md) | 1 | 2 |
+| [Malanta - Enrich incident](../content/malanta-pre-attack-intelligence-&-prevention-malanta-enrich-incident-ad1de9fd.md) | [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) | 0 | 6 |
+| [Malanta - Preventive response (Defender for Endpoint)](../content/malanta-pre-attack-intelligence-&-prevention-malanta-preventive-response-defender-for-endpoint-61873079.md) | [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) | 0 | 6 |
 | [MDTI-Automated-Triage](../content/microsoft-defender-threat-intelligence-mdti-automated-triage-400e9aca.md) | [Microsoft Defender Threat Intelligence](../solutions/microsoft-defender-threat-intelligence.md) | 1 | 6 |
 | [MDTI-Data-Cookies](../content/microsoft-defender-threat-intelligence-mdti-data-cookies-7c8799f9.md) | [Microsoft Defender Threat Intelligence](../solutions/microsoft-defender-threat-intelligence.md) | 1 | 4 |
 | [MDTI-Data-PassiveDns](../content/microsoft-defender-threat-intelligence-mdti-data-passivedns-5b8a0b63.md) | [Microsoft Defender Threat Intelligence](../solutions/microsoft-defender-threat-intelligence.md) | 1 | 4 |
@@ -505,6 +512,21 @@
 | [PaloAlto-PAN-OS-GetURLCategoryInfo](../content/paloalto-pan-os-paloalto-pan-os-geturlcategoryinfo-7c7cb20a.md) | [PaloAlto-PAN-OS](../solutions/paloalto-pan-os.md) | 1 | 2 |
 | [PaloAlto-PAN-OS-GetURLCategoryInfo](../content/standalone-content-paloalto-pan-os-geturlcategoryinfo-89cce459.md) | 📄 Standalone | 1 | 2 |
 | [PaloAltoXDR](../content/palo-alto-xdr-cortex-paloaltoxdr-ca954375.md) | [Palo Alto - XDR (Cortex)](../solutions/palo-alto-xdr-cortex.md) | 1 | 4 |
+| [PolySwarm - Check Quota](../content/polyswarm-polyswarm-check-quota-33cea5fd.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 6 |
+| [PolySwarm - Domain Association Enrichment - Entity Triggered](../content/polyswarm-polyswarm-domain-association-enrichment-entity-triggered-c7d77589.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 6 |
+| [PolySwarm - Domain Association Enrichment - Incident Triggered](../content/polyswarm-polyswarm-domain-association-enrichment-incident-triggered-b277aeb4.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 7 |
+| [PolySwarm - FileHash Enrichment - Entity Triggered](../content/polyswarm-polyswarm-filehash-enrichment-entity-triggered-b46651be.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 6 |
+| [PolySwarm - FileHash Enrichment - Incident Triggered](../content/polyswarm-polyswarm-filehash-enrichment-incident-triggered-125af72c.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 7 |
+| [PolySwarm - IP Association Enrichment - Entity Triggered](../content/polyswarm-polyswarm-ip-association-enrichment-entity-triggered-a5f8a12e.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 6 |
+| [PolySwarm - IP Association Enrichment - Incident Triggered](../content/polyswarm-polyswarm-ip-association-enrichment-incident-triggered-981206d1.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 7 |
+| [PolySwarm - Sandbox Defender File Detonation - Entity Triggered (Preview)](../content/polyswarm-polyswarm-sandbox-defender-file-detonation-entity-triggered-preview-0329075f.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 34 |
+| [PolySwarm - Sandbox Defender File Detonation - Incident Triggered (Preview)](../content/polyswarm-polyswarm-sandbox-defender-file-detonation-incident-triggered-preview-5e36130f.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 35 |
+| [PolySwarm - Sandbox Outlook Attachment Detonation - Incident Triggered (Preview)](../content/polyswarm-polyswarm-sandbox-outlook-attachment-detonation-incident-triggered-preview-2a2faac0.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 13 |
+| [PolySwarm - Sandbox Storage Blob Detonation - Incident Triggered](../content/polyswarm-polyswarm-sandbox-storage-blob-detonation-incident-triggered-9b61906e.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 14 |
+| [PolySwarm - Sandbox URL Detonation - Entity Triggered](../content/polyswarm-polyswarm-sandbox-url-detonation-entity-triggered-31225268.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 14 |
+| [PolySwarm - Sandbox URL Detonation - Incident Triggered](../content/polyswarm-polyswarm-sandbox-url-detonation-incident-triggered-99b9209a.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 15 |
+| [PolySwarm - URL Enrichment - Entity Triggered](../content/polyswarm-polyswarm-url-enrichment-entity-triggered-577ff949.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 6 |
+| [PolySwarm - URL Enrichment - Incident Triggered](../content/polyswarm-polyswarm-url-enrichment-incident-triggered-270d0d95.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 7 |
 | [Post Message Slack](../content/sentinelsoaressentials-post-message-slack-43984c2e.md) | [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) | 1 | 1 |
 | [Post Message Slack](../content/sentinelsoaressentials-post-message-slack-561b5d3a.md) | [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) | 1 | 0 |
 | [Post Message Slack Via Webhook](../content/standalone-content-post-message-slack-via-webhook-e50cb593.md) | 📄 Standalone | 1 | 0 |
@@ -527,6 +549,10 @@
 | [Pure Storage Protection Group Snapshot](../content/pure-storage-pure-storage-protection-group-snapshot-9fcd6aff.md) | [Pure Storage](../solutions/pure-storage.md) | 1 | 1 |
 | [Pure Storage User Deletion](../content/pure-storage-pure-storage-user-deletion-9d7757a4.md) | [Pure Storage](../solutions/pure-storage.md) | 1 | 2 |
 | [Pure Storage Volume Snapshot](../content/pure-storage-pure-storage-volume-snapshot-5248fe1a.md) | [Pure Storage](../solutions/pure-storage.md) | 1 | 1 |
+| [QCrypton PQC Engine — notify on policy block or vulnerable algorithm alert](../content/qcryptonpqcengine-qcrypton-pqc-engine-—-notify-on-policy-block-or-vulnerable-algorithm-alert-25f0a69c.md) | [QCryptonPQCEngine](../solutions/qcryptonpqcengine.md) | 1 | 0 |
+| [QCrypton PQC Proxy — notify on PQC downgrade or certificate alert](../content/qcryptonpqcproxy-qcrypton-pqc-proxy-—-notify-on-pqc-downgrade-or-certificate-alert-b7949603.md) | [QCryptonPQCProxy](../solutions/qcryptonpqcproxy.md) | 1 | 0 |
+| [QCrypton PQC Scanner Agent — notify on vulnerable appliance finding](../content/qcryptonpqcscanneragent-qcrypton-pqc-scanner-agent-—-notify-on-vulnerable-appliance-finding-f0a85a74.md) | [QCryptonPQCScannerAgent](../solutions/qcryptonpqcscanneragent.md) | 1 | 0 |
+| [QCrypton PQC VPN Overlay — notify on handshake failure or policy block](../content/qcryptonpqcvpnoverlay-qcrypton-pqc-vpn-overlay-—-notify-on-handshake-failure-or-policy-block-fc8d01c1.md) | [QCryptonPQCVPNOverlay](../solutions/qcryptonpqcvpnoverlay.md) | 1 | 0 |
 | [QCrypton PQC — notify on new vulnerable finding](../content/qcryptonpqcscanner-qcrypton-pqc-—-notify-on-new-vulnerable-finding-91da7c15.md) | [QCryptonPQCScanner](../solutions/qcryptonpqcscanner.md) | 1 | 0 |
 | [QualysVM-GetAssetDetails](../content/qualysvm-qualysvm-getassetdetails-0f1ab8e4.md) | [QualysVM](../solutions/qualysvm.md) | 1 | 2 |
 | [QualysVM-GetAssets-ByCVEID](../content/qualysvm-qualysvm-getassets-bycveid-c760c473.md) | [QualysVM](../solutions/qualysvm.md) | 1 | 1 |
@@ -600,6 +626,8 @@
 | [Rubrik Anomaly Analysis](../content/rubriksecuritycloud-rubrik-anomaly-analysis-bb96264b.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 2 |
 | [Rubrik Anomaly Generate Downloadable Link](../content/rubriksecuritycloud-rubrik-anomaly-generate-downloadable-link-81d9c2dd.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 2 |
 | [Rubrik Anomaly Incident Response](../content/rubriksecuritycloud-rubrik-anomaly-incident-response-1cd87630.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 0 |
+| [Rubrik DSPM Violation Remediation](../content/rubriksecuritycloud-rubrik-dspm-violation-remediation-dd445d4a.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 11 |
+| [Rubrik IR Violation](../content/rubriksecuritycloud-rubrik-ir-violation-35c16a06.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 5 |
 | [Rubrik Retrieve User Intelligence Information](../content/rubriksecuritycloud-rubrik-retrieve-user-intelligence-information-063a46dd.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 8 |
 | [Rubrik Turbo Threat Hunt](../content/rubriksecuritycloud-rubrik-turbo-threat-hunt-1e54eed3.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 2 |
 | [Rubrik Update Anomaly Status Via Incident](../content/rubriksecuritycloud-rubrik-update-anomaly-status-via-incident-31d4f8cc.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 2 |

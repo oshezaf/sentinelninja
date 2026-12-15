@@ -1,6 +1,6 @@
 # Analytic Rules - K
 
-**9 analytic rules** starting with 'K'.
+**13 analytic rules** starting with 'K'.
 
 **Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
@@ -16,6 +16,10 @@
 |:-----|:---------|:-------|
 | [Keeper Security - Password Changed](keeper-security-keeper-security-password-changed-f031fbbc-37d8-4667-b795-d386bf2b5ab2-b3c2c3bc.md) | Informational | 📦 [Keeper Security](../solutions/keeper-security.md) |
 | [Keeper Security - User MFA Changed](keeper-security-keeper-security-user-mfa-changed-75ffc8a4-86db-4f48-8506-cb4c049be484-da722465.md) | Informational | 📦 [Keeper Security](../solutions/keeper-security.md) |
+| [KELA Brand Control Unresolved Incident](kelabrandcontrol-kela-brand-control-unresolved-incident-6fbb40c8-2a65-460c-9e3e-2ddec6bbce54-a58e3c82.md) | Medium | 📦 [KELABrandControl](../solutions/kelabrandcontrol.md) |
+| [KELA Identity Guard Unresolved Incident](kelaidentityguard-kela-identity-guard-unresolved-incident-1399a2aa-f54d-4265-a405-3cce11be226c-dfcc6c1e.md) | Medium | 📦 [KELAIdentityGuard](../solutions/kelaidentityguard.md) |
+| [KELA Monitor Unresolved Incident](kelamonitor-kela-monitor-unresolved-incident-f160411a-0351-41d5-bc44-53fc6b0ffc13-e735faaf.md) | Medium | 📦 [KELAMonitor](../solutions/kelamonitor.md) |
+| [KEM operation failure spike on PQC Engine](qcryptonpqcengine-kem-operation-failure-spike-on-pqc-engine-be5f6a7b-8c9d-4e0f-1a2b-3c4d5e6f7a8b-69722253.md) | Medium | 📦 [QCryptonPQCEngine](../solutions/qcryptonpqcengine.md) |
 | [KMS Key Rotation Job Finished](veeam-kms-key-rotation-job-finished-f11f245e-f77e-4dc5-95f1-ce602c2a36ba-15ef4e22.md) | Informational | 📦 [Veeam](../solutions/veeam.md) |
 | [KMS Server Deleted](veeam-kms-server-deleted-9b5ab4b6-7cca-4779-9784-761b48a58e78-64f5ddb1.md) | High | 📦 [Veeam](../solutions/veeam.md) |
 | [KMS Server Settings Updated](veeam-kms-server-settings-updated-594dafa1-e2d5-4f83-b32e-c629cb629b6f-72774293.md) | High | 📦 [Veeam](../solutions/veeam.md) |

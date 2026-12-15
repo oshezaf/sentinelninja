@@ -16,15 +16,15 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | IT Operations |
-| **Version** | 3.0.3 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2021-10-27 |
-| **Last Updated** | 2026-10-08 |
+| **Last Updated** | 2026-11-04 |
 | **Solution Folder** | [ApacheHTTPServer](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ApacheHTTPServer) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-apachehttpserver) · Popularity: 🔵 Medium (68%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-apachehttpserver) · Popularity: ⚪ Very Low (4%) |
 | **Pre-requisites** | [CustomLogsAma](customlogsama.md) |
 
-The Apache HTTP Server solution provides the capability to ingest [Apache HTTP Server](http://httpd.apache.org/) events into Microsoft Sentinel. Refer to [Apache Logs documentation](https://httpd.apache.org/docs/2.4/logs.html) for more information.
+The Apache HTTP Server solution provides the capability to ingest [Apache HTTP Server](https://httpd.apache.org/) events into Microsoft Sentinel. Refer to [Apache Logs documentation](https://httpd.apache.org/docs/2.4/logs.html) for more information.
 
  This solution is dependent on the Custom logs via AMA connector to collect the logs. The Custom logs solution will be installed as part of this solution installation. 
 
@@ -143,6 +143,7 @@ This solution includes **22 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                 |
 |-------------|--------------------------------|--------------------------------------------------------------------|
+| 3.2.2       | 03-11-2026                     | Added Defender XDR **Custom Detections** and **XDR Workbook** for Apache HTTP Server migration, and repackaged the V3.1 solution. |
 | 3.0.3       | 23-09-2026                     | Updated the Workbook JSON and refreshed its description.           |
 | 3.0.2       | 23-07-2026                     | Fixed **Parser** (ApacheHTTPServer) to correctly parse negative timezone offsets and honor the offset when setting EventStartTime |
 | 3.0.1       | 05-12-2024                     | Removed Deprecated **Data connectors**                             |

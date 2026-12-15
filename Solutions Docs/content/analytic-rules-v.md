@@ -1,6 +1,6 @@
 # Analytic Rules - V
 
-**96 analytic rules** starting with 'V'.
+**100 analytic rules** starting with 'V'.
 
 **Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
@@ -74,6 +74,9 @@
 | [Virtual Lab Settings Updated](veeam-virtual-lab-settings-updated-a21eccd5-0148-4f88-a5d7-a8f86e9e4d8e-be075442.md) | Low | 📦 [Veeam](../solutions/veeam.md) |
 | [Virtual Machines Alerts for Prancer](prancer-pensuiteai-integration-virtual-machines-alerts-for-prancer-c13b025c-ea31-4e4b-8e08-955b8fa91fa0-aef7c25d.md) | High | 📦 [Prancer PensuiteAI Integration](../solutions/prancer-pensuiteai-integration.md) |
 | [VirtualNetworkPeerings Alerts From Prancer](prancer-pensuiteai-integration-virtualnetworkpeerings-alerts-from-prancer-6bd031cf-78d0-4edd-8191-60f84b6eef7a-31453452.md) | High | 📦 [Prancer PensuiteAI Integration](../solutions/prancer-pensuiteai-integration.md) |
+| [Vision - DNS resolution of flagged domain (ASIM DNS)](elliot-by-vision-vision-dns-resolution-of-flagged-domain-asim-dns-57b8111f-0f79-4c3f-b43d-df647336b036-dcce7ad2.md) | Medium | 📦 [Elliot by Vision](../solutions/elliot-by-vision.md) |
+| [Vision - network contact with flagged infrastructure (ASIM Network Session)](elliot-by-vision-vision-network-contact-with-flagged-infrastructure-asim-network-session-3e74924a-c54c-4128-8f61-d59acfaf7a79-9478b0af.md) | Medium | 📦 [Elliot by Vision](../solutions/elliot-by-vision.md) |
+| [Vision - sign-in from flagged infrastructure (Entra ID)](elliot-by-vision-vision-sign-in-from-flagged-infrastructure-entra-id-7a0bc7b1-5e64-4594-bde2-aafa4df4d807-cbeeb12c.md) | High | 📦 [Elliot by Vision](../solutions/elliot-by-vision.md) |
 | [VMware Cloud Web Security - Data Loss Prevention Violation](vmware-sase-vmware-cloud-web-security-data-loss-prevention-violation-d811ef72-66b9-43a3-ba29-cd9e4bf75b74-2c6b5792.md) | Medium | 📦 [VMware SASE](../solutions/vmware-sase.md) |
 | [VMware Cloud Web Security - Policy Change Detected](vmware-sase-vmware-cloud-web-security-policy-change-detected-3efebd49-c985-431b-9da8-d7d397092d18-1ae30e0f.md) | Informational | 📦 [VMware SASE](../solutions/vmware-sase.md) |
 | [VMware Cloud Web Security - Policy Publish Event](vmware-sase-vmware-cloud-web-security-policy-publish-event-b26a7d97-6b6e-43ab-870e-eb18460ae602-67b089d5.md) | Informational | 📦 [VMware SASE](../solutions/vmware-sase.md) |
@@ -108,6 +111,7 @@
 | [VTI - High Severity Domain Collision Detection](visa-threat-intelligence-vti-vti-high-severity-domain-collision-detection-7be47078-657a-43cf-9c93-b4705a9f6134-72918c13.md) | High | 📦 [Visa Threat Intelligence (VTI)](../solutions/visa-threat-intelligence-vti.md) |
 | [VTI - High Severity SHA1 Collision Detection](visa-threat-intelligence-vti-vti-high-severity-sha1-collision-detection-dbd9e28f-973d-47f3-a8c3-9e18da846870-1dd78c47.md) | High | 📦 [Visa Threat Intelligence (VTI)](../solutions/visa-threat-intelligence-vti.md) |
 | [Vulerabilities](ridgesecurity-vulerabilities-d096643d-6789-4c74-8893-dd3fc8a94069-d1a748f6.md) | High | 📦 [RidgeSecurity](../solutions/ridgesecurity.md) |
+| [Vulnerable classical algorithm detected in TLS negotiation](qcryptonpqcengine-vulnerable-classical-algorithm-detected-in-tls-negotiation-8b2c3d4e-5f6a-4b7c-8d9e-0f1a2b3c4d5e-7671d837.md) | High | 📦 [QCryptonPQCEngine](../solutions/qcryptonpqcengine.md) |
 | [Vulnerable Machines related to log4j CVE-2021-44228](apache-log4j-vulnerability-detection-vulnerable-machines-related-to-log4j-cve-2021-44228-3d71fc38-f249-454e-8479-0a358382ef9a-5fca98f8.md) | High | 📦 [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md) |
 | [Vulnerable Machines related to OMIGOD CVE-2021-38647](standalone-content-vulnerable-machines-related-to-omigod-cve-2021-38647-4d94d4a9-dc96-450a-9dea-4d4d4594199b-99c76b14.md) | High | 📄 Standalone Content |
 

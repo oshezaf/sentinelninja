@@ -6,7 +6,7 @@
 
 ---
 
-This query identifies phishing emails sent that were successfully delivered, by top IP addressess. cutoff default value is 5, adjust the value as needed.
+This query identifies phishing emails sent that were successfully delivered, by top IP addresses. cutoff default value is 5, adjust the value as needed.
 
 | Attribute | Value |
 |:----------|:------|

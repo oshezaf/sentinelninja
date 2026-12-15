@@ -26,18 +26,19 @@ Security events that occur post-delivery, after Microsoft 365 delivers the email
 - [Connectors](#connectors)
 - [Content Items](#content-items-using-this-table)
 
-## Schema (19 columns)
+## Schema (21 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailpostdeliveryevents)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | Action | string | Action taken on the entity |
 | ActionResult | string | Result of the action |
 | ActionTrigger | string | Indicates whether an action was triggered by an administrator (manually or through approval of a pending automated action), or by some special mechanism, such as a ZAP or String Delivery |
 | ActionType | string | Type of activity that triggered the event |
+| ApproverUpn | string | User principal name (UPN) of the person who approved the Remediation Action |
 | DeliveryLocation | string | Delivered email location: Inbox/Folder, On-premises/External, Junk, Quarantine, Failed, Dropped, Deleted items |
 | DetectionMethods | string | Methods used to detect malware, phishing, or other threats found in the email |
 | EmailDirection | string | Direction of the email relative to your network: Inbound, Outbound, Intra-org |
@@ -46,7 +47,8 @@ Security events that occur post-delivery, after Microsoft 365 delivers the email
 | RecipientEmailAddress | string | Recipient email address or email address of the recipient after distribution list expansion |
 | ReportId | string | Unique identifier for the event |
 | SenderFromAddress | string | Sender email address in the FROM header, which is visible to email recipients on their email clients |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceLocation | string | Location where the email triggered zero-hour auto purge (ZAP) |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | ThreatTypes | string | Verdict from the email filtering stack on whether the email contains malware, phishing, or other threats |
 | TimeGenerated | datetime | Date and time (UTC) when the record was generated |

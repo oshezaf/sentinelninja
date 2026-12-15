@@ -85,7 +85,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">AADTenantId</td>
@@ -420,7 +420,7 @@
 <tr>
   <td style="text-align:left">ResultType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Provides the 5-6 digit error code that's generated during a sign-in event. 0 indicates success; other values are failures. You can find more information using the Azure AD Error Codes documentation orhttps://login.microsoftonline.com/error.</td>
+  <td style="text-align:left">Provides the 5-6 digit error code that's generated during a sign-in event. 0 indicates success; other values are failures. You can find more information using the Azure AD Error Codes documentation or <code>https://login.microsoftonline.com/error</code>.</td>
 </tr>
 <tr>
   <td style="text-align:left">RiskDetail</td>
@@ -500,7 +500,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">Status</td>
@@ -569,7 +569,7 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/signinlogs">SigninLogs Schema Reference (Azure Monitor)</a></li>
 </ul>
-<h2 id="solutions">Solutions (39)</h2>
+<h2 id="solutions">Solutions (41)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/1password.html">1Password</a></li>
@@ -580,6 +580,7 @@
 <li><a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a></li>
 <li><a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a></li>
 <li><a href="../solutions/dpdp-compliance.html">DPDP Compliance</a></li>
+<li><a href="../solutions/elliot-by-vision.html">Elliot by Vision</a></li>
 <li><a href="../solutions/falconfriday.html">FalconFriday</a></li>
 <li><a href="../solutions/gdpr-compliance-&amp;-data-security.html">GDPR Compliance &amp; Data Security</a></li>
 <li><a href="../solutions/gitlab.html">GitLab</a></li>
@@ -589,6 +590,7 @@
 <li><a href="../solutions/hybrid-attack-cloud-&amp;-identity.html">Hybrid Attack - Cloud &amp; Identity</a></li>
 <li><a href="../solutions/lastpass-enterprise-activity-monitoring.html">Lastpass Enterprise Activity Monitoring</a></li>
 <li><a href="../solutions/lumen-defender-threat-feed.html">Lumen Defender Threat Feed</a></li>
+<li><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></li>
 <li><a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a></li>
 <li><a href="../solutions/microsoft-365.html">Microsoft 365</a></li>
 <li><a href="../solutions/microsoft-business-applications.html">Microsoft Business Applications</a></li>
@@ -629,8 +631,8 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (179)</h2>
-<h3 id="analytic-rules">Analytic Rules (48)</h3>
+<h2 id="content-items-using-this-table">Content Items Using This Table (189)</h2>
+<h3 id="analytic-rules">Analytic Rules (50)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
 <table>
 <thead>
@@ -646,6 +648,21 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/apache-log4j-vulnerability-detection-user-agent-search-for-log4j-exploitation-attempt-29283b22-a1c0-4d16-b0a9-3460b655a46a-d67cde36.html">User agent search for log4j exploitation attempt</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/elliot-by-vision.html">Elliot by Vision</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-sign-in-from-flagged-infrastructure-entra-id-7a0bc7b1-5e64-4594-bde2-aafa4df4d807-cbeeb12c.html">Vision - sign-in from flagged infrastructure (Entra ID)</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -727,6 +744,21 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/lumen-defender-threat-feed-lumen-ti-ipaddress-in-signinlogs-1425aea5-a9e5-4288-886e-934b90664a91-470061c8.html">Lumen TI IPAddress in SigninLogs</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-sign-in-from-a-malanta-flagged-ip-address-3e4df7e6-6dad-4f05-8dc6-02afacad13d6-c345f11c.html">Malanta - Sign-in from a Malanta-flagged IP address</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -1006,7 +1038,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="hunting-queries">Hunting Queries (85)</h3>
+<h3 id="hunting-queries">Hunting Queries (91)</h3>
 <p><strong>In solution <a href="../solutions/business-email-compromise-financial-fraud.html">Business Email Compromise - Financial Fraud</a>:</strong></p>
 <table>
 <thead>
@@ -1073,6 +1105,21 @@
 </tr>
 </tbody>
 </table>
+<p><strong>In solution <a href="../solutions/elliot-by-vision.html">Elliot by Vision</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-sign-ins-from-infrastructure-in-the-context-watchlist-5b7d3e92-8f1a-4c6d-b0e4-6d2a8c1f7e35-c94b2d3f.html">Vision - sign-ins from infrastructure in the context watchlist</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/hybrid-attack-cloud-&amp;-identity.html">Hybrid Attack - Cloud &amp; Identity</a>:</strong></p>
 <table>
 <thead>
@@ -1088,7 +1135,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/hybrid-attack-cloud-&amp;-identity-mfa-method-added-on-risky-account-d99ec2df-bcaf-4195-be29-9dd92e8d5e93-90d79d47.html">MFA Method Added on Risky Account</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName in &quot;Admin deleted security info,Admin registered security info,Admin updated security info,User changed default security info,User deleted security info,User registered security info,User updated security info&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/hybrid-attack-cloud-&amp;-identity-novel-identity-then-key-vault-secret-burst-7d8e22b3-2f90-4f2d-ae4d-bf2e8059cb11-ea7a919e.html">Novel identity then Key Vault secret burst</a></td>
@@ -1296,7 +1343,11 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-bulk-role-assignments-performed-by-the-same-actor-in-a-short-window-8d2cc40f-f0e0-49bf-8983-164f7be3975d-39bbfebc.html">Bulk role assignments performed by the same actor in a short window</a></td>
-  <td style="text-align:left"><code>OperationName == &quot;Add member to role.&quot;</code></td>
+  <td style="text-align:left"><code>OperationName in &quot;Add member to role,Add member to role.&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-copilot-copilot-used-to-access-data-shortly-after-a-risky-sign-in-938f3d2c-39de-4c4d-93fd-0db621a41b86-9f84c319.html">Copilot - Copilot used to access data shortly after a risky sign-in</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-daily-location-trend-per-user-or-app-in-signinlogs-2d38f19f-dc97-4f4f-b27f-f093594ab10a-6697723a.html">Daily location trend per user or app in SignInLogs</a></td>
@@ -1320,6 +1371,10 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-entra-id-rare-user-agent-per-app-d190464d-83ac-4734-9953-2cf19826a28f-38ccddb6.html">Entra ID rare user agent per app</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-entra-id-successful-sign-in-after-account-disabled-a48850af-8d89-4f31-9a6c-d0217f5ea4f6-d92c8d4e.html">Entra ID successful sign-in after account disabled</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -1363,6 +1418,10 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/standalone-content-password-spray-at-a-fixed-machine-rhythm-e7b201a4-74da-5018-b569-0125ba753c3e-9a838e21.html">Password spray at a fixed machine rhythm</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/standalone-content-privileged-entra-id-account-sign-in-via-legacy-authentication-protocol-57579898-8421-42a9-a7a1-bf7c777bd355-4f0eb826.html">Privileged Entra ID account sign-in via legacy authentication protocol</a></td>
   <td style="text-align:left"><code>OperationName in &quot;Add member to role,Add member to role.&quot;</code></td>
 </tr>
@@ -1391,6 +1450,10 @@
   <td style="text-align:left"><code>OperationName in &quot;Disable Strong Authentication,User deleted security info&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/standalone-content-sign-ins-after-employee-termination-date-e31cdf89-afae-4fec-ae33-10cfb44cc990-7a203968.html">Sign-ins after employee termination date</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/standalone-content-signin-logs-with-expanded-conditional-access-policies-4eb6d052-9873-4092-b989-66eae780e203-95b234ca.html">Signin Logs with expanded Conditional Access Policies</a></td>
   <td style="text-align:left"></td>
 </tr>
@@ -1400,6 +1463,10 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-tracking-privileged-account-rare-activity-431cccd3-2dff-46ee-b34b-61933e45f556-2c02c0bd.html">Tracking Privileged Account Rare Activity</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-users-completing-mfa-with-sms-text-message-5338fc52-a928-4971-99b0-0e87e4c42e7f-4d93ee86.html">Users completing MFA with SMS text message</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -1418,7 +1485,7 @@
   <td style="text-align:left"><code>ResultType == &quot;0&quot;</code><br><code>RiskLevelAggregated != &quot;none&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-anomolous-sign-ins-based-on-time-8ed5b8f1-a43a-49dc-847c-e44d7a590c17-7db3ce6c.html">Anomolous Sign Ins Based on Time</a></td>
+  <td style="text-align:left"><a href="../content/github-only-anomalous-sign-ins-based-on-time-8ed5b8f1-a43a-49dc-847c-e44d7a590c17-dc2eb175.html">Anomalous Sign Ins Based on Time</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -1471,7 +1538,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-successful-sign-in-from-non-compliant-device-with-bulk-download-activity-a5bb38e3-5ee2-47fe-a65d-c3c9341112ef-2c20eff5.html">Successful Sign-In From Non-Compliant Device with bulk download activity</a></td>
-  <td style="text-align:left"><code>ConditionalAccessStatus == &quot;success&quot;</code><br><code>OperationName has_any &quot;Download group members,Download groups,Download user registeration details,Download users&quot;</code></td>
+  <td style="text-align:left"><code>ConditionalAccessStatus == &quot;success&quot;</code><br><code>OperationName has_any &quot;Download group members,Download groups,Download user registration details,Download users&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-unfamiliar-signin-correlation-with-azureportal-signin-attempts-and-auditlogs-6962473c-bcb8-421d-a0db-826078cad280-15192c3c.html">Unfamiliar Signin Correlation with AzurePortal Signin Attempts and AuditLogs</a></td>
@@ -1487,7 +1554,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (46)</h3>
+<h3 id="workbooks">Workbooks (48)</h3>
 <p><strong>In solution <a href="../solutions/1password.html">1Password</a>:</strong></p>
 <table>
 <thead>
@@ -1548,7 +1615,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong> <code>AuthenticationRequirement == &quot;multiFactorAuthentication&quot;</code></p>
+<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong> <code>AuthenticationRequirement == &quot;multiFactorAuthentication&quot;</code><br><code>UserPrincipalName !contains &quot;[&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -1572,6 +1639,21 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/dpdp-compliance-dpdpcompliance-18571e87.html">DPDPCompliance</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/elliot-by-vision.html">Elliot by Vision</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-elliotbyvision-086de240.html">ElliotByVision</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -1692,7 +1774,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-entra-id-conditionalaccesssism-90abe712.html">ConditionalAccessSISM</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName in &quot;Add conditional access policy,Add member to group,Add member to restricted management administrative unit,Delete conditional access policy,Remove member from group,Remove member from restricted management administrative unit,Update conditional access policy,Update group&quot;</code></td>
 </tr>
 </tbody>
 </table>
@@ -1835,7 +1917,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-conditionalaccesstrendsandchanges-114c89ab.html">ConditionalAccessTrendsandChanges</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName in &quot;Add conditional access policy,Add member to group,Delete conditional access policy,Update conditional access policy&quot;</code><br><code>OperationName contains &quot;group&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-copilotforsecuritymonitoring-b67b6028.html">CopilotforSecurityMonitoring</a></td>
@@ -1856,6 +1938,10 @@
 <tr>
   <td style="text-align:left"><a href="../content/github-only-investigationinsights-8694eaf8.html">InvestigationInsights</a></td>
   <td style="text-align:left"><code>AppDisplayName == &quot;Windows Sign In&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-licensinggovernance-1b6deb80.html">LicensingGovernance</a></td>
+  <td style="text-align:left"><code>ResultType == &quot;0&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-log4jpostcompromisehunting-7193cd47.html">Log4jPostCompromiseHunting</a></td>
@@ -1879,7 +1965,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-solarwindspostcompromisehunting-09062974.html">SolarWindsPostCompromiseHunting</a></td>
-  <td style="text-align:left"><code>TokenIssuerType == &quot;AzureAD&quot;</code></td>
+  <td style="text-align:left"><code>OperationName == &quot;Add member to group&quot;</code><br><code>OperationName in &quot;Set domain authentication,Set federation settings on domain&quot;</code><br><code>OperationName has_any &quot;Add service principal,Certificates</code><br><code>secrets management&quot;</code><br><code>TokenIssuerType == &quot;AzureAD&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-usermap-db59dcfa.html">UserMap</a></td>
@@ -1932,8 +2018,8 @@
 <ul>
 <li><code>microsoft.graph/tenants</code></li>
 </ul>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (48 criteria, 66 total references)</h2>
-<p>References by type: 0 connectors, 66 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (50 criteria, 68 total references)</h2>
+<p>References by type: 0 connectors, 68 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -1957,10 +2043,10 @@
 <tr>
   <td style="text-align:left"><code>AuthenticationRequirement == &quot;multiFactorAuthentication&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>AppDisplayName == &quot;Windows Sign In&quot;</code></td>
@@ -1988,6 +2074,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>ResultType == &quot;0&quot;</code><br><code>RiskLevelAggregated != &quot;none&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName in &quot;Add member to role,Add member to role.&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2139,6 +2233,14 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>OperationName in &quot;Admin deleted security info,Admin registered security info,Admin updated security info,User changed default security info,User deleted security info,User registered security info,User updated security info&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>ResultType in &quot;50125,50140,70043,70044&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -2179,14 +2281,6 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>OperationName == &quot;Add member to role.&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>AuthenticationDetails has &quot;deviceCode&quot;</code><br><code>ResultType == &quot;0&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -2211,15 +2305,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ConditionalAccessStatus == &quot;success&quot;</code><br><code>OperationName has_any &quot;Download group members,Download groups,Download user registeration details,Download users&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OperationName in &quot;Add member to role,Add member to role.&quot;</code></td>
+  <td style="text-align:left"><code>ConditionalAccessStatus == &quot;success&quot;</code><br><code>OperationName has_any &quot;Download group members,Download groups,Download user registration details,Download users&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2283,7 +2369,23 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>AuthenticationRequirement == &quot;multiFactorAuthentication&quot;</code><br><code>UserPrincipalName !contains &quot;[&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>AppDisplayName in &quot;Azure Active Directory PowerShell,Microsoft Azure CLI&quot;</code><br><code>AppDisplayName contains &quot;ACOM&quot;</code><br><code>AppDisplayName contains &quot;CLI&quot;</code><br><code>AppDisplayName contains &quot;PowerShell&quot;</code><br><code>AppDisplayName contains &quot;command&quot;</code><br><code>AppDisplayName contains &quot;graph&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName in &quot;Add conditional access policy,Add member to group,Add member to restricted management administrative unit,Delete conditional access policy,Remove member from group,Remove member from restricted management administrative unit,Update conditional access policy,Update group&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2333,10 +2435,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>66</strong></td>
+  <td style="text-align:center"><strong>68</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>66</strong></td>
+  <td style="text-align:center"><strong>68</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2631,10 +2733,26 @@
 <tr>
   <td style="text-align:left"><code>User registered security info</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>User deleted security info</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Add member to role</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Add member to role.</code></td>
@@ -2701,6 +2819,46 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>Admin deleted security info</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Admin registered security info</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Admin updated security info</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>User changed default security info</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>User updated security info</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>PutBlob</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -2733,14 +2891,6 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>User deleted security info</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>has_any Download group members</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -2757,7 +2907,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>has_any Download user registeration details</code></td>
+  <td style="text-align:left"><code>has_any Download user registration details</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2766,14 +2916,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>has_any Download users</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Add member to role</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2798,6 +2940,70 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>Add registered owner to device</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Add conditional access policy</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Add member to group</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Add member to restricted management administrative unit</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Delete conditional access policy</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Remove member from group</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Remove member from restricted management administrative unit</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Update conditional access policy</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Update group</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -3125,6 +3331,29 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="userprincipalname">UserPrincipalName</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>!contains [</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 </tbody>
 </table>

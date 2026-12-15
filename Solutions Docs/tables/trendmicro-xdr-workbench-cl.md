@@ -22,7 +22,7 @@
 - [Content Items](#content-items-using-this-table)
 - [Parsers](#parsers-using-this-table)
 
-## Schema (20 columns)
+## Schema (22 columns)
 
 **Source:** [KQL validation test schema](https://github.com/Azure/Azure-Sentinel/blob/master/.script/tests/KqlvalidationsTests/CustomTables/TrendMicro_XDR_WORKBENCH_CL.json)
 
@@ -42,6 +42,8 @@
 | RegistryValue_s | string |
 | RegistryValueName_s | string |
 | severity_s | string |
+| SourceSystem | string |
+| TenantId | string |
 | TimeGenerated | datetime |
 | UserAccountName_s | string |
 | UserAccountNTDomain_s | string |
@@ -67,7 +69,7 @@ This table is ingested by the following connectors:
 
 | Connector | Selection Criteria |
 |:----------|:-------------------|
-| [Trend Vision One](../connectors/trendmicroxdr.md) |  |
+| [TrendAI Vision One™](../connectors/trendmicroxdr.md) |  |
 
 ---
 

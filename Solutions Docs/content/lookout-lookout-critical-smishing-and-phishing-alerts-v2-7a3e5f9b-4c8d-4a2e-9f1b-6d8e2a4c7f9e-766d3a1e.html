@@ -19,7 +19,7 @@
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
 <hr />
-<p>Detects critical smishing (SMS phishing) and phishing alerts from Lookout Mobile Risk API v2. This rule identifies sophisticated social engineering attacks including CEO fraud, credential harvesting, and malicious link campaigns targeting mobile devices. Leverages enhanced v2 smishing detection capabilities for comprehensive mobile threat protection.</p>
+<p>Detects new smishing (SMS phishing) alerts from Lookout Mobile Risk API v2, including fraud detections, embedded phishing URLs and suspicious-intent messages. Fraud and URL detections are raised as High severity, suspicious detections as Medium. The impersonated employee, sender and phishing URL are included when Lookout reports them.</p>
 <table>
 <thead>
 <tr>
@@ -54,15 +54,15 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Tactics</strong></td>
-  <td style="text-align:left">InitialAccess, CredentialAccess, Collection, Discovery</td>
+  <td style="text-align:left">InitialAccess, CredentialAccess, Collection</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Techniques</strong></td>
-  <td style="text-align:left">T1660, T1417, T1423</td>
+  <td style="text-align:left">T1660, T1417</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Required Connectors</strong></td>
-  <td style="text-align:left"><a href="../connectors/lookoutapi.html">LookoutAPI</a></td>
+  <td style="text-align:left"><a href="../connectors/lookoutstreaming-definition.html">LookoutStreaming_Definition</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Source</strong></td>

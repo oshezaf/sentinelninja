@@ -36,7 +36,7 @@ Reference for CommonSecurityLog table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Activity | string | A string that represents a human-readable and understandable description of the event. |
@@ -175,7 +175,7 @@ Reference for CommonSecurityLog table in Azure Monitor Logs.
 | RequestMethod | string | The method used to access a URL. Valid values include methods such as POST, GET, and so on. |
 | RequestURL | string | The URL accessed for an HTTP request, including the protocol. For example: http://www/secure.com. |
 | SentBytes | long | Number of bytes transferred outbound. |
-| SimplifiedDeviceAction | string | A mapped version of DeviceAction, such as Denied > Deny. |
+| SimplifiedDeviceAction | string | A mapped version of DeviceAction, such as Denied &gt; Deny. |
 | SourceDnsDomain | string | The DNS domain part of the complete FQDN. |
 | SourceHostName | string | Identifies the source that event refers to in an IP network. Format should be a fully qualified domain name (DQDN) associated with the source node, when a node is available. For example: host or host.domain.com. |
 | SourceIP | string | The source that an event refers to in an IP network, as an IPv4 address. |
@@ -185,7 +185,7 @@ Reference for CommonSecurityLog table in Azure Monitor Logs.
 | SourceProcessId | int | The ID of the source process associated with the event. |
 | SourceProcessName | string | The name of the event's source process. |
 | SourceServiceName | string | The service responsible for generating the event. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | SourceTranslatedAddress | string | Identifies the translated source that the event refers to in an IP network. |
 | SourceTranslatedPort | int | Source port after translation, such as a firewall. Valid port numbers are 0 - 65535. |
 | SourceUserID | string | Identifies the source user by ID. |
@@ -217,7 +217,7 @@ Official Microsoft Learn documentation for field/column information:
 - 📚 **Vendor CEF Guide:** [Citrix/NetScaler WAF](https://docs.netscaler.com/en-us/citrix-adc/current-release/application-firewall/logs.html) - Application Firewall logs
 - 📚 **Vendor CEF Guide:** [Symantec Endpoint Protection](https://techdocs.broadcom.com/us/en/symantec-security-software/endpoint-security-and-management/endpoint-protection/all/Monitoring-Reporting-and-Enforcing-Compliance/viewing-logs-v7522439-d37e464/about-the-types-of-logs-v8156418-d37e6.html) - Log types reference
 
-## Solutions (87)
+## Solutions (92)
 
 This table is used by the following solutions:
 
@@ -242,6 +242,8 @@ This table is used by the following solutions:
 - [Contrast Protect](../solutions/contrast-protect.md)
 - [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md)
 - [CyberArk Privilege Access Manager (PAM) Events](../solutions/cyberark-privilege-access-manager-pam-events.md)
+- [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md)
+- [Cylus](../solutions/cylus.md)
 - [Cyware](../solutions/cyware.md)
 - [Delinea Secret Server](../solutions/delinea-secret-server.md)
 - [Endace](../solutions/endace.md)
@@ -283,6 +285,7 @@ This table is used by the following solutions:
 - [PaloAlto-PAN-OS](../solutions/paloalto-pan-os.md)
 - [PaloAltoCDL](../solutions/paloaltocdl.md)
 - [PingFederate](../solutions/pingfederate.md)
+- [PolySwarm](../solutions/polyswarm.md)
 - [Radiflow](../solutions/radiflow.md)
 - [RidgeSecurity](../solutions/ridgesecurity.md)
 - [SOC Handbook](../solutions/soc-handbook.md)
@@ -292,6 +295,7 @@ This table is used by the following solutions:
 - [Silverfort](../solutions/silverfort.md)
 - [SonicWall Firewall](../solutions/sonicwall-firewall.md)
 - [Standalone Content](../solutions/standalone-content.md)
+- [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md)
 - [Threat Intelligence](../solutions/threat-intelligence.md)
 - [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md)
 - [Trend Micro Apex One](../solutions/trend-micro-apex-one.md)
@@ -301,6 +305,7 @@ This table is used by the following solutions:
 - [VirtualMetric DataStream](../solutions/virtualmetric-datastream.md)
 - [Votiro](../solutions/votiro.md)
 - [Whisper](../solutions/whisper.md)
+- [WhoisXML API](../solutions/whoisxml-api.md)
 - [WireX Network Forensics Platform](../solutions/wirex-network-forensics-platform.md)
 - [WithSecureElementsViaConnector](../solutions/withsecureelementsviaconnector.md)
 - [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md)
@@ -309,7 +314,7 @@ This table is used by the following solutions:
 - [iboss](../solutions/iboss.md)
 - [vArmour Application Controller](../solutions/varmour-application-controller.md)
 
-## Connectors (114)
+## Connectors (116)
 
 This table is ingested by the following connectors:
 
@@ -359,6 +364,8 @@ This table is ingested by the following connectors:
 | [[Deprecated] CrowdStrike Falcon Endpoint Protection via AMA](../connectors/crowdstrikefalconendpointprotectionama.md) | `DeviceProduct == "FalconHost"`<br>`DeviceVendor == "CrowdStrike"` |
 | [[Deprecated] CyberArk Enterprise Password Vault (EPV) Events via Legacy Agent](../connectors/cyberark.md) | `DeviceProduct == "Vault"`<br>`DeviceVendor == "Cyber-Ark"`<br>`LogSeverity in "10,7"` |
 | [[Deprecated] CyberArk Privilege Access Manager (PAM) Events via AMA](../connectors/cyberarkama.md) | `DeviceProduct == "Vault"`<br>`DeviceVendor == "Cyber-Ark"`<br>`LogSeverity in "10,7"` |
+| [CylusOne via AMA](../connectors/cylus.md) | `DeviceEventCategory == "CylusOneAlert"`<br>`DeviceProduct == "CylusOne Platform"`<br>`DeviceVendor == "Cylus"` |
+| [CylusOne (via Codeless Connector Framework)](../connectors/cylusonepush.md) | `DeviceEventCategory == "CylusOneAlert"`<br>`DeviceProduct == "CylusOne Platform"`<br>`DeviceVendor == "Cylus"` |
 | [[Deprecated] AI Analyst Darktrace via Legacy Agent](../connectors/darktrace.md) | `DeviceVendor == "Darktrace"` |
 | [[Deprecated] AI Analyst Darktrace via AMA](../connectors/darktraceama.md) | `DeviceVendor == "Darktrace"` |
 | [[Deprecated] Delinea Secret Server via AMA](../connectors/delineasecretserverama.md) | `Activity has "SECRET - CREATE"`<br>`Activity has "SECRET - VIEW"`<br>`DeviceProduct == "Secret Server"`<br>`DeviceVendor in "Delinea Software,Thycotic Software"` |
@@ -432,9 +439,9 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (405)
+## Content Items Using This Table (412)
 
-### Analytic Rules (176)
+### Analytic Rules (180)
 
 **In solution [Acronis Cyber Protect Cloud](../solutions/acronis-cyber-protect-cloud.md):**
 
@@ -645,6 +652,12 @@ This table is ingested by the following connectors:
 | [Ping Federate - Unexpected country for user](../content/pingfederate-ping-federate-unexpected-country-for-user-64e65105-c4fc-4c28-a4e9-bb1a3ce7652d-6d3dc524.md) |
 | [Ping Federate - Unusual mail domain.](../content/pingfederate-ping-federate-unusual-mail-domain.-dc79de7d-2590-4852-95fb-f8e02b34f4da-2fa89f0f.md) |
 
+**In solution [PolySwarm](../solutions/polyswarm.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [PolySwarm malicious file observed](../content/polyswarm-polyswarm-malicious-file-observed-8c1ad849-0d24-429f-9b6e-aeb1baa2b470-197a39f1.md) |  |
+
 **In solution [Radiflow](../solutions/radiflow.md):** `DeviceProduct == "iSID"`<br>`DeviceVendor == "radiflow"`
 
 | Analytic Rule |
@@ -701,6 +714,13 @@ This table is ingested by the following connectors:
 | Analytic Rule |
 |:-------------|
 | [SonicWall - Capture ATP Malicious File Detection](../content/sonicwall-firewall-sonicwall-capture-atp-malicious-file-detection-3db9f99e-a459-41e0-8e02-8b332f5fcb2c-219e6d5b.md) |
+
+**In solution [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [TAJ APPS Android C2 Feed - Firewall or proxy traffic to an Android malware C2 (CommonSecurityLog)](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-firewall-or-proxy-traffic-to-an-android-malware-c2-com-082a0271-c18a-44da-96ee-73a74308007a-fafa0cdb.md) |  |
+| [TAJ APPS Android C2 Feed - User or device reached an Android malware delivery site](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-user-or-device-reached-an-android-malware-delivery-sit-3923ef28-a329-4d8c-bec0-17229cc21a3d-921c3b02.md) |  |
 
 **In solution [Threat Intelligence](../solutions/threat-intelligence.md):**
 
@@ -766,6 +786,12 @@ This table is ingested by the following connectors:
 | [Whisper Security - C2 Communication Detection](../content/whisper-whisper-security-c2-communication-detection-00682c4c-b8b5-5ef7-af33-50891b271b7b-8e74b21f.md) |  |
 | [Whisper Security - Tor Exit Node Communication](../content/whisper-whisper-security-tor-exit-node-communication-f5567c93-91de-577a-b35e-c2807715493d-300137d9.md) |  |
 
+**In solution [WhoisXML API](../solutions/whoisxml-api.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [WhoisXML API - Connection to threat intelligence domain from endpoint or proxy](../content/whoisxml-api-whoisxml-api-connection-to-threat-intelligence-domain-from-endpoint-or-proxy-4f0bbc9b-ad3b-4649-8535-1b5e4e9dacd7-4aef1785.md) |  |
+
 **In solution [Zinc Open Source](../solutions/zinc-open-source.md):**
 
 | Analytic Rule | Selection Criteria |
@@ -817,7 +843,7 @@ This table is ingested by the following connectors:
 | [Wazuh - Large Number of Web errors from an IP](../content/standalone-content-wazuh-large-number-of-web-errors-from-an-ip-2790795b-7dba-483e-853f-44aa0bc9c985-6cb822a7.md) | `Activity has "Web server 400 error code."`<br>`DeviceProduct == "Wazuh"`<br>`Message has "403"` |
 | [Windows host username encoded in base64 web request](../content/standalone-content-windows-host-username-encoded-in-base64-web-request-6e715730-82c0-496c-983b-7a20c4590bd9-92229d72.md) |  |
 
-### Hunting Queries (99)
+### Hunting Queries (101)
 
 **In solution [Acronis Cyber Protect Cloud](../solutions/acronis-cyber-protect-cloud.md):**
 
@@ -995,6 +1021,8 @@ This table is ingested by the following connectors:
 
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
+| [AI model API traffic from servers through the proxy](../content/standalone-content-ai-model-api-traffic-from-servers-through-the-proxy-6f6815cf-dbe1-5271-982c-88d269d9168c-af309a76.md) |  |
+| [Agent Zero - on a host, with attack tools or a tunnel](../content/standalone-content-agent-zero-on-a-host,-with-attack-tools-or-a-tunnel-c1dc258c-8888-5f8e-bf6b-e770c81b4b60-7203f103.md) |  |
 | [Daily network traffic trend per destination IP](../content/standalone-content-daily-network-traffic-trend-per-destination-ip-e09b893b-71cf-4adf-b8b3-63a678de47e0-2f80ac2b.md) |  |
 | [Daily network traffic trend per destination IP with data transfer stats](../content/standalone-content-daily-network-traffic-trend-per-destination-ip-with-data-transfer-stats-0d4d8648-d2d2-423b-a33f-6b0a4dde3d87-b8f8e73a.md) |  |
 | [Daily network traffic trend per source IP](../content/standalone-content-daily-network-traffic-trend-per-source-ip-bc5b7be9-274d-4368-8390-c5d97492fc0f-c5ca62f7.md) |  |
@@ -1013,7 +1041,7 @@ This table is ingested by the following connectors:
 | [Storage Alert Correlation with CommonSecurityLogs and StorageLogs](../content/github-only-storage-alert-correlation-with-commonsecuritylogs-and-storagelogs-7098cae1-c632-4b40-b715-86d6b07720d7-78ea9953.md) | `ApplicationProtocol has_any "SSL"`<br>`DestinationPort != "161"`<br>`DeviceAction !in "close,client-rst,server-rst,deny"`<br>`DeviceVendor == "Fortinet"`<br>`LogSeverity has_any "2"`<br>`SourceIP != "0.0.0.0"` |
 | [Storage Alerts Correlation with CommonSecurityLogs & AuditLogs](../content/github-only-storage-alerts-correlation-with-commonsecuritylogs-&-auditlogs-860a8df2-8d19-4c60-bf61-de1c02422797-30bd1fb3.md) | `ApplicationProtocol has_any "SSL"`<br>`DestinationPort != "161"`<br>`DeviceAction !in "close,client-rst,server-rst,deny"`<br>`DeviceVendor == "Fortinet"`<br>`LogSeverity has_any "2"`<br>`SourceIP != "0.0.0.0"` |
 
-### Workbooks (121)
+### Workbooks (122)
 
 **In solution [AI Analyst Darktrace](../solutions/ai-analyst-darktrace.md):** `Activity !contains "saas"`<br>`Activity contains "Antigena"`<br>`Activity contains "Compliance"`<br>`Activity contains "iaas"`<br>`Activity contains "saas"`<br>`DestinationIP !startswith "10"`<br>`DestinationIP !startswith "172"`<br>`DestinationIP !startswith "192"`<br>`DeviceName contains "#"`<br>`DeviceProduct in "AI Analyst,Enterprise Immune System"`<br>`DeviceVendor == "Darktrace"`
 
@@ -1092,6 +1120,12 @@ This table is ingested by the following connectors:
 | Workbook |
 |:-------------|
 | [CyberArkEPV](../content/cyberark-privilege-access-manager-pam-events-cyberarkepv-316d29f3.md) |
+
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [CybersecurityMaturityModelCertification_CMMCV2](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmcv2-34fb58b0.md) |  |
 
 **In solution [Delinea Secret Server](../solutions/delinea-secret-server.md):** `Activity == "SECRET - EXPIREDTODAY"`<br>`DeviceProduct == "Secret Server"`<br>`DeviceVendor in "Delinea Software,Thycotic Software"`<br>`LogSeverity == "2"`
 
@@ -1391,7 +1425,7 @@ This table is ingested by the following connectors:
 | [ZscalerWebOverview](../content/github-only-zscalerweboverview-096f23f2.md) | `DestinationServiceName has_any "Microsoft"`<br>`DeviceEventClassID in "Allow,Allowed"`<br>`DeviceEventClassID !contains "Allow"`<br>`DeviceEventClassID contains "Allow"`<br>`DeviceProduct == "NSSWeblog"`<br>`DeviceVendor == "Zscaler"`<br>`RequestMethod != "None"`<br>`SourceUserPrivileges == "Road Warrior"` |
 | [pfsense](../content/github-only-pfsense-33db19df.md) | `DeviceAction in "block,pass"`<br>`DeviceEventClassID == "filterlog"`<br>`DeviceProduct == "pfsense"` |
 
-## Parsers Using This Table (69)
+## Parsers Using This Table (70)
 
 ### ASIM Parsers (35)
 
@@ -1433,7 +1467,7 @@ This table is ingested by the following connectors:
 | [ASimWebSessionSonicWallFirewall](../asim/asimwebsessionsonicwallfirewall.md) | WebSession | SonicWall | `DestinationIP has ":"`<br>`DeviceVendor == "SonicWall"`<br>`Protocol !contains "/"`<br>`Protocol contains "-"` |
 | [ASimWebSessionZscalerZIA](../asim/asimwebsessionzscalerzia.md) | WebSession | Zscaler ZIA | `DeviceCustomString4 == "None"`<br>`DeviceProduct == "NSSWeblog"`<br>`DeviceVendor == "Zscaler"`<br>`RequestContext == "None"` |
 
-### Other Parsers (34)
+### Other Parsers (35)
 
 | Parser | Solution | Selection Criteria |
 |:-------|:---------|:-------------------|
@@ -1443,6 +1477,7 @@ This table is ingested by the following connectors:
 | [CitrixADCEventOld](../parsers/citrixadceventold.md) | [Citrix ADC](../solutions/citrix-adc.md) ⚠️ | `DeviceProduct == "NetScaler"`<br>`DeviceVendor == "Citrix"` |
 | [ClarotyEvent](../parsers/clarotyevent.md) | [Claroty](../solutions/claroty.md) | `DeviceVendor == "Claroty"` |
 | [CrowdStrikeFalconEventStream](../parsers/crowdstrikefalconeventstream.md) | [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md) | `DeviceProduct == "FalconHost"`<br>`DeviceVendor == "CrowdStrike"` |
+| [CylusOneAlerts](../parsers/cylusonealerts.md) | [Cylus](../solutions/cylus.md) | `DeviceVendor == "Cylus"` |
 | [DragosPushNotificationsToSentinel](../parsers/dragospushnotificationstosentinel.md) | [Dragos](../solutions/dragos.md) | `DeviceCustomString1 has "None"`<br>`DeviceProduct == "Platform"`<br>`DeviceVendor == "Dragos"`<br>`DeviceVersion == "2"` |
 | [FireEyeNXEvent](../parsers/fireeyenxevent.md) | [FireEye Network Security](../solutions/fireeye-network-security.md) | `DeviceVendor == "FireEye"` |
 | [ForgeRockParser](../parsers/forgerockparser.md) | [ForgeRock Common Audit for CEF](../solutions/forgerock-common-audit-for-cef.md) | `DeviceVendor == "ForgeRock Inc"` |
@@ -1485,17 +1520,17 @@ This table collects data from the following Azure resource types:
 - `microsoft.scvmm/virtualmachines`
 - `microsoft.compute/virtualmachinescalesets`
 
-## Selection Criteria Summary (246 criteria, 470 total references)
+## Selection Criteria Summary (248 criteria, 473 total references)
 
-References by type: 109 connectors, 292 content items, 35 ASIM parsers, 34 other parsers.
+References by type: 111 connectors, 292 content items, 35 ASIM parsers, 35 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `DeviceProduct == "Apex Central"`<br>`DeviceVendor == "Trend Micro"` | 2 | 21 | - | 1 | **24** |
 | `DeviceVendor == "Claroty"` | 2 | 21 | - | 1 | **24** |
+| `DeviceProduct == "Apex Central"`<br>`DeviceVendor == "Trend Micro"` | 2 | 21 | - | 1 | **24** |
+| `DeviceProduct has "PingFederate"` | 2 | 21 | - | 1 | **24** |
 | `DeviceProduct == "LF"`<br>`DeviceVendor == "Palo Alto Networks"` | 2 | 21 | - | 1 | **24** |
 | `DeviceEventClassID == "ESA_CONSOLIDATED_LOG_EVENT"` | 1 | 22 | - | 1 | **24** |
-| `DeviceProduct has "PingFederate"` | 2 | 21 | - | 1 | **24** |
 | `DeviceProduct == "iSID"`<br>`DeviceVendor == "radiflow"` | 1 | 8 | - | - | **9** |
 | `DeviceProduct == "HoneyForge"`<br>`DeviceVendor == "BUI"` | 1 | 7 | - | 1 | **9** |
 | `DeviceProduct == "FalconHost"`<br>`DeviceVendor == "CrowdStrike"` | 2 | 2 | - | 1 | **5** |
@@ -1503,44 +1538,45 @@ References by type: 109 connectors, 292 content items, 35 ASIM parsers, 34 other
 | `DeviceProduct == "Awake Security"`<br>`DeviceVendor == "Arista Networks"` | 1 | 4 | - | - | **5** |
 | `DeviceProduct has "Fortiweb"`<br>`DeviceVendor == "Fortinet"` | - | 4 | - | 1 | **5** |
 | `DeviceVendor == "iboss"` | - | 4 | - | 1 | **5** |
-| `Activity == "POLICY_VIOLATION"`<br>`DeviceProduct == "AC"`<br>`DeviceVendor == "vArmour"` | 2 | 2 | - | - | **4** |
 | `DeviceProduct startswith "Deep Security"`<br>`DeviceVendor has_any "Trend Micro,TrendMicro"` | 1 | 2 | - | 1 | **4** |
+| `Activity == "POLICY_VIOLATION"`<br>`DeviceProduct == "AC"`<br>`DeviceVendor == "vArmour"` | 2 | 2 | - | - | **4** |
 | `DeviceEventClassID has "RPZ"`<br>`DeviceProduct == "Data Connector"`<br>`DeviceVendor == "Infoblox"` | - | 4 | - | - | **4** |
 | `DeviceAction != "block-url"`<br>`DeviceEventClassID == "url"`<br>`DeviceVendor == "Palo Alto Networks"` | - | 4 | - | - | **4** |
 | `DeviceVendor == "FireEye"` | 2 | - | - | 1 | **3** |
-| `DeviceProduct == "DLP"`<br>`DeviceVendor == "Symantec"` | 2 | - | - | 1 | **3** |
-| `DeviceVendor has "Nozomi"` | 2 | - | - | 1 | **3** |
-| `DeviceVendor == "Netwrix"` | 2 | - | - | 1 | **3** |
-| `DeviceProduct == "akamai_siem"`<br>`DeviceVendor == "Akamai"` | 2 | - | - | 1 | **3** |
 | `DeviceVendor == "Contrast Security"` | 2 | 1 | - | - | **3** |
-| `DeviceProduct == "ClearPass"`<br>`DeviceVendor == "Aruba Networks"` | 2 | - | - | 1 | **3** |
+| `DeviceVendor has "Nozomi"` | 2 | - | - | 1 | **3** |
+| `DeviceProduct == "akamai_siem"`<br>`DeviceVendor == "Akamai"` | 2 | - | - | 1 | **3** |
 | `DeviceCustomString1Label in "dst_vulns,event_href"`<br>`DeviceCustomString2Label in "resource_changes,state"`<br>`DeviceCustomString4Label in "dst_labels,notifications"`<br>`DeviceCustomString6Label == "dst_href"`<br>`DeviceVendor == "Illumio"` | 2 | - | - | 1 | **3** |
+| `DeviceVendor == "Netwrix"` | 2 | - | - | 1 | **3** |
+| `DeviceProduct == "DLP"`<br>`DeviceVendor == "Symantec"` | 2 | - | - | 1 | **3** |
+| `DeviceProduct == "ClearPass"`<br>`DeviceVendor == "Aruba Networks"` | 2 | - | - | 1 | **3** |
 | `DeviceVendor == "Acronis audit"` | - | 3 | - | - | **3** |
 | `DeviceEventClassID == "BloxOne-InsightsNotification-V2-Log"`<br>`DeviceProduct == "Data Connector"`<br>`DeviceVendor == "Infoblox"` | - | 2 | - | 1 | **3** |
 | `Activity == "TRAFFIC"`<br>`DeviceVendor == "Palo Alto Networks"` | - | 3 | - | - | **3** |
 | `DeviceProduct in "WAAS,WAF"`<br>`DeviceVendor startswith "Barracuda"` | - | - | 3 | - | **3** |
-| `ApplicationProtocol in "DNS,HTTP,TDS"`<br>`DeviceProduct == "WireX NFP"`<br>`DeviceVendor == "WireX"` | 2 | - | - | - | **2** |
-| `DeviceProduct == "Vault"`<br>`DeviceVendor == "Cyber-Ark"`<br>`LogSeverity in "10,7"` | 2 | - | - | - | **2** |
-| `AdditionalExtensions has "InfobloxRPZ=APP_"`<br>`AdditionalExtensions has "InfobloxRPZ=CAT_"`<br>`DeviceEventClassID == "DHCP-LEASE-CREATE"`<br>`DeviceEventClassID has "Audit"`<br>`DeviceEventClassID has "DHCP"`<br>`DeviceEventClassID has "DNS"`<br>`DeviceEventClassID has "RPZ"`<br>`DeviceEventClassID has "Service"`<br>`DeviceProduct == "Data Connector"`<br>`DeviceVendor == "Infoblox"` | 2 | - | - | - | **2** |
-| `AdditionalExtensions contains "fw_action="`<br>`DeviceVendor == "SonicWall"` | 2 | - | - | - | **2** |
-| `Activity == "Blocked"`<br>`DeviceProduct in "Email,Web"`<br>`DeviceVendor == "Forcepoint CSG"`<br>`LogSeverity == "6"`<br>`SourceUserID != "Not available"` | 2 | - | - | - | **2** |
 | `Activity == "File Malware Event"`<br>`DestinationPort == "80"`<br>`DeviceAction != "Allow"`<br>`DeviceProduct == "Firepower"`<br>`DeviceVendor == "Cisco"` | 2 | - | - | - | **2** |
-| `DeviceEventClassID in "BloxOne-InsightsNotification-Log,BloxOne-InsightsNotification-V2-Log"`<br>`DeviceProduct == "Data Connector"`<br>`DeviceVendor == "Infoblox"` | 2 | - | - | - | **2** |
-| `DeviceEventClassID == "ExtraHop Detection"`<br>`DeviceVendor == "ExtraHop"` | 2 | - | - | - | **2** |
-| `DeviceProduct startswith "Fortigate"`<br>`DeviceVendor == "Fortinet"` | 1 | - | 1 | - | **2** |
-| `Activity in "APPFW_SQL,APPFW_STARTURL,APPFW_XSS"`<br>`DeviceProduct == "NetScaler"`<br>`DeviceVendor == "Citrix"` | 2 | - | - | - | **2** |
-| `DeviceVendor == "Darktrace"` | 2 | - | - | - | **2** |
-| `Activity has "SECRET - CREATE"`<br>`Activity has "SECRET - VIEW"`<br>`DeviceProduct == "Secret Server"`<br>`DeviceVendor in "Delinea Software,Thycotic Software"` | 2 | - | - | - | **2** |
-| `DeviceEventClassID in "illusive:access,illusive:login,illusive:suspicious"`<br>`DeviceProduct == "illusive"`<br>`DeviceVendor == "illusive"`<br>`Message !contains "hasForensics"`<br>`SourceHostName != "Failed to obtain"` | 2 | - | - | - | **2** |
-| `DeviceVendor has "OSSEC"` | 1 | - | - | 1 | **2** |
-| `DeviceVendor == "Forcepoint CASB"` | 2 | - | - | - | **2** |
-| `DeviceProduct == "UnityOne"` | 1 | - | - | 1 | **2** |
-| `DeviceEventClassID == "BloxOne-InsightsNotification-Log"`<br>`DeviceProduct == "Data Connector"`<br>`DeviceVendor == "Infoblox"` | 1 | - | - | 1 | **2** |
+| `DeviceEventCategory == "CylusOneAlert"`<br>`DeviceProduct == "CylusOne Platform"`<br>`DeviceVendor == "Cylus"` | 2 | - | - | - | **2** |
+| `AdditionalExtensions contains "fw_action="`<br>`DeviceVendor == "SonicWall"` | 2 | - | - | - | **2** |
 | `DeviceEventClassID == "hsc"`<br>`DeviceEventClassID !in "health,audit,campaigns,hsc,asc"`<br>`DeviceProduct == "X Series"`<br>`DeviceVendor == "Vectra Networks"` | 2 | - | - | - | **2** |
+| `Activity in "APPFW_SQL,APPFW_STARTURL,APPFW_XSS"`<br>`DeviceProduct == "NetScaler"`<br>`DeviceVendor == "Citrix"` | 2 | - | - | - | **2** |
+| `DeviceProduct startswith "Fortigate"`<br>`DeviceVendor == "Fortinet"` | 1 | - | 1 | - | **2** |
+| `DeviceProduct == "Vault"`<br>`DeviceVendor == "Cyber-Ark"`<br>`LogSeverity in "10,7"` | 2 | - | - | - | **2** |
+| `DeviceVendor == "Darktrace"` | 2 | - | - | - | **2** |
+| `DeviceEventClassID in "illusive:access,illusive:login,illusive:suspicious"`<br>`DeviceProduct == "illusive"`<br>`DeviceVendor == "illusive"`<br>`Message !contains "hasForensics"`<br>`SourceHostName != "Failed to obtain"` | 2 | - | - | - | **2** |
 | `DeviceVendor == "F5"` | 2 | - | - | - | **2** |
-| `DeviceEventClassID == "4001"`<br>`DeviceVendor == "RidgeSecurity"` | 1 | 1 | - | - | **2** |
-| `Activity contains "compromise"`<br>`DeviceAction == "Terminate"`<br>`DeviceProduct == "NGFW"`<br>`DeviceVendor == "Forcepoint"` | 2 | - | - | - | **2** |
+| `DeviceEventClassID in "BloxOne-InsightsNotification-Log,BloxOne-InsightsNotification-V2-Log"`<br>`DeviceProduct == "Data Connector"`<br>`DeviceVendor == "Infoblox"` | 2 | - | - | - | **2** |
+| `Activity == "Blocked"`<br>`DeviceProduct in "Email,Web"`<br>`DeviceVendor == "Forcepoint CSG"`<br>`LogSeverity == "6"`<br>`SourceUserID != "Not available"` | 2 | - | - | - | **2** |
 | `DeviceVendor == "Barracuda"` | 1 | 1 | - | - | **2** |
+| `ApplicationProtocol in "DNS,HTTP,TDS"`<br>`DeviceProduct == "WireX NFP"`<br>`DeviceVendor == "WireX"` | 2 | - | - | - | **2** |
+| `DeviceVendor has "OSSEC"` | 1 | - | - | 1 | **2** |
+| `DeviceEventClassID == "4001"`<br>`DeviceVendor == "RidgeSecurity"` | 1 | 1 | - | - | **2** |
+| `DeviceEventClassID == "ExtraHop Detection"`<br>`DeviceVendor == "ExtraHop"` | 2 | - | - | - | **2** |
+| `Activity has "SECRET - CREATE"`<br>`Activity has "SECRET - VIEW"`<br>`DeviceProduct == "Secret Server"`<br>`DeviceVendor in "Delinea Software,Thycotic Software"` | 2 | - | - | - | **2** |
+| `DeviceEventClassID == "BloxOne-InsightsNotification-Log"`<br>`DeviceProduct == "Data Connector"`<br>`DeviceVendor == "Infoblox"` | 1 | - | - | 1 | **2** |
+| `DeviceVendor == "Forcepoint CASB"` | 2 | - | - | - | **2** |
+| `Activity contains "compromise"`<br>`DeviceAction == "Terminate"`<br>`DeviceProduct == "NGFW"`<br>`DeviceVendor == "Forcepoint"` | 2 | - | - | - | **2** |
+| `AdditionalExtensions has "InfobloxRPZ=APP_"`<br>`AdditionalExtensions has "InfobloxRPZ=CAT_"`<br>`DeviceEventClassID == "DHCP-LEASE-CREATE"`<br>`DeviceEventClassID has "Audit"`<br>`DeviceEventClassID has "DHCP"`<br>`DeviceEventClassID has "DNS"`<br>`DeviceEventClassID has "RPZ"`<br>`DeviceEventClassID has "Service"`<br>`DeviceProduct == "Data Connector"`<br>`DeviceVendor == "Infoblox"` | 2 | - | - | - | **2** |
+| `DeviceProduct == "UnityOne"` | 1 | - | - | 1 | **2** |
 | `DeviceEventClassID == "MaliciousUrlDetected"`<br>`DeviceVendor == "Acronis"` | - | 2 | - | - | **2** |
 | `DeviceEventClassID == "ActiveProtectionBlocksSuspiciousActivity"`<br>`DeviceVendor == "Acronis"` | - | 2 | - | - | **2** |
 | `DeviceEventClassID in "MaliciousEmailDetectedPerceptionPointWarning,MaliciousURLDetectedInM365MailboxBackup,MalwareDetectedInM365MailboxBackup"`<br>`DeviceVendor == "Acronis"` | - | 2 | - | - | **2** |
@@ -1556,43 +1592,43 @@ References by type: 109 connectors, 292 content items, 35 ASIM parsers, 34 other
 | `DeviceProduct == "Core Directory"` | - | 2 | - | - | **2** |
 | `DeviceVendor == "ForgeRock Inc"` | - | - | - | 2 | **2** |
 | `DeviceVendor == "OneIdentity"` | - | - | - | 2 | **2** |
-| `DeviceEventClassID in "IPSec Phase1,IPSec Phase2,Tunnel Event"`<br>`DeviceProduct == "NSSTunnellog"` | 1 | - | - | - | **1** |
-| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbcollablog"` | 1 | - | - | - | **1** |
-| `AdditionalExtensions contains "amaExternalLogService=true"`<br>`DeviceVendor == "iboss"` | 1 | - | - | - | **1** |
-| `DeviceProduct == "OSP"`<br>`DeviceVendor == "Onapsis"` | 1 | - | - | - | **1** |
-| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSEmaildlplog"` | 1 | - | - | - | **1** |
-| `DeviceProduct in "IronDefense,IronDome"`<br>`DeviceVendor == "IronNet"` | 1 | - | - | - | **1** |
-| `DeviceVendor !in "Cisco,Check Point,Palo Alto Networks,Fortinet,F5,Barracuda,ExtraHop,OneIdentity,Zscaler,ForgeRock Inc,Cyber-Ark,illusive,Vectra Networks,Citrix,Darktrace,Akamai,Aruba Networks,CrowdStrike,Symantec,Claroty,Contrast Security,Delinea Software,Thycotic Software,FireEye,Forcepoint CSG,Forcepoint,Forcepoint CASB,iboss,Illumio,Imperva Inc.,Infoblox,Morphisec,Netwrix,Nozomi,Onapsis,OSSEC,PingFederate,RidgeSecurity,SonicWall,Trend Micro,vArmour"`<br>`DeviceVendor !in "Cisco,Check Point,Palo Alto Networks,Fortinet,F5,Barracuda,ExtraHop,OneIdentity,Zscaler,ForgeRock Inc,Cyber-Ark,illusive,Vectra Networks,Citrix,Darktrace,Akamai,Aruba Networks,CrowdStrike,Symantec,Claroty,Contrast Security,Delinea Software,Thycotic Software,FireEye,Forcepoint CSG,Forcepoint,Forcepoint CASB,iboss,Illumio,Imperva Inc.,Infoblox,Morphisec,Netwrix,Nozomi,Onapsis,OSSEC,PingFederate,RidgeSecurity,SonicWall,Trend Micro,vArmour,Votiro"` | 1 | - | - | - | **1** |
-| `DeviceProduct == "NSSAuditlog"`<br>`EventOutcome == "Failure"` | 1 | - | - | - | **1** |
-| `DeviceProduct == "NSSFWlog"` | 1 | - | - | - | **1** |
-| `AdditionalExtensions has "InfobloxRPZ=APP_"`<br>`AdditionalExtensions has "InfobloxRPZ=CAT_"`<br>`DeviceEventClassID == "DHCP-LEASE-CREATE"`<br>`DeviceEventClassID has "DNS"`<br>`DeviceEventClassID has "RPZ"`<br>`DeviceProduct == "Data Connector"`<br>`DeviceVendor == "Infoblox"` | 1 | - | - | - | **1** |
-| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbitsmlog"` | 1 | - | - | - | **1** |
-| `AdditionalExtensions !contains "amaExternalLogService=true"`<br>`DeviceVendor == "iboss"` | 1 | - | - | - | **1** |
-| `DeviceVendor == "OSSEC"`<br>`DeviceVendor has "OSSEC"` | 1 | - | - | - | **1** |
-| `DeviceEventClassID == "Blocked"`<br>`DeviceProduct == "NSSWeblog"` | 1 | - | - | - | **1** |
-| `DeviceAction == "Prevented (Blocked)"`<br>`DeviceProduct == "Cortex XDR"`<br>`DeviceVendor == "Palo Alto Networks"`<br>`LogSeverity == "6"` | 1 | - | - | - | **1** |
-| `DeviceEventClassID == "NewIncident"`<br>`DeviceProduct == "Admin Console"`<br>`DeviceProduct has "Admin Console"`<br>`DeviceVendor == "Silverfort"`<br>`DeviceVendor has "Silverfort"`<br>`Message has "UserBruteForce"` | 1 | - | - | - | **1** |
-| `Activity == "SessionClosed"`<br>`DeviceCustomString1Label == "Session ID"`<br>`DeviceProduct == "SPS"`<br>`DeviceVendor == "OneIdentity"` | 1 | - | - | - | **1** |
-| `Activity == "THREAT"`<br>`DeviceProduct == "PAN-OS"`<br>`DeviceProduct has "PAN-OS"`<br>`DeviceVendor == "Palo Alto Networks"` | 1 | - | - | - | **1** |
-| `DeviceVendor == "WithSecure™"` | 1 | - | - | - | **1** |
-| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbrepolog"` | 1 | - | - | - | **1** |
-| `Activity == "sql-injection"`<br>`DeviceAction == "block"`<br>`DeviceProduct == "WAF Gateway"`<br>`DeviceVendor in "Imperva,Imperva Inc."`<br>`LogSeverity == "High"` | 1 | - | - | - | **1** |
-| `DeviceProduct == "ASA"`<br>`DeviceVendor == "Cisco"`<br>`SimplifiedDeviceAction == "Deny"` | 1 | - | - | - | **1** |
-| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbemaillog"` | 1 | - | - | - | **1** |
-| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbfilesharinglog"` | 1 | - | - | - | **1** |
-| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbcloudstoragelog"` | 1 | - | - | - | **1** |
-| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbcrmlog"` | 1 | - | - | - | **1** |
-| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSEndpointdlplog"` | 1 | - | - | - | **1** |
-| `Activity == "THREAT"`<br>`DeviceProduct has "PAN-OS"`<br>`DeviceVendor == "Palo Alto Networks"` | 1 | - | - | - | **1** |
-| `DeviceProduct == "Fortiweb"`<br>`DeviceProduct has "Fortiweb"`<br>`DeviceVendor == "Fortinet"` | 1 | - | - | - | **1** |
-| `DeviceProduct in "ASA,FTD"`<br>`DeviceVendor == "Cisco"` | 1 | - | - | - | **1** |
-| `DeviceVendor in "Claroty,Medigate"` | 1 | - | - | - | **1** |
-| `DeviceProduct == "Fortigate"`<br>`DeviceProduct startswith "Fortigate"`<br>`DeviceVendor == "Fortinet"` | 1 | - | - | - | **1** |
-| `DeviceEventClassID == "Blocked"`<br>`DeviceProduct == "NSSDNSlog"` | 1 | - | - | - | **1** |
-| `DeviceAction == "FAILED"`<br>`DeviceProduct == "IDM"`<br>`DeviceVendor == "ForgeRock Inc"` | 1 | - | - | - | **1** |
 | `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbactivitylog"` | 1 | - | - | - | **1** |
-| `DeviceEventClassID == "ESA_CONSOLIDATED_LOG_EVENT"`<br>`DeviceProduct == "ESA_CONSOLIDATED_LOG_EVENT"`<br>`DeviceVendor == "Cisco"` | 1 | - | - | - | **1** |
+| `DeviceVendor == "OSSEC"`<br>`DeviceVendor has "OSSEC"` | 1 | - | - | - | **1** |
+| `DeviceVendor !in "Cisco,Check Point,Palo Alto Networks,Fortinet,F5,Barracuda,ExtraHop,OneIdentity,Zscaler,ForgeRock Inc,Cyber-Ark,illusive,Vectra Networks,Citrix,Darktrace,Akamai,Aruba Networks,CrowdStrike,Symantec,Claroty,Contrast Security,Delinea Software,Thycotic Software,FireEye,Forcepoint CSG,Forcepoint,Forcepoint CASB,iboss,Illumio,Imperva Inc.,Infoblox,Morphisec,Netwrix,Nozomi,Onapsis,OSSEC,PingFederate,RidgeSecurity,SonicWall,Trend Micro,vArmour"`<br>`DeviceVendor !in "Cisco,Check Point,Palo Alto Networks,Fortinet,F5,Barracuda,ExtraHop,OneIdentity,Zscaler,ForgeRock Inc,Cyber-Ark,illusive,Vectra Networks,Citrix,Darktrace,Akamai,Aruba Networks,CrowdStrike,Symantec,Claroty,Contrast Security,Delinea Software,Thycotic Software,FireEye,Forcepoint CSG,Forcepoint,Forcepoint CASB,iboss,Illumio,Imperva Inc.,Infoblox,Morphisec,Netwrix,Nozomi,Onapsis,OSSEC,PingFederate,RidgeSecurity,SonicWall,Trend Micro,vArmour,Votiro"` | 1 | - | - | - | **1** |
+| `DeviceAction == "Prevented (Blocked)"`<br>`DeviceProduct == "Cortex XDR"`<br>`DeviceVendor == "Palo Alto Networks"`<br>`LogSeverity == "6"` | 1 | - | - | - | **1** |
+| `Activity == "THREAT"`<br>`DeviceProduct == "PAN-OS"`<br>`DeviceProduct has "PAN-OS"`<br>`DeviceVendor == "Palo Alto Networks"` | 1 | - | - | - | **1** |
+| `AdditionalExtensions !contains "amaExternalLogService=true"`<br>`DeviceVendor == "iboss"` | 1 | - | - | - | **1** |
+| `Activity == "THREAT"`<br>`DeviceProduct has "PAN-OS"`<br>`DeviceVendor == "Palo Alto Networks"` | 1 | - | - | - | **1** |
+| `DeviceProduct in "IronDefense,IronDome"`<br>`DeviceVendor == "IronNet"` | 1 | - | - | - | **1** |
+| `DeviceEventClassID == "Blocked"`<br>`DeviceProduct == "NSSWeblog"` | 1 | - | - | - | **1** |
 | `Computer contains "Fortiweb"`<br>`DeviceProduct contains "Fortiweb"`<br>`DeviceProduct has "Fortiweb"`<br>`DeviceVendor == "Fortinet"`<br>`DeviceVendor contains "Fortinet"` | 1 | - | - | - | **1** |
+| `Activity == "sql-injection"`<br>`DeviceAction == "block"`<br>`DeviceProduct == "WAF Gateway"`<br>`DeviceVendor in "Imperva,Imperva Inc."`<br>`LogSeverity == "High"` | 1 | - | - | - | **1** |
+| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbcloudstoragelog"` | 1 | - | - | - | **1** |
+| `DeviceProduct == "NSSFWlog"` | 1 | - | - | - | **1** |
+| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSEmaildlplog"` | 1 | - | - | - | **1** |
+| `DeviceEventClassID == "ESA_CONSOLIDATED_LOG_EVENT"`<br>`DeviceProduct == "ESA_CONSOLIDATED_LOG_EVENT"`<br>`DeviceVendor == "Cisco"` | 1 | - | - | - | **1** |
+| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbcollablog"` | 1 | - | - | - | **1** |
+| `DeviceEventClassID == "Blocked"`<br>`DeviceProduct == "NSSDNSlog"` | 1 | - | - | - | **1** |
+| `DeviceProduct == "OSP"`<br>`DeviceVendor == "Onapsis"` | 1 | - | - | - | **1** |
+| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbfilesharinglog"` | 1 | - | - | - | **1** |
+| `DeviceEventClassID == "NewIncident"`<br>`DeviceProduct == "Admin Console"`<br>`DeviceProduct has "Admin Console"`<br>`DeviceVendor == "Silverfort"`<br>`DeviceVendor has "Silverfort"`<br>`Message has "UserBruteForce"` | 1 | - | - | - | **1** |
+| `DeviceVendor in "Claroty,Medigate"` | 1 | - | - | - | **1** |
+| `DeviceProduct == "NSSAuditlog"`<br>`EventOutcome == "Failure"` | 1 | - | - | - | **1** |
+| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSEndpointdlplog"` | 1 | - | - | - | **1** |
+| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbcrmlog"` | 1 | - | - | - | **1** |
+| `DeviceAction == "FAILED"`<br>`DeviceProduct == "IDM"`<br>`DeviceVendor == "ForgeRock Inc"` | 1 | - | - | - | **1** |
+| `DeviceProduct == "Fortiweb"`<br>`DeviceProduct has "Fortiweb"`<br>`DeviceVendor == "Fortinet"` | 1 | - | - | - | **1** |
+| `AdditionalExtensions contains "amaExternalLogService=true"`<br>`DeviceVendor == "iboss"` | 1 | - | - | - | **1** |
+| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbitsmlog"` | 1 | - | - | - | **1** |
+| `AdditionalExtensions has "InfobloxRPZ=APP_"`<br>`AdditionalExtensions has "InfobloxRPZ=CAT_"`<br>`DeviceEventClassID == "DHCP-LEASE-CREATE"`<br>`DeviceEventClassID has "DNS"`<br>`DeviceEventClassID has "RPZ"`<br>`DeviceProduct == "Data Connector"`<br>`DeviceVendor == "Infoblox"` | 1 | - | - | - | **1** |
+| `DeviceVendor == "WithSecure™"` | 1 | - | - | - | **1** |
+| `DeviceProduct == "ASA"`<br>`DeviceVendor == "Cisco"`<br>`SimplifiedDeviceAction == "Deny"` | 1 | - | - | - | **1** |
+| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbrepolog"` | 1 | - | - | - | **1** |
+| `Activity == "SessionClosed"`<br>`DeviceCustomString1Label == "Session ID"`<br>`DeviceProduct == "SPS"`<br>`DeviceVendor == "OneIdentity"` | 1 | - | - | - | **1** |
+| `DeviceProduct == "Fortigate"`<br>`DeviceProduct startswith "Fortigate"`<br>`DeviceVendor == "Fortinet"` | 1 | - | - | - | **1** |
+| `DeviceProduct in "ASA,FTD"`<br>`DeviceVendor == "Cisco"` | 1 | - | - | - | **1** |
+| `DeviceEventClassID in "IPSec Phase1,IPSec Phase2,Tunnel Event"`<br>`DeviceProduct == "NSSTunnellog"` | 1 | - | - | - | **1** |
+| `DeviceAction == "Blocked"`<br>`DeviceProduct == "NSSCasbemaillog"` | 1 | - | - | - | **1** |
 | `DeviceEventClassID == "733100"` | - | 1 | - | - | **1** |
 | `DeviceAction in "accept,accepted,allow,allowed,permitted"`<br>`DeviceProduct has_any "ASA,FTD"` | - | 1 | - | - | **1** |
 | `DeviceEventClassID in "733101,733102,733103,733104,733105"` | - | 1 | - | - | **1** |
@@ -1735,9 +1771,10 @@ References by type: 109 connectors, 292 content items, 35 ASIM parsers, 34 other
 | `DeviceProduct == "StealthDEFEND"`<br>`DeviceVendor == "STEALTHbits Technologies"` | - | - | - | 1 | **1** |
 | `DeviceEventClassID == "filterlog"`<br>`DeviceProduct == "pfsense"` | - | - | - | 1 | **1** |
 | `DeviceEventClassID == "nginx"`<br>`DeviceProduct == "pfsense"` | - | - | - | 1 | **1** |
+| `DeviceVendor == "Cylus"` | - | - | - | 1 | **1** |
 | `DeviceCustomString1 has "None"`<br>`DeviceProduct == "Platform"`<br>`DeviceVendor == "Dragos"`<br>`DeviceVersion == "2"` | - | - | - | 1 | **1** |
 | `DeviceVendor == "radiflow"` | - | - | - | 1 | **1** |
-| **Total** | **109** | **292** | **35** | **34** | **470** |
+| **Total** | **111** | **292** | **35** | **35** | **473** |
 
 ### DeviceProduct / DeviceVendor
 
@@ -1751,41 +1788,41 @@ References by type: 109 connectors, 292 content items, 35 ASIM parsers, 34 other
 | `Data Connector` | `Infoblox` | 6 | 10 | - | 3 | **19** |
 |  | `Acronis` | - | 14 | - | - | **14** |
 |  | `Palo Alto Networks` | - | 14 | - | - | **14** |
-| `iSID` | `radiflow` | 1 | 8 | - | - | **9** |
 | `X Series` | `Vectra Networks` | 2 | 7 | - | - | **9** |
+| `iSID` | `radiflow` | 1 | 8 | - | - | **9** |
 | `HoneyForge` | `BUI` | 1 | 7 | - | 1 | **9** |
 | `FalconHost` | `CrowdStrike` | 2 | 2 | 3 | 1 | **8** |
-|  | `iboss` | 2 | 4 | - | 1 | **7** |
 |  | `Contrast Security` | 2 | 5 | - | - | **7** |
+|  | `iboss` | 2 | 4 | - | 1 | **7** |
 | `has Fortiweb` | `Fortinet` | 2 | 4 | - | 1 | **7** |
 |  | `SonicWall` | 2 | 1 | 2 | - | **5** |
 | `NetScaler` | `Citrix` | 2 | 1 | 1 | 1 | **5** |
 | `PAN-OS` | `Palo Alto Networks` | 1 | - | 4 | - | **5** |
-| `ASA` | `Cisco` | 2 | 1 | 2 | - | **5** |
 | `Votiro cloud` | `Votiro` | 1 | 3 | - | 1 | **5** |
+| `ASA` | `Cisco` | 2 | 1 | 2 | - | **5** |
 | `Awake Security` | `Arista Networks` | 1 | 4 | - | - | **5** |
-| `AC` | `vArmour` | 2 | 2 | - | - | **4** |
 | `Firepower` | `Cisco` | 2 | - | 2 | - | **4** |
-| `startswith Fortigate` | `Fortinet` | 2 | - | 2 | - | **4** |
 | `has PAN-OS` | `Palo Alto Networks` | 2 | 2 | - | - | **4** |
-| `ClearPass` | `Aruba Networks` | 2 | - | 1 | 1 | **4** |
+| `startswith Fortigate` | `Fortinet` | 2 | - | 2 | - | **4** |
 | `startswith Deep Security` | `has_any Trend Micro` | 1 | 2 | - | 1 | **4** |
 | `startswith Deep Security` | `has_any TrendMicro` | 1 | 2 | - | 1 | **4** |
+| `AC` | `vArmour` | 2 | 2 | - | - | **4** |
+| `ClearPass` | `Aruba Networks` | 2 | - | 1 | 1 | **4** |
 | `NSSWeblog` | `Zscaler` | - | 3 | 1 | - | **4** |
 |  | `FireEye` | 2 | - | - | 1 | **3** |
-| `DLP` | `Symantec` | 2 | - | - | 1 | **3** |
+|  | `has OSSEC` | 2 | - | - | 1 | **3** |
 |  | `has Nozomi` | 2 | - | - | 1 | **3** |
+| `akamai_siem` | `Akamai` | 2 | - | - | 1 | **3** |
 | `Vault` | `Cyber-Ark` | 2 | 1 | - | - | **3** |
-|  | `Netwrix` | 2 | - | - | 1 | **3** |
+|  | `Illumio` | 2 | - | - | 1 | **3** |
 | `Email` | `Forcepoint CSG` | 2 | 1 | - | - | **3** |
 | `Web` | `Forcepoint CSG` | 2 | 1 | - | - | **3** |
-| `akamai_siem` | `Akamai` | 2 | - | - | 1 | **3** |
+|  | `RidgeSecurity` | 1 | 2 | - | - | **3** |
+|  | `Netwrix` | 2 | - | - | 1 | **3** |
 |  | `ExtraHop` | 2 | 1 | - | - | **3** |
-|  | `has OSSEC` | 2 | - | - | 1 | **3** |
 | `Secret Server` | `Delinea Software` | 2 | 1 | - | - | **3** |
 | `Secret Server` | `Thycotic Software` | 2 | 1 | - | - | **3** |
-|  | `Illumio` | 2 | - | - | 1 | **3** |
-|  | `RidgeSecurity` | 1 | 2 | - | - | **3** |
+| `DLP` | `Symantec` | 2 | - | - | 1 | **3** |
 | `NGFW` | `Forcepoint` | 2 | 1 | - | - | **3** |
 |  | `Acronis audit` | - | 3 | - | - | **3** |
 |  | `Fortinet` | - | 3 | - | - | **3** |
@@ -1816,7 +1853,7 @@ References by type: 109 connectors, 292 content items, 35 ASIM parsers, 34 other
 | `WAAS` | `startswith Barracuda` | - | - | 3 | - | **3** |
 | `WAF` | `startswith Barracuda` | - | - | 3 | - | **3** |
 |  | `Infoblox` | - | - | 3 | - | **3** |
-| `WireX NFP` | `WireX` | 2 | - | - | - | **2** |
+| `CylusOne Platform` | `Cylus` | 2 | - | - | - | **2** |
 |  | `!= Cisco` | 2 | - | - | - | **2** |
 |  | `!= Check Point` | 2 | - | - | - | **2** |
 |  | `!= Palo Alto Networks` | 2 | - | - | - | **2** |
@@ -1858,17 +1895,18 @@ References by type: 109 connectors, 292 content items, 35 ASIM parsers, 34 other
 |  | `!= SonicWall` | 2 | - | - | - | **2** |
 |  | `!= Trend Micro` | 2 | - | - | - | **2** |
 |  | `!= vArmour` | 2 | - | - | - | **2** |
-| `NSSFWlog` |  | 1 | 1 | - | - | **2** |
-|  | `Darktrace` | 2 | - | - | - | **2** |
 | `Cortex XDR` | `Palo Alto Networks` | 1 | 1 | - | - | **2** |
+|  | `Darktrace` | 2 | - | - | - | **2** |
 | `illusive` | `illusive` | 2 | - | - | - | **2** |
-| `SPS` | `OneIdentity` | 1 | 1 | - | - | **2** |
-|  | `Forcepoint CASB` | 2 | - | - | - | **2** |
-| `UnityOne` |  | 1 | - | - | 1 | **2** |
+| `NSSFWlog` |  | 1 | 1 | - | - | **2** |
 |  | `F5` | 2 | - | - | - | **2** |
-| `FTD` | `Cisco` | 1 | 1 | - | - | **2** |
-| `NSSDNSlog` |  | 1 | - | 1 | - | **2** |
 |  | `Barracuda` | 1 | 1 | - | - | **2** |
+| `WireX NFP` | `WireX` | 2 | - | - | - | **2** |
+| `NSSDNSlog` |  | 1 | - | 1 | - | **2** |
+|  | `Forcepoint CASB` | 2 | - | - | - | **2** |
+| `SPS` | `OneIdentity` | 1 | 1 | - | - | **2** |
+| `UnityOne` |  | 1 | - | - | 1 | **2** |
+| `FTD` | `Cisco` | 1 | 1 | - | - | **2** |
 | `IronDefense` |  | - | 2 | - | - | **2** |
 |  | `Zscaler` | - | 2 | - | - | **2** |
 | `!= Cortex XDR` | `Fortinet` | - | 2 | - | - | **2** |
@@ -1878,38 +1916,38 @@ References by type: 109 connectors, 292 content items, 35 ASIM parsers, 34 other
 | `pfsense` |  | - | - | - | 2 | **2** |
 |  | `ForgeRock Inc` | - | - | - | 2 | **2** |
 |  | `OneIdentity` | - | - | - | 2 | **2** |
-| `NSSTunnellog` |  | 1 | - | - | - | **1** |
-| `NSSCasbcollablog` |  | 1 | - | - | - | **1** |
-| `OSP` | `Onapsis` | 1 | - | - | - | **1** |
-| `NSSEmaildlplog` |  | 1 | - | - | - | **1** |
+| `NSSCasbactivitylog` |  | 1 | - | - | - | **1** |
+|  | `OSSEC` | 1 | - | - | - | **1** |
+|  | `!= Votiro` | 1 | - | - | - | **1** |
 | `IronDefense` | `IronNet` | 1 | - | - | - | **1** |
 | `IronDome` | `IronNet` | 1 | - | - | - | **1** |
-|  | `!= Votiro` | 1 | - | - | - | **1** |
-| `NSSAuditlog` |  | 1 | - | - | - | **1** |
-| `NSSCasbitsmlog` |  | 1 | - | - | - | **1** |
-|  | `OSSEC` | 1 | - | - | - | **1** |
 | `NSSWeblog` |  | 1 | - | - | - | **1** |
-| `Admin Console` | `Silverfort` | 1 | - | - | - | **1** |
-| `Admin Console` | `has Silverfort` | 1 | - | - | - | **1** |
-| `has Admin Console` | `Silverfort` | 1 | - | - | - | **1** |
-|  | `WithSecure™` | 1 | - | - | - | **1** |
-| `NSSCasbrepolog` |  | 1 | - | - | - | **1** |
-| `WAF Gateway` | `Imperva` | 1 | - | - | - | **1** |
-| `WAF Gateway` | `Imperva Inc.` | 1 | - | - | - | **1** |
-| `NSSCasbemaillog` |  | 1 | - | - | - | **1** |
-| `NSSCasbfilesharinglog` |  | 1 | - | - | - | **1** |
-| `NSSCasbcloudstoragelog` |  | 1 | - | - | - | **1** |
-| `NSSCasbcrmlog` |  | 1 | - | - | - | **1** |
-| `NSSEndpointdlplog` |  | 1 | - | - | - | **1** |
-| `Fortiweb` | `Fortinet` | 1 | - | - | - | **1** |
-|  | `Medigate` | 1 | - | - | - | **1** |
-| `Fortigate` | `Fortinet` | 1 | - | - | - | **1** |
-| `IDM` | `ForgeRock Inc` | 1 | - | - | - | **1** |
-| `NSSCasbactivitylog` |  | 1 | - | - | - | **1** |
-| `ESA_CONSOLIDATED_LOG_EVENT` | `Cisco` | 1 | - | - | - | **1** |
 | `contains Fortiweb` | `Fortinet` | 1 | - | - | - | **1** |
 | `contains Fortiweb` | `contains Fortinet` | 1 | - | - | - | **1** |
 | `has Fortiweb` | `contains Fortinet` | 1 | - | - | - | **1** |
+| `WAF Gateway` | `Imperva` | 1 | - | - | - | **1** |
+| `WAF Gateway` | `Imperva Inc.` | 1 | - | - | - | **1** |
+| `NSSCasbcloudstoragelog` |  | 1 | - | - | - | **1** |
+| `NSSEmaildlplog` |  | 1 | - | - | - | **1** |
+| `ESA_CONSOLIDATED_LOG_EVENT` | `Cisco` | 1 | - | - | - | **1** |
+| `NSSCasbcollablog` |  | 1 | - | - | - | **1** |
+| `OSP` | `Onapsis` | 1 | - | - | - | **1** |
+| `NSSCasbfilesharinglog` |  | 1 | - | - | - | **1** |
+| `Admin Console` | `Silverfort` | 1 | - | - | - | **1** |
+| `Admin Console` | `has Silverfort` | 1 | - | - | - | **1** |
+| `has Admin Console` | `Silverfort` | 1 | - | - | - | **1** |
+|  | `Medigate` | 1 | - | - | - | **1** |
+| `NSSAuditlog` |  | 1 | - | - | - | **1** |
+| `NSSEndpointdlplog` |  | 1 | - | - | - | **1** |
+| `NSSCasbcrmlog` |  | 1 | - | - | - | **1** |
+| `IDM` | `ForgeRock Inc` | 1 | - | - | - | **1** |
+| `Fortiweb` | `Fortinet` | 1 | - | - | - | **1** |
+| `NSSCasbitsmlog` |  | 1 | - | - | - | **1** |
+|  | `WithSecure™` | 1 | - | - | - | **1** |
+| `NSSCasbrepolog` |  | 1 | - | - | - | **1** |
+| `Fortigate` | `Fortinet` | 1 | - | - | - | **1** |
+| `NSSTunnellog` |  | 1 | - | - | - | **1** |
+| `NSSCasbemaillog` |  | 1 | - | - | - | **1** |
 | `has_any ASA` |  | - | 1 | - | - | **1** |
 | `has_any FTD` |  | - | 1 | - | - | **1** |
 | `illusive` |  | - | 1 | - | - | **1** |
@@ -1976,6 +2014,7 @@ References by type: 109 connectors, 292 content items, 35 ASIM parsers, 34 other
 | `ASM` | `F5` | - | - | 1 | - | **1** |
 |  | `McAfee` | - | - | - | 1 | **1** |
 | `StealthDEFEND` | `STEALTHbits Technologies` | - | - | - | 1 | **1** |
+|  | `Cylus` | - | - | - | 1 | **1** |
 | `Platform` | `Dragos` | - | - | - | 1 | **1** |
 |  | `radiflow` | - | - | - | 1 | **1** |
 
@@ -1986,15 +2025,15 @@ References by type: 109 connectors, 292 content items, 35 ASIM parsers, 34 other
 | `THREAT` | 2 | 3 | 1 | - | **6** |
 | `TRAFFIC` | - | 6 | - | - | **6** |
 | `POLICY_VIOLATION` | 2 | 2 | - | - | **4** |
-| `Blocked` | 2 | - | - | - | **2** |
 | `File Malware Event` | 2 | - | - | - | **2** |
 | `APPFW_SQL` | 2 | - | - | - | **2** |
 | `APPFW_STARTURL` | 2 | - | - | - | **2** |
 | `APPFW_XSS` | 2 | - | - | - | **2** |
+| `Blocked` | 2 | - | - | - | **2** |
 | `has SECRET - CREATE` | 2 | - | - | - | **2** |
 | `has SECRET - VIEW` | 2 | - | - | - | **2** |
-| `SessionClosed` | 1 | 1 | - | - | **2** |
 | `contains compromise` | 2 | - | - | - | **2** |
+| `SessionClosed` | 1 | 1 | - | - | **2** |
 | `sql-injection` | 1 | - | - | - | **1** |
 | `Deny List updated` | - | 1 | - | - | **1** |
 | `has Web server 400 error code.` | - | 1 | - | - | **1** |
@@ -2029,8 +2068,8 @@ References by type: 109 connectors, 292 content items, 35 ASIM parsers, 34 other
 | `has InfobloxRPZ=APP_` | 3 | - | - | - | **3** |
 | `has InfobloxRPZ=CAT_` | 3 | - | - | - | **3** |
 | `contains fw_action=` | 2 | - | - | - | **2** |
-| `contains amaExternalLogService=true` | 1 | - | - | - | **1** |
 | `!contains amaExternalLogService=true` | 1 | - | - | - | **1** |
+| `contains amaExternalLogService=true` | 1 | - | - | - | **1** |
 | `contains BLOCKED` | - | 1 | - | - | **1** |
 | `contains EXPLOITED` | - | 1 | - | - | **1** |
 | `contains INEFFECTIVE` | - | 1 | - | - | **1** |
@@ -2352,6 +2391,12 @@ References by type: 109 connectors, 292 content items, 35 ASIM parsers, 34 other
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `dst_href` | 2 | - | - | 1 | **3** |
 
+### DeviceEventCategory
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `CylusOneAlert` | 2 | - | - | - | **2** |
+
 ### DeviceEventClassID
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
@@ -2366,24 +2411,24 @@ References by type: 109 connectors, 292 content items, 35 ASIM parsers, 34 other
 | `!= asc` | 2 | 6 | - | - | **8** |
 | `url` | - | 7 | 1 | - | **8** |
 | `has DNS` | 3 | 2 | 1 | - | **6** |
+| `BloxOne-InsightsNotification-V2-Log` | 2 | 2 | - | 1 | **5** |
 | `DHCP-LEASE-CREATE` | 3 | 2 | - | - | **5** |
 | `has DHCP` | 2 | 2 | 1 | - | **5** |
-| `BloxOne-InsightsNotification-V2-Log` | 2 | 2 | - | 1 | **5** |
 | `wildfire` | - | 5 | - | - | **5** |
-| `BloxOne-InsightsNotification-Log` | 3 | - | - | 1 | **4** |
 | `hsc` | 2 | 2 | - | - | **4** |
+| `BloxOne-InsightsNotification-Log` | 3 | - | - | 1 | **4** |
 | `!contains Allow` | - | 4 | - | - | **4** |
-| `has Audit` | 2 | 1 | - | - | **3** |
-| `has Service` | 2 | 1 | - | - | **3** |
 | `Blocked` | 2 | 1 | - | - | **3** |
 | `illusive:access` | 2 | 1 | - | - | **3** |
 | `illusive:login` | 2 | 1 | - | - | **3** |
 | `illusive:suspicious` | 2 | 1 | - | - | **3** |
+| `has Audit` | 2 | 1 | - | - | **3** |
+| `has Service` | 2 | 1 | - | - | **3** |
 | `0100044547` | - | 3 | - | - | **3** |
 | `contains Allow` | - | 3 | - | - | **3** |
-| `Tunnel Event` | 1 | 1 | - | - | **2** |
-| `ExtraHop Detection` | 2 | - | - | - | **2** |
 | `4001` | 1 | 1 | - | - | **2** |
+| `ExtraHop Detection` | 2 | - | - | - | **2** |
+| `Tunnel Event` | 1 | 1 | - | - | **2** |
 | `MaliciousUrlDetected` | - | 2 | - | - | **2** |
 | `ActiveProtectionBlocksSuspiciousActivity` | - | 2 | - | - | **2** |
 | `MaliciousEmailDetectedPerceptionPointWarning` | - | 2 | - | - | **2** |

@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.1.7</td>
+  <td style="text-align:left">3.2.0</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-box">Azure Marketplace</a> · Rating: ★☆☆☆☆ 1.0/5 (1 ratings) · Popularity: 🔵 Medium (76%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-box">Azure Marketplace</a> · Rating: ★☆☆☆☆ 1.0/5 (1 ratings) · Popularity: 🟡 Low (47%)</td>
 </tr>
 </tbody>
 </table>
@@ -158,7 +158,7 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/box-box-abmormal-user-activity-1139230c-cf10-45db-b616-fed0d1415c05-d050017d.html">Box - Abmormal user activity</a></td>
+  <td style="text-align:left"><a href="../content/box-box-abnormal-user-activity-1139230c-cf10-45db-b616-fed0d1415c05-778df172.html">Box - Abnormal user activity</a></td>
   <td style="text-align:left">Medium</td>
   <td style="text-align:left">Collection</td>
   <td style="text-align:left"><a href="../tables/boxeventsv2-cl.html"><code>BoxEventsV2_CL</code></a><br><a href="../tables/boxevents-cl.html"><code>BoxEvents_CL</code></a></td>
@@ -323,6 +323,21 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.2.0</td>
+  <td>10-12-2026</td>
+  <td>Added multi-enterprise support to the Box CCF Data Connector with independent connections and Enterprise ID attribution for new connections; existing connections continue collecting unchanged. The connection pane submits client credentials directly and uses the Add connection button label.</td>
+</tr>
+<tr>
+  <td>3.1.9</td>
+  <td>07-12-2026</td>
+  <td>Fixed <strong>CCF Data Connector</strong> Enterprise ID parameterization during OAuth2 authentication and aligned the DCR session_id type with the BoxEventsV2_CL destination table schema.</td>
+</tr>
+<tr>
+  <td>3.1.8</td>
+  <td>02-12-2026</td>
+  <td>Updated <strong>Analytic Rule</strong> Box - Abnormal user activity so it compares each user's last hour with their own hourly baseline over the previous 14 days.</td>
+</tr>
 <tr>
   <td>3.1.7</td>
   <td>19-10-2026</td>

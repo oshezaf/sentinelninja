@@ -23,14 +23,14 @@ Reference for KubePodInventory table in Azure Monitor Logs.
 - [Schema References](#schema-references)
 - [Resource Types](#resource-types)
 
-## Schema (30 columns)
+## Schema (31 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/kubepodinventory)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | ClusterId | string | ID of the kubernetes cluster from which the event was sourced |
@@ -47,6 +47,7 @@ Reference for KubePodInventory table in Azure Monitor Logs.
 | ControllerKind | string | Container/Pod's controller kind. For example: ReplicaSet |
 | ControllerName | string | Container/Pod's controller Name. Ex;- kubernetes-dashboard-9f5bf9974 |
 | InstanceName | string | Not used currently[for future use] |
+| Name | string | Kubernetes Pod Name |
 | Namespace | string | Kubernetes Namespace for the pod/container |
 | PodCreationTimeStamp | datetime | Pod creation time |
 | PodIp | string | Pod's IP Address |
@@ -56,7 +57,7 @@ Reference for KubePodInventory table in Azure Monitor Logs.
 | PodStatus | string | Last observed Pod Status [pod.status.phase] |
 | PodUid | string | Unique ID of the pod |
 | ServiceName | string | Kubernetes Service the pod belongs to (if any) |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TimeGenerated | datetime | Date and time the record was created. |
 | Type | string | The name of the table |
 

@@ -131,21 +131,48 @@
 </li>
 <li><p>Regularly rotate credentials for enhanced security</p>
 </li>
-<li><p><strong>Client ID</strong>: Zoom App Client ID</p>
-</li>
-<li><p><strong>Client Secret</strong>: (password field)</p>
-</li>
-<li><p><strong>Account ID</strong>: Your Zoom Account ID</p>
-</li>
-<li><p><strong>Token Base URL</strong>: https://zoom.us/oauth/token</p>
-</li>
-<li><p><strong>API Base URL</strong>: https://api.zoom.us/v2</p>
-</li>
 </ul>
-<p><strong>2. Connect</strong></p>
-<p>Enable the Zoom Reports connector</p>
-<h3 id="activate-the-connector">Activate the Connector</h3>
-<p>Review your Zoom App credentials found in Step 2, then enable the connector to begin collecting Zoom Reports data.</p>
+<p><strong>2. Connections</strong></p>
+<p>Manage Zoom accounts. Each account has six report rows. Existing connections can have empty connection-name and account columns; identify them by report, endpoint, and DCR.
+<strong>Connector Management Interface</strong></p>
+<p>This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.</p>
+<p>📊 <strong>View Existing Collectors</strong>: A management table displays all currently configured data collectors with the following information:</p>
+<ul>
+<li><strong>Connection name</strong></li>
+<li><strong>Account ID</strong></li>
+<li><strong>Report</strong></li>
+<li><strong>API endpoint</strong></li>
+<li><strong>DCR</strong></li>
+</ul>
+<p>➕ <strong>Add New Collector</strong>: Click the &quot;Add new collector&quot; button to configure a new data collector (see configuration form below).</p>
+<p>🔧 <strong>Manage Collectors</strong>: Use the actions menu to delete or modify existing collectors.</p>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration interface is only available when viewing the connector in the Microsoft Sentinel portal. You cannot configure data collectors through this static documentation.</p>
+</blockquote>
+<p><strong>Connect a Zoom account</strong></p>
+<p><em>Configure a new connection</em></p>
+<p>When you click the &quot;Add Zoom account&quot; button in the portal, a configuration form will open. You'll need to provide:</p>
+<p><em>Connection settings</em></p>
+<ul>
+<li><strong>Connection name</strong> (required): A descriptive name for this account</li>
+<li><strong>Client ID</strong> (required): Zoom App Client ID</li>
+<li><strong>Client Secret</strong> (required): Zoom App Client Secret</li>
+<li><strong>Account ID</strong> (required): Your Zoom Account ID</li>
+<li><strong>Token Base URL</strong> (required): https://zoom.us/oauth/token</li>
+<li><strong>API Base URL</strong> (required): Zoom API host api.zoom.us, path /v2, scheme HTTPS</li>
+</ul>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration form is only available in the Microsoft Sentinel portal.</p>
+</blockquote>
+<p><strong>3. Upgrade and monitoring</strong></p>
+<p>Preserve existing collection and monitor your accounts</p>
+<h3 id="existing-connections">Existing connections</h3>
+<p>The package update does not recreate or rename existing pollers. Do not disconnect an existing account merely</p>
+<p>to upgrade the connector. Existing pollers retain their report labels and ingestion configuration; account and</p>
+<p>connection attribution is populated only by new connections.</p>
+<p>Do not add an already-connected account again to upgrade it: parallel old and new pollers can ingest duplicate</p>
+<p>events. A connection is six report rows. If you intentionally remove an account, select only that account's six</p>
+<p>rows; do not delete the shared DCR, endpoint, or table.</p>
 <h3 id="monitoring">Monitoring</h3>
 <p>Check data arrival using these queries:</p>
 <p><strong>Check all report types:</strong></p>
@@ -179,9 +206,6 @@ ZoomV2_CL
 | order by LastRecord desc
 
 </code></pre>
-<ul>
-<li>Click 'Connect' to establish connection</li>
-</ul>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>

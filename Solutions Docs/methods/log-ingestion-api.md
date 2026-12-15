@@ -19,20 +19,20 @@ The Log Ingestion API is the modern, recommended method for sending custom data 
 
 | Metric | Count |
 |:-------|------:|
-| Total Connectors | **117** |
+| Total Connectors | **123** |
 | Active | 110 |
-| Deprecated 🚫 | 0 |
-| Unpublished ⚠️ | 7 |
+| Deprecated 🚫 | 1 |
+| Unpublished ⚠️ | 12 |
 
 ### By Collection Method
 
 | Collection Method | Count |
 |:-----------------|------:|
-| [CCF Push](../methods/ccf-push.md) | 58 |
-| [Azure Function](../methods/azure-function.md) | 47 |
+| [CCF Push](../methods/ccf-push.md) | 62 |
+| [Azure Function](../methods/azure-function.md) | 49 |
 | [CCF](../methods/ccf.md) | 11 |
 | [REST Pull API](../methods/rest-pull-api.md) | 1 |
-| **Total** | **117** |
+| **Total** | **123** |
 
 ## Connectors Using This API
 
@@ -48,11 +48,14 @@ The Log Ingestion API is the modern, recommended method for sending custom data 
 | [Atlassian Jira Audit (via Codeless Connector Framework)](../connectors/jiraauditccpdefinition.md) | [CCF](../methods/ccf.md) | Microsoft | 1 | [AtlassianJiraAudit](../solutions/atlassianjiraaudit.md) |
 | [Bitsight data connector](../connectors/bitsight.md) | [Azure Function](../methods/azure-function.md) | BitSight Technologies, Inc. | 11 | [BitSight](../solutions/bitsight.md) |
 | [Cato Networks Events (Push)](../connectors/catonetworkseventspush.md) | [CCF Push](../methods/ccf-push.md) | Cato Networks | 1 | [CatoNetworks](../solutions/catonetworks.md) |
+| [Censys Supplier Risk (using Azure Functions)](../connectors/censyssrriskeventsfunction.md) ⚠️ | [Azure Function](../methods/azure-function.md) | Censys | 1 | [Censys Supplier Risk](../solutions/censys-supplier-risk.md) |
+| [Check Point AI Agent Security](../connectors/checkpointaiagentsecurity.md) ⚠️ | [CCF Push](../methods/ccf-push.md) | Check Point | 1 | [Check Point AI Agent Security](../solutions/check-point-ai-agent-security.md) |
 | [Citrix Analytics (via Codeless Connector Framework)](../connectors/citrixanalyticsdefinition.md) | [CCF Push](../methods/ccf-push.md) | Citrix | 6 | [Citrix Analytics CCF](../solutions/citrix-analytics-ccf.md) |
 | [Commvault Security IQ (via Codeless Connector Framework)](../connectors/commvaultsecurityiqconnector.md) | [CCF](../methods/ccf.md) | Commvault | 1 | [Commvault Security IQ](../solutions/commvault-security-iq.md) |
 | [CommvaultSecurityIQ](../connectors/commvaultsecurityiq-cl.md) | [Azure Function](../methods/azure-function.md) | Commvault | 1 | [Commvault Security IQ](../solutions/commvault-security-iq.md) |
 | [Contrast ADR Push Connector](../connectors/contrastadrccf.md) | [CCF Push](../methods/ccf-push.md) | Contrast Security | 2 | [ContrastADR](../solutions/contrastadr.md) |
 | [CyberArkAudit](../connectors/cyberarkaudit.md) ⚠️ 🔍 | [Azure Function](../methods/azure-function.md) | CyberArk | 1 | [CyberArkAudit](../solutions/cyberarkaudit.md) |
+| [CylusOne (via Codeless Connector Framework)](../connectors/cylusonepush.md) ⚠️ | [CCF Push](../methods/ccf-push.md) | Cylus | 1 | [Cylus](../solutions/cylus.md) |
 | [Darktrace ActiveAI Security Platform Connector](../connectors/darktraceactiveaisecurityplatform.md) | [CCF Push](../methods/ccf-push.md) | Darktrace | 6 | [Darktrace](../solutions/darktrace.md) |
 | [DataBahn](../connectors/databahnpush.md) | [CCF Push](../methods/ccf-push.md) | DataBahn | 3 | [Databahn](../solutions/databahn.md) |
 | [Digital Shadows Searchlight](../connectors/digitalshadowssearchlightazurefunctions.md) | [Azure Function](../methods/azure-function.md) | Digital Shadows | 1 | [Digital Shadows](../solutions/digital-shadows.md) |
@@ -96,6 +99,8 @@ The Log Ingestion API is the modern, recommended method for sending custom data 
 | [IPinfo WHOIS POC Data Connector](../connectors/ipinfowhoispocdataconnector.md) | [Azure Function](../methods/azure-function.md) | IPinfo | 1 | [IPinfo](../solutions/ipinfo.md) |
 | [Jamf Protect Push Connector](../connectors/jamfprotectpush.md) | [CCF Push](../methods/ccf-push.md) | Jamf | 3 | [Jamf Protect](../solutions/jamf-protect.md) |
 | [Keeper Security Push Connector](../connectors/keepersecuritypush2.md) | [CCF Push](../methods/ccf-push.md) | Keeper Security | 1 | [Keeper Security](../solutions/keeper-security.md) |
+| [Lumu Defender](../connectors/lumudefender.md) ⚠️ | [CCF Push](../methods/ccf-push.md) | Lumu Technologies | 1 | [Lumu Defender](../solutions/lumu-defender.md) |
+| [MailGuard 365 Connector (Push)](../connectors/mailguard365.md) | [CCF Push](../methods/ccf-push.md) | MailGuard365 | 1 | [MailGuard 365](../solutions/mailguard-365.md) |
 | [Microsoft Defender XDR (XdrLogRaider)](../connectors/[parameters-'connectordefinitionname'-].md) ⚠️ 🔍 | [CCF](../methods/ccf.md) | Alex Kefallonitis | 11 | [XdrLogRaider](../solutions/xdrlograider.md) |
 | [Microsoft Sentinel for SAP applications - agentless](../connectors/sapcc.md) | [REST Pull API](../methods/rest-pull-api.md) | Microsoft | 4 | [SAP](../solutions/sap.md) |
 | [Mimecast Audit](../connectors/mimecastauditapi.md) | [Azure Function](../methods/azure-function.md) | Mimecast | 1 | [Mimecast](../solutions/mimecast.md) |
@@ -117,15 +122,15 @@ The Log Ingestion API is the modern, recommended method for sending custom data 
 | [Pathlock Inc.: Threat Detection and Response for SAP](../connectors/pathlock-tdnr.md) | [CCF Push](../methods/ccf-push.md) | Pathlock Inc. | 2 | [Pathlock_TDnR](../solutions/pathlock-tdnr.md) |
 | [Plugin 'Message Tracking' for Exchange Security Insights Online Collector (Azure Monitor)](../connectors/esi-collectormessagetrackingplugin.md) 🔶 | [CCF Push](../methods/ccf-push.md) | Microsoft | 1 | [Microsoft Exchange Security - Exchange Online](../solutions/microsoft-exchange-security-exchange-online.md) |
 | [Red Canary Threat Detection (via Codeless Connector Framework)](../connectors/redcanary-connectordefinition.md) ⚠️ 🔶 | [CCF Push](../methods/ccf-push.md) | Red Canary | 1 | [Red Canary](../solutions/red-canary.md) |
-| [Red Sift Events (CCP Push)](../connectors/redsiftpush.md) | [CCF Push](../methods/ccf-push.md) | Red Sift | 2 | [Red Sift](../solutions/red-sift.md) |
+| [Red Sift Events (CCP Push)](../connectors/redsiftpush.md) | [CCF Push](../methods/ccf-push.md) | Red Sift | 5 | [Red Sift](../solutions/red-sift.md) |
 | [RedRays SAP Security Findings](../connectors/redrayssapsecurityfindings.md) | [CCF Push](../methods/ccf-push.md) | RedRays, Inc. | 8 | [RedRays SAP Security Findings](../solutions/redrays-sap-security-findings.md) |
 | [Rubrik Security Cloud Security Events (Push)](../connectors/rubriksecurityeventspush.md) 🔶 | [CCF Push](../methods/ccf-push.md) | Rubrik | 4 | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | [Salesforce Service Cloud (via Codeless Connector Framework)](../connectors/salesforceeventlogconnector.md) | [CCF](../methods/ccf.md) | Microsoft | 1 | [Salesforce Service Cloud](../solutions/salesforce-service-cloud.md) |
 | [SAP LogServ (RISE), S/4HANA Cloud private edition](../connectors/saplogserv.md) | [CCF Push](../methods/ccf-push.md) | SAP SE | 8 | [SAP LogServ](../solutions/sap-logserv.md) |
 | [SecurityBridge Solution for SAP](../connectors/securitybridge.md) | [CCF Push](../methods/ccf-push.md) | SecurityBridge Group GmbH | 2 | [SecurityBridge App](../solutions/securitybridge-app.md) |
 | [Semperis Lightning Logs](../connectors/semperislightninglogsazurefunctions.md) | [Azure Function](../methods/azure-function.md) | Semperis | 7 | [SemperisLightning](../solutions/semperislightning.md) |
-| [Sonrai Security Push Connector](../connectors/sonraisecuritypush.md) | [CCF Push](../methods/ccf-push.md) | Sonrai | 1 | [SonraiSecurity](../solutions/sonraisecurity.md) |
 | [Sophos Endpoint Protection (via Codeless Connector Platform)](../connectors/sophosendpointprotectionccpdefinition.md) | [CCF](../methods/ccf.md) | Microsoft | 2 | [Sophos Endpoint Protection](../solutions/sophos-endpoint-protection.md) |
+| [Squadra Technologies secRMM (via Codeless Connector Framework)](../connectors/squadratechnologiessecrmmpush.md) 🔶 | [CCF Push](../methods/ccf-push.md) | Squadra Technologies | 1 | [Squadra Technologies SecRmm](../solutions/squadra-technologies-secrmm.md) |
 | [StratoSecure Security Platform](../connectors/stratosecurepush.md) ⚠️ | [CCF Push](../methods/ccf-push.md) | Soluciones Etech Corp | 5 | [StratoSecure](../solutions/stratosecure.md) |
 | [Synqly Integration Connector](../connectors/synqlyintegrationconnector.md) | [CCF Push](../methods/ccf-push.md) | Synqly | 13 | [SynqlyIntegrationConnector](../solutions/synqlyintegrationconnector.md) |
 | [Tanium's CCF Push Connector](../connectors/taniumconnector.md) 🔶 | [CCF Push](../methods/ccf-push.md) | Tanium Inc. | 10 | [Tanium](../solutions/tanium.md) |
@@ -138,7 +143,7 @@ The Log Ingestion API is the modern, recommended method for sending custom data 
 | [Varonis SaaS (Push)](../connectors/varonissaasalertspush.md) 🔶 | [CCF Push](../methods/ccf-push.md) | Varonis | 1 | [VaronisSaaS](../solutions/varonissaas.md) |
 | [Vectra XDR](../connectors/vectraxdr.md) 🔶 | [Azure Function](../methods/azure-function.md) | Vectra | 6 | [Vectra XDR](../solutions/vectra-xdr.md) |
 | [VMware SD-WAN and SASE Connector](../connectors/vmwaresdwan.md) ⚠️ | [Azure Function](../methods/azure-function.md) | VMware by Broadcom | 4 | [VMware SASE](../solutions/vmware-sase.md) |
-| [WithSecure Elements API (Azure Function)](../connectors/withsecureelementsviafunction.md) | [Azure Function](../methods/azure-function.md) | WithSecure | 1 | [WithSecureElementsViaFunction](../solutions/withsecureelementsviafunction.md) |
+| [WithSecure Elements API (Azure Function)](../connectors/withsecureelementsviafunction.md) ⚠️ | [Azure Function](../methods/azure-function.md) | WithSecure | 1 | [WithSecureElementsViaFunction](../solutions/withsecureelementsviafunction.md) |
 | [XBOW Security Platform (via Azure Function)](../connectors/xbowsecurityconnector.md) | [Azure Function](../methods/azure-function.md) | XBOW | 3 | [XBOW](../solutions/xbow.md) |
 | [Zero Networks Segment (Push)](../connectors/znsegmentpushccpdefinition.md) | [CCF Push](../methods/ccf-push.md) | Zero Networks | 4 | [ZeroNetworks](../solutions/zeronetworks.md) |
 | [Zimperium Mobile Threat Defense CCF](../connectors/zimperiummtdpush.md) | [CCF Push](../methods/ccf-push.md) | Zimperium | 4 | [Zimperium Mobile Threat Defense](../solutions/zimperium-mobile-threat-defense.md) |
@@ -158,7 +163,15 @@ The Log Ingestion API is the modern, recommended method for sending custom data 
 | [Zscaler Internet Access Cloud NSS Tunnel Log Push Connector](../connectors/cloudnsstunnellogs-ccp.md) | [CCF Push](../methods/ccf-push.md) | Zscaler | 1 | [Zscaler Internet Access](../solutions/zscaler-internet-access.md) |
 | [Zscaler Internet Access Cloud NSS Web Log Push Connector](../connectors/cloudnssweblogs-ccp.md) | [CCF Push](../methods/ccf-push.md) | Zscaler | 1 | [Zscaler Internet Access](../solutions/zscaler-internet-access.md) |
 
+### Deprecated Connectors 🚫
+
+| Connector | Collection Method | Publisher | Tables | Solution |
+|:----------|:------------------|:----------|:------:|:---------|
+| 🚫 [[DEPRECATED] Rubrik Security Cloud data connector](../connectors/rubriksecuritycloudazurefunctions.md) | [Azure Function](../methods/azure-function.md) | Rubrik, Inc | 5 | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
+
 ---
+
+> 🚫 **Deprecated:** This connector has been deprecated and may be removed in future versions.
 
 > ⚠️ **Unpublished:** This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.
 

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lookout Mobile Threat Detection Connector via Codeless Connector Framework Preview &mdash; Solutions Analyzer</title>
+<title>Lookout Mobile Threat Detection Connector via Codeless Connector Framework &mdash; Solutions Analyzer</title>
 <link rel="stylesheet" href="../../css/page.css">
 
 </head>
@@ -15,7 +15,7 @@
     </div>
 </nav>
 <div class="doc-content">
-<h1 id="lookout-mobile-threat-detection-connector-via-codeless-connector-framework">Lookout Mobile Threat Detection Connector (via Codeless Connector Framework) (Preview)</h1>
+<h1 id="lookout-mobile-threat-detection-connector">Lookout Mobile Threat Detection Connector (via Codeless Connector Framework)</h1>
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/Lookout/Workbooks/Images/Logo/lookout.svg" alt="" width="75" height="75">
 
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
@@ -35,7 +35,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Publisher</strong></td>
-  <td style="text-align:left">Microsoft</td>
+  <td style="text-align:left">Lookout</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Used in Solutions</strong></td>
@@ -60,10 +60,6 @@
 <tr>
   <td style="text-align:left"><strong>CCF Capabilities</strong></td>
   <td style="text-align:left"><code>OAuth2</code>, <code>Paging</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><strong>Microsoft Learn</strong></td>
-  <td style="text-align:left"><a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference#lookout-mobile-threat-detection-connector-via-codeless-connector-framework-preview">View on Learn</a></td>
 </tr>
 </tbody>
 </table>
@@ -100,7 +96,8 @@
 <blockquote>
 <p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
 </blockquote>
-<p><strong>1. Connect Lookout Mobile Threat Defence connector to Microsoft Sentinel</strong>
+<p><strong>1. Connect Lookout Mobile Threat Defense connector to Microsoft Sentinel</strong>
+<strong>Upgrading from an earlier version of this solution?</strong> Updating the solution does not update an existing connector connection or its data collection rule. Disconnect and then reconnect this connector after every solution update to apply the latest polling and field-mapping fixes. Events are fetched from the last 10 days only, so reconnect promptly.
 Before connecting to Lookout, ensure the following prerequisites are completed.</p>
 <h4 id="1-apikey-is-required-for-mobile-threat-detection-api-see-the-documentation-to-learn-more-about-api-check-all-requirements-and-follow-the-instructions-for-obtaining-credentials">1.  <strong>ApiKey</strong> is required for Mobile Threat Detection API. See the <a href="https://esupport.lookout.com/s/article/Mobile-Risk-API-V2-Guide">documentation</a> to learn more about API. Check all requirements and follow  the <a href="https://esupport.lookout.com/s/article/Mobile-Risk-API-V2-Guide#authenticatingwiththemobileriskapi">instructions</a> for obtaining credentials.</h4>
 <ul>

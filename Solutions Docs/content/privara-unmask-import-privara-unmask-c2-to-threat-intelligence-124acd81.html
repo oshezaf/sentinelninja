@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Import Privara Unmask C2 to Threat Intelligence &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="import-privara-unmask-c2-to-threat-intelligence">Import Privara Unmask C2 to Threat Intelligence</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<p>Every hour, reads the C2 servers that Privara Unmask recovered from your finished analyses (GET /indicators) since the last import and uploads them to Microsoft Sentinel threat intelligence as STIX 2.1 indicators with the Upload STIX Objects API, with the same STIX id and pattern as the Privara Unmask STIX report. Optionally also imports each sample's SHA-256 as a file indicator. Indicators carry the malware family, liveness, confidence, a defanged name and a link to the analysis, and appear in</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Playbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/privara-unmask.html">Privara Unmask</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Privara%20Unmask/Playbooks/PrivaraUnmask-ImportC2ToThreatIntelligence/azuredeploy.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="tables-used">Tables Used</h2>
+<p>This content item queries data from the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+</tr>
+</tbody>
+</table>
+<h2 id="logic-app-connectors">Logic App Connectors</h2>
+<p>This playbook uses <strong>4</strong> Logic App connectors / built-in actions:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector / Action</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:center">Connections</th>
+  <th style="text-align:center">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-azuremonitorlogs.html"><code>azuremonitorlogs</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-keyvault.html"><code>keyvault</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/builtin-http.html"><code>http</code></a></td>
+  <td style="text-align:left">Built-in</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">1</td>
+</tr>
+</tbody>
+</table>
+<details><summary>Action parameters (URLs, paths, function IDs)</summary>
+
+<h4 id="azuremonitorlogs"><a href="../logic-apps/managed-azuremonitorlogs.html"><code>azuremonitorlogs</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_import_watermark</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/queryData</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="azuresentinel"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Upload_STIX_objects</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/ThreatIntelligence/@{encodeURIComponent(uriComponent(parameters('WorkspaceID')))}/UploadStixObjects/</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="keyvault"><a href="../logic-apps/managed-keyvault.html"><code>keyvault</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_Unmask_API_key</td>
+  <td style="text-align:left">get</td>
+  <td style="text-align:left"><code>[concat('/secrets/@{encodeURIComponent(''', parameters('KeyVaultSecretName'), ''')}/value')]</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="http"><a href="../logic-apps/builtin-http.html"><code>http</code></a> (Built-in)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_indicators_page</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('UnmaskApiBaseUrl')}/indicators?since=@{outputs('Compose_since')}&amp;until=@{outputs('Compose_until')}&amp;limit=45@{if(empty(variables('Cursor')), '', '&amp;cursor=')}@{if(empty(variables('Cursor')), '', encodeUriComponent(variables('Cursor')))}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Privara%20Unmask/Playbooks/PrivaraUnmask-ImportC2ToThreatIntelligence/readme.md">PrivaraUnmask-ImportC2ToThreatIntelligence/readme.md</a></em></p>
+</blockquote>
+<p>Every hour, imports the command-and-control (C2) servers that Privara Unmask recovered from your
+Android malware samples into Microsoft Sentinel threat intelligence, as STIX 2.1 indicators.</p>
+<p><img src="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Privara%20Unmask/Playbooks/PrivaraUnmask-ImportC2ToThreatIntelligence/images/threat-intelligence-light.png" alt="Privara Unmask indicators in Threat intelligence" /></p>
+<p><img src="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Privara%20Unmask/Playbooks/PrivaraUnmask-ImportC2ToThreatIntelligence/images/run-history-light.png" alt="Successful hourly runs in the Logic App run history" /></p>
+<h2 id="what-it-does">What it does</h2>
+<ol>
+<li>Finds where the last import ended: the newest <code>Created</code> time of the indicators with
+<code>SourceSystem == &quot;Privara Unmask&quot;</code> already in the <code>ThreatIntelIndicators</code> table, minus five minutes.
+On the first run it starts <code>LookBackHours</code> (default 24) before now. A failed run therefore never
+skips a result.</li>
+<li>Reads your Unmask API key from Azure Key Vault with its managed identity.</li>
+<li>Pages through <code>GET /indicators?since=&amp;until=</code> (45 rows a page, oldest first): one row per C2
+server of a finished analysis.</li>
+<li>Turns each row into a STIX 2.1 indicator and uploads it with the Microsoft Sentinel
+<strong>Threat Intelligence - Upload STIX Objects</strong> action (the current upload API; the older upload
+indicators API is legacy):<ul>
+<li><code>id</code> and <code>pattern</code> are exactly those of the Privara Unmask STIX report, so importing the same C2
+twice updates one indicator instead of creating two.</li>
+<li><code>name</code> is the defanged C2 (<code>Privara Unmask C2: hxxp://203.0.113[.]7/gate.php</code>), <code>description</code>
+gives the malware family, liveness, where the C2 was found, the sample's SHA-256 and the analysis
+link.</li>
+<li><code>labels</code> (shown as Tags): <code>privara-unmask</code>, <code>android-c2</code>, <code>liveness-live|unreachable|unknown</code>
+and the malware family.</li>
+<li><code>confidence</code> is Privara Unmask's confidence (0 to 100); <code>valid_until</code> is <code>ValidityDays</code> (default
+90) after the analysis, or <code>UnreachableValidityDays</code> (default 30) when the C2 was unreachable at
+the check.</li>
+<li><code>kill_chain_phases</code>: MITRE ATT&amp;CK command-and-control. <code>created_by_ref</code>: a &quot;Privara Unmask (TAJ
+APPS)&quot; identity, uploaded with each batch.</li>
+</ul>
+</li>
+<li>When <code>ImportSampleHashes</code> is true (default), also imports each sample's SHA-256 as a file
+indicator (valid <code>SampleValidityDays</code>, default 365), so the built-in threat intelligence rules for
+file hashes can find the sample on your devices long after the 14 days the analytics rules look back.</li>
+<li>Fails the run, with the reason, when the Unmask API or the upload fails or rejects objects.</li>
+</ol>
+<p>Indicators appear on the <strong>Threat intelligence</strong> page and in <code>ThreatIntelIndicators</code> with
+<code>SourceSystem == &quot;Privara Unmask&quot;</code>, where the built-in <strong>Threat Intelligence</strong> solution rules (for
+example &quot;TI map IP entity to Network Session Events&quot;) match them against your logs.</p>
+<p>The playbook only reads from Privara Unmask: it never submits samples and never causes a charge.</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<ul>
+<li>A Privara Unmask account and an Unmask API key with the <strong>read</strong> scope, created at
+<a href="https://app.tajapps.com/dashboard/unmask/api">https://app.tajapps.com/dashboard/unmask/api</a>.</li>
+<li>An Azure Key Vault (Azure RBAC permission model) with the key stored as a secret (default name
+<code>PrivaraUnmaskApiKey</code>); store the key itself (<code>pvu_...</code>), without <code>Bearer</code>.</li>
+<li>The <strong>Threat Intelligence</strong> solution installed from the Content hub.</li>
+</ul>
+<h2 id="deploy">Deploy</h2>
+<p><a href="https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FAzure-Sentinel%2Fmaster%2FSolutions%2FPrivara%2520Unmask%2FPlaybooks%2FPrivaraUnmask-ImportC2ToThreatIntelligence%2Fazuredeploy.json"><img src="https://aka.ms/deploytoazurebutton" alt="Deploy to Azure" /></a>
+<a href="https://portal.azure.us/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FAzure-Sentinel%2Fmaster%2FSolutions%2FPrivara%2520Unmask%2FPlaybooks%2FPrivaraUnmask-ImportC2ToThreatIntelligence%2Fazuredeploy.json"><img src="https://aka.ms/deploytoazuregovbutton" alt="Deploy to Azure Gov" /></a></p>
+<table>
+<thead>
+<tr>
+  <th>Parameter</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>PlaybookName</code></td>
+  <td>Default <code>PrivaraUnmask-ImportC2ToThreatIntelligence</code>.</td>
+</tr>
+<tr>
+  <td><code>KeyVaultName</code>, <code>KeyVaultSecretName</code></td>
+  <td>Where the Unmask API key is stored.</td>
+</tr>
+<tr>
+  <td><code>UnmaskApiBaseUrl</code></td>
+  <td>Default <code>https://unmask-api.tajapps.com/api/unmask/v1</code>.</td>
+</tr>
+<tr>
+  <td><code>WorkspaceName</code>, <code>WorkspaceResourceGroup</code></td>
+  <td>The Microsoft Sentinel workspace to import into.</td>
+</tr>
+<tr>
+  <td><code>LookBackHours</code></td>
+  <td>First run only. Default 24, up to 2160 (90 days).</td>
+</tr>
+<tr>
+  <td><code>ValidityDays</code>, <code>UnreachableValidityDays</code></td>
+  <td>Indicator lifetime after the analysis. Defaults 90 and 30.</td>
+</tr>
+<tr>
+  <td><code>ImportSampleHashes</code>, <code>SampleValidityDays</code></td>
+  <td>Also import sample SHA-256 indicators. Defaults <code>true</code> and 365.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="after-deployment">After deployment</h2>
+<ol>
+<li>On the <strong>Key Vault</strong>: give the playbook's managed identity <strong>Key Vault Secrets User</strong>. If the vault uses access policies instead of Azure RBAC, add an access policy for the same managed identity with the secret permission <strong>Get</strong>.</li>
+</ol>
+<p><em>[Content truncated...]</em></p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="playbooks.html">Back to Playbooks</a> · <a href="../solutions/privara-unmask.html">Back to Privara Unmask</a></p>
+
+</div>
+
+</body>
+</html>

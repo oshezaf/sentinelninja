@@ -16,12 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Threat Protection |
-| **Version** | 3.2.2 |
+| **Version** | 3.2.4 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-05-02 |
-| **Last Updated** | 2026-10-16 |
+| **Last Updated** | 2026-12-10 |
 | **Solution Folder** | [Microsoft Defender XDR](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Microsoft%20Defender%20XDR) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-microsoft365defender) · Rating: ★★☆☆☆ 2.0/5 (3 ratings) · Popularity: 🟢 High (97%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-microsoft365defender) · Rating: ★★☆☆☆ 2.0/5 (3 ratings) · Popularity: 🟢 High (85%) |
 
 The [Microsoft Defender XDR](https://www.microsoft.com/security/business/threat-protection/microsoft-365-defender) solution for Microsoft Sentinel enables you to ingest Security Alerts/Incidents and raw logs from the products within Microsoft Defender XDR suite into Microsoft Sentinel.
 
@@ -99,11 +99,11 @@ The following **5 table(s)** are used internally by this solution's content item
 
 ## Content Items
 
-This solution includes **449 content item(s)** (431 in solution, 18 discovered 🔍):
+This solution includes **450 content item(s)** (432 in solution, 18 discovered 🔍):
 
 | Content Type | Total | In Solution | Discovered |
 |:-------------|------:|------------:|-----------:|
-| Hunting Queries | 405 | 388 | 17 |
+| Hunting Queries | 406 | 389 | 17 |
 | Analytic Rules | 40 | 40 | - |
 | Workbooks | 3 | 3 | - |
 | Playbooks | 1 | 0 | 1 |
@@ -368,7 +368,7 @@ This solution includes **449 content item(s)** (431 in solution, 18 discovered �
 | [Punycode lookalikes](../content/microsoft-defender-xdr-punycode-lookalikes-9582b09c-a5cd-4da0-8244-52cc952da158-13260aaa.md) | InitialAccess | [`EmailEvents`](../tables/emailevents.md)<br>[`EmailUrlInfo`](../tables/emailurlinfo.md)<br>[`MessageEvents`](../tables/messageevents.md)<br>[`MessageUrlInfo`](../tables/messageurlinfo.md) |
 | [QR Code URL Detections Trend](../content/microsoft-defender-xdr-qr-code-url-detections-trend-88035c0e-0e2d-4805-a249-34d54a88c3fe-2b93ffea.md) | InitialAccess | [`EmailEvents`](../tables/emailevents.md)<br>[`EmailUrlInfo`](../tables/emailurlinfo.md) |
 | [Qakbot Campaign Self Deletion](../content/microsoft-defender-xdr-qakbot-campaign-self-deletion-63ecff0f-3a86-468b-8c9e-a7a88fe33ebb-060f18ee.md) | DefenseEvasion | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) |
-| [Qakbot Discovery Activies](../content/microsoft-defender-xdr-qakbot-discovery-activies-e18109aa-f252-48ec-b115-1b7c16e1174f-741aed07.md) | DefenseEvasion, Discovery, Execution | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) |
+| [Qakbot Discovery Activities](../content/microsoft-defender-xdr-qakbot-discovery-activities-e18109aa-f252-48ec-b115-1b7c16e1174f-3eebc714.md) | DefenseEvasion, Discovery, Execution | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) |
 | [Qakbot Reconnaissance Activities](../content/microsoft-defender-xdr-qakbot-reconnaissance-activities-d6991ef1-b225-4780-b6a6-cfe9b5278f5e-9d2f618d.md) | Discovery | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) |
 | [Quarantine Malware Reason](../content/microsoft-defender-xdr-quarantine-malware-reason-c38282e0-5748-467d-95fc-4202b904dbc7-ecc42b9f.md) ⚠️ | InitialAccess | [`EmailEvents`](../tables/emailevents.md) |
 | [Quarantine Phish Reason](../content/microsoft-defender-xdr-quarantine-phish-reason-36cf7ce5-7264-46d9-9f47-57b59049b44f-2c7a4748.md) | InitialAccess | [`EmailEvents`](../tables/emailevents.md) |
@@ -453,7 +453,7 @@ This solution includes **449 content item(s)** (431 in solution, 18 discovered �
 | [Top 10 External Senders (Phish)](../content/microsoft-defender-xdr-top-10-external-senders-phish-db9789ab-0636-4ea6-b779-1b72b4b64aac-01861b5b.md) | InitialAccess | [`EmailEvents`](../tables/emailevents.md) |
 | [Top 10 External Senders (Spam)](../content/microsoft-defender-xdr-top-10-external-senders-spam-86c7d21b-2081-419d-bc2e-7bc909d61eef-cc6c9e75.md) | InitialAccess | [`EmailEvents`](../tables/emailevents.md) |
 | [Top 10 External Senders (Spam)](../content/microsoft-defender-xdr-top-10-external-senders-spam-6f606826-b995-4a8d-8c2c-ee08e3d1194a-395cb836.md) | InitialAccess | [`EmailEvents`](../tables/emailevents.md) |
-| [Top 10 External senders sending Teams phishing messsages](../content/microsoft-defender-xdr-top-10-external-senders-sending-teams-phishing-messsages-0bd46e27-9d5a-4abd-889b-829a8b4d29a4-edd7c5d4.md) | DefenseEvasion | [`MessageEvents`](../tables/messageevents.md) |
+| [Top 10 External senders sending Teams phishing messages](../content/microsoft-defender-xdr-top-10-external-senders-sending-teams-phishing-messages-0bd46e27-9d5a-4abd-889b-829a8b4d29a4-b811cb28.md) | DefenseEvasion | [`MessageEvents`](../tables/messageevents.md) |
 | [Top 10 Targeted Users (Malware+Phish+Spam)](../content/microsoft-defender-xdr-top-10-targeted-users-malware+phish+spam-b8330f6e-fc47-40ce-b225-5d3b055c6446-7217646a.md) | InitialAccess | [`EmailEvents`](../tables/emailevents.md) |
 | [Top 10 URL domains attacking organization](../content/microsoft-defender-xdr-top-10-url-domains-attacking-organization-27ee28e7-423b-48c9-a410-cbc6c8e21d25-23e12672.md) | InitialAccess | [`EmailEvents`](../tables/emailevents.md) |
 | [Top 10 Users clicking on Malicious URLs (Malware)](../content/microsoft-defender-xdr-top-10-users-clicking-on-malicious-urls-malware-5a84e13a-bb17-4124-9564-d74cdb84c124-a53e7a94.md) | InitialAccess | [`UrlClickEvents`](../tables/urlclickevents.md) |
@@ -561,6 +561,7 @@ This solution includes **449 content item(s)** (431 in solution, 18 discovered �
 | [Zero day threats](../content/microsoft-defender-xdr-zero-day-threats-95b0c7ed-2853-4343-80a9-ab076cf31e51-9681a016.md) | InitialAccess | [`EmailEvents`](../tables/emailevents.md) |
 | [Zero-day Malware Detections Trend](../content/microsoft-defender-xdr-zero-day-malware-detections-trend-a370ad6f-e7fa-4740-ab9e-cb5560e3599f-205be975.md) | InitialAccess | [`EmailEvents`](../tables/emailevents.md) |
 | [Zero-day Phish Detections Trend](../content/microsoft-defender-xdr-zero-day-phish-detections-trend-80f357a6-6bb4-4b2b-a88c-265fccafc794-6ffd9b22.md) | InitialAccess | [`EmailEvents`](../tables/emailevents.md) |
+| [detect-remote-code-execution-via-wmi-tasks-services](../content/microsoft-defender-xdr-detect-remote-code-execution-via-wmi-tasks-services-304c5b69-0f17-47bf-8f76-0e79c284cd5b-4b47f29c.md) | Execution, Persistence, PrivilegeEscalation | [`IdentityDirectoryEvents`](../tables/identitydirectoryevents.md) |
 | [referral-phish-emails](../content/microsoft-defender-xdr-referral-phish-emails-cdc4da1c-64a1-4941-be59-1f5cc85481ab-d35aa01d.md) | InitialAccess | [`EmailEvents`](../tables/emailevents.md) |
 
 ### Workbooks
@@ -583,6 +584,8 @@ This solution includes **449 content item(s)** (431 in solution, 18 discovered �
 
 | **Version**  | **Date Modified (DD-MM-YYYY)**   | **Change History**                                                                    |
 |--------------|--------------------------------|---------------------------------------------------------------------------------------|
+| 3.2.4        | 11-12-2026                      | Added new **Hunting Query** `DetectRemoteCodeExecutionViaWmiTasksAndServices.yaml` and optimized KQL query performance in **Analytic Rule** `RareProcessAsService.yaml`. |
+| 3.2.3        | 09-12-2026                      | Replaced retired URLhaus IOC feed URLs in **Hunting Queries**, fixed registry key path in **Analytic Rule** and **Hunting Query** `MosaicLoader.yaml`, aligned `instanceId` with `contentId` in **XDR Workbooks**, and fixed typos in **Analytic Rule** and **Hunting Queries** names and descriptions. |
 | 3.2.2        | 15-10-2026                      | Fixed queries, time filters and charts in **XDR Workbooks**. |
 | 3.2.1        | 15-10-2026                      | Added 3 **XDR Workbooks** alongside the existing Sentinel workbooks. |
 | 3.0.18       | 03-09-2026                     | Added 57 new **Hunting Queries** for Microsoft Defender for Office 365 email and collaboration protection. Updated the **Workbook** Microsoft Defender for Office 365 Detections and Insights to version 4.0.0, adding Microsoft Teams collaboration and file malware coverage, and additional Advanced Hunting data types. |

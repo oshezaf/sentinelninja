@@ -14,7 +14,7 @@
 | **Support Tier** |  |
 | **Last Updated** | 2026-06-03 |
 | **Solution Folder** | [SAP](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SAP) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/sentinel4sap.sentinel4sap) · Rating: ★★★★☆ 4.3/5 (3 ratings) · Popularity: 🟢 High (91%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/sentinel4sap.sentinel4sap) · Rating: ★★★★☆ 4.3/5 (3 ratings) · Popularity: ⚪ Very Low (0%) |
 
 Microsoft Sentinel solution for SAP® applications
 
@@ -89,7 +89,8 @@ For related automation and response content, see the [SAP playbooks](./Playbooks
 
 We gratefully recognize the community contributions that help improve the Microsoft Sentinel solution for SAP applications:
 
-- **[ukk1](https://github.com/ukk1)** — Donated KQL queries for analyzing SAP audit log usage in Microsoft Sentinel and optimizing truncation behavior.
+- **[Niklas](https://github.com/ukk1)** — Donated KQL queries for analyzing SAP audit log usage in Microsoft Sentinel and optimizing truncation behavior.
+- **[Janik](https://github.com/DrLeot)** — Donated integration artifacts and KQL queries for improved detection precision.
 
 ## Contribute
 
@@ -106,6 +107,7 @@ For the current release notes and version history of the agentless package on SA
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History** |
 | --- | --- | --- |
+| 3.5.11 | 26-10-2026 | Updated "WEBSITE_NODE_DEFAULT_VERSION" from "~12" to "~22" in the Basic-SAPLockUser-STD and SAPCollectorRemediate-STD **Playbooks** deployment configurations. |
 | 3.5.10 | 30-06-2026 | Removal of Agent-based connector from solution. Zip file link redirected to SAP Business Accelerator Hub (moved from editable to configure-only release). |
 
 Prior version history (since 2023) for Agent-based connector compacted.

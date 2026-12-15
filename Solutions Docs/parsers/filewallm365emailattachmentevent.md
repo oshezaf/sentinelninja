@@ -1,0 +1,27 @@
+# FilewallM365EmailAttachmentEvent
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · **Parsers** · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Parsers Index](parsers-index.md)
+
+---
+
+## Parser Information
+
+| Attribute | Value |
+|:----------|:------|
+| Title | Parser for Exchange email attachment events |
+| Location | Solution |
+| Solution | [Filewall for Microsoft 365](../solutions/filewall-for-microsoft-365.md) |
+| Version | 1.0.0 |
+| Last Updated | 2026-10-26 |
+| Category | Microsoft Sentinel Parser |
+| File Type | .yaml |
+| Source | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Filewall%20for%20Microsoft%20365/Parsers/FilewallM365EmailAttachmentEvent.yaml) |
+
+---
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · **Parsers** · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Parsers Index](parsers-index.md)
+

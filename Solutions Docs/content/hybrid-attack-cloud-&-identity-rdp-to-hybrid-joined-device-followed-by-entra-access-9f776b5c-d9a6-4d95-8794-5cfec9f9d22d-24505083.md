@@ -13,7 +13,7 @@ This query hunts for successful RDP logons by hybrid identities to hybrid or Ent
 | **Type** | Hunting Query |
 | **Solution** | [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md) |
 | **ID** | `9f776b5c-d9a6-4d95-8794-5cfec9f9d22d` |
-| **Tactics** | LateralMovement, ValidAccounts |
+| **Tactics** | LateralMovement, InitialAccess |
 | **Techniques** | T1021.001, T1078.004 |
 | **Required Connectors** | [MicrosoftThreatProtection](../connectors/microsoftthreatprotection.md), [AzureActiveDirectory](../connectors/azureactivedirectory.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Hybrid%20Attack%20-%20Cloud%20%26%20Identity/Hunting%20Queries/LateralMovement/rdp-to-hybrid-device-followed-by-entra-access.yaml) |

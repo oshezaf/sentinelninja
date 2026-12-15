@@ -25,6 +25,7 @@ Reference for ASimAlertEventLogs table in Azure Monitor Logs.
 - [Solutions](#solutions)
 - [Connectors](#connectors)
 - [Content Items](#content-items-using-this-table)
+- [Parsers](#parsers-using-this-table)
 - [Resource Types](#resource-types)
 
 ## Schema (107 columns)
@@ -34,7 +35,7 @@ Reference for ASimAlertEventLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AdditionalEntities | dynamic | Additional entities associated with the event. |
@@ -113,7 +114,7 @@ Reference for ASimAlertEventLogs table in Azure Monitor Logs.
 | RuleDescription | string | Description of the rule associated with the alert. |
 | RuleName | string | The name or ID of the rule associated with the alert. |
 | RuleNumber | int | The number of the rule associated with the alert. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | ThreatCategory | string | The category of the threat or malware identified in the alert. |
 | ThreatConfidence | int | The confidence level of the threat identified, normalized to a value between 0 and a 100. |
@@ -172,6 +173,14 @@ This table is ingested by the following connectors:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [Synqly Alert Event](../content/synqlyintegrationconnector-synqly-alert-event-3192085a-e97e-440f-acb7-9227622949a4-4f23c61f.md) |  |
+
+## Parsers Using This Table (1)
+
+### ASIM Parsers (1)
+
+| Parser | Schema | Product | Selection Criteria |
+|:-------|:-------|:--------|:-------------------|
+| [ASimAlertEventNative](../asim/asimalerteventnative.md) | AlertEvent | Native |  |
 
 ## Resource Types
 

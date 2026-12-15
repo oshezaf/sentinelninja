@@ -30,7 +30,7 @@ Reference for NetworkAccessConnectionEvents table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AgentVersion | string | The version of the agent connecting. |
 | AIAgentId | string | The unique identifier of the AI agent associated with the connection. |
 | AIAgentName | string | The name of the AI agent associated with the connection. |
@@ -82,7 +82,7 @@ Reference for NetworkAccessConnectionEvents table in Azure Monitor Logs.
 | SourceIpStateCode | string | The source IP state or region code. |
 | SourcePort | int | The IP port from which the connection originated. |
 | SourcePrivateIp | string | The private IP address from which the connection or session originated. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The date and time (UTC) that the event was generated. |
 | Token3PExpiry | datetime | The expiry date of the access token used to access the private access application. |

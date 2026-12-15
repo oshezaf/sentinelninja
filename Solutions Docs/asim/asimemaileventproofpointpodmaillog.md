@@ -16,8 +16,8 @@
 | **Schema Version** | 1.0.0 |
 | **Parser Type** | 🔌 Source (product-specific) |
 | **Product** | Proofpoint POD MailLog |
-| **Parser Version** | 0.1.2 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEventProofpointPODMailLog.md)) |
-| **Last Updated** | Oct 24, 2026 |
+| **Parser Version** | 0.1.4 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEventProofpointPODMailLog.md)) |
+| **Last Updated** | Dec 01, 2026 |
 | **Unifying Parser** | [ASimEmailEvent](asimemailevent.md) |
 | **Source File** | [Parsers\ASimEmailEvent\Parsers\ASimEmailEventProofpointPODMailLog.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimEmailEvent/Parsers/ASimEmailEventProofpointPODMailLog.yaml) |
 
@@ -41,6 +41,7 @@ This parser reads from the following tables:
 |:-----|:-----|:--------|
 | `disabled` | bool | False |
 | `pack` | bool | False |
+| `cutofftime` | datetime | datetime(null) |
 
 ## Associated Connectors
 

@@ -33,7 +33,7 @@ Events involving an on-premises domain controller running Active Directory (AD).
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AccountDisplayName | string | Name of the account user displayed in the address book |
 | AccountDomain | string | Domain of the account |
 | AccountName | string | User name of the account |
@@ -53,7 +53,7 @@ Events involving an on-premises domain controller running Active Directory (AD).
 | Port | string | TCP port used during communication |
 | Protocol | string | Protocol used during the communication |
 | ReportId | string | Unique identifier for the event |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TargetAccountDisplayName | string | Display name of the account that the recorded action was applied to |
 | TargetAccountUpn | string | User principal name (UPN) of the account that the recorded action was applied to |
 | TargetDeviceName | string | Fully qualified domain name (FQDN) of the device that the recorded action was applied to |
@@ -86,9 +86,9 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (13)
+## Content Items Using This Table (15)
 
-### Hunting Queries (7)
+### Hunting Queries (9)
 
 **In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType == "SAM Account Name changed"`
 
@@ -111,14 +111,16 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Active Directory Sensitive Group Modifications](../content/github-only-active-directory-sensitive-group-modifications-20774145-ef68-42ab-9f3f-19fecbcdbac9-aff95e29.md) | `ActionType == "Group Membership changed"` |
 | [SAM-Name-Changes-CVE-2021-42278](../content/github-only-sam-name-changes-cve-2021-42278-89ce68d5-dd48-4f3f-b102-336fc4ebdda9-e19aa6ce.md) | `ActionType == "SAM Account Name changed"` |
+| [detect-remote-code-execution-via-wmi-tasks-services](../content/microsoft-defender-xdr-detect-remote-code-execution-via-wmi-tasks-services-304c5b69-0f17-47bf-8f76-0e79c284cd5b-4b47f29c.md) | `ActionType in "Service creation,Task scheduling,WMI execution"` |
+| [detect-remote-code-execution-via-wmi-tasks-services](../content/github-only-detect-remote-code-execution-via-wmi-tasks-services-304c5b69-0f17-47bf-8f76-0e79c284cd5b-4468b64e.md) | `ActionType in "Service creation,Task scheduling,WMI execution"` |
 
 ### Workbooks (6)
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "LogonFailed,LogonSuccess"`
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
 
-| Workbook |
-|:-------------|
-| [MicrosoftDefenderForIdentity](../content/microsoft-defender-xdr-microsoftdefenderforidentity-19dcc30d.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [MicrosoftDefenderForIdentity](../content/microsoft-defender-xdr-microsoftdefenderforidentity-19dcc30d.md) |  |
 
 **In solution [SOX IT Compliance](../solutions/sox-it-compliance.md):** `ActionType in "DirectoryRoleMembershipChanged,GroupMembershipChanged,PrivilegeEscalation,SensitiveAccountChanged,UserAccountControlChanged"`
 
@@ -130,38 +132,39 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) |  |
+| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) | `ActionType in "Add member to role,Add user,InteractiveLogon,LogonSuccess,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` |
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
-| [microsoftdefenderforidentity](../content/github-only-microsoftdefenderforidentity-215ba93a.md) | `ActionType in "LogonFailed,LogonSuccess"` |
+| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `ActionType in "Add member to role,Add user,InteractiveLogon,LogonSuccess,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` |
+| [microsoftdefenderforidentity](../content/github-only-microsoftdefenderforidentity-215ba93a.md) |  |
 
-## Selection Criteria Summary (8 criteria, 9 total references)
+## Selection Criteria Summary (8 criteria, 10 total references)
 
-References by type: 0 connectors, 9 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 10 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `ActionType in "Service creation,Task scheduling,WMI execution"` | - | 2 | - | - | **2** |
 | `ActionType == "SAM Account Name changed"` | - | 2 | - | - | **2** |
 | `ActionType == "Group Membership changed"` | - | 1 | - | - | **1** |
 | `ActionType == "Account deleted"` | - | 1 | - | - | **1** |
 | `ActionType == "Group Membership changed"`<br>`Application == "Active Directory"` | - | 1 | - | - | **1** |
 | `ActionType == "Account Path changed"` | - | 1 | - | - | **1** |
 | `ActionType == "Account Unlock changed"` | - | 1 | - | - | **1** |
-| `ActionType in "LogonFailed,LogonSuccess"` | - | 1 | - | - | **1** |
 | `ActionType in "DirectoryRoleMembershipChanged,GroupMembershipChanged,PrivilegeEscalation,SensitiveAccountChanged,UserAccountControlChanged"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **9** | **0** | **0** | **9** |
+| **Total** | **0** | **10** | **0** | **0** | **10** |
 
 ### ActionType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Service creation` | - | 2 | - | - | **2** |
+| `Task scheduling` | - | 2 | - | - | **2** |
+| `WMI execution` | - | 2 | - | - | **2** |
 | `SAM Account Name changed` | - | 2 | - | - | **2** |
 | `Group Membership changed` | - | 2 | - | - | **2** |
 | `Account deleted` | - | 1 | - | - | **1** |
 | `Account Path changed` | - | 1 | - | - | **1** |
 | `Account Unlock changed` | - | 1 | - | - | **1** |
-| `LogonFailed` | - | 1 | - | - | **1** |
-| `LogonSuccess` | - | 1 | - | - | **1** |
 | `DirectoryRoleMembershipChanged` | - | 1 | - | - | **1** |
 | `GroupMembershipChanged` | - | 1 | - | - | **1** |
 | `PrivilegeEscalation` | - | 1 | - | - | **1** |

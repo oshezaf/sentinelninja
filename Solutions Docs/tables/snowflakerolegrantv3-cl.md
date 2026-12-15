@@ -8,9 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✗ No |
+| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
+| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -27,22 +27,22 @@
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
-| CreatedOn | string |  |
-| DeletedOn | string |  |
-| GrantedBy | string |  |
-| GrantedByRoleType | string |  |
-| GrantedOn | string |  |
-| GrantedTo | string |  |
-| GranteeName | string |  |
-| GrantOption | string |  |
-| ModifiedOn | string |  |
-| Name | string |  |
-| ObjectInstance | string |  |
-| Privilege | string |  |
+| CreatedOn | string | Time the privilege was granted. |
+| DeletedOn | string | Time the grant was revoked, if it is no longer active. |
+| GrantedBy | string | Role that issued the grant. |
+| GrantedByRoleType | string | Type of the role that issued the grant. |
+| GrantedOn | string | Type of object the privilege applies to, such as TABLE or DATABASE. |
+| GrantedTo | string | Type of grantee receiving the privilege, such as ROLE or DATABASE_ROLE. |
+| GranteeName | string | Role that received the privilege. |
+| GrantOption | string | Whether the grantee may grant this privilege on to others. |
+| ModifiedOn | string | Time the grant was last modified. |
+| Name | string | Name of the object the privilege was granted on. |
+| ObjectInstance | string | Instance of the object the privilege applies to. |
+| Privilege | string | Privilege conferred by the grant, such as SELECT or OWNERSHIP. |
 | SnowflakeAccountIdentifier | string | Snowflake account identifier configured for this connection; hard-coded on every record so it can be differentiated. |
-| TableCatalog | string |  |
-| TableSchema | string |  |
-| TimeGenerated | datetime |  |
+| TableCatalog | string | Database containing the object the privilege was granted on. |
+| TableSchema | string | Schema containing the object the privilege was granted on. |
+| TimeGenerated | datetime | Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time. |
 
 ## Schema References
 

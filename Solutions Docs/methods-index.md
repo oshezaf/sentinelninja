@@ -12,20 +12,20 @@ Data connectors use different collection methods to ingest data into Microsoft S
 
 | Collection Method | Total | Active | Deprecated 🚫 | Unpublished ⚠️ |
 |:------------------|------:|-------:|-------------:|---------------:|
-| [CCF](methods/ccf.md) | **251** | 218 | 5 | 28 |
-| [AMA](methods/ama.md) | **168** | 37 | 122 | 9 |
-| [Azure Function](methods/azure-function.md) | **130** | 77 | 33 | 20 |
-| [CCF Push](methods/ccf-push.md) | **58** | 55 | 0 | 3 |
-| [REST Pull API](methods/rest-pull-api.md) | **51** | 35 | 1 | 15 |
+| [CCF](methods/ccf.md) | **274** | 233 | 5 | 36 |
+| [AMA](methods/ama.md) | **169** | 37 | 122 | 10 |
+| [Azure Function](methods/azure-function.md) | **131** | 75 | 34 | 22 |
+| [CCF Push](methods/ccf-push.md) | **62** | 56 | 0 | 6 |
+| [REST Pull API](methods/rest-pull-api.md) | **48** | 32 | 1 | 15 |
+| [Azure Diagnostics](methods/azure-diagnostics.md) | **18** | 17 | 0 | 1 |
 | [Native](methods/native.md) | **17** | 15 | 1 | 1 |
-| [Azure Diagnostics](methods/azure-diagnostics.md) | **17** | 17 | 0 | 0 |
 | [Azure Function (TI Upload API)](methods/azure-function-ti-upload-api.md) | **15** | 12 | 1 | 2 |
 | [Unknown](methods/unknown.md) | **12** | 12 | 0 | 0 |
 | [Unknown (Custom Log)](methods/unknown-custom-log.md) | **2** | 2 | 0 | 0 |
 | [Defender](methods/defender.md) | **1** | 1 | 0 | 0 |
 | [Azure Function (TI Upload API)|Unknown](methods/azure-function-ti-upload-api-unknown.md) | **1** | 1 | 0 | 0 |
 | [MMA](methods/mma.md) | **1** | 1 | 0 | 0 |
-| **Total** | **724** | **483** | **163** | **78** |
+| **Total** | **751** | **494** | **164** | **93** |
 
 ---
 
@@ -63,13 +63,13 @@ API-based connectors (CCF Push, Azure Function, REST Push API, and Custom Log) u
 
 | Collection Method | [Log Ingestion API](methods/log-ingestion-api.md) | [HTTP Data Collector API](methods/http-data-collector-api.md) | [Undetermined](methods/undetermined.md) | **Total** |
 |:-----------------|------:|------:|------:|------:|
-| [Azure Function](methods/azure-function.md) | 47 | 70 | 3 | **120** |
-| [CCF Push](methods/ccf-push.md) | 58 | - | - | **58** |
-| [REST Pull API](methods/rest-pull-api.md) | 1 | 50 | - | **51** |
+| [Azure Function](methods/azure-function.md) | 49 | 69 | 3 | **121** |
+| [CCF Push](methods/ccf-push.md) | 62 | - | - | **62** |
+| [REST Pull API](methods/rest-pull-api.md) | 1 | 47 | - | **48** |
 | [Azure Function (TI Upload API)](methods/azure-function-ti-upload-api.md) | - | - | - | **0** |
 | [CCF](methods/ccf.md) | 11 | - | - | **11** |
 | [Azure Function (TI Upload API)\|Unknown](methods/azure-function-ti-upload-api-unknown.md) | - | - | - | **0** |
-| **Total** | **117** | **120** | **3** | **265** |
+| **Total** | **123** | **116** | **3** | **267** |
 
 ---
 

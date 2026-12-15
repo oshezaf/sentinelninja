@@ -8,9 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✗ No |
+| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
+| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -27,19 +27,19 @@
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
-| Comment | string |  |
-| CreatedOn | string |  |
-| DeletedOn | string |  |
-| IsFromOrganizationUserGroup | string |  |
-| Name | string |  |
-| Owner | string |  |
-| OwnerRoleType | string |  |
-| RoleDatabaseName | string |  |
-| RoleId | string |  |
-| RoleInstanceId | string |  |
-| RoleType | string |  |
+| Comment | string | Free-text comment recorded against the role. |
+| CreatedOn | string | Time the role was created. |
+| DeletedOn | string | Time the role was dropped, if it no longer exists. |
+| IsFromOrganizationUserGroup | string | Whether the role originates from an organization user group. |
+| Name | string | Name of the role. |
+| Owner | string | Role that owns this role. |
+| OwnerRoleType | string | Type of the role that owns this role. |
+| RoleDatabaseName | string | Database the role belongs to, for database roles. |
+| RoleId | string | Internal identifier Snowflake assigned to the role. |
+| RoleInstanceId | string | Identifier of the instance the role belongs to, for instance roles. |
+| RoleType | string | Category of the role, such as ROLE, DATABASE_ROLE or INSTANCE_ROLE. |
 | SnowflakeAccountIdentifier | string | Snowflake account identifier configured for this connection; hard-coded on every record so it can be differentiated. |
-| TimeGenerated | datetime |  |
+| TimeGenerated | datetime | Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time. |
 
 ## Schema References
 

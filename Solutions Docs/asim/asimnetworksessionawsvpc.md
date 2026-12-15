@@ -13,11 +13,11 @@
 | **Parser Name** | `ASimNetworkSessionAWSVPC` |
 | **Built-in Parser** | `_ASim_NetworkSession_AWSVPC` |
 | **Schema** | NetworkSession |
-| **Schema Version** | 0.2.2 |
+| **Schema Version** | 1.0.0 |
 | **Parser Type** | 🔌 Source (product-specific) |
 | **Product** | AWS VPC |
-| **Parser Version** | 0.3.0 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSessionAWSVPC.md)) |
-| **Last Updated** | Oct 2, 2026 |
+| **Parser Version** | 0.3.2 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSessionAWSVPC.md)) |
+| **Last Updated** | Dec 01, 2026 |
 | **Unifying Parser** | [ASimNetworkSession](asimnetworksession.md) |
 | **Source File** | [Parsers\ASimNetworkSession\Parsers\ASimNetworkSessionAWSVPC.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimNetworkSession/Parsers/ASimNetworkSessionAWSVPC.yaml) |
 
@@ -38,6 +38,7 @@ This parser reads from the following tables:
 | Name | Type | Default |
 |:-----|:-----|:--------|
 | `disabled` | bool | False |
+| `cutofftime` | datetime | datetime(null) |
 
 ## Associated Connectors
 

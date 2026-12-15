@@ -1,0 +1,37 @@
+# Appliance certificate expiring within 30 days with classical algorithm
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Content Index](../content/content-index.md)
+
+---
+
+A network appliance TLS certificate is expiring within the next 30 days and uses a classical (quantum-vulnerable) signature algorithm. Certificate renewal is an ideal time to migrate to a PQ-hybrid certificate. If the certificate is renewed with a classical algorithm, the harvest-now-decrypt-later exposure window resets for the new validity period.
+
+| Attribute | Value |
+|:----------|:------|
+| **Type** | Analytic Rule |
+| **Solution** | [QCryptonPQCScannerAgent](../solutions/qcryptonpqcscanneragent.md) |
+| **ID** | `f6a7b8c9-d0e1-4f2a-3b4c-5d6e7f8a9b0c` |
+| **Severity** | Medium |
+| **Status** | Available |
+| **Kind** | Scheduled |
+| **Tactics** | Persistence |
+| **Techniques** | T1556 |
+| **Required Connectors** | [QCryptonPQCScannerAgentCCPDefinition](../connectors/qcryptonpqcscanneragentccpdefinition.md) |
+| **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/QCryptonPQCScannerAgent/Analytic%20Rules/ApplianceCertExpiringSoon.yaml) |
+
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Transformations | Ingestion API | Lake-Only |
+|:------|:---------------:|:-------------:|:---------:|
+| [`PQReadiness_CL`](../tables/pqreadiness-cl.md) | ✗ | ✓ | ✗ |
+
+---
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Analytic Rules](analytic-rules.md) · [Back to QCryptonPQCScannerAgent](../solutions/qcryptonpqcscanneragent.md)
+

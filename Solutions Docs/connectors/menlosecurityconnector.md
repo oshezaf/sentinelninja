@@ -16,6 +16,7 @@
 | **Collection Method** | [Azure Function](../methods/azure-function.md) |
 | **Connector Definition Files** | [MenloSecurity.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/MenloSecurity/Data%20Connectors/MenloSecurity.json) |
 | **Ingestion API** | [Log Ingestion API](../methods/log-ingestion-api.md) \| [HTTP Data Collector API](../methods/http-data-collector-api.md) — *Sibling ARM template declares DCR / Log Ingestion API resources; Connector definition requires workspace key (SharedKey pattern)* |
+| **Microsoft Learn** | [View on Learn](https://learn.microsoft.com/azure/sentinel/data-connectors-reference#menlo-security) |
 
 The [Menlo Security](https://www.menlosecurity.com) connector uses the Menlo Security Logs API to ingest Audit, Bandwidth, and Web proxy logs into Microsoft Sentinel. It runs as three timer-triggered Azure Functions, each polling the API every 3 minutes and writing events to custom Log Analytics tables (`MenloAudit_CL`, `MenloBandwidth_CL`, `MenloWeb_CL`).
 
@@ -25,9 +26,9 @@ This connector ingests data into the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`MenloAudit_CL`](../tables/menloaudit-cl.md) | ? | ✓ | ? |
-| [`MenloBandwidth_CL`](../tables/menlobandwidth-cl.md) | ? | ✓ | ? |
-| [`MenloWeb_CL`](../tables/menloweb-cl.md) | ? | ✓ | ? |
+| [`MenloAudit_CL`](../tables/menloaudit-cl.md) | ✗ | ✓ | ✗ |
+| [`MenloBandwidth_CL`](../tables/menlobandwidth-cl.md) | ✗ | ✓ | ✗ |
+| [`MenloWeb_CL`](../tables/menloweb-cl.md) | ✗ | ✓ | ✗ |
 
 > 💡 **Tip:** Tables with Ingestion API support allow data ingestion via the [Azure Monitor Data Collector API](https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview), which also enables custom transformations during ingestion.
 

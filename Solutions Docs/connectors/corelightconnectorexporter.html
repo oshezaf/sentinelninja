@@ -1636,7 +1636,7 @@
 <h4 id="create-the-application">Create the application</h4>
 <ol>
 <li>In the Azure portal, go to <strong>Microsoft Entra ID</strong> &gt; <strong>App registrations</strong> &gt; <strong>New registration</strong>.</li>
-<li>Enter a name, for example <code>Corelight Sentinel Connector</code>.</li>
+<li>Enter a name, for example <code>Corelight Microsoft Sentinel Connector</code>.</li>
 <li>Under <strong>Supported account types</strong>, select <strong>Accounts in this organizational directory only</strong>.</li>
 <li>Leave <strong>Redirect URI</strong> empty and select <strong>Register</strong>.</li>
 <li>On the application <strong>Overview</strong> page, copy the <strong>Application (client) ID</strong> and the <strong>Directory (tenant) ID</strong>.</li>
@@ -1763,21 +1763,21 @@ az account set --subscription &quot;&lt;subscription-name-or-id&gt;&quot;
   --query immutableId \
   --output tsv
 </code></pre>
-<p><strong>5. Configure the Azure Sentinel exporter on the Corelight Sensor</strong></p>
-<p>Create an Azure Sentinel exporter on the Corelight Sensor or in Fleet Manager, using the values collected in the previous steps. The exporter is configured on the Corelight platform and is documented by Corelight.
+<p><strong>5. Configure the Microsoft Sentinel exporter on the Corelight Sensor</strong></p>
+<p>Create an Microsoft Sentinel exporter on the Corelight Sensor or in Fleet Manager, using the values collected in the previous steps. The exporter is configured on the Corelight platform and is documented by Corelight.
 <strong>Configure the exporter on the Corelight platform (expandable)</strong></p>
 <p><strong>Corelight documentation</strong></p>
 <p>The exporter is created and managed on the Corelight platform, using the sensor web interface or Fleet Manager. Follow Corelight's own documentation for the exporter creation steps, the supported sensor and Fleet Manager versions, enabling the dynamic exporter option, and uploading a private CA bundle if your deployment requires one:</p>
-<p><strong><a href="https://docs.corelight.cloud/sensor/export/azure-sentinel-dynamic-exporter.html">Corelight documentation: Azure Sentinel dynamic exporter</a></strong></p>
+<p><strong><a href="https://docs.corelight.cloud/sensor/export/azure-sentinel-dynamic-exporter.html">Corelight documentation: Microsoft Sentinel dynamic exporter</a></strong></p>
 <p><strong>Before you begin</strong></p>
 <ul>
 <li><p>Steps 1 to 4 of this connector are complete, and you have the Data Collection Endpoint URI, subscription ID, and application credentials.</p>
 </li>
 <li><p>The sensor or Fleet Manager can reach the Data Collection Endpoint over outbound HTTPS on port 443. If outbound traffic must traverse a proxy, have the proxy URL ready.</p>
 </li>
-<li><p>Your sensor runs a version that supports the Azure Sentinel dynamic exporter, and the dynamic exporter option is enabled. Corelight's documentation lists the required versions and the setting to enable.</p>
+<li><p>Your sensor runs a version that supports the Microsoft Sentinel dynamic exporter, and the dynamic exporter option is enabled. Corelight's documentation lists the required versions and the setting to enable.</p>
 <p><strong>Values to enter in the exporter</strong></p>
-<p>Enter these values when creating the Azure Sentinel exporter. Leave any setting not listed here at its Corelight default unless Corelight advises otherwise.</p>
+<p>Enter these values when creating the Microsoft Sentinel exporter. Leave any setting not listed here at its Corelight default unless Corelight advises otherwise.</p>
 </li>
 </ul>
 <table>

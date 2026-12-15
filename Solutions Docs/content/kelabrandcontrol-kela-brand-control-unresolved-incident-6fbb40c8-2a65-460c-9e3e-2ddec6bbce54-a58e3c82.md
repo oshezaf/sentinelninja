@@ -1,0 +1,37 @@
+# KELA Brand Control Unresolved Incident
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Content Index](../content/content-index.md)
+
+---
+
+Identifies unresolved incidents ingested from the KELA Brand Control API, regardless of their original severity.
+
+| Attribute | Value |
+|:----------|:------|
+| **Type** | Analytic Rule |
+| **Solution** | [KELABrandControl](../solutions/kelabrandcontrol.md) |
+| **ID** | `6FBB40C8-2A65-460C-9E3E-2DDEC6BBCE54` |
+| **Severity** | Medium |
+| **Status** | Available |
+| **Kind** | Scheduled |
+| **Tactics** | ResourceDevelopment, InitialAccess |
+| **Techniques** | T1583, T1566 |
+| **Required Connectors** | [KELABrandControlCCFConnector](../connectors/kelabrandcontrolccfconnector.md) |
+| **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/KELABrandControl/Analytic%20Rules/KELABrandControl_Unresolved_Detection.yaml) |
+
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Transformations | Ingestion API | Lake-Only |
+|:------|:---------------:|:-------------:|:---------:|
+| [`KELA_BrandControl_Incidents_CL`](../tables/kela-brandcontrol-incidents-cl.md) | ? | ✓ | ? |
+
+---
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Analytic Rules](analytic-rules.md) · [Back to KELABrandControl](../solutions/kelabrandcontrol.md)
+

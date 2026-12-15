@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ XposedOrNot Breach Intelligence via Codeless Connector Framework &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#connectors" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="xposedornot-breach-intelligence">⚠️ XposedOrNot Breach Intelligence (via Codeless Connector Framework)</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/XposedOrNot.svg" alt="" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Connector ID</strong></td>
+  <td style="text-align:left"><code>XposedOrNot</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">XposedOrNot</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Used in Solutions</strong></td>
+  <td style="text-align:left"><a href="../solutions/xposedornot.html">XposedOrNot</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Collection Method</strong></td>
+  <td style="text-align:left"><a href="../methods/ccf.html">CCF</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Connector Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/XposedOrNot/Data%20Connectors/XposedOrNotBreachLogs_ccf/XposedOrNot_ConnectorDefinition.json">XposedOrNot_ConnectorDefinition.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DCR Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/XposedOrNot/Data%20Connectors/XposedOrNotBreachLogs_ccf/XposedOrNot_DCR.json">XposedOrNot_DCR.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Configuration</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/XposedOrNot/Data%20Connectors/XposedOrNotBreachLogs_ccf/XposedOrNot_PollerConfig.json">XposedOrNot_PollerConfig.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Capabilities</strong></td>
+  <td style="text-align:left"><code>APIKey</code>, <code>POST</code></td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="https://xposedornot.com">XposedOrNot</a> data connector ingests breach exposure data for your verified domains into Microsoft Sentinel using the Codeless Connector Framework. It polls the XposedOrNot API on the schedule you choose and stores exposed email addresses in <code>XposedOrNotExposures_CL</code> and breach details in <code>XposedOrNotBreachCatalog_CL</code>. Any domain you verify in XposedOrNot is picked up automatically on the next poll.</p>
+<h2 id="tables-ingested">Tables Ingested</h2>
+<p>This connector ingests data into the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/xposedornotbreachcatalog-cl.html"><code>XposedOrNotBreachCatalog_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/xposedornotexposures-cl.html"><code>XposedOrNotExposures_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>Tip:</strong> Tables with Ingestion API support allow data ingestion via the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Data Collector API</a>, which also enables custom transformations during ingestion.</p>
+</blockquote>
+<h2 id="permissions">Permissions</h2>
+<p><strong>Resource Provider Permissions:</strong></p>
+<ul>
+<li><strong>Workspace</strong> (Workspace): Read and Write permissions are required.</li>
+</ul>
+<p><strong>Custom Permissions:</strong></p>
+<ul>
+<li><strong>XposedOrNot API key</strong>: An XposedOrNot API key is required. Get one from <a href="https://xposedornot.com">xposedornot.com</a> (Community) or <a href="https://plus.xposedornot.com">plus.xposedornot.com</a> (Enterprise).</li>
+<li><strong>Verified domain</strong>: At least one domain must be verified in your XposedOrNot account. The API returns data only for verified domains.</li>
+</ul>
+<h2 id="setup-instructions">Setup Instructions</h2>
+<blockquote>
+<p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
+</blockquote>
+<p><strong>1. Get your XposedOrNot API key</strong></p>
+<p>Sign in to the <a href="https://xposedornot.com/dashboard">XposedOrNot dashboard</a> (Community) or <a href="https://plus.xposedornot.com">XposedOrNot Plus</a> (Enterprise), verify the domains you want to monitor, and copy your API key. For help, see <a href="https://xposedornot.com/faq#collapse102">how to get an API key for domain breach data</a>.</p>
+<p><strong>2. Connect XposedOrNot to Microsoft Sentinel</strong></p>
+<p>Enter your API key, choose how often Microsoft Sentinel checks for new exposures, and select Connect. The first data can take up to 30 minutes to appear.</p>
+<ul>
+<li><strong>XposedOrNot API key</strong>: (password field)</li>
+<li><strong>Refresh schedule</strong> (select)<ul>
+<li>Every hour</li>
+<li>Every 6 hours</li>
+<li>Every 12 hours</li>
+<li>Every day</li>
+</ul>
+</li>
+</ul>
+<p>ℹ️ Each refresh stores a full snapshot of your exposures, so a shorter schedule ingests more data. The XposedOrNot API allows 50 domain breach requests per day and every schedule offered here stays within that limit. To change the API key or schedule later, disconnect and connect again.</p>
+<ul>
+<li>Click 'Connect' to establish connection</li>
+</ul>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+
+</div>
+
+</body>
+</html>

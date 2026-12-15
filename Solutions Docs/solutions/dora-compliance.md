@@ -14,10 +14,10 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com/](https://support.microsoft.com/) |
 | **Categories** | Compliance |
-| **Version** | 3.0.0 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2025-10-08 |
-| **Last Updated** | 2026-02-27 |
+| **Last Updated** | 2026-11-10 |
 | **Solution Folder** | [DORA Compliance](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/DORA%20Compliance) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-doracompliance) · Popularity: ⚪ Very Low (0%) |
 
@@ -74,6 +74,7 @@ This solution includes **1 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                               |
 |-------------|--------------------------------|------------------------------------------------------------------|
+|  3.2.2      |  04-11-2026                    | Added Defender XDR **Workbook** (`DORACompliance.json`).         |
 |  3.0.0      |  16-12-2025                    | Initial Solution release 										  |
 
 ---

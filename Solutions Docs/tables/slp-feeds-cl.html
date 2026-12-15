@@ -57,240 +57,299 @@
 <tr>
   <th style="text-align:left">Column Name</th>
   <th style="text-align:left">Type</th>
+  <th style="text-align:left">Description</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left">asn</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Autonomous System Number hosting the indicator.</td>
 </tr>
 <tr>
   <td style="text-align:left">asn_allocation_age</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Age in days since the ASN was allocated.</td>
 </tr>
 <tr>
   <td style="text-align:left">asn_reputation_score</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Silent Push reputation score of the ASN.</td>
 </tr>
 <tr>
   <td style="text-align:left">asn_takedown_reputation_score</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Reputation score of the ASN based on takedown responsiveness.</td>
 </tr>
 <tr>
   <td style="text-align:left">asname</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Name of the organization that owns the ASN.</td>
 </tr>
 <tr>
   <td style="text-align:left">benign_info_known_benign</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Whether the indicator is known to be benign.</td>
 </tr>
 <tr>
   <td style="text-align:left">datasource</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">The export category from Silent Push.</td>
 </tr>
 <tr>
   <td style="text-align:left">density</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Number of domains or hosts sharing the same infrastructure.</td>
 </tr>
 <tr>
   <td style="text-align:left">domain</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Registered domain of the indicator.</td>
 </tr>
 <tr>
   <td style="text-align:left">domain_urls_results_summary_is_dynamic_domain</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">bool</td>
+  <td style="text-align:left">Whether the domain is a dynamic DNS domain.</td>
 </tr>
 <tr>
   <td style="text-align:left">domain_urls_results_summary_is_url_shortener</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">bool</td>
+  <td style="text-align:left">Whether the domain is a URL shortener.</td>
 </tr>
 <tr>
   <td style="text-align:left">domain_urls_results_summary_tranco_rank</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Tranco popularity rank of the domain.</td>
 </tr>
 <tr>
   <td style="text-align:left">domain_urls_results_summary_tranco_top10k</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">bool</td>
+  <td style="text-align:left">Whether the domain is in the Tranco top 10,000.</td>
 </tr>
 <tr>
   <td style="text-align:left">domaininfo_age</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Domain age in days as observed by Silent Push.</td>
 </tr>
 <tr>
   <td style="text-align:left">domaininfo_registrar</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Registrar of the domain.</td>
 </tr>
 <tr>
   <td style="text-align:left">domaininfo_whois_age</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Domain age in days based on WHOIS.</td>
 </tr>
 <tr>
   <td style="text-align:left">domaininfo_whois_created_date</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">Domain creation date from WHOIS.</td>
 </tr>
 <tr>
   <td style="text-align:left">domaininfo_zone</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Top-level domain (zone) of the domain.</td>
 </tr>
 <tr>
   <td style="text-align:left">feed</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Name or ID of the Silent Push feed the indicator came from.</td>
 </tr>
 <tr>
   <td style="text-align:left">feed_category</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Category of the feed, such as phishing or malware.</td>
 </tr>
 <tr>
   <td style="text-align:left">feed_frequency</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">How often the feed is updated.</td>
 </tr>
 <tr>
   <td style="text-align:left">feed_scope</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Scope of the feed, such as public or private.</td>
 </tr>
 <tr>
   <td style="text-align:left">host</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Full hostname of the indicator.</td>
 </tr>
 <tr>
   <td style="text-align:left">indicator</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">The indicator value (domain, IP or host) from the Silent Push feed.</td>
 </tr>
 <tr>
   <td style="text-align:left">indicator_hash</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Hash that uniquely identifies the indicator.</td>
 </tr>
 <tr>
   <td style="text-align:left">IndicatorType</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Type of indicator, such as domain, ipv4 or host.</td>
 </tr>
 <tr>
   <td style="text-align:left">ip_diversity_asn_diversity</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Number of distinct ASNs the domain resolved to.</td>
 </tr>
 <tr>
   <td style="text-align:left">ip_diversity_ip_diversity_all</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Total number of distinct IPs the domain resolved to.</td>
 </tr>
 <tr>
   <td style="text-align:left">ip_diversity_ip_diversity_groups</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Number of distinct IP groups the domain resolved to.</td>
 </tr>
 <tr>
   <td style="text-align:left">ip_flags_is_proxy</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Whether the IP is a known proxy.</td>
 </tr>
 <tr>
   <td style="text-align:left">ip_flags_is_vpn</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Whether the IP is a known VPN endpoint.</td>
 </tr>
 <tr>
   <td style="text-align:left">ip_flags_proxy_tags</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Tags for the proxy service linked to the IP.</td>
 </tr>
 <tr>
   <td style="text-align:left">ip_flags_vpn_tags</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Tags for the VPN service linked to the IP.</td>
 </tr>
 <tr>
   <td style="text-align:left">ip_is_dsl_dynamic</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Whether the IP is a dynamic DSL or residential address.</td>
 </tr>
 <tr>
   <td style="text-align:left">ip_is_tor_exit_node</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Whether the IP is a Tor exit node.</td>
 </tr>
 <tr>
   <td style="text-align:left">ip_location_continent_code</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Continent code of the IP location.</td>
 </tr>
 <tr>
   <td style="text-align:left">ip_location_country_code</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">ISO country code of the IP location.</td>
 </tr>
 <tr>
   <td style="text-align:left">ip_ptr</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Reverse DNS (PTR) record of the IP.</td>
 </tr>
 <tr>
   <td style="text-align:left">ip_reputation_score</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Silent Push reputation score of the IP.</td>
 </tr>
 <tr>
   <td style="text-align:left">ipv4</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">IPv4 address associated with the indicator.</td>
 </tr>
 <tr>
   <td style="text-align:left">last_seen_on</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">Time Silent Push last observed the indicator.</td>
 </tr>
 <tr>
   <td style="text-align:left">listing_score</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Score for how confidently the indicator was listed in the feed.</td>
 </tr>
 <tr>
   <td style="text-align:left">nameservers_density</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Number of domains using the same nameservers.</td>
 </tr>
 <tr>
   <td style="text-align:left">nameservers_nameserver</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Nameserver(s) the domain uses.</td>
 </tr>
 <tr>
   <td style="text-align:left">nameservers_tags</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Tags assigned to the domain's nameservers.</td>
 </tr>
 <tr>
   <td style="text-align:left">ns_reputation_is_parked</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">bool</td>
+  <td style="text-align:left">Whether the domain uses parking nameservers.</td>
 </tr>
 <tr>
   <td style="text-align:left">ns_reputation_ns_reputation_max</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Highest reputation score among the domain's nameservers.</td>
 </tr>
 <tr>
   <td style="text-align:left">nschanges_results_summary_ns_entropy_score</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">real</td>
+  <td style="text-align:left">Entropy score of nameserver changes (higher means more unstable).</td>
 </tr>
 <tr>
   <td style="text-align:left">sinkhole_info_known_sinkhole_ip</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Whether the IP is a known sinkhole.</td>
 </tr>
 <tr>
   <td style="text-align:left">sp_risk_score</td>
-  <td style="text-align:left">string</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">Silent Push overall risk score for the indicator.</td>
 </tr>
 <tr>
   <td style="text-align:left">subdomain</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Subdomain part of the hostname.</td>
 </tr>
 <tr>
   <td style="text-align:left">subnet</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Network subnet (CIDR) containing the IP.</td>
 </tr>
 <tr>
   <td style="text-align:left">subnet_allocation_age</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Age in days since the subnet was allocated.</td>
 </tr>
 <tr>
   <td style="text-align:left">subnet_reputation_score</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Silent Push reputation score of the subnet.</td>
 </tr>
 <tr>
   <td style="text-align:left">tags</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Tags Silent Push assigned to the indicator.</td>
 </tr>
 <tr>
   <td style="text-align:left">TimeGenerated</td>
   <td style="text-align:left">datetime</td>
+  <td style="text-align:left">Time the row was ingested into the workspace.</td>
 </tr>
 <tr>
   <td style="text-align:left">uuid</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Unique ID of the feed record.</td>
 </tr>
 <tr>
   <td style="text-align:left">vendor</td>
   <td style="text-align:left">string</td>
+  <td style="text-align:left">Vendor that provided the indicator (Silent Push).</td>
 </tr>
 </tbody>
 </table>

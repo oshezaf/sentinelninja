@@ -16,7 +16,7 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://community.rsa.com/](https://community.rsa.com/) |
 | **Categories** | Identity,Security - Cloud Security,Aeronautics,Education,Finance,Healthcare,Manufacturing,Retail |
-| **Version** | 3.0.1 |
+| **Version** | 3.0.2 |
 | **Author** | RSA Security |
 | **First Published** | 2025-10-14 |
 | **Last Updated** | 2026-07-20 |
@@ -48,11 +48,12 @@ This solution uses **1 table(s)**:
 
 ## Content Items
 
-This solution includes **2 content item(s)**:
+This solution includes **3 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 1 |
+| Workbooks | 1 |
 | Playbooks | 1 |
 
 ### Analytic Rules
@@ -60,6 +61,12 @@ This solution includes **2 content item(s)**:
 | Name | Severity | Tactics | Tables Used |
 |:-----|:---------|:--------|:------------|
 | [RSA ID Plus - Locked Administrator Account Detected](../content/rsaidplus-adminlogs-connector-rsa-id-plus-locked-administrator-account-detected-488c759d-a82e-44cd-91bb-d766573918d7-9266bd29.md) | Medium | Impact, CredentialAccess | [`RSAIDPlus_AdminLogs_CL`](../tables/rsaidplus-adminlogs-cl.md) |
+
+### Workbooks
+
+| Name | Tables Used |
+|:-----|:------------|
+| [RSAIDPlusAdminLogsDashboard](../content/rsaidplus-adminlogs-connector-rsaidplusadminlogsdashboard-492ef7f8.md) | - |
 
 ### Playbooks
 
@@ -113,10 +120,11 @@ Together, these components help security teams gain visibility, detect threats a
 
 ## Release Notes
 
-| **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                     |
-|-------------|--------------------------------|----------------------------------------|
-| 3.0.1		  | 23-10-2025					   | Updating offerId 						|
-| 3.0.0       | 14-10-2025                     | Initial Solution Release.              |
+|**Version**|**Date Modified (DD-MM-YYYY)**|**Change History**|
+|-|-|-|
+|3.0.2|24-11-2026|Added Workbook for RSA ID Plus Admin Logs visibility|
+|3.0.1|23-10-2025|Updating offerId|
+|3.0.0|14-10-2025|Initial Solution Release.|
 
 ---
 

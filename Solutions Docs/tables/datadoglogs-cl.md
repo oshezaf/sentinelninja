@@ -8,7 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
+| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
+| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -53,7 +55,7 @@
 | Service | string | Application or service that generated the log event |
 | Status | string | Status or severity associated with the log event |
 | Tags | dynamic | Tags associated with the log event |
-| TimeGenerated | datetime |  |
+| TimeGenerated | datetime | UTC timestamp of the Datadog log event, derived from attributes.timestamp. |
 | VpcAction | string | Action applied to the VPC network flow |
 | VpcDetails | dynamic | Amazon VPC flow metadata |
 | VpcIntervalEnd | datetime | End time of the VPC flow interval |

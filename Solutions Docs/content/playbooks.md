@@ -8,7 +8,7 @@
 
 Playbooks are automated workflows built on Azure Logic Apps that respond to alerts and incidents. They can perform actions such as enriching alerts with threat intelligence, isolating compromised devices, blocking malicious IPs, notifying stakeholders, or creating tickets in external systems. [Learn more](https://learn.microsoft.com/azure/sentinel/automate-responses-with-playbooks)
 
-**997 playbooks** across all Microsoft Sentinel solutions.
+**1028 playbooks** across all Microsoft Sentinel solutions.
 
 **Jump to:** [#](##) | [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [J](#j) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [Z](#z)
 
@@ -162,6 +162,7 @@ Playbooks are automated workflows built on Azure Logic Apps that respond to aler
 | Name | Source |
 |:-----|:-------|
 | [Base playbook - F5 BIG-IP](standalone-content-base-playbook-f5-big-ip-d24437dc.md) | 📄 Standalone Content |
+| [BigID DSPM - Fetch Full Case Catalog Objects (Workbook On-Demand)](bigid-bigid-dspm-fetch-full-case-catalog-objects-workbook-on-demand-2bd64dd7.md) | 📦 [BigID](../solutions/bigid.md) |
 | [Block AAD user or admin - Alert](standalone-content-block-aad-user-or-admin-alert-be81bbe4.md) | 📄 Standalone Content |
 | [Block AAD user or admin - incident](standalone-content-block-aad-user-or-admin-incident-b3f3b83e.md) | 📄 Standalone Content |
 | [Block Device Client - Cisco Meraki](ciscomeraki-block-device-client-cisco-meraki-fea770b6.md) | 📦 [CiscoMeraki](../solutions/ciscomeraki.md) |
@@ -254,6 +255,7 @@ Playbooks are automated workflows built on Azure Logic Apps that respond to aler
 | [Commvault Disable Data Aging Logic App Playbook](commvault-security-iq-commvault-disable-data-aging-logic-app-playbook-e8d97851.md) | 📦 [Commvault Security IQ](../solutions/commvault-security-iq.md) |
 | [Commvault Disable SAML Provider Logic App Playbook](commvault-security-iq-commvault-disable-saml-provider-logic-app-playbook-68418a37.md) | 📦 [Commvault Security IQ](../solutions/commvault-security-iq.md) |
 | [Commvault Disable User Logic App Playbook](commvault-security-iq-commvault-disable-user-logic-app-playbook-0e60fa8a.md) | 📦 [Commvault Security IQ](../solutions/commvault-security-iq.md) |
+| [Conditional Access Emergency Access Safeguard](conditionalaccessemergencyaccesssafeguard-conditional-access-emergency-access-safeguard-949d1cac.md) | 📦 [ConditionalAccessEmergencyAccessSafeguard](../solutions/conditionalaccessemergencyaccesssafeguard.md) |
 | [Confirm Microsoft Entra ID Risky User - Alert Triggered](microsoft-entra-id-protection-confirm-microsoft-entra-id-risky-user-alert-triggered-4ddeaeeb.md) | 📦 [Microsoft Entra ID Protection](../solutions/microsoft-entra-id-protection.md) |
 | [Confirm Microsoft Entra ID Risky User - Incident Triggered](microsoft-entra-id-protection-confirm-microsoft-entra-id-risky-user-incident-triggered-654122c8.md) | 📦 [Microsoft Entra ID Protection](../solutions/microsoft-entra-id-protection.md) |
 | [ConnectorHealthApp](github-only-connectorhealthapp-c0769e26.md) | 🔗 GitHub Only |
@@ -344,6 +346,7 @@ Playbooks are automated workflows built on Azure Logic Apps that respond to aler
 | Name | Source |
 |:-----|:-------|
 | [ElasticSearch-EnrichIncident](elastic-search-elasticsearch-enrichincident-354a23d6.md) | 📦 [Elastic Search](../solutions/elastic-search.md) |
+| [Elliot by Vision - Incident Triage](elliot-by-vision-elliot-by-vision-incident-triage-a120ec63.md) | 📦 [Elliot by Vision](../solutions/elliot-by-vision.md) |
 | [Email Address Breach Data - SpyCloud Enterprise](spycloud-enterprise-protection-email-address-breach-data-spycloud-enterprise-8946e9ed.md) | 📦 [SpyCloud Enterprise Protection](../solutions/spycloud-enterprise-protection.md) |
 | [Endpoint enrichment - Carbon Black](vmware-carbon-black-cloud-endpoint-enrichment-carbon-black-ec9cdcca.md) | 📦 [VMware Carbon Black Cloud](../solutions/vmware-carbon-black-cloud.md) |
 | [Endpoint enrichment - Crowdstrike](crowdstrike-falcon-endpoint-protection-endpoint-enrichment-crowdstrike-9fdce9cc.md) | 📦 [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md) |
@@ -355,6 +358,8 @@ Playbooks are automated workflows built on Azure Logic Apps that respond to aler
 | [Enrich file hashes entities - MalwareBazaar](standalone-content-enrich-file-hashes-entities-malwarebazaar-f4d23036.md) | 📄 Standalone Content |
 | [Enrich Incident - EclecticIQ](eclecticiq-enrich-incident-eclecticiq-aa2623a9.md) | 📦 [EclecticIQ](../solutions/eclecticiq.md) |
 | [Enrich Incident - Zero Networks Acccess Orchestrator](zeronetworks-enrich-incident-zero-networks-acccess-orchestrator-65bface5.md) | 📦 [ZeroNetworks](../solutions/zeronetworks.md) |
+| [Enrich incident with Privara Unmask](privara-unmask-enrich-incident-with-privara-unmask-3845769c.md) | 📦 [Privara Unmask](../solutions/privara-unmask.md) |
+| [Enrich incident with the TAJ APPS Android C2 Feed](taj-apps-android-c2-feed-enrich-incident-with-the-taj-apps-android-c2-feed-9f35ff81.md) | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
 | [Enrich Incidents - ShadowByte Aria](shadowbyte-aria-enrich-incidents-shadowbyte-aria-8de6b88b.md) | 📦 [ShadowByte Aria](../solutions/shadowbyte-aria.md) |
 | [Enrich MD5 and SHA1 entities - CIRCL hashlookup](standalone-content-enrich-md5-and-sha1-entities-circl-hashlookup-6559b135.md) | 📄 Standalone Content |
 | [Enrich multiple entities - AlienVault-OTX](standalone-content-enrich-multiple-entities-alienvault-otx-61725fdf.md) | 📄 Standalone Content |
@@ -553,6 +558,7 @@ Playbooks are automated workflows built on Azure Logic Apps that respond to aler
 | [Illumio Workload Quarantine Playbook](illumiosaas-illumio-workload-quarantine-playbook-da89ba0e.md) | 📦 [IllumioSaaS](../solutions/illumiosaas.md) |
 | [Illusive-SentinelIncident-Enrichment](illusive-active-defense-illusive-sentinelincident-enrichment-dde1bbd9.md) ⚠️ | 📦 [Illusive Active Defense](../solutions/illusive-active-defense.md) |
 | [Illusive-SentinelIncident-Response](illusive-active-defense-illusive-sentinelincident-response-793f8fd5.md) ⚠️ | 📦 [Illusive Active Defense](../solutions/illusive-active-defense.md) |
+| [Import Privara Unmask C2 to Threat Intelligence](privara-unmask-import-privara-unmask-c2-to-threat-intelligence-124acd81.md) | 📦 [Privara Unmask](../solutions/privara-unmask.md) |
 | [Incident Assignment Shifts](sentinelsoaressentials-incident-assignment-shifts-da9095cc.md) | 📦 [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) |
 | [Incident tasks - Microsoft Defender XDR BEC Playbook for SecOps](sentinelsoaressentials-incident-tasks-microsoft-defender-xdr-bec-playbook-for-secops-f4d24d4f.md) | 📦 [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) |
 | [Incident tasks - Microsoft Defender XDR Phishing Playbook for SecOps](sentinelsoaressentials-incident-tasks-microsoft-defender-xdr-phishing-playbook-for-secops-5f7addaa.md) | 📦 [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) |
@@ -607,6 +613,7 @@ Playbooks are automated workflows built on Azure Logic Apps that respond to aler
 | [IronNet_UpdateIronDefenseAlerts](ironnet-irondefense-ironnet-updateirondefensealerts-20819590.md) ⚠️ | 📦 [IronNet IronDefense](../solutions/ironnet-irondefense.md) |
 | [IronNet_UpdateSentinelIncidents](ironnet-irondefense-ironnet-updatesentinelincidents-cc18ec68.md) ⚠️ | 📦 [IronNet IronDefense](../solutions/ironnet-irondefense.md) |
 | [IronNet_Validate_IronNet_API](ironnet-irondefense-ironnet-validate-ironnet-api-1e64f62c.md) ⚠️ | 📦 [IronNet IronDefense](../solutions/ironnet-irondefense.md) |
+| [IsMalicious Enrich Incident IPs](standalone-content-ismalicious-enrich-incident-ips-402212d0.md) | 📄 Standalone Content |
 | [Isolate endpoint - Carbon Black](vmware-carbon-black-cloud-isolate-endpoint-carbon-black-f4c26c76.md) | 📦 [VMware Carbon Black Cloud](../solutions/vmware-carbon-black-cloud.md) |
 | [Isolate endpoint - Crowdstrike](crowdstrike-falcon-endpoint-protection-isolate-endpoint-crowdstrike-8e772c42.md) | 📦 [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md) |
 | [Isolate endpoint - MDE - Incident Triggered](microsoftdefenderforendpoint-isolate-endpoint-mde-incident-triggered-78f91a30.md) | 📦 [MicrosoftDefenderForEndpoint](../solutions/microsoftdefenderforendpoint.md) |
@@ -651,6 +658,9 @@ Playbooks are automated workflows built on Azure Logic Apps that respond to aler
 
 | Name | Source |
 |:-----|:-------|
+| [Malanta - Enrich incident](malanta-pre-attack-intelligence-&-prevention-malanta-enrich-incident-ad1de9fd.md) | 📦 [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) |
+| [Malanta - Look up a domain or IP](malanta-pre-attack-intelligence-&-prevention-malanta-look-up-a-domain-or-ip-8a93cf4b.md) | 📦 [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) |
+| [Malanta - Preventive response (Defender for Endpoint)](malanta-pre-attack-intelligence-&-prevention-malanta-preventive-response-defender-for-endpoint-61873079.md) | 📦 [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) |
 | [MDTI-Automated-Triage](microsoft-defender-threat-intelligence-mdti-automated-triage-400e9aca.md) | 📦 [Microsoft Defender Threat Intelligence](../solutions/microsoft-defender-threat-intelligence.md) |
 | [MDTI-Data-Cookies](microsoft-defender-threat-intelligence-mdti-data-cookies-7c8799f9.md) | 📦 [Microsoft Defender Threat Intelligence](../solutions/microsoft-defender-threat-intelligence.md) |
 | [MDTI-Data-PassiveDns](microsoft-defender-threat-intelligence-mdti-data-passivedns-5b8a0b63.md) | 📦 [Microsoft Defender Threat Intelligence](../solutions/microsoft-defender-threat-intelligence.md) |
@@ -720,6 +730,21 @@ Playbooks are automated workflows built on Azure Logic Apps that respond to aler
 | [PlaybookName](github-only-playbookname-02bb67cb.md) | 🔗 GitHub Only |
 | [PlaybookName](github-only-playbookname-be84dc69.md) | 🔗 GitHub Only |
 | [PlaybookName](github-only-playbookname-5513287e.md) | 🔗 GitHub Only |
+| [PolySwarm - Check Quota](polyswarm-polyswarm-check-quota-33cea5fd.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm - Domain Association Enrichment - Entity Triggered](polyswarm-polyswarm-domain-association-enrichment-entity-triggered-c7d77589.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm - Domain Association Enrichment - Incident Triggered](polyswarm-polyswarm-domain-association-enrichment-incident-triggered-b277aeb4.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm - FileHash Enrichment - Entity Triggered](polyswarm-polyswarm-filehash-enrichment-entity-triggered-b46651be.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm - FileHash Enrichment - Incident Triggered](polyswarm-polyswarm-filehash-enrichment-incident-triggered-125af72c.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm - IP Association Enrichment - Entity Triggered](polyswarm-polyswarm-ip-association-enrichment-entity-triggered-a5f8a12e.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm - IP Association Enrichment - Incident Triggered](polyswarm-polyswarm-ip-association-enrichment-incident-triggered-981206d1.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm - Sandbox Defender File Detonation - Entity Triggered (Preview)](polyswarm-polyswarm-sandbox-defender-file-detonation-entity-triggered-preview-0329075f.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm - Sandbox Defender File Detonation - Incident Triggered (Preview)](polyswarm-polyswarm-sandbox-defender-file-detonation-incident-triggered-preview-5e36130f.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm - Sandbox Outlook Attachment Detonation - Incident Triggered (Preview)](polyswarm-polyswarm-sandbox-outlook-attachment-detonation-incident-triggered-preview-2a2faac0.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm - Sandbox Storage Blob Detonation - Incident Triggered](polyswarm-polyswarm-sandbox-storage-blob-detonation-incident-triggered-9b61906e.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm - Sandbox URL Detonation - Entity Triggered](polyswarm-polyswarm-sandbox-url-detonation-entity-triggered-31225268.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm - Sandbox URL Detonation - Incident Triggered](polyswarm-polyswarm-sandbox-url-detonation-incident-triggered-99b9209a.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm - URL Enrichment - Entity Triggered](polyswarm-polyswarm-url-enrichment-entity-triggered-577ff949.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
+| [PolySwarm - URL Enrichment - Incident Triggered](polyswarm-polyswarm-url-enrichment-incident-triggered-270d0d95.md) | 📦 [PolySwarm](../solutions/polyswarm.md) |
 | [Post Message Slack](sentinelsoaressentials-post-message-slack-43984c2e.md) | 📦 [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) |
 | [Post Message Slack](sentinelsoaressentials-post-message-slack-561b5d3a.md) | 📦 [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) |
 | [Post Message Slack Via Webhook](standalone-content-post-message-slack-via-webhook-e50cb593.md) | 📄 Standalone Content |
@@ -751,6 +776,10 @@ Playbooks are automated workflows built on Azure Logic Apps that respond to aler
 
 | Name | Source |
 |:-----|:-------|
+| [QCrypton PQC Engine — notify on policy block or vulnerable algorithm alert](qcryptonpqcengine-qcrypton-pqc-engine-—-notify-on-policy-block-or-vulnerable-algorithm-alert-25f0a69c.md) | 📦 [QCryptonPQCEngine](../solutions/qcryptonpqcengine.md) |
+| [QCrypton PQC Proxy — notify on PQC downgrade or certificate alert](qcryptonpqcproxy-qcrypton-pqc-proxy-—-notify-on-pqc-downgrade-or-certificate-alert-b7949603.md) | 📦 [QCryptonPQCProxy](../solutions/qcryptonpqcproxy.md) |
+| [QCrypton PQC Scanner Agent — notify on vulnerable appliance finding](qcryptonpqcscanneragent-qcrypton-pqc-scanner-agent-—-notify-on-vulnerable-appliance-finding-f0a85a74.md) | 📦 [QCryptonPQCScannerAgent](../solutions/qcryptonpqcscanneragent.md) |
+| [QCrypton PQC VPN Overlay — notify on handshake failure or policy block](qcryptonpqcvpnoverlay-qcrypton-pqc-vpn-overlay-—-notify-on-handshake-failure-or-policy-block-fc8d01c1.md) | 📦 [QCryptonPQCVPNOverlay](../solutions/qcryptonpqcvpnoverlay.md) |
 | [QCrypton PQC — notify on new vulnerable finding](qcryptonpqcscanner-qcrypton-pqc-—-notify-on-new-vulnerable-finding-91da7c15.md) | 📦 [QCryptonPQCScanner](../solutions/qcryptonpqcscanner.md) |
 | [QualysVM-GetAssetDetails](qualysvm-qualysvm-getassetdetails-0f1ab8e4.md) | 📦 [QualysVM](../solutions/qualysvm.md) |
 | [QualysVM-GetAssets-ByCVEID](qualysvm-qualysvm-getassets-bycveid-c760c473.md) | 📦 [QualysVM](../solutions/qualysvm.md) |
@@ -865,10 +894,13 @@ Playbooks are automated workflows built on Azure Logic Apps that respond to aler
 | [Rubrik Anomaly Generate Downloadable Link](rubriksecuritycloud-rubrik-anomaly-generate-downloadable-link-81d9c2dd.md) | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | [Rubrik Anomaly Incident Response](rubriksecuritycloud-rubrik-anomaly-incident-response-1cd87630.md) | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | [Rubrik Data Object Discovery](rubriksecuritycloud-rubrik-data-object-discovery-a4b676ba.md) | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
+| [Rubrik DSPM Violation Remediation](rubriksecuritycloud-rubrik-dspm-violation-remediation-dd445d4a.md) | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | [Rubrik File Object Context Analysis](rubriksecuritycloud-rubrik-file-object-context-analysis-30d5a377.md) | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | [Rubrik Fileset Ransomware Discovery](rubriksecuritycloud-rubrik-fileset-ransomware-discovery-b9e9d03e.md) | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | [Rubrik IOC Scan](rubriksecuritycloud-rubrik-ioc-scan-bb9c8030.md) | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
+| [Rubrik IR Violation](rubriksecuritycloud-rubrik-ir-violation-35c16a06.md) | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | [Rubrik Poll Async Result](rubriksecuritycloud-rubrik-poll-async-result-e7e4eb05.md) | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
+| [Rubrik Quarantine Files](rubriksecuritycloud-rubrik-quarantine-files-2c378d2b.md) | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | [Rubrik Ransomware Discovery and File Recovery](rubriksecuritycloud-rubrik-ransomware-discovery-and-file-recovery-ed889b97.md) | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | [Rubrik Ransomware Discovery and VM Recovery](rubriksecuritycloud-rubrik-ransomware-discovery-and-vm-recovery-d3cd3154.md) | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | [Rubrik Retrieve User Intelligence Information](rubriksecuritycloud-rubrik-retrieve-user-intelligence-information-063a46dd.md) | 📦 [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
@@ -962,7 +994,6 @@ Playbooks are automated workflows built on Azure Logic Apps that respond to aler
 | Name | Source |
 |:-----|:-------|
 | [TacitRed to CrowdStrike IOC Automation](tacitred-ioc-crowdstrike-tacitred-to-crowdstrike-ioc-automation-899201f9.md) | 📦 [TacitRed-IOC-CrowdStrike](../solutions/tacitred-ioc-crowdstrike.md) |
-| [TacitRed to Defender TI](tacitred-defender-threatintelligence-tacitred-to-defender-ti-00c46953.md) | 📦 [TacitRed-Defender-ThreatIntelligence](../solutions/tacitred-defender-threatintelligence.md) |
 | [TacitRed to SentinelOne IOC Automation](tacitred-sentinelone-tacitred-to-sentinelone-ioc-automation-0d5ed56e.md) | 📦 [TacitRed-SentinelOne](../solutions/tacitred-sentinelone.md) |
 | [Tanium-ComplyFindings](tanium-tanium-complyfindings-1a82f749.md) | 📦 [Tanium](../solutions/tanium.md) |
 | [Tanium-GeneralHostInfo](tanium-tanium-generalhostinfo-b769badf.md) | 📦 [Tanium](../solutions/tanium.md) |

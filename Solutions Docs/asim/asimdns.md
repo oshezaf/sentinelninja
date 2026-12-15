@@ -13,10 +13,10 @@
 | **Parser Name** | `ASimDns` (parameter-less) · `imDns` (filtering) |
 | **Built-in Parser** | `_ASim_Dns` (parameter-less) · `_Im_Dns` (filtering) |
 | **Schema** | Dns |
-| **Schema Version** | 0.1.7 |
+| **Schema Version** | 1.0.0 |
 | **Parser Type** | 📦 Union (schema-level) |
-| **Parser Version** | 0.5.6 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimDns/CHANGELOG/ASimDns.md)) |
-| **Last Updated** | Oct 23, 2026 |
+| **Parser Version** | 0.5.8 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimDns/CHANGELOG/ASimDns.md)) |
+| **Last Updated** | Dec 03, 2026 |
 | **Source File** | [Parsers\ASimDns\Parsers\ASimDns.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimDns/Parsers/ASimDns.yaml) |
 
 ## Description

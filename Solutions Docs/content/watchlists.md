@@ -8,9 +8,9 @@
 
 Watchlists are reference data tables that you can import into Microsoft Sentinel and use in queries and analytic rules. They are useful for storing lists of high-value assets, VIP users, known malicious indicators, or approved IP addresses for allowlisting. [Learn more](https://learn.microsoft.com/azure/sentinel/watchlists)
 
-**59 watchlists** across all Microsoft Sentinel solutions.
+**66 watchlists** across all Microsoft Sentinel solutions.
 
-**Jump to:** [A](#a) | [C](#c) | [D](#d) | [E](#e) | [H](#h) | [I](#i) | [J](#j) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v)
+**Jump to:** [A](#a) | [C](#c) | [D](#d) | [E](#e) | [H](#h) | [I](#i) | [J](#j) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w)
 
 > **Source:** 📦 Solution | 📄 Standalone | 🔗 GitHub Only
 
@@ -89,6 +89,7 @@ Watchlists are reference data tables that you can import into Microsoft Sentinel
 
 | Name | Source |
 |:-----|:-------|
+| [MalantaAllowlist](malanta-pre-attack-intelligence-&-prevention-malantaallowlist-c7095639.md) | 📦 [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) |
 | [MSBizApps-Configuration](microsoft-business-applications-msbizapps-configuration-1e07f7f0.md) | 📦 [Microsoft Business Applications](../solutions/microsoft-business-applications.md) |
 
 ## N
@@ -134,6 +135,7 @@ Watchlists are reference data tables that you can import into Microsoft Sentinel
 | [SocRA](soc-process-framework-socra-406f9217.md) | 📦 [SOC-Process-Framework](../solutions/soc-process-framework.md) |
 | [SOCUseCase](soc-process-framework-socusecase-0978b37d.md) | 📦 [SOC-Process-Framework](../solutions/soc-process-framework.md) |
 | [SOCworkstations](soc-process-framework-socworkstations-b5789743.md) | 📦 [SOC-Process-Framework](../solutions/soc-process-framework.md) |
+| [Sources_by_SourceType](infoblox-nios-sources-by-sourcetype-32f7f473.md) | 📦 [Infoblox NIOS](../solutions/infoblox-nios.md) |
 
 ## T
 
@@ -156,7 +158,17 @@ Watchlists are reference data tables that you can import into Microsoft Sentinel
 |:-----|:-------|
 | [vbr_events_lookup](veeam-vbr-events-lookup-d24da72b.md) | 📦 [Veeam](../solutions/veeam.md) |
 | [vbr_settings](veeam-vbr-settings-0ba654ec.md) | 📦 [Veeam](../solutions/veeam.md) |
+| [VisionFeeds](elliot-by-vision-visionfeeds-69bc2806.md) | 📦 [Elliot by Vision](../solutions/elliot-by-vision.md) |
+| [VisionInfrastructureContext](elliot-by-vision-visioninfrastructurecontext-ed96c122.md) | 📦 [Elliot by Vision](../solutions/elliot-by-vision.md) |
 | [vone_settings](veeam-vone-settings-29780262.md) | 📦 [Veeam](../solutions/veeam.md) |
+
+## W
+
+| Name | Source |
+|:-----|:-------|
+| [WhoisXMLBrandKeywords](whoisxml-api-whoisxmlbrandkeywords-98ca86c1.md) | 📦 [WhoisXML API](../solutions/whoisxml-api.md) |
+| [WhoisXMLDomainAllowlist](whoisxml-api-whoisxmldomainallowlist-115e3982.md) | 📦 [WhoisXML API](../solutions/whoisxml-api.md) |
+| [WhoisXMLHostingPlatforms](whoisxml-api-whoisxmlhostingplatforms-3090f3b4.md) | 📦 [WhoisXML API](../solutions/whoisxml-api.md) |
 
 ---
 

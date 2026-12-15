@@ -7,8 +7,8 @@
 | Attribute | Value |
 |:----------|:------|
 | **Type** | Managed |
-| **Playbooks using** | 92 |
-| **Solutions** | 27 |
+| **Playbooks using** | 93 |
+| **Solutions** | 28 |
 | **Microsoft Learn** | [View Documentation](https://learn.microsoft.com/en-us/connectors/azuremonitorlogs/) |
 
 ## Playbooks Using This Connector
@@ -62,6 +62,7 @@
 | [Get-SOCTasks](../content/standalone-content-get-soctasks-656adbd9.md) | 📄 Standalone | 1 | 3 |
 | [GreyNoise-IP-CommunityEnrichment](../content/standalone-content-greynoise-ip-communityenrichment-7050bb7b.md) | 📄 Standalone | 1 | 2 |
 | [GreyNoise-IP-Enrichment](../content/standalone-content-greynoise-ip-enrichment-b0af9633.md) | 📄 Standalone | 1 | 5 |
+| [Import Privara Unmask C2 to Threat Intelligence](../content/privara-unmask-import-privara-unmask-c2-to-threat-intelligence-124acd81.md) | [Privara Unmask](../solutions/privara-unmask.md) | 1 | 1 |
 | [Incident Assignment Shifts](../content/sentinelsoaressentials-incident-assignment-shifts-da9095cc.md) | [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) | 1 | 1 |
 | [IncidentUpdate-GetSentinelAlertsEvidence](../content/standalone-content-incidentupdate-getsentinelalertsevidence-8798cbda.md) | 📄 Standalone | 1 | 0 |
 | [Infoblox SOC Import Indicators TI](../content/infoblox-soc-insights-infoblox-soc-import-indicators-ti-0612a4f4.md) | [Infoblox SOC Insights](../solutions/infoblox-soc-insights.md) | 1 | 2 |

@@ -14,7 +14,7 @@ Search for recipients with high number of discarded or rejected emails.
 | **Solution** | [Proofpoint On demand(POD) Email Security](../solutions/proofpoint-on-demand-pod-email-security.md) |
 | **ID** | `d324e435-31d3-4aa3-907c-76f4917820a9` |
 | **Tactics** | InitialAccess |
-| **Required Connectors** | [ProofpointPOD](../connectors/proofpointpod.md) |
+| **Required Connectors** | [ProofpointCCPDefinition](../connectors/proofpointccpdefinition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Proofpoint%20On%20demand%28POD%29%20Email%20Security/Hunting%20Queries/ProofpointPODRecipientsHighNumberDiscardReject.yaml) |
 
 ## Tables Used

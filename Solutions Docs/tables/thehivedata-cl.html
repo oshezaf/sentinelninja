@@ -42,7 +42,7 @@
 <li><a href="#solutions">Solutions</a></li>
 <li><a href="#connectors">Connectors</a></li>
 </ul>
-<h2 id="schema">Schema (35 columns)</h2>
+<h2 id="schema">Schema (36 columns)</h2>
 <p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/TheHive%5CData%20Connectors%5CCCF/table_TheHiveData.json">Connector definition</a></p>
 <table id="schema-table">
 <thead>
@@ -56,177 +56,182 @@
 <tr>
   <td style="text-align:left">Access</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">Access</td>
+  <td style="text-align:left">TheHive access information identifying who may reach the record.</td>
 </tr>
 <tr>
   <td style="text-align:left">AlertSource</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Alert source</td>
+  <td style="text-align:left">Originating system or feed identified by the producer of the alert.</td>
 </tr>
 <tr>
   <td style="text-align:left">Assignee</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Assignee</td>
+  <td style="text-align:left">TheHive account responsible for handling the record.</td>
 </tr>
 <tr>
   <td style="text-align:left">CreatedAt</td>
   <td style="text-align:left">long</td>
-  <td style="text-align:left">Created at</td>
+  <td style="text-align:left">Time the record was first stored in TheHive, in milliseconds since the Unix epoch.</td>
 </tr>
 <tr>
   <td style="text-align:left">CreatedBy</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Created by</td>
+  <td style="text-align:left">TheHive account that originally added the record.</td>
 </tr>
 <tr>
   <td style="text-align:left">Description</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Description</td>
+  <td style="text-align:left">Free-form text providing details about the case, task, or alert.</td>
 </tr>
 <tr>
   <td style="text-align:left">ExtraData</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">Extra data</td>
+  <td style="text-align:left">Additional structured attributes returned with the record outside its core fields.</td>
 </tr>
 <tr>
   <td style="text-align:left">Flag</td>
   <td style="text-align:left">bool</td>
-  <td style="text-align:left">Flag</td>
+  <td style="text-align:left">True when the record is marked for attention in TheHive.</td>
 </tr>
 <tr>
   <td style="text-align:left">Follow</td>
   <td style="text-align:left">bool</td>
-  <td style="text-align:left">Follow</td>
+  <td style="text-align:left">True when the querying account has subscribed to updates for the record.</td>
 </tr>
 <tr>
   <td style="text-align:left">Id</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Id</td>
+  <td style="text-align:left">Internal identifier assigned by TheHive to the case, task, or alert.</td>
 </tr>
 <tr>
   <td style="text-align:left">Mandatory</td>
   <td style="text-align:left">bool</td>
-  <td style="text-align:left">Mandatory</td>
+  <td style="text-align:left">True when TheHive marks the task as required for the case workflow.</td>
 </tr>
 <tr>
   <td style="text-align:left">NewDate</td>
   <td style="text-align:left">long</td>
-  <td style="text-align:left">New date</td>
+  <td style="text-align:left">First entry into the New workflow stage, in milliseconds since the Unix epoch.</td>
 </tr>
 <tr>
   <td style="text-align:left">Number</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">Number</td>
+  <td style="text-align:left">Human-readable case sequence identifier assigned by TheHive.</td>
 </tr>
 <tr>
   <td style="text-align:left">ObjectTitle</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Object title</td>
+  <td style="text-align:left">Short human-readable summary displayed for the case, task, or alert.</td>
 </tr>
 <tr>
   <td style="text-align:left">ObjectType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Object type</td>
+  <td style="text-align:left">Category of record returned by TheHive, such as a case, task, or alert.</td>
 </tr>
 <tr>
   <td style="text-align:left">ObservableCount</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">Observable count</td>
+  <td style="text-align:left">Total number of investigation artifacts, such as IP addresses or hashes, associated with the record.</td>
 </tr>
 <tr>
   <td style="text-align:left">PermissibleActionsProtocol</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">Permissible actions protocol</td>
+  <td style="text-align:left">Numeric PAP classification indicating what recipients may do with the information.</td>
 </tr>
 <tr>
   <td style="text-align:left">PermissibleActionsProtocolLabel</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Permissible actions protocol label</td>
+  <td style="text-align:left">Display text for the classification that limits actions recipients may take.</td>
 </tr>
 <tr>
   <td style="text-align:left">Severity</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">Severity</td>
+  <td style="text-align:left">Numeric priority level indicating the seriousness of a case or alert.</td>
 </tr>
 <tr>
   <td style="text-align:left">SeverityLabel</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Severity label</td>
+  <td style="text-align:left">Display text for the seriousness of a case or alert, such as High.</td>
 </tr>
 <tr>
   <td style="text-align:left">SourceRef</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Source ref</td>
+  <td style="text-align:left">External identifier assigned by the alert producer, interpreted together with the alert source.</td>
 </tr>
 <tr>
   <td style="text-align:left">Stage</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Stage</td>
+  <td style="text-align:left">Broader lifecycle phase associated with the case or alert's current workflow status.</td>
 </tr>
 <tr>
   <td style="text-align:left">StartDate</td>
   <td style="text-align:left">long</td>
-  <td style="text-align:left">Start date</td>
+  <td style="text-align:left">When the case or task began, in milliseconds since the Unix epoch.</td>
 </tr>
 <tr>
   <td style="text-align:left">Status</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Status</td>
+  <td style="text-align:left">Current workflow state reported by TheHive for this record.</td>
 </tr>
 <tr>
   <td style="text-align:left">Tags</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">Tags</td>
+  <td style="text-align:left">Array of classification labels attached to the record for filtering and correlation.</td>
 </tr>
 <tr>
   <td style="text-align:left">TaskGroup</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Task group</td>
+  <td style="text-align:left">Category used to organize this task with related tasks in a case.</td>
 </tr>
 <tr>
   <td style="text-align:left">TaskOrder</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">Task order</td>
+  <td style="text-align:left">Numeric position used to display the task relative to other tasks.</td>
+</tr>
+<tr>
+  <td style="text-align:left">TheHiveBaseUrl</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Base URL of the TheHive instance that produced the event.</td>
 </tr>
 <tr>
   <td style="text-align:left">TheHiveCustomFields</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">The hive custom fields</td>
+  <td style="text-align:left">Structured values for organization-defined attributes attached to the record.</td>
 </tr>
 <tr>
   <td style="text-align:left">TimeGenerated</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">UTC timestamp derived from object creation, falling back to the last update and then the time the transform runs.</td>
 </tr>
 <tr>
   <td style="text-align:left">TimeToDetect</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">Time to detect</td>
+  <td style="text-align:left">TheHive KPI for elapsed time from the original event to first entry into the New stage.</td>
 </tr>
 <tr>
   <td style="text-align:left">TrafficLightProtocol</td>
   <td style="text-align:left">int</td>
-  <td style="text-align:left">Traffic light protocol</td>
+  <td style="text-align:left">Numeric TLP classification controlling how widely the information may be shared.</td>
 </tr>
 <tr>
   <td style="text-align:left">TrafficLightProtocolLabel</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Traffic light protocol label</td>
+  <td style="text-align:left">Display text for the record's information-sharing classification, such as AMBER.</td>
 </tr>
 <tr>
   <td style="text-align:left">UpdatedAt</td>
   <td style="text-align:left">long</td>
-  <td style="text-align:left">Updated at</td>
+  <td style="text-align:left">Time of the most recent record modification, in milliseconds since the Unix epoch.</td>
 </tr>
 <tr>
   <td style="text-align:left">UpdatedBy</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Updated by</td>
+  <td style="text-align:left">TheHive account that most recently modified the record.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserPermissions</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">User permissions</td>
+  <td style="text-align:left">Permissions returned for the querying account on this record.</td>
 </tr>
 </tbody>
 </table>

@@ -33,7 +33,7 @@ Machine information, including OS information
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AadDeviceId | string | Unique identifier for the device in Microsoft Entra ID. |
 | AdditionalFields | dynamic | Additional information about the entity or event. |
 | AssetValue | string | Indicates the value of a device as assigned by the user. |
@@ -81,7 +81,7 @@ Machine information, including OS information
 | ReportId | long | Event identifier based on a repeating counter. To identify unique events, this column must be used in conjunction with the ComputerName and EventTime columns.. |
 | RestrictedDeviceSecurityOperations | string | The response categories that have been turned off on a device if its security operations settings is set to restricted. If the device's security operations settings is set to full operations, the value is null. |
 | SensorHealthState | string | Indicates health of the device's EDR sensor, if onboarded to Microsoft Defender For Endpoint. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Date and time the event was recorded by the MDE agent on the endpoint. |
 | Type | string | The name of the table |
@@ -177,7 +177,7 @@ This table is ingested by the following connectors:
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
 | [First-Time Network Connection by Unusual Process](../content/standalone-content-first-time-network-connection-by-unusual-process-c9250fa4-ddf4-4844-a7ae-c6b2f131637b-0b3c834c.md) |  |
-| [MDE_Find_Out_of_date_clients](../content/standalone-content-mde-find-out-of-date-clients-bade21c4-36b2-4661-a895-776790aef6a3-a7c1dba3.md) | `OSPlatform contains "Windows"`<br>`OnboardingStatus == "Onboarded"` |
+| [MDE_Find_Out_of_date_clients](../content/standalone-content-mde-find-out-of-date-clients-bade21c4-36b2-4661-a895-776790aef6a3-a7c1dba3.md) | `OnboardingStatus == "Onboarded"` |
 | [MDE_FindstatuschangefromExposurelevel](../content/standalone-content-mde-findstatuschangefromexposurelevel-c555a09f-361c-4f77-b06d-14bb139ea5ad-09da3633.md) | `ExposureLevel == "High"` |
 | [MDE_ListAllNotOnboardedEnpoints](../content/standalone-content-mde-listallnotonboardedenpoints-cf984ec4-d67e-4d45-a2e5-0c97fb1b4c22-4f65c0aa.md) |  |
 | [Short-lived ephemeral code signing certificates](../content/standalone-content-short-lived-ephemeral-code-signing-certificates-e920899f-edf0-446c-bb13-effbaf61b27b-b620f657.md) |  |
@@ -230,7 +230,7 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) | `OnboardingStatus == "Can be onboarded"` |
-| [ExchangeCompromiseHunting](../content/github-only-exchangecompromisehunting-4fe3c3f0.md) |  |
+| [ExchangeCompromiseHunting](../content/github-only-exchangecompromisehunting-4fe3c3f0.md) | `ActionType == "FileCreated"` |
 | [MicrosoftDefenderForEndPoint](../content/github-only-microsoftdefenderforendpoint-ac005534.md) |  |
 | [MicrosoftSecurityLicenseUtilization](../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.md) |  |
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
@@ -245,7 +245,7 @@ References by type: 0 connectors, 5 content items, 0 ASIM parsers, 0 other parse
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `OnboardingStatus != "Onboarded"` | - | 2 | - | - | **2** |
 | `LoggedOnUsers has "MSOL_"` | - | 1 | - | - | **1** |
-| `OSPlatform contains "Windows"`<br>`OnboardingStatus == "Onboarded"` | - | 1 | - | - | **1** |
+| `OnboardingStatus == "Onboarded"` | - | 1 | - | - | **1** |
 | `ExposureLevel == "High"` | - | 1 | - | - | **1** |
 | **Total** | **0** | **5** | **0** | **0** | **5** |
 
@@ -260,12 +260,6 @@ References by type: 0 connectors, 5 content items, 0 ASIM parsers, 0 other parse
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `has MSOL_` | - | 1 | - | - | **1** |
-
-### OSPlatform
-
-| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
-|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `contains Windows` | - | 1 | - | - | **1** |
 
 ### OnboardingStatus
 

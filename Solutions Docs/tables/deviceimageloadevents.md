@@ -33,7 +33,7 @@ DLL loading events
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | ActionType | string | Type of activity that triggered the event. |
 | AppGuardContainerId | string | Identifier for the virtualized container used by Application Guard to isolate browser activity. |
 | DeviceId | string | Unique identifier for the device in the service. |
@@ -76,7 +76,7 @@ DLL loading events
 | ReportId | long | Event identifier based on a repeating counter. To identify unique events, this column must be used in conjunction with the ComputerName and EventTime columns. |
 | SHA1 | string | SHA-1 hash of the file that the recorded action was applied to. |
 | SHA256 | string | SHA-256 of the file that the recorded action was applied to. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Date and time the event was recorded by the MDE agent on the endpoint. |
 | Type | string | The name of the table |
@@ -107,7 +107,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (32)
+## Content Items Using This Table (33)
 
 ### Analytic Rules (8)
 
@@ -116,7 +116,7 @@ This table is ingested by the following connectors:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [Detect .NET runtime being loaded in JScript for code execution](../content/falconfriday-detect-.net-runtime-being-loaded-in-jscript-for-code-execution-9f921513-65f3-48a2-ae7d-326c5901c55e-fd9342fe.md) |  |
-| [Hijack Execution Flow - DLL Side-Loading](../content/falconfriday-hijack-execution-flow-dll-side-loading-3084b487-fad6-4000-9544-6085b9657290-16d7660f.md) | `ActionType in "FileCreated,FileModified"` |
+| [Hijack Execution Flow - DLL Side-Loading](../content/falconfriday-hijack-execution-flow-dll-side-loading-3084b487-fad6-4000-9544-6085b9657290-16d7660f.md) |  |
 
 **In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
 
@@ -134,7 +134,7 @@ This table is ingested by the following connectors:
 | [Mercury - Domain, Hash and IP IOCs - August 2022](../content/standalone-content-mercury-domain,-hash-and-ip-iocs-august-2022-ae10c588-7ff7-486c-9920-ab8b0bdb6ede-8b4a9fab.md) |  |
 | [Prestige ransomware IOCs Oct 2022](../content/standalone-content-prestige-ransomware-iocs-oct-2022-bca9c877-2afc-4246-a26d-087ab1cdcd5f-ab904866.md) |  |
 
-### Hunting Queries (21)
+### Hunting Queries (22)
 
 **In solution [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md):**
 
@@ -152,11 +152,12 @@ This table is ingested by the following connectors:
 | [Suspicious Image Load related to IcedId](../content/microsoft-defender-xdr-suspicious-image-load-related-to-icedid-853bacff-45cf-42f2-b2a6-6727fcf183ef-560dbc47.md) | `InitiatingProcessFileName in "regsvr32.exe,rundll32.exe"` |
 | [Suspicious Spoolsv Child Process](../content/microsoft-defender-xdr-suspicious-spoolsv-child-process-084a6349-b3d6-4528-91e4-4de5d52424e5-f5f0ac34.md) | `InitiatingProcessFileName == "spoolsv.exe"` |
 
-**Standalone Content:** `InitiatingProcessSHA1 !in "<Legit_SHA1_1>,<Legit_SHA1_2>"`<br>`InitiatingProcessVersionInfoCompanyName !in "Microsoft Corporation,Google LLC,Google Inc,Cisco Systems, Inc.,Intel Corporation"`
+**Standalone Content:**
 
-| Hunting Query |
-|:-------------|
-| [Anomalous .NET runtime loading for fileless payload](../content/standalone-content-anomalous-.net-runtime-loading-for-fileless-payload-2df3fa1f-d573-4e0a-82f2-da62d3f2973f-299463cb.md) |
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [Anomalous .NET runtime loading for fileless payload](../content/standalone-content-anomalous-.net-runtime-loading-for-fileless-payload-2df3fa1f-d573-4e0a-82f2-da62d3f2973f-299463cb.md) | `InitiatingProcessSHA1 !in "<Legit_SHA1_1>,<Legit_SHA1_2>"`<br>`InitiatingProcessVersionInfoCompanyName !in "Microsoft Corporation,Google LLC,Google Inc,Cisco Systems, Inc.,Intel Corporation"` |
+| [IIS module installed via registration, config change, a DLL written by w3wp.exe, or an unusual DLL load (T1505.004)](../content/standalone-content-iis-module-installed-via-registration,-config-change,-a-dll-written-by-w3wp.exe,-or-a-3a6a1215-b682-469d-b72a-82c3c135070a-ee801448.md) | `ActionType in "FileCreated,FileModified,FileRenamed"` |
 
 **GitHub Only:**
 
@@ -164,7 +165,7 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Abuse.ch Recent Threat Feed](../content/github-only-abuse.ch-recent-threat-feed-2bcdf59a-679d-4585-93e7-f14d674de205-f83323a5.md) |  |
 | [Abuse.ch Recent Threat Feed (1)](../content/github-only-abuse.ch-recent-threat-feed-1-8bd9e7c0-82b9-43b4-b58e-53d1ee6d9180-d82c3247.md) |  |
-| [Baseline Comparison](../content/github-only-baseline-comparison-4d17ae75-87e8-4272-9aec-16448b1430bc-6e7e6931.md) | `ActionType == "PowerShellCommand"` |
+| [Baseline Comparison](../content/github-only-baseline-comparison-4d17ae75-87e8-4272-9aec-16448b1430bc-6e7e6931.md) |  |
 | [Detect PowerShell v2 Downgrade](../content/github-only-detect-powershell-v2-downgrade-70c41ff4-b95a-43a3-8fb5-794ed69be100-f267821b.md) | `InitiatingProcessFileName == "powershell.exe"` |
 | [Rare-process-as-a-service](../content/github-only-rare-process-as-a-service-a60ac80f-dce6-43ec-b102-9ae8c094d5dc-8648e4a1.md) |  |
 | [Suspicious Image Load related to IcedId](../content/github-only-suspicious-image-load-related-to-icedid-b64c8a59-94ad-4659-b95e-36238312da5c-ab8f04b9.md) | `InitiatingProcessFileName in "regsvr32.exe,rundll32.exe"` |
@@ -174,7 +175,7 @@ This table is ingested by the following connectors:
 | [fireeye-red-team-tools-HASHs [Nobelium]](../content/github-only-fireeye-red-team-tools-hashs-[nobelium]-3e9ac786-134c-4917-99bd-4a7ce01049ab-cc118b80.md) |  |
 | [locate-dll-loaded-in-memory[Nobelium]](../content/github-only-locate-dll-loaded-in-memory[nobelium]-bfea1fee-aa17-467d-b285-932d5a45ca53-34f871d8.md) |  |
 | [rare_sch_task_with_activity](../content/github-only-rare-sch-task-with-activity-ce76992a-8cd6-4605-9f45-cde9aae87244-3f342058.md) |  |
-| [regsvr32-rundll32-abnormal-image-loads](../content/github-only-regsvr32-rundll32-abnormal-image-loads-69eb9fb7-fe0d-4c34-8c81-3a828fc12abd-b77ab5f2.md) | `ActionType in "FileCreated,FileRenamed"` |
+| [regsvr32-rundll32-abnormal-image-loads](../content/github-only-regsvr32-rundll32-abnormal-image-loads-69eb9fb7-fe0d-4c34-8c81-3a828fc12abd-b77ab5f2.md) |  |
 | [regsvr32-rundll32-image-loads-abnormal-extension](../content/github-only-regsvr32-rundll32-image-loads-abnormal-extension-f24f6403-cba0-4f3c-9f88-28782b9ea39a-555df071.md) |  |
 
 ### Workbooks (3)
@@ -192,30 +193,27 @@ This table is ingested by the following connectors:
 | [MicrosoftDefenderForEndPoint](../content/github-only-microsoftdefenderforendpoint-ac005534.md) |  |
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
 
-## Selection Criteria Summary (8 criteria, 10 total references)
+## Selection Criteria Summary (6 criteria, 8 total references)
 
-References by type: 0 connectors, 10 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 8 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `InitiatingProcessFileName in "regsvr32.exe,rundll32.exe"` | - | 2 | - | - | **2** |
 | `InitiatingProcessFileName == "spoolsv.exe"` | - | 2 | - | - | **2** |
-| `ActionType in "FileCreated,FileModified"` | - | 1 | - | - | **1** |
+| `ActionType in "FileCreated,FileModified,FileRenamed"` | - | 1 | - | - | **1** |
 | `InitiatingProcessSHA1 !in "<Legit_SHA1_1>,<Legit_SHA1_2>"`<br>`InitiatingProcessVersionInfoCompanyName !in "Microsoft Corporation,Google LLC,Google Inc,Cisco Systems, Inc.,Intel Corporation"` | - | 1 | - | - | **1** |
-| `ActionType in "FileCreated,FileRenamed"` | - | 1 | - | - | **1** |
 | `InitiatingProcessFileName == "powershell.exe"` | - | 1 | - | - | **1** |
-| `ActionType == "PowerShellCommand"` | - | 1 | - | - | **1** |
 | `InitiatingProcessCommandLine has ".jpg"`<br>`InitiatingProcessFileName == "regsvr32.exe"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **10** | **0** | **0** | **10** |
+| **Total** | **0** | **8** | **0** | **0** | **8** |
 
 ### ActionType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `FileCreated` | - | 2 | - | - | **2** |
+| `FileCreated` | - | 1 | - | - | **1** |
 | `FileModified` | - | 1 | - | - | **1** |
 | `FileRenamed` | - | 1 | - | - | **1** |
-| `PowerShellCommand` | - | 1 | - | - | **1** |
 
 ### InitiatingProcessCommandLine
 

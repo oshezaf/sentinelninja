@@ -6,7 +6,7 @@
 
 ---
 
-Detects high severity mobile threats from Lookout Mobile Risk API v2 with enhanced threat intelligence and device context. This rule leverages the comprehensive v2 field set to provide detailed threat classification, risk assessment, and device compliance status for improved security monitoring.
+Detects open high severity mobile threats reported by the Lookout Mobile Risk API v2, including malicious applications, OS and configuration risks, network threats and web content threats. Each threat is alerted once per ingestion window with the affected device, user, file hash and URL mapped as entities.
 
 | Attribute | Value |
 |:----------|:------|
@@ -18,7 +18,7 @@ Detects high severity mobile threats from Lookout Mobile Risk API v2 with enhanc
 | **Kind** | Scheduled |
 | **Tactics** | Discovery, DefenseEvasion, Persistence, PrivilegeEscalation |
 | **Techniques** | T1424, T1418, T1629, T1630 |
-| **Required Connectors** | [LookoutAPI](../connectors/lookoutapi.md) |
+| **Required Connectors** | [LookoutStreaming_Definition](../connectors/lookoutstreaming-definition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Lookout/Analytic%20Rules/LookoutThreatEventV2.yaml) |
 
 ## Tables Used

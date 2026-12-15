@@ -55,7 +55,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (16)
+## Content Items Using This Table (17)
 
 ### Analytic Rules (13)
 
@@ -77,7 +77,7 @@ This table is ingested by the following connectors:
 | [Mimecast Targeted Threat Protection - Impersonation Protect](../content/mimecast-mimecast-targeted-threat-protection-impersonation-protect-c048fa06-0d50-4626-ae82-a6cea812d9c4-4b305002.md) |  |
 | [Mimecast Targeted Threat Protection - URL Protect](../content/mimecast-mimecast-targeted-threat-protection-url-protect-952faed4-c6a6-4873-aeb9-b348e9ce5aba-ebe7c38c.md) |  |
 
-### Workbooks (3)
+### Workbooks (4)
 
 **In solution [Mimecast](../solutions/mimecast.md):**
 
@@ -86,6 +86,12 @@ This table is ingested by the following connectors:
 | [Mimecast_Audit_Workbook](../content/mimecast-mimecast-audit-workbook-2c0dd88f.md) |  |
 | [Mimecast_SEG_Workbook](../content/mimecast-mimecast-seg-workbook-c2026bf1.md) |  |
 | [Mimecast_TTP_Workbook](../content/mimecast-mimecast-ttp-workbook-c40cabd0.md) |  |
+
+**In solution [MimecastEvents-CCF](../solutions/mimecastevents-ccf.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [MimecastSecurityEventsDashboard](../content/mimecastevents-ccf-mimecastsecurityeventsdashboard-53af9c53.md) |  |
 
 ## Parsers Using This Table (7)
 

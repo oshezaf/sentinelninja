@@ -16,8 +16,8 @@ The collection method for these connectors could not be automatically determined
 
 | Metric | Count |
 |:-------|------:|
-| Total Connectors | **51** |
-| Active | 35 |
+| Total Connectors | **48** |
+| Active | 32 |
 | Deprecated 🚫 | 1 |
 | Unpublished ⚠️ | 15 |
 
@@ -40,7 +40,6 @@ The collection method for these connectors could not be automatically determined
 | [CITRIX SECURITY ANALYTICS](../connectors/citrix.md) ⚠️ 🔶 | CITRIX | 4 | [Citrix Analytics for Security](../solutions/citrix-analytics-for-security.md) |
 | [Cognni](../connectors/cognnisentineldataconnector.md) 🔶 | Cognni | 1 | [Cognni](../solutions/cognni.md) |
 | [Cribl](../connectors/cribl.md) 🔶 | Cribl | 4 | [Cribl](../solutions/cribl.md) |
-| [Cybereinforce Threat Enforcement (CTE)](../connectors/cybereinforce-cte.md) ⚠️ | Cybeurope | 1 | [Cybereinforce](../solutions/cybereinforce.md) |
 | [Cynerio Security Events](../connectors/cyneriosecurityevents.md) 🔶 | Cynerio | 1 | [Cynerio](../solutions/cynerio.md) |
 | [Darktrace Connector for Microsoft Sentinel REST API (Legacy)](../connectors/darktracerestconnector.md) 🔶 | Darktrace | 1 | [Darktrace](../solutions/darktrace.md) |
 | [Datawiza DAP](../connectors/datawizadapsolution.md) 🔶 | Datawiza | 1 | [Datawiza](../solutions/datawiza.md) |
@@ -53,7 +52,6 @@ The collection method for these connectors could not be automatically determined
 | [Garrison ULTRA Remote Logs](../connectors/garrisonultraremotelogs.md) | Garrison | 1 | [Garrison ULTRA](../solutions/garrison-ultra.md) |
 | [Infoblox IQ for Threat Defense Insight Data Connector via REST API](../connectors/infobloxsocinsightsdataconnector-api.md) | Infoblox | 1 | [Infoblox](../solutions/infoblox.md) |
 | [InfoSecGlobal Data Connector](../connectors/infosecdataconnector.md) 🔶 | InfoSecGlobal | 1 | [AgileSec Analytics Connector](../solutions/agilesec-analytics-connector.md) |
-| [MailGuard 365](../connectors/mailguard365.md) 🔶 | MailGuard365 | 1 | [MailGuard 365](../solutions/mailguard-365.md) |
 | [Microsoft Exchange HTTP Proxy Logs](../connectors/esi-opt7exchangehttpproxylogs.md) 🔶 | Microsoft | 1 | [Microsoft Exchange Security - Exchange On-Premises](../solutions/microsoft-exchange-security-exchange-on-premises.md) |
 | [Microsoft Exchange Message Tracking Logs](../connectors/esi-opt6exchangemessagetrackinglogs.md) 🔶 | Microsoft | 1 | [Microsoft Exchange Security - Exchange On-Premises](../solutions/microsoft-exchange-security-exchange-on-premises.md) |
 | [Microsoft Sentinel for SAP](../connectors/microsoftsentinelsap.md) ➕ 🔶 | Microsoft | 4 | [SAP](../solutions/sap.md) |
@@ -69,9 +67,8 @@ The collection method for these connectors could not be automatically determined
 | [SenservaPro (Preview)](../connectors/senservapro.md) ⚠️ 🔶 | Senserva | 1 | [SenservaPro](../solutions/senservapro.md) |
 | [Sevco Platform - Devices](../connectors/sevcodevices.md) ⚠️ 🔶 | Sevco Security | 1 | [SevcoSecurity](../solutions/sevcosecurity.md) |
 | [SINEC Security Guard](../connectors/ssg.md) ⚠️ | Siemens AG | 1 | [SINEC Security Guard](../solutions/sinec-security-guard.md) |
-| [Sonrai Data Connector](../connectors/sonraidataconnector.md) 🔶 | Sonrai | 1 | [SonraiSecurity](../solutions/sonraisecurity.md) |
 | [Sophos Cloud Optix](../connectors/sophoscloudoptix.md) ⚠️ 🔶 | Sophos | 1 | [Sophos Cloud Optix](../solutions/sophos-cloud-optix.md) |
-| [Squadra Technologies secRMM](../connectors/squadratechnologiessecrmm.md) 🔶 | Squadra Technologies | 1 | [Squadra Technologies SecRmm](../solutions/squadra-technologies-secrmm.md) |
+| [Squadra Technologies secRMM](../connectors/squadratechnologiessecrmm.md) ⚠️ 🔶 | Squadra Technologies | 1 | [Squadra Technologies SecRmm](../solutions/squadra-technologies-secrmm.md) |
 | [StealthTalk Anomalous Authentication](../connectors/stealthtalkanomalousauth.md) | StealthTalk | 1 | [StealthTalk](../solutions/stealthtalk.md) |
 | [Symantec Integrated Cyber Defense Exchange](../connectors/symantec.md) 🔶 | Symantec | 1 | [Symantec Integrated Cyber Defense](../solutions/symantec-integrated-cyber-defense.md) |
 | [Talon Insights](../connectors/talonlogs.md) 🔶 | Talon Security | 1 | [Talon](../solutions/talon.md) |

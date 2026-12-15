@@ -16,12 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com/](https://support.microsoft.com/) |
 | **Categories** | Identity,Security - Automation (SOAR) |
-| **Version** | 3.3.20 |
+| **Version** | 3.3.23 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-05-16 |
-| **Last Updated** | 2026-10-27 |
+| **Last Updated** | 2026-12-03 |
 | **Solution Folder** | [Microsoft Entra ID](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Microsoft%20Entra%20ID) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-azureactivedirectory) · Rating: ★★☆☆☆ 2.2/5 (4 ratings) · Popularity: 🟢 High (94%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-azureactivedirectory) · Rating: ★★☆☆☆ 2.2/5 (4 ratings) · Popularity: 🟢 High (87%) |
 
 The [Microsoft Entra ID](https://docs.microsoft.com/azure/active-directory/fundamentals/active-directory-whatis)  solution for Microsoft Sentinel enables you to ingest Microsoft Entra ID [Audit](https://docs.microsoft.com/azure/active-directory/reports-monitoring/concept-audit-logs), [Sign-in](https://docs.microsoft.com/azure/active-directory/reports-monitoring/concept-sign-ins), [Provisioning](https://docs.microsoft.com/azure/active-directory/reports-monitoring/concept-provisioning-logs), [Risk Events and Risky User/Service Principal](https://docs.microsoft.com/azure/active-directory/identity-protection/howto-identity-protection-investigate-risk#risky-users) logs using Diagnostic Settings into Microsoft Sentinel.
 
@@ -195,6 +195,9 @@ This solution includes **89 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                                                                                                                                         |
 | ----------- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 3.3.23      | 30-11-2026                     | Fixed Microsoft Graph validation errors in **XDR Detections** (`NRT_AuthenticationMethodsChangedforVIPUsers.yaml` and `NewOnmicrosoftDomainAdded.yaml`) by removing unsupported schedule lookback and replacing incomplete DNS entity mapping with `DNSDomainName` in `customDetails`, and updated 6 `NRT_*` **XDR Detections** to `PT1H` frequency where `mv-apply` or `mv-expand` is used. |
+| 3.3.22      | 26-11-2026                     | Fixed case-sensitive guest matching in the **External guest invitation followed by Microsoft Entra ID PowerShell signin** **Analytic Rule** and its XDR Detection copy. |
+| 3.3.21      | 18-11-2026                     | Corrected the required data type of the **Account Created and Deleted in Short Timeframe** **Analytic Rule** and its XDR Detection copy from SigninLogs to AuditLogs. Corrected the **XDR Detection** schedule lookback property and MITRE subtechnique mappings. |
 | 3.3.20      | 25-10-2026                     | Added 74 Defender XDR Custom Detections and 2 Defender XDR Workbooks (`AzureActiveDirectoryAuditLogs` and `AzureActiveDirectorySignins`). Updated **Analytic Rules** metadata and **Workbook** (`ConditionalAccessSISM`, `AzureActiveDirectoryAuditLogs`, and `AzureActiveDirectorySignins`) parameters. |
 | 3.3.19      | 05-10-2026                     | Fixed OAuth scope parsing for **Suspicious application consent for offline access** **Analytic Rule**. |
 | 3.3.18      | 28-09-2026                     | Updated the **analytical rule** configuration. |

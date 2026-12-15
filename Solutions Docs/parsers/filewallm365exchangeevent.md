@@ -13,8 +13,8 @@
 | Title | Parser for Exchange events |
 | Location | Solution |
 | Solution | [Filewall for Microsoft 365](../solutions/filewall-for-microsoft-365.md) |
-| Version | 1.0.0 |
-| Last Updated | 2026-01-01 |
+| Version | 1.1.0 |
+| Last Updated | 2026-10-26 |
 | Category | Microsoft Sentinel Parser |
 | File Type | .yaml |
 | Source | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Filewall%20for%20Microsoft%20365/Parsers/FilewallM365ExchangeEvent.yaml) |

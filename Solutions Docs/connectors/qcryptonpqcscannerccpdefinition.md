@@ -18,6 +18,7 @@
 | **DCR Definition Files** | [QCryptonPQCScanner_DCR.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/QCryptonPQCScanner/Data%20Connectors/QCryptonPQCScanner_CCF/QCryptonPQCScanner_DCR.json) |
 | **CCF Configuration** | [QCryptonPQCScanner_PollingConfig.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/QCryptonPQCScanner/Data%20Connectors/QCryptonPQCScanner_CCF/QCryptonPQCScanner_PollingConfig.json) |
 | **CCF Capabilities** | `APIKey`, `Paging` |
+| **Microsoft Learn** | [View on Learn](https://learn.microsoft.com/azure/sentinel/data-connectors-reference#qcrypton-pqc-scanner-via-codeless-connector-framework) |
 
 The [QCrypton PQC Scanner](https://www.qcrypton.com/) data connector provides the capability to ingest post-quantum cryptography readiness findings from your Azure environment into Microsoft Sentinel through the QCrypton API. Findings include Key Vault key posture (RSA/ECC vs. PQ-hybrid), TLS certificate signature algorithms on public endpoints, Storage Account and App Service TLS configuration, and CMK provenance.
 
@@ -27,7 +28,7 @@ This connector ingests data into the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`PQReadiness_CL`](../tables/pqreadiness-cl.md) | ? | ✓ | ? |
+| [`PQReadiness_CL`](../tables/pqreadiness-cl.md) | ✗ | ✓ | ✗ |
 
 > 💡 **Tip:** Tables with Ingestion API support allow data ingestion via the [Azure Monitor Data Collector API](https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview), which also enables custom transformations during ingestion.
 
@@ -37,7 +38,7 @@ This connector ingests data into the following tables:
 - **Workspace** (Workspace): Read and Write permissions are required.
 
 **Custom Permissions:**
-- **QCrypton API Key**: A QCrypton PQC Scanner API key is required. Obtain one from the [QCrypton Portal](https://portal.qcrypton.com).
+- **QCrypton API Key**: A QCrypton PQC Scanner API key is required. Obtain one from the [QCrypton Portal](https://www.qcrypton.com).
 
 ## Setup Instructions
 
@@ -46,7 +47,7 @@ This connector ingests data into the following tables:
 **1. Connect QCrypton PQC Scanner to Microsoft Sentinel**
 This connector polls the QCrypton PQC Scanner API to retrieve post-quantum cryptography readiness findings and ingest them into the **PQReadiness_CL** table in your Log Analytics workspace.
 #### 1. API Key
-Obtain your QCrypton API key from the [QCrypton Portal](https://portal.qcrypton.com). Navigate to **Settings > API Keys** and generate a key with read access to scan findings.
+Obtain your QCrypton API key from the [QCrypton Portal](https://www.qcrypton.com). Navigate to **Settings > API Keys** and generate a key with read access to scan findings.
 #### 2. API Server URL
 Enter the base URL of your QCrypton API server. The default is `https://api.qcrypton.com`. If you use a dedicated or regional instance, enter the URL provided by QCrypton.
 - **QCrypton API Key**: (password field)

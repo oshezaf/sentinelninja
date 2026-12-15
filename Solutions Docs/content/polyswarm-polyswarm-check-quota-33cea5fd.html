@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PolySwarm - Check Quota &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="polyswarm---check-quota">PolySwarm - Check Quota</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<p>Reads PolySwarm account features and remaining API and sandbox uses from GET /v3/public/accounts and always comments on the incident with used, limit, remaining and percent remaining for API calls and sandbox detonations, adding a marked warning when either is below the configured threshold. Modelled on ReversingLabs-CheckQuota.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Playbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/polyswarm.html">PolySwarm</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm/Playbooks/PolySwarm-CheckQuota/azuredeploy.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="logic-app-connectors">Logic App Connectors</h2>
+<p>This playbook uses <strong>3</strong> Logic App connectors / built-in actions:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector / Action</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:center">Connections</th>
+  <th style="text-align:center">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">6</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-keyvault.html"><code>keyvault</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/builtin-http.html"><code>http</code></a></td>
+  <td style="text-align:left">Built-in</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">1</td>
+</tr>
+</tbody>
+</table>
+<details><summary>Action parameters (URLs, paths, function IDs)</summary>
+
+<h4 id="azuresentinel"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Add_quota_comment_to_incident</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_quota_comment_to_incident_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_quota_check_failed_comment_to_incident</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_quota_check_failed_comment_to_incident_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_key_retrieval_failed_comment_to_incident</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_key_retrieval_failed_comment_to_incident_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="keyvault"><a href="../logic-apps/managed-keyvault.html"><code>keyvault</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_PolySwarm_API_Key</td>
+  <td style="text-align:left">get</td>
+  <td style="text-align:left"><code>[concat('/secrets/@{encodeURIComponent(''', parameters('KeyVaultSecretName'), ''')}/value')]</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="http"><a href="../logic-apps/builtin-http.html"><code>http</code></a> (Built-in)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_PolySwarm_account</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('PolySwarmApiBaseUrl')}/public/accounts</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm/Playbooks/PolySwarm-CheckQuota/readme.md">PolySwarm-CheckQuota/readme.md</a></em></p>
+</blockquote>
+<h1 id="polyswarm-checkquota">PolySwarm-CheckQuota</h1>
+<p>Reads PolySwarm account features and remaining API and sandbox uses
+(<code>GET /v3/public/accounts</code>) and always comments on the incident with how much API and
+sandbox quota is used, the limit, how much remains and the percent remaining. A clearly
+marked warning is added when either is below a configured threshold. Matters because
+sandbox detonations are metered: you see the usage and are warned before a quota is
+exhausted rather than after a submission fails.</p>
+<p>File: <code>Playbooks/PolySwarm-CheckQuota/azuredeploy.json</code>, Microsoft Sentinel
+incident-triggered.</p>
+<h2 id="summary">Summary</h2>
+<p>Reads the PolySwarm API key from Key Vault, calls <code>GET /v3/public/accounts</code>, and posts a
+comment on the triggering incident every run. For daily API calls it reports used, limit,
+remaining and percent remaining (from <code>daily_api_limit</code> and <code>daily_api_remaining</code>). For
+sandbox detonations it reports the same for each metered sandbox feature (from
+<code>base_uses</code> and <code>remaining_uses</code>). It also shows the account's current usage window
+(<code>window_start</code> to <code>window_end</code>). If either quota is at or below its percentage threshold,
+the comment adds a bold WARNING line.</p>
+<p>The account response has no &quot;used&quot; field, so used is calculated as limit minus remaining.
+The response also has no separate reset time; the usage window dates are shown as returned.</p>
+<p>Unmetered plans: if the limit is missing, zero, or remaining is -1, the API line says
+&quot;unmetered on this plan (no limit reported)&quot; and no used figure, percentage or warning is
+produced. Sandbox is handled separately: if no sandbox feature has a positive <code>base_uses</code>
+it reports sandbox as unmetered, and never divides by a missing or zero limit.</p>
+<p>Revision 2: HTTP 204 with an empty body from the account call is reported as no account record
+and is never parsed.</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<ul>
+<li>A Microsoft Sentinel workspace, and permission to deploy Logic Apps and assign RBAC
+roles.</li>
+<li>A PolySwarm API key stored as a secret in an Azure Key Vault.</li>
+</ul>
+<h2 id="parameters">Parameters</h2>
+<table>
+<thead>
+<tr>
+  <th>Parameter</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>PlaybookName</code></td>
+  <td>Defaults to <code>PolySwarm-CheckQuota</code>.</td>
+</tr>
+<tr>
+  <td><code>KeyVaultName</code></td>
+  <td>No default; required.</td>
+</tr>
+<tr>
+  <td><code>KeyVaultSecretName</code></td>
+  <td>Default <code>PolySwarmApiKey</code>.</td>
+</tr>
+<tr>
+  <td><code>PolySwarmApiBaseUrl</code></td>
+  <td>Default <code>https://api.polyswarm.network/v3</code>.</td>
+</tr>
+<tr>
+  <td><code>ApiQuotaWarningThresholdPercent</code></td>
+  <td>Default <code>20</code>. Warn when remaining API quota falls below this percentage.</td>
+</tr>
+<tr>
+  <td><code>SandboxQuotaWarningThresholdPercent</code></td>
+  <td>Default <code>20</code>. Warn when remaining sandbox quota falls below this percentage.</td>
+</tr>
+<tr>
+  <td><code>SandboxFeatureTagFilter</code></td>
+  <td>Default <code>sandbox</code>. The account-features tag this playbook reads to find the sandbox quota entry.</td>
+</tr>
+<tr>
+  <td><code>SolutionVersion</code></td>
+  <td>Default <code>3.0.0</code>. The solution version sent in the User-Agent header on every PolySwarm call. Leave it as it is.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="post-deployment-steps">Post-deployment steps</h2>
+<ol>
+<li>Grant this playbook's managed identity <strong>Key Vault Secrets User</strong> on the Key Vault
+named in <code>KeyVaultName</code>.</li>
+<li>Assign the <strong>Microsoft Sentinel Responder</strong> role on the resource group (or
+workspace) to the same managed identity.</li>
+<li>Authorize the Microsoft Sentinel and Key Vault API connections if they show as
+unauthorized.</li>
+<li>Attach the playbook to an automation rule triggered on incident creation. This
+playbook is Sentinel incident-triggered, not on a recurrence schedule; to check
+quota on a regular cadence independent of real incidents, attach it to an
+automation rule that runs against a scheduled synthetic incident, or trigger it
+manually.</li>
+</ol>
+<h2 id="what-the-comment-looks-like">What the comment looks like</h2>
+<p>On an unmetered account (the lab account, which reports a daily limit of 0 and no metered
+sandbox feature) the comment reads:</p>
+<pre><code>PolySwarm quota check
+API calls: unmetered on this plan (no limit reported).
+Sandbox detonations: unmetered on this plan (no limit reported).
+Usage window: 2026-10-18T10:54:51+00:00 to 2026-11-17T10:54:51+00:00 (UTC).
+</code></pre>
+<p>On a metered account each line carries the figures, for example:</p>
+<pre><code>API calls: 360 used of 1000, 640 remaining (64% remaining).
+Sandbox detonations: sandbox_request: 5 used of 50, 45 remaining (90% remaining).
+</code></pre>
+<p>The comment as it appears on an incident:</p>
+<p><img src="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm/Playbooks/PolySwarm-CheckQuota/images/quota-comment.png" alt="A PolySwarm quota check comment on an incident" /></p>
+<p>When below threshold, a line such as <code>WARNING: daily API quota is low (150 of 1000 calls remaining).</code> is appended. The metered and low-quota wording is covered by unit tests
+against recorded response shapes; it has not yet been seen on a live metered account,
+because the account used for testing has no quota limit.</p>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<p>See <code>README.md</code>, &quot;Troubleshooting&quot;, for symptoms shared across every playbook.</p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="playbooks.html">Back to Playbooks</a> · <a href="../solutions/polyswarm.html">Back to PolySwarm</a></p>
+
+</div>
+
+</body>
+</html>

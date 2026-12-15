@@ -61,6 +61,10 @@
   <td style="text-align:left"><strong>CCF Capabilities</strong></td>
   <td style="text-align:left"><code>APIKey</code>, <code>Paging</code></td>
 </tr>
+<tr>
+  <td style="text-align:left"><strong>Microsoft Learn</strong></td>
+  <td style="text-align:left"><a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference#qcrypton-pqc-scanner-via-codeless-connector-framework">View on Learn</a></td>
+</tr>
 </tbody>
 </table>
 <p>The <a href="https://www.qcrypton.com/">QCrypton PQC Scanner</a> data connector provides the capability to ingest post-quantum cryptography readiness findings from your Azure environment into Microsoft Sentinel through the QCrypton API. Findings include Key Vault key posture (RSA/ECC vs. PQ-hybrid), TLS certificate signature algorithms on public endpoints, Storage Account and App Service TLS configuration, and CMK provenance.</p>
@@ -78,9 +82,9 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../tables/pqreadiness-cl.html"><code>PQReadiness_CL</code></a></td>
-  <td style="text-align:center">?</td>
+  <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">?</td>
+  <td style="text-align:center">✗</td>
 </tr>
 </tbody>
 </table>
@@ -94,7 +98,7 @@
 </ul>
 <p><strong>Custom Permissions:</strong></p>
 <ul>
-<li><strong>QCrypton API Key</strong>: A QCrypton PQC Scanner API key is required. Obtain one from the <a href="https://portal.qcrypton.com">QCrypton Portal</a>.</li>
+<li><strong>QCrypton API Key</strong>: A QCrypton PQC Scanner API key is required. Obtain one from the <a href="https://www.qcrypton.com">QCrypton Portal</a>.</li>
 </ul>
 <h2 id="setup-instructions">Setup Instructions</h2>
 <blockquote>
@@ -103,7 +107,7 @@
 <p><strong>1. Connect QCrypton PQC Scanner to Microsoft Sentinel</strong>
 This connector polls the QCrypton PQC Scanner API to retrieve post-quantum cryptography readiness findings and ingest them into the <strong>PQReadiness_CL</strong> table in your Log Analytics workspace.</p>
 <h4 id="1-api-key">1. API Key</h4>
-<p>Obtain your QCrypton API key from the <a href="https://portal.qcrypton.com">QCrypton Portal</a>. Navigate to <strong>Settings &gt; API Keys</strong> and generate a key with read access to scan findings.</p>
+<p>Obtain your QCrypton API key from the <a href="https://www.qcrypton.com">QCrypton Portal</a>. Navigate to <strong>Settings &gt; API Keys</strong> and generate a key with read access to scan findings.</p>
 <h4 id="2-api-server-url">2. API Server URL</h4>
 <p>Enter the base URL of your QCrypton API server. The default is <code>https://api.qcrypton.com</code>. If you use a dedicated or regional instance, enter the URL provided by QCrypton.</p>
 <ul>

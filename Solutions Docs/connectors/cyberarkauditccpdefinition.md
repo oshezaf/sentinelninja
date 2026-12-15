@@ -94,6 +94,9 @@ Follow the steps below to integrate Microsoft Sentinel with Idira Audit and enab
 - **Audit Query Filter Action (Optional)**: e.g. {"op":"include","params":["cloud.core.login","cloud.core.mfasummary"]}
 - **Audit Query Filter Application Code (Optional)**: e.g. {"op":"include","params":["IDP","CMS"]}
 - **Audit Query Filter Audit Type (Optional)**: e.g. {"op":"include","params":["Failure"]}
+- **Disable usage reporting** (select)
+  - No
+  - Yes
 - **OAuth Configuration**:
   - Oauth Username
   - Oauth Password

@@ -21,7 +21,7 @@
 | **First Published** | 2026-03-01 |
 | **Last Updated** | 2026-09-11 |
 | **Solution Folder** | [SemperisLightning](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SemperisLightning) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/semperis.azure-sentinel-solution-semperislightning) · Popularity: ⚪ Very Low (0%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/semperis.azure-sentinel-solution-semperislightning) · Popularity: 🟡 Low (25%) |
 
 This solution includes two data connectors for Semperis Lightning: a Function App connector that pulls data and uploads it into the selected Log Analytics workspace via the Azure Log Ingestion API, and a Codeless Connector Framework (CCF) connector that deploys REST API pollers to ingest data directly, with support for onboarding multiple Semperis Lightning environments independently.
 

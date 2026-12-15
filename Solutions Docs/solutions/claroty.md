@@ -14,12 +14,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Internet of Things (IoT),Security - Others |
-| **Version** | 3.0.3 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2021-10-23 |
-| **Last Updated** | 2026-06-16 |
+| **Last Updated** | 2026-11-03 |
 | **Solution Folder** | [Claroty](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Claroty) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-claroty) · Rating: ★★★★★ 5.0/5 (1 ratings) · Popularity: 🟡 Low (29%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-claroty) · Rating: ★★★★★ 5.0/5 (1 ratings) · Popularity: 🔵 Medium (64%) |
 | **Pre-requisites** | [Common Event Format](common-event-format.md) |
 
 The [Claroty](https://claroty.com/) solution for Microsoft Sentinel enables ingestion of  [Continuous Threat Detection](https://claroty.com/resources/datasheets/continuous-threat-detection) and [Secure Remote Access](https://claroty.com/industrial-cybersecurity/sra) events into Microsoft Sentinel. 
@@ -122,6 +122,7 @@ This solution includes **22 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                             |
 | ----------- | ------------------------------ | ---------------------------------------------- |
+| 3.2.2       | 28-10-2026                     | Added Defender XDR Custom Detection **Analytic Rules** and migrated **Workbooks** to Defender XDR. |
 | 3.0.5       | 05-05-2026                     | Updated **analytical rule** and **Hunting Queries**.|
 | 3.0.4       | 03-04-2026                     | Fixed typo error in analytical rule            |
 | 3.0.3       | 18-11-2024                     | Removed Deprecated **Data Connectors**         |

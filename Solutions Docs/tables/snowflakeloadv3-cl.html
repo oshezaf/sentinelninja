@@ -31,7 +31,7 @@
 <tbody>
 <tr>
   <td style="text-align:left"><strong>Supports Transformations</strong></td>
-  <td style="text-align:left">✗ No</td>
+  <td style="text-align:left">✓ Yes</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Ingestion API Supported</strong></td>
@@ -39,7 +39,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Lake-Only Ingestion</strong></td>
-  <td style="text-align:left">✗ No (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
+  <td style="text-align:left">✓ Yes (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -66,72 +66,72 @@
 <tr>
   <td style="text-align:left">CatalogId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier of the database containing the target table.</td>
 </tr>
 <tr>
   <td style="text-align:left">CatalogName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Database containing the target table.</td>
 </tr>
 <tr>
   <td style="text-align:left">ErrorCount</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Total number of errors raised while loading the file.</td>
 </tr>
 <tr>
   <td style="text-align:left">ErrorLimit</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Maximum number of errors permitted before the load is aborted.</td>
 </tr>
 <tr>
   <td style="text-align:left">FileName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Path and name of the staged source file that was loaded.</td>
 </tr>
 <tr>
   <td style="text-align:left">FirstErrorCharacterPosition</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Character position within the line where the first error occurred.</td>
 </tr>
 <tr>
   <td style="text-align:left">FirstErrorColName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Target column associated with the first load error.</td>
 </tr>
 <tr>
   <td style="text-align:left">FirstErrorLineNumber</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Line in the source file where the first error occurred.</td>
 </tr>
 <tr>
   <td style="text-align:left">FirstErrorMessage</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Text of the first error raised while loading the file.</td>
 </tr>
 <tr>
   <td style="text-align:left">LastLoadTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time at which loading of the file completed.</td>
 </tr>
 <tr>
   <td style="text-align:left">RowCount</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Number of rows successfully loaded from the file.</td>
 </tr>
 <tr>
   <td style="text-align:left">RowParsed</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Number of rows parsed from the source file, including those that failed to load.</td>
 </tr>
 <tr>
   <td style="text-align:left">SchemaId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier of the schema containing the target table.</td>
 </tr>
 <tr>
   <td style="text-align:left">SchemaName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Schema containing the target table.</td>
 </tr>
 <tr>
   <td style="text-align:left">SnowflakeAccountIdentifier</td>
@@ -141,22 +141,22 @@
 <tr>
   <td style="text-align:left">Status</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Outcome of the load for this file, such as LOADED, LOAD_FAILED or PARTIALLY_LOADED.</td>
 </tr>
 <tr>
   <td style="text-align:left">TableId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier of the target table the staged file was loaded into.</td>
 </tr>
 <tr>
   <td style="text-align:left">TableName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Name of the target table that received the loaded data.</td>
 </tr>
 <tr>
   <td style="text-align:left">TimeGenerated</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time.</td>
 </tr>
 </tbody>
 </table>

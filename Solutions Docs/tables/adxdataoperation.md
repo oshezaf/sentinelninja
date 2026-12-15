@@ -24,7 +24,7 @@ Reference for ADXDataOperation table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Category | string | The category of this log. For this event, it will be DataOperation |
@@ -39,7 +39,7 @@ Reference for ADXDataOperation table in Azure Monitor Logs.
 | Principal | string | The principal that invoked the data operation |
 | RootActivityId | string | The root activity id |
 | RowCount | long | The number of rows ingested |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TableName | string | The name of the table related to this data operation |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The time (UTC) at which this event was generated |

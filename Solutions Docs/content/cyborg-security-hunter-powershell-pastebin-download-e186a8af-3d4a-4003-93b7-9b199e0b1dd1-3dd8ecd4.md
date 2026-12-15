@@ -13,7 +13,7 @@ Detects PowerShell commands downloading and execute code hosted on Pastebin and 
 | **Type** | Hunting Query |
 | **Solution** | [Cyborg Security HUNTER](../solutions/cyborg-security-hunter.md) |
 | **ID** | `e186a8af-3d4a-4003-93b7-9b199e0b1dd1` |
-| **Tactics** | CommandandControl |
+| **Tactics** | CommandAndControl |
 | **Techniques** | T1102 |
 | **Required Connectors** | [SecurityEvent](../connectors/securityevent.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cyborg%20Security%20HUNTER/Hunting%20Queries/PowerShell%20Pastebin%20Download.yaml) |

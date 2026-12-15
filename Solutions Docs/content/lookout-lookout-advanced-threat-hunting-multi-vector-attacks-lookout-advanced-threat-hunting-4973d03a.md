@@ -6,7 +6,7 @@
 
 ---
 
-Identifies devices experiencing multiple threat types within a short timeframe, indicating coordinated attacks
+Identifies devices hit through two or more attack vectors (distinct medium/high threat types and smishing) within the hunting window, indicating a coordinated or multi-stage mobile attack
 
 | Attribute | Value |
 |:----------|:------|
@@ -15,16 +15,16 @@ Identifies devices experiencing multiple threat types within a short timeframe, 
 | **ID** | `lookout-advanced-threat-hunting` |
 | **Tactics** | Discovery, Persistence, DefenseEvasion |
 | **Techniques** | T1057, T1418, T1566 |
-| **Required Connectors** | [LookoutAPI](../connectors/lookoutapi.md) |
+| **Required Connectors** | [LookoutStreaming_Definition](../connectors/lookoutstreaming-definition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Lookout/Hunting%20Queries/LookoutAdvancedThreatHunting.yaml) |
 
 ## Tables Used
 
 This content item queries data from the following tables:
 
-| Table | Transformations | Ingestion API | Lake-Only |
-|:------|:---------------:|:-------------:|:---------:|
-| [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) | ✓ | ✓ | ✓ |
+| Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
+|:------|:-------------|:---------------:|:-------------:|:---------:|
+| [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |  | ✓ | ✓ | ✓ |
 
 ---
 

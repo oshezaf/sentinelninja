@@ -13,7 +13,7 @@ This query hunts for bursty Kerberos service ticket requests against multiple se
 | **Type** | Hunting Query |
 | **Solution** | [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md) |
 | **ID** | `7f7c6e58-8f74-4c0c-913a-b2dfc96f7e21` |
-| **Tactics** | CredentialAccess, LateralMovement, ValidAccounts |
+| **Tactics** | CredentialAccess, LateralMovement, InitialAccess |
 | **Techniques** | T1558.003, T1078.004 |
 | **Required Connectors** | [MicrosoftThreatProtection](../connectors/microsoftthreatprotection.md), [SecurityEvents](../connectors/securityevents.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Hybrid%20Attack%20-%20Cloud%20%26%20Identity/Hunting%20Queries/LateralMovement/kerberoast-followed-by-cloud-signin.yaml) |

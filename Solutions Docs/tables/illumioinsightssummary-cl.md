@@ -23,20 +23,20 @@
 
 **Source:** [Connector definition](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Illumio%20Insight%5CData%20Connectors%5CIllumioInsightsSummaryConnector_CCP/table_IllumioInsightsSummary.json)
 
-| Column Name | Type |
-|:------------|:-----|
-| ComparisonEndDate | string |
-| ComparisonStartDate | string |
-| CreatedAt | long |
-| DataSources | dynamic |
-| IllumioTenantId | string |
-| Persona | string |
-| ReportId | string |
-| ReportPayload | dynamic |
-| SummaryEndDate | string |
-| SummaryStartDate | string |
-| Tags | dynamic |
-| TimeGenerated | datetime |
+| Column Name | Type | Description |
+|:------------|:-----|:------------|
+| ComparisonEndDate | string | Comparision end date for the investigation |
+| ComparisonStartDate | string | Comparision start date for the investigation |
+| CreatedAt | long | Report created time |
+| DataSources | dynamic | Data sources for the report |
+| IllumioTenantId | string | Report tenant id |
+| Persona | string | Report Persona |
+| ReportId | string | Unique Report Identifier |
+| ReportPayload | dynamic | Illumio Insights Agent Threat Report |
+| SummaryEndDate | string | End date for the investigation |
+| SummaryStartDate | string | Start date of the investigation |
+| Tags | dynamic | Report Tags |
+| TimeGenerated | datetime | Ingested Time |
 
 ## Schema References
 

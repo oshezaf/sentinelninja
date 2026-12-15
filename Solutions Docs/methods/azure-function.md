@@ -18,10 +18,10 @@ Azure Functions-based connectors use serverless functions to pull data from exte
 
 | Metric | Count |
 |:-------|------:|
-| Total Connectors | **130** |
-| Active | 77 |
-| Deprecated 🚫 | 33 |
-| Unpublished ⚠️ | 20 |
+| Total Connectors | **131** |
+| Active | 75 |
+| Deprecated 🚫 | 34 |
+| Unpublished ⚠️ | 22 |
 
 ## Connectors Using This Method
 
@@ -43,6 +43,7 @@ Azure Functions-based connectors use serverless functions to pull data from exte
 | [Bitglass](../connectors/bitglass.md) 🔶 | Bitglass | 1 | [Bitglass](../solutions/bitglass.md) |
 | [Bitsight data connector](../connectors/bitsight.md) | BitSight Technologies, Inc. | 11 | [BitSight](../solutions/bitsight.md) |
 | [BloodHound Enterprise Data Connector (using Azure Functions)](../connectors/bloodhoundenterprise.md) | SpecterOps | 6 | [BloodHound Enterprise](../solutions/bloodhound-enterprise.md) |
+| [Censys Supplier Risk (using Azure Functions)](../connectors/censyssrriskeventsfunction.md) ⚠️ | Censys | 1 | [Censys Supplier Risk](../solutions/censys-supplier-risk.md) |
 | [Cisco Cloud Security](../connectors/ciscoumbrelladataconnector.md) 🔶 | Cisco | 22 | [CiscoUmbrella](../solutions/ciscoumbrella.md) |
 | [Cisco Cloud Security (using elastic premium plan)](../connectors/ciscoumbrelladataconnectorelasticpremium.md) 🔶 | Cisco | 22 | [CiscoUmbrella](../solutions/ciscoumbrella.md) |
 | [Cisco Duo Security](../connectors/ciscoduosecurity.md) ⚠️ 🔶 | Cisco | 1 | [CiscoDuoSecurity](../solutions/ciscoduosecurity.md) |
@@ -104,7 +105,6 @@ Azure Functions-based connectors use serverless functions to pull data from exte
 | [PDNS Block Data Connector](../connectors/pdnsblockdataconnector.md) ⚠️ 🔶 | Nominet | 1 | [PDNS Block Data Connector](../solutions/pdns-block-data-connector.md) |
 | [Qualys VM KnowledgeBase](../connectors/qualyskb.md) 🔶 | Qualys | 2 | [Qualys VM Knowledgebase](../solutions/qualys-vm-knowledgebase.md) |
 | [Rapid7 Insight Platform Vulnerability Management Reports](../connectors/insightvmcloudapi.md) 🔶 | Rapid7 | 2 | [Rapid7InsightVM](../solutions/rapid7insightvm.md) |
-| [Rubrik Security Cloud data connector](../connectors/rubriksecuritycloudazurefunctions.md) 🔶 | Rubrik, Inc | 4 | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | [SailPoint IdentityNow](../connectors/sailpointidentitynow.md) ⚠️ 🔶 | SailPoint | 2 | [SailPointIdentityNow](../solutions/sailpointidentitynow.md) |
 | [Semperis Lightning Logs](../connectors/semperislightninglogsazurefunctions.md) | Semperis | 7 | [SemperisLightning](../solutions/semperislightning.md) |
 | [SlashNext Function App](../connectors/slashnextfunctionapp.md) ⚠️ | SlashNext | ? | [SlashNext](../solutions/slashnext.md) |
@@ -113,14 +113,14 @@ Azure Functions-based connectors use serverless functions to pull data from exte
 | [Tenable.io Vulnerability Management](../connectors/tenableioapi.md) 🔶 | Tenable | 2 | [TenableIO](../solutions/tenableio.md) |
 | [TheHive Project - TheHive](../connectors/thehiveprojectthehive.md) ⚠️ 🔶 | TheHive Project | 1 | [TheHive](../solutions/thehive.md) |
 | [Transmit Security Connector](../connectors/transmitsecurity.md) ⚠️ 🔶 | TransmitSecurity | 1 | [TransmitSecurity](../solutions/transmitsecurity.md) |
-| [Trend Micro Cloud App Security](../connectors/trendmicrocas.md) 🔶 | Trend Micro | 2 | [Trend Micro Cloud App Security](../solutions/trend-micro-cloud-app-security.md) |
-| [Trend Vision One](../connectors/trendmicroxdr.md) 🔶 | Trend Micro | 4 | [Trend Micro Vision One](../solutions/trend-micro-vision-one.md) |
+| [Trend Micro Cloud App Security](../connectors/trendmicrocas.md) 🔶 | Trend Micro | 1 | [Trend Micro Cloud App Security](../solutions/trend-micro-cloud-app-security.md) |
+| [TrendAI Vision One™](../connectors/trendmicroxdr.md) 🔶 | Trend Micro | 4 | [Trend Micro Vision One](../solutions/trend-micro-vision-one.md) |
 | [Upwind Catalog Loader (Ingestion API)](../connectors/upwindcatalogloader.md) | Upwind | 1 | [Upwind](../solutions/upwind.md) |
 | [Vectra XDR](../connectors/vectraxdr.md) 🔶 | Vectra | 6 | [Vectra XDR](../solutions/vectra-xdr.md) |
 | [Veeam Data Connector (using Azure Functions)](../connectors/veeamcustomtablesdataconnector.md) | Veeam | 6 | [Veeam](../solutions/veeam.md) |
 | [VirtualMetric Director Proxy](../connectors/virtualmetricdirectorproxy.md) | VirtualMetric | 1 | [VirtualMetric DataStream](../solutions/virtualmetric-datastream.md) |
 | [VMware SD-WAN and SASE Connector](../connectors/vmwaresdwan.md) ⚠️ | VMware by Broadcom | 4 | [VMware SASE](../solutions/vmware-sase.md) |
-| [WithSecure Elements API (Azure Function)](../connectors/withsecureelementsviafunction.md) | WithSecure | 1 | [WithSecureElementsViaFunction](../solutions/withsecureelementsviafunction.md) |
+| [WithSecure Elements API (Azure Function)](../connectors/withsecureelementsviafunction.md) ⚠️ | WithSecure | 1 | [WithSecureElementsViaFunction](../solutions/withsecureelementsviafunction.md) |
 | [Wiz](../connectors/wiz.md) ⚠️ 🔶 | Wiz | 6 | [Wiz](../solutions/wiz.md) |
 | [Wiz for Microsoft Sentinel](../connectors/wizsentinel.md) | Wiz | 3 | [Wiz](../solutions/wiz.md) |
 | [Workplace from Facebook](../connectors/workplacefacebook.md) | Facebook | 1 | [Workplace from Facebook](../solutions/workplace-from-facebook.md) |
@@ -152,6 +152,7 @@ Azure Functions-based connectors use serverless functions to pull data from exte
 | 🚫 [[Deprecated] Proofpoint On Demand Email Security](../connectors/proofpointpod.md) | Proofpoint | 6 | [Proofpoint On demand(POD) Email Security](../solutions/proofpoint-on-demand-pod-email-security.md) |
 | 🚫 [[Deprecated] Proofpoint TAP](../connectors/proofpointtap.md) | Proofpoint | 4 | [ProofPointTap](../solutions/proofpointtap.md) |
 | 🚫 [[DEPRECATED] Qualys Vulnerability Management](../connectors/qualysvulnerabilitymanagement.md) | Qualys | 2 | [QualysVM](../solutions/qualysvm.md) |
+| 🚫 [[DEPRECATED] Rubrik Security Cloud data connector](../connectors/rubriksecuritycloudazurefunctions.md) | Rubrik, Inc | 5 | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | 🚫 [[DEPRECATED] Salesforce Service Cloud](../connectors/salesforceservicecloud.md) | Salesforce | 3 | [Salesforce Service Cloud](../solutions/salesforce-service-cloud.md) |
 | 🚫 [[DEPRECATED] SecurityScorecard Cybersecurity Ratings](../connectors/securityscorecardratingsazurefunctions.md) | SecurityScorecard | 1 | [SecurityScorecard Cybersecurity Ratings](../solutions/securityscorecard-cybersecurity-ratings.md) |
 | 🚫 [[DEPRECATED] SecurityScorecard Factor](../connectors/securityscorecardfactorazurefunctions.md) | SecurityScorecard | 1 | [SecurityScorecard Cybersecurity Ratings](../solutions/securityscorecard-cybersecurity-ratings.md) |

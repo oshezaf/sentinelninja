@@ -66,7 +66,7 @@ This table is ingested by the following connectors:
 
 | Connector | Selection Criteria |
 |:----------|:-------------------|
-| [Rubrik Security Cloud data connector](../connectors/rubriksecuritycloudazurefunctions.md) |  |
+| [[DEPRECATED] Rubrik Security Cloud data connector](../connectors/rubriksecuritycloudazurefunctions.md) |  |
 | [Rubrik Security Cloud Security Events (Push)](../connectors/rubriksecurityeventspush.md) |  |
 
 ---

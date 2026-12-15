@@ -35,7 +35,7 @@ Reference for WindowsEvent table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Channel | string | The channel to which the event was logged. |
@@ -94,7 +94,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (56)
+## Content Items Using This Table (57)
 
 ### Analytic Rules (39)
 
@@ -177,7 +177,7 @@ This table is ingested by the following connectors:
 | [User account created and deleted within 10 mins](../content/standalone-content-user-account-created-and-deleted-within-10-mins-4b93c5af-d20b-4236-b696-a28b8c51407f-630c51ec.md) | `EventID in "4720,4726"` |
 | [User account enabled and disabled within 10 mins](../content/standalone-content-user-account-enabled-and-disabled-within-10-mins-3d023f64-8225-41a2-9570-2bd7c2c4535e-4f6dcffb.md) | `EventID in "4722,4725"` |
 
-### Hunting Queries (14)
+### Hunting Queries (15)
 
 **In solution [Attacker Tools Threat Protection Essentials](../solutions/attacker-tools-threat-protection-essentials.md):**
 
@@ -213,6 +213,7 @@ This table is ingested by the following connectors:
 
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
+| [ASP.NET ViewState forgery - verification failures and IIS worker command execution (stolen machine keys)](../content/standalone-content-asp.net-viewstate-forgery-verification-failures-and-iis-worker-command-execution-stol-66f39391-9c17-4fa7-afc5-af1a522d756b-1e394427.md) |  |
 | [Process accessed LSASS from unbacked memory](../content/standalone-content-process-accessed-lsass-from-unbacked-memory-a1b305af-363b-4b70-a3be-ca54ad3a088c-a8385b0e.md) | `EventData has "UNKNOWN"`<br>`EventData has "lsass.exe"`<br>`EventID == "10"`<br>`Provider == "Microsoft-Windows-Sysmon"` |
 | [Tracking Password Changes](../content/standalone-content-tracking-password-changes-bac44fe4-c0bc-4e90-aa48-2e346fda803f-28bae834.md) |  |
 

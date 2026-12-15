@@ -49,24 +49,52 @@ This connector ingests data into the following tables:
 Follow the instructions to configure the Rapid7 InsightVM connector.
 
 ℹ️ **Note:** This data connector depends on a parsers based on a Kusto Function to work as expected **[InsightVMAssets](https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/Rapid7InsightVM/Parsers/InsightVMAssets.yaml)** and **[InsightVMVulnerabilities](https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/Rapid7InsightVM/Parsers/InsightVMVulnerabilities.yaml)** which is deployed with the Microsoft Sentinel Solution.
+**Important:** The Rapid7 v4 API endpoint may not consistently return all expected logs. To improve results, set the query window with an appropriate buffer beyond your scan interval. For example, if scans run every 60 minutes, set the query window to 75 minutes. The optimal buffer depends on your environment and should be adjusted as needed. We are actively working with the Rapid7 support team to address this API reliability issue.
 
-**1. Configuration steps for Rapid7 Insight VM cloud**
+**2. Existing connections**
+This connector now supports multiple instances. Existing pollers continue running but may not appear in the grid. We recommend disconnecting the old version and connect this new version for proper operation. Verify ingestion by querying the `Rapid7InsightVMCloudAssets` and `Rapid7InsightVMCloudVulnerabilities` tables in Log Analytics.
+
+**3. Rapid7 Insight VM connections**
+
+Add a connection for each Rapid7 instance or account. Each connection has an Assets and a Vulnerabilities row. To remove a whole connection, select both of its rows and delete them. Deleting a row removes only that poller.
+**Connector Management Interface**
+
+This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.
+
+📊 **View Existing Collectors**: A management table displays all currently configured data collectors with the following information:
+- **Connection Alias**
+- **Region**
+- **Data Type**
+- **API Endpoint**
+
+➕ **Add New Collector**: Click the "Add new collector" button to configure a new data collector (see configuration form below).
+
+🔧 **Manage Collectors**: Use the actions menu to delete or modify existing collectors.
+
+> 💡 **Portal-Only Feature**: This configuration interface is only available when viewing the connector in the Microsoft Sentinel portal. You cannot configure data collectors through this static documentation.
+
+**Add Rapid7 Insight VM connection**
+
+*Configure a new connection*
+
+When you click the "Add Connection" button in the portal, a configuration form will open. You'll need to provide:
+
+*Connection settings*
+
+- **Connection Alias** (required): Enter a unique alias for this connection
 [Follow the instructions](https://docs.rapid7.com/insight/managing-platform-api-keys/) to obtain the credentials. 
  1. In Rapid7 InsightVM, generate an **API Key**. 
  2. Note your **Region** and **API Key**.
-- **Region**: us, eu, etc.
-- **API Key**: (password field)
-**Important:** The Rapid7 v4 API endpoint may not consistently return all expected logs. To improve results, set the query window with an appropriate buffer beyond your scan interval. For example, if scans run every 60 minutes, set the query window to 75 minutes. The optimal buffer depends on your environment and should be adjusted as needed. We are actively working with the Rapid7 support team to address this API reliability issue.
-- **Query window (minutes)** (select)
+
+- **Region** (required): us, eu, etc.
+- **API Key** (required): API Key
+- **Query window (minutes)** (required): Select from available options
   - 15 mins
   - 40 mins
   - 1 hour + 15 mins
   - 24 hours + 15 mins
 
-**2. Connect**
-
-Enable the Rapid7 Insight VM connector.
-- Click 'Connect' to establish connection
+> 💡 **Portal-Only Feature**: This configuration form is only available in the Microsoft Sentinel portal.
 
 ---
 

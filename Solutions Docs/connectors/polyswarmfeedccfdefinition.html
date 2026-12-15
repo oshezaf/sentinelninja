@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ PolySwarm Curated Feed &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#connectors" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="polyswarm-curated-feed">⚠️ PolySwarm Curated Feed</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/PolySwarm.svg" alt="" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Connector ID</strong></td>
+  <td style="text-align:left"><code>PolySwarmFeedCCFDefinition</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">PolySwarm</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Used in Solutions</strong></td>
+  <td style="text-align:left"><a href="../solutions/polyswarm.html">PolySwarm</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Collection Method</strong></td>
+  <td style="text-align:left"><a href="../methods/ccf.html">CCF</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Connector Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm/Data%20Connectors/PolySwarmFeed_CCF/PolySwarmFeed_CCF_DataConnectorDefinition.json">PolySwarmFeed_CCF_DataConnectorDefinition.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DCR Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm/Data%20Connectors/PolySwarmFeed_CCF/PolySwarmFeed_CCF_DCR.json">PolySwarmFeed_CCF_DCR.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Configuration</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm/Data%20Connectors/PolySwarmFeed_CCF/PolySwarmFeed_CCF_PollerConfig.json">PolySwarmFeed_CCF_PollerConfig.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Capabilities</strong></td>
+  <td style="text-align:left"><code>Basic</code>, <code>Paging</code></td>
+</tr>
+</tbody>
+</table>
+<p>Brings PolySwarm's curated threat intelligence feed into Microsoft Sentinel as threat indicators, even if you have not set up any PolySwarm hunts.</p>
+<p>Each indicator is a file hash (SHA-256, SHA-1 or MD5) that PolySwarm's engines have convicted. They go into the <a href="https://learn.microsoft.com/azure/azure-monitor/reference/tables/threatintelindicators">ThreatIntelIndicators</a> table, where Microsoft Sentinel's built-in threat intelligence matching, the PolySwarm analytics rules and the hunting queries use them.</p>
+<p>The feed carries the hash, a confidence score and how long the indicator stays valid. If you also want the malware family on every indicator, connect PolySwarm Hunting as well.</p>
+<p><strong>How much data.</strong> This feed is large: about 500,000 indicators a day, roughly 0.5 GB a day, in our tests. Microsoft Sentinel charges for data it ingests, so check <a href="https://azure.microsoft.com/pricing/details/microsoft-sentinel/">Microsoft Sentinel pricing</a> before you connect.</p>
+<h2 id="tables-ingested">Tables Ingested</h2>
+<p>This connector ingests data into the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:left">Selection Criteria</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+  <td style="text-align:left"><code>LastUpdateMethod == &quot;PolySwarm curated feed&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>Tip:</strong> Tables with Ingestion API support allow data ingestion via the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Data Collector API</a>, which also enables custom transformations during ingestion.</p>
+</blockquote>
+<h2 id="permissions">Permissions</h2>
+<p><strong>Resource Provider Permissions:</strong></p>
+<ul>
+<li><strong>Workspace</strong> (Workspace): Read and write permissions are required.</li>
+</ul>
+<p><strong>Custom Permissions:</strong></p>
+<ul>
+<li><strong>A PolySwarm plan that includes the feed</strong>: You need your PolySwarm account number and API key, both in your account settings at polyswarm.network. Your PolySwarm plan must include the feed you choose. If you are not sure which feeds your plan includes, ask PolySwarm support before connecting.</li>
+</ul>
+<h2 id="setup-instructions">Setup Instructions</h2>
+<blockquote>
+<p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
+</blockquote>
+<p><strong>1. Connect the PolySwarm Curated Feed</strong></p>
+<ol>
+<li>Sign in at <a href="https://polyswarm.network">polyswarm.network</a> and open your account settings.</li>
+<li>Copy your <strong>account number</strong> into <strong>PolySwarm Account Number</strong> below.</li>
+<li>Copy your <strong>API key</strong> into <strong>PolySwarm API Key</strong> below.</li>
+<li>In <strong>Feed</strong>, choose the feed your PolySwarm plan includes. If you are not sure, choose the Trust Group 14-day feed.</li>
+<li>Leave <strong>Polling window</strong> at 60 minutes unless you have a reason to change it.</li>
+<li>Select <strong>Connect</strong>.</li>
+</ol>
+<ul>
+<li><strong>PolySwarm Account Number</strong>: Your PolySwarm Team/Account number</li>
+<li><strong>PolySwarm API Key</strong>: (password field)</li>
+<li><strong>Feed</strong> (select)<ul>
+<li>PolySwarm Trust Group, 14-day feed (recommended)</li>
+<li>Ransomware family feed</li>
+<li>Freemium feed</li>
+</ul>
+</li>
+<li><strong>Polling window (minutes)</strong>: 60</li>
+<li>Click 'Connect' to establish connection</li>
+</ul>
+<p><strong>2. What to expect after you connect</strong></p>
+<p><strong>The fields look empty after you connect.</strong> That is normal: Azure never shows a saved key, and the Feed box shows its hint text instead of your choice.</p>
+<p><strong>Connected, nothing yet.</strong> This is normal for the first hour, because the first check runs on the polling window (60 minutes by default). If nothing arrives after that, your plan may not include the feed you chose. Ask PolySwarm support which feeds your plan includes.</p>
+<p><strong>Data arriving.</strong> Run this query in Logs to see the feed:</p>
+<p><code>ThreatIntelIndicators | where SourceSystem == &quot;PolySwarm&quot; and LastUpdateMethod == &quot;PolySwarm curated feed&quot;</code></p>
+<p><strong>Something went wrong.</strong> Usually the account number or API key is wrong. Disconnect, check both, and connect again. To check for errors, turn on health monitoring in your workspace settings, then run this query in Logs:</p>
+<p><code>SentinelHealth | where SentinelResourceType == &quot;Data connector&quot; and SentinelResourceName contains &quot;PolySwarm&quot;</code></p>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: [PolySwarm\Data Connectors\PolySwarmFeed_CCF\readme.md](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm\Data Connectors\PolySwarmFeed_CCF\readme.md)</em></p>
+</blockquote>
+<h1 id="polyswarmfeed_ccf">PolySwarmFeed_CCF</h1>
+<p>A Codeless Connector Framework (CCF) <code>RestApiPoller</code> connector that reads PolySwarm's
+curated indicator feed directly from the PolySwarm TAXII 2.1 server and writes each
+indicator object as a native indicator into Microsoft Sentinel's
+<code>ThreatIntelIndicators</code> table. Intended for accounts without hunts configured, so they
+still get native indicators on day one. Connector id <code>PolySwarmFeedCCFDefinition</code>.
+Requires the <code>taxii</code> entitlement plus the specific feed's own entitlement (for
+example <code>taxii_trustgroup</code>) on your PolySwarm account.</p>
+<p>Files: <code>PolySwarmFeed_CCF_DataConnectorDefinition.json</code>, <code>PolySwarmFeed_CCF_DCR.json</code>,
+<code>PolySwarmFeed_CCF_PollerConfig.json</code>.</p>
+<h2 id="summary">Summary</h2>
+<p>Query indicators from this connector with:</p>
+<pre><code>ThreatIntelIndicators | where SourceSystem == &quot;PolySwarm&quot; and LastUpdateMethod == &quot;PolySwarm curated feed&quot;
+</code></pre>
+<p><code>Pattern</code> is passed through verbatim from the source (already a valid STIX pattern
+string); <code>ObservableKey</code>/<code>ObservableValue</code> are best-effort parsed out of it via a
+regex, with a documented fallback if a future non-hash SCO type does not match.
+Because <code>Pattern</code>/<code>Data</code> (the fields Microsoft's TI matching actually uses) never
+depend on the regex succeeding, a parse miss degrades gracefully instead of dropping
+the indicator. <code>AdditionalFields</code> carries <code>pattern_version, observable_parse_note</code>.</p>
+<h2 id="live-api-facts-this-connectors-design-is-built-on">Live API facts this connector's design is built on</h2>
+<ul>
+<li><strong>Discovery</strong>: <code>GET https://api.polyswarm.network/v3/stix/taxii2/</code>, header
+<code>Accept: application/taxii+json;version=2.1</code>, returns three API roots:
+<code>trustgroup</code>, <code>ransomware</code>, <code>freemium</code>.</li>
+<li><strong>Authentication is HTTP Basic, not the <code>Authorization: &lt;key&gt;</code> header the rest of
+the PolySwarm v3 API uses.</strong> Username is your PolySwarm account/Team number;
+password is the same Team API key. Confirmed live.</li>
+<li><strong>Collections</strong>: each root currently has one collection (<code>trustgroup</code>'s is &quot;14-Day
+Feed&quot;). The collection ids are the same on every account (measured
+2026-10-16 with two accounts), so the Feed dropdown carries <code>{root}/collections/{id}</code>
+and the customer never types an id.</li>
+<li><strong>Objects endpoint</strong>: <code>GET {root}/collections/{id}/objects/?added_after=...&amp;limit=1..50</code>
+returns <code>{objects: [...], more: bool, next: &lt;opaque token&gt;}</code>. <strong>Each element of the
+top-level <code>objects</code> array is itself a full STIX bundle</strong>, not a flat STIX object,
+containing a mix of <code>malware</code>, <code>file</code>, <code>relationship</code>, <code>indicator</code>,
+<code>malware-analysis</code> and <code>attack-pattern</code> SDOs. Only the <code>indicator</code> objects map to
+<code>ThreatIntelIndicators</code>; the rest do not fit that table's shape. Server-side
+<code>match[type]=indicator</code> filtering did not reduce the bundle mix in testing, so
+filtering to indicator-only happens client-side, via
+<code>eventsJsonPaths: [&quot;$.objects[*].objects[*]&quot;]</code> at the CCF JSON-extraction layer
+(not <code>mv-expand</code> inside the ingestion-time transform KQL, since that subset's
+support for <code>mv-expand</code> is unconfirmed).</li>
+<li><code>indicator</code> objects observed live carry only <code>id</code>, <code>pattern</code>, <code>pattern_type</code>,
+<code>pattern_version</code>, <code>valid_from</code>, <code>confidence</code> (a fixed <code>99</code> in every sample seen);
+no <code>labels</code>, family or description. This is the known, already-documented gap
+between the curated feed and connector A's metadata-rich hunt results; it is not a
+build defect.</li>
+<li>Live patterns observed were all file-hash indicators
+(<code>file:hashes.MD5</code>/<code>'SHA-1'</code>/<code>'SHA-256'</code>); no url/domain/ip indicators were
+observed in the collection tested. This may reflect that specific collection's
+content rather than a hard limitation of the feed.</li>
+<li>Paging: <code>nextPageTokenJsonPath: $.next</code>, <code>hasNextFlagJsonPath: $.more</code>.</li>
+</ul>
+<h2 id="what-you-see-on-the-connector-page">What you see on the connector page</h2>
+<p>The connector page tells the customer which of three states applies. Not configured:
+details not entered yet, nothing expected. Configured but nothing has arrived yet:
+normal on a new connection, usually because the account has no TAXII entitlement for
+the chosen feed, or because the first poll is pending (up to the polling interval, 60
+minutes by default). Error: check the <code>SentinelHealth</code> table. The connectivity
+criterion is <code>HasDataConnectors</code>, which reports connected once the connector is
+deployed and never raises an error or warning merely because no data has arrived.</p>
+<p>The side pane, including the data volume note:</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/feed-side-pane-dark.png"><img alt="The PolySwarm Curated Feed side pane, including the data volume note" src="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm%5CData%20Connectors%5CPolySwarmFeed_CCF/images/feed-side-pane.png"></picture></p>
+<p>The connector page after connecting:</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/feed-page-connected-dark.png"><img alt="The PolySwarm Curated Feed connector page after connecting" src="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm%5CData%20Connectors%5CPolySwarmFeed_CCF/images/feed-page-connected.png"></picture></p>
+<h2 id="empty-responses">Empty responses (HTTP 204)</h2>
+<p>PolySwarm answers a lookup with no result as HTTP 204 and an empty body, which is the
+API's not-found answer and must be zero rows, not an error. The TAXII objects endpoint
+has not been observed returning a 204 for an empty window (an empty window is expected
+to be an envelope with no objects), but this is not measured. The poller config sets
+nothing for empty responses: no reference CCF connector (including the other threat intelligence CCF connectors) sets any such
+option and none is known, so none is invented.</p>
+<h2 id="digest-types">Digest types</h2>
+<p>The feed carries indicator patterns for MD5, SHA-1 and SHA-256. TAXII writes
+the MD5 key unquoted (<code>file:hashes.MD5</code>) and the others quoted
+(<code>file:hashes.'SHA-1'</code>, <code>file:hashes.'SHA-256'</code>). The transform passes <code>Pattern</code>
+through verbatim and parses <code>ObservableKey</code> and <code>ObservableValue</code> out of it with a
+regex that accepts both forms, so all three parse. Consumers that
+match on <code>ObservableKey</code> must accept both the quoted and unquoted MD5 form.</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<ul>
+<li>A Microsoft Sentinel workspace.</li>
+<li>A PolySwarm account number and Team API key with the matching <code>taxii</code>/<code>taxii_&lt;feed&gt;</code>
+entitlement; auth against a root you are not entitled to fails.</li>
+</ul>
+<h2 id="configuration-fields">Configuration fields (connector UI)</h2>
+<table>
+<thead>
+<tr>
+  <th>Field</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>PolySwarm Account Number</td>
+  <td>Text. Your PolySwarm Team/Account number. This is the TAXII server's Basic-auth username, not your API key.</td>
+</tr>
+<tr>
+  <td>PolySwarm API Key</td>
+  <td>Password field. This is the TAXII server's Basic-auth password.</td>
+</tr>
+<tr>
+  <td>Feed</td>
+  <td>Dropdown: Trust Group 14-day feed, Ransomware family feed, Freemium feed. Each value carries its collection.</td>
+</tr>
+<tr>
+  <td>Polling window (minutes)</td>
+  <td>Number, default <code>60</code>.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="post-deployment-steps">Post-deployment steps</h2>
+<p>No Azure RBAC role assignment is needed for this connector, for the same reason as
+<code>PolySwarmHunting_CCF</code>: it writes to native <code>ThreatIntelIndicators</code> through Sentinel's
+own managed CCF infrastructure. After deployment, open the connector in Data
+Connectors, enter the fields above (the PolySwarm Trust Group's &quot;14-Day Feed&quot;
+collection is a reasonable default), and click Connect.</p>
+<h2 id="cross-reference-with-analytic-rules-and-hunting-queries">Cross-reference with Analytic Rules and Hunting Queries</h2>
+<p>The rules and queries built against the hunting connector also accept this connector
+as an alternative data source, since both write the same <code>ThreatIntelIndicators</code>
+shape with <code>SourceSystem == &quot;PolySwarm&quot;</code>: a customer can deploy either connector alone
+and still satisfy the rules' requirements. See
+<code>Data Connectors/PolySwarmHunting_CCF/readme.md</code>.</p>
+<h2 id="volume">Volume</h2>
+<p>About 500,000 indicators and 0.5 GB a day into ThreatIntelIndicators for the Trust Group
+14-day feed, measured in a test workspace from 16 to 19 October 2026. The connector page
+says so too. Microsoft Sentinel charges for data it ingests, so check its pricing before
+connecting the feed.</p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+
+</div>
+
+</body>
+</html>

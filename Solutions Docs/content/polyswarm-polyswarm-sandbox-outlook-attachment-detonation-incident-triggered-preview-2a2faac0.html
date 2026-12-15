@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PolySwarm - Sandbox Outlook Attachment Detonation - Incident Triggered Preview &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="polyswarm---sandbox-outlook-attachment-detonation---incident-triggered">PolySwarm - Sandbox Outlook Attachment Detonation - Incident Triggered (Preview)</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<p>Preview: deploys and passes every local check, but has not yet been run against a live Exchange Online mailbox. Feedback to customersuccess@polyswarm.io. For every MailMessage entity on a Microsoft Sentinel incident, retrieves the message's attachments via the Office 365 Outlook connector and detonates each in the PolySwarm sandbox (CAPE or Triage), polling until complete or timeout and commenting verdict, score, malware family, MITRE ATT&amp;CK techniques and a report link back to the incident. Def</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Playbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/polyswarm.html">PolySwarm</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm/Playbooks/PolySwarm-Sandbox-OutlookAttachment/azuredeploy.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="logic-app-connectors">Logic App Connectors</h2>
+<p>This playbook uses <strong>4</strong> Logic App connectors / built-in actions:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector / Action</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:center">Connections</th>
+  <th style="text-align:center">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">13</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-keyvault.html"><code>keyvault</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-office365.html"><code>office365</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/builtin-http.html"><code>http</code></a></td>
+  <td style="text-align:left">Built-in</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">5</td>
+</tr>
+</tbody>
+</table>
+<details><summary>Action parameters (URLs, paths, function IDs)</summary>
+
+<h4 id="azuresentinel"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Entities_-_Get_Mailmessages</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/entities/mail</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_success_comment_to_incident</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_success_comment_to_incident_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_known_good_comment_to_incident</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_known_good_comment_to_incident_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_failed_comment_to_incident</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_failed_comment_to_incident_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_not_found_comment_to_incident</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_not_found_comment_to_incident_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_timeout_comment_to_incident</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_timeout_comment_to_incident_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_submission_failed_comment</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_submission_failed_comment_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="keyvault"><a href="../logic-apps/managed-keyvault.html"><code>keyvault</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_PolySwarm_API_key</td>
+  <td style="text-align:left">get</td>
+  <td style="text-align:left"><code>/secrets/@{encodeURIComponent(parameters('KeyVaultSecretName'))}/value</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="office365"><a href="../logic-apps/managed-office365.html"><code>office365</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">List_attachments</td>
+  <td style="text-align:left">get</td>
+  <td style="text-align:left"><code>/v2/Mail/@{encodeURIComponent(items('For_each_mail')?['NetworkMessageId'])}/attachments</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="http"><a href="../logic-apps/builtin-http.html"><code>http</code></a> (Built-in)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Create_sandbox_task</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('PolySwarmApiBaseUrl')}/sandbox/sandboxtask/instance</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Upload_artifact_bytes</td>
+  <td style="text-align:left">PUT</td>
+  <td style="text-align:left"><code>@{body('Create_sandbox_task')?['result']?['upload_url']}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Finalize_sandbox_task</td>
+  <td style="text-align:left">PUT</td>
+  <td style="text-align:left"><code>@{parameters('PolySwarmApiBaseUrl')}/sandbox/sandboxtask/instance</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Get_sandbox_task_status</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('PolySwarmApiBaseUrl')}/sandbox/sandboxtask</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Send_to_PolySwarmSandbox_CL</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('DceLogsIngestionEndpoint')}/dataCollectionRules/@{parameters('DcrImmutableId')}/streams/@{parameters('StreamName')}?api-version=2023-01-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm/Playbooks/PolySwarm-Sandbox-OutlookAttachment/readme.md">PolySwarm-Sandbox-OutlookAttachment/readme.md</a></em></p>
+</blockquote>
+<h1 id="polyswarm-sandbox-outlookattachment">PolySwarm-Sandbox-OutlookAttachment</h1>
+<p><strong>Preview.</strong> This playbook deploys and passes every local check, but it has not yet
+been run against a live Exchange Online mailbox. If you try it, please tell us how it
+went at customersuccess@polyswarm.io.</p>
+<p>For every MailMessage entity on a Microsoft Sentinel incident, retrieves the message's
+attachments via the Office 365 Outlook connector and detonates each in the PolySwarm
+sandbox (CAPE or Triage), polling until complete or timeout and commenting verdict,
+score, malware family, MITRE ATT&amp;CK techniques and a report link back to the incident.
+Never creates an incident.</p>
+<p>File: <code>Playbooks/PolySwarm-Sandbox-OutlookAttachment/azuredeploy.json</code>, incident-triggered
+only (no entity-triggered variant).</p>
+<p>Defaults to your <strong>private</strong> PolySwarm community; refuses to submit to the public
+community unless <code>AllowPublicCommunity</code> is explicitly set to <code>true</code>.</p>
+<h2 id="summary">Summary</h2>
+<p>Same three-step submission, poll, verdict-derivation and <code>PolySwarmSandbox_CL</code> write
+as <code>PolySwarm-Sandbox-Url</code> (see that playbook's readme for the shared mechanics), with
+one difference in how the artifact is obtained: this playbook reads the incident's
+Mail entity, calls the Office 365 Outlook connector's &quot;Get email&quot; and &quot;List
+attachments&quot; operations by message id, then detonates each attachment.</p>
+<p>This differs from the mailbox-triggered attachment-detonation playbooks published by
+other vendors, which it is modeled on: those trigger directly off an Office 365
+mailbox (&quot;When a new email arrives&quot;) and, having no incident, either send an email or
+write to a custom Log Analytics table for an analytics rule to pick up. This playbook
+is Microsoft Sentinel incident-triggered instead, so it always has an incident to
+comment on and detonates the exact attachment the incident's own Mail entity
+references, rather than polling a mailbox independently of any incident.</p>
+<p>The step that fetches attachments by the incident's Mail entity is built on the
+documented Office 365 Outlook connector operations. It has not yet been run against a
+live Exchange Online mailbox, which is why this playbook is in preview.</p>
+<h2 id="no-result">No result (HTTP 204)</h2>
+<p>PolySwarm answers HTTP 204 with an empty body when it has nothing for a request (not found). The status poll checks for 204 explicitly, ends the loop with a NOT_FOUND state and never reads the empty body. The incident gets a comment saying PolySwarm returned no result and no verdict is available, and the PolySwarmSandbox_CL row, where one is written, carries the verdict unknown. Task creation returns 200.</p>
+<p>All polling loops are bounded twice: a count limit and a timeout (TimeoutMinutes, default 15 minutes).</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<ul>
+<li>A Microsoft Sentinel workspace, and permission to deploy Logic Apps and assign RBAC
+roles.</li>
+<li>A PolySwarm API key with the sandbox detonation entitlement, stored as a secret in
+an Azure Key Vault.</li>
+<li>A private PolySwarm community to detonate in.</li>
+<li>An Office 365 mailbox connection with permission to read the mail message
+referenced by the incident's Mail entity.</li>
+<li>A Log Analytics workspace with Microsoft Sentinel in the resource group you deploy to
+(<code>WorkspaceName</code>). The template itself creates the <code>PolySwarmSandbox_CL</code> table, the
+<code>polyswarm-dce</code> Data Collection Endpoint and the <code>polyswarm-dcr-sandbox-results</code> Data
+Collection Rule, with fixed names, so deploying several sandbox playbooks is safe and
+no separate infrastructure deployment is needed.</li>
+</ul>
+<h2 id="parameters">Parameters</h2>
+<p>Same shape as <code>PolySwarm-Sandbox-Url</code>: <code>PlaybookName</code> (default
+<code>PolySwarm-Sandbox-OutlookAttachment-IncidentTriggered</code>), <code>Community</code>,
+<code>AllowPublicCommunity</code> (default <code>false</code>), <code>Provider</code> (default <code>triage</code>), <code>VmSlug</code>
+(default <code>windows11-21h2-x64</code>), <code>NetworkEnabled</code> (default <code>true</code>), <code>TimeoutMinutes</code>
+(default <code>15</code>), <code>KeyVaultName</code>, <code>KeyVaultSecretName</code> (default <code>PolySwarmApiKey</code>),
+<code>PolySwarmApiBaseUrl</code>, <code>MaliciousScoreThreshold</code> (default <code>7</code>),
+<code>SuspiciousScoreThreshold</code> (default <code>4</code>), <code>WorkspaceName</code>, <code>create_role_assignment</code> (default <code>true</code>). See
+<code>Playbooks/PolySwarm-Sandbox-Url/readme.md</code> for the full parameter table; this
+playbook's parameters are identical in name, type and default.</p>
+<h2 id="post-deployment-steps">Post-deployment steps</h2>
+<ol>
+<li>Assign the <strong>Microsoft Sentinel Responder</strong> role on the resource group (or
+workspace) to this playbook's managed identity.</li>
+<li>Assign the <strong>Key Vault Secrets User</strong> role on the Key Vault (<code>KeyVaultName</code>) to
+the same managed identity.</li>
+<li><strong>Monitoring Metrics Publisher</strong> on the Data Collection Rule (<code>polyswarm-dcr-sandbox-results</code>) is
+assigned automatically when <code>create_role_assignment</code> is <code>true</code> (default);
+otherwise assign it manually.</li>
+<li>Authorize the Microsoft Sentinel, Azure Key Vault and Office 365 API connections
+if they show as unauthorized. The Office 365 connection is a mailbox sign-in, not
+an Azure RBAC role.</li>
+<li>Attach the playbook to an automation rule so it runs on incidents with a Mail
+entity, or run it manually.</li>
+</ol>
+<h2 id="what-the-comment-looks-like">What the comment looks like</h2>
+<p><em>[Content truncated...]</em></p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="playbooks.html">Back to Playbooks</a> · <a href="../solutions/polyswarm.html">Back to PolySwarm</a></p>
+
+</div>
+
+</body>
+</html>

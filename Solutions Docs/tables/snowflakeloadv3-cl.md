@@ -8,9 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✗ No |
+| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
+| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -27,25 +27,25 @@
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
-| CatalogId | string |  |
-| CatalogName | string |  |
-| ErrorCount | string |  |
-| ErrorLimit | string |  |
-| FileName | string |  |
-| FirstErrorCharacterPosition | string |  |
-| FirstErrorColName | string |  |
-| FirstErrorLineNumber | string |  |
-| FirstErrorMessage | string |  |
-| LastLoadTime | string |  |
-| RowCount | string |  |
-| RowParsed | string |  |
-| SchemaId | string |  |
-| SchemaName | string |  |
+| CatalogId | string | Internal identifier of the database containing the target table. |
+| CatalogName | string | Database containing the target table. |
+| ErrorCount | string | Total number of errors raised while loading the file. |
+| ErrorLimit | string | Maximum number of errors permitted before the load is aborted. |
+| FileName | string | Path and name of the staged source file that was loaded. |
+| FirstErrorCharacterPosition | string | Character position within the line where the first error occurred. |
+| FirstErrorColName | string | Target column associated with the first load error. |
+| FirstErrorLineNumber | string | Line in the source file where the first error occurred. |
+| FirstErrorMessage | string | Text of the first error raised while loading the file. |
+| LastLoadTime | string | Time at which loading of the file completed. |
+| RowCount | string | Number of rows successfully loaded from the file. |
+| RowParsed | string | Number of rows parsed from the source file, including those that failed to load. |
+| SchemaId | string | Internal identifier of the schema containing the target table. |
+| SchemaName | string | Schema containing the target table. |
 | SnowflakeAccountIdentifier | string | Snowflake account identifier configured for this connection; hard-coded on every record so it can be differentiated. |
-| Status | string |  |
-| TableId | string |  |
-| TableName | string |  |
-| TimeGenerated | datetime |  |
+| Status | string | Outcome of the load for this file, such as LOADED, LOAD_FAILED or PARTIALLY_LOADED. |
+| TableId | string | Internal identifier of the target table the staged file was loaded into. |
+| TableName | string | Name of the target table that received the loaded data. |
+| TimeGenerated | datetime | Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time. |
 
 ## Schema References
 

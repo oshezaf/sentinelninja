@@ -1,6 +1,6 @@
 # Analytic Rules - D
 
-**141 analytic rules** starting with 'D'.
+**145 analytic rules** starting with 'D'.
 
 **Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
@@ -20,6 +20,10 @@
 | [Darktrace Model Alert](darktrace-darktrace-model-alert-9392a06f-63a4-4a5d-8ca3-647064b13c28-1430c4d3.md) | High | 📦 [Darktrace](../solutions/darktrace.md) |
 | [Darktrace Model Breach (Legacy)](darktrace-darktrace-model-breach-legacy-a3c7b8ed-56a9-47b7-98e5-2555c16e17c9-2d80a016.md) | Medium | 📦 [Darktrace](../solutions/darktrace.md) |
 | [Darktrace System Status (Legacy)](darktrace-darktrace-system-status-legacy-2e629769-60eb-4a14-8bfc-bde9be66ebeb-b842cc6c.md) | Informational | 📦 [Darktrace](../solutions/darktrace.md) |
+| [Databricks - Account or workspace admin privilege granted](databricks-databricks-account-or-workspace-admin-privilege-granted-9e2d4c7a-3b1f-4e8d-a6c5-2d9f0b1e7c43-72b44434.md) | Medium | 📦 [Databricks](../solutions/databricks.md) |
+| [Databricks - IP access list or network setting changed](databricks-databricks-ip-access-list-or-network-setting-changed-c1f7a9d3-6e4b-4a2c-8f1d-5b3e9c0a7d26-f5d838ba.md) | Medium | 📦 [Databricks](../solutions/databricks.md) |
+| [Databricks - Multiple failed logins from a single IP](databricks-databricks-multiple-failed-logins-from-a-single-ip-4b8f6b1e-5a3c-4d7e-9c2a-1f0e8d7c6b5a-2d07e304.md) | Medium | 📦 [Databricks](../solutions/databricks.md) |
+| [Databricks - Personal access token created with long or no expiry](databricks-databricks-personal-access-token-created-with-long-or-no-expiry-7a5c3e1b-9d2f-4b6a-8c4e-0f1d7b9a3e58-78edfd30.md) | Low | 📦 [Databricks](../solutions/databricks.md) |
 | [Dataminr - urgent alerts detected](dataminr-pulse-dataminr-urgent-alerts-detected-64a46029-3236-4d03-b5df-207366a623f1-d65138c6.md) | Medium | 📦 [Dataminr Pulse](../solutions/dataminr-pulse.md) |
 | [Dataverse - Anomalous application user activity](microsoft-business-applications-dataverse-anomalous-application-user-activity-0820da12-e895-417f-9175-7c256fcfb33e-25e83157.md) | Medium | 📦 [Microsoft Business Applications](../solutions/microsoft-business-applications.md) |
 | [Dataverse - Audit log data deletion](microsoft-business-applications-dataverse-audit-log-data-deletion-f1634822-b7e9-44f5-95ac-fa4a04f14513-cd7a11d3.md) | Low | 📦 [Microsoft Business Applications](../solutions/microsoft-business-applications.md) |

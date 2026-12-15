@@ -34,7 +34,7 @@ Reference for ThreatIntelligenceIndicator table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | Action | string | Action to take on indicator match. |
 | Active | bool | Indicates whether indicator is active. |
 | ActivityGroupNames | string | Activity groups associated with indicator. |
@@ -87,7 +87,7 @@ Reference for ThreatIntelligenceIndicator table in Azure Monitor Logs.
 | NetworkSourceIP | string | The network source IP address observable. |
 | NetworkSourcePort | int | The network source port observable. |
 | PassiveOnly | bool | Indicates whether the indicator should trigger an event that is visible to a user. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | Tags | string | Free form tags. |
 | TenantId | string | The Log Analytics workspace ID |
 | ThreatSeverity | int | Indicator severity rating from 0 to 5. Higher value indicates greater severity. |
@@ -104,13 +104,12 @@ Official Microsoft Learn documentation for field/column information:
 
 - [ThreatIntelligenceIndicator Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/threatintelligenceindicator)
 
-## Solutions (23)
+## Solutions (22)
 
 This table is used by the following solutions:
 
 - [CofenseIntelligence](../solutions/cofenseintelligence.md)
 - [CofenseTriage](../solutions/cofensetriage.md)
-- [CognyteLuminar](../solutions/cognyteluminar.md)
 - [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md)
 - [Forcepoint NGFW](../solutions/forcepoint-ngfw.md)
 - [GitLab](../solutions/gitlab.md)
@@ -132,7 +131,7 @@ This table is used by the following solutions:
 - [Web Session Essentials](../solutions/web-session-essentials.md)
 - [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md)
 
-## Connectors (5)
+## Connectors (4)
 
 This table is ingested by the following connectors:
 
@@ -140,7 +139,6 @@ This table is ingested by the following connectors:
 |:----------|:-------------------|
 | [Cofense Intelligence Threat Indicators Ingestion](../connectors/cofenseintelligence.md) | `SourceSystem startswith "Cofense Intelligence :"` |
 | [Cofense Triage Threat Indicators Ingestion](../connectors/cofensetriage.md) | `SourceSystem !startswith "Cofense :"`<br>`SourceSystem startswith "Cofense :"` |
-| [Luminar IOCs and Leaked Credentials](../connectors/cognyteluminar.md) | `SourceSystem !contains "Luminar"`<br>`SourceSystem contains "Luminar"` |
 | [Mimecast Intelligence for Microsoft - Microsoft Sentinel](../connectors/mimecasttiregionalconnectorazurefunctions.md) |  |
 | [Premium Microsoft Defender Threat Intelligence](../connectors/premiummicrosoftdefenderforthreatintelligence.md) | `SourceSystem == "Premium Microsoft Defender Threat Intelligence"` |
 
@@ -376,29 +374,26 @@ This table is ingested by the following connectors:
 |:-------|:---------|:-------------------|
 | [CymruScoutCorrelate](../parsers/cymruscoutcorrelate.md) | [Team Cymru Scout](../solutions/team-cymru-scout.md) |  |
 
-## Selection Criteria Summary (5 criteria, 5 total references)
+## Selection Criteria Summary (4 criteria, 4 total references)
 
-References by type: 4 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 3 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `SourceSystem == "Premium Microsoft Defender Threat Intelligence"` | 1 | - | - | - | **1** |
-| `SourceSystem !contains "Luminar"`<br>`SourceSystem contains "Luminar"` | 1 | - | - | - | **1** |
 | `SourceSystem startswith "Cofense Intelligence :"` | 1 | - | - | - | **1** |
 | `SourceSystem !startswith "Cofense :"`<br>`SourceSystem startswith "Cofense :"` | 1 | - | - | - | **1** |
+| `SourceSystem == "Premium Microsoft Defender Threat Intelligence"` | 1 | - | - | - | **1** |
 | `SourceSystem == "Cofense Intelligence"` | - | 1 | - | - | **1** |
-| **Total** | **4** | **1** | **0** | **0** | **5** |
+| **Total** | **3** | **1** | **0** | **0** | **4** |
 
 ### SourceSystem
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Premium Microsoft Defender Threat Intelligence` | 1 | - | - | - | **1** |
-| `!contains Luminar` | 1 | - | - | - | **1** |
-| `contains Luminar` | 1 | - | - | - | **1** |
 | `startswith Cofense Intelligence :` | 1 | - | - | - | **1** |
 | `!startswith Cofense :` | 1 | - | - | - | **1** |
 | `startswith Cofense :` | 1 | - | - | - | **1** |
+| `Premium Microsoft Defender Threat Intelligence` | 1 | - | - | - | **1** |
 | `Cofense Intelligence` | - | 1 | - | - | **1** |
 
 ---

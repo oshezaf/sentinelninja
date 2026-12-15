@@ -18,7 +18,7 @@ Detects when multiple protected messages where sent to early not seen recipient.
 | **Kind** | Scheduled |
 | **Tactics** | Exfiltration |
 | **Techniques** | T1567 |
-| **Required Connectors** | [ProofpointPOD](../connectors/proofpointpod.md) |
+| **Required Connectors** | [ProofpointCCPDefinition](../connectors/proofpointccpdefinition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Proofpoint%20On%20demand%28POD%29%20Email%20Security/Analytic%20Rules/ProofpointPODMultipleProtectedEmailsToUnknownRecipient.yaml) |
 
 ## Tables Used

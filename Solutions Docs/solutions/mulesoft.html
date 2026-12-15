@@ -47,7 +47,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.2.1</td>
+  <td style="text-align:left">3.2.3</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -59,7 +59,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-08-19</td>
+  <td style="text-align:left">2026-12-14</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -67,23 +67,23 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-mulesoft">Azure Marketplace</a> · Popularity: 🔵 Medium (68%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-mulesoft">Azure Marketplace</a> · Popularity: 🟡 Low (47%)</td>
 </tr>
 </tbody>
 </table>
-<p>The <a href="https://www.mulesoft.com/platform/saas/cloudhub-ipaas-cloud-based-integration">MuleSoft Cloudhub</a> solution provides the capability to ingest logs from Cloudhub applications into Microsoft Sentinel. This solution includes two data connector options: an Azure Function-based connector using the Cloudhub API, and a push-based CCF connector that receives logs directly via Log4j HTTP appender as recommended by MuleSoft.</p>
+<p>The <a href="https://www.mulesoft.com/platform/saas/cloudhub-ipaas-cloud-based-integration">MuleSoft Cloudhub</a> solution ingests CloudHub data into Microsoft Sentinel. Its Alerts CCF connector uses Connected App OAuth2 for CloudHub 1.0 or 2.0 to collect alert configuration snapshots using the corresponding API. The separate Logs CCF connector receives application logs from a customer-configured, Azure Monitor-compatible sender. A legacy Azure Function connector is also included.</p>
 <p><strong>Underlying Microsoft Technologies used:</strong></p>
-<p>This solution takes a dependency on the following technologies, and some of these dependencies either may be in <a href="https://azure.microsoft.com/support/legal/preview-supplemental-terms/">Preview</a> state or might result in additional ingestion or operational costs:</p>
-<p>a. <a href="https://learn.microsoft.com/azure/sentinel/create-codeless-connector">Codeless Connector Framework (CCF)</a></p>
-<p>b. <a href="https://docs.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Log Ingestion API</a></p>
-<p>c. <a href="https://docs.microsoft.com/azure/azure-monitor/essentials/data-collection-rule-overview">Data Collection Rules (DCR)</a></p>
-<p>d. <a href="https://docs.microsoft.com/azure/azure-monitor/logs/data-collector-api">Azure Monitor HTTP Data Collector API</a></p>
-<p>e. <a href="https://azure.microsoft.com/services/functions/#overview">Azure Functions</a></p>
+<p>Dependencies can be in <a href="https://azure.microsoft.com/support/legal/preview-supplemental-terms/">Preview</a> or incur additional costs:</p>
+<p>a. <a href="https://learn.microsoft.com/azure/sentinel/create-codeless-connector">Codeless Connector Framework</a></p>
+<p>b. <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Logs Ingestion API</a></p>
+<p>c. <a href="https://learn.microsoft.com/azure/azure-monitor/essentials/data-collection-rule-overview">Data Collection Rules</a></p>
+<p>d. <a href="https://azure.microsoft.com/services/functions/">Azure Functions</a></p>
 <h2 id="contents">Contents</h2>
 <ul>
 <li><a href="#data-connectors">Data Connectors</a></li>
 <li><a href="#tables-used">Tables Used</a></li>
 <li><a href="#content-items">Content Items</a></li>
+<li><a href="#additional-documentation">Additional Documentation</a></li>
 </ul>
 <h2 id="data-connectors">Data Connectors</h2>
 <p>This solution provides <strong>3 data connector(s)</strong>:</p>
@@ -155,10 +155,74 @@
 <tr>
   <td style="text-align:left"><a href="../parsers/mulesoftcloudhub.html">MuleSoftCloudhub</a></td>
   <td style="text-align:left">-</td>
-  <td style="text-align:left"><a href="../tables/mulesoftcloudhublogs-cl.html"><code>MuleSoftCloudhubLogs_CL</code></a> <em>(read)</em><br><a href="../tables/mulesoft-cloudhub-cl.html"><code>MuleSoft_Cloudhub_CL</code></a> <em>(read)</em><br><a href="../tables/mulesoftcloudhubalerts-cl.html"><code>MulesoftCloudhubAlerts_CL</code></a> <em>(read)</em></td>
+  <td style="text-align:left"><a href="../tables/alerts-cl.html"><code>Alerts_CL</code></a> <em>(read)</em><br><a href="../tables/mulesoftcloudhublogs-cl.html"><code>MuleSoftCloudhubLogs_CL</code></a> <em>(read)</em><br><a href="../tables/mulesoft-cloudhub-cl.html"><code>MuleSoft_Cloudhub_CL</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Mulesoft/README.md">Mulesoft/README.md</a></em></p>
+</blockquote>
+<h1 id="mulesoft-cloudhub-ccf-connectors">MuleSoft CloudHub CCF connectors</h1>
+<h2 id="application-logs-push-setup">Application logs: push setup</h2>
+<p>The Logs CCF connector receives records in <code>MuleSoftCloudhubLogs_CL</code>; it does
+not discover applications or call the CloudHub application/log APIs.
+Deploying it creates receiving resources, not a MuleSoft sender.</p>
+<ol>
+<li>Open the <strong>MuleSoft CloudHub Logs</strong> connector in Microsoft Sentinel and select
+<strong>Deploy</strong>. Copy the sender configuration values displayed after deployment.
+Verify the Entra application has <strong>Monitoring Metrics Publisher</strong> access on
+the DCR.</li>
+<li>Select a custom asynchronous Log4j appender compatible with Azure Monitor
+Logs Ingestion, or an external collector that implements that API.
+No ready-made sender is supplied with this solution.</li>
+<li>Configure each Mule application's <code>pom.xml</code> and
+<code>src/main/resources/log4j2.xml</code> using the appender's instructions.
+Follow the <a href="https://docs.mulesoft.com/cloudhub/custom-log-appender">CloudHub 1.0 guide</a>
+or <a href="https://docs.mulesoft.com/cloudhub-2/ch2-integrate-log-system">CloudHub 2.0 guide</a>
+for your deployment; their configurations are not interchangeable.</li>
+<li>Use the connector's copied Entra tenant ID, client ID, protected secret,
+DCE URL, DCR immutable ID and stream name in the sender. It must implement
+token refresh, DCR field mapping, batching, retries and delivery monitoring.
+Use Entra credentials, not MuleSoft Connected App credentials; the DCE is an
+endpoint, not an authentication method. Do not hardcode secrets in
+<code>log4j2.xml</code>. A generic HTTP appender alone is insufficient. See the
+<a href="https://learn.microsoft.com/azure/azure-monitor/logs/tutorial-logs-ingestion-code">Logs Ingestion API examples</a>.</li>
+<li>Send a uniquely identifiable test log and verify its message and application
+context in <code>MuleSoftCloudhubLogs_CL</code> before rolling out or disabling existing
+logging. The connector UI includes the ingestion request and schema guidance.</li>
+</ol>
+<pre><code class="language-kusto">MuleSoftCloudhubLogs_CL
+| where TimeGenerated &gt; ago(1h)
+| project TimeGenerated, ApplicationDomainName, Level, Message
+| take 10
+</code></pre>
+<p>If the test log is missing, inspect sender delivery errors: check the Entra token
+for 401, DCR permissions for 403, and stream/schema mapping for 400.
+Confirm network access to the DCE and token endpoint.</p>
+<h2 id="alerts">Alerts</h2>
+<h3 id="select-the-cloudhub-platform">Select the CloudHub platform</h3>
+<p>The <strong>CloudHub deployment platform</strong> radio selector displays the fields required
+for CloudHub 1.0 or CloudHub 2.0. API version <code>v2</code> does not identify the deployment
+platform. Customers using both can create separate connections in the same
+connector; each connection selects one platform and environment.</p>
+<table>
+<thead>
+<tr>
+  <th>Selection</th>
+  <th>Authentication and fields</th>
+  <th>API and destination</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>CloudHub 1.0</td>
+  <td>Connected App client ID/secret; environment ID; optional application filter</td>
+  <td><code>/cloudhub/api/v2/alerts</code> -&gt; <code>MulesoftCloudhubAlerts_CL</code></td>
+</tr>
+</tbody>
+</table>
+<p><em>[Content truncated...]</em></p>
 <h2 id="release-notes">Release Notes</h2>
 <table>
 <thead>
@@ -169,6 +233,16 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.2.3</td>
+  <td>11-12-2026</td>
+  <td>Promoted the MuleSoft CloudHub Application Logs Push CCF <strong>Data Connector</strong> to General Availability (GA). Added descriptions for log and alert table timestamps; polling configurations are unchanged.</td>
+</tr>
+<tr>
+  <td>3.2.2</td>
+  <td>23-11-2026</td>
+  <td>Added CloudHub 1.0/2.0 selection with shared Connected App OAuth2 credentials and one MulesoftCloudhubAlerts_CL destination, distinguished by CloudHubVersion; preserved parser access to historical 2.0 data, removed Basic for new CCF connections and corrected ARM workspace resolution. Simplified the CCF configuration UI, documented snapshots and migration, and changed Alerts polling to every 24 hours with a 48-hour connectivity window to reduce repeated collection without claiming ingestion deduplication.</td>
+</tr>
 <tr>
   <td>3.2.1</td>
   <td>17-08-2026</td>

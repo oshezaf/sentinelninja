@@ -8,9 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✗ No |
+| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
+| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -27,38 +27,38 @@
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
-| ActiveBytes | string |  |
-| ArchiveStorageColdActiveBytes | string |  |
-| ArchiveStorageColdEarlyDeletionPenaltyBytes | string |  |
-| ArchiveStorageColdFailsafeBytes | string |  |
-| ArchiveStorageColdTimeTravelBytes | string |  |
-| ArchiveStorageCoolActiveBytes | string |  |
-| ArchiveStorageCoolEarlyDeletionPenaltyBytes | string |  |
-| ArchiveStorageCoolFailsafeBytes | string |  |
-| ArchiveStorageCoolTimeTravelBytes | string |  |
-| CatalogCreated | string |  |
-| CatalogDropped | string |  |
-| CloneGroupId | string |  |
-| Comment | string |  |
-| Deleted | string |  |
-| FailsafeBytes | string |  |
-| Id | string |  |
-| InstanceId | string |  |
-| IsTransient | string |  |
-| RetainedForCloneBytes | string |  |
-| SchemaCreated | string |  |
-| SchemaDropped | string |  |
+| ActiveBytes | string | Storage consumed by the table's active data, in bytes. |
+| ArchiveStorageColdActiveBytes | string | Active data held in cold archive storage, in bytes. |
+| ArchiveStorageColdEarlyDeletionPenaltyBytes | string | Volume charged as an early deletion penalty in cold archive storage, in bytes. |
+| ArchiveStorageColdFailsafeBytes | string | Fail-safe data held in cold archive storage, in bytes. |
+| ArchiveStorageColdTimeTravelBytes | string | Time Travel data held in cold archive storage, in bytes. |
+| ArchiveStorageCoolActiveBytes | string | Active data held in cool archive storage, in bytes. |
+| ArchiveStorageCoolEarlyDeletionPenaltyBytes | string | Volume charged as an early deletion penalty in cool archive storage, in bytes. |
+| ArchiveStorageCoolFailsafeBytes | string | Fail-safe data held in cool archive storage, in bytes. |
+| ArchiveStorageCoolTimeTravelBytes | string | Time Travel data held in cool archive storage, in bytes. |
+| CatalogCreated | string | Time the containing database was created. |
+| CatalogDropped | string | Time the containing database was dropped, if applicable. |
+| CloneGroupId | string | Identifier shared by tables that are clones of one another. |
+| Comment | string | Free-text comment recorded against the table. |
+| Deleted | string | Whether the table has been dropped. |
+| FailsafeBytes | string | Storage retained in Fail-safe for the table, in bytes. |
+| Id | string | Internal identifier of the table these storage metrics describe. |
+| InstanceId | string | Identifier of the instance the table belongs to. |
+| IsTransient | string | Whether the table is transient and therefore has no Fail-safe period. |
+| RetainedForCloneBytes | string | Storage retained because clones still reference the data, in bytes. |
+| SchemaCreated | string | Time the containing schema was created. |
+| SchemaDropped | string | Time the containing schema was dropped, if applicable. |
 | SnowflakeAccountIdentifier | string | Snowflake account identifier configured for this connection; hard-coded on every record so it can be differentiated. |
-| TableCatalog | string |  |
-| TableCatalogId | string |  |
-| TableCreated | string |  |
-| TableDropped | string |  |
-| TableEnteredFailsafe | string |  |
-| TableName | string |  |
-| TableSchema | string |  |
-| TableSchemaId | string |  |
-| TimeGenerated | datetime |  |
-| TimeTravelBytes | string |  |
+| TableCatalog | string | Database containing the table. |
+| TableCatalogId | string | Internal identifier of the database containing the table. |
+| TableCreated | string | Time the table was created. |
+| TableDropped | string | Time the table was dropped, if applicable. |
+| TableEnteredFailsafe | string | Time the table's data entered Fail-safe. |
+| TableName | string | Name of the table these storage metrics describe. |
+| TableSchema | string | Schema containing the table. |
+| TableSchemaId | string | Internal identifier of the schema containing the table. |
+| TimeGenerated | datetime | Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time. |
+| TimeTravelBytes | string | Storage retained for Time Travel on the table, in bytes. |
 
 ## Schema References
 

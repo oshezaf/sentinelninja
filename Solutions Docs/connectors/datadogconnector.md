@@ -1,6 +1,4 @@
-# ⚠️ Datadog Logs (via Codeless Connector Framework)
-
-> ⚠️ **Unpublished:** This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.
+# Datadog Logs (via Codeless Connector Framework)
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Azure_Sentinel.svg" alt="" width="75" height="75">
 
@@ -20,6 +18,7 @@
 | **DCR Definition Files** | [DatadogConnector_DCR.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Datadog/Data%20Connectors/DatadogConnector/DatadogConnector_DCR.json) |
 | **CCF Configuration** | [DatadogConnector_PollingConfig.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Datadog/Data%20Connectors/DatadogConnector/DatadogConnector_PollingConfig.json) |
 | **CCF Capabilities** | `APIKey`, `Paging`, `POST` |
+| **Microsoft Learn** | [View on Learn](https://learn.microsoft.com/azure/sentinel/data-connectors-reference#datadog-logs-via-codeless-connector-framework) |
 
 The Datadog Logs data connector ingests [Datadog](https://www.datadoghq.com/) audit events, indexed logs, and security signals into Microsoft Sentinel through the [Datadog API](https://docs.datadoghq.com/api/latest/). The supported data types provide administrative activity, application and infrastructure telemetry, and Datadog Security Monitoring detections for investigation.
 
@@ -29,9 +28,9 @@ This connector ingests data into the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`DatadogAuditLogs_CL`](../tables/datadogauditlogs-cl.md) | ? | ✓ | ? |
-| [`DatadogLogs_CL`](../tables/datadoglogs-cl.md) | ? | ✓ | ? |
-| [`DatadogSecurityLogs_CL`](../tables/datadogsecuritylogs-cl.md) | ? | ✓ | ? |
+| [`DatadogAuditLogs_CL`](../tables/datadogauditlogs-cl.md) | ✗ | ✓ | ✗ |
+| [`DatadogLogs_CL`](../tables/datadoglogs-cl.md) | ✓ | ✓ | ✓ |
+| [`DatadogSecurityLogs_CL`](../tables/datadogsecuritylogs-cl.md) | ✗ | ✓ | ✗ |
 
 > 💡 **Tip:** Tables with Ingestion API support allow data ingestion via the [Azure Monitor Data Collector API](https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview), which also enables custom transformations during ingestion.
 

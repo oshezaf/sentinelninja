@@ -52,7 +52,7 @@
 <li><a href="#content-items-using-this-table">Content Items</a></li>
 <li><a href="#parsers-using-this-table">Parsers</a></li>
 </ul>
-<h2 id="schema">Schema (18 columns)</h2>
+<h2 id="schema">Schema (22 columns)</h2>
 <p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Filewall%20for%20Microsoft%20365/Data%20Connectors/FilewallM365Logs_CCP/FilewallM365_DCR.json">Data Collection Rule definition</a></p>
 <table id="schema-table">
 <thead>
@@ -71,11 +71,19 @@
   <td style="text-align:left">dynamic</td>
 </tr>
 <tr>
+  <td style="text-align:left">direction</td>
+  <td style="text-align:left">string</td>
+</tr>
+<tr>
   <td style="text-align:left">event_id</td>
   <td style="text-align:left">string</td>
 </tr>
 <tr>
   <td style="text-align:left">event_type</td>
+  <td style="text-align:left">string</td>
+</tr>
+<tr>
+  <td style="text-align:left">internet_message_id</td>
   <td style="text-align:left">string</td>
 </tr>
 <tr>
@@ -107,7 +115,15 @@
   <td style="text-align:left">string</td>
 </tr>
 <tr>
+  <td style="text-align:left">report_url</td>
+  <td style="text-align:left">string</td>
+</tr>
+<tr>
   <td style="text-align:left">sender</td>
+  <td style="text-align:left">string</td>
+</tr>
+<tr>
+  <td style="text-align:left">source_folder</td>
   <td style="text-align:left">string</td>
 </tr>
 <tr>
@@ -163,8 +179,8 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (3)</h2>
-<h3 id="analytic-rules">Analytic Rules (1)</h3>
+<h2 id="content-items-using-this-table">Content Items Using This Table (5)</h2>
+<h3 id="analytic-rules">Analytic Rules (2)</h3>
 <p><strong>In solution <a href="../solutions/filewall-for-microsoft-365.html">Filewall for Microsoft 365</a>:</strong></p>
 <table>
 <thead>
@@ -175,7 +191,27 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/filewall-for-microsoft-365-filewall-blocked-emails-9b784b65-2d16-4c9f-9f59-2a5d4c659f42-395f5a5b.html">Filewall - Blocked emails</a></td>
+  <td style="text-align:left"><a href="../content/filewall-for-microsoft-365-filewall-file-filewall-blocked-as-malicious-or-suspicious-seen-on-a-device-c75ef60d-c480-42ce-9dcf-5806bbec8e4a-14a84160.html">Filewall - File Filewall blocked as malicious or suspicious seen on a device</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/filewall-for-microsoft-365-filewall-malicious-or-suspicious-email-attachment-blocked-9b784b65-2d16-4c9f-9f59-2a5d4c659f42-75602ce2.html">Filewall - Malicious or suspicious email attachment blocked</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="hunting-queries">Hunting Queries (1)</h3>
+<p><strong>In solution <a href="../solutions/filewall-for-microsoft-365.html">Filewall for Microsoft 365</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/filewall-for-microsoft-365-filewall-original-of-a-file-filewall-sanitized-seen-on-a-device-5eec737b-2efd-4aa4-b2a7-3be10b62ddc2-253b8cfb.html">Filewall - Original of a file Filewall sanitized seen on a device</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>

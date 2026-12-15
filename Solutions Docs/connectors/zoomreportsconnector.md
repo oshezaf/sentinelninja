@@ -65,18 +65,57 @@ Find your app credentials (Account ID, Client ID and Client Secret) on your `Per
 
 - Store Account ID, Client ID and Client Secret securely
 - Regularly rotate credentials for enhanced security
-- **Client ID**: Zoom App Client ID
-- **Client Secret**: (password field)
-- **Account ID**: Your Zoom Account ID
-- **Token Base URL**: https://zoom.us/oauth/token
-- **API Base URL**: https://api.zoom.us/v2
 
-**2. Connect**
+**2. Connections**
 
-Enable the Zoom Reports connector
-### Activate the Connector
+Manage Zoom accounts. Each account has six report rows. Existing connections can have empty connection-name and account columns; identify them by report, endpoint, and DCR.
+**Connector Management Interface**
+
+This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.
+
+📊 **View Existing Collectors**: A management table displays all currently configured data collectors with the following information:
+- **Connection name**
+- **Account ID**
+- **Report**
+- **API endpoint**
+- **DCR**
+
+➕ **Add New Collector**: Click the "Add new collector" button to configure a new data collector (see configuration form below).
+
+🔧 **Manage Collectors**: Use the actions menu to delete or modify existing collectors.
+
+> 💡 **Portal-Only Feature**: This configuration interface is only available when viewing the connector in the Microsoft Sentinel portal. You cannot configure data collectors through this static documentation.
+
+**Connect a Zoom account**
+
+*Configure a new connection*
+
+When you click the "Add Zoom account" button in the portal, a configuration form will open. You'll need to provide:
+
+*Connection settings*
+
+- **Connection name** (required): A descriptive name for this account
+- **Client ID** (required): Zoom App Client ID
+- **Client Secret** (required): Zoom App Client Secret
+- **Account ID** (required): Your Zoom Account ID
+- **Token Base URL** (required): https://zoom.us/oauth/token
+- **API Base URL** (required): Zoom API host api.zoom.us, path /v2, scheme HTTPS
+
+> 💡 **Portal-Only Feature**: This configuration form is only available in the Microsoft Sentinel portal.
+
+
+**3. Upgrade and monitoring**
+
+Preserve existing collection and monitor your accounts
+### Existing connections
 
-Review your Zoom App credentials found in Step 2, then enable the connector to begin collecting Zoom Reports data.
+The package update does not recreate or rename existing pollers. Do not disconnect an existing account merely
+to upgrade the connector. Existing pollers retain their report labels and ingestion configuration; account and
+connection attribution is populated only by new connections.
+
+Do not add an already-connected account again to upgrade it: parallel old and new pollers can ingest duplicate
+events. A connection is six report rows. If you intentionally remove an account, select only that account's six
+rows; do not delete the shared DCR, endpoint, or table.
 
 ### Monitoring
 
@@ -104,7 +143,6 @@ ZoomV2_CL
 | summarize LastRecord = max(TimeGenerated), RecordCount = count() by EventType
 | order by LastRecord desc
 ```
-- Click 'Connect' to establish connection
 
 ---
 

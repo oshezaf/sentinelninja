@@ -50,8 +50,8 @@
 <li><a href="#solutions">Solutions</a></li>
 <li><a href="#connectors">Connectors</a></li>
 </ul>
-<h2 id="schema">Schema (13 columns)</h2>
-<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cortex%20XDR%5CData%20Connectors%5CCortexXDR_ccp/table_agent.json">Connector definition</a></p>
+<h2 id="schema">Schema (14 columns)</h2>
+<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Palo%20Alto%20Cortex%20XDR%5CData%20Connectors%5CCortexXDR_ccp/table_agent.json">Connector definition</a></p>
 <table id="schema-table">
 <thead>
 <tr>
@@ -64,67 +64,72 @@
 <tr>
   <td style="text-align:left">AgentType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Type of agent involved in the event</td>
+  <td style="text-align:left">Agent type</td>
 </tr>
 <tr>
   <td style="text-align:left">Category</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Category of the event</td>
+  <td style="text-align:left">Category</td>
+</tr>
+<tr>
+  <td style="text-align:left">ConnectorName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Connector name</td>
 </tr>
 <tr>
   <td style="text-align:left">Description</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Detailed description of the event</td>
+  <td style="text-align:left">Description</td>
 </tr>
 <tr>
   <td style="text-align:left">Domain</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Domain associated with the endpoint</td>
+  <td style="text-align:left">Domain</td>
 </tr>
 <tr>
   <td style="text-align:left">EndpointId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Unique identifier of the endpoint</td>
+  <td style="text-align:left">Endpoint id</td>
 </tr>
 <tr>
   <td style="text-align:left">EndpointName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Name of the endpoint involved in the event</td>
+  <td style="text-align:left">Endpoint name</td>
 </tr>
 <tr>
   <td style="text-align:left">Reason</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Reason for the event or action</td>
+  <td style="text-align:left">Reason</td>
 </tr>
 <tr>
   <td style="text-align:left">ReceivedTime</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left">The time when the event was received</td>
+  <td style="text-align:left">Received time</td>
 </tr>
 <tr>
   <td style="text-align:left">Result</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Outcome or result of the event</td>
+  <td style="text-align:left">Result</td>
 </tr>
 <tr>
   <td style="text-align:left">Subtype</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Subtype of the event</td>
+  <td style="text-align:left">Subtype</td>
 </tr>
 <tr>
   <td style="text-align:left">TimeGenerated</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left">The time when the record was generated</td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left">Timestamp</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left">The timestamp of the event</td>
+  <td style="text-align:left">Timestamp</td>
 </tr>
 <tr>
   <td style="text-align:left">TrapsVersion</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Version of the Traps agent installed on the endpoint</td>
+  <td style="text-align:left">Traps version</td>
 </tr>
 </tbody>
 </table>
@@ -133,10 +138,9 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference">Data Source Schema Reference</a></li>
 </ul>
-<h2 id="solutions">Solutions (2)</h2>
+<h2 id="solutions">Solutions (1)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
-<li><a href="../solutions/cortex-xdr.html">Cortex XDR</a></li>
 <li><a href="../solutions/palo-alto-cortex-xdr.html">Palo Alto Cortex XDR</a></li>
 </ul>
 <h2 id="connectors">Connectors (1)</h2>
@@ -150,7 +154,7 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../connectors/cortexxdrdataconnector.html">Palo Alto Cortex XDR</a></td>
+  <td style="text-align:left"><a href="../connectors/cortexxdrdataconnector.html">Palo Alto Cortex XDR (via Codeless Connector Framework)</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>

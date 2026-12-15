@@ -13,10 +13,10 @@
 | **Parser Name** | `ASimNetworkSession` (parameter-less) · `imNetworkSession` (filtering) |
 | **Built-in Parser** | `_ASim_NetworkSession` (parameter-less) · `_Im_NetworkSession` (filtering) |
 | **Schema** | NetworkSession |
-| **Schema Version** | 0.2.7 |
+| **Schema Version** | 1.0.0 |
 | **Parser Type** | 📦 Union (schema-level) |
-| **Parser Version** | 0.7.7 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSession.md)) |
-| **Last Updated** | Oct 26, 2026 |
+| **Parser Version** | 0.7.9 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSession.md)) |
+| **Last Updated** | Dec 03, 2026 |
 | **Source File** | [Parsers\ASimNetworkSession\Parsers\ASimNetworkSession.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimNetworkSession/Parsers/ASimNetworkSession.yaml) |
 
 ## Description

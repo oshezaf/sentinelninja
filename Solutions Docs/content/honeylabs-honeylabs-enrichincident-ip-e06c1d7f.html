@@ -96,7 +96,7 @@
 <tr>
   <td style="text-align:left">Add_HoneyLabs_tag</td>
   <td style="text-align:left">put</td>
-  <td style="text-align:left"><code>/Incidents/Label</code></td>
+  <td style="text-align:left"><code>/Incidents</code></td>
   <td style="text-align:left">—</td>
 </tr>
 <tr>
@@ -139,11 +139,14 @@ comment with:</p>
 <ul>
 <li>the verdict (exploitation, scanning, probing, or recognized research scanner)
 and its confidence,</li>
-<li>total events and events in the last 7 days against the HoneyLabs sensor
-network,</li>
+<li>first-contact events and interactive sessions, each in total and in the
+last 7 days,</li>
 <li>first seen and last seen timestamps,</li>
 <li>a link to the full report (payloads, CVEs probed, ports, fingerprints).</li>
 </ul>
+<p>It also tags the incident <code>HoneyLabs: &lt;verdict&gt;</code> and raises a Low, Medium or
+Informational incident to High when the verdict is malicious. An address
+HoneyLabs has never seen gets no comment.</p>
 <h2 id="prerequisites">Prerequisites</h2>
 <ul>
 <li>A HoneyLabs API key, created free at

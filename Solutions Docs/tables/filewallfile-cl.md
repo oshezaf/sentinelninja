@@ -19,7 +19,7 @@
 - [Content Items](#content-items-using-this-table)
 - [Parsers](#parsers-using-this-table)
 
-## Schema (26 columns)
+## Schema (27 columns)
 
 **Source:** [KQL validation test schema](https://github.com/Azure/Azure-Sentinel/blob/master/.script/tests/KqlvalidationsTests/CustomTables/FilewallFile_CL.json)
 
@@ -43,6 +43,7 @@
 | release_by_admin | string |
 | release_reason | string |
 | release_timestamp | string |
+| report_url | string |
 | site_name | string |
 | size | string |
 | state | string |
@@ -82,7 +83,7 @@ This table is ingested by the following connectors:
 
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
-| [Filewall - Blocked files](../content/filewall-for-microsoft-365-filewall-blocked-files-86e7f6fd-5c29-4a3a-bced-3eca3fb0c621-7c0054b4.md) |  |
+| [Filewall - Malicious or suspicious file blocked in SharePoint, OneDrive or Teams](../content/filewall-for-microsoft-365-filewall-malicious-or-suspicious-file-blocked-in-sharepoint,-onedrive-or-team-86e7f6fd-5c29-4a3a-bced-3eca3fb0c621-34209432.md) |  |
 
 ### Workbooks (2)
 

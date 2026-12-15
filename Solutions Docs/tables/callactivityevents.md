@@ -25,7 +25,7 @@ Activities performed during Microsoft Teams calls in your organization
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | ActivityDetail | string | Additional information about the activity performed. |
 | ActivityId | string | Unique identifier of the activity log. |
 | ActivityInitiatorAccountType | string | Classification of how the activity initiator is provisioned in the organization; possible values: Entra, consumer, Azure Communication Services, Public Switched Telephone Network, Unauthenticated. |
@@ -56,7 +56,7 @@ Activities performed during Microsoft Teams calls in your organization
 | OriginatorUpn | string | Unique identifier for the account of the caller who initiated the call. |
 | OriginatorUserDisplayName | string | Display name of the caller who initiated the call. |
 | OriginatorUserObjectId | string | Unique identifier for the user who organized the call or meeting invite. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | ThreadId | string | Identifier of the thread associated with the call. |
 | TimeGenerated | datetime | Date and time (UTC) when the record was generated. |

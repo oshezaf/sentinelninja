@@ -97,7 +97,7 @@ This table is ingested by the following connectors:
 
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
-| [Box - Abmormal user activity](../content/box-box-abmormal-user-activity-1139230c-cf10-45db-b616-fed0d1415c05-d050017d.md) |  |
+| [Box - Abnormal user activity](../content/box-box-abnormal-user-activity-1139230c-cf10-45db-b616-fed0d1415c05-778df172.md) |  |
 | [Box - Executable file in folder](../content/box-box-executable-file-in-folder-b91ec98d-5747-45c8-b2f6-a07bf47068f0-524e216a.md) |  |
 | [Box - File containing sensitive data](../content/box-box-file-containing-sensitive-data-266746ae-5eaf-4068-a980-5d630f435c46-bb951f6a.md) |  |
 | [Box - Forbidden file type downloaded](../content/box-box-forbidden-file-type-downloaded-8889e69c-2161-412a-94a6-76c1b2d9daa7-190c2323.md) |  |

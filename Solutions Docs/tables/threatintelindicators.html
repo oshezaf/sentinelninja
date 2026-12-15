@@ -89,7 +89,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">_ResourceId</td>
@@ -174,7 +174,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">Tags</td>
@@ -218,17 +218,20 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/threatintelindicators">ThreatIntelIndicators Schema Reference (Azure Monitor)</a></li>
 </ul>
-<h2 id="solutions">Solutions (27)</h2>
+<h2 id="solutions">Solutions (34)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/ciscomeraki.html">CiscoMeraki</a></li>
 <li><a href="../solutions/cofensetriage.html">CofenseTriage</a></li>
+<li><a href="../solutions/cognyteluminar.html">CognyteLuminar</a></li>
 <li><a href="../solutions/crowdstrike-falcon-endpoint-protection.html">CrowdStrike Falcon Endpoint Protection</a></li>
+<li><a href="../solutions/cyble-vision.html">Cyble Vision</a></li>
 <li><a href="../solutions/cyjax.html">Cyjax</a></li>
 <li><a href="../solutions/dns-essentials.html">DNS Essentials</a></li>
 <li><a href="../solutions/dora-compliance.html">DORA Compliance</a></li>
 <li><a href="../solutions/datalake2sentinel.html">Datalake2Sentinel</a></li>
 <li><a href="../solutions/datazag.html">Datazag</a></li>
+<li><a href="../solutions/elliot-by-vision.html">Elliot by Vision</a></li>
 <li><a href="../solutions/feedly.html">Feedly</a></li>
 <li><a href="../solutions/global-secure-access.html">Global Secure Access</a></li>
 <li><a href="../solutions/google-threat-intelligence.html">Google Threat Intelligence</a></li>
@@ -240,16 +243,20 @@
 <li><a href="../solutions/joesandbox.html">JoeSandbox</a></li>
 <li><a href="../solutions/lumen-defender-threat-feed.html">Lumen Defender Threat Feed</a></li>
 <li><a href="../solutions/misp2sentinel.html">MISP2Sentinel</a></li>
+<li><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></li>
 <li><a href="../solutions/prodaft-usta-ioc-threat-intelligence.html">PRODAFT USTA - IoC Threat Intelligence</a></li>
+<li><a href="../solutions/polyswarm.html">PolySwarm</a></li>
+<li><a href="../solutions/privara-unmask.html">Privara Unmask</a></li>
 <li><a href="../solutions/recorded-future.html">Recorded Future</a></li>
 <li><a href="../solutions/reversinglabs.html">ReversingLabs</a></li>
 <li><a href="../solutions/salesforce-service-cloud.html">Salesforce Service Cloud</a></li>
 <li><a href="../solutions/standalone-content.html">Standalone Content</a></li>
+<li><a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a></li>
 <li><a href="../solutions/threat-intelligence-new.html">Threat Intelligence (NEW)</a></li>
 <li><a href="../solutions/threatconnect.html">ThreatConnect</a></li>
 <li><a href="../solutions/vmray.html">VMRay</a></li>
 </ul>
-<h2 id="connectors">Connectors (16)</h2>
+<h2 id="connectors">Connectors (21)</h2>
 <p>This table is ingested by the following connectors:</p>
 <table>
 <thead>
@@ -260,8 +267,16 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><a href="../connectors/cognyteluminar.html">Cognyte Luminar Threat Intelligence</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../connectors/crowdstrikefalconadversaryintelligence.html">CrowdStrike Falcon Adversary Intelligence </a></td>
   <td style="text-align:left"><code>SourceSystem == &quot;CrowdStrike Falcon Adversary Intelligence&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../connectors/cyblevisionioc.html">Cyble Vision IOC</a></td>
+  <td style="text-align:left"><code>SourceSystem == &quot;CybleVisionIOC&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../connectors/cyjaxiocapi.html">Cyjax Threat Intelligence IOC Connector</a></td>
@@ -308,6 +323,14 @@
   <td style="text-align:left"><code>SourceSystem startswith &quot;PRODAFT USTA&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../connectors/polyswarmfeedccfdefinition.html">PolySwarm Curated Feed</a></td>
+  <td style="text-align:left"><code>LastUpdateMethod == &quot;PolySwarm curated feed&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../connectors/polyswarmhuntingccfdefinition.html">PolySwarm Hunting</a></td>
+  <td style="text-align:left"><code>LastUpdateMethod == &quot;PolySwarm hunting&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../connectors/threatintelligence.html">Threat Intelligence Platforms</a></td>
   <td style="text-align:left"></td>
 </tr>
@@ -323,11 +346,40 @@
   <td style="text-align:left"><a href="../connectors/vmray.html">VMRayThreatIntelligence</a></td>
   <td style="text-align:left"><code>SourceSystem !contains &quot;VMRay&quot;</code><br><code>SourceSystem contains &quot;VMRay&quot;</code></td>
 </tr>
+<tr>
+  <td style="text-align:left"><a href="../connectors/visionfeedsccfdefinition.html">Vision Feeds</a></td>
+  <td style="text-align:left"></td>
+</tr>
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (133)</h2>
-<h3 id="analytic-rules">Analytic Rules (84)</h3>
+<h2 id="content-items-using-this-table">Content Items Using This Table (186)</h2>
+<h3 id="analytic-rules">Analytic Rules (112)</h3>
+<p><strong>In solution <a href="../solutions/cyble-vision.html">Cyble Vision</a>:</strong> <code>SourceSystem == &quot;CybleVisionIOC&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/cyble-vision-cyble-ioc-domain-8c4f1e2d-3a5b-4c6d-8e7f-9a0b1c2d3e82-7a3f1dcb.html">Cyble IOC - Domain</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cyble-vision-cyble-ioc-email-9e2b4c6d-8f1a-4b3c-a5d7-1f2a3b4c5da4-1b4a50e3.html">Cyble IOC - Email</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cyble-vision-cyble-ioc-file-hash-3f6c8a1e-2b4d-4e9f-8c7a-5b6c7d8e9fb5-fa992a81.html">Cyble IOC - File Hash</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cyble-vision-cyble-ioc-ip-5b0e2c1a-7d34-4f6e-9a1b-2c3d4e5f6a71-58e001e5.html">Cyble IOC - IP</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cyble-vision-cyble-ioc-url-1d7a3b9c-5e2f-4a8b-b6c4-0e1f2a3b4c93-b80d5da7.html">Cyble IOC - URL</a></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/datazag.html">Datazag</a>:</strong></p>
 <table>
 <thead>
@@ -339,6 +391,29 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/datazag-datazag-impersonation-domain-resolved-in-dns-8f3c1a4e-6b52-4d19-9c07-2a5e8d0f7b41-8e84ed00.html">Datazag - impersonation domain resolved in DNS</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/elliot-by-vision.html">Elliot by Vision</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-dns-resolution-of-flagged-domain-asim-dns-57b8111f-0f79-4c3f-b43d-df647336b036-dcce7ad2.html">Vision - DNS resolution of flagged domain (ASIM DNS)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-network-contact-with-flagged-infrastructure-asim-network-session-3e74924a-c54c-4128-8f61-d59acfaf7a79-9478b0af.html">Vision - network contact with flagged infrastructure (ASIM Network Session)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-sign-in-from-flagged-infrastructure-entra-id-7a0bc7b1-5e64-4594-bde2-aafa4df4d807-cbeeb12c.html">Vision - sign-in from flagged infrastructure (Entra ID)</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -494,6 +569,49 @@
 </tr>
 </tbody>
 </table>
+<p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-dns-query-for-an-active-malanta-domain-ff85acda-55d9-4b5f-a186-f43a70ff5cb1-1e77ef07.html">Malanta - DNS query for an active Malanta domain</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-defender-for-endpoint-connection-with-malanta-infra-556c4803-bb3a-4ef0-80ea-753a8b396c69-7098ec13.html">Malanta - Defender for Endpoint connection with Malanta infrastructure</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-email-containing-a-malanta-domain-or-url-ee3cada7-7594-4a1b-b740-ee67411fa5f6-146df908.html">Malanta - Email containing a Malanta domain or URL</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-iopa-contact-not-blocked-within-24-hours-0f74d49b-3623-4aec-958d-21792b341bb9-43a83ae2.html">Malanta - IoPA contact not blocked within 24 hours</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-network-or-web-session-with-malanta-infrastructure-32db11bc-032e-460d-87ea-d190eb5c9a29-68539eae.html">Malanta - Network or web session with Malanta infrastructure</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-several-domains-of-one-malanta-cluster-contacted-7c3e9b52-4d1a-4f6e-9a28-5b0d3c8e1f47-756be9c8.html">Malanta - Several domains of one Malanta cluster contacted</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-sign-in-from-a-malanta-flagged-ip-address-3e4df7e6-6dad-4f05-8dc6-02afacad13d6-c345f11c.html">Malanta - Sign-in from a Malanta-flagged IP address</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-taxii-connector-stopped-receiving-malanta-data-f6a480ad-4ace-4f47-98c5-348a1efe229d-67a1ed37.html">Malanta - TAXII connector stopped receiving Malanta data</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/prodaft-usta-ioc-threat-intelligence.html">PRODAFT USTA - IoC Threat Intelligence</a>:</strong></p>
 <table>
 <thead>
@@ -513,6 +631,25 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/prodaft-usta-ioc-threat-intelligence-prodaft-usta-ti-map-url-to-syslog-99ae4d06-d352-4926-a1d7-9c28e25b1313-5b2b22cc.html">PRODAFT USTA - TI map URL to Syslog</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/polyswarm.html">PolySwarm</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/polyswarm-polyswarm-high-confidence-hunt-hit-f7db5b10-5bcb-42ce-a9b6-864887de3e7a-97235354.html">PolySwarm high-confidence hunt hit</a></td>
+  <td style="text-align:left"><code>ObservableKey has &quot;file:hashes&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/polyswarm-polyswarm-malicious-file-observed-8c1ad849-0d24-429f-9b6e-aeb1baa2b470-197a39f1.html">PolySwarm malicious file observed</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -541,6 +678,57 @@
 <tr>
   <td style="text-align:left"><a href="../content/recorded-future-recordedfuture-threat-hunting-url-all-actors-3f6f0d1a-f2f9-4e01-881a-c55a4a71905b-8b23fa82.html">RecordedFuture Threat Hunting Url All Actors</a></td>
   <td style="text-align:left"><code>ObservableKey == &quot;url:value&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-android-malware-apk-seen-on-a-device-or-in-an-email-at-a8060d02-c089-4b26-93f0-e998279af9b3-6517e898.html">TAJ APPS Android C2 Feed - Android malware APK seen on a device or in an email attachment</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-contact-with-an-android-malware-c2-from-the-feed-table-490933e4-17ed-4854-86b9-4f0920b618b0-31b7ef0b.html">TAJ APPS Android C2 Feed - Contact with an Android malware C2 from the feed table (ASIM, fallback)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-dns-query-for-an-android-malware-c2-domain-asim-dns-4a8e21b6-0062-464f-8b69-fd464ba6f503-b782180f.html">TAJ APPS Android C2 Feed - DNS query for an Android malware C2 domain (ASIM DNS)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-device-connected-to-an-android-malware-c2-microsoft-de-211c9f0e-9d81-4817-8476-8864577804c9-c38e875d.html">TAJ APPS Android C2 Feed - Device connected to an Android malware C2 (Microsoft Defender for Endpoint)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-email-with-a-link-to-an-android-malware-delivery-site-37256e88-625b-4633-9d71-d1e6e87adae3-07f9adab.html">TAJ APPS Android C2 Feed - Email with a link to an Android malware delivery site</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-firewall-or-proxy-traffic-to-an-android-malware-c2-com-082a0271-c18a-44da-96ee-73a74308007a-fafa0cdb.html">TAJ APPS Android C2 Feed - Firewall or proxy traffic to an Android malware C2 (CommonSecurityLog)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-network-connection-to-an-android-malware-c2-ip-address-879be53c-3527-4d27-bb80-4d2cc73bc2a7-6dbf550b.html">TAJ APPS Android C2 Feed - Network connection to an Android malware C2 IP address (ASIM Network Session)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-new-android-malware-delivery-site-impersonating-your-b-b19199bf-f8d3-477b-9fd0-37938d54d69e-b4c95393.html">TAJ APPS Android C2 Feed - New Android malware delivery site impersonating your brand (watchlist)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-user-or-device-reached-an-android-malware-delivery-sit-3923ef28-a329-4d8c-bec0-17229cc21a3d-921c3b02.html">TAJ APPS Android C2 Feed - User or device reached an Android malware delivery site</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-web-request-to-an-android-malware-c2-url-or-domain-asi-5385c772-79d7-49b0-be86-2f94d50c55af-18877690.html">TAJ APPS Android C2 Feed - Web request to an Android malware C2 URL or domain (ASIM Web Session)</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -763,7 +951,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="hunting-queries">Hunting Queries (23)</h3>
+<h3 id="hunting-queries">Hunting Queries (42)</h3>
 <p><strong>In solution <a href="../solutions/datazag.html">Datazag</a>:</strong></p>
 <table>
 <thead>
@@ -775,6 +963,21 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/datazag-datazag-retro-hunt-historical-dns-against-impersonation-indicators-2d7b90c5-41ae-4f83-a6d2-9b1c5e3407fa-3796d418.html">Datazag - retro-hunt historical DNS against impersonation indicators</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/elliot-by-vision.html">Elliot by Vision</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-retrospective-match-of-newly-imported-indicators-against-30-days-of-sessions-c3d9f1a8-6b2e-4a7c-9d14-8e5f0b2c7a93-110f700c.html">Vision - retrospective match of newly imported indicators against 30 days of sessions</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -867,6 +1070,56 @@
 </tr>
 </tbody>
 </table>
+<p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-cluster-expansion-from-an-indicator-seen-internally-cd749ace-1d50-4b9c-8a53-ea742e28bd93-ae59cda7.html">Malanta - Cluster expansion from an indicator seen internally</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-newly-observed-attack-infrastructure-ff8a1ede-087c-4c4f-8b14-578a8206bfee-73f77e78.html">Malanta - Newly observed attack infrastructure</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-retrospective-matches-for-newly-delivered-indicator-376fc0e3-45b9-44e6-8385-ef2450c764af-b5814c13.html">Malanta - Retrospective matches for newly delivered indicators</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/polyswarm.html">PolySwarm</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/polyswarm-polyswarm-threat-hunting-domain-acce9d96-68f1-4d07-a10c-272b43054fbe-f41ab8c9.html">PolySwarm - Threat Hunting Domain</a></td>
+  <td style="text-align:left"><code>ObservableKey == &quot;domain-name:value&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/polyswarm-polyswarm-threat-hunting-hash-b3330e16-636e-4f74-8080-848d0d3bf2a4-9e56f18c.html">PolySwarm - Threat Hunting Hash</a></td>
+  <td style="text-align:left"><code>ObservableKey in &quot;file:hashes.,file:hashes.MD5,file:hashes.SHA-1,file:hashes.SHA-256&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/polyswarm-polyswarm-threat-hunting-ip-031f94d0-f35a-4097-bea8-51e3e97884b9-0b724fda.html">PolySwarm - Threat Hunting IP</a></td>
+  <td style="text-align:left"><code>ObservableKey == &quot;ipv4-addr:value&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/polyswarm-polyswarm-threat-hunting-url-b0b68076-7765-42f8-9401-c336551abfc2-34db49e0.html">PolySwarm - Threat Hunting URL</a></td>
+  <td style="text-align:left"><code>ObservableKey == &quot;url:value&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/recorded-future.html">Recorded Future</a>:</strong></p>
 <table>
 <thead>
@@ -891,6 +1144,61 @@
 <tr>
   <td style="text-align:left"><a href="../content/recorded-future-recordedfuture-threat-hunting-url-all-actors-dbc2438a-0d16-4890-aaae-cbe0dc433b08-1c8d9da1.html">RecordedFuture Threat Hunting URL All Actors</a></td>
   <td style="text-align:left"><code>ObservableKey == &quot;url:value&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-android-c2-hits-by-malware-family-06ce7419-32b4-426e-85a5-c9100884ff07-53954ab1.html">TAJ APPS Android C2 Feed - Android C2 hits by malware family</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-contact-with-android-c2s-on-non-standard-ports-e584d03e-df4b-4733-b96b-c47cd02c269c-2d2a0e40.html">TAJ APPS Android C2 Feed - Contact with Android C2s on non-standard ports</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-contacts-with-android-malware-infrastructure-by-impers-7a0aec4e-1904-47ac-b969-52962b39eb5c-fb5e2d81.html">TAJ APPS Android C2 Feed - Contacts with Android malware infrastructure by impersonated brand</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-contacts-with-android-malware-infrastructure-by-target-ba1b2ede-ef0b-47e7-ab4c-2d091303b3cf-29c7657b.html">TAJ APPS Android C2 Feed - Contacts with Android malware infrastructure by target country</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-delivery-site-to-c2-chains-seen-in-your-environment-7fc6bc10-9b35-4378-84e7-103b03f405d4-165013cc.html">TAJ APPS Android C2 Feed - Delivery site to C2 chains seen in your environment</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-new-android-c2s-of-the-last-24-hours-and-any-contact-w-241cca81-863d-43dc-bbcc-fe923f0b69a2-5e3a10da.html">TAJ APPS Android C2 Feed - New Android C2s of the last 24 hours and any contact with them</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-new-android-malware-delivery-sites-of-the-last-24-hour-ab084f4f-25d8-4432-83a0-b2bcb101cd82-6d5f4ed9.html">TAJ APPS Android C2 Feed - New Android malware delivery sites of the last 24 hours for your countries</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-retro-hunt-of-contact-with-android-c2s-in-the-last-30--2a296f97-12fd-450c-b974-85f866de747b-c823a531.html">TAJ APPS Android C2 Feed - Retro hunt of contact with Android C2s in the last 30 days</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-sister-sites-of-android-malware-delivery-sites-contact-5a4e1b19-5364-42f9-b0fe-1d5b84ebf593-4732bc7a.html">TAJ APPS Android C2 Feed - Sister sites of Android malware delivery sites contacted from your network</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-sources-contacting-c2s-of-several-android-malware-fami-9f5d0ea8-e445-4fee-9b15-1f6052386574-0c24a9a7.html">TAJ APPS Android C2 Feed - Sources contacting C2s of several Android malware families</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-top-android-malware-families-in-the-feed-5f952e43-f55d-4473-b2b7-ff2c931394a1-288e32c7.html">TAJ APPS Android C2 Feed - Top Android malware families in the feed</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -955,7 +1263,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (23)</h3>
+<h3 id="workbooks">Workbooks (28)</h3>
 <p><strong>In solution <a href="../solutions/ciscomeraki.html">CiscoMeraki</a>:</strong></p>
 <table>
 <thead>
@@ -1029,6 +1337,21 @@
 </tr>
 </tbody>
 </table>
+<p><strong>In solution <a href="../solutions/elliot-by-vision.html">Elliot by Vision</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-elliotbyvision-086de240.html">ElliotByVision</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/greynoisethreatintelligence.html">GreyNoiseThreatIntelligence</a>:</strong> <code>ObservableKey startswith &quot;domain-name&quot;</code><br><code>ObservableKey startswith &quot;email&quot;</code><br><code>ObservableKey startswith &quot;file&quot;</code><br><code>ObservableKey startswith &quot;url&quot;</code><br><code>SourceSystem == &quot;GreyNoise&quot;</code></p>
 <table>
 <thead>
@@ -1098,6 +1421,21 @@
 </tr>
 </tbody>
 </table>
+<p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malantathreatintelligence-d42afbf5.html">MalantaThreatIntelligence</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/prodaft-usta-ioc-threat-intelligence.html">PRODAFT USTA - IoC Threat Intelligence</a>:</strong> <code>SourceSystem startswith &quot;PRODAFT USTA&quot;</code></p>
 <table>
 <thead>
@@ -1108,6 +1446,21 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/prodaft-usta-ioc-threat-intelligence-prodaftustaiocoverview-c05c3e08.html">PRODAFTUstaIoCOverview</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/polyswarm.html">PolySwarm</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/polyswarm-polyswarmstatus-3bcb742f.html">PolySwarmStatus</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -1168,6 +1521,21 @@
 </tr>
 </tbody>
 </table>
+<p><strong>In solution <a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-tajappsandroidc2feed-87467840.html">TajAppsAndroidC2Feed</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/threat-intelligence-new.html">Threat Intelligence (NEW)</a>:</strong></p>
 <table>
 <thead>
@@ -1220,13 +1588,17 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/github-only-polyswarmstatus-e3dff4dd.html">PolySwarmStatus</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/github-only-threatintelligence-250cda74.html">ThreatIntelligence</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
-<h2 id="parsers-using-this-table">Parsers Using This Table (4)</h2>
-<h3 id="other-parsers">Other Parsers (4)</h3>
+<h2 id="parsers-using-this-table">Parsers Using This Table (7)</h2>
+<h3 id="other-parsers">Other Parsers (7)</h3>
 <table>
 <thead>
 <tr>
@@ -1237,7 +1609,7 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../parsers/cyblethreatintel.html">CybleThreatIntel</a></td>
+  <td style="text-align:left"><a href="../parsers/cyble-threat-intelligence-parser.html">Cyble Threat Intelligence Parser</a></td>
   <td style="text-align:left"><em>(Legacy)</em></td>
   <td style="text-align:left"></td>
 </tr>
@@ -1252,6 +1624,21 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../parsers/malantaindicators.html">MalantaIndicators</a></td>
+  <td style="text-align:left"><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/tajappsandroidc2delivery.html">TajAppsAndroidC2Delivery</a></td>
+  <td style="text-align:left"><a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a></td>
+  <td style="text-align:left"><code>SourceSystem == &quot;TAJ APPS Android C2 Feed&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/tajappsandroidc2indicators.html">TajAppsAndroidC2Indicators</a></td>
+  <td style="text-align:left"><a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a></td>
+  <td style="text-align:left"><code>SourceSystem == &quot;TAJ APPS Android C2 Feed&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../parsers/threatintelindicatorsv2.html">ThreatIntelIndicatorsv2</a></td>
   <td style="text-align:left"><a href="../solutions/threat-intelligence-new.html">Threat Intelligence (NEW)</a></td>
   <td style="text-align:left"></td>
@@ -1263,8 +1650,8 @@
 <ul>
 <li><code>microsoft.securityinsights/threatintelligence</code></li>
 </ul>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (19 criteria, 33 total references)</h2>
-<p>References by type: 9 connectors, 24 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (28 criteria, 48 total references)</h2>
+<p>References by type: 12 connectors, 34 content items, 0 ASIM parsers, 2 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -1277,6 +1664,14 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td style="text-align:left"><code>SourceSystem == &quot;CybleVisionIOC&quot;</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
 <tr>
   <td style="text-align:left"><code>ObservableKey == &quot;ipv4-addr:value&quot;</code></td>
   <td style="text-align:center">-</td>
@@ -1302,17 +1697,17 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>SourceSystem startswith &quot;PRODAFT USTA&quot;</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:left"><code>ObservableKey in &quot;domain-name:value,ipv4-addr:value&quot;</code><br><code>SourceSystem == &quot;Lumen&quot;</code></td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ObservableKey in &quot;domain-name:value,ipv4-addr:value&quot;</code><br><code>SourceSystem == &quot;Lumen&quot;</code></td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
+  <td style="text-align:left"><code>SourceSystem startswith &quot;PRODAFT USTA&quot;</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
@@ -1350,6 +1745,38 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>SourceSystem == &quot;TAJ APPS Android C2 Feed&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>LastUpdateMethod == &quot;PolySwarm hunting&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>SourceSystem == &quot;CrowdStrike Falcon Adversary Intelligence&quot;</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>LastUpdateMethod == &quot;PolySwarm curated feed&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>SourceSystem == &quot;Cyjax-IOCs&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1382,7 +1809,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>SourceSystem == &quot;CrowdStrike Falcon Adversary Intelligence&quot;</code></td>
+  <td style="text-align:left"><code>SourceSystem == &quot;MISP&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -1390,9 +1817,41 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>SourceSystem == &quot;MISP&quot;</code></td>
+  <td style="text-align:left"><code>ObservableKey has &quot;file:hashes&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ObservableKey == &quot;domain-name:value&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ObservableKey in &quot;file:hashes.,file:hashes.MD5,file:hashes.SHA-1,file:hashes.SHA-256&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ObservableKey == &quot;ipv4-addr:value&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ObservableKey == &quot;url:value&quot;</code><br><code>SourceSystem == &quot;PolySwarm&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>
@@ -1431,11 +1890,42 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
-  <td style="text-align:center"><strong>9</strong></td>
-  <td style="text-align:center"><strong>24</strong></td>
+  <td style="text-align:center"><strong>12</strong></td>
+  <td style="text-align:center"><strong>34</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>33</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>48</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="lastupdatemethod">LastUpdateMethod</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>PolySwarm hunting</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>PolySwarm curated feed</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 </tbody>
 </table>
@@ -1455,26 +1945,26 @@
 <tr>
   <td style="text-align:left"><code>ipv4-addr:value</code></td>
   <td style="text-align:center">3</td>
-  <td style="text-align:center">8</td>
+  <td style="text-align:center">9</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>11</strong></td>
+  <td style="text-align:center"><strong>12</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>domain-name:value</code></td>
   <td style="text-align:center">3</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>8</strong></td>
+  <td style="text-align:center"><strong>9</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>url:value</code></td>
   <td style="text-align:center">1</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
+  <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains file:hashes</code></td>
@@ -1483,6 +1973,46 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has file:hashes</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>file:hashes.</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>file:hashes.MD5</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>file:hashes.SHA-1</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>file:hashes.SHA-256</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains file:hashes.</code></td>
@@ -1556,17 +2086,33 @@
   <td style="text-align:center"><strong>8</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>startswith PRODAFT USTA</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:left"><code>PolySwarm</code></td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>7</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>CybleVisionIOC</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Lumen</code></td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>startswith PRODAFT USTA</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
@@ -1578,6 +2124,22 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>TAJ APPS Android C2 Feed</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>CrowdStrike Falcon Adversary Intelligence</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Cyjax-IOCs</code></td>
@@ -1605,14 +2167,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>contains VMRay</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>CrowdStrike Falcon Adversary Intelligence</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>

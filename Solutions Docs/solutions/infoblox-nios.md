@@ -14,12 +14,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Networking,Security - Network |
-| **Version** | 3.0.4 |
+| **Version** | 3.2.2 |
 | **Author** | Infoblox |
 | **First Published** | 2022-04-01 |
-| **Last Updated** | 2026-06-22 |
+| **Last Updated** | 2026-11-04 |
 | **Solution Folder** | [Infoblox NIOS](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Infoblox%20NIOS) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-infobloxnios) · Popularity: 🔵 Medium (70%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-infobloxnios) · Popularity: 🟢 High (80%) |
 | **Pre-requisites** | [Syslog](syslog.md) |
 
 The [Infoblox Network Identity Operating System (NIOS)](https://www.infoblox.com/glossary/network-identity-operating-system-nios/) solution for Microsoft Sentinel enables you to easily connect your Infoblox NIOS logs with Microsoft Sentinel, to view dashboards, create custom alerts, and improve investigation. This gives you more insight into your organization's network and improves your security operation capabilities.
@@ -66,13 +66,14 @@ This solution uses **1 table(s)**:
 
 ## Content Items
 
-This solution includes **25 content item(s)**:
+This solution includes **26 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Parsers | 22 |
 | Analytic Rules | 2 |
 | Workbooks | 1 |
+| Watchlists | 1 |
 
 ### Analytic Rules
 
@@ -114,10 +115,17 @@ This solution includes **25 content item(s)**:
 | [Infoblox_dnsgss](../parsers/infoblox-dnsgss.md) | - | [`Syslog`](../tables/syslog.md) *(read)* |
 | [Infoblox_dnszone](../parsers/infoblox-dnszone.md) | - | [`Syslog`](../tables/syslog.md) *(read)* |
 
+### Watchlists
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Sources_by_SourceType](../content/infoblox-nios-sources-by-sourcetype-32f7f473.md) | - | - |
+
 ## Release Notes
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                   |
 |-------------|--------------------------------|----------------------------------------------------------------------|
+| 3.2.2       | 01-11-2026                     | Added Microsoft Defender XDR **Custom Detections** and **Workbook** migration support. |
 | 3.0.5       | 07-10-2025                     |Expanded exclusion lists in Infoblox_allotherdhcpdTypes and Infoblox_dhcpother parsers to filter additional log types.                   |
 | 3.0.4       | 17-12-2024                     |Removed Deprecated **Data connectors**                                |
 | 3.0.3       | 01-08-2024                     |Update **Parser** as part of Syslog migration                         |

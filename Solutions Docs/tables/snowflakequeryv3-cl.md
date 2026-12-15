@@ -8,9 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✗ No |
+| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
+| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -27,93 +27,93 @@
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
-| AgentType | string |  |
-| AuthnEventId | string |  |
-| BindValues | string |  |
-| BytesDeleted | string |  |
-| BytesReadFromResult | string |  |
-| BytesScanned | string |  |
-| BytesSentOverTheNetwork | string |  |
-| BytesSpilledToLocalStorage | string |  |
-| BytesSpilledToRemoteStorage | string |  |
-| BytesWritten | string |  |
-| BytesWrittenToResult | string |  |
-| ChildQueriesWaitTime | string |  |
-| ClusterNumber | string |  |
-| CompilationTime | string |  |
-| CreditsUsedCloudServices | string |  |
-| DatabaseId | string |  |
-| DatabaseName | string |  |
-| EndTime | string |  |
-| ErrorCode | string |  |
-| ErrorMessage | string |  |
-| ExecutionStatus | string |  |
-| ExecutionTime | string |  |
-| ExternalFunctionTotalInvocations | string |  |
-| ExternalFunctionTotalReceivedBytes | string |  |
-| ExternalFunctionTotalReceivedRows | string |  |
-| ExternalFunctionTotalSentBytes | string |  |
-| ExternalFunctionTotalSentRows | string |  |
-| FaultHandlingTime | string |  |
-| Generation | string |  |
-| InboundDataTransferBytes | string |  |
-| InboundDataTransferCloud | string |  |
-| InboundDataTransferRegion | string |  |
-| IsClientGeneratedStatement | string |  |
-| ListExternalFilesTime | string |  |
-| OutboundDataTransferBytes | string |  |
-| OutboundDataTransferCloud | string |  |
-| OutboundDataTransferRegion | string |  |
-| PartitionsScanned | string |  |
-| PartitionsTotal | string |  |
-| PercentageScannedFromCache | string |  |
-| QueryAccelerationBytesScanned | string |  |
-| QueryAccelerationPartitionsScanned | string |  |
-| QueryAccelerationUpperLimitScaleFactor | string |  |
-| QueryHash | string |  |
-| QueryHashVersion | string |  |
-| QueryId | string |  |
-| QueryLoadPercent | string |  |
-| QueryParameterizedHash | string |  |
-| QueryParameterizedHashVersion | string |  |
-| QueryRetryCause | string |  |
-| QueryRetryTime | string |  |
-| QueryTag | string |  |
-| QueryText | string |  |
-| QueryType | string |  |
-| QueuedOverloadTime | string |  |
-| QueuedProvisioningTime | string |  |
-| QueuedRepairTime | string |  |
-| ReleaseVersion | string |  |
-| ResourceConstraint | string |  |
-| RoleName | string |  |
-| RoleType | string |  |
-| RowsDeleted | string |  |
-| RowsInserted | string |  |
-| RowsProduced | string |  |
-| RowsUnloaded | string |  |
-| RowsUpdated | string |  |
-| RowsWrittenToResult | string |  |
-| SchemaId | string |  |
-| SchemaName | string |  |
-| SecondaryRoleStats | string |  |
-| SessionId | string |  |
+| AgentType | string | Type of agent that submitted the statement. |
+| AuthnEventId | string | Authentication event that established the session, linking the query to a sign-in record. |
+| BindValues | string | Bind variable values supplied with the statement. |
+| BytesDeleted | string | Volume of data removed by the statement, in bytes. |
+| BytesReadFromResult | string | Volume read from a cached result set, in bytes. |
+| BytesScanned | string | Volume of data scanned while executing the statement, in bytes. |
+| BytesSentOverTheNetwork | string | Volume transferred over the network during execution, in bytes. |
+| BytesSpilledToLocalStorage | string | Volume spilled to local disk when the statement exceeded memory, in bytes. |
+| BytesSpilledToRemoteStorage | string | Volume spilled to remote storage when the statement exceeded local disk, in bytes. |
+| BytesWritten | string | Volume of data written by the statement, in bytes. |
+| BytesWrittenToResult | string | Volume written to the result set, in bytes. |
+| ChildQueriesWaitTime | string | Time spent waiting on child statements, in milliseconds. |
+| ClusterNumber | string | Cluster within a multi-cluster warehouse that executed the query. |
+| CompilationTime | string | Time spent compiling the statement, in milliseconds. |
+| CreditsUsedCloudServices | string | Snowflake credits consumed by cloud services for this statement. |
+| DatabaseId | string | Internal identifier of the database in use when the query ran. |
+| DatabaseName | string | Database in use when the query ran. |
+| EndTime | string | Time the statement finished executing. |
+| ErrorCode | string | Snowflake error code returned when the statement failed. |
+| ErrorMessage | string | Reason the statement failed. |
+| ExecutionStatus | string | Final state of the statement, such as SUCCESS, FAIL or INCIDENT. |
+| ExecutionTime | string | Time spent executing the statement, in milliseconds. |
+| ExternalFunctionTotalInvocations | string | Number of times external functions were called during execution. |
+| ExternalFunctionTotalReceivedBytes | string | Volume received back from external functions, in bytes. |
+| ExternalFunctionTotalReceivedRows | string | Rows received back from external functions. |
+| ExternalFunctionTotalSentBytes | string | Volume sent to external functions, in bytes. |
+| ExternalFunctionTotalSentRows | string | Rows sent to external functions during execution. |
+| FaultHandlingTime | string | Time spent handling faults during execution, in milliseconds. |
+| Generation | string | Generation of the compute resources that served the statement. |
+| InboundDataTransferBytes | string | Volume transferred into the region or cloud, in bytes. |
+| InboundDataTransferCloud | string | Cloud provider that data was transferred in from. |
+| InboundDataTransferRegion | string | Region that data was transferred in from. |
+| IsClientGeneratedStatement | string | Whether the statement was generated by the client driver rather than submitted by a user. |
+| ListExternalFilesTime | string | Time spent listing files in external stages, in milliseconds. |
+| OutboundDataTransferBytes | string | Volume transferred out of the region or cloud, in bytes. |
+| OutboundDataTransferCloud | string | Cloud provider that data was transferred out to. |
+| OutboundDataTransferRegion | string | Region that data was transferred out to. |
+| PartitionsScanned | string | Number of micro-partitions scanned while executing the statement. |
+| PartitionsTotal | string | Total micro-partitions in the objects the statement referenced. |
+| PercentageScannedFromCache | string | Proportion of scanned data served from the local warehouse cache. |
+| QueryAccelerationBytesScanned | string | Volume scanned by the query acceleration service, in bytes. |
+| QueryAccelerationPartitionsScanned | string | Micro-partitions scanned by the query acceleration service. |
+| QueryAccelerationUpperLimitScaleFactor | string | Highest scale factor the query acceleration service could have applied. |
+| QueryHash | string | Hash of the statement text, used to group identical statements. |
+| QueryHashVersion | string | Version of the algorithm used to compute the statement hash. |
+| QueryId | string | Internal identifier Snowflake assigned to this query. |
+| QueryLoadPercent | string | Approximate share of warehouse compute the statement consumed. |
+| QueryParameterizedHash | string | Hash of the statement with literals removed, grouping statements that differ only by parameters. |
+| QueryParameterizedHashVersion | string | Version of the algorithm used to compute the parameterized hash. |
+| QueryRetryCause | string | Reason the statement was retried. |
+| QueryRetryTime | string | Time spent retrying the statement after a failure, in milliseconds. |
+| QueryTag | string | Value of the QUERY_TAG session parameter set by the client. |
+| QueryText | string | SQL statement text submitted for execution. |
+| QueryType | string | Category of the statement, such as SELECT, INSERT or CREATE_TABLE. |
+| QueuedOverloadTime | string | Time spent waiting because the warehouse was overloaded, in milliseconds. |
+| QueuedProvisioningTime | string | Time spent waiting while warehouse compute was provisioned, in milliseconds. |
+| QueuedRepairTime | string | Time spent waiting while the warehouse was being repaired, in milliseconds. |
+| ReleaseVersion | string | Snowflake release that served the statement. |
+| ResourceConstraint | string | Resource constraint applied to the statement. |
+| RoleName | string | Role active in the session when the query ran. |
+| RoleType | string | Type of the active role, such as ROLE or DATABASE_ROLE. |
+| RowsDeleted | string | Number of rows removed by the statement. |
+| RowsInserted | string | Number of rows inserted by the statement. |
+| RowsProduced | string | Number of rows returned or produced by the statement. |
+| RowsUnloaded | string | Number of rows exported during a data unload operation. |
+| RowsUpdated | string | Number of rows updated by the statement. |
+| RowsWrittenToResult | string | Number of rows written to the result set. |
+| SchemaId | string | Internal identifier of the schema in use when the query ran. |
+| SchemaName | string | Schema in use when the query ran. |
+| SecondaryRoleStats | string | Information about secondary roles active during execution. |
+| SessionId | string | Session in which the statement was submitted. |
 | SnowflakeAccountIdentifier | string | Snowflake account identifier configured for this connection; hard-coded on every record so it can be differentiated. |
-| StartTime | string |  |
-| TimeGenerated | datetime |  |
-| TotalElapsedTime | string |  |
-| TransactionBlockedTime | string |  |
-| TransactionId | string |  |
-| UserDatabaseId | string |  |
-| UserDatabaseName | string |  |
-| UserName | string |  |
-| UserSchemaId | string |  |
-| UserSchemaName | string |  |
-| UserType | string |  |
-| WarehouseId | string |  |
-| WarehouseName | string |  |
-| WarehouseSize | string |  |
-| WarehouseType | string |  |
+| StartTime | string | Time the statement began executing. |
+| TimeGenerated | datetime | Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time. |
+| TotalElapsedTime | string | Wall-clock duration of the statement, in milliseconds. |
+| TransactionBlockedTime | string | Time blocked by a concurrent transaction holding a lock, in milliseconds. |
+| TransactionId | string | Transaction the statement executed within. |
+| UserDatabaseId | string | Internal identifier of the database associated with the submitting account. |
+| UserDatabaseName | string | Database associated with the submitting account. |
+| UserName | string | Snowflake user that submitted the query. |
+| UserSchemaId | string | Internal identifier of the schema associated with the submitting account. |
+| UserSchemaName | string | Schema associated with the submitting account. |
+| UserType | string | Category of the submitting account, such as PERSON or SERVICE. |
+| WarehouseId | string | Internal identifier of the virtual warehouse that executed the query. |
+| WarehouseName | string | Virtual warehouse that executed the query. |
+| WarehouseSize | string | Size of the virtual warehouse at execution time, such as X-Small or Large. |
+| WarehouseType | string | Type of the virtual warehouse, such as STANDARD or SNOWPARK-OPTIMIZED. |
 
 ## Schema References
 

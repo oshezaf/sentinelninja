@@ -16,11 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com/](https://support.microsoft.com/) |
 | **Categories** | Security - Network |
-| **Version** | 3.0.3 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2021-05-25 |
+| **Last Updated** | 2026-11-04 |
 | **Solution Folder** | [SymantecProxySG](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SymantecProxySG) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-symantec-proxysg) · Popularity: 🟡 Low (20%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-symantec-proxysg) · Rating: ★☆☆☆☆ 1.0/5 (1 ratings) · Popularity: 🟡 Low (24%) |
 | **Pre-requisites** | [Syslog](syslog.md) |
 
 The [Symantec ProxySG](https://www.broadcom.com/products/cyber-security/network/web-protection#our-swg-solution) solution for Microsoft Sentinel enables you to ingest Symantec ProxySG’s network proxy traffic logs into Microsoft Sentinel.
@@ -98,6 +99,7 @@ This solution includes **4 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                          |
 |-------------|--------------------------------|---------------------------------------------|
+| 3.2.2       | 28-10-2026                     | Added Defender XDR custom detections and **XDR Workbooks**, and updated **Analytic Rules** connector schema |
 | 3.0.3       | 20-01-2025                     | Removed Custom Entity mappings from **Analytic rules**          |
 | 3.0.2       | 24-12-2024                     |Removed Deprecated **Data Connector**        |
 | 3.0.1       | 01-08-2024                     |Update **Parser** as part of Syslog migration                         |

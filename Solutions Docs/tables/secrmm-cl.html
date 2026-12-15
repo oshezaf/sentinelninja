@@ -47,8 +47,8 @@
 <li><a href="#connectors">Connectors</a></li>
 <li><a href="#content-items-using-this-table">Content Items</a></li>
 </ul>
-<h2 id="schema">Schema (33 columns)</h2>
-<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/.script/tests/KqlvalidationsTests/CustomTables/secRMM_CL.json">KQL validation test schema</a></p>
+<h2 id="schema">Schema (27 columns)</h2>
+<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Squadra%20Technologies%20SecRmm/Data%20Connectors/secRMM_ccf/secRMM_DCR.json">Data Collection Rule definition</a></p>
 <table id="schema-table">
 <thead>
 <tr>
@@ -57,10 +57,6 @@
 </tr>
 </thead>
 <tbody>
-<tr>
-  <td style="text-align:left">_ResourceId</td>
-  <td style="text-align:left">string</td>
-</tr>
 <tr>
   <td style="text-align:left">AdditionalProgramInfo_s</td>
   <td style="text-align:left">string</td>
@@ -90,15 +86,7 @@
   <td style="text-align:left">string</td>
 </tr>
 <tr>
-  <td style="text-align:left">ManagementGroupName</td>
-  <td style="text-align:left">string</td>
-</tr>
-<tr>
-  <td style="text-align:left">Message</td>
-  <td style="text-align:left">string</td>
-</tr>
-<tr>
-  <td style="text-align:left">MG</td>
+  <td style="text-align:left">Message_s</td>
   <td style="text-align:left">string</td>
 </tr>
 <tr>
@@ -154,15 +142,7 @@
   <td style="text-align:left">string</td>
 </tr>
 <tr>
-  <td style="text-align:left">SourceSystem</td>
-  <td style="text-align:left">string</td>
-</tr>
-<tr>
   <td style="text-align:left">TargetFile_s</td>
-  <td style="text-align:left">string</td>
-</tr>
-<tr>
-  <td style="text-align:left">TenantId</td>
   <td style="text-align:left">string</td>
 </tr>
 <tr>
@@ -172,10 +152,6 @@
 <tr>
   <td style="text-align:left">TimeGenerated</td>
   <td style="text-align:left">datetime</td>
-</tr>
-<tr>
-  <td style="text-align:left">Type</td>
-  <td style="text-align:left">string</td>
 </tr>
 <tr>
   <td style="text-align:left">User_s</td>
@@ -201,7 +177,7 @@
 <ul>
 <li><a href="../solutions/squadra-technologies-secrmm.html">Squadra Technologies SecRmm</a></li>
 </ul>
-<h2 id="connectors">Connectors (1)</h2>
+<h2 id="connectors">Connectors (2)</h2>
 <p>This table is ingested by the following connectors:</p>
 <table>
 <thead>
@@ -213,6 +189,10 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../connectors/squadratechnologiessecrmm.html">Squadra Technologies secRMM</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../connectors/squadratechnologiessecrmmpush.html">Squadra Technologies secRMM (via Codeless Connector Framework)</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>

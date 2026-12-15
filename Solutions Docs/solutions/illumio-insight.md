@@ -16,12 +16,12 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://www.illumio.com/support/support](https://www.illumio.com/support/support) |
 | **Categories** | Security - Threat Protection |
-| **Version** | 3.3.3 |
+| **Version** | 3.3.4 |
 | **Author** | Microsoft |
 | **First Published** | 2025-08-10 |
-| **Last Updated** | 2026-06-22 |
+| **Last Updated** | 2026-12-14 |
 | **Solution Folder** | [Illumio Insight](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Illumio%20Insight) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/illumioinc1629822633689.azure-sentinel-solution-illumioinsight) · Popularity: 🟡 Low (49%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/illumioinc1629822633689.azure-sentinel-solution-illumioinsight) · Popularity: 🟡 Low (39%) |
 
 The Illumio Insights data connector allows ingesting logs from the Illumio API into Microsoft Sentinel. The data connector is built on Microsoft Sentinel Codeless Connector Platform. It uses the Illumio API to fetch logs and it supports DCR-based ingestion time transformations that parses the received security data into a custom table so that queries don't need to parse it again, thus resulting in better performance.
 
@@ -47,10 +47,11 @@ This solution uses **3 table(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                  |
 |-------------|--------------------------------|-----------------------------------------------------|
-| 3.3.3      | 17-05-2026                 | Description , Polling api and Table columns changes for **CCF Data Connector**
-|3.3.2      | 29-09-2025                 | Dsecription , Instruction changes for **CCF Data Connector** , changing ps script to change desriptions in UiDefnition
+| 3.3.4       | 25-11-2026                     | Change of data type for **CCF Data Connector**. |
+| 3.3.3       | 17-05-2026                     | Description , Polling api and Table columns changes for **CCF Data Connector**. |
+|3.3.2        | 29-09-2025                     | Dsecription , Instruction changes for **CCF Data Connector** , changing ps script to change desriptions in UiDefnition. |
 | 3.3.1       | 12-09-2025                     | Adding iIlumio InsightsSummary **CCF Data Connector** to Illumio Insights Solution, changing URL of Illumio Resources to `gw.console.illum.io` |
-| 3.0.0       | 10-08-2025                     | Corrected the links in the solution.  	             |
+| 3.0.0       | 10-08-2025                     | Corrected the links in the solution. |
 
 ---
 

@@ -30,7 +30,7 @@ Reference for HDInsightStormTopologyMetrics table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Acked | real | The number of Tuple "trees" successfully processed. A value of 0 is expected if no acking is done. |
@@ -39,7 +39,7 @@ Reference for HDInsightStormTopologyMetrics table in Azure Monitor Logs.
 | AssignedMemOnHeapMB | real | MB of on heap memory assigned to the topology. |
 | AssignedTotalMemMB | real | MB of total memory assigned to the topology. |
 | BoltId | string | The ID of the bolt. |
-| Capacity | real | If this is around 1.0, the corresponding Bolt is running as fast as it can, so you may want to increase the Bolt's parallelism. This is (number executed * average execute latency) / measurement time. |
+| Capacity | real | If this is around 1.0, the corresponding Bolt is running as fast as it can, so you may want to increase the Bolt's parallelism. This is (number executed \* average execute latency) / measurement time. |
 | ClusterName | string | The name of the cluster. |
 | ClusterType | string | The type of the cluster. |
 | CompleteLatencyMs | real | The average time (millisecond) a Tuple "tree" takes to be completely processed by the Topology. A value of 0 is expected if no acking is done. |
@@ -71,7 +71,7 @@ Reference for HDInsightStormTopologyMetrics table in Azure Monitor Logs.
 | RequestMemOnHeapMB | real | MB of on heap memory requested by the topology. |
 | SamplingPct | real | Percentage of messages sampled to calculate metrics. |
 | SchedulerDisplayResource | bool | Boolean describing the scheduler display setting. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | SpoutId | string | The ID of the spout. |
 | Status | string | The status of the topology. |
 | Tasks | int | The number of tasks running. |

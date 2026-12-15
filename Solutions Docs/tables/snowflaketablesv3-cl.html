@@ -31,7 +31,7 @@
 <tbody>
 <tr>
   <td style="text-align:left"><strong>Supports Transformations</strong></td>
-  <td style="text-align:left">✗ No</td>
+  <td style="text-align:left">✓ Yes</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Ingestion API Supported</strong></td>
@@ -39,7 +39,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Lake-Only Ingestion</strong></td>
-  <td style="text-align:left">✗ No (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
+  <td style="text-align:left">✓ Yes (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -66,137 +66,137 @@
 <tr>
   <td style="text-align:left">ArchiveStorageColdBytes</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Data held in cold archive storage for the table, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">ArchiveStorageColdRowCount</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Rows held in cold archive storage for the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">ArchiveStorageCoolBytes</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Data held in cool archive storage for the table, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">ArchiveStorageCoolRowCount</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Rows held in cool archive storage for the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">AutoClusteringOn</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether automatic clustering is enabled for the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">Bytes</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Storage consumed by the table, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">ClusteringKey</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Expression defining the clustering key, if one is set on the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">Comment</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Free-text comment recorded against the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">CommitAction</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Action taken on the table when a transaction commits.</td>
 </tr>
 <tr>
   <td style="text-align:left">Created</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the table was created.</td>
 </tr>
 <tr>
   <td style="text-align:left">Deleted</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the table was dropped, if it no longer exists.</td>
 </tr>
 <tr>
   <td style="text-align:left">ErrorLogging</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Error logging configuration applied to the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">InstanceId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Identifier of the instance the table belongs to.</td>
 </tr>
 <tr>
   <td style="text-align:left">IsDynamic</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether the table is a dynamic table refreshed from a query.</td>
 </tr>
 <tr>
   <td style="text-align:left">IsHybrid</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether the table is a hybrid table backed by row storage.</td>
 </tr>
 <tr>
   <td style="text-align:left">IsIceberg</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether the table is an Apache Iceberg table.</td>
 </tr>
 <tr>
   <td style="text-align:left">IsInsertableInto</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether rows can be inserted into the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">IsTransient</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether the table is transient and therefore has no Fail-safe period.</td>
 </tr>
 <tr>
   <td style="text-align:left">IsTyped</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether the table is typed.</td>
 </tr>
 <tr>
   <td style="text-align:left">LastAltered</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the table was last altered.</td>
 </tr>
 <tr>
   <td style="text-align:left">LastDdl</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the most recent DDL statement was run against the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">LastDdlBy</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">User that ran the most recent DDL statement against the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">OwnerRoleType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Type of the role that owns the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">ReferenceGeneration</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">How values in the self-referencing column are generated.</td>
 </tr>
 <tr>
   <td style="text-align:left">RetentionTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time Travel retention period for the table, in days.</td>
 </tr>
 <tr>
   <td style="text-align:left">RowCount</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Number of rows currently stored in the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">SelfReferencingColumnName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Column that references the table itself, where applicable.</td>
 </tr>
 <tr>
   <td style="text-align:left">SnowflakeAccountIdentifier</td>
@@ -206,62 +206,62 @@
 <tr>
   <td style="text-align:left">TableCatalog</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Database containing the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">TableCatalogId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier of the database containing the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">TableId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier Snowflake assigned to the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">TableName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Name of the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">TableOwner</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Role that owns the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">TableSchema</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Schema containing the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">TableSchemaId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier of the schema containing the table.</td>
 </tr>
 <tr>
   <td style="text-align:left">TableType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Category of the table, such as BASE TABLE, TEMPORARY TABLE or EXTERNAL TABLE.</td>
 </tr>
 <tr>
   <td style="text-align:left">TimeGenerated</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserDefinedTypeCatalog</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Database of the user-defined type backing the table, where applicable.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserDefinedTypeName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Name of the user-defined type backing the table, where applicable.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserDefinedTypeSchema</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Schema of the user-defined type backing the table, where applicable.</td>
 </tr>
 </tbody>
 </table>

@@ -32,7 +32,7 @@ Reference for MicrosoftPurviewInformationProtection table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | ActionSource | string | The source of the label action. |
 | ActionSourceDetail | string | More details about the source of the label action. |
 | AppAccessContext | dynamic | The application context for the user or service principal that performed the action. |
@@ -101,7 +101,7 @@ Reference for MicrosoftPurviewInformationProtection table in Azure Monitor Logs.
 | SensitivityLabelPolicyId | string | The identifier for the sensitivity labeling policy that was matched based on the content of the document. |
 | Severity | string | The severity of the auto label policy match. |
 | SharePointMetaData | dynamic | SharePoint auto labeling metadata. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TargetLocation | string | The location of the document with respect to the user' device. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The date and time when the user performed the activity. |

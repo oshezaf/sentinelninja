@@ -19,10 +19,10 @@ Azure Diagnostics Settings enable native log collection from Azure resources dir
 
 | Metric | Count |
 |:-------|------:|
-| Total Connectors | **17** |
+| Total Connectors | **18** |
 | Active | 17 |
 | Deprecated 🚫 | 0 |
-| Unpublished ⚠️ | 0 |
+| Unpublished ⚠️ | 1 |
 
 ## Connectors Using This Method
 
@@ -45,10 +45,13 @@ Azure Diagnostics Settings enable native log collection from Azure resources dir
 | [Azure Storage Account](../connectors/azurestorageaccount.md) | Microsoft | 5 | [Azure Storage](../solutions/azure-storage.md) |
 | [Azure Stream Analytics](../connectors/azurestreamanalytics-ccp.md) 🔶 | Microsoft | 1 | [Azure Stream Analytics](../solutions/azure-stream-analytics.md) |
 | [Azure Web Application Firewall (WAF)](../connectors/waf.md) 🔶 | Microsoft | 1 | [Azure Web Application Firewall (WAF)](../solutions/azure-web-application-firewall-waf.md) |
+| [Databricks Audit Logs via Amazon S3 (via Codeless Connector Framework)](../connectors/databricksauditlogs.md) ⚠️ | LevelBlue | 1 | [Databricks](../solutions/databricks.md) |
 | [Microsoft Purview](../connectors/microsoftazurepurview.md) ➕ | Microsoft | 1 | [Microsoft Purview](../solutions/microsoft-purview.md) |
 | [Network Security Groups](../connectors/azurensg.md) 🔶 | Microsoft | 1 | [Azure Network Security Groups](../solutions/azure-network-security-groups.md) |
 
 ---
+
+> ⚠️ **Unpublished:** This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.
 
 ---
 

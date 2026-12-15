@@ -13,8 +13,8 @@
 | Title | Custom Parser for Network Session Essentials |
 | Location | Solution |
 | Solution | [Network Session Essentials](../solutions/network-session-essentials.md) |
-| Version | 1.0.0 |
-| Last Updated | 2026-09-16 |
+| Version | 1.0.1 |
+| Last Updated | 2026-11-09 |
 | Category | Microsoft Sentinel Parser |
 | File Type | .yaml |
 | Source | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Network%20Session%20Essentials/Parsers/NetworkSessionEssentialsCustomParser.yaml) |

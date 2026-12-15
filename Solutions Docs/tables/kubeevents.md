@@ -25,14 +25,14 @@ Reference for KubeEvents table in Azure Monitor Logs.
 - [Connectors](#connectors)
 - [Resource Types](#resource-types)
 
-## Schema (19 columns)
+## Schema (20 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/kubeevents)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | ClusterId | string | ID of the kubernetes cluster from which the event was sourced |
@@ -43,11 +43,12 @@ Reference for KubeEvents table in Azure Monitor Logs.
 | KubeEventType | string | Type of kubernetes event [event.type]. Ex;- 'Normal' |
 | LastSeen | datetime | Time event was last observed [event.lastTimestamp] |
 | Message | string | Event message [event.message] |
+| Name | string | Involved kubernetes object's name [event.InvolvedObject.name]. Ex;- 'autoschedulejob-158393400-gkv4g' |
 | Namespace | string | Involved kubernetes object's namespace [event.InvolvedObject.namespace]. Ex;- 'kube-system' |
 | ObjectKind | string | Kind of kubernetes object applicable for the event [event.InvolvedObject.kind] . Ex;- pod |
 | Reason | string | Reason as seen in kubernetes event [event.reason] |
 | SourceComponent | string | Source component that generated the event [event.source.component] . Ex;- default-scheduler |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TimeGenerated | datetime | Date and time the record was created. |
 | Type | string | The name of the table |
 

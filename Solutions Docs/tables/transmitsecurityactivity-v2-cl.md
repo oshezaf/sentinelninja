@@ -19,7 +19,7 @@
 - [Solutions](#solutions)
 - [Connectors](#connectors)
 
-## Schema (21 columns)
+## Schema (22 columns)
 
 **Source:** [Connector definition](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/TransmitSecurity%5CData%20Connectors%5CTransmitSecurityActivity_CCF/TransmitSecurityActivity_Table.json)
 
@@ -40,6 +40,7 @@
 | OriginalAppId | string | Hashed app ID before enrichment |
 | OriginalUserId | string | Hashed user ID before enrichment |
 | SourceTenantId | string | Tenant identifier |
+| StepInvocationId | string | Unique identifier of the step invocation within a flow |
 | TargetResourceId | string | Target resource identifier |
 | TargetResourceType | string | Target resource type |
 | TimeGenerated | datetime | The time when the log entry was generated |

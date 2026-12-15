@@ -6,7 +6,7 @@
 
 ---
 
-Monitors critical audit events and policy changes from Lookout Mobile Risk API v2. Detects unauthorized configuration changes, policy modifications, security setting adjustments, and administrative actions that could impact mobile security posture. Provides comprehensive audit trail for compliance and security governance.
+'Detects administrative changes in the Lookout console reported by the Lookout Mobile Risk API v2 audit feed: changes to admin accounts, tenancy and enterprise settings, classification, allowlist and denylist policies, smishing and vishing settings, device groups, URL classifications, data exports and admin-initiated device deletions. Routine admin logins and logouts and system-initiated changes are excluded. Changes are grouped into one alert per admin and audit type per run, with the change co
 
 | Attribute | Value |
 |:----------|:------|
@@ -16,9 +16,9 @@ Monitors critical audit events and policy changes from Lookout Mobile Risk API v
 | **Severity** | Medium |
 | **Status** | Available |
 | **Kind** | Scheduled |
-| **Tactics** | DefenseEvasion, Persistence, PrivilegeEscalation, Impact |
+| **Tactics** | DefenseEvasion, Persistence, PrivilegeEscalation |
 | **Techniques** | T1629, T1626 |
-| **Required Connectors** | [LookoutAPI](../connectors/lookoutapi.md) |
+| **Required Connectors** | [LookoutStreaming_Definition](../connectors/lookoutstreaming-definition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Lookout/Analytic%20Rules/LookoutAuditEventV2.yaml) |
 
 ## Tables Used

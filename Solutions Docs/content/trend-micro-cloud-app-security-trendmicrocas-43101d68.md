@@ -12,15 +12,6 @@
 | **Solution** | [Trend Micro Cloud App Security](../solutions/trend-micro-cloud-app-security.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Trend%20Micro%20Cloud%20App%20Security/Workbooks/TrendMicroCAS.json) |
 
-## Tables Used
-
-This content item queries data from the following tables:
-
-| Table | Transformations | Ingestion API | Lake-Only |
-|:------|:---------------:|:-------------:|:---------:|
-| [`TrendMicroCASV2_CL`](../tables/trendmicrocasv2-cl.md) | ✓ | ✓ | ✓ |
-| [`TrendMicroCAS_CL`](../tables/trendmicrocas-cl.md) 🔶 | ✓ | ✓ | ✓ |
-
 ---
 
 **Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)

@@ -1,6 +1,6 @@
 # Analytic Rules - W
 
-**24 analytic rules** starting with 'W'.
+**30 analytic rules** starting with 'W'.
 
 **Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
@@ -33,6 +33,12 @@
 | [WhoisFreaks - high confidence threat domains](whoisfreaks-whoisfreaks-high-confidence-threat-domains-0eb4df70-418e-4f7d-9b5a-cfe35034ec11-010c476d.md) | High | 📦 [WhoisFreaks](../solutions/whoisfreaks.md) |
 | [WhoisFreaks - newly registered domain seen in threat feed](whoisfreaks-whoisfreaks-newly-registered-domain-seen-in-threat-feed-d2deed97-6c0c-4a57-95fd-675d3c6fb949-54db08c2.md) | High | 📦 [WhoisFreaks](../solutions/whoisfreaks.md) |
 | [WhoisFreaks - parked threat domains](whoisfreaks-whoisfreaks-parked-threat-domains-3c6be532-dfa0-42ee-87ea-cf3d9e6772bb-7a1bd3b4.md) | Medium | 📦 [WhoisFreaks](../solutions/whoisfreaks.md) |
+| [WhoisXML API - Connection to threat intelligence domain from endpoint or proxy](whoisxml-api-whoisxml-api-connection-to-threat-intelligence-domain-from-endpoint-or-proxy-4f0bbc9b-ad3b-4649-8535-1b5e4e9dacd7-4aef1785.md) | Medium | 📦 [WhoisXML API](../solutions/whoisxml-api.md) |
+| [WhoisXML API - Lookalike of your brand resolved by internal host](whoisxml-api-whoisxml-api-lookalike-of-your-brand-resolved-by-internal-host-ea7fe4e0-c9a5-47b8-ac0d-08cc22cd43f5-294c6de6.md) | High | 📦 [WhoisXML API](../solutions/whoisxml-api.md) |
+| [WhoisXML API - Newly registered domain linked in delivered email](whoisxml-api-whoisxml-api-newly-registered-domain-linked-in-delivered-email-bd394636-d5f2-4011-9c94-e2eb9c0fb3b2-39e67e64.md) | Medium | 📦 [WhoisXML API](../solutions/whoisxml-api.md) |
+| [WhoisXML API - Newly registered domain resolved by internal host](whoisxml-api-whoisxml-api-newly-registered-domain-resolved-by-internal-host-d8ff49bd-f76d-43de-8256-bdb84683965b-6e152573.md) | Medium | 📦 [WhoisXML API](../solutions/whoisxml-api.md) |
+| [WhoisXML API - Threat intelligence domain resolved by internal host](whoisxml-api-whoisxml-api-threat-intelligence-domain-resolved-by-internal-host-01629fe7-a28a-49c3-9ef6-e06fc7af7e83-c3e18bd6.md) | Medium | 📦 [WhoisXML API](../solutions/whoisxml-api.md) |
+| [WhoisXML API - User clicked link to newly registered domain](whoisxml-api-whoisxml-api-user-clicked-link-to-newly-registered-domain-b2f6c507-a28a-40d2-a6de-f5482ce484a3-43d556c1.md) | High | 📦 [WhoisXML API](../solutions/whoisxml-api.md) |
 | [Windows Binaries Executed from Non-Default Directory](endpoint-threat-protection-essentials-windows-binaries-executed-from-non-default-directory-15049017-527f-4d3b-b011-b0e99e68ef45-75e820c5.md) | Medium | 📦 [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md) |
 | [Windows Binaries Lolbins Renamed](endpoint-threat-protection-essentials-windows-binaries-lolbins-renamed-cbf6ad48-fa5c-4bf7-b205-28dbadb91255-7714bcc6.md) | Medium | 📦 [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md) |
 | [Windows host username encoded in base64 web request](standalone-content-windows-host-username-encoded-in-base64-web-request-6e715730-82c0-496c-983b-7a20c4590bd9-92229d72.md) | Medium | 📄 Standalone Content |

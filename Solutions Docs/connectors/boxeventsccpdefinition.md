@@ -63,12 +63,42 @@ See documentation to [find Enterprise ID](https://developer.box.com/platform/app
 
 **4. Connect to Box to start collecting event logs to Microsoft Sentinel**
 
-Provide the required values below:
-- **Box Enterprise ID**: 123456
-- **OAuth Configuration**:
-  - Client ID
-  - Client Secret
-  - Click 'Connect' to authenticate
+Add one connection per Box enterprise, using that enterprise's authorized application credentials and a unique connection name. Each connection collects events independently.
+**Connector Management Interface**
+
+This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.
+
+📊 **View Existing Collectors**: A management table displays all currently configured data collectors with the following information:
+- **Connection name**
+- **Box Enterprise ID**
+- **Token endpoint**
+- **DCR**
+
+➕ **Add New Collector**: Click the "Add new collector" button to configure a new data collector (see configuration form below).
+
+🔧 **Manage Collectors**: Use the actions menu to delete or modify existing collectors.
+
+> 💡 **Portal-Only Feature**: This configuration interface is only available when viewing the connector in the Microsoft Sentinel portal. You cannot configure data collectors through this static documentation.
+
+**Connect a Box enterprise**
+
+*Collect Box enterprise events*
+
+When you click the "Add connection" button in the portal, a configuration form will open. You'll need to provide:
+
+*Connection settings*
+
+- **Connection name** (required): A unique name for this Box enterprise
+- **Box Enterprise ID** (required): 123456
+- **Client ID** (required): Box App Client ID
+- **Client Secret** (required): Box App Client Secret
+
+> 💡 **Portal-Only Feature**: This configuration form is only available in the Microsoft Sentinel portal.
+
+
+**5. Existing connections and upgrades**
+
+Existing connections continue collecting without reconfiguration and can have blank connection-name and Enterprise ID columns. Identify them by the Enterprise ID in their token endpoint and their DCR. New connections populate boxEnterpriseId and friendlyName in BoxEventsV2_CL; historical events and existing pollers are not backfilled. Do not add an already-connected enterprise just to upgrade: parallel legacy and new pollers can ingest duplicate events. To intentionally replace a legacy connection, delete only its connector row before adding the replacement; this resets its polling position and can replay events. Do not delete the shared table, DCR, or endpoint. New connections are identified by Enterprise ID, so reconnecting the same enterprise uses the same poller even if its credentials or connection name change.
 
 ---
 

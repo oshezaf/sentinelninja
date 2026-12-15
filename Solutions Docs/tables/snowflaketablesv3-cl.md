@@ -8,9 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✗ No |
+| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
+| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -27,46 +27,46 @@
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
-| ArchiveStorageColdBytes | string |  |
-| ArchiveStorageColdRowCount | string |  |
-| ArchiveStorageCoolBytes | string |  |
-| ArchiveStorageCoolRowCount | string |  |
-| AutoClusteringOn | string |  |
-| Bytes | string |  |
-| ClusteringKey | string |  |
-| Comment | string |  |
-| CommitAction | string |  |
-| Created | string |  |
-| Deleted | string |  |
-| ErrorLogging | string |  |
-| InstanceId | string |  |
-| IsDynamic | string |  |
-| IsHybrid | string |  |
-| IsIceberg | string |  |
-| IsInsertableInto | string |  |
-| IsTransient | string |  |
-| IsTyped | string |  |
-| LastAltered | string |  |
-| LastDdl | string |  |
-| LastDdlBy | string |  |
-| OwnerRoleType | string |  |
-| ReferenceGeneration | string |  |
-| RetentionTime | string |  |
-| RowCount | string |  |
-| SelfReferencingColumnName | string |  |
+| ArchiveStorageColdBytes | string | Data held in cold archive storage for the table, in bytes. |
+| ArchiveStorageColdRowCount | string | Rows held in cold archive storage for the table. |
+| ArchiveStorageCoolBytes | string | Data held in cool archive storage for the table, in bytes. |
+| ArchiveStorageCoolRowCount | string | Rows held in cool archive storage for the table. |
+| AutoClusteringOn | string | Whether automatic clustering is enabled for the table. |
+| Bytes | string | Storage consumed by the table, in bytes. |
+| ClusteringKey | string | Expression defining the clustering key, if one is set on the table. |
+| Comment | string | Free-text comment recorded against the table. |
+| CommitAction | string | Action taken on the table when a transaction commits. |
+| Created | string | Time the table was created. |
+| Deleted | string | Time the table was dropped, if it no longer exists. |
+| ErrorLogging | string | Error logging configuration applied to the table. |
+| InstanceId | string | Identifier of the instance the table belongs to. |
+| IsDynamic | string | Whether the table is a dynamic table refreshed from a query. |
+| IsHybrid | string | Whether the table is a hybrid table backed by row storage. |
+| IsIceberg | string | Whether the table is an Apache Iceberg table. |
+| IsInsertableInto | string | Whether rows can be inserted into the table. |
+| IsTransient | string | Whether the table is transient and therefore has no Fail-safe period. |
+| IsTyped | string | Whether the table is typed. |
+| LastAltered | string | Time the table was last altered. |
+| LastDdl | string | Time the most recent DDL statement was run against the table. |
+| LastDdlBy | string | User that ran the most recent DDL statement against the table. |
+| OwnerRoleType | string | Type of the role that owns the table. |
+| ReferenceGeneration | string | How values in the self-referencing column are generated. |
+| RetentionTime | string | Time Travel retention period for the table, in days. |
+| RowCount | string | Number of rows currently stored in the table. |
+| SelfReferencingColumnName | string | Column that references the table itself, where applicable. |
 | SnowflakeAccountIdentifier | string | Snowflake account identifier configured for this connection; hard-coded on every record so it can be differentiated. |
-| TableCatalog | string |  |
-| TableCatalogId | string |  |
-| TableId | string |  |
-| TableName | string |  |
-| TableOwner | string |  |
-| TableSchema | string |  |
-| TableSchemaId | string |  |
-| TableType | string |  |
-| TimeGenerated | datetime |  |
-| UserDefinedTypeCatalog | string |  |
-| UserDefinedTypeName | string |  |
-| UserDefinedTypeSchema | string |  |
+| TableCatalog | string | Database containing the table. |
+| TableCatalogId | string | Internal identifier of the database containing the table. |
+| TableId | string | Internal identifier Snowflake assigned to the table. |
+| TableName | string | Name of the table. |
+| TableOwner | string | Role that owns the table. |
+| TableSchema | string | Schema containing the table. |
+| TableSchemaId | string | Internal identifier of the schema containing the table. |
+| TableType | string | Category of the table, such as BASE TABLE, TEMPORARY TABLE or EXTERNAL TABLE. |
+| TimeGenerated | datetime | Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time. |
+| UserDefinedTypeCatalog | string | Database of the user-defined type backing the table, where applicable. |
+| UserDefinedTypeName | string | Name of the user-defined type backing the table, where applicable. |
+| UserDefinedTypeSchema | string | Schema of the user-defined type backing the table, where applicable. |
 
 ## Schema References
 

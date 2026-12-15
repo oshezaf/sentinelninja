@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malanta Pre-Attack Intelligence &amp; Prevention &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#solutions" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="malanta-pre-attack-intelligence-amp-prevention">Malanta Pre-Attack Intelligence &amp; Prevention</h1>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Malanta_Logo.svg" alt="Malanta Pre-Attack Intelligence & Prevention Logo" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">Malanta</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Tier</strong></td>
+  <td style="text-align:left">Partner</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Link</strong></td>
+  <td style="text-align:left"><a href="https://www.malanta.ai/">https://www.malanta.ai/</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Categories</strong></td>
+  <td style="text-align:left">Security - Threat Intelligence</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">3.2.2</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Author</strong></td>
+  <td style="text-align:left">Malanta - support@malanta.ai</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>First Published</strong></td>
+  <td style="text-align:left">2026-11-24</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Last Updated</strong></td>
+  <td style="text-align:left">2026-12-03</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution Folder</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Malanta%20Pre-Attack%20Intelligence%20%26%20Prevention">Malanta Pre-Attack Intelligence &amp; Prevention</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Marketplace</strong></td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/malanta.azure-sentinel-solution-malanta">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Pre-requisites</strong></td>
+  <td style="text-align:left"><a href="threat-intelligence-new.html">Threat Intelligence (NEW)</a></td>
+</tr>
+</tbody>
+</table>
+<p>Before an attack, adversaries acquire and stage infrastructure: MITRE ATT&amp;CK Resource Development (TA0042). Malanta finds it as Indicators of Pre-Attack (IoPA). This solution matches them in Microsoft Sentinel and blocks them via Microsoft Defender for Endpoint, after analyst approval.</p>
+<p><strong>After installing,</strong> run the <a href="https://github.com/Azure/Azure-Sentinel/tree/master/Solutions/Malanta%20Pre-Attack%20Intelligence%20%26%20Prevention/Setup">Malanta setup</a> to connect the feed and enable rules and playbooks.</p>
+<p><strong>Underlying Microsoft Technologies used:</strong></p>
+<p>This solution takes a dependency on the following technologies, and some of these dependencies either may be in <a href="https://azure.microsoft.com/support/legal/preview-supplemental-terms/">Preview</a> state or might result in additional ingestion or operational costs:</p>
+<p>a. <a href="https://learn.microsoft.com/azure/sentinel/connect-threat-intelligence-taxii">Threat Intelligence - TAXII</a></p>
+<p>b. <a href="https://learn.microsoft.com/azure/logic-apps/">Azure Logic Apps</a></p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#pre-requisites">Pre-requisites</a></li>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#content-items">Content Items</a></li>
+<li><a href="#additional-documentation">Additional Documentation</a></li>
+</ul>
+<h2 id="pre-requisites">Pre-requisites</h2>
+<p>This solution depends on <strong>1 other solution(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="threat-intelligence-new.html">Threat Intelligence (NEW)</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="data-connectors">Data Connectors</h2>
+<p><strong>This solution does not include its own data connectors</strong> but uses connectors from dependency solutions:</p>
+<ul>
+<li><a href="../connectors/microsoftdefenderthreatintelligence.html">Microsoft Defender Threat Intelligence</a> <em>(dependency on <a href="threat-intelligence-new.html">Threat Intelligence (NEW)</a>)</em></li>
+<li><a href="../connectors/threatintelligence.html">Threat Intelligence Platforms</a> <em>(dependency on <a href="threat-intelligence-new.html">Threat Intelligence (NEW)</a>)</em></li>
+<li><a href="../connectors/threatintelligencetaxii.html">Threat intelligence - TAXII</a> <em>(dependency on <a href="threat-intelligence-new.html">Threat Intelligence (NEW)</a>)</em></li>
+<li><a href="../connectors/threatintelligencetaxiiexport.html">Threat intelligence - TAXII Export</a> <em>(dependency on <a href="threat-intelligence-new.html">Threat Intelligence (NEW)</a>)</em></li>
+<li><a href="../connectors/threatintelligenceuploadindicatorsapi.html">Threat Intelligence Upload API (Preview)</a> <em>(dependency on <a href="threat-intelligence-new.html">Threat Intelligence (NEW)</a>)</em></li>
+</ul>
+<h2 id="tables-used">Tables Used</h2>
+<p>This solution queries <strong>8 table(s)</strong> from its content items:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a></td>
+  <td>Analytics</td>
+</tr>
+<tr>
+  <td><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a></td>
+  <td>Analytics, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/emailevents.html"><code>EmailEvents</code></a></td>
+  <td>Analytics</td>
+</tr>
+<tr>
+  <td><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a></td>
+  <td>Analytics, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/malantaplaybookaudit-cl.html"><code>MalantaPlaybookAudit_CL</code></a></td>
+  <td>Analytics, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
+  <td>Analytics</td>
+</tr>
+<tr>
+  <td><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a></td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/usage.html"><code>Usage</code></a></td>
+  <td>Workbooks</td>
+</tr>
+</tbody>
+</table>
+<h3 id="internal-tables">Internal Tables</h3>
+<p>The following <strong>3 table(s)</strong> are used internally by this solution's content items:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
+  <td>Analytics, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
+  <td>Analytics, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+</tbody>
+</table>
+<h2 id="content-items">Content Items</h2>
+<p>This solution includes <strong>27 content item(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Type</th>
+  <th style="text-align:left">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">8</td>
+</tr>
+<tr>
+  <td style="text-align:left">Parsers</td>
+  <td style="text-align:left">8</td>
+</tr>
+<tr>
+  <td style="text-align:left">Hunting Queries</td>
+  <td style="text-align:left">6</td>
+</tr>
+<tr>
+  <td style="text-align:left">Playbooks</td>
+  <td style="text-align:left">3</td>
+</tr>
+<tr>
+  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Watchlists</td>
+  <td style="text-align:left">1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="analytic-rules">Analytic Rules</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Severity</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-dns-query-for-an-active-malanta-domain-ff85acda-55d9-4b5f-a186-f43a70ff5cb1-1e77ef07.html">Malanta - DNS query for an active Malanta domain</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">ResourceDevelopment, CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-defender-for-endpoint-connection-with-malanta-infra-556c4803-bb3a-4ef0-80ea-753a8b396c69-7098ec13.html">Malanta - Defender for Endpoint connection with Malanta infrastructure</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">Reconnaissance, ResourceDevelopment, CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a><br><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-email-containing-a-malanta-domain-or-url-ee3cada7-7594-4a1b-b740-ee67411fa5f6-146df908.html">Malanta - Email containing a Malanta domain or URL</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">Reconnaissance, ResourceDevelopment, InitialAccess, LateralMovement</td>
+  <td style="text-align:left"><a href="../tables/emailevents.html"><code>EmailEvents</code></a><br><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a><br><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-iopa-contact-not-blocked-within-24-hours-0f74d49b-3623-4aec-958d-21792b341bb9-43a83ae2.html">Malanta - IoPA contact not blocked within 24 hours</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/malantaplaybookaudit-cl.html"><code>MalantaPlaybookAudit_CL</code></a><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-network-or-web-session-with-malanta-infrastructure-32db11bc-032e-460d-87ea-d190eb5c9a29-68539eae.html">Malanta - Network or web session with Malanta infrastructure</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">Reconnaissance, ResourceDevelopment, CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-several-domains-of-one-malanta-cluster-contacted-7c3e9b52-4d1a-4f6e-9a28-5b0d3c8e1f47-756be9c8.html">Malanta - Several domains of one Malanta cluster contacted</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">ResourceDevelopment, CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a><br><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-sign-in-from-a-malanta-flagged-ip-address-3e4df7e6-6dad-4f05-8dc6-02afacad13d6-c345f11c.html">Malanta - Sign-in from a Malanta-flagged IP address</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">InitialAccess, ResourceDevelopment</td>
+  <td style="text-align:left"><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-taxii-connector-stopped-receiving-malanta-data-f6a480ad-4ace-4f47-98c5-348a1efe229d-67a1ed37.html">Malanta - TAXII connector stopped receiving Malanta data</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="hunting-queries">Hunting Queries</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-cluster-expansion-from-an-indicator-seen-internally-cd749ace-1d50-4b9c-8a53-ea742e28bd93-ae59cda7.html">Malanta - Cluster expansion from an indicator seen internally</a></td>
+  <td style="text-align:left">ResourceDevelopment</td>
+  <td style="text-align:left"><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-host-querying-several-domains-of-one-malanta-cluste-b36509b2-a84c-48ea-abbf-d1b6f3a1249c-37c80620.html">Malanta - Host querying several domains of one Malanta cluster</a></td>
+  <td style="text-align:left">ResourceDevelopment</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-internal-matches-by-source-provided-actor-label-97ab0a73-4bf0-4c5b-9ca8-eaee927c5a72-ebde57c9.html">Malanta - Internal matches by source-provided actor label</a></td>
+  <td style="text-align:left">ResourceDevelopment</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-lead-time-between-malanta%27s-first-observation-and-f-9604f30c-049b-4483-8cd8-ab2cf6242ff9-97cd4a8d.html">Malanta - Lead time between Malanta's first observation and first internal contact</a></td>
+  <td style="text-align:left">ResourceDevelopment</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-newly-observed-attack-infrastructure-ff8a1ede-087c-4c4f-8b14-578a8206bfee-73f77e78.html">Malanta - Newly observed attack infrastructure</a></td>
+  <td style="text-align:left">ResourceDevelopment</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-retrospective-matches-for-newly-delivered-indicator-376fc0e3-45b9-44e6-8385-ef2450c764af-b5814c13.html">Malanta - Retrospective matches for newly delivered indicators</a></td>
+  <td style="text-align:left">ResourceDevelopment</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="workbooks">Workbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malantathreatintelligence-d42afbf5.html">MalantaThreatIntelligence</a></td>
+  <td style="text-align:left"><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a><br><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a><br><a href="../tables/malantaplaybookaudit-cl.html"><code>MalantaPlaybookAudit_CL</code></a><br><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a><br><a href="../tables/usage.html"><code>Usage</code></a><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="playbooks">Playbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-enrich-incident-ad1de9fd.html">Malanta - Enrich incident</a></td>
+  <td style="text-align:left">Adds Malanta context to a Microsoft Sentinel incident, from the live Malanta API: for each IP, domai...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-look-up-a-domain-or-ip-8a93cf4b.html">Malanta - Look up a domain or IP</a></td>
+  <td style="text-align:left">On-demand Malanta lookup of one domain or IP address, without an incident: the same live Malanta API...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-preventive-response-defender-for-endpoint-61873079.html">Malanta - Preventive response (Defender for Endpoint)</a></td>
+  <td style="text-align:left">Decides, per domain or IP in an incident, whether Malanta intelligence justifies a preventive Micros...</td>
+  <td style="text-align:left">-</td>
+</tr>
+</tbody>
+</table>
+<h3 id="parsers">Parsers</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../parsers/malantaclusteredges.html">MalantaClusterEdges</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/malantaplaybookaudit-cl.html"><code>MalantaPlaybookAudit_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/malantaclustermembership.html">MalantaClusterMembership</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/threatintelobjects.html"><code>ThreatIntelObjects</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/malantaclusters.html">MalantaClusters</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/malantaenrichment.html">MalantaEnrichment</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/malantaplaybookaudit-cl.html"><code>MalantaPlaybookAudit_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/malantaindicators.html">MalantaIndicators</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/malantamttp.html">MalantaMTTP</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/malantaplaybookaudit-cl.html"><code>MalantaPlaybookAudit_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/malantamatches.html">MalantaMatches</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a> <em>(read)</em><br><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/malantaresponsedecision.html">MalantaResponseDecision</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/malantaplaybookaudit-cl.html"><code>MalantaPlaybookAudit_CL</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="watchlists">Watchlists</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malantaallowlist-c7095639.html">MalantaAllowlist</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left">-</td>
+</tr>
+</tbody>
+</table>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Malanta%20Pre-Attack%20Intelligence%20%26%20Prevention/README.md">Malanta Pre-Attack Intelligence &amp; Prevention/README.md</a></em></p>
+</blockquote>
+<h1 id="malanta-pre-attack-intelligence-amp-prevention-for-microsoft-sentinel">Malanta Pre-Attack Intelligence &amp; Prevention for Microsoft Sentinel</h1>
+<p>Before a campaign launches, operators acquire or compromise resources, configure hosting, stage capabilities and connect delivery infrastructure. That preparation is a defensive opportunity: MITRE ATT&amp;CK Resource Development (TA0042). This is where pre-attack prevention belongs: a security layer that continuously discovers and correlates evidence of adversary preparation, then turns validated findings into blocking through the controls you already run.</p>
+<p>This solution brings that layer into Microsoft Sentinel:</p>
+<ul>
+<li><strong>Know.</strong> Malanta's Indicators of Pre-Attack, correlated into infrastructure clusters, arrive in Microsoft Sentinel threat intelligence through the built-in Threat Intelligence - TAXII connector, where analysts manage them in the Intel explorer like any other feed.</li>
+<li><strong>Detect.</strong> Analytics rules match them against your DNS, web and network sessions, Microsoft Defender for Endpoint connections and email; with Malanta's IP indicator feed (planned), also Microsoft Entra ID sign-ins and connections from those addresses. Every alert carries its pre-attack origin (Resource Development or Reconnaissance) and the tactic of the contact, and alerts for one Malanta cluster become one incident.</li>
+<li><strong>Act.</strong> Playbooks add live Malanta context to each incident, and recommend, or with analyst approval create, Microsoft Defender for Endpoint indicators that audit or block the infrastructure (Audit by default).</li>
+<li><strong>Measure.</strong> The workbook shows matches, clusters, feed health and outcomes: Mean Time to Preempt (Malanta's first observation of an IoPA to its Defender for Endpoint block, an indicator with action Block), lead time to the first contact in your logs, and the preventive actions taken; a rule flags IoPA contacts still unblocked after 24 hours.</li>
+</ul>
+<p>Terms used throughout:</p>
+<ul>
+<li><strong>IoPA</strong> (Indicator of Pre-Attack): infrastructure Malanta observed while an adversary was preparing it, before any attack is known. The feed, rules and workbook label these indicators <code>IOPA</code>.</li>
+<li><strong>IOC</strong>: known malicious infrastructure.</li>
+<li><strong>Infrastructure clusters</strong>: groups of indicators Malanta links as one adversary infrastructure. A cluster is an infrastructure grouping, <strong>not</strong> a threat actor.</li>
+<li><strong>Actor labels</strong> (<code>apt:&lt;name&gt;</code>): attribution Malanta provides on individual indicators. It is shown with its source and is never inferred from cluster membership.</li>
+</ul>
+<h2 id="what-the-solution-contains">What the solution contains</h2>
+<table>
+<thead>
+<tr>
+  <th>Content</th>
+  <th>Name</th>
+  <th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Feed</td>
+  <td>Malanta's TAXII 2.1 feed, read by Microsoft Sentinel's built-in <strong>Threat Intelligence - TAXII</strong> data connector (from Microsoft's Threat Intelligence (NEW) solution, installed with this one; the setup form adds Malanta's server to it)</td>
+  <td>Brings Malanta's indicators into Microsoft Sentinel's threat intelligence (<code>ThreatIntelIndicators</code>), with their links to Malanta's infrastructure clusters (<code>ThreatIntelObjects</code>).</td>
+</tr>
+</tbody>
+</table>
+<p><em>[Content truncated...]</em></p>
+<h2 id="release-notes">Release Notes</h2>
+<table>
+<thead>
+<tr>
+  <th><strong>Version</strong></th>
+  <th><strong>Date Modified (DD-MM-YYYY)</strong></th>
+  <th><strong>Change History</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>3.2.2</td>
+  <td>26-11-2026</td>
+  <td>Initial solution release: indicators through Microsoft Sentinel's built-in <strong>Threat Intelligence - TAXII</strong> data connector from Malanta's TAXII 2.1 server; 8 <strong>Parsers</strong>, 8 <strong>Analytic Rules</strong>, 6 <strong>Hunting Queries</strong>, 1 <strong>Workbook</strong>, 1 <strong>Watchlist</strong> and 3 <strong>Playbooks</strong> (incident enrichment, on-demand lookup of a domain or IP, preventive response with Microsoft Defender for Endpoint).</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+
+</div>
+
+</body>
+</html>

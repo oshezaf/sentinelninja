@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vision Feeds &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#connectors" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="vision-feeds">Vision Feeds</h1>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/ElliotByVision.svg" alt="" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Connector ID</strong></td>
+  <td style="text-align:left"><code>VisionFeedsCCFDefinition</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">Vision</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Used in Solutions</strong></td>
+  <td style="text-align:left"><a href="../solutions/elliot-by-vision.html">Elliot by Vision</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Collection Method</strong></td>
+  <td style="text-align:left"><a href="../methods/ccf.html">CCF</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Connector Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Elliot%20by%20Vision/Data%20Connectors/VisionFeeds_CCF/VisionFeeds_CCF_DataConnectorDefinition.json">VisionFeeds_CCF_DataConnectorDefinition.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DCR Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Elliot%20by%20Vision/Data%20Connectors/VisionFeeds_CCF/VisionFeeds_CCF_DCR.json">VisionFeeds_CCF_DCR.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Configuration</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Elliot%20by%20Vision/Data%20Connectors/VisionFeeds_CCF/VisionFeeds_CCF_PollerConfig.json">VisionFeeds_CCF_PollerConfig.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Capabilities</strong></td>
+  <td style="text-align:left"><code>APIKey</code>, <code>Paging</code></td>
+</tr>
+</tbody>
+</table>
+<p>Brings Vision feeds into Microsoft Sentinel as threat indicators: <strong>Pulse Signal</strong>, which flags attack infrastructure before conventional indicators exist, C2, High Risk Domains and Vision's context feeds (commercial VPNs, scanners, honeypots, TOR exit nodes and more).</p>
+<p>The indicators go into the <a href="https://learn.microsoft.com/azure/azure-monitor/reference/tables/threatintelindicators">ThreatIntelIndicators</a> table, where the Elliot by Vision analytic rules match them against your network sessions, DNS queries and sign-ins. Which feeds raise alerts is set in the <strong>VisionFeeds</strong> watchlist; the others are context.</p>
+<p>Each connected feed is read in full from Vision's TAXII 2.1 server when you connect and then once a day, so every live indicator stays current in the table; an indicator that leaves a feed arrives revoked. Vision rebuilds its feeds once a day.</p>
+<h2 id="tables-ingested">Tables Ingested</h2>
+<p>This connector ingests data into the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>Tip:</strong> Tables with Ingestion API support allow data ingestion via the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Data Collector API</a>, which also enables custom transformations during ingestion.</p>
+</blockquote>
+<h2 id="permissions">Permissions</h2>
+<p><strong>Resource Provider Permissions:</strong></p>
+<ul>
+<li><strong>Workspace</strong> (Workspace): Read and write permissions are required.</li>
+</ul>
+<p><strong>Custom Permissions:</strong></p>
+<ul>
+<li><strong>A Vision API key</strong>: Create one in the Elliot dashboard under Settings. The feeds you connect must be included in your Vision plan.</li>
+</ul>
+<h2 id="setup-instructions">Setup Instructions</h2>
+<blockquote>
+<p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
+</blockquote>
+<p><strong>1. Connect Vision feeds</strong></p>
+<p>Paste your Vision API key and the IDs of the feeds you want, separated by commas. Pulse Signal and C2 are filled in. Each feed is read in full when you connect and then once a day.</p>
+<table>
+<thead>
+<tr>
+  <th>Feed</th>
+  <th>Feed ID</th>
+  <th>In the rules</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Pulse Signal</td>
+  <td><code>d81b7f0d-45ec-445d-a9ed-9470dbd8d991</code></td>
+  <td>alerts by default</td>
+</tr>
+<tr>
+  <td>C2</td>
+  <td><code>d81b7f0d-45ec-445f-a9ed-9470dbd8d991</code></td>
+  <td>alerts by default</td>
+</tr>
+<tr>
+  <td>High Risk Domains</td>
+  <td><code>cb91b8e2-4a94-4e26-8b86-5e08f9fa2085</code></td>
+  <td>alerts by default; millions of indicators, read in full every day: check the ingestion cost first</td>
+</tr>
+<tr>
+  <td>Commercial VPNs</td>
+  <td><code>d81b7f0d-45ec-445f-a5ed-9570dbd8d999</code></td>
+  <td>context</td>
+</tr>
+<tr>
+  <td>Crawlers</td>
+  <td><code>e5f353d8-3544-4392-b920-973e9599c7d5</code></td>
+  <td>context</td>
+</tr>
+<tr>
+  <td>Cyber Ops</td>
+  <td><code>8b28dde2-d536-430f-9040-4dd6b64b41e8</code></td>
+  <td>context</td>
+</tr>
+<tr>
+  <td>Halo: Github</td>
+  <td><code>b81b7f0d-45ec-445f-a9ed-9470dbd8d991</code></td>
+  <td>context</td>
+</tr>
+<tr>
+  <td>Honeypots</td>
+  <td><code>d81b7f0d-45ec-445f-a2ed-9470dbd8d995</code></td>
+  <td>context</td>
+</tr>
+<tr>
+  <td>Java4Shell Exploiters</td>
+  <td><code>020a4634-a1e9-4591-8e94-873e7cbfec6f</code></td>
+  <td>context</td>
+</tr>
+<tr>
+  <td>Scanners</td>
+  <td><code>d81b7f0d-45ec-445f-a5ed-9470dbd8d995</code></td>
+  <td>context</td>
+</tr>
+<tr>
+  <td>Noisy Scanners</td>
+  <td><code>bb858953-b3e3-4379-8ecd-066d524482b0</code></td>
+  <td>context</td>
+</tr>
+<tr>
+  <td>Crypto Hosting</td>
+  <td><code>a81b7f0d-45ec-445f-a9ed-9470dbd8d991</code></td>
+  <td>context</td>
+</tr>
+<tr>
+  <td>TOR Exit Nodes</td>
+  <td><code>d81b7f0d-45ec-475f-a9ed-9470dbd8d991</code></td>
+  <td>context</td>
+</tr>
+</tbody>
+</table>
+<p>Which feeds raise alerts is set in the <strong>VisionFeeds</strong> watchlist (Pulse Signal, C2 and High Risk Domains by default); a feed you connect but do not mark there is context for investigations and hunting.</p>
+<ul>
+<li><strong>Vision API key</strong>: (password field)</li>
+<li><strong>Feed IDs</strong>: Feed IDs, separated by commas</li>
+<li>Click 'Connect' to establish connection</li>
+</ul>
+<p><strong>2. What to expect after you connect</strong></p>
+<p><strong>Fields look empty after you connect.</strong> That is normal: Azure never shows a saved key.</p>
+<p><strong>First indicators.</strong> Each feed is read in full right after you connect; the indicators appear in Logs within about 15 minutes. After that every feed is read again once a day.</p>
+<p><strong>Check the data.</strong> Run in Logs:</p>
+<p><code>ThreatIntelIndicators | where SourceSystem == &quot;Vision&quot; and LastUpdateMethod == &quot;Vision connector&quot; | summarize count() by tostring(Data.created_by_ref)</code></p>
+<p><strong>Add or remove a feed.</strong> Disconnect, edit the feed IDs and connect again; indicators already imported stay until they expire.</p>
+<p><strong>Nothing arrives.</strong> Usually the API key is wrong or a feed is not in your plan. Turn on health monitoring in the workspace settings and run <code>SentinelHealth | where SentinelResourceType == &quot;Data connector&quot; and SentinelResourceName contains &quot;Vision&quot;</code>, or write to support@vision.security.</p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+
+</div>
+
+</body>
+</html>

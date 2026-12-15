@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mimecast Human Risk via Codeless Connector Framework &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#connectors" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="mimecast-human-risk">Mimecast Human Risk (via Codeless Connector Framework)</h1>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Mimecast.svg" alt="" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Connector ID</strong></td>
+  <td style="text-align:left"><code>MimecastHumanRiskCCF</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">Mimecast</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Used in Solutions</strong></td>
+  <td style="text-align:left"><a href="../solutions/mimecast.html">Mimecast</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Collection Method</strong></td>
+  <td style="text-align:left"><a href="../methods/ccf.html">CCF</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Connector Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Mimecast/Data%20Connectors/MimecastHumanRisk_ccf/MimecastHumanRisk_ConnectorDefinition.json">MimecastHumanRisk_ConnectorDefinition.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DCR Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Mimecast/Data%20Connectors/MimecastHumanRisk_ccf/MimecastHumanRisk_DCR.json">MimecastHumanRisk_DCR.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Configuration</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Mimecast/Data%20Connectors/MimecastHumanRisk_ccf/MimecastHumanRisk_PollerConfig.json">MimecastHumanRisk_PollerConfig.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Capabilities</strong></td>
+  <td style="text-align:left"><code>OAuth2</code>, <code>Paging</code>, <code>POST</code></td>
+</tr>
+</tbody>
+</table>
+<p>The data connector for <a href="https://integrations.mimecast.com/tech-partners/microsoft-sentinel/">Mimecast Human Risk</a> provides customers with visibility into the human risk posture of their organization within Microsoft Sentinel. The data connector provides pre-created dashboards to allow analysts to view risk trends, understand which behaviors and attacks drive risk, and identify the individuals, departments and locations with the highest human risk.</p>
+<p>The Mimecast Human Risk data included within the connector are:</p>
+<ul>
+<li><p>Organization risk trends</p>
+</li>
+<li><p>Behaviors</p>
+</li>
+<li><p>Attacks</p>
+</li>
+<li><p>Individuals</p>
+</li>
+</ul>
+<h2 id="tables-ingested">Tables Ingested</h2>
+<p>This connector ingests data into the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/mimecasthumanrisk-attacks-cl.html"><code>MimecastHumanRisk_Attacks_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/mimecasthumanrisk-behaviors-cl.html"><code>MimecastHumanRisk_Behaviors_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/mimecasthumanrisk-individuals-cl.html"><code>MimecastHumanRisk_Individuals_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/mimecasthumanrisk-organization-cl.html"><code>MimecastHumanRisk_Organization_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>Tip:</strong> Tables with Ingestion API support allow data ingestion via the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Data Collector API</a>, which also enables custom transformations during ingestion.</p>
+</blockquote>
+<h2 id="permissions">Permissions</h2>
+<p><strong>Resource Provider Permissions:</strong></p>
+<ul>
+<li><strong>Workspace</strong> (Workspace): Read and Write permissions are required.</li>
+</ul>
+<p><strong>Custom Permissions:</strong></p>
+<ul>
+<li><strong>Mimecast API 2.0 application</strong>: A Mimecast API 2.0 application (Client ID and Client Secret) with the Human Risk READ permission.</li>
+</ul>
+<h2 id="setup-instructions">Setup Instructions</h2>
+<blockquote>
+<p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
+</blockquote>
+<p><strong>1. Create a Mimecast API 2.0 application</strong></p>
+<ol>
+<li>Sign in to the Mimecast Administration Console.</li>
+<li>Go to <strong>Integrations</strong> &gt; <strong>API and Platform Integrations</strong> and create (or open) an API 2.0 application.</li>
+<li>Grant the application the <strong>Human Risk - Read</strong> permission.</li>
+<li>Copy the <strong>Client ID</strong> and <strong>Client Secret</strong>.</li>
+<li>Identify your regional API base URL: <code>https://api.services.mimecast.com</code> (global), <code>https://uk-api.services.mimecast.com</code> (UK) or <code>https://us-api.services.mimecast.com</code> (US).</li>
+</ol>
+<p><strong>2. Connect</strong></p>
+<p>Enter the details below and click Connect.</p>
+<ul>
+<li><strong>Mimecast API Base URL</strong>: https://api.services.mimecast.com</li>
+</ul>
+<p>ℹ️ Required. Include https:// and do not add a trailing slash.</p>
+<ul>
+<li><strong>Client ID</strong>: Mimecast API 2.0 Client ID</li>
+<li><strong>Client Secret</strong>: (password field)</li>
+</ul>
+<p>ℹ️ Required. Use the Client ID and Client Secret from step 1.</p>
+<ul>
+<li><strong>Months of data to request</strong>: 3</li>
+</ul>
+<p>ℹ️ Required. Whole number of months, minimum 1 (the Mimecast API accepts 1 to 12; default 3), sent as monthsBack to the organization, behaviors and attacks endpoints. For behaviors and attacks it counts calendar months from the 1st of the starting month through today (1 = month-to-date). It does not apply to the individuals search.</p>
+<ul>
+<li><strong>Polling interval</strong> (select)<ul>
+<li>1 hour</li>
+<li>4 hours</li>
+<li>8 hours</li>
+<li>12 hours</li>
+<li>24 hours</li>
+<li>... and 2 more options</li>
+</ul>
+</li>
+</ul>
+<p>ℹ️ Required. Select how often Sentinel queries the Mimecast Human Risk API (12 hours is recommended). Each poll writes a new snapshot, so shorter intervals increase ingestion volume. The Mimecast rate limits are far above what this connector uses.</p>
+<ul>
+<li>Click 'Connect' to establish connection</li>
+</ul>
+<p><strong>3. Verify the connection (post deployment)</strong></p>
+<p>After you click <strong>Connect</strong>, verify that the connector is working:</p>
+<ol>
+<li>The connector status changes to <strong>Connected</strong> and <strong>Data received</strong> shows the last received time. The first data can take up to 30 minutes to appear.</li>
+<li>In <strong>Logs</strong>, run the below query to confirm that data is arriving in all four tables:</li>
+</ol>
+<pre><code>union withsource=TableName MimecastHumanRisk_Organization_CL, MimecastHumanRisk_Behaviors_CL, MimecastHumanRisk_Attacks_CL, MimecastHumanRisk_Individuals_CL
+| summarize Records = count(), LastReceived = max(TimeGenerated) by TableName
+</code></pre>
+<ol start="3">
+<li>Confirm that the parsers return data, for example <code>MimecastHumanRiskIndividuals | take 10</code>.</li>
+<li>If a table stays empty, check the <strong>Mimecast API Base URL</strong>, the <strong>Client ID</strong>, the <strong>Client Secret</strong> and that the application has the <strong>Human Risk - Read</strong> permission, then disconnect and connect again.</li>
+<li>Each poll adds a new snapshot at the selected polling interval. Open the <strong>Mimecast Human Risk Workbook</strong> to view the latest data.</li>
+</ol>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: [Mimecast\Data Connectors\MimecastHumanRisk_ccf\README.md](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Mimecast\Data Connectors\MimecastHumanRisk_ccf\README.md)</em></p>
+</blockquote>
+<h1 id="mimecast-human-risk">Mimecast Human Risk (CCF)</h1>
+<p>Codeless Connector Framework (CCF) data connector for the <a href="https://developer.services.mimecast.com/docs/human-risk/1/overview">Mimecast Human Risk API</a>.
+One Connect deploys four <code>RestApiPoller</code> rules that share a single OAuth 2.0 client-credentials configuration.</p>
+<table>
+<thead>
+<tr>
+  <th>Poller</th>
+  <th>Endpoint</th>
+  <th>Table</th>
+  <th>Events path</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Organization</td>
+  <td><code>GET /human-risk/v1/organization</code> (<code>monthsBack</code> = user setting, <code>fields=attackTotal,riskResponses,totals.*</code>)</td>
+  <td><code>MimecastHumanRisk_Organization_CL</code></td>
+  <td><code>$.trends[*]</code> and <code>$.totals</code></td>
+</tr>
+<tr>
+  <td>Behaviors</td>
+  <td><code>GET /human-risk/v1/organization/behaviors</code> (<code>monthsBack</code> = user setting, <code>fields=events</code>)</td>
+  <td><code>MimecastHumanRisk_Behaviors_CL</code></td>
+  <td><code>$.behaviors[*]</code></td>
+</tr>
+<tr>
+  <td>Attacks</td>
+  <td><code>GET /human-risk/v1/organization/attacks</code> (<code>monthsBack</code> = user setting, <code>fields=attackTypes</code>)</td>
+  <td><code>MimecastHumanRisk_Attacks_CL</code></td>
+  <td><code>$</code></td>
+</tr>
+<tr>
+  <td>Individuals</td>
+  <td><code>POST /human-risk/v1/individuals/search</code> (no filter: all individuals, <code>pageSize=1000</code>, all optional fields)</td>
+  <td><code>MimecastHumanRisk_Individuals_CL</code></td>
+  <td><code>$.individuals[*]</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="prerequisites">Prerequisites</h2>
+<ul>
+<li>A Mimecast API 2.0 application (Client ID / Client Secret) with the <strong>Human Risk READ</strong> permission.</li>
+<li>Your regional API base URL: <code>https://api.services.mimecast.com</code> (global), <code>https://uk-api.services.mimecast.com</code> or <code>https://us-api.services.mimecast.com</code> (no trailing slash).</li>
+</ul>
+<h2 id="configuration">Configuration (connector page)</h2>
+<ul>
+<li><strong>Mimecast API Base URL</strong>, <strong>Client ID</strong>, <strong>Client Secret</strong>: required.</li>
+<li><strong>Months of data to request</strong>: whole number 1-12 (default 3). Applied as <code>monthsBack</code> to the three organization endpoints. Not used by the individuals search.</li>
+<li><strong>Polling interval</strong>: dropdown (1, 4, 8, 12, 24, 48 hours, 7 days; default 12 hours). Applied as <code>queryWindowInMin</code> to all pollers.</li>
+</ul>
+<h2 id="behavior-notes">Behavior notes</h2>
+<ul>
+<li>The API has no event timestamps or time-window parameters. Each poll writes a snapshot and <code>TimeGenerated</code> is the ingestion time. Use <code>arg_max(TimeGenerated, *)</code> to get the latest snapshot (see the connector sample queries and the workbook).</li>
+<li>The organization response holds the monthly rows under <code>trends</code> and one aggregate <code>totals</code> object. Both land in <code>MimecastHumanRisk_Organization_CL</code>; the totals row has an empty <code>Month</code>.</li>
+<li>Individuals are paged with <code>meta.nextPage</code> -&gt; <code>pageToken</code>. The request body is an empty <code>{}</code> (no filters, default sort <code>humanRiskScore:desc</code>), so every individual is ingested. Add a <code>filters</code> object to <code>queryParametersTemplate</code> in <code>MimecastHumanRisk_PollerConfig.json</code> to narrow it.</li>
+<li>Rate limits (per tenant): organization endpoints 10 RPS / 120 req/min, individuals search 2 RPS / 30 req/min. Pollers use <code>rateLimitQPS: 1</code>.</li>
+</ul>
+<h2 id="files">Files</h2>
+<ul>
+<li><code>Data Connectors/MimecastHumanRisk_ccf/</code> - connector definition (UI), DCR, tables, pollers.</li>
+<li>Package with <code>Tools/Create-Azure-Sentinel-Solution/V3/createSolutionV3.ps1</code>.</li>
+</ul>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+
+</div>
+
+</body>
+</html>

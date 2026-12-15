@@ -1,6 +1,6 @@
 # Analytic Rules - T
 
-**225 analytic rules** starting with 'T'.
+**236 analytic rules** starting with 'T'.
 
 **Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
@@ -40,6 +40,16 @@
 | [Tailscale: Tailnet lock validation failed](tailscale-ccf-tailscale-tailnet-lock-validation-failed-e9f0a1b2-3456-7890-12cd-ef1234560040-e374e237.md) | High | 📦 [Tailscale (CCF)](../solutions/tailscale-ccf.md) |
 | [Tailscale: Unauthorized device connected to control plane](tailscale-ccf-tailscale-unauthorized-device-connected-to-control-plane-a1b2c3d4-5678-9012-3456-789012340042-c6a2d685.md) | High | 📦 [Tailscale (CCF)](../solutions/tailscale-ccf.md) |
 | [Tailscale: User role elevated to admin or owner](tailscale-ccf-tailscale-user-role-elevated-to-admin-or-owner-d3c4e5f6-3456-7890-12ab-cdef12345003-11393154.md) | High | 📦 [Tailscale (CCF)](../solutions/tailscale-ccf.md) |
+| [TAJ APPS Android C2 Feed - Android malware APK seen on a device or in an email attachment](taj-apps-android-c2-feed-taj-apps-android-c2-feed-android-malware-apk-seen-on-a-device-or-in-an-email-at-a8060d02-c089-4b26-93f0-e998279af9b3-6517e898.md) | Medium | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
+| [TAJ APPS Android C2 Feed - Contact with an Android malware C2 from the feed table (ASIM, fallback)](taj-apps-android-c2-feed-taj-apps-android-c2-feed-contact-with-an-android-malware-c2-from-the-feed-table-490933e4-17ed-4854-86b9-4f0920b618b0-31b7ef0b.md) | Medium | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
+| [TAJ APPS Android C2 Feed - Device connected to an Android malware C2 (Microsoft Defender for Endpoint)](taj-apps-android-c2-feed-taj-apps-android-c2-feed-device-connected-to-an-android-malware-c2-microsoft-de-211c9f0e-9d81-4817-8476-8864577804c9-c38e875d.md) | Medium | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
+| [TAJ APPS Android C2 Feed - DNS query for an Android malware C2 domain (ASIM DNS)](taj-apps-android-c2-feed-taj-apps-android-c2-feed-dns-query-for-an-android-malware-c2-domain-asim-dns-4a8e21b6-0062-464f-8b69-fd464ba6f503-b782180f.md) | Medium | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
+| [TAJ APPS Android C2 Feed - Email with a link to an Android malware delivery site](taj-apps-android-c2-feed-taj-apps-android-c2-feed-email-with-a-link-to-an-android-malware-delivery-site-37256e88-625b-4633-9d71-d1e6e87adae3-07f9adab.md) | Medium | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
+| [TAJ APPS Android C2 Feed - Firewall or proxy traffic to an Android malware C2 (CommonSecurityLog)](taj-apps-android-c2-feed-taj-apps-android-c2-feed-firewall-or-proxy-traffic-to-an-android-malware-c2-com-082a0271-c18a-44da-96ee-73a74308007a-fafa0cdb.md) | Medium | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
+| [TAJ APPS Android C2 Feed - Network connection to an Android malware C2 IP address (ASIM Network Session)](taj-apps-android-c2-feed-taj-apps-android-c2-feed-network-connection-to-an-android-malware-c2-ip-address-879be53c-3527-4d27-bb80-4d2cc73bc2a7-6dbf550b.md) | Medium | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
+| [TAJ APPS Android C2 Feed - New Android malware delivery site impersonating your brand (watchlist)](taj-apps-android-c2-feed-taj-apps-android-c2-feed-new-android-malware-delivery-site-impersonating-your-b-b19199bf-f8d3-477b-9fd0-37938d54d69e-b4c95393.md) | Medium | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
+| [TAJ APPS Android C2 Feed - User or device reached an Android malware delivery site](taj-apps-android-c2-feed-taj-apps-android-c2-feed-user-or-device-reached-an-android-malware-delivery-sit-3923ef28-a329-4d8c-bec0-17229cc21a3d-921c3b02.md) | Medium | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
+| [TAJ APPS Android C2 Feed - Web request to an Android malware C2 URL or domain (ASIM Web Session)](taj-apps-android-c2-feed-taj-apps-android-c2-feed-web-request-to-an-android-malware-c2-url-or-domain-asi-5385c772-79d7-49b0-be86-2f94d50c55af-18877690.md) | Medium | 📦 [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
 | [Tanium Threat Response Alerts](tanium-tanium-threat-response-alerts-dd9aa0ff-7ac1-4448-879c-e1a18d5890b4-94582d48.md) | High | 📦 [Tanium](../solutions/tanium.md) |
 | [Tape Erase Job Started](veeam-tape-erase-job-started-06ba509c-606e-4967-baee-21815ae61f8e-409f1252.md) | High | 📦 [Veeam](../solutions/veeam.md) |
 | [Tape Library Deleted](veeam-tape-library-deleted-ecf98b4a-3986-4739-879d-dd446e839153-859b6cf4.md) | Informational | 📦 [Veeam](../solutions/veeam.md) |
@@ -216,6 +226,7 @@
 | [TIE user accounts issues](tenable-app-tie-user-accounts-issues-c4562ef3-d821-4089-b6c0-120d95c855e6-748b2811.md) | Low | 📦 [Tenable App](../solutions/tenable-app.md) |
 | [Time series anomaly detection for total volume of traffic](standalone-content-time-series-anomaly-detection-for-total-volume-of-traffic-06a9b845-6a95-4432-a78b-83919b28c375-d7007f43.md) | Medium | 📄 Standalone Content |
 | [Time series anomaly for data size transferred to public internet](standalone-content-time-series-anomaly-for-data-size-transferred-to-public-internet-f2dd4a3a-ebac-4994-9499-1a859938c947-b66aa17e.md) | Medium | 📄 Standalone Content |
+| [TLS handshake failure spike on PQC Proxy](qcryptonpqcproxy-tls-handshake-failure-spike-on-pqc-proxy-a1b0d0b5-3731-4e41-ad1e-b8fd9db4a764-7d0abb68.md) | Medium | 📦 [QCryptonPQCProxy](../solutions/qcryptonpqcproxy.md) |
 | [Tomcat - Commands in URI](tomcat-tomcat-commands-in-uri-91f59cea-486f-11ec-81d3-0242ac130003-51da8e60.md) | High | 📦 [Tomcat](../solutions/tomcat.md) |
 | [Tomcat - Known malicious user agent](tomcat-tomcat-known-malicious-user-agent-5e77a818-5825-4ff6-a901-80891c4774d1-d27417cd.md) | High | 📦 [Tomcat](../solutions/tomcat.md) |
 | [Tomcat - Multiple client errors from single IP address](tomcat-tomcat-multiple-client-errors-from-single-ip-address-4fa66058-4870-11ec-81d3-0242ac130003-b533ed85.md) | Medium | 📦 [Tomcat](../solutions/tomcat.md) |

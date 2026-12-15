@@ -31,7 +31,7 @@ Reference for SecurityRegulatoryCompliance table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AssessedResourceId | string | The ID of the assessed resource |
@@ -47,7 +47,7 @@ Reference for SecurityRegulatoryCompliance table in Azure Monitor Logs.
 | RegulatoryComplianceSubscriptionId | string | The subscription ID of the assessed resource |
 | ResourceProviderType | string | Resource provider type of the assessed resource |
 | SkippedResources | int | The number of resources that passed this assessment |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | State | string | The assessment state |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The (UTC) date and time the assessment was generated |
@@ -59,7 +59,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [SecurityRegulatoryCompliance Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/securityregulatorycompliance)
 
-## Solutions (5)
+## Solutions (4)
 
 This table is used by the following solutions:
 
@@ -67,11 +67,10 @@ This table is used by the following solutions:
 - [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md)
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [NISTSP80053](../solutions/nistsp80053.md)
-- [ThreatAnalysis&Response](../solutions/threatanalysis&response.md)
 
 ---
 
-## Content Items Using This Table (9)
+## Content Items Using This Table (7)
 
 ### Analytic Rules (4)
 
@@ -94,19 +93,13 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [NIST SP 800-53 Posture Changed](../content/nistsp80053-nist-sp-800-53-posture-changed-dd834c97-4638-4bb3-a4e3-807e8b0580dc-3c44ad7b.md) |  |
 
-### Workbooks (5)
+### Workbooks (3)
 
 **In solution [AzureSecurityBenchmark](../solutions/azuresecuritybenchmark.md):** `ComplianceStandard == "Microsoft-cloud-security-benchmark"`<br>`State == "Failed"`
 
 | Workbook |
 |:-------------|
 | [AzureSecurityBenchmark](../content/azuresecuritybenchmark-azuresecuritybenchmark-d011d364.md) |
-
-**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):** `ComplianceStandard == "NIST-SP-800-171-R2"`
-
-| Workbook |
-|:-------------|
-| [CybersecurityMaturityModelCertification_CMMCV2](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmcv2-34fb58b0.md) |
 
 **In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
@@ -120,38 +113,30 @@ This table is used by the following solutions:
 |:-------------|
 | [NISTSP80053](../content/nistsp80053-nistsp80053-1f654213.md) |
 
-**In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):** `ComplianceStandard == "NIST-SP-800-53-R4"`<br>`State == "Failed"`
+## Selection Criteria Summary (3 criteria, 4 total references)
 
-| Workbook |
-|:-------------|
-| [DynamicThreatModeling&Response](../content/threatanalysis&response-dynamicthreatmodeling&response-54123c47.md) |
-
-## Selection Criteria Summary (5 criteria, 6 total references)
-
-References by type: 0 connectors, 6 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 4 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `ComplianceStandard == "NIST-SP-800-171-R2"`<br>`State == "Failed"` | - | 2 | - | - | **2** |
 | `ComplianceStandard == "Microsoft-cloud-security-benchmark"`<br>`State == "Failed"` | - | 1 | - | - | **1** |
-| `ComplianceStandard == "NIST-SP-800-171-R2"` | - | 1 | - | - | **1** |
 | `ComplianceStandard == "NIST-SP-800-53-R4"` | - | 1 | - | - | **1** |
-| `ComplianceStandard == "NIST-SP-800-53-R4"`<br>`State == "Failed"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **6** | **0** | **0** | **6** |
+| **Total** | **0** | **4** | **0** | **0** | **4** |
 
 ### ComplianceStandard
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `NIST-SP-800-171-R2` | - | 3 | - | - | **3** |
-| `NIST-SP-800-53-R4` | - | 2 | - | - | **2** |
+| `NIST-SP-800-171-R2` | - | 2 | - | - | **2** |
 | `Microsoft-cloud-security-benchmark` | - | 1 | - | - | **1** |
+| `NIST-SP-800-53-R4` | - | 1 | - | - | **1** |
 
 ### State
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Failed` | - | 4 | - | - | **4** |
+| `Failed` | - | 3 | - | - | **3** |
 
 ---
 

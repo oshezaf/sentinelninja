@@ -104,22 +104,40 @@
 <blockquote>
 <p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
 </blockquote>
-<p><strong>1. Configuration</strong></p>
-<p>Follow the instructions to configure the TheHive connector.</p>
+<p><strong>1. Upgrade an existing connection</strong></p>
+<p>Disconnect the legacy connection before upgrading.
+Before upgrading, open the existing TheHive connector page and select <strong>Disconnect</strong>. After upgrading, add a connection with a unique alias, TheHive base URL, and API key, then verify that data is arriving.</p>
+<p>If you already upgraded and cannot see or manage the legacy connection, an empty grid does not mean it stopped. Do not add a connection for the same endpoint until the legacy connection is confirmed disconnected.</p>
+<p><strong>2. TheHive connections</strong></p>
+<p>Add independent TheHive connections. Select one or more connections to delete them.
+<strong>Connector Management Interface</strong></p>
+<p>This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.</p>
+<p>📊 <strong>View Existing Collectors</strong>: A management table displays all currently configured data collectors with the following information:</p>
 <ul>
-<li><strong>TheHive Base URL</strong>: TheHive instance base URL (e.g., https://thehive.example.com)</li>
+<li><strong>Connection Alias</strong></li>
+<li><strong>TheHive Base URL</strong></li>
+</ul>
+<p>➕ <strong>Add New Collector</strong>: Click the &quot;Add new collector&quot; button to configure a new data collector (see configuration form below).</p>
+<p>🔧 <strong>Manage Collectors</strong>: Use the actions menu to delete or modify existing collectors.</p>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration interface is only available when viewing the connector in the Microsoft Sentinel portal. You cannot configure data collectors through this static documentation.</p>
+</blockquote>
+<p><strong>Add TheHive connection</strong></p>
+<p><em>Configure a new connection</em></p>
+<p>When you click the &quot;Add Connection&quot; button in the portal, a configuration form will open. You'll need to provide:</p>
+<p><em>Connection settings</em></p>
+<ul>
+<li><p><strong>Connection Alias</strong> (required): Enter a unique alias for this connection</p>
+</li>
+<li><p><strong>TheHive Base URL</strong> (required): https://thehive.example.com
+Get the API key from your TheHive user profile settings (or a dedicated user created for this purpose).</p>
+</li>
+<li><p><strong>API Key</strong> (required): API key for TheHive API</p>
+</li>
 </ul>
 <blockquote>
-<p>Get the api Key from your TheHive user profile settings. (or a dedicated user created for this purpose)</p>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration form is only available in the Microsoft Sentinel portal.</p>
 </blockquote>
-<ul>
-<li><strong>Api Key</strong>: (password field)</li>
-</ul>
-<p><strong>2. Connect</strong></p>
-<p>Enable the TheHive connector.</p>
-<ul>
-<li>Click 'Connect' to establish connection</li>
-</ul>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>

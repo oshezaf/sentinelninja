@@ -22,14 +22,14 @@ Microsoft Teams message snippets and related message metadata
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
-| MessageSnippet | string | Snippet of the message |
-| SenderEmailAddress | string | Email address of the message sender |
-| SenderObjectId | string | Object ID of the message sender |
-| TeamsMessageId | string | Unique identifier for the message |
-| ThreadId | string | Unique identifier for the channel or chat thread |
-| ThreadName | string | Name of the channel or chat thread |
-| ThreadType | string | Type of thread |
-| Timestamp | datetime | Date and time when the message was delivered |
+| `MessageSnippet`* | string | Snippet of the message |
+| `SenderEmailAddress`* | string | Email address of the message sender |
+| `SenderObjectId`* | string | Object ID of the message sender |
+| `TeamsMessageId`* | string | Unique identifier for the message |
+| `ThreadId`* | string | Unique identifier for the channel or chat thread |
+| `ThreadName`* | string | Name of the channel or chat thread |
+| `ThreadType`* | string | Type of thread |
+| `Timestamp`* | datetime | Date and time when the message was delivered |
 
 ## Schema References
 

@@ -7,7 +7,7 @@
 | Attribute | Value |
 |:----------|:------|
 | **Type** | Built-in |
-| **Playbooks using** | 66 |
+| **Playbooks using** | 67 |
 | **Solutions** | 14 |
 | **Microsoft Learn** | [View Documentation](https://learn.microsoft.com/en-us/azure/connectors/connectors-native-logic-apps) |
 
@@ -49,6 +49,7 @@
 | [Rubrik Anomaly Analysis](../content/rubriksecuritycloud-rubrik-anomaly-analysis-bb96264b.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 2 |
 | [Rubrik Anomaly Generate Downloadable Link](../content/rubriksecuritycloud-rubrik-anomaly-generate-downloadable-link-81d9c2dd.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 1 |
 | [Rubrik Anomaly Incident Response](../content/rubriksecuritycloud-rubrik-anomaly-incident-response-1cd87630.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 6 |
+| [Rubrik DSPM Violation Remediation](../content/rubriksecuritycloud-rubrik-dspm-violation-remediation-dd445d4a.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 2 |
 | [Rubrik Fileset Ransomware Discovery](../content/rubriksecuritycloud-rubrik-fileset-ransomware-discovery-b9e9d03e.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 1 |
 | [Rubrik Ransomware Discovery and File Recovery](../content/rubriksecuritycloud-rubrik-ransomware-discovery-and-file-recovery-ed889b97.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 3 |
 | [Rubrik Ransomware Discovery and VM Recovery](../content/rubriksecuritycloud-rubrik-ransomware-discovery-and-vm-recovery-d3cd3154.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 3 |

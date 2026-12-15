@@ -8,7 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
+| **Supports Transformations** | ✗ No |
 | **Ingestion API Supported** | ✓ Yes |
+| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -71,7 +73,7 @@
 | Status | string | Severity status of the security signal |
 | TagDetails | dynamic | Structured tag values associated with the security signal |
 | Tags | dynamic | Tags associated with the security signal |
-| TimeGenerated | datetime |  |
+| TimeGenerated | datetime | UTC timestamp of the Datadog security signal, derived from attributes.timestamp. |
 | TriggerCaseName | string | Name of the rule case that triggered the signal |
 | TriggerCaseStatus | string | Status of the rule case that triggered the signal |
 | TriggerCondition | string | Condition that triggered the rule case |

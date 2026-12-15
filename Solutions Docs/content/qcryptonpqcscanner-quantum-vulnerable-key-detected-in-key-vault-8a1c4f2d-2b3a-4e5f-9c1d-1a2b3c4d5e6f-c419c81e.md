@@ -18,7 +18,7 @@ A key in Azure Key Vault has been classified as quantum-vulnerable (RSA or ellip
 | **Kind** | Scheduled |
 | **Tactics** | Impact |
 | **Techniques** | T1565 |
-| **Required Connectors** | [QCryptonPQCScanner](../connectors/qcryptonpqcscanner.md) |
+| **Required Connectors** | [QCryptonPQCScannerCCPDefinition](../connectors/qcryptonpqcscannerccpdefinition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/QCryptonPQCScanner/Analytic%20Rules/QuantumVulnerableKVKey.yaml) |
 
 ## Tables Used
@@ -27,7 +27,7 @@ This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`PQReadiness_CL`](../tables/pqreadiness-cl.md) | ? | ✓ | ? |
+| [`PQReadiness_CL`](../tables/pqreadiness-cl.md) | ✗ | ✓ | ✗ |
 
 ---
 

@@ -29,7 +29,7 @@ Microsoft Entra interactive and non-interactive sign-ins
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
-| AadDeviceId | string | Unique identifier of the device in Microsoft Entra ID. This is the legacy device identifier column, which is being replaced byEntraIdDeviceId. |
+| AadDeviceId | string | Unique identifier of the device in Microsoft Entra ID. This is the legacy device identifier column, which is being replaced by `EntraIdDeviceId`. |
 | AccountDisplayName | string | Name displayed in the address book entry for the account user. This is usually a combination of the given name, middle initial, and surname of the user. |
 | AccountObjectId | string | Unique identifier for the account in Microsoft Entra ID |
 | AccountUpn | string | User principal name (UPN) of the account |
@@ -49,7 +49,7 @@ Microsoft Entra interactive and non-interactive sign-ins
 | DeviceTrustType | string | Indicates the trust type of the device that signed in. For managed device scenarios only. Possible values are Workplace, AzureAd, and ServerAd. |
 | EndpointCall | string | Information about the Microsoft Entra ID endpoint that the request was sent to and the type of request sent during sign in. |
 | EntraIdDeviceId | string | Unique identifier of the device in Microsoft Entra ID. |
-| ErrorCode | int | Contains the error code if a sign-in error occurs. To find a description of a specific error code, visithttps://aka.ms/AADsigninsErrorCodes. |
+| ErrorCode | int | Contains the error code if a sign-in error occurs. To find a description of a specific error code, visit https://aka.ms/AADsigninsErrorCodes. |
 | IPAddress | string | IP address assigned to the device during communication |
 | IsCompliant | int | Indicates whether the device that initiated the sign-in is compliant (1) or non-compliant (0) |
 | IsExternalUser | int | Indicates if the user that signed in is external. Possible values: -1 (not set), 0 (not external), 1 (external). |

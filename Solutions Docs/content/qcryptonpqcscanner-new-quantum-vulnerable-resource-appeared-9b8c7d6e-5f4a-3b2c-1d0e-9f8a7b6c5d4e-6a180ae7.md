@@ -18,7 +18,7 @@ A resource with quantum-vulnerable posture appeared that was not observed in the
 | **Kind** | Scheduled |
 | **Tactics** | Discovery |
 | **Techniques** | T1082 |
-| **Required Connectors** | [QCryptonPQCScanner](../connectors/qcryptonpqcscanner.md) |
+| **Required Connectors** | [QCryptonPQCScannerCCPDefinition](../connectors/qcryptonpqcscannerccpdefinition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/QCryptonPQCScanner/Analytic%20Rules/NewQuantumVulnerableResource.yaml) |
 
 ## Tables Used
@@ -27,7 +27,7 @@ This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`PQReadiness_CL`](../tables/pqreadiness-cl.md) | ? | ✓ | ? |
+| [`PQReadiness_CL`](../tables/pqreadiness-cl.md) | ✗ | ✓ | ✗ |
 
 ---
 

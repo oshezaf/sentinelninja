@@ -20,7 +20,7 @@
 - [Connectors](#connectors)
 - [Content Items](#content-items-using-this-table)
 
-## Schema (104 columns)
+## Schema (106 columns)
 
 **Source:** [Connector definition](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Zimperium%20Mobile%20Threat%20Defense%5CData%20Connectors%5CZimperiumMTD_CCF/ZimperiumThreatLogV2_table.json)
 
@@ -92,6 +92,7 @@
 | mdm_device_id | string |
 | mitre_tactics | dynamic |
 | module | string |
+| monitor_only | bool |
 | network | string |
 | network_bssid | string |
 | network_encryption | string |
@@ -121,6 +122,7 @@
 | team_name | string |
 | threat_category | string |
 | threat_display_name | string |
+| threat_link | string |
 | threat_name | string |
 | threat_status | string |
 | threat_uuid | string |

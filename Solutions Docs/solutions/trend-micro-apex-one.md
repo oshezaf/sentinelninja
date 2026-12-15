@@ -16,15 +16,15 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Threat Protection |
-| **Version** | 3.0.3 |
+| **Version** | 3.2.3 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2021-07-06 |
-| **Last Updated** | 2022-03-24 |
+| **Last Updated** | 2026-11-18 |
 | **Solution Folder** | [Trend Micro Apex One](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Trend%20Micro%20Apex%20One) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-trendmicroapexone) · Popularity: ⚪ Very Low (0%) |
 | **Pre-requisites** | [Common Event Format](common-event-format.md) |
 
-The [Trend Micro Apex One](https://www.trendmicro.com/business/products/user-protection/sps/endpoint.htmlhttps:/www.trendmicro.com/business/products/user-protection/sps/endpoint.html) solution for Microsoft Sentinel enables ingestion of [Trend Micro Apex One events](https://aka.ms/sentinel-TrendMicroApex-OneEvents) into Microsoft Sentinel. Refer to [Trend Micro Apex Central](https://aka.ms/sentinel-TrendMicroApex-OneCentral) for more information. 
+The [Trend Micro Apex One](https://www.trendmicro.com/en_us/business/products/user-protection/sps/endpoint.html) solution for Microsoft Sentinel enables ingestion of [Trend Micro Apex One events](https://aka.ms/sentinel-TrendMicroApex-OneEvents) into Microsoft Sentinel. Refer to [Trend Micro Apex Central](https://aka.ms/sentinel-TrendMicroApex-OneCentral) for more information. 
 
 This solution is dependent on the Common Event Format solution containing the CEF via AMA connector to collect the logs. The CEF solution will be installed as part of this solution installation.
 
@@ -124,10 +124,12 @@ This solution includes **22 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                 |
 |-------------|--------------------------------|--------------------------------------------------------------------|
+| 3.2.3       | 16-11-2026                     | Updated **Parser** `TMApexOneEvent` to fix `project-away` column resolution error. |
+| 3.2.2       | 28-10-2026                     | Added Defender XDR analytics detections and workbooks for Trend Micro Apex One. |
 | 3.0.3       | 13-12-2024                     |  Removed Deprecated **Data  Connectors**                           |
 | 3.0.2 	  | 12-07-2024 					   |  Deprecated **Data Connector** 									|
 | 3.0.1       | 25-10-2023                     |  **Hunting Query** column corrected                                |   
-| 3.0.0       | 22-09-2023                     |  Addition of new Trend Micro Apex One AMA **Data connector**       | 	                                                            |
+| 3.0.0       | 22-09-2023                     |  Addition of new Trend Micro Apex One AMA **Data connector**       |
 
 ---
 

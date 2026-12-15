@@ -35,7 +35,7 @@ Reference for Watchlist table in Azure Monitor Logs.
 | _DTItemStatus | string | Was the Watchlist or Watchlist item created, updated or deleted by user. As an example, a Watchlist 'RiskyUsers' can contain Watchlist item 'Name:John Doe; email:johndoe@contoso.com'. If a Watchlist is added, the the status would be 'Created'. If the name of the Watchlist is updated from 'RiskyUsers' to 'RiskyEmployees' the status would be 'Updated'. |
 | _DTItemType | string | Distinguish between a Watchlist and a Watchlist item. As an example, a Watchlist 'RiskyUsers' can contain Watchlist item 'Name:John Doe; email:johndoe@contoso.com'. A Watchlist item type will belong to a Watchlist type and the containing Watchlist can identified using the 'WatchlistId'. |
 | _DTTimestamp | datetime | The time (UTC) when the event was generated. |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AzureTenantId | string | The AAD tenant ID to which this Watchlist table belongs. |
 | CorrelationId | string | The ID for correlated events. |
 | CreatedBy | dynamic | The JSON object with the user who created the Watchlist or Watchlist item, including: Object ID, email and name. |
@@ -47,7 +47,7 @@ Reference for Watchlist table in Azure Monitor Logs.
 | Provider | string | The input provider of the Watchlist. |
 | SearchKey | string | The SearchKey is used to optimize query performance when using watchlists for joins with other data. For example, enable a column with IP addresses to be the designated SearchKey field, then use this field to join in other event tables by IP address. |
 | Source | string | The input source of the Watchlist. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | Tags | string | The JSON array of tags provided by user. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The timestamp (UTC) of when the event was generated. |
@@ -67,18 +67,19 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Watchlist Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/watchlist)
 
-## Solutions (4)
+## Solutions (5)
 
 This table is used by the following solutions:
 
 - [Dataminr Pulse](../solutions/dataminr-pulse.md)
 - [HIPAA Compliance](../solutions/hipaa-compliance.md)
 - [PCI DSS Compliance](../solutions/pci-dss-compliance.md)
+- [Standalone Content](../solutions/standalone-content.md)
 - [Web Session Essentials](../solutions/web-session-essentials.md)
 
 ---
 
-## Content Items Using This Table (11)
+## Content Items Using This Table (12)
 
 ### Analytic Rules (6)
 
@@ -97,6 +98,14 @@ This table is used by the following solutions:
 | [Detect known risky user agents (ASIM Web Session)](../content/web-session-essentials-detect-known-risky-user-agents-asim-web-session-6a4dbcf8-f5e2-4b33-b34f-2db6487613f0-02ac6657.md) |  |
 | [Detect web requests to potentially harmful files (ASIM Web Session)](../content/web-session-essentials-detect-web-requests-to-potentially-harmful-files-asim-web-session-c6608467-3678-45fe-b038-b590ce6d00fb-170f0dec.md) |  |
 | [The download of potentially risky files from the Discord Content Delivery Network (CDN) (ASIM Web Session)](../content/web-session-essentials-the-download-of-potentially-risky-files-from-the-discord-content-delivery-network-b7fe8f27-7010-404b-aec5-6e5245cea580-7bb8623e.md) |  |
+
+### Hunting Queries (1)
+
+**Standalone Content:**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [Sign-ins after employee termination date](../content/standalone-content-sign-ins-after-employee-termination-date-e31cdf89-afae-4fec-ae33-10cfb44cc990-7a203968.md) |  |
 
 ### Workbooks (5)
 

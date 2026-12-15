@@ -32,7 +32,7 @@ Reference for WireData table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | ApplicationProtocol | string | Type of network protocol used |
@@ -74,7 +74,7 @@ Reference for WireData table in Azure Monitor Logs.
 | SessionStartTime | datetime | Start time of session |
 | SessionState | string | Connected or disconnected |
 | Severity | int | Suspected malware severity |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TimeGenerated | datetime | Time of the record |
 | TLPLevel | string | Traffic Light Protocol (TLP) Level is one of the defined values White Green Amber Red. |
 | TotalBytes | long | Total number of bytes sent during session |

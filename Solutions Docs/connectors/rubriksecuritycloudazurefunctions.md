@@ -1,4 +1,6 @@
-# Rubrik Security Cloud data connector
+# 🚫 [DEPRECATED] Rubrik Security Cloud data connector
+
+> 🚫 **Deprecated:** This connector has been deprecated and may be removed in future versions.
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/rubrikLogo.svg" alt="" width="75" height="75">
 
@@ -15,11 +17,15 @@
 | **Used in Solutions** | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) |
 | **Collection Method** | [Azure Function](../methods/azure-function.md) |
 | **Connector Definition Files** | [RubrikWebhookEvents_FunctionApp.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/RubrikSecurityCloud/Data%20Connectors/RubrikWebhookEvents/RubrikWebhookEvents_FunctionApp.json) |
-| **Ingestion API** | [HTTP Data Collector API](../methods/http-data-collector-api.md) — *Azure Function code uses SharedKey/HTTP Data Collector API* |
+| **Ingestion API** | [Log Ingestion API](../methods/log-ingestion-api.md) — *Sibling ARM template declares DCR / Log Ingestion API resources* |
 | **Custom Log V1 Tables** | Yes 🔶 — ingests into tables with type-suffixed columns |
 | **Microsoft Learn** | [View on Learn](https://learn.microsoft.com/azure/sentinel/data-connectors-reference#rubrik-security-cloud-data-connector-using-azure-functions) |
 
 The Rubrik Security Cloud data connector enables security operations teams to integrate insights from Rubrik's Data Observability services into Microsoft Sentinel. The insights include identification of anomalous filesystem behavior associated with ransomware and mass deletion, assess the blast radius of a ransomware attack, and sensitive data operators to prioritize and more rapidly investigate potential incidents.
+
+
+
+<p><span style='color:red; font-weight:bold;'>NOTE</span>: This data connector has been deprecated, consider moving to the <b>Rubrik Security Cloud Security Events (Push)</b> CCF data connector available in this solution, which replaces ingestion via the <a href='https://learn.microsoft.com/en-us/azure/azure-monitor/logs/custom-logs-migrate' style='color:#1890F1;'>deprecated HTTP Data Collector API</a>.</p>
 
 ## Tables Ingested
 
@@ -31,6 +37,7 @@ This connector ingests data into the following tables:
 | [`Rubrik_Events_Data_CL`](../tables/rubrik-events-data-cl.md) 🔶 | ✓ | ✓ | ✓ |
 | [`Rubrik_Ransomware_Data_CL`](../tables/rubrik-ransomware-data-cl.md) 🔶 | ✓ | ✓ | ✓ |
 | [`Rubrik_ThreatHunt_Data_CL`](../tables/rubrik-threathunt-data-cl.md) 🔶 | ✓ | ✓ | ✓ |
+| [`Rubrik_Violation_Data_CL`](../tables/rubrik-violation-data-cl.md) 🔶 | ? | ✓ | ? |
 
 > 💡 **Tip:** Tables with Ingestion API support allow data ingestion via the [Azure Monitor Data Collector API](https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview), which also enables custom transformations during ingestion.
 
@@ -53,31 +60,32 @@ This connector ingests data into the following tables:
 
 **STEP 1 - Choose ONE from the following two deployment options to deploy the connector and the associated Azure Function**
 
->**IMPORTANT:** Before deploying the Rubrik Microsoft Sentinel data connector, have the Workspace ID and Workspace Primary Key (can be copied from the following) readily available..
-- **Workspace ID**: `WorkspaceId`
-  > *Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.*
-- **Primary Key**: `PrimaryKey`
-  > *Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.*
+>**IMPORTANT:** This connector uses the Azure Monitor Log Ingestion API. Authentication uses the Function App's System-Assigned Managed Identity, which the ARM template grants the Monitoring Metrics Publisher role on the Data Collection Rules. No shared workspace key is required. The Data Collection Endpoint and Data Collection Rule immutable IDs are created and wired automatically by the ARM template.
 
 **2. Option 1 - Azure Resource Manager (ARM) Template**
 
 Use this method for automated deployment of the Rubrik connector.
 
-1. Click the **Deploy to Azure** button below. 
+1. Click the **Deploy to Azure** (Commercial) or **Deploy to Azure Gov** button below.
 
 	[![Deploy To Azure](https://aka.ms/deploytoazurebutton)](https://aka.ms/sentinel-RubrikWebhookEvents-azuredeploy)
-2. Select the preferred **Subscription**, **Resource Group** and **Location**. 
-3. Enter the below information : 
-		Function Name 
-		Workspace ID 
-		Workspace Key 
-		AnomaliesTableName 
-		RansomwareAnalysisTableName 
-		ThreatHuntsTableName 
-		EventsTableName 
-		LogLevel 
- 
-4. Mark the checkbox labeled **I agree to the terms and conditions stated above**. 
+	[![Deploy To Azure Gov](https://aka.ms/deploytoazuregovernbutton)](https://aka.ms/sentinel-RubrikWebhookEvents-azuredeploy-gov)
+2. Select the preferred **Subscription**, **Resource Group** and **Location**.
+3. Enter the below information:
+		Function Name
+		Workspace Resource ID
+		Location
+		AnomaliesTableName
+		RansomwareAnalysisTableName
+		ThreatHuntsTableName
+		EventsTableName
+		ViolationTableName
+		RubrikInstanceUrl
+		RubrikClientId
+		RubrikClientSecret
+		LogLevel
+
+4. Mark the checkbox labeled **I agree to the terms and conditions stated above**.
 5. Click **Purchase** to deploy.
 
 **3. Option 2 - Manual Deployment of Azure Functions**
@@ -88,7 +96,7 @@ Use the following step-by-step instructions to deploy the Rubrik Microsoft Senti
 
 > **NOTE:** You will need to [prepare VS code](https://docs.microsoft.com/azure/azure-functions/functions-create-first-function-python#prerequisites) for Azure function development.
 
-1. Download the [Azure Function App](https://aka.ms/sentinel-RubrikWebhookEvents-functionapp) file. Extract archive to your local development computer.
+1. Download the [Azure Function App](https://aka.ms/sentinel-RubrikDataConnector-functionapp) file. Extract archive to your local development computer.
 2. Start VS Code. Choose File in the main menu and select Open Folder.
 3. Select the top level folder from extracted files.
 4. Choose the Azure icon in the Activity bar, then in the **Azure: Functions** area, choose the **Deploy to function app** button.
@@ -104,7 +112,7 @@ If you're already signed in, go to the next step.
 
 	d. **Enter a globally unique name for the function app:** Type a name that is valid in a URL path. The name you type is validated to make sure that it's unique in Azure Functions. (e.g. RubrikXXXXX).
 
-	e. **Select a runtime:** Choose Python 3.8 or above.
+	e. **Select a runtime:** Choose Python 3.12.
 
 	f. Select a location for new resources. For better performance and lower costs choose the same [region](https://azure.microsoft.com/regions/) where Microsoft Sentinel is located.
 
@@ -115,16 +123,25 @@ If you're already signed in, go to the next step.
 
 1. In the Function App, select the Function App Name and select **Configuration**.
 2. In the **Application settings** tab, select **+ New application setting**.
-3. Add each of the following application settings individually, with their respective values (case-sensitive): 
-		WorkspaceID
-		WorkspaceKey
+3. Add each of the following application settings individually, with their respective values (case-sensitive):
+		WorkspaceResourceId
+		Location
 		AnomaliesTableName
 		RansomwareAnalysisTableName
 		ThreatHuntsTableName
 		EventsTableName
+		ViolationTableName
+		AZURE_DATA_COLLECTION_ENDPOINT
+		DCR_WEBHOOK_RULE_ID
+		DCR_EVENTS_RULE_ID
+		SCOPE
+		RubrikInstanceUrl
+		RubrikClientId
+		RubrikClientSecret
 		LogLevel
-		logAnalyticsUri (optional)
- - Use logAnalyticsUri to override the log analytics API endpoint for dedicated cloud. For example, for public cloud, leave the value empty; for Azure GovUS cloud environment, specify the value in the following format: https://<CustomerId>.ods.opinsights.azure.us. 
+ - For Azure Government, set SCOPE to https://monitor.azure.us/.default and use the Gov Data Collection Endpoint.
+ - This connector authenticates using the Function App's System-Assigned Managed Identity, which is granted the Monitoring Metrics Publisher role on the Data Collection Rules by the ARM template.
+ - RubrikInstanceUrl / RubrikClientId / RubrikClientSecret are the Rubrik Security Cloud service-account credentials used only by the Violation classification hit-count gate.
 4. Once all application settings have been entered, click **Save**.
 
 **Post Deployment steps**
@@ -144,12 +161,14 @@ Follow the Rubrik User Guide instructions to [Add a Webhook](https://docs.rubrik
  4. Select the EventType as Anomaly 
  5. Select the following severity levels: Critical, Warning, Informational 
  6. Choose multiple log types, if desired, when running **"RubrikEventsOrchestrator"** 
- 7. Repeat the same steps to add webhooks for Anomaly Detection Analysis, Threat Hunt and Other Events.
+ 7. Repeat the same steps to add webhooks for Anomaly Detection Analysis, Threat Hunt, Other Events and Violation.
    
 
- NOTE: while adding webhooks for Anomaly Detection Analysis, Threat Hunt and Other Events, replace **{functionname}**  with **"RubrikRansomwareOrchestrator"**, **"RubrikThreatHuntOrchestrator"** and **"RubrikEventsOrchestrator"** respectively in copied function-url.
+ NOTE: while adding webhooks for Anomaly Detection Analysis, Threat Hunt, Other Events and Violation, replace **{functionname}**  with **"RubrikRansomwareOrchestrator"**, **"RubrikThreatHuntOrchestrator"**, **"RubrikEventsOrchestrator"** and **"RubrikViolationOrchestrator"** respectively in copied function-url.
 
-*Now we are done with the rubrik Webhook configuration. Once the webhook events triggered , you should be able to see the Anomaly, Anomaly Detection Analysis, Threat Hunt events and Other Events from the Rubrik into respective LogAnalytics workspace table called "Rubrik_Anomaly_Data_CL", "Rubrik_Ransomware_Data_CL", "Rubrik_ThreatHunt_Data_CL", and "Rubrik_Events_Data_CL".*
+ NOTE: For Violation (classification) events, **"RubrikViolationOrchestrator"** applies a hit-count gate: classification-results events are ingested only when Rubrik Security Cloud reports policy hits > 0. This gate uses the **RubrikInstanceUrl**, **RubrikClientId**, and **RubrikClientSecret** application settings configured in Step 2.
+
+*Now we are done with the rubrik Webhook configuration. Once the webhook events triggered , you should be able to see the Anomaly, Anomaly Detection Analysis, Threat Hunt events, Other Events and Violation events from the Rubrik into respective LogAnalytics workspace table called "Rubrik_Anomaly_Data_CL", "Rubrik_Ransomware_Data_CL", "Rubrik_ThreatHunt_Data_CL", "Rubrik_Events_Data_CL", and "Rubrik_Violation_Data_CL".*
 
 ---
 

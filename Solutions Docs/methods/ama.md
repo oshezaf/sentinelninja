@@ -29,10 +29,10 @@ The Azure Monitor Agent (AMA) is the recommended agent for collecting logs from 
 
 | Metric | Count |
 |:-------|------:|
-| Total Connectors | **168** |
+| Total Connectors | **169** |
 | Active | 37 |
 | Deprecated 🚫 | 122 |
-| Unpublished ⚠️ | 9 |
+| Unpublished ⚠️ | 10 |
 
 ## Connectors Using This Method
 
@@ -45,7 +45,7 @@ The Azure Monitor Agent (AMA) is the recommended agent for collecting logs from 
 | [[Recommended] Infoblox IQ for Threat Defense Insight Data Connector via AMA](../connectors/infobloxsocinsightsdataconnector-ama.md) | Infoblox | 1 | [Infoblox](../solutions/infoblox.md) |
 | [[Recommended] Vectra AI Stream via AMA](../connectors/vectrastreamama.md) | Vectra AI | 17 | [Vectra AI Stream](../solutions/vectra-ai-stream.md) |
 | [AI Vectra Stream via Legacy Agent](../connectors/aivectrastream.md) 🔶 | Vectra AI | 1 | [Vectra AI Stream](../solutions/vectra-ai-stream.md) |
-| [Alsid for Active Directory](../connectors/alsidforad.md) ⚠️ | Alsid | 3 | [Alsid For AD](../solutions/alsid-for-ad.md) |
+| [Alsid for Active Directory](../connectors/alsidforad.md) ⚠️ | Alsid | 1 | [Alsid For AD](../solutions/alsid-for-ad.md) |
 | [Automated Logic WebCTRL ](../connectors/automatedlogicwebctrl.md) | AutomatedLogic | 1 | [ALC-WebCTRL](../solutions/alc-webctrl.md) |
 | [Cayosoft Guardian Threat Alerts](../connectors/cayosoftguardianconnector.md) | Cayosoft | 1 | [Cayosoft Guardian](../solutions/cayosoft-guardian.md) |
 | [Cisco ASA via Legacy Agent](../connectors/ciscoasa.md) ⚠️ ➕ | Cisco | 1 | [CiscoASA](../solutions/ciscoasa.md) |
@@ -57,6 +57,7 @@ The Azure Monitor Agent (AMA) is the recommended agent for collecting logs from 
 | [CTERA Syslog](../connectors/ctera.md) | CTERA Networks Ltd | 1 | [CTERA](../solutions/ctera.md) |
 | [Custom logs via AMA](../connectors/customlogsviaama.md) 🔶 | Microsoft | 16 | [CustomLogsAma](../solutions/customlogsama.md) |
 | [Cyborg Security HUNTER Hunt Packages](../connectors/cyborgsecurity-hunter.md) | Cyborg Security | 1 | [Cyborg Security HUNTER](../solutions/cyborg-security-hunter.md) |
+| [CylusOne via AMA](../connectors/cylus.md) ⚠️ | Cylus | 1 | [Cylus](../solutions/cylus.md) |
 | [DNS](../connectors/dns.md) | Microsoft | 2 | [Windows Server DNS](../solutions/windows-server-dns.md) |
 | [Elastic Agent](../connectors/elasticagent.md) | Elastic | 1 | [ElasticAgent](../solutions/elasticagent.md) |
 | [Eset Security Management Center](../connectors/esetsmc.md) ⚠️ 🔶 | Eset | 1 | [Eset Security Management Center](../solutions/eset-security-management-center.md) |

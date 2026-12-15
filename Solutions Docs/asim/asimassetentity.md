@@ -15,8 +15,8 @@
 | **Schema** | AssetEntity |
 | **Schema Version** | 0.1.0 |
 | **Parser Type** | 📦 Union (schema-level) |
-| **Parser Version** | 0.1.0 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAssetEntity/CHANGELOG/ASimAssetEntity.md)) |
-| **Last Updated** | Mar 03, 2026 |
+| **Parser Version** | 0.1.1 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAssetEntity/CHANGELOG/ASimAssetEntity.md)) |
+| **Last Updated** | Nov 04, 2026 |
 | **Source File** | [Parsers\ASimAssetEntity\Parsers\ASimAssetEntity.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimAssetEntity/Parsers/ASimAssetEntity.yaml) |
 
 ## Description
@@ -29,6 +29,7 @@ This union parser includes parsers for the following products:
 
 | Product | Source Parser | Solutions |
 |:--------|:--------------|:----------|
+| Native | [_ASim_AssetEntity_Native](asimassetentitynative.md) | [SynqlyIntegrationConnector](../solutions/synqlyintegrationconnector.md) |
 
 ## Parameters
 

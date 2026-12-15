@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PolySwarm - Sandbox Storage Blob Detonation - Incident Triggered &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="polyswarm---sandbox-storage-blob-detonation---incident-triggered">PolySwarm - Sandbox Storage Blob Detonation - Incident Triggered</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<p>For every File entity on a Microsoft Sentinel incident, reads the matching blob from a fixed Azure Storage container and detonates it in the PolySwarm sandbox (CAPE or Triage), polling until complete or timeout and commenting verdict, score, malware family, MITRE ATT&amp;CK techniques and a report link back to the incident. Defaults to your private PolySwarm community; refuses to submit to the public community unless AllowPublicCommunity is explicitly set. Never creates an incident. See the template</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Playbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/polyswarm.html">PolySwarm</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm/Playbooks/PolySwarm-Sandbox-StorageBlob/azuredeploy.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="logic-app-connectors">Logic App Connectors</h2>
+<p>This playbook uses <strong>4</strong> Logic App connectors / built-in actions:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector / Action</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:center">Connections</th>
+  <th style="text-align:center">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-azureblob.html"><code>azureblob</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">14</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-keyvault.html"><code>keyvault</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/builtin-http.html"><code>http</code></a></td>
+  <td style="text-align:left">Built-in</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">5</td>
+</tr>
+</tbody>
+</table>
+<details><summary>Action parameters (URLs, paths, function IDs)</summary>
+
+<h4 id="azureblob"><a href="../logic-apps/managed-azureblob.html"><code>azureblob</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_blob_content</td>
+  <td style="text-align:left">get</td>
+  <td style="text-align:left"><code>/v2/datasets/@{encodeURIComponent(encodeURIComponent(parameters('StorageAccountName')))}/files/@{encodeURIComponent(encodeURIComponent(concat(parameters('ContainerName'), '/', items('For_each_file')?['FileName'])))}/content</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="azuresentinel"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Add_success_comment_to_incident</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_success_comment_to_incident_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_known_good_comment_to_incident</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_known_good_comment_to_incident_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_failed_comment_to_incident</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_failed_comment_to_incident_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_not_found_comment_to_incident</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_not_found_comment_to_incident_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_timeout_comment_to_incident</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_timeout_comment_to_incident_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_submission_failed_comment</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_submission_failed_comment_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_blob_read_failed_comment</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Add_blob_read_failed_comment_retry</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="keyvault"><a href="../logic-apps/managed-keyvault.html"><code>keyvault</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_PolySwarm_API_key</td>
+  <td style="text-align:left">get</td>
+  <td style="text-align:left"><code>/secrets/@{encodeURIComponent(parameters('KeyVaultSecretName'))}/value</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="http"><a href="../logic-apps/builtin-http.html"><code>http</code></a> (Built-in)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Create_sandbox_task</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('PolySwarmApiBaseUrl')}/sandbox/sandboxtask/instance</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Upload_artifact_bytes</td>
+  <td style="text-align:left">PUT</td>
+  <td style="text-align:left"><code>@{body('Create_sandbox_task')?['result']?['upload_url']}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Finalize_sandbox_task</td>
+  <td style="text-align:left">PUT</td>
+  <td style="text-align:left"><code>@{parameters('PolySwarmApiBaseUrl')}/sandbox/sandboxtask/instance</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Get_sandbox_task_status</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('PolySwarmApiBaseUrl')}/sandbox/sandboxtask</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Send_to_PolySwarmSandbox_CL</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('DceLogsIngestionEndpoint')}/dataCollectionRules/@{parameters('DcrImmutableId')}/streams/@{parameters('StreamName')}?api-version=2023-01-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PolySwarm/Playbooks/PolySwarm-Sandbox-StorageBlob/readme.md">PolySwarm-Sandbox-StorageBlob/readme.md</a></em></p>
+</blockquote>
+<h1 id="polyswarm-sandbox-storageblob">PolySwarm-Sandbox-StorageBlob</h1>
+<p>For every File entity on a Microsoft Sentinel incident, reads the matching blob from a
+fixed Azure Storage container and detonates it in the PolySwarm sandbox (CAPE or
+Triage), polling until complete or timeout and commenting verdict, score, malware
+family, MITRE ATT&amp;CK techniques and a report link back to the incident. Never creates
+an incident.</p>
+<p>File: <code>Playbooks/PolySwarm-Sandbox-StorageBlob/azuredeploy.json</code>, incident-triggered
+only (no entity-triggered variant).</p>
+<p>Defaults to your <strong>private</strong> PolySwarm community; refuses to submit to the public
+community unless <code>AllowPublicCommunity</code> is explicitly set to <code>true</code>.</p>
+<h2 id="summary">Summary</h2>
+<p>Same three-step submission, poll, verdict-derivation and <code>PolySwarmSandbox_CL</code> write
+as <code>PolySwarm-Sandbox-Url</code> (see that playbook's readme for the shared mechanics). The
+artifact source differs: this playbook reads the incident's File entity for a file
+name, then fetches the blob's content from a fixed <code>StorageAccountName</code>/<code>ContainerName</code>
+pair (deployment parameters) using the Azure Blob Storage connector's &quot;get blob
+content by path&quot; operation, expecting an upstream process (for example a SOAR
+evidence-capture step) to have already placed the file there.</p>
+<p>This differs from the blob-triggered detonation playbooks published by other vendors,
+which it is modeled on: those trigger directly off a blob-added event and, having no
+incident, write to a custom Log Analytics table for an analytics rule to pick up.
+This playbook is Microsoft Sentinel incident-triggered instead, so it always has an
+incident to comment on and detonates the exact blob a File entity on the incident
+names.</p>
+<p>Verified live in a test workspace on 20 October 2026: the playbook read the File
+entity from the incident, fetched the blob from the container and submitted it.</p>
+<h2 id="no-result">No result (HTTP 204)</h2>
+<p>PolySwarm answers HTTP 204 with an empty body when it has nothing for a request (not found). The status poll checks for 204 explicitly, ends the loop with a NOT_FOUND state and never reads the empty body. The incident gets a comment saying PolySwarm returned no result and no verdict is available, and the PolySwarmSandbox_CL row, where one is written, carries the verdict unknown. Task creation returns 200.</p>
+<p>All polling loops are bounded twice: a count limit and a timeout (TimeoutMinutes, default 15 minutes).</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<ul>
+<li>A Microsoft Sentinel workspace, and permission to deploy Logic Apps and assign RBAC
+roles.</li>
+<li>A PolySwarm API key with the sandbox detonation entitlement, stored as a secret in
+an Azure Key Vault.</li>
+<li>A private PolySwarm community to detonate in.</li>
+<li>An Azure Storage account and container that already holds the files referenced by
+incident File entities.</li>
+<li>A Log Analytics workspace with Microsoft Sentinel in the resource group you deploy to
+(<code>WorkspaceName</code>). The template itself creates the <code>PolySwarmSandbox_CL</code> table, the
+<code>polyswarm-dce</code> Data Collection Endpoint and the <code>polyswarm-dcr-sandbox-results</code> Data
+Collection Rule, with fixed names, so deploying several sandbox playbooks is safe and
+no separate infrastructure deployment is needed.</li>
+</ul>
+<h2 id="parameters">Parameters</h2>
+<p>Same shape as <code>PolySwarm-Sandbox-Url</code> (see that playbook's readme for the full table),
+plus two storage-specific parameters:</p>
+<table>
+<thead>
+<tr>
+  <th>Parameter</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>StorageAccountName</code></td>
+  <td>The storage account holding the blobs to detonate. No default; required.</td>
+</tr>
+<tr>
+  <td><code>ContainerName</code></td>
+  <td>The container within that account. No default; required.</td>
+</tr>
+<tr>
+  <td><code>SolutionVersion</code></td>
+  <td>Default <code>3.0.0</code>. The solution version sent in the User-Agent header on every PolySwarm call. Leave it as it is.</td>
+</tr>
+</tbody>
+</table>
+<p>All other parameters (<code>PlaybookName</code> default
+<code>PolySwarm-Sandbox-StorageBlob-IncidentTriggered</code>, <code>Community</code>,
+<code>AllowPublicCommunity</code>, <code>Provider</code>, <code>VmSlug</code>, <code>NetworkEnabled</code>, <code>TimeoutMinutes</code>,
+<code>KeyVaultName</code>, <code>KeyVaultSecretName</code>, <code>PolySwarmApiBaseUrl</code>,
+<code>MaliciousScoreThreshold</code>, <code>SuspiciousScoreThreshold</code>, <code>WorkspaceName</code>, <code>create_role_assignment</code>) are
+identical in name, type and default to <code>PolySwarm-Sandbox-Url</code>.</p>
+<h2 id="post-deployment-steps">Post-deployment steps</h2>
+<ol>
+<li>Assign the <strong>Microsoft Sentinel Responder</strong> role on the resource group (or
+workspace) to this playbook's managed identity.</li>
+<li>Assign the <strong>Key Vault Secrets User</strong> role on the Key Vault (<code>KeyVaultName</code>) to
+the same managed identity.</li>
+<li>Assign the <strong>Storage Blob Data Reader</strong> role on the storage account
+(<code>StorageAccountName</code>) to the same managed identity.</li>
+<li><strong>Monitoring Metrics Publisher</strong> on the Data Collection Rule (<code>polyswarm-dcr-sandbox-results</code>) is
+assigned automatically when <code>create_role_assignment</code> is <code>true</code> (default);
+otherwise assign it manually.</li>
+<li>Authorize the Microsoft Sentinel, Azure Key Vault and Azure Blob Storage API
+connections if they show as unauthorized.</li>
+<li>Attach the playbook to an automation rule so it runs on incidents with a File
+entity, or run it manually.</li>
+</ol>
+<h2 id="what-the-comment-looks-like">What the comment looks like</h2>
+<p><em>[Content truncated...]</em></p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="playbooks.html">Back to Playbooks</a> · <a href="../solutions/polyswarm.html">Back to PolySwarm</a></p>
+
+</div>
+
+</body>
+</html>

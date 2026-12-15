@@ -19,6 +19,7 @@
 | **CCF Configuration** | [ESETProtectPlatform_PollerConfig.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ESET%20Protect%20Platform/Data%20Connectors/ESETProtectPlatform_CCF/ESETProtectPlatform_PollerConfig.json) |
 | **CCF Capabilities** | `OAuth2`, `Paging`, `Nested` |
 | **Ingestion API** | [Log Ingestion API](../methods/log-ingestion-api.md) — *Sibling ARM template declares DCR / Log Ingestion API resources* |
+| **Microsoft Learn** | [View on Learn](https://learn.microsoft.com/azure/sentinel/data-connectors-reference#eset-connect-data-connector-via-codeless-connector-framework) |
 
 The ESET Connect data connector enables comprehensive security monitoring by ingesting threat detections and incident data from multiple ESET products through the ESET Connect REST API. All detections from ESET PROTECT, ESET Inspect, and ESET Cloud Office Security are unified into the Detections table, with ESET PROTECT and Inspect providing basic endpoint detections via the /v1/detections API, while ESET Cloud Office Security delivers enhanced email security detections through the /v2/detections API. Additionally, incident management data from ESET Inspect is collected into the Incidents table via the /v2/incidents endpoint, providing enhanced incident correlation and management capabilities. The connector uses ESET Connect API credentials with username and password authentication, requiring an API user account with appropriate permissions for your selected products. Before using this connector, ensure you have an ESET Connect API user account, access to your selected ESET products (EP/EI/ECOS), appropriate API permissions for data access, and note that ESET Cloud Office Security is not supported in the Japan region.
 
@@ -30,7 +31,7 @@ This connector ingests data into the following tables:
 |:------|:---------------:|:-------------:|:---------:|
 | [`ESETInspectV2_CL`](../tables/esetinspectv2-cl.md) | ? | ✓ | ? |
 | [`IntegrationTableIncidentsV2_CL`](../tables/integrationtableincidentsv2-cl.md) | ? | ✓ | ? |
-| [`IntegrationTableV2_CL`](../tables/integrationtablev2-cl.md) | ? | ✓ | ? |
+| [`IntegrationTableV2_CL`](../tables/integrationtablev2-cl.md) | ✗ | ✓ | ✗ |
 
 > 💡 **Tip:** Tables with Ingestion API support allow data ingestion via the [Azure Monitor Data Collector API](https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview), which also enables custom transformations during ingestion.
 

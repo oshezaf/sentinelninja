@@ -6,7 +6,7 @@
 
 ---
 
-'This query looks for accounts being created that do not have attributes populated that are commonly populated in the tenant.   Attackers may attempt to add accounts as a means of establishing persistant access to an environment, looking for anomalies in created accounts may help identify illegitimately created accounts.   Created accounts should be investigated to ensure they were legitimated created.   Ref: https://docs.microsoft.com/azure/active-directory/fundamentals/security-operations-user
+'This query looks for accounts being created that do not have attributes populated that are commonly populated in the tenant.   Attackers may attempt to add accounts as a means of establishing persistent access to an environment, looking for anomalies in created accounts may help identify illegitimately created accounts.   Created accounts should be investigated to ensure they were legitimated created.   Ref: https://docs.microsoft.com/azure/active-directory/fundamentals/security-operations-user
 
 | Attribute | Value |
 |:----------|:------|

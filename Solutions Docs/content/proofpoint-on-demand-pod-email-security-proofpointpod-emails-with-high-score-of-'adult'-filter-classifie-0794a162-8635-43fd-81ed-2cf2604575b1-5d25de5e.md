@@ -14,7 +14,7 @@ Search for emails with high score of 'adult' filter classifier value.
 | **Solution** | [Proofpoint On demand(POD) Email Security](../solutions/proofpoint-on-demand-pod-email-security.md) |
 | **ID** | `0794a162-8635-43fd-81ed-2cf2604575b1` |
 | **Tactics** | InitialAccess |
-| **Required Connectors** | [ProofpointPOD](../connectors/proofpointpod.md) |
+| **Required Connectors** | [ProofpointCCPDefinition](../connectors/proofpointccpdefinition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Proofpoint%20On%20demand%28POD%29%20Email%20Security/Hunting%20Queries/ProofpointPODHighScoreAdultValue.yaml) |
 
 ## Tables Used

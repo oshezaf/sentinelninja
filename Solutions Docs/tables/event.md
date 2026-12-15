@@ -35,7 +35,7 @@ Reference for Event table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AzureDeploymentID | string | Azure deployment ID of the cloud service the log belongs to. Only populated when events are collected using Azure Diagnostics agent and collected from Azure storage. |
@@ -46,13 +46,13 @@ Reference for Event table in Azure Monitor Logs.
 | EventLevel | int | Severity of the event in numeric form. |
 | EventLevelName | string | Severity of the event in text form. |
 | EventLog | string | Name of the event log that the event was collected from. |
-| ManagementGroupName | string | Name of the management group for System Center Operations Manager agents. For other agents this value is AOI-<workspace ID> |
+| ManagementGroupName | string | Name of the management group for System Center Operations Manager agents. For other agents this value is AOI-&lt;workspace ID&gt; |
 | Message | string | Event message for the different Languages. The language is defined by the LCID attribute. |
 | ParameterXml | string | Event parameter values in XML format. |
 | RenderedDescription | string | Event description with parameter values. |
 | Role | string | Role of the cloud service the log belongs to. Only populated when events are collected using Azure Diagnostics agent and collected from Azure storage. |
 | Source | string | Source of the event. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TimeGenerated | datetime | Date and time the record was created. |
 | Type | string | The name of the table |
 | UserName | string | User name of the account that logged the event. |
@@ -63,7 +63,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Event Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/event)
 
-## Solutions (20)
+## Solutions (22)
 
 This table is used by the following solutions:
 
@@ -74,6 +74,7 @@ This table is used by the following solutions:
 - [AzureSecurityBenchmark](../solutions/azuresecuritybenchmark.md)
 - [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md)
 - [DORA Compliance](../solutions/dora-compliance.md)
+- [Elliot by Vision](../solutions/elliot-by-vision.md)
 - [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md)
 - [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md)
 - [Intel471](../solutions/intel471.md)
@@ -82,6 +83,7 @@ This table is used by the following solutions:
 - [Microsoft Exchange Security - Exchange On-Premises](../solutions/microsoft-exchange-security-exchange-on-premises.md)
 - [Microsoft Exchange Security - Exchange Online](../solutions/microsoft-exchange-security-exchange-online.md)
 - [PCI DSS Compliance](../solutions/pci-dss-compliance.md)
+- [Squadra Technologies SecRmm](../solutions/squadra-technologies-secrmm.md)
 - [Standalone Content](../solutions/standalone-content.md)
 - [Veeam](../solutions/veeam.md)
 - [Windows Forwarded Events](../solutions/windows-forwarded-events.md)
@@ -101,7 +103,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (67)
+## Content Items Using This Table (72)
 
 ### Analytic Rules (30)
 
@@ -175,7 +177,7 @@ This table is ingested by the following connectors:
 | [Silk Typhoon Suspicious UM Service Error](../content/standalone-content-silk-typhoon-suspicious-um-service-error-0625fcce-6d52-491e-8c68-1d9b801d25b9-6787e2f2.md) | `EventLevelName == "error"`<br>`EventLog == "Application"`<br>`RenderedDescription !contains "System.OutOfMemoryException"`<br>`RenderedDescription contains "MSExchange Unified Messaging"`<br>`RenderedDescription contains "TextFormattingRunProperties"`<br>`RenderedDescription contains "umworkerprocess"`<br>`RenderedDescription startswith "An unhandled exception occurred in a UM worker process"`<br>`RenderedDescription startswith "The Microsoft Exchange Unified Messaging service"`<br>`RenderedDescription startswith "Watson report"`<br>`Source startswith "MSExchange"` |
 | [Solorigate Named Pipe](../content/standalone-content-solorigate-named-pipe-11b4c19d-2a79-4da3-af38-b067e1273dee-7c9da0a1.md) |  |
 
-### Hunting Queries (19)
+### Hunting Queries (20)
 
 **In solution [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md):**
 
@@ -213,6 +215,7 @@ This table is ingested by the following connectors:
 
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
+| [ASP.NET ViewState forgery - verification failures and IIS worker command execution (stolen machine keys)](../content/standalone-content-asp.net-viewstate-forgery-verification-failures-and-iis-worker-command-execution-stol-66f39391-9c17-4fa7-afc5-af1a522d756b-1e394427.md) |  |
 | [Tracking Privileged Account Rare Activity](../content/standalone-content-tracking-privileged-account-rare-activity-431cccd3-2dff-46ee-b34b-61933e45f556-2c02c0bd.md) |  |
 
 **GitHub Only:**
@@ -226,7 +229,7 @@ This table is ingested by the following connectors:
 | [Rare firewall rule changes using netsh](../content/github-only-rare-firewall-rule-changes-using-netsh-3dc5dc8b-160b-407e-9925-24a91e3599df-309055ae.md) | `Source == "Microsoft-Windows-Sysmon"` |
 | [Windows System Shutdown/Reboot(Sysmon)](../content/github-only-windows-system-shutdown-reboot-sysmon-024b3726-add7-4e06-842d-932034ba21f7-a74b2f46.md) | `EventID == "1"`<br>`Source == "Microsoft-Windows-Sysmon"` |
 
-### Workbooks (18)
+### Workbooks (22)
 
 **In solution [Azure Web Application Firewall (WAF)](../solutions/azure-web-application-firewall-waf.md):**
 
@@ -251,6 +254,13 @@ This table is ingested by the following connectors:
 | Workbook |
 |:-------------|
 | [DORACompliance](../content/dora-compliance-doracompliance-21bcc12f.md) |
+
+**In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [ElliotByVision](../content/elliot-by-vision-elliotbyvision-086de240.md) |  |
+| [ElliotByVision](../content/elliot-by-vision-elliotbyvision-086de240.md) |  |
 
 **In solution [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md):**
 
@@ -277,6 +287,12 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [PCIDSSCompliance](../content/pci-dss-compliance-pcidsscompliance-b201eb3d.md) |  |
 
+**In solution [Squadra Technologies SecRmm](../solutions/squadra-technologies-secrmm.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [AzureSentinelWorkbookForRemovableStorageSecurityEvents](../content/squadra-technologies-secrmm-azuresentinelworkbookforremovablestoragesecurityevents-c1ab5ac4.md) |  |
+
 **In solution [Veeam](../solutions/veeam.md):**
 
 | Workbook | Selection Criteria |
@@ -292,6 +308,7 @@ This table is ingested by the following connectors:
 | [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
 | [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) | `ParameterXml in "<Param>WinDefend</Param>,<Param>sgrmbroker</Param>"`<br>`Source == "Microsoft-Windows-Sysmon"`<br>`Source == "Microsoft-Windows-SENSE"` |
 | [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) | `ParameterXml in "<Param>WinDefend</Param>,<Param>sgrmbroker</Param>"`<br>`Source == "Microsoft-Windows-Sysmon"`<br>`Source == "Microsoft-Windows-SENSE"` |
+| [SquadraTechnologiesSecRMM](../content/github-only-squadratechnologiessecrmm-3e33bcf1.md) |  |
 | [SysmonThreatHunting](../content/github-only-sysmonthreathunting-ea4856c6.md) | `RenderedDescription contains "File create"`<br>`RenderedDescription contains "Image loaded"`<br>`RenderedDescription contains "Network connect"`<br>`RenderedDescription contains "Process access"`<br>`RenderedDescription contains "Process create"`<br>`Source contains "sysmon"` |
 | [VeeamSecurityActivities](../content/github-only-veeamsecurityactivities-c31c4544.md) |  |
 | [WebApplicationFirewallWAFTypeEvents](../content/github-only-webapplicationfirewallwaftypeevents-96b07e7c.md) |  |
@@ -349,9 +366,9 @@ References by type: 4 connectors, 44 content items, 6 ASIM parsers, 7 other pars
 | `EventID == "3"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 1 | 1 | - | **2** |
 | `EventID == "0"`<br>`EventLog == "Application"`<br>`RenderedDescription has_any "Downloaded"`<br>`Source == "MOVEit DMZ Audit"` | - | 2 | - | - | **2** |
 | `EventLevel in "1,2,3"`<br>`Source == "ALCWebCTRL"` | 1 | - | - | - | **1** |
-| `EventLog == "Application"` | 1 | - | - | - | **1** |
 | `EventLog in "Application,MSExchange Management,System"` | 1 | - | - | - | **1** |
 | `EventLog == "MSExchange Management"` | 1 | - | - | - | **1** |
+| `EventLog == "Application"` | 1 | - | - | - | **1** |
 | `EventID == "11"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` | - | 1 | - | - | **1** |
 | `EventID == "10"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` | - | 1 | - | - | **1** |
 | `EventID == "18"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 1 | - | - | **1** |

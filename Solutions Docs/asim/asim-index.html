@@ -20,23 +20,23 @@
 <p>📚 <strong>Learn more:</strong> <a href="https://learn.microsoft.com/azure/sentinel/domain-based-essential-solutions">ASIM-based domain solutions for Microsoft Sentinel</a></p>
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <strong>ASIM Parsers</strong> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <hr />
-<p><strong>14 schemas</strong> with 231 source parsers and 16 unifying parsers. See <a href="../statistics.html">📊 Statistics</a> for detailed breakdowns.</p>
+<p><strong>14 schemas</strong> with 258 source parsers and 17 unifying parsers. See <a href="../statistics.html">📊 Statistics</a> for detailed breakdowns.</p>
 <p>* <em>Each unifying parser is available as a parameter-less <code>ASim</code> parser and a filtering <code>im</code>/<code>vim</code> parser; both are listed on the parser's page.</em></p>
 <h2 id="schemas">Schemas</h2>
 <ul>
-<li><a href="#agentevent">AgentEvent</a> (1 source, 1 unifying)</li>
-<li><a href="#alertevent">AlertEvent</a> (13 source, 1 unifying)</li>
-<li><a href="#assetentity">AssetEntity</a> (1 unifying)</li>
-<li><a href="#auditevent">AuditEvent</a> (24 source, 1 unifying)</li>
+<li><a href="#agentevent">AgentEvent</a> (2 source, 1 unifying)</li>
+<li><a href="#alertevent">AlertEvent</a> (16 source, 1 unifying)</li>
+<li><a href="#assetentity">AssetEntity</a> (1 source, 1 unifying)</li>
+<li><a href="#auditevent">AuditEvent</a> (40 source, 2 unifying)</li>
 <li><a href="#authentication">Authentication</a> (50 source, 1 unifying)</li>
 <li><a href="#dhcpevent">DhcpEvent</a> (2 source, 1 unifying)</li>
 <li><a href="#dns">Dns</a> (18 source, 1 unifying)</li>
-<li><a href="#emailevent">EmailEvent</a> (4 source, 1 unifying)</li>
-<li><a href="#fileevent">FileEvent</a> (18 source, 1 unifying)</li>
+<li><a href="#emailevent">EmailEvent</a> (8 source, 1 unifying)</li>
+<li><a href="#fileevent">FileEvent</a> (19 source, 1 unifying)</li>
 <li><a href="#networksession">NetworkSession</a> (42 source, 1 unifying)</li>
 <li><a href="#processevent">ProcessEvent</a> (18 source, 3 unifying)</li>
 <li><a href="#registryevent">RegistryEvent</a> (10 source, 1 unifying)</li>
-<li><a href="#usermanagement">UserManagement</a> (9 source, 1 unifying)</li>
+<li><a href="#usermanagement">UserManagement</a> (10 source, 1 unifying)</li>
 <li><a href="#websession">WebSession</a> (22 source, 1 unifying)</li>
 </ul>
 <h2 id="agentevent">AgentEvent</h2>
@@ -54,12 +54,12 @@
 <tr>
   <td style="text-align:left"><a href="asimagentevent.html">ASimAgentEvent</a></td>
   <td style="text-align:left"><code>_ASim_AgentEvent</code></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAgentEvent/CHANGELOG/ASimAgentEvent.md">0.1.1</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAgentEvent/CHANGELOG/ASimAgentEvent.md">0.1.2</a></td>
 </tr>
 </tbody>
 </table>
 <h3 id="supported-products">Supported Products</h3>
-<p><a href="asim-products-index.md#anthropic-claude-compliance">Anthropic Claude Compliance</a></p>
+<p><a href="asim-products-index.md#anthropic-claude-compliance">Anthropic Claude Compliance</a>, <a href="asim-products-index.md#native">Native</a></p>
 <h3 id="source-parsers">Source Parsers</h3>
 <table>
 <thead>
@@ -76,6 +76,12 @@
   <td style="text-align:left">Anthropic Claude Compliance</td>
   <td style="text-align:left"><a href="../solutions/bluevoyant-anthropic-claudecompliance.html">BlueVoyant Anthropic ClaudeCompliance</a></td>
   <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAgentEvent/CHANGELOG/ASimAgentEventAnthropicClaudeCompliance.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimagenteventnative.html">Native</a></td>
+  <td style="text-align:left">Native</td>
+  <td style="text-align:left"><a href="../solutions/synqlyintegrationconnector.html">SynqlyIntegrationConnector</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAgentEvent/CHANGELOG/ASimAgentEventNative.md">0.1.0</a></td>
 </tr>
 </tbody>
 </table>
@@ -94,12 +100,12 @@
 <tr>
   <td style="text-align:left"><a href="asimalertevent.html">ASimAlertEvent</a></td>
   <td style="text-align:left"><code>_ASim_AlertEvent</code></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAlertEvent/CHANGELOG/ASimAlertEvent.md">0.2.1</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAlertEvent/CHANGELOG/ASimAlertEvent.md">0.2.5</a></td>
 </tr>
 </tbody>
 </table>
 <h3 id="supported-products">Supported Products</h3>
-<p><a href="asim-products-index.md#aws-guardduty">AWS GuardDuty</a>, <a href="asim-products-index.md#bitdefender">Bitdefender</a>, <a href="asim-products-index.md#cisco-secure-endpoint">Cisco Secure Endpoint</a>, <a href="asim-products-index.md#crowdstrike-falcon">CrowdStrike Falcon</a>, <a href="asim-products-index.md#google-secops">Google SecOps</a>, <a href="asim-products-index.md#google-threat-intelligence">Google Threat Intelligence</a>, <a href="asim-products-index.md#microsoft-defender-xdr">Microsoft Defender XDR</a>, <a href="asim-products-index.md#netskope-security-cloud">Netskope Security Cloud</a>, <a href="asim-products-index.md#palo-alto-xdr">Palo Alto XDR</a>, <a href="asim-products-index.md#sentinelone">SentinelOne</a>, <a href="asim-products-index.md#wiz-cloud">Wiz Cloud</a>, <a href="asim-products-index.md#wiz-defend">Wiz Defend</a></p>
+<p><a href="asim-products-index.md#aws-guardduty">AWS GuardDuty</a>, <a href="asim-products-index.md#bitdefender">Bitdefender</a>, <a href="asim-products-index.md#cisco-secure-endpoint">Cisco Secure Endpoint</a>, <a href="asim-products-index.md#crowdstrike-falcon">CrowdStrike Falcon</a>, <a href="asim-products-index.md#google-cloud-security-command-center">Google Cloud Security Command Center</a>, <a href="asim-products-index.md#google-secops">Google SecOps</a>, <a href="asim-products-index.md#google-threat-intelligence">Google Threat Intelligence</a>, <a href="asim-products-index.md#microsoft-defender-xdr">Microsoft Defender XDR</a>, <a href="asim-products-index.md#native">Native</a>, <a href="asim-products-index.md#netskope-security-cloud">Netskope Security Cloud</a>, <a href="asim-products-index.md#palo-alto-xdr">Palo Alto XDR</a>, <a href="asim-products-index.md#salesforce-real-time-event-monitoring">Salesforce Real-Time Event Monitoring</a>, <a href="asim-products-index.md#sentinelone">SentinelOne</a>, <a href="asim-products-index.md#wiz-cloud">Wiz Cloud</a>, <a href="asim-products-index.md#wiz-defend">Wiz Defend</a></p>
 <h3 id="source-parsers">Source Parsers</h3>
 <table>
 <thead>
@@ -115,7 +121,7 @@
   <td style="text-align:left"><a href="asimalerteventawsguardduty.html">AWSGuardDuty</a></td>
   <td style="text-align:left">AWS GuardDuty</td>
   <td style="text-align:left"></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAlertEvent/CHANGELOG/ASimAlertEventAWSGuardDuty.md">0.1.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAlertEvent/CHANGELOG/ASimAlertEventAWSGuardDuty.md">0.1.2</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimalerteventbitdefendergravityzone.html">BitdefenderGravityZone</a></td>
@@ -133,7 +139,13 @@
   <td style="text-align:left"><a href="asimalerteventcrowdstrikefalcon.html">CrowdStrikeFalcon</a></td>
   <td style="text-align:left">CrowdStrike Falcon</td>
   <td style="text-align:left"></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAlertEvent/CHANGELOG/ASimAlertEventCrowdStrikeFalcon.md">0.1.1</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAlertEvent/CHANGELOG/ASimAlertEventCrowdStrikeFalcon.md">0.1.4</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimalerteventgooglecloudscc.html">GoogleCloudSCC</a></td>
+  <td style="text-align:left">Google Cloud Security Command Center</td>
+  <td style="text-align:left"><a href="../solutions/google-cloud-platform-security-command-center.html">Google Cloud Platform Security Command Center</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAlertEvent/CHANGELOG/ASimAlertEventGoogleCloudSCC.md">0.1.0</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimalerteventgooglesecops.html">GoogleSecOps</a></td>
@@ -154,6 +166,12 @@
   <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAlertEvent/CHANGELOG/ASimAlertEventMicrosoftDefenderXDR.md">0.2.2</a></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="asimalerteventnative.html">Native</a></td>
+  <td style="text-align:left">Native</td>
+  <td style="text-align:left"><a href="../solutions/synqlyintegrationconnector.html">SynqlyIntegrationConnector</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAlertEvent/CHANGELOG/ASimAlertEventNative.md">0.1.0</a></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="asimalerteventnetskopesecuritycloud.html">NetskopeSecurityCloud</a></td>
   <td style="text-align:left">Netskope Security Cloud</td>
   <td style="text-align:left"><a href="../solutions/netskopev2.html">Netskopev2</a></td>
@@ -162,8 +180,14 @@
 <tr>
   <td style="text-align:left"><a href="asimalerteventpaloaltoxdr.html">PaloAltoXDR</a></td>
   <td style="text-align:left">Palo Alto XDR</td>
-  <td style="text-align:left"><a href="../solutions/cortex-xdr.html">Cortex XDR</a></td>
+  <td style="text-align:left"><a href="../solutions/palo-alto-cortex-xdr.html">Palo Alto Cortex XDR</a></td>
   <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAlertEvent/CHANGELOG/ASimAlertEventPaloAltoXDR.md">0.1.1</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimalerteventsalesforcerealtimeeventmonitoring.html">SalesforceRealTimeEventMonitoring</a></td>
+  <td style="text-align:left">Salesforce Real-Time Event Monitoring</td>
+  <td style="text-align:left"><a href="../solutions/salesforce-service-cloud.html">Salesforce Service Cloud</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAlertEvent/CHANGELOG/ASimAlertEventSalesforceRealTimeEventMonitoring.md">0.1.1</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimalerteventsentinelonesingularity.html">SentinelOneSingularity</a></td>
@@ -206,7 +230,28 @@
 <tr>
   <td style="text-align:left"><a href="asimassetentity.html">ASimAssetEntity</a></td>
   <td style="text-align:left"><code>_ASim_AssetEntity</code></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAssetEntity/CHANGELOG/ASimAssetEntity.md">0.1.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAssetEntity/CHANGELOG/ASimAssetEntity.md">0.1.1</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="supported-products">Supported Products</h3>
+<p><a href="asim-products-index.md#native">Native</a></p>
+<h3 id="source-parsers">Source Parsers</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Parser</th>
+  <th style="text-align:left">Product</th>
+  <th style="text-align:left">Solution</th>
+  <th style="text-align:left">Version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="asimassetentitynative.html">Native</a></td>
+  <td style="text-align:left">Native</td>
+  <td style="text-align:left"><a href="../solutions/synqlyintegrationconnector.html">SynqlyIntegrationConnector</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAssetEntity/CHANGELOG/ASimAssetEntityNative.md">0.1.0</a></td>
 </tr>
 </tbody>
 </table>
@@ -225,12 +270,17 @@
 <tr>
   <td style="text-align:left"><a href="asimauditevent.html">ASimAuditEvent</a></td>
   <td style="text-align:left"><code>_ASim_AuditEvent</code></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEvent.md">0.1.13</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEvent.md">0.1.14</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrail.html">ASimAuditEventAWSCloudTrail</a></td>
+  <td style="text-align:left"><code>_ASim_AuditEvent_AWSCloudTrail</code></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrail.md">0.2.0</a></td>
 </tr>
 </tbody>
 </table>
 <h3 id="supported-products">Supported Products</h3>
-<p><a href="asim-products-index.md#alibaba-cloud-actiontrail">Alibaba Cloud ActionTrail</a>, <a href="asim-products-index.md#aws-cloudtrail">AWS CloudTrail</a>, <a href="asim-products-index.md#azure-key-vault">Azure Key Vault</a>, <a href="asim-products-index.md#barracuda-waf">Barracuda WAF</a>, <a href="asim-products-index.md#cisco-ise">Cisco ISE</a>, <a href="asim-products-index.md#cisco-meraki">Cisco Meraki</a>, <a href="asim-products-index.md#crowdstrike-falcon-data-replicator">CrowdStrike Falcon Data Replicator</a>, <a href="asim-products-index.md#crowdstrike-falcon-endpoint-protection">CrowdStrike Falcon Endpoint Protection</a>, <a href="asim-products-index.md#illumio-core">Illumio Core</a>, <a href="asim-products-index.md#infoblox-bloxone">Infoblox BloxOne</a>, <a href="asim-products-index.md#microsoft-azure">Microsoft Azure</a>, <a href="asim-products-index.md#microsoft-sharepoint">Microsoft SharePoint</a>, <a href="asim-products-index.md#microsoft-windows">Microsoft Windows</a>, <a href="asim-products-index.md#native">Native</a>, <a href="asim-products-index.md#oracle-cloud-infrastructure">Oracle Cloud Infrastructure</a>, <a href="asim-products-index.md#salesforce-audit-trail">Salesforce Audit Trail</a>, <a href="asim-products-index.md#sentinelone">SentinelOne</a>, <a href="asim-products-index.md#sqlsecurityaudit-logs">SQLSecurityAudit Logs</a>, <a href="asim-products-index.md#vectra">Vectra</a>, <a href="asim-products-index.md#vmware-carbon-black-cloud">VMware Carbon Black Cloud</a></p>
+<p><a href="asim-products-index.md#alibaba-cloud-actiontrail">Alibaba Cloud ActionTrail</a>, <a href="asim-products-index.md#aws-cloudtrail">AWS CloudTrail</a>, <a href="asim-products-index.md#azure-key-vault">Azure Key Vault</a>, <a href="asim-products-index.md#barracuda-waf">Barracuda WAF</a>, <a href="asim-products-index.md#cisco-ise">Cisco ISE</a>, <a href="asim-products-index.md#cisco-meraki">Cisco Meraki</a>, <a href="asim-products-index.md#crowdstrike-falcon-data-replicator">CrowdStrike Falcon Data Replicator</a>, <a href="asim-products-index.md#crowdstrike-falcon-endpoint-protection">CrowdStrike Falcon Endpoint Protection</a>, <a href="asim-products-index.md#illumio-core">Illumio Core</a>, <a href="asim-products-index.md#infoblox-bloxone">Infoblox BloxOne</a>, <a href="asim-products-index.md#microsoft-azure">Microsoft Azure</a>, <a href="asim-products-index.md#microsoft-sharepoint">Microsoft SharePoint</a>, <a href="asim-products-index.md#microsoft-windows">Microsoft Windows</a>, <a href="asim-products-index.md#native">Native</a>, <a href="asim-products-index.md#oracle-cloud-infrastructure">Oracle Cloud Infrastructure</a>, <a href="asim-products-index.md#salesforce-audit-trail">Salesforce Audit Trail</a>, <a href="asim-products-index.md#salesforce-real-time-event-monitoring">Salesforce Real-Time Event Monitoring</a>, <a href="asim-products-index.md#sentinelone">SentinelOne</a>, <a href="asim-products-index.md#sqlsecurityaudit-logs">SQLSecurityAudit Logs</a>, <a href="asim-products-index.md#vectra">Vectra</a>, <a href="asim-products-index.md#vmware-carbon-black-cloud">VMware Carbon Black Cloud</a></p>
 <h3 id="source-parsers">Source Parsers</h3>
 <table>
 <thead>
@@ -243,10 +293,100 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="asimauditeventawscloudtrail.html">AWSCloudTrail</a></td>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2accountandinfrastructure.html">AWSCloudTrailEC2AccountAndInfrastructure</a></td>
   <td style="text-align:left">AWS CloudTrail</td>
   <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrail.md">0.1.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2AccountAndInfrastructure.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2capacityandreservations.html">AWSCloudTrailEC2CapacityAndReservations</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2CapacityAndReservations.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2ebs.html">AWSCloudTrailEC2EBS</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2EBS.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2fleetandspot.html">AWSCloudTrailEC2FleetAndSpot</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2FleetAndSpot.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2ipam.html">AWSCloudTrailEC2IPAM</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2IPAM.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2ipamrouting.html">AWSCloudTrailEC2IPAMRouting</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2IPAMRouting.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2imagesandimportexport.html">AWSCloudTrailEC2ImagesAndImportExport</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2ImagesAndImportExport.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2instances.html">AWSCloudTrailEC2Instances</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2Instances.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2interfacesandaddresses.html">AWSCloudTrailEC2InterfacesAndAddresses</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2InterfacesAndAddresses.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2launchandaccess.html">AWSCloudTrailEC2LaunchAndAccess</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2LaunchAndAccess.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2privateconnectivity.html">AWSCloudTrailEC2PrivateConnectivity</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2PrivateConnectivity.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2securityandobservability.html">AWSCloudTrailEC2SecurityAndObservability</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2SecurityAndObservability.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2transitgateway.html">AWSCloudTrailEC2TransitGateway</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2TransitGateway.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2transitgatewayrouting.html">AWSCloudTrailEC2TransitGatewayRouting</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2TransitGatewayRouting.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2vpccoreandrouting.html">AWSCloudTrailEC2VPCCoreAndRouting</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2VPCCoreAndRouting.md">0.1.0</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimauditeventawscloudtrailec2verifiedaccess.html">AWSCloudTrailEC2VerifiedAccess</a></td>
+  <td style="text-align:left">AWS CloudTrail</td>
+  <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventAWSCloudTrailEC2VerifiedAccess.md">0.1.0</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimauditeventalibabacloudactiontrail.html">AlibabaCloudActionTrail</a></td>
@@ -282,7 +422,7 @@
   <td style="text-align:left"><a href="asimauditeventciscoise.html">CiscoISE</a></td>
   <td style="text-align:left">Cisco ISE</td>
   <td style="text-align:left"><a href="../solutions/syslog.html">Syslog</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventCiscoISE.md">0.1.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventCiscoISE.md">0.1.1</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimauditeventciscomeraki.html">CiscoMeraki</a></td>
@@ -369,6 +509,12 @@
   <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventSalesforceAuditTrail.md">0.1.1</a></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="asimauditeventsalesforcerealtimeeventmonitoring.html">SalesforceRealTimeEventMonitoring</a></td>
+  <td style="text-align:left">Salesforce Real-Time Event Monitoring</td>
+  <td style="text-align:left"><a href="../solutions/salesforce-service-cloud.html">Salesforce Service Cloud</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEventSalesforceRealTimeEventMonitoring.md">0.1.0</a></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="asimauditeventsentinelone.html">SentinelOne</a></td>
   <td style="text-align:left">SentinelOne</td>
   <td style="text-align:left"><a href="../solutions/sentinelone.html">SentinelOne (legacy connector)</a></td>
@@ -403,7 +549,7 @@
 <tr>
   <td style="text-align:left"><a href="asimauthentication.html">ASimAuthentication</a></td>
   <td style="text-align:left"><code>_ASim_Authentication</code></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthentication.md">0.2.30</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthentication.md">0.2.31</a></td>
 </tr>
 </tbody>
 </table>
@@ -442,7 +588,7 @@
   <td style="text-align:left"><a href="asimauthenticationawscloudtrail.html">AWSCloudTrail</a></td>
   <td style="text-align:left">AWS</td>
   <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationAWSCloudTrail.md">0.2.2</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationAWSCloudTrail.md">0.2.4</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimauthenticationalibabacloudactiontrail.html">AlibabaCloudActionTrail</a></td>
@@ -514,13 +660,13 @@
   <td style="text-align:left"><a href="asimauthenticationcrowdstrikefalcondatareplicator.html">CrowdStrikeFalconDataReplicator</a></td>
   <td style="text-align:left">CrowdStrike Falcon Data Replicator</td>
   <td style="text-align:left"><a href="../solutions/crowdstrike-falcon-endpoint-protection.html">CrowdStrike Falcon Endpoint Protection</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationCrowdStrikeFalconDataReplicator.md">0.1.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationCrowdStrikeFalconDataReplicator.md">0.1.1</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimauthenticationcrowdstrikefalconhost.html">CrowdStrikeFalconHost</a></td>
   <td style="text-align:left">CrowdStrike Falcon Endpoint Protection</td>
   <td style="text-align:left"><a href="../solutions/common-event-format.html">Common Event Format</a><br><a href="../solutions/crowdstrike-falcon-endpoint-protection.html">CrowdStrike Falcon Endpoint Protection (legacy connector)</a><br><a href="../solutions/virtualmetric-datastream.html">VirtualMetric DataStream</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationCrowdStrikeFalconHost.md">0.2.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationCrowdStrikeFalconHost.md">0.2.1</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimauthenticationcyberarkaudit.html">CyberArkAudit</a></td>
@@ -532,7 +678,7 @@
   <td style="text-align:left"><a href="asimauthenticationfortinetfortigate.html">FortinetFortigate</a></td>
   <td style="text-align:left">Fortigate</td>
   <td style="text-align:left"><a href="../solutions/common-event-format.html">Common Event Format</a><br><a href="../solutions/fortinet-fortigate-next-generation-firewall-connector-for-microsoft-sentinel.html">Fortinet FortiGate Next-Generation Firewall connector for Microsoft Sentinel (legacy connector)</a><br><a href="../solutions/virtualmetric-datastream.html">VirtualMetric DataStream</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationFortinetFortigate.md">0.1.2</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationFortinetFortigate.md">0.1.3</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimauthenticationgoogleworkspace.html">GoogleWorkspace</a></td>
@@ -598,7 +744,7 @@
   <td style="text-align:left"><a href="asimauthenticationoktav2.html">OktaV2</a></td>
   <td style="text-align:left">Okta</td>
   <td style="text-align:left"><a href="../solutions/okta-single-sign-on.html">Okta Single Sign-On</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationOktaV2.md">0.4.1</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationOktaV2.md">0.4.3</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimauthenticationoracleoci.html">OracleOCI</a></td>
@@ -646,13 +792,13 @@
   <td style="text-align:left"><a href="asimauthenticationsalesforcerealtimeeventmonitoring.html">SalesforceRealTimeEventMonitoring</a></td>
   <td style="text-align:left">Salesforce Real-Time Event Monitoring</td>
   <td style="text-align:left"><a href="../solutions/salesforce-service-cloud.html">Salesforce Service Cloud</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationSalesforceRealTimeEventMonitoring.md">0.1.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationSalesforceRealTimeEventMonitoring.md">0.1.1</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimauthenticationsalesforcesc.html">SalesforceSC</a></td>
   <td style="text-align:left">Salesforce Service Cloud</td>
   <td style="text-align:left"><a href="../solutions/salesforce-service-cloud.html">Salesforce Service Cloud (legacy connector)</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationSalesforceSC.md">0.2.1</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationSalesforceSC.md">0.2.2</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimauthenticationsentinelone.html">SentinelOne</a></td>
@@ -693,7 +839,7 @@
 <tr>
   <td style="text-align:left"><a href="asimauthenticationvmwareesxi.html">VMwareESXi</a></td>
   <td style="text-align:left">VMware ESXi</td>
-  <td style="text-align:left"><a href="../solutions/cisco-sd-wan.html">Cisco SD-WAN</a><br><a href="../solutions/cisco-ucs.html">Cisco UCS (legacy connector)</a><br><a href="../solutions/citrix-adc.html">Citrix ADC (legacy connector)</a><br><a href="../solutions/forescout-legacy.html">Forescout (Legacy)</a><br><a href="../solutions/rsa-securid.html">RSA SecurID (legacy connector)</a><br><a href="../solutions/watchguard-firebox.html">Watchguard Firebox (legacy connector)</a></td>
+  <td style="text-align:left"><a href="../solutions/cisco-sd-wan.html">Cisco SD-WAN</a><br><a href="../solutions/cisco-ucs.html">Cisco UCS (legacy connector)</a><br><a href="../solutions/citrix-adc.html">Citrix ADC (legacy connector)</a><br><a href="../solutions/digital-guardian-data-loss-prevention.html">Digital Guardian Data Loss Prevention (legacy connector)</a><br><a href="../solutions/forescout-legacy.html">Forescout (Legacy)</a><br><a href="../solutions/rsa-securid.html">RSA SecurID (legacy connector)</a><br><a href="../solutions/watchguard-firebox.html">Watchguard Firebox (legacy connector)</a></td>
   <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuthentication/CHANGELOG/ASimAuthenticationVMwareESXi.md">0.1.0</a></td>
 </tr>
 <tr>
@@ -783,7 +929,7 @@
 <tr>
   <td style="text-align:left"><a href="asimdns.html">ASimDns</a></td>
   <td style="text-align:left"><code>_ASim_Dns</code></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimDns/CHANGELOG/ASimDns.md">0.5.6</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimDns/CHANGELOG/ASimDns.md">0.5.8</a></td>
 </tr>
 </tbody>
 </table>
@@ -822,13 +968,13 @@
   <td style="text-align:left"><a href="asimdnscrowdstrikefalcondatareplicator.html">CrowdStrikeFalconDataReplicator</a></td>
   <td style="text-align:left">CrowdStrike Falcon Data Replicator</td>
   <td style="text-align:left"><a href="../solutions/crowdstrike-falcon-endpoint-protection.html">CrowdStrike Falcon Endpoint Protection</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimDns/CHANGELOG/ASimDnsCrowdStrikeFalconDataReplicator.md">0.1.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimDns/CHANGELOG/ASimDnsCrowdStrikeFalconDataReplicator.md">0.1.1</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimdnsfortinetfortigate.html">FortinetFortiGate</a></td>
   <td style="text-align:left">Fortinet FortiGate</td>
   <td style="text-align:left"><a href="../solutions/common-event-format.html">Common Event Format</a><br><a href="../solutions/fortinet-fortigate-next-generation-firewall-connector-for-microsoft-sentinel.html">Fortinet FortiGate Next-Generation Firewall connector for Microsoft Sentinel (legacy connector)</a><br><a href="../solutions/virtualmetric-datastream.html">VirtualMetric DataStream</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimDns/CHANGELOG/ASimDnsFortinetFortiGate.md">0.1.2</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimDns/CHANGELOG/ASimDnsFortinetFortiGate.md">0.1.3</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimdnsgcp.html">Gcp</a></td>
@@ -840,7 +986,7 @@
   <td style="text-align:left"><a href="asimdnsgigamonvseries.html">GigamonVSeries</a></td>
   <td style="text-align:left">Gigamon V-Series Application Metadata Intelligence</td>
   <td style="text-align:left"><a href="../solutions/gigamon-connector.html">Gigamon Connector</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimDns/CHANGELOG/ASimDnsGigamonVSeries.md">1.0.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimDns/CHANGELOG/ASimDnsGigamonVSeries.md">1.1.0</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimdnshalcyon.html">Halcyon</a></td>
@@ -925,12 +1071,12 @@
 <tr>
   <td style="text-align:left"><a href="asimemailevent.html">ASimEmailEvent</a></td>
   <td style="text-align:left"><code>_ASim_EmailEvent</code></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEvent.md">1.0.3</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEvent.md">1.0.7</a></td>
 </tr>
 </tbody>
 </table>
 <h3 id="supported-products">Supported Products</h3>
-<p><a href="asim-products-index.md#microsoft-defender-for-office-365">Microsoft Defender for Office 365</a>, <a href="asim-products-index.md#proofpoint-on-demand-email-security">Proofpoint On Demand Email Security</a>, <a href="asim-products-index.md#proofpoint-pod-maillog">Proofpoint POD MailLog</a>, <a href="asim-products-index.md#proofpoint-targeted-attack-protection">Proofpoint Targeted Attack Protection</a></p>
+<p><a href="asim-products-index.md#microsoft-defender-for-office-365">Microsoft Defender for Office 365</a>, <a href="asim-products-index.md#native">Native</a>, <a href="asim-products-index.md#proofpoint-on-demand-email-security">Proofpoint On Demand Email Security</a>, <a href="asim-products-index.md#proofpoint-pod-maillog">Proofpoint POD MailLog</a>, <a href="asim-products-index.md#proofpoint-tap">Proofpoint TAP</a>, <a href="asim-products-index.md#proofpoint-targeted-attack-protection">Proofpoint Targeted Attack Protection</a></p>
 <h3 id="source-parsers">Source Parsers</h3>
 <table>
 <thead>
@@ -949,22 +1095,46 @@
   <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEventMicrosoftDefenderOffice365.md">0.1.0</a></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="asimemaileventnative.html">Native</a></td>
+  <td style="text-align:left">Native</td>
+  <td style="text-align:left"></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEventNative.md">0.1.0</a></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="asimemaileventproofpointpodmaillog.html">ProofpointPODMailLog</a></td>
   <td style="text-align:left">Proofpoint POD MailLog</td>
   <td style="text-align:left"><a href="../solutions/proofpoint-on-demand-pod-email-security.html">Proofpoint On demand(POD) Email Security (legacy connector)</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEventProofpointPODMailLog.md">0.1.2</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEventProofpointPODMailLog.md">0.1.4</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimemaileventproofpointpodmessage.html">ProofpointPODMessage</a></td>
   <td style="text-align:left">Proofpoint On Demand Email Security</td>
   <td style="text-align:left"><a href="../solutions/proofpoint-on-demand-pod-email-security.html">Proofpoint On demand(POD) Email Security (legacy connector)</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEventProofpointPODMessage.md">0.1.2</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEventProofpointPODMessage.md">0.1.3</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimemaileventproofpointtapblocked.html">ProofpointTAPBlocked</a></td>
+  <td style="text-align:left">Proofpoint TAP</td>
+  <td style="text-align:left"></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEventProofpointTAPBlocked.md">0.1.1</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimemaileventproofpointtapclicksblocked.html">ProofpointTAPClicksBlocked</a></td>
+  <td style="text-align:left">Proofpoint Targeted Attack Protection</td>
+  <td style="text-align:left"></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEventProofpointTAPClicksBlocked.md">0.1.1</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimemaileventproofpointtapclickspermitted.html">ProofpointTAPClicksPermitted</a></td>
   <td style="text-align:left">Proofpoint Targeted Attack Protection</td>
   <td style="text-align:left"></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEventProofpointTAPClicksPermitted.md">0.1.3</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEventProofpointTAPClicksPermitted.md">0.1.4</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="asimemaileventproofpointtapdelivered.html">ProofpointTAPDelivered</a></td>
+  <td style="text-align:left">Proofpoint TAP</td>
+  <td style="text-align:left"></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimEmailEvent/CHANGELOG/ASimEmailEventProofpointTAPDelivered.md">0.1.1</a></td>
 </tr>
 </tbody>
 </table>
@@ -983,12 +1153,12 @@
 <tr>
   <td style="text-align:left"><a href="asimfileevent.html">ASimFileEvent</a></td>
   <td style="text-align:left"><code>_ASim_FileEvent</code></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimFileEvent/CHANGELOG/ASimFileEvent.md">0.1.6</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimFileEvent/CHANGELOG/ASimFileEvent.md">0.1.8</a></td>
 </tr>
 </tbody>
 </table>
 <h3 id="supported-products">Supported Products</h3>
-<p><a href="asim-products-index.md#aws-cloud-trail">AWS Cloud Trail</a>, <a href="asim-products-index.md#crowdstrike-falcon-data-replicator">CrowdStrike Falcon Data Replicator</a>, <a href="asim-products-index.md#google-workspace">Google Workspace</a>, <a href="asim-products-index.md#microsoft-365-defender-for-endpoint">Microsoft 365 Defender for EndPoint</a>, <a href="asim-products-index.md#microsoft-azure-blob-storage">Microsoft Azure Blob Storage</a>, <a href="asim-products-index.md#microsoft-azure-file-storage">Microsoft Azure File Storage</a>, <a href="asim-products-index.md#microsoft-azure-queue-storage">Microsoft Azure Queue Storage</a>, <a href="asim-products-index.md#microsoft-azure-table-storage">Microsoft Azure Table Storage</a>, <a href="asim-products-index.md#microsoft-sharepoint">Microsoft SharePoint</a>, <a href="asim-products-index.md#microsoft-sysmon-for-linux">Microsoft Sysmon for Linux</a>, <a href="asim-products-index.md#microsoft-windows-events">Microsoft Windows Events</a>, <a href="asim-products-index.md#native">Native</a>, <a href="asim-products-index.md#sentinelone">SentinelOne</a>, <a href="asim-products-index.md#vmware-carbon-black-cloud">VMware Carbon Black Cloud</a>, <a href="asim-products-index.md#windows-sysmon">Windows Sysmon</a></p>
+<p><a href="asim-products-index.md#aws-cloud-trail">AWS Cloud Trail</a>, <a href="asim-products-index.md#crowdstrike-falcon-data-replicator">CrowdStrike Falcon Data Replicator</a>, <a href="asim-products-index.md#google-workspace">Google Workspace</a>, <a href="asim-products-index.md#microsoft-365-defender-for-endpoint">Microsoft 365 Defender for EndPoint</a>, <a href="asim-products-index.md#microsoft-azure-blob-storage">Microsoft Azure Blob Storage</a>, <a href="asim-products-index.md#microsoft-azure-file-storage">Microsoft Azure File Storage</a>, <a href="asim-products-index.md#microsoft-azure-queue-storage">Microsoft Azure Queue Storage</a>, <a href="asim-products-index.md#microsoft-azure-table-storage">Microsoft Azure Table Storage</a>, <a href="asim-products-index.md#microsoft-sharepoint">Microsoft SharePoint</a>, <a href="asim-products-index.md#microsoft-sysmon-for-linux">Microsoft Sysmon for Linux</a>, <a href="asim-products-index.md#microsoft-windows-events">Microsoft Windows Events</a>, <a href="asim-products-index.md#native">Native</a>, <a href="asim-products-index.md#salesforce-real-time-event-monitoring">Salesforce Real-Time Event Monitoring</a>, <a href="asim-products-index.md#sentinelone">SentinelOne</a>, <a href="asim-products-index.md#vmware-carbon-black-cloud">VMware Carbon Black Cloud</a>, <a href="asim-products-index.md#windows-sysmon">Windows Sysmon</a></p>
 <h3 id="source-parsers">Source Parsers</h3>
 <table>
 <thead>
@@ -1004,7 +1174,7 @@
   <td style="text-align:left"><a href="asimfileeventawscloudtrail.html">AWSCloudTrail</a></td>
   <td style="text-align:left">AWS Cloud Trail</td>
   <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimFileEvent/CHANGELOG/ASimFileEventAWSCloudTrail.md">0.1.1</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimFileEvent/CHANGELOG/ASimFileEventAWSCloudTrail.md">0.1.3</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimfileeventazureblobstorage.html">AzureBlobStorage</a></td>
@@ -1034,7 +1204,7 @@
   <td style="text-align:left"><a href="asimfileeventcrowdstrikefalcondatareplicator.html">CrowdStrikeFalconDataReplicator</a></td>
   <td style="text-align:left">CrowdStrike Falcon Data Replicator</td>
   <td style="text-align:left"><a href="../solutions/crowdstrike-falcon-endpoint-protection.html">CrowdStrike Falcon Endpoint Protection</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimFileEvent/CHANGELOG/ASimFileEventCrowdStrikeFalconDataReplicator.md">0.1.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimFileEvent/CHANGELOG/ASimFileEventCrowdStrikeFalconDataReplicator.md">0.1.1</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimfileeventgoogleworkspace.html">GoogleWorkspace</a></td>
@@ -1097,6 +1267,12 @@
   <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimFileEvent/CHANGELOG/ASimFileEventNative.md">0.1.1</a></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="asimfileeventsalesforcerealtimeeventmonitoring.html">SalesforceRealTimeEventMonitoring</a></td>
+  <td style="text-align:left">Salesforce Real-Time Event Monitoring</td>
+  <td style="text-align:left"><a href="../solutions/salesforce-service-cloud.html">Salesforce Service Cloud</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimFileEvent/CHANGELOG/ASimFileEventSalesforceRealTimeEventMonitoring.md">0.1.1</a></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="asimfileeventsentinelone.html">SentinelOne</a></td>
   <td style="text-align:left">SentinelOne</td>
   <td style="text-align:left"><a href="../solutions/sentinelone.html">SentinelOne (legacy connector)</a></td>
@@ -1125,7 +1301,7 @@
 <tr>
   <td style="text-align:left"><a href="asimnetworksession.html">ASimNetworkSession</a></td>
   <td style="text-align:left"><code>_ASim_NetworkSession</code></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSession.md">0.7.7</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSession.md">0.7.9</a></td>
 </tr>
 </tbody>
 </table>
@@ -1152,7 +1328,7 @@
   <td style="text-align:left"><a href="asimnetworksessionawsvpc.html">AWSVPC</a></td>
   <td style="text-align:left">AWS VPC</td>
   <td style="text-align:left"><a href="../solutions/aws-vpc-flow-logs.html">AWS VPC Flow Logs</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSessionAWSVPC.md">0.3.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSessionAWSVPC.md">0.3.2</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimnetworksessionappgatesdp.html">AppGateSDP</a></td>
@@ -1218,7 +1394,7 @@
   <td style="text-align:left"><a href="asimnetworksessionciscoise.html">CiscoISE</a></td>
   <td style="text-align:left">Cisco ISE</td>
   <td style="text-align:left"><a href="../solutions/syslog.html">Syslog</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSessionCiscoISE.md">1.1.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSessionCiscoISE.md">1.2.0</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimnetworksessionciscomeraki.html">CiscoMeraki</a></td>
@@ -1242,7 +1418,7 @@
   <td style="text-align:left"><a href="asimnetworksessioncrowdstrikefalcondatareplicator.html">CrowdStrikeFalconDataReplicator</a></td>
   <td style="text-align:left">CrowdStrike Falcon Data Replicator</td>
   <td style="text-align:left"><a href="../solutions/crowdstrike-falcon-endpoint-protection.html">CrowdStrike Falcon Endpoint Protection</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSessionCrowdStrikeFalconDataReplicator.md">0.1.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSessionCrowdStrikeFalconDataReplicator.md">0.1.1</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimnetworksessioncrowdstrikefalconhost.html">CrowdStrikeFalconHost</a></td>
@@ -1260,13 +1436,13 @@
   <td style="text-align:left"><a href="asimnetworksessionfortinetfortigate.html">FortinetFortiGate</a></td>
   <td style="text-align:left">Fortinet FortiGate</td>
   <td style="text-align:left"><a href="../solutions/common-event-format.html">Common Event Format</a><br><a href="../solutions/fortinet-fortigate-next-generation-firewall-connector-for-microsoft-sentinel.html">Fortinet FortiGate Next-Generation Firewall connector for Microsoft Sentinel (legacy connector)</a><br><a href="../solutions/virtualmetric-datastream.html">VirtualMetric DataStream</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSessionFortinetFortiGate.md">0.6.2</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSessionFortinetFortiGate.md">0.6.3</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimnetworksessiongigamonvseries.html">GigamonVSeries</a></td>
   <td style="text-align:left">Gigamon V-Series Application Metadata Intelligence</td>
   <td style="text-align:left"><a href="../solutions/gigamon-connector.html">Gigamon Connector</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSessionGigamonVSeries.md">1.0.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimNetworkSession/CHANGELOG/ASimNetworkSessionGigamonVSeries.md">1.1.0</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimnetworksessionillumiosaascore.html">IllumioSaaSCore</a></td>
@@ -1411,7 +1587,7 @@
 <tr>
   <td style="text-align:left"><a href="asimprocessevent.html">ASimProcessEvent</a></td>
   <td style="text-align:left"><code>_ASim_ProcessEvent</code></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimProcessEvent/CHANGELOG/ASimProcessEvent.md">0.1.5</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimProcessEvent/CHANGELOG/ASimProcessEvent.md">0.1.6</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimprocesseventcreate.html">ASimProcessEventCreate</a></td>
@@ -1490,7 +1666,7 @@
   <td style="text-align:left"><a href="asimprocesseventcrowdstrikefalconendpointprotection.html">CrowdStrikeFalconEndpointProtection</a></td>
   <td style="text-align:left">CrowdStrike Falcon Endpoint Protection</td>
   <td style="text-align:left"><a href="../solutions/crowdstrike-falcon-endpoint-protection.html">CrowdStrike Falcon Endpoint Protection</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimProcessEvent/CHANGELOG/ASimProcessEventCrowdStrikeFalconEndpointProtection.md">0.1.1</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimProcessEvent/CHANGELOG/ASimProcessEventCrowdStrikeFalconEndpointProtection.md">0.1.2</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimprocesseventmd4iot.html">MD4IoT</a></td>
@@ -1563,7 +1739,7 @@
 <tr>
   <td style="text-align:left"><a href="asimregistry.html">ASimRegistry</a></td>
   <td style="text-align:left"><code>_ASim_RegistryEvent</code></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimRegistryEvent/CHANGELOG/ASimRegistry.md">0.1.5</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimRegistryEvent/CHANGELOG/ASimRegistry.md">0.1.6</a></td>
 </tr>
 </tbody>
 </table>
@@ -1584,7 +1760,7 @@
   <td style="text-align:left"><a href="asimregistryeventcrowdstrikefalcondatareplicator.html">CrowdStrikeFalconDataReplicator</a></td>
   <td style="text-align:left">CrowdStrike Falcon Data Replicator</td>
   <td style="text-align:left"><a href="../solutions/crowdstrike-falcon-endpoint-protection.html">CrowdStrike Falcon Endpoint Protection</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimRegistryEvent/CHANGELOG/ASimRegistryEventCrowdStrikeFalconDataReplicator.md">0.1.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimRegistryEvent/CHANGELOG/ASimRegistryEventCrowdStrikeFalconDataReplicator.md">0.1.1</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimregistryeventmicrosoft365d.html">Microsoft365D</a></td>
@@ -1657,12 +1833,12 @@
 <tr>
   <td style="text-align:left"><a href="asimusermanagement.html">ASimUserManagement</a></td>
   <td style="text-align:left"><code>_ASim_UserManagement</code></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimUserManagement/CHANGELOG/ASimUserManagement.md">0.1.5</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimUserManagement/CHANGELOG/ASimUserManagement.md">0.1.7</a></td>
 </tr>
 </tbody>
 </table>
 <h3 id="supported-products">Supported Products</h3>
-<p><a href="asim-products-index.md#alibaba-cloud-actiontrail">Alibaba Cloud ActionTrail</a>, <a href="asim-products-index.md#aws-cloud-trail">AWS Cloud Trail</a>, <a href="asim-products-index.md#cisco-ise">Cisco ISE</a>, <a href="asim-products-index.md#crowdstrike-falcon-data-replicator">CrowdStrike Falcon Data Replicator</a>, <a href="asim-products-index.md#microsoft">Microsoft</a>, <a href="asim-products-index.md#microsoft-security-event">Microsoft Security Event</a>, <a href="asim-products-index.md#microsoft-windows-event">Microsoft Windows Event</a>, <a href="asim-products-index.md#native">Native</a>, <a href="asim-products-index.md#sentinelone">SentinelOne</a></p>
+<p><a href="asim-products-index.md#alibaba-cloud-actiontrail">Alibaba Cloud ActionTrail</a>, <a href="asim-products-index.md#aws-cloud-trail">AWS Cloud Trail</a>, <a href="asim-products-index.md#cisco-ise">Cisco ISE</a>, <a href="asim-products-index.md#crowdstrike-falcon-data-replicator">CrowdStrike Falcon Data Replicator</a>, <a href="asim-products-index.md#microsoft">Microsoft</a>, <a href="asim-products-index.md#microsoft-security-event">Microsoft Security Event</a>, <a href="asim-products-index.md#microsoft-windows-event">Microsoft Windows Event</a>, <a href="asim-products-index.md#native">Native</a>, <a href="asim-products-index.md#salesforce-real-time-event-monitoring">Salesforce Real-Time Event Monitoring</a>, <a href="asim-products-index.md#sentinelone">SentinelOne</a></p>
 <h3 id="source-parsers">Source Parsers</h3>
 <table>
 <thead>
@@ -1678,7 +1854,7 @@
   <td style="text-align:left"><a href="asimusermanagementawscloudtrail.html">AWSCloudTrail</a></td>
   <td style="text-align:left">AWS Cloud Trail</td>
   <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimUserManagement/CHANGELOG/ASimUserManagementAWSCloudTrail.md">0.1.1</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimUserManagement/CHANGELOG/ASimUserManagementAWSCloudTrail.md">0.1.2</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimusermanagementalibabacloudactiontrail.html">AlibabaCloudActionTrail</a></td>
@@ -1690,13 +1866,13 @@
   <td style="text-align:left"><a href="asimusermanagementciscoise.html">CiscoISE</a></td>
   <td style="text-align:left">Cisco ISE</td>
   <td style="text-align:left"><a href="../solutions/syslog.html">Syslog</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimUserManagement/CHANGELOG/ASimUserManagementCiscoISE.md">0.1.2</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimUserManagement/CHANGELOG/ASimUserManagementCiscoISE.md">0.1.3</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimusermanagementcrowdstrikefalcondatareplicator.html">CrowdStrikeFalconDataReplicator</a></td>
   <td style="text-align:left">CrowdStrike Falcon Data Replicator</td>
   <td style="text-align:left"><a href="../solutions/crowdstrike-falcon-endpoint-protection.html">CrowdStrike Falcon Endpoint Protection</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimUserManagement/CHANGELOG/ASimUserManagementCrowdStrikeFalconDataReplicator.md">0.1.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimUserManagement/CHANGELOG/ASimUserManagementCrowdStrikeFalconDataReplicator.md">0.1.1</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimusermanagementlinuxauthpriv.html">LinuxAuthpriv</a></td>
@@ -1723,6 +1899,12 @@
   <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimUserManagement/CHANGELOG/ASimUserManagementNative.md">0.1.0</a></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="asimusermanagementsalesforcerealtimeeventmonitoring.html">SalesforceRealTimeEventMonitoring</a></td>
+  <td style="text-align:left">Salesforce Real-Time Event Monitoring</td>
+  <td style="text-align:left"><a href="../solutions/salesforce-service-cloud.html">Salesforce Service Cloud</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimUserManagement/CHANGELOG/ASimUserManagementSalesforceRealTimeEventMonitoring.md">0.1.1</a></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="asimusermanagementsentinelone.html">SentinelOne</a></td>
   <td style="text-align:left">SentinelOne</td>
   <td style="text-align:left"><a href="../solutions/sentinelone.html">SentinelOne (legacy connector)</a></td>
@@ -1745,7 +1927,7 @@
 <tr>
   <td style="text-align:left"><a href="asimwebsession.html">ASimWebSession</a></td>
   <td style="text-align:left"><code>_ASim_WebSession</code></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimWebSession/CHANGELOG/ASimWebSession.md">0.5.9</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimWebSession/CHANGELOG/ASimWebSession.md">0.5.10</a></td>
 </tr>
 </tbody>
 </table>
@@ -1766,7 +1948,7 @@
   <td style="text-align:left"><a href="asimwebsessionawswaf.html">AWSWAF</a></td>
   <td style="text-align:left">AWS WAF</td>
   <td style="text-align:left"><a href="../solutions/amazon-web-services.html">Amazon Web Services</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimWebSession/CHANGELOG/ASimWebSessionAWSWAF.md">0.1.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimWebSession/CHANGELOG/ASimWebSessionAWSWAF.md">0.1.1</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimwebsessionapachehttpserver.html">ApacheHTTPServer</a></td>
@@ -1801,7 +1983,7 @@
 <tr>
   <td style="text-align:left"><a href="asimwebsessionciscomeraki.html">CiscoMeraki</a></td>
   <td style="text-align:left">Cisco Meraki</td>
-  <td style="text-align:left"><a href="../solutions/cisco-sd-wan.html">Cisco SD-WAN</a><br><a href="../solutions/cisco-ucs.html">Cisco UCS (legacy connector)</a><br><a href="../solutions/citrix-adc.html">Citrix ADC (legacy connector)</a><br><a href="../solutions/customlogsama.html">CustomLogsAma</a><br><a href="../solutions/forescout-legacy.html">Forescout (Legacy)</a><br><a href="../solutions/rsa-securid.html">RSA SecurID (legacy connector)</a><br><a href="../solutions/watchguard-firebox.html">Watchguard Firebox (legacy connector)</a></td>
+  <td style="text-align:left"><a href="../solutions/cisco-sd-wan.html">Cisco SD-WAN</a><br><a href="../solutions/cisco-ucs.html">Cisco UCS (legacy connector)</a><br><a href="../solutions/citrix-adc.html">Citrix ADC (legacy connector)</a><br><a href="../solutions/customlogsama.html">CustomLogsAma</a><br><a href="../solutions/digital-guardian-data-loss-prevention.html">Digital Guardian Data Loss Prevention (legacy connector)</a><br><a href="../solutions/forescout-legacy.html">Forescout (Legacy)</a><br><a href="../solutions/rsa-securid.html">RSA SecurID (legacy connector)</a><br><a href="../solutions/watchguard-firebox.html">Watchguard Firebox (legacy connector)</a></td>
   <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimWebSession/CHANGELOG/ASimWebSessionCiscoMeraki.md">0.1.1</a></td>
 </tr>
 <tr>
@@ -1832,7 +2014,7 @@
   <td style="text-align:left"><a href="asimwebsessionfortinetfortigate.html">FortinetFortiGate</a></td>
   <td style="text-align:left">Fortinet FortiGate</td>
   <td style="text-align:left"><a href="../solutions/common-event-format.html">Common Event Format</a><br><a href="../solutions/fortinet-fortigate-next-generation-firewall-connector-for-microsoft-sentinel.html">Fortinet FortiGate Next-Generation Firewall connector for Microsoft Sentinel (legacy connector)</a><br><a href="../solutions/virtualmetric-datastream.html">VirtualMetric DataStream</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimWebSession/CHANGELOG/ASimWebSessionFortinetFortiGate.md">0.3.1</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimWebSession/CHANGELOG/ASimWebSessionFortinetFortiGate.md">0.5.2</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimwebsessioniis.html">IIS</a></td>
@@ -1862,7 +2044,7 @@
   <td style="text-align:left"><a href="asimwebsessionsalesforcerealtimeeventmonitoring.html">SalesforceRealTimeEventMonitoring</a></td>
   <td style="text-align:left">Salesforce Real-Time Event Monitoring</td>
   <td style="text-align:left"><a href="../solutions/salesforce-service-cloud.html">Salesforce Service Cloud</a></td>
-  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimWebSession/CHANGELOG/ASimWebSessionSalesforceRealTimeEventMonitoring.md">0.1.0</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimWebSession/CHANGELOG/ASimWebSessionSalesforceRealTimeEventMonitoring.md">0.1.1</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="asimwebsessionsalesforceservicecloud.html">SalesforceServiceCloud</a></td>

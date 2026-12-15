@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rubrik DSPM Violation Remediation &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="rubrik-dspm-violation-remediation">Rubrik DSPM Violation Remediation</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<p>Incident-triggered playbook that remediates Rubrik Security Cloud (RSC) DSPM violations. Branches on eventType: for SecurityViolation it retrieves the violation, exports the violation-files CSV and the remediation-actions log (create -&gt; poll Download Bar -&gt; download bytes -&gt; upload to a blob container -&gt; generate SAS link), lists the violation file hits, quarantines each file via the RubrikQuarantineFiles sub-playbook, notifies the file owner in Teams, and marks the violation REMEDIATED only whe</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Playbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/rubriksecuritycloud.html">RubrikSecurityCloud</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/RubrikSecurityCloud/Playbooks/RubrikDSPMViolationRemediation/azuredeploy.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="logic-app-connectors">Logic App Connectors</h2>
+<p>This playbook uses <strong>7</strong> Logic App connectors / built-in actions:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector / Action</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:center">Connections</th>
+  <th style="text-align:center">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-azureblob.html"><code>azureblob</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">4</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">11</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-keyvault.html"><code>keyvault</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-teams.html"><code>teams</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">3</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/custom-rubrikcustomconnector.html"><code>RubrikCustomConnector</code></a></td>
+  <td style="text-align:left">Custom</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/builtin-http.html"><code>http</code></a></td>
+  <td style="text-align:left">Built-in</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">14</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/builtin-workflow.html"><code>workflow</code></a></td>
+  <td style="text-align:left">Built-in</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">2</td>
+</tr>
+</tbody>
+</table>
+<details><summary>Action parameters (URLs, paths, function IDs)</summary>
+
+<h4 id="azureblob"><a href="../logic-apps/managed-azureblob.html"><code>azureblob</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Upload_Files_CSV_blob</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>[concat('/v2/datasets/@{encodeURIComponent(encodeURIComponent(''', parameters('StorageAccountName'), '''))}/files')]</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Create_SAS_for_Files_CSV</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>[concat('/v2/datasets/@{encodeURIComponent(encodeURIComponent(''', parameters('StorageAccountName'), '''))}/CreateSharedLinkByPath')]</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Upload_Remediation_Log_blob</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>[concat('/v2/datasets/@{encodeURIComponent(encodeURIComponent(''', parameters('StorageAccountName'), '''))}/files')]</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Create_SAS_for_Remediation_Log</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>[concat('/v2/datasets/@{encodeURIComponent(encodeURIComponent(''', parameters('StorageAccountName'), '''))}/CreateSharedLinkByPath')]</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="azuresentinel"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Comment_auth_failure</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Comment_-_Get_violation_failed</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Comment_-_Validation_failed</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Comment_-_Set_Status_In_Progress_failed</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Comment_-_File_hits_failed_full</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Comment_full_summary</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Comment_full_summary_no_files</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Comment_-_File_hits_failed_reduced</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Comment_reduced_summary</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Comment_reduced_summary_no_files</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Comment_unknown_event_type</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/Incidents/Comment</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="keyvault"><a href="../logic-apps/managed-keyvault.html"><code>keyvault</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_Client_ID</td>
+  <td style="text-align:left">get</td>
+  <td style="text-align:left"><code>/secrets/@{encodeURIComponent('Rubrik-AS-Int-ClientId')}/value</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Get_Client_Secret</td>
+  <td style="text-align:left">get</td>
+  <td style="text-align:left"><code>/secrets/@{encodeURIComponent('Rubrik-AS-Int-ClientSecret')}/value</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="teams"><a href="../logic-apps/managed-teams.html"><code>teams</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Notify_owner_full</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/beta/teams/conversation/message/poster/Flow bot/location/@{encodeURIComponent('channel')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Notify_owner_no_files</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/beta/teams/conversation/message/poster/Flow bot/location/@{encodeURIComponent('channel')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Notify_owner_reduced</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/beta/teams/conversation/message/poster/Flow bot/location/@{encodeURIComponent('channel')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="rubrikcustomconnector"><a href="../logic-apps/custom-rubrikcustomconnector.html"><code>RubrikCustomConnector</code></a> (Custom)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Authentication</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/api/client_token</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="http"><a href="../logic-apps/builtin-http.html"><code>http</code></a> (Built-in)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_DSPM_Violation</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('Base_URL')}/api/graphql</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Get_Snappable_Identity</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('Base_URL')}/api/graphql</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Set_Status_In_Progress</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('Base_URL')}/api/graphql</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Trigger_Files_CSV_export</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('Base_URL')}/api/graphql</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Download_Bar_CSV</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('Base_URL')}/api/graphql</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Download_Files_CSV_bytes</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{variables('Base_URL')}/file-downloads/@{encodeURIComponent(variables('Download_External_Id'))}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Trigger_Remediation_Log_export</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('Base_URL')}/api/graphql</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Download_Bar_Log</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('Base_URL')}/api/graphql</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Download_Remediation_Log_bytes</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{variables('Base_URL')}/file-downloads/@{encodeURIComponent(variables('Download_External_Id'))}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">List_DSPM_Violation_File_Hits_full</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('Base_URL')}/api/graphql</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Set_Status_Remediated</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('Base_URL')}/api/graphql</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Set_Status_Remediated_no_files</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('Base_URL')}/api/graphql</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Get_Snappable_Identity_reduced</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('Base_URL')}/api/graphql</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">List_DSPM_Violation_File_Hits_reduced</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('Base_URL')}/api/graphql</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="workflow"><a href="../logic-apps/builtin-workflow.html"><code>workflow</code></a> (Built-in)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Call_RubrikQuarantineFiles_full</td>
+  <td style="text-align:left">—</td>
+  <td style="text-align:left">—</td>
+  <td style="text-align:left">workflowId=<code>[concat('/subscriptions/', subscription().subscriptionId, '/resourceGroups/', resourceGroup().name, '/providers/Microsoft.Logic/workflows/', parameters('RubrikQuarantineFilesPlaybookName'))]</code><br>triggerName=<code>manual</code></td>
+</tr>
+<tr>
+  <td style="text-align:left">Call_RubrikQuarantineFiles_reduced</td>
+  <td style="text-align:left">—</td>
+  <td style="text-align:left">—</td>
+  <td style="text-align:left">workflowId=<code>[concat('/subscriptions/', subscription().subscriptionId, '/resourceGroups/', resourceGroup().name, '/providers/Microsoft.Logic/workflows/', parameters('RubrikQuarantineFilesPlaybookName'))]</code><br>triggerName=<code>manual</code></td>
+</tr>
+</tbody>
+</table>
+</details>
+
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/RubrikSecurityCloud/Playbooks/RubrikDSPMViolationRemediation/readme.md">RubrikDSPMViolationRemediation/readme.md</a></em></p>
+</blockquote>
+<h2 id="summary">Summary</h2>
+<p>This is an incident-triggered playbook that remediates Rubrik Security Cloud (RSC) DSPM violations raised as Microsoft Sentinel incidents. It branches on the incident's <code>eventType</code>. For a <code>SecurityViolation</code> it retrieves the violation, validates it against the incident, marks it <code>IN_PROGRESS</code>, exports the violation-files CSV and the remediation-actions log (create -&gt; poll the Download Bar -&gt; download the bytes -&gt; upload to a blob container -&gt; generate a read-only SAS link), lists the violation file hits, quarantines each file by calling the RubrikQuarantineFiles sub-playbook, notifies the owner in Microsoft Teams, and marks the violation <code>REMEDIATED</code> only when every quarantine succeeded. For <code>ClassificationResultsAvailable</code> (no DSPM license) it runs a reduced flow: resolve the snappable identity -&gt; list file hits -&gt; quarantine -&gt; notify. Both flows write a final comment back to the Sentinel incident.</p>
+<p>Template version: <strong>1.6.0</strong> (<code>hidden-SentinelTemplateVersion</code>).</p>
+<h3 id="flow-detail">Flow detail</h3>
+<p><strong>Initialize (both flows)</strong></p>
+<ul>
+<li>The newest alert on the incident is selected and its Custom Details parsed into variables: <code>eventType</code>, <code>objectId</code>, <code>objectName</code>, <code>objectType</code>, <code>seriesId</code> (-&gt; violation id), <code>eventName</code>, <code>snapshotId</code>.</li>
+<li>The RSC service-account client id and secret are read from Key Vault and exchanged for a bearer token through the Rubrik custom connector. An authentication failure comments on the incident and terminates.</li>
+<li><code>eventType</code> routes the run: <code>SecurityViolation</code> -&gt; full flow, <code>Classification</code> -&gt; reduced flow, anything else -&gt; an &quot;unknown event type&quot; comment on the incident.</li>
+</ul>
+<p><strong>SecurityViolation (full) flow</strong></p>
+<ol>
+<li><strong>Get the violation</strong> — <code>policyViolation</code> with <code>policyTypes: [POLICY_TYPE_DATAGOV]</code>. Supplies <code>status</code>, <code>violationSeverity</code>, <code>resourceId</code>, <code>details.snapshotId</code>, <code>policy.name</code> and from <code>resourceMetadata.metadata</code> the <code>platform</code> and <code>physicalHost</code>.</li>
+<li><strong>Validate the identifiers</strong> — <code>objectName</code>, <code>objectId</code> and <code>snapshotId</code> taken from the incident are compared against <code>resourceMetadata.metadata.name</code>, <code>resourceId</code> and <code>details.snapshotId</code> returned by RSC. On a mismatch the playbook comments and terminates; it never remediates against an object the incident did not describe.</li>
+<li><strong>Resolve the snappable identity</strong> — see below.</li>
+<li><strong>Mark <code>IN_PROGRESS</code></strong> before any remediation work starts. A failure here comments and terminates.</li>
+<li><strong>Export the violation-files CSV</strong> — <code>downloadSnapshotResultsCsv</code>, then poll the Download Bar, download the bytes, upload to blob, create a read-only SAS link.</li>
+<li><strong>Export the remediation-actions log</strong> — <code>createViolationRemediation</code> with <code>REMEDIATION_TYPE_EXPORT_ACTIONS_LOG_TO_CSV</code>, then the same poll/download/upload/SAS sequence.</li>
+<li><strong>List the file hits</strong> — paginated 25 at a time, with <code>fileType: HITS</code> and <code>whitelistEnabled: true</code>.</li>
+<li><strong>Quarantine</strong> — the whole files array goes to RubrikQuarantineFiles in a single call.</li>
+<li><strong>Notify and close out</strong> — post the owner card to Teams, comment on the incident with the SAS links and per-file results, and set <code>REMEDIATED</code> only if every file was quarantined.</li>
+</ol>
+<p><strong>ClassificationResultsAvailable (reduced) flow</strong></p>
+<p>Used when the customer has no DSPM license. There is no violation object, so there is no <code>policyViolationId</code>; the <code>snapshotId</code> arrives on the incident as a Custom Detail. The flow resolves the snappable identity, lists the file hits (<code>filters.violationId</code> omitted), quarantines, notifies and comments. It does <strong>not</strong> export the CSV or log, and does <strong>not</strong> update any violation status.</p>
+<h3 id="where-siteurl-driveownerupn-come-from">Where <code>siteUrl</code> / <code>driveOwnerUpn</code> come from</h3>
+<p>Both flows call the RSC <code>SnappableIdentity</code> query <strong>once per violation</strong>, not per file:</p>
+<pre><code class="language-graphql">query SnappableIdentity($fid: UUID!) {
+  hierarchyObject(fid: $fid) {
+    id name objectType
+    ... on O365Site     { title url __typename }
+    ... on O365Onedrive { userPrincipalName userName userID __typename }
+    __typename
+  }
+}
+</code></pre>
+<p>Only one inline fragment is populated, depending on the object type: <code>O365Site.url</code> -&gt; <code>siteUrl</code>, or <code>O365Onedrive.userPrincipalName</code> -&gt; <code>driveOwnerUpn</code>. The resolved values are then stamped onto <strong>every</strong> file record sent to the sub-playbook, which uses them to address each file's exact drive instead of searching the tenant.</p>
+<p>A failure of this query is <strong>non-fatal</strong> — the run continues, and the sub-playbook reports the affected O365 files as <code>Failed</code> rather than acting on the wrong file.</p>
+<h3 id="export-polling">Export polling</h3>
+<p>Each export is matched in the Download Bar on three conditions together: the download <code>type</code> (<code>SNAPSHOT_RESULTS_CSV</code> for the files export), a <code>filename</code> containing the object's name pattern, and a <code>createdAt</code> at or after the export start time stamped immediately before the export was triggered. This prevents an older export of the same object being picked up. If several downloads match, the newest is used and the ambiguity is recorded in the run's error messages.</p>
+<p><em>[Content truncated...]</em></p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="playbooks.html">Back to Playbooks</a> · <a href="../solutions/rubriksecuritycloud.html">Back to RubrikSecurityCloud</a></p>
+
+</div>
+
+</body>
+</html>

@@ -19,22 +19,28 @@
 - [Solutions](#solutions)
 - [Connectors](#connectors)
 
-## Schema (10 columns)
+## Schema (16 columns)
 
-**Source:** [Connector definition](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cortex%20XDR%5CData%20Connectors%5CCortexXDR_ccp/table_endpoint.json)
+**Source:** [Connector definition](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Palo%20Alto%20Cortex%20XDR%5CData%20Connectors%5CCortexXDR_ccp/table_endpoint.json)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
-| AgentId | string | Unique identifier for the Cortex XDR agent installed on the endpoint. |
-| AgentStatus | string | Current status of the Cortex XDR agent (e.g., active, inactive, disconnected). |
-| AgentType | string | Type of Cortex XDR agent (e.g., Windows, macOS, Linux). |
-| HostName | string | Name of the host machine where the Cortex XDR agent is installed. |
-| IpAddress | dynamic | IP address of the host machine, stored as a dynamic object. |
-| LastSeen | datetime | Timestamp of when the agent was last seen active, in Unix epoch format. |
-| OperationalStatus | string | Operational state of the endpoint (e.g., online, offline). |
-| Tags | dynamic | Tags or labels associated with the endpoint, stored as a dynamic object. |
-| TimeGenerated | datetime | The timestamp (UTC) reflecting the time in which the event was generated. |
-| Users | dynamic | List of users associated with the endpoint, stored as a dynamic object. |
+| AgentId | string | Agent id |
+| AgentStatus | string | Agent status |
+| AgentType | string | Agent type |
+| ConnectorName | string | Connector name |
+| EndpointVersion | string | Endpoint version |
+| HostName | string | Host name |
+| IpAddress | dynamic | Ip address |
+| LastOriginIp | string | Last origin ip |
+| LastSeen | datetime | Last seen |
+| MacAddress | dynamic | Mac address |
+| OperationalStatus | string | Operational status |
+| OsType | string | Os type |
+| OsVersion | string | Os version |
+| Tags | dynamic | Tags |
+| TimeGenerated | datetime |  |
+| Users | dynamic | Users |
 
 ## Schema References
 
@@ -42,11 +48,10 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Data Source Schema Reference](https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference)
 
-## Solutions (2)
+## Solutions (1)
 
 This table is used by the following solutions:
 
-- [Cortex XDR](../solutions/cortex-xdr.md)
 - [Palo Alto Cortex XDR](../solutions/palo-alto-cortex-xdr.md)
 
 ## Connectors (1)
@@ -55,7 +60,7 @@ This table is ingested by the following connectors:
 
 | Connector | Selection Criteria |
 |:----------|:-------------------|
-| [Palo Alto Cortex XDR](../connectors/cortexxdrdataconnector.md) |  |
+| [Palo Alto Cortex XDR (via Codeless Connector Framework)](../connectors/cortexxdrdataconnector.md) |  |
 
 ---
 

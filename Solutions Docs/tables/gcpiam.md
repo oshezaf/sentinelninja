@@ -34,7 +34,7 @@ Reference for GCPIAM table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AuthenticationInfoPrincipalSubject | string | Subject associated with the authenticated principal in the request. |
 | AuthInfoPrincipalEmail | string | The email address associated with the principal (e.g., user, service account) performing the action. |
 | AuthInfoPrincipalSubject | string | The subject or identifier associated with the principal performing the action. |
@@ -123,7 +123,7 @@ Reference for GCPIAM table in Azure Monitor Logs.
 | ServiceDataType | string | The type of service data being logged. |
 | ServiceName | string | The name of the service that generated the log entry. |
 | Severity | string | The severity level of the log entry or request. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | StatusCode | string | The HTTP or operation status code for the response. |
 | StatusMessage | string | The message associated with the status code. |
 | TenantId | string | The Log Analytics workspace ID |

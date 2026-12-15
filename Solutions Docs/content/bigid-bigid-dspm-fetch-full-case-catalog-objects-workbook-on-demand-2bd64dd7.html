@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BigID DSPM - Fetch Full Case Catalog Objects Workbook On-Demand &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="bigid-dspm---fetch-full-case-catalog-objects">BigID DSPM - Fetch Full Case Catalog Objects (Workbook On-Demand)</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<p>On-demand Microsoft Sentinel Playbook invoked from the BigID DSPM Workbook via ARM Action. Queries BigID (/api/v1/data-catalog/ with SIMPLE_PROJECT up to 1,000 objects) for the selected case and ingests the results into BigIDDSPMEvidence_CL via the Azure Monitor Logs Ingestion API.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Playbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/bigid.html">BigID</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/BigID/Playbooks/BigID-GetCaseAssetEvidence/azuredeploy.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="logic-app-connectors">Logic App Connectors</h2>
+<p>This playbook uses <strong>1</strong> Logic App connector / built-in action:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector / Action</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:center">Connections</th>
+  <th style="text-align:center">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/builtin-http.html"><code>http</code></a></td>
+  <td style="text-align:left">Built-in</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">5</td>
+</tr>
+</tbody>
+</table>
+<details><summary>Action parameters (URLs, paths, function IDs)</summary>
+
+<h4 id="http"><a href="../logic-apps/builtin-http.html"><code>http</code></a> (Built-in)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">List_Data_Collection_Rules</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('ArmEndpoint')}/subscriptions/@{parameters('SubscriptionId')}/resourceGroups/@{parameters('ResourceGroupName')}/providers/Microsoft.Insights/dataCollectionRules?api-version=2023-03-11</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Get_Data_Collection_Endpoint</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('ArmEndpoint')}@{first(body('Filter_BigID_DCR'))?['properties']?['dataCollectionEndpointId']}?api-version=2023-03-11</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Exchange_BigID_Refresh_Token</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>https://@{triggerBody()?['bigidFqdn']}/api/v1/refresh-access-token</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Fetch_Catalog_Objects_SimpleProject</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>https://@{triggerBody()?['bigidFqdn']}/api/v1/data-catalog/</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Ingest_To_Log_Analytics</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{body('Get_Data_Collection_Endpoint')?['properties']?['logsIngestion']?['endpoint']}/dataCollectionRules/@{first(body('Filter_BigID_DCR'))?['properties']?['immutableId']}/streams/Custom-BigIDDSPMEvidence_CL?api-version=2023-01-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/BigID/Playbooks/BigID-GetCaseAssetEvidence/readme.md">BigID-GetCaseAssetEvidence/readme.md</a></em></p>
+</blockquote>
+<h1 id="bigid-getcaseassetevidence">BigID-GetCaseAssetEvidence</h1>
+<p>Author: BigID</p>
+<h2 id="overview">Overview</h2>
+<p><code>BigID-GetCaseAssetEvidence</code> is an on-demand Microsoft Sentinel Playbook (Azure Logic App) designed to be invoked directly from the <strong>BigID DSPM Posture &amp; Case Triage</strong> Workbook (<code>BigIDDSPMOverview</code>) via an Azure Resource Manager (ARM) Action.</p>
+<p>When a SOC analyst selects a DSPM case in the Workbook and triggers this Playbook:</p>
+<ol>
+<li>It exchanges the configured BigID API refresh token (<code>BigIDToken</code>) for a short-lived BigID system token via <code>GET https://&lt;bigidFqdn&gt;/api/v1/refresh-access-token</code>.</li>
+<li>It queries the BigID Data Catalog API (<code>GET https://&lt;bigidFqdn&gt;/api/v1/data-catalog/?queryType=SIMPLE_PROJECT&amp;limit=1000</code>) filtered by the case's <code>dataSourceName</code> and <code>policyName</code>.</li>
+<li>It projects the returned catalog objects and ingests them in batches of 200 into the <code>BigIDDSPMEvidence_CL</code> custom table using the Azure Monitor Logs Ingestion API (<code>Custom-BigIDDSPMEvidence_CL</code> stream on <code>BigIDDSPMCasesDCR</code>) authenticated via the Playbook's system-assigned Managed Identity.</li>
+</ol>
+<h2 id="prerequisites">Prerequisites</h2>
+<ol>
+<li><strong>BigID DSPM CCF Data Connector deployed</strong>: Deploying the BigID solution's Codeless Connector Framework (CCF) data connector creates the <code>BigIDDSPMEvidence_CL</code> table, the Data Collection Endpoint (DCE), and the <code>BigIDDSPMCasesDCR</code> Data Collection Rule (DCR).</li>
+<li><strong>BigID API Refresh Token</strong>: A BigID user refresh token with permissions to access the BigID Data Catalog API (<code>/api/v1/data-catalog/</code>).</li>
+<li><strong>Azure RBAC Permissions for Deployment</strong>: Permissions to deploy Azure Logic Apps and create <code>Monitoring Metrics Publisher</code> (<code>3913510d-42f4-4e42-8a64-420c390055eb</code>) and <code>Monitoring Reader</code> (<code>43d0d8ad-25c7-4714-9337-8ba259a9fe05</code>) role assignments in the target resource group (e.g., <code>Owner</code> or <code>User Access Administrator</code> + <code>Contributor</code>).</li>
+</ol>
+<h2 id="deployment">Deployment</h2>
+<p>You can deploy this Playbook from Microsoft Sentinel <strong>Content Hub</strong> (as part of the <strong>BigID</strong> solution) or directly using the ARM template in this folder (<code>azuredeploy.json</code>).</p>
+<p><a href="https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FAzure-Sentinel%2Fmaster%2FSolutions%2FBigID%2FPlaybooks%2FBigID-GetCaseAssetEvidence%2Fazuredeploy.json"><img src="https://aka.ms/deploytoazurebutton" alt="Deploy to Azure" /></a>
+<a href="https://portal.azure.us/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FAzure-Sentinel%2Fmaster%2FSolutions%2FBigID%2FPlaybooks%2FBigID-GetCaseAssetEvidence%2Fazuredeploy.json"><img src="https://aka.ms/deploytoazuregovbutton" alt="Deploy to Azure Gov" /></a></p>
+<h3 id="deployment-parameters">Deployment Parameters</h3>
+<table>
+<thead>
+<tr>
+  <th>Parameter</th>
+  <th>Type</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>PlaybookName</code></td>
+  <td>string</td>
+  <td>Name of the Logic App/Playbook (default: <code>BigID-GetCaseAssetEvidence</code>).</td>
+</tr>
+<tr>
+  <td><code>BigIDToken</code></td>
+  <td>securestring</td>
+  <td>BigID API refresh token. Stored securely and masked in Logic App run history.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Automatic DCE / DCR discovery:</strong> The Playbook automatically discovers the <code>BigIDDSPMCasesDCR</code> Data Collection Rule (including Sentinel-prefixed names such as <code>Microsoft-Sentinel-BigIDDSPMCasesDCR-*</code>) and its linked Data Collection Endpoint in the resource group at runtime via its Managed Identity - no workspace name, DCE URI, or DCR ID input is required.</p>
+</blockquote>
+<h2 id="post-deployment-workbook-arm-action-usage">Post-Deployment / Workbook ARM Action Usage</h2>
+<ol>
+<li>Verify that the Playbook's system-assigned Managed Identity has the <strong>Monitoring Metrics Publisher</strong> role assigned on the resource group containing <code>BigIDDSPMCasesDCR</code> (automatically provisioned by the ARM template).</li>
+<li>Open <strong>Microsoft Sentinel</strong> -&gt; <strong>Workbooks</strong> -&gt; <strong>BigID DSPM Posture &amp; Case Triage</strong> (<code>BigIDDSPMOverview</code>).</li>
+<li>Navigate to the <strong>Case &amp; Objects Triage</strong> tab and select the deployed <code>BigID-GetCaseAssetEvidence</code> Playbook in the Playbook parameter selector.</li>
+<li>Select any case row in the <strong>DSPM Cases</strong> table.</li>
+<li>Switch the objects view mode to <strong>Pull up to 1,000 Objects from BigID (Playbook)</strong> and click <strong>Fetch up to 1,000 Objects from BigID</strong>.</li>
+<li>Wait approximately 1-2 minutes for Log Analytics ingestion to complete, then click <strong>Refresh</strong> on the <strong>Full Catalog Objects from BigID Playbook</strong> table to inspect the results from <code>BigIDDSPMEvidence_CL</code>.</li>
+</ol>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<ul>
+<li><strong>401 / 403 from BigID API (<code>Exchange_BigID_Refresh_Token</code> or <code>Fetch_Catalog_Objects_SimpleProject</code>)</strong>: Verify that <code>BigIDToken</code> is a valid, non-expired BigID refresh token and that the associated BigID user has permission to query <code>/api/v1/data-catalog/</code>. Confirm that the BigID instance is reachable from Azure Logic Apps over HTTPS.</li>
+<li><strong>403 from Azure Monitor Logs Ingestion API (<code>Ingest_To_Log_Analytics</code>)</strong>: Confirm the Playbook's system-assigned Managed Identity has the <strong>Monitoring Metrics Publisher</strong> role on <code>BigIDDSPMCasesDCR</code> (or its parent resource group). Allow a few minutes for RBAC propagation immediately after deployment.</li>
+</ul>
+<p><em>[Content truncated...]</em></p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="playbooks.html">Back to Playbooks</a> · <a href="../solutions/bigid.html">Back to BigID</a></p>
+
+</div>
+
+</body>
+</html>

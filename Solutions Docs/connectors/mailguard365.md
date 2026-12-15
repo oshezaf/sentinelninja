@@ -1,4 +1,6 @@
-# MailGuard 365
+# MailGuard 365 Connector (Push)
+
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/MailGuard365_logo.svg" alt="" width="75" height="75">
 
 **Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
@@ -11,13 +13,15 @@
 | **Connector ID** | `MailGuard365` |
 | **Publisher** | MailGuard365 |
 | **Used in Solutions** | [MailGuard 365](../solutions/mailguard-365.md) |
-| **Collection Method** | [REST Pull API](../methods/rest-pull-api.md) |
-| **Connector Definition Files** | [MailGuard365.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/MailGuard%20365/Data%20Connectors/MailGuard365.json) |
-| **Ingestion API** | [HTTP Data Collector API](../methods/http-data-collector-api.md) — *Connector definition requires workspace key (SharedKey pattern)* |
-| **Custom Log V1 Tables** | Yes 🔶 — ingests into tables with type-suffixed columns |
-| **Microsoft Learn** | [View on Learn](https://learn.microsoft.com/azure/sentinel/data-connectors-reference#mailguard-365) |
+| **Collection Method** | [CCF Push](../methods/ccf-push.md) |
+| **Connector Definition Files** | [MailGuard365_ConnectorDefinition.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/MailGuard%20365/Data%20Connectors/MailGuard365_ccf/MailGuard365_ConnectorDefinition.json) |
+| **DCR Definition Files** | [MailGuard365_DCR.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/MailGuard%20365/Data%20Connectors/MailGuard365_ccf/MailGuard365_DCR.json) |
+| **CCF Configuration** | [MailGuard365_PollingConfig.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/MailGuard%20365/Data%20Connectors/MailGuard365_ccf/MailGuard365_PollingConfig.json) |
+| **CCF Capabilities** | `Push` |
+| **Ingestion API** | [Log Ingestion API](../methods/log-ingestion-api.md) — *CCF Push connectors use DCR-based Log Ingestion API* |
+| **Microsoft Learn** | [View on Learn](https://learn.microsoft.com/azure/sentinel/data-connectors-reference#mailguard-365-connector-push) |
 
-MailGuard 365 Enhanced Email Security for Microsoft 365. Exclusive to the Microsoft marketplace, MailGuard 365 is integrated with Microsoft 365 security (incl. Defender) for enhanced protection against advanced email threats like phishing, ransomware and sophisticated BEC attacks.
+The MailGuard 365 connector provides the capability to push mail-security event data from MailGuard 365 directly into Microsoft Sentinel using the Codeless Connector Framework (CCF) Push pattern. This connector ingests message metadata, sender/recipient details, spam/virus scoring, and attachment information into a custom Log Analytics table for analysis, alerting, and visualization.
 
 ## Tables Ingested
 
@@ -25,31 +29,46 @@ This connector ingests data into the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`MailGuard365_Threats_CL`](../tables/mailguard365-threats-cl.md) 🔶 | ✓ | ✓ | ✓ |
+| [`MG365ThreatData_CL`](../tables/mg365threatdata-cl.md) | ✗ | ✓ | ✗ |
 
 > 💡 **Tip:** Tables with Ingestion API support allow data ingestion via the [Azure Monitor Data Collector API](https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview), which also enables custom transformations during ingestion.
 
 ## Permissions
 
 **Resource Provider Permissions:**
-- **Workspace** (Workspace): read and write permissions are required.
-- **Keys** (Workspace): read permissions to shared keys for the workspace are required. [See the documentation to learn more about workspace keys](https://docs.microsoft.com/azure/azure-monitor/platform/agent-windows#obtain-workspace-id-and-key).
+- **Workspace** (Workspace): Read and write permissions are required.
+
+**Custom Permissions:**
+- **Microsoft Entra**: Permission to create an app registration in Microsoft Entra ID. Typically requires Entra ID Application Developer role or higher.
+- **Microsoft Azure**: Permission to assign Monitoring Metrics Publisher role on data collection rule (DCR). Typically requires Azure RBAC Owner or User Access Administrator role.
 
 ## Setup Instructions
 
 > ⚠️ **Note**: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.
 
-**1. Configure and connect MailGuard 365**
+**1. Create ARM Resources and Provide the Required Permissions**
 
-1. In the MailGuard 365 Console, click **Settings** on the navigation bar.
-2. Click the **Integrations** tab.
-3. Click the **Enable Microsoft Sentinel**.
-4. Enter your workspace id and primary key from the fields below, click **Finish**.
-5. For additional instructions, please contact MailGuard 365 support.
-- **Workspace ID**: `WorkspaceId`
+This connector enables MailGuard 365 to push mail-security event data directly to Microsoft Sentinel via the Azure Monitor Ingestion API.
+#### Automated Configuration and Secure Data Ingestion with Entra Application 
+Clicking "Deploy" will create a Log Analytics table and a Data Collection Rule (DCR), then create a dedicated Entra application, link the DCR to it, and generate a client secret. This lets MailGuard 365 push data securely to the DCR using an Entra token.
+Deploy MailGuard 365 Push connector resources
+
+**2. Configure MailGuard 365**
+
+Copy the following values into MailGuard 365 admin console → Settings → Integration so MailGuard 365 knows where to push data for this tenant.
+- **Tenant ID (Directory ID)**: `TenantId`
   > *Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.*
-- **Primary Key**: `PrimaryKey`
+- **Entra App Registration Application ID**: `ApplicationId`
   > *Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.*
+- **Entra App Registration Secret**: `ApplicationSecret`
+  > *Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.*
+- **Data Collection Endpoint Uri**: `DataCollectionEndpoint`
+  > *Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.*
+- **Data Collection Rule Immutable ID**: `DataCollectionRuleId`
+  > *Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.*
+- **Stream Name**: `Custom-MG365ThreatData_CL`
+#### Configure MailGuard 365
+Enter the values above into your MailGuard 365 admin console under Settings → Integration, to enable message data push to Microsoft Sentinel.
 
 ---
 

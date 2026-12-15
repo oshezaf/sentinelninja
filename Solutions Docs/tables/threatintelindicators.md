@@ -35,7 +35,7 @@ Reference for ThreatIntelIndicators table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AdditionalFields | dynamic | The type specifc fields that Sentinel adds. Contains the TLPLevel: white, green, amber, or red. |
@@ -52,7 +52,7 @@ Reference for ThreatIntelIndicators table in Azure Monitor Logs.
 | ObservableValue | string | The entire right-hand side of an equality comparison from the pattern. |
 | Pattern | string | The detection pattern for this indicator MAY be expressed as a STIX pattern. |
 | Revoked | bool | A value that specifies whether the indicator was revoked. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | Tags | string | Sentinel defined tags for the indicator. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The time of indicator ingestion. |
@@ -67,18 +67,21 @@ Official Microsoft Learn documentation for field/column information:
 
 - [ThreatIntelIndicators Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/threatintelindicators)
 
-## Solutions (27)
+## Solutions (34)
 
 This table is used by the following solutions:
 
 - [CiscoMeraki](../solutions/ciscomeraki.md)
 - [CofenseTriage](../solutions/cofensetriage.md)
+- [CognyteLuminar](../solutions/cognyteluminar.md)
 - [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md)
+- [Cyble Vision](../solutions/cyble-vision.md)
 - [Cyjax](../solutions/cyjax.md)
 - [DNS Essentials](../solutions/dns-essentials.md)
 - [DORA Compliance](../solutions/dora-compliance.md)
 - [Datalake2Sentinel](../solutions/datalake2sentinel.md)
 - [Datazag](../solutions/datazag.md)
+- [Elliot by Vision](../solutions/elliot-by-vision.md)
 - [Feedly](../solutions/feedly.md)
 - [Global Secure Access](../solutions/global-secure-access.md)
 - [Google Threat Intelligence](../solutions/google-threat-intelligence.md)
@@ -90,22 +93,28 @@ This table is used by the following solutions:
 - [JoeSandbox](../solutions/joesandbox.md)
 - [Lumen Defender Threat Feed](../solutions/lumen-defender-threat-feed.md)
 - [MISP2Sentinel](../solutions/misp2sentinel.md)
+- [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md)
 - [PRODAFT USTA - IoC Threat Intelligence](../solutions/prodaft-usta-ioc-threat-intelligence.md)
+- [PolySwarm](../solutions/polyswarm.md)
+- [Privara Unmask](../solutions/privara-unmask.md)
 - [Recorded Future](../solutions/recorded-future.md)
 - [ReversingLabs](../solutions/reversinglabs.md)
 - [Salesforce Service Cloud](../solutions/salesforce-service-cloud.md)
 - [Standalone Content](../solutions/standalone-content.md)
+- [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md)
 - [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md)
 - [ThreatConnect](../solutions/threatconnect.md)
 - [VMRay](../solutions/vmray.md)
 
-## Connectors (16)
+## Connectors (21)
 
 This table is ingested by the following connectors:
 
 | Connector | Selection Criteria |
 |:----------|:-------------------|
+| [Cognyte Luminar Threat Intelligence](../connectors/cognyteluminar.md) |  |
 | [CrowdStrike Falcon Adversary Intelligence ](../connectors/crowdstrikefalconadversaryintelligence.md) | `SourceSystem == "CrowdStrike Falcon Adversary Intelligence"` |
+| [Cyble Vision IOC](../connectors/cyblevisionioc.md) | `SourceSystem == "CybleVisionIOC"` |
 | [Cyjax Threat Intelligence IOC Connector](../connectors/cyjaxiocapi.md) | `SourceSystem == "Cyjax-IOCs"` |
 | [Datalake2Sentinel](../connectors/datalake2sentinelconnector.md) |  |
 | [Feedly IoC](../connectors/feedlyccpdefinition.md) | `ObservableKey in "domain-name:value,ipv4-addr:value,url:value"`<br>`SourceSystem == "Feedly"` |
@@ -117,22 +126,43 @@ This table is ingested by the following connectors:
 | [MISP2Sentinel](../connectors/misp2sentinelconnector.md) | `SourceSystem == "MISP"` |
 | [Microsoft Defender Threat Intelligence](../connectors/microsoftdefenderthreatintelligence.md) |  |
 | [PRODAFT USTA - IoC Threat Intelligence](../connectors/prodaftustaiocuploadindicators.md) | `SourceSystem startswith "PRODAFT USTA"` |
+| [PolySwarm Curated Feed](../connectors/polyswarmfeedccfdefinition.md) | `LastUpdateMethod == "PolySwarm curated feed"`<br>`SourceSystem == "PolySwarm"` |
+| [PolySwarm Hunting](../connectors/polyswarmhuntingccfdefinition.md) | `LastUpdateMethod == "PolySwarm hunting"`<br>`SourceSystem == "PolySwarm"` |
 | [Threat Intelligence Platforms](../connectors/threatintelligence.md) |  |
 | [Threat intelligence - TAXII](../connectors/threatintelligencetaxii.md) |  |
 | [Threat Intelligence Upload API (Preview)](../connectors/threatintelligenceuploadindicatorsapi.md) |  |
 | [VMRayThreatIntelligence](../connectors/vmray.md) | `SourceSystem !contains "VMRay"`<br>`SourceSystem contains "VMRay"` |
+| [Vision Feeds](../connectors/visionfeedsccfdefinition.md) |  |
 
 ---
 
-## Content Items Using This Table (133)
+## Content Items Using This Table (186)
 
-### Analytic Rules (84)
+### Analytic Rules (112)
+
+**In solution [Cyble Vision](../solutions/cyble-vision.md):** `SourceSystem == "CybleVisionIOC"`
+
+| Analytic Rule |
+|:-------------|
+| [Cyble IOC - Domain](../content/cyble-vision-cyble-ioc-domain-8c4f1e2d-3a5b-4c6d-8e7f-9a0b1c2d3e82-7a3f1dcb.md) |
+| [Cyble IOC - Email](../content/cyble-vision-cyble-ioc-email-9e2b4c6d-8f1a-4b3c-a5d7-1f2a3b4c5da4-1b4a50e3.md) |
+| [Cyble IOC - File Hash](../content/cyble-vision-cyble-ioc-file-hash-3f6c8a1e-2b4d-4e9f-8c7a-5b6c7d8e9fb5-fa992a81.md) |
+| [Cyble IOC - IP](../content/cyble-vision-cyble-ioc-ip-5b0e2c1a-7d34-4f6e-9a1b-2c3d4e5f6a71-58e001e5.md) |
+| [Cyble IOC - URL](../content/cyble-vision-cyble-ioc-url-1d7a3b9c-5e2f-4a8b-b6c4-0e1f2a3b4c93-b80d5da7.md) |
 
 **In solution [Datazag](../solutions/datazag.md):**
 
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [Datazag - impersonation domain resolved in DNS](../content/datazag-datazag-impersonation-domain-resolved-in-dns-8f3c1a4e-6b52-4d19-9c07-2a5e8d0f7b41-8e84ed00.md) |  |
+
+**In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [Vision - DNS resolution of flagged domain (ASIM DNS)](../content/elliot-by-vision-vision-dns-resolution-of-flagged-domain-asim-dns-57b8111f-0f79-4c3f-b43d-df647336b036-dcce7ad2.md) |  |
+| [Vision - network contact with flagged infrastructure (ASIM Network Session)](../content/elliot-by-vision-vision-network-contact-with-flagged-infrastructure-asim-network-session-3e74924a-c54c-4128-8f61-d59acfaf7a79-9478b0af.md) |  |
+| [Vision - sign-in from flagged infrastructure (Entra ID)](../content/elliot-by-vision-vision-sign-in-from-flagged-infrastructure-entra-id-7a0bc7b1-5e64-4594-bde2-aafa4df4d807-cbeeb12c.md) |  |
 
 **In solution [Global Secure Access](../solutions/global-secure-access.md):**
 
@@ -183,6 +213,19 @@ This table is ingested by the following connectors:
 | [Lumen TI IPAddress in WindowsEvents](../content/lumen-defender-threat-feed-lumen-ti-ipaddress-in-windowsevents-4776281c-6c49-46ac-8444-4dd8ba2f4565-915cc28f.md) |  |
 | [Lumen TI domain in DnsEvents](../content/lumen-defender-threat-feed-lumen-ti-domain-in-dnsevents-29bf5bcd-6795-4c79-a91f-aaef5a618bab-3483c267.md) |  |
 
+**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [Malanta - DNS query for an active Malanta domain](../content/malanta-pre-attack-intelligence-&-prevention-malanta-dns-query-for-an-active-malanta-domain-ff85acda-55d9-4b5f-a186-f43a70ff5cb1-1e77ef07.md) |  |
+| [Malanta - Defender for Endpoint connection with Malanta infrastructure](../content/malanta-pre-attack-intelligence-&-prevention-malanta-defender-for-endpoint-connection-with-malanta-infra-556c4803-bb3a-4ef0-80ea-753a8b396c69-7098ec13.md) |  |
+| [Malanta - Email containing a Malanta domain or URL](../content/malanta-pre-attack-intelligence-&-prevention-malanta-email-containing-a-malanta-domain-or-url-ee3cada7-7594-4a1b-b740-ee67411fa5f6-146df908.md) |  |
+| [Malanta - IoPA contact not blocked within 24 hours](../content/malanta-pre-attack-intelligence-&-prevention-malanta-iopa-contact-not-blocked-within-24-hours-0f74d49b-3623-4aec-958d-21792b341bb9-43a83ae2.md) |  |
+| [Malanta - Network or web session with Malanta infrastructure](../content/malanta-pre-attack-intelligence-&-prevention-malanta-network-or-web-session-with-malanta-infrastructure-32db11bc-032e-460d-87ea-d190eb5c9a29-68539eae.md) |  |
+| [Malanta - Several domains of one Malanta cluster contacted](../content/malanta-pre-attack-intelligence-&-prevention-malanta-several-domains-of-one-malanta-cluster-contacted-7c3e9b52-4d1a-4f6e-9a28-5b0d3c8e1f47-756be9c8.md) |  |
+| [Malanta - Sign-in from a Malanta-flagged IP address](../content/malanta-pre-attack-intelligence-&-prevention-malanta-sign-in-from-a-malanta-flagged-ip-address-3e4df7e6-6dad-4f05-8dc6-02afacad13d6-c345f11c.md) |  |
+| [Malanta - TAXII connector stopped receiving Malanta data](../content/malanta-pre-attack-intelligence-&-prevention-malanta-taxii-connector-stopped-receiving-malanta-data-f6a480ad-4ace-4f47-98c5-348a1efe229d-67a1ed37.md) |  |
+
 **In solution [PRODAFT USTA - IoC Threat Intelligence](../solutions/prodaft-usta-ioc-threat-intelligence.md):**
 
 | Analytic Rule | Selection Criteria |
@@ -190,6 +233,13 @@ This table is ingested by the following connectors:
 | [PRODAFT USTA - TI map Domain to DnsEvents](../content/prodaft-usta-ioc-threat-intelligence-prodaft-usta-ti-map-domain-to-dnsevents-c6f85aff-4ef0-4fde-b90e-e0ba1a9c3df6-268dc5e6.md) |  |
 | [PRODAFT USTA - TI map File Hash to CommonSecurityLog](../content/prodaft-usta-ioc-threat-intelligence-prodaft-usta-ti-map-file-hash-to-commonsecuritylog-9c2cef4e-c3a3-4be9-8923-a2f820d4face-8e66187e.md) |  |
 | [PRODAFT USTA - TI map URL to Syslog](../content/prodaft-usta-ioc-threat-intelligence-prodaft-usta-ti-map-url-to-syslog-99ae4d06-d352-4926-a1d7-9c28e25b1313-5b2b22cc.md) |  |
+
+**In solution [PolySwarm](../solutions/polyswarm.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [PolySwarm high-confidence hunt hit](../content/polyswarm-polyswarm-high-confidence-hunt-hit-f7db5b10-5bcb-42ce-a9b6-864887de3e7a-97235354.md) | `ObservableKey has "file:hashes"`<br>`SourceSystem == "PolySwarm"` |
+| [PolySwarm malicious file observed](../content/polyswarm-polyswarm-malicious-file-observed-8c1ad849-0d24-429f-9b6e-aeb1baa2b470-197a39f1.md) |  |
 
 **In solution [Recorded Future](../solutions/recorded-future.md):**
 
@@ -199,6 +249,21 @@ This table is ingested by the following connectors:
 | [RecordedFuture Threat Hunting Hash All Actors](../content/recorded-future-recordedfuture-threat-hunting-hash-all-actors-6db6a8e6-2959-440b-ba57-a505875fcb37-f0b99a01.md) |  |
 | [RecordedFuture Threat Hunting IP All Actors](../content/recorded-future-recordedfuture-threat-hunting-ip-all-actors-e31bc14e-2b4c-42a4-af34-5bfd7d768aea-57f811e9.md) | `ObservableKey == "ipv4-addr:value"` |
 | [RecordedFuture Threat Hunting Url All Actors](../content/recorded-future-recordedfuture-threat-hunting-url-all-actors-3f6f0d1a-f2f9-4e01-881a-c55a4a71905b-8b23fa82.md) | `ObservableKey == "url:value"` |
+
+**In solution [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [TAJ APPS Android C2 Feed - Android malware APK seen on a device or in an email attachment](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-android-malware-apk-seen-on-a-device-or-in-an-email-at-a8060d02-c089-4b26-93f0-e998279af9b3-6517e898.md) |  |
+| [TAJ APPS Android C2 Feed - Contact with an Android malware C2 from the feed table (ASIM, fallback)](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-contact-with-an-android-malware-c2-from-the-feed-table-490933e4-17ed-4854-86b9-4f0920b618b0-31b7ef0b.md) |  |
+| [TAJ APPS Android C2 Feed - DNS query for an Android malware C2 domain (ASIM DNS)](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-dns-query-for-an-android-malware-c2-domain-asim-dns-4a8e21b6-0062-464f-8b69-fd464ba6f503-b782180f.md) |  |
+| [TAJ APPS Android C2 Feed - Device connected to an Android malware C2 (Microsoft Defender for Endpoint)](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-device-connected-to-an-android-malware-c2-microsoft-de-211c9f0e-9d81-4817-8476-8864577804c9-c38e875d.md) |  |
+| [TAJ APPS Android C2 Feed - Email with a link to an Android malware delivery site](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-email-with-a-link-to-an-android-malware-delivery-site-37256e88-625b-4633-9d71-d1e6e87adae3-07f9adab.md) |  |
+| [TAJ APPS Android C2 Feed - Firewall or proxy traffic to an Android malware C2 (CommonSecurityLog)](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-firewall-or-proxy-traffic-to-an-android-malware-c2-com-082a0271-c18a-44da-96ee-73a74308007a-fafa0cdb.md) |  |
+| [TAJ APPS Android C2 Feed - Network connection to an Android malware C2 IP address (ASIM Network Session)](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-network-connection-to-an-android-malware-c2-ip-address-879be53c-3527-4d27-bb80-4d2cc73bc2a7-6dbf550b.md) |  |
+| [TAJ APPS Android C2 Feed - New Android malware delivery site impersonating your brand (watchlist)](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-new-android-malware-delivery-site-impersonating-your-b-b19199bf-f8d3-477b-9fd0-37938d54d69e-b4c95393.md) |  |
+| [TAJ APPS Android C2 Feed - User or device reached an Android malware delivery site](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-user-or-device-reached-an-android-malware-delivery-sit-3923ef28-a329-4d8c-bec0-17229cc21a3d-921c3b02.md) |  |
+| [TAJ APPS Android C2 Feed - Web request to an Android malware C2 URL or domain (ASIM Web Session)](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-web-request-to-an-android-malware-c2-url-or-domain-asi-5385c772-79d7-49b0-be86-2f94d50c55af-18877690.md) |  |
 
 **In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
 
@@ -257,13 +322,19 @@ This table is ingested by the following connectors:
 | [TI Map URL entity to Cloud App Events](../content/threat-intelligence-new-ti-map-url-entity-to-cloud-app-events-526df43b-f514-477c-af7a-c8d3586457fb-d0a8ae7b.md) |  |
 | [TI Map URL entity to Web Session Events (ASIM Web Session schema)](../content/threat-intelligence-new-ti-map-url-entity-to-web-session-events-asim-web-session-schema-3b4a8c72-5a2e-4f1e-b61a-9d8b2a6d7a21-aba81a50.md) |  |
 
-### Hunting Queries (23)
+### Hunting Queries (42)
 
 **In solution [Datazag](../solutions/datazag.md):**
 
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
 | [Datazag - retro-hunt historical DNS against impersonation indicators](../content/datazag-datazag-retro-hunt-historical-dns-against-impersonation-indicators-2d7b90c5-41ae-4f83-a6d2-9b1c5e3407fa-3796d418.md) |  |
+
+**In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [Vision - retrospective match of newly imported indicators against 30 days of sessions](../content/elliot-by-vision-vision-retrospective-match-of-newly-imported-indicators-against-30-days-of-sessions-c3d9f1a8-6b2e-4a7c-9d14-8e5f0b2c7a93-110f700c.md) |  |
 
 **In solution [Google Threat Intelligence](../solutions/google-threat-intelligence.md):**
 
@@ -296,6 +367,23 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Lumen TI IPAddress indicator in CommonSecurityLog](../content/lumen-defender-threat-feed-lumen-ti-ipaddress-indicator-in-commonsecuritylog-4e329d3a-9fc0-4be7-9000-e092e7f68011-8e375221.md) |  |
 
+**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [Malanta - Cluster expansion from an indicator seen internally](../content/malanta-pre-attack-intelligence-&-prevention-malanta-cluster-expansion-from-an-indicator-seen-internally-cd749ace-1d50-4b9c-8a53-ea742e28bd93-ae59cda7.md) |  |
+| [Malanta - Newly observed attack infrastructure](../content/malanta-pre-attack-intelligence-&-prevention-malanta-newly-observed-attack-infrastructure-ff8a1ede-087c-4c4f-8b14-578a8206bfee-73f77e78.md) |  |
+| [Malanta - Retrospective matches for newly delivered indicators](../content/malanta-pre-attack-intelligence-&-prevention-malanta-retrospective-matches-for-newly-delivered-indicator-376fc0e3-45b9-44e6-8385-ef2450c764af-b5814c13.md) |  |
+
+**In solution [PolySwarm](../solutions/polyswarm.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [PolySwarm - Threat Hunting Domain](../content/polyswarm-polyswarm-threat-hunting-domain-acce9d96-68f1-4d07-a10c-272b43054fbe-f41ab8c9.md) | `ObservableKey == "domain-name:value"`<br>`SourceSystem == "PolySwarm"` |
+| [PolySwarm - Threat Hunting Hash](../content/polyswarm-polyswarm-threat-hunting-hash-b3330e16-636e-4f74-8080-848d0d3bf2a4-9e56f18c.md) | `ObservableKey in "file:hashes.,file:hashes.MD5,file:hashes.SHA-1,file:hashes.SHA-256"`<br>`SourceSystem == "PolySwarm"` |
+| [PolySwarm - Threat Hunting IP](../content/polyswarm-polyswarm-threat-hunting-ip-031f94d0-f35a-4097-bea8-51e3e97884b9-0b724fda.md) | `ObservableKey == "ipv4-addr:value"`<br>`SourceSystem == "PolySwarm"` |
+| [PolySwarm - Threat Hunting URL](../content/polyswarm-polyswarm-threat-hunting-url-b0b68076-7765-42f8-9401-c336551abfc2-34db49e0.md) | `ObservableKey == "url:value"`<br>`SourceSystem == "PolySwarm"` |
+
 **In solution [Recorded Future](../solutions/recorded-future.md):**
 
 | Hunting Query | Selection Criteria |
@@ -304,6 +392,22 @@ This table is ingested by the following connectors:
 | [RecordedFuture Threat Hunting Hash All Actors](../content/recorded-future-recordedfuture-threat-hunting-hash-all-actors-905da21a-c7d2-4f5b-b8fc-c8321da3ee83-003a7b7a.md) | `ObservableKey contains "file:hashes"` |
 | [RecordedFuture Threat Hunting IP All Actors](../content/recorded-future-recordedfuture-threat-hunting-ip-all-actors-7b5eb44d-3533-440e-9774-73a4d99bc2b2-0bac2271.md) | `ObservableKey == "ipv4-addr:value"` |
 | [RecordedFuture Threat Hunting URL All Actors](../content/recorded-future-recordedfuture-threat-hunting-url-all-actors-dbc2438a-0d16-4890-aaae-cbe0dc433b08-1c8d9da1.md) | `ObservableKey == "url:value"` |
+
+**In solution [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [TAJ APPS Android C2 Feed - Android C2 hits by malware family](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-android-c2-hits-by-malware-family-06ce7419-32b4-426e-85a5-c9100884ff07-53954ab1.md) |  |
+| [TAJ APPS Android C2 Feed - Contact with Android C2s on non-standard ports](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-contact-with-android-c2s-on-non-standard-ports-e584d03e-df4b-4733-b96b-c47cd02c269c-2d2a0e40.md) |  |
+| [TAJ APPS Android C2 Feed - Contacts with Android malware infrastructure by impersonated brand](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-contacts-with-android-malware-infrastructure-by-impers-7a0aec4e-1904-47ac-b969-52962b39eb5c-fb5e2d81.md) |  |
+| [TAJ APPS Android C2 Feed - Contacts with Android malware infrastructure by target country](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-contacts-with-android-malware-infrastructure-by-target-ba1b2ede-ef0b-47e7-ab4c-2d091303b3cf-29c7657b.md) |  |
+| [TAJ APPS Android C2 Feed - Delivery site to C2 chains seen in your environment](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-delivery-site-to-c2-chains-seen-in-your-environment-7fc6bc10-9b35-4378-84e7-103b03f405d4-165013cc.md) |  |
+| [TAJ APPS Android C2 Feed - New Android C2s of the last 24 hours and any contact with them](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-new-android-c2s-of-the-last-24-hours-and-any-contact-w-241cca81-863d-43dc-bbcc-fe923f0b69a2-5e3a10da.md) |  |
+| [TAJ APPS Android C2 Feed - New Android malware delivery sites of the last 24 hours for your countries](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-new-android-malware-delivery-sites-of-the-last-24-hour-ab084f4f-25d8-4432-83a0-b2bcb101cd82-6d5f4ed9.md) |  |
+| [TAJ APPS Android C2 Feed - Retro hunt of contact with Android C2s in the last 30 days](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-retro-hunt-of-contact-with-android-c2s-in-the-last-30--2a296f97-12fd-450c-b974-85f866de747b-c823a531.md) |  |
+| [TAJ APPS Android C2 Feed - Sister sites of Android malware delivery sites contacted from your network](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-sister-sites-of-android-malware-delivery-sites-contact-5a4e1b19-5364-42f9-b0fe-1d5b84ebf593-4732bc7a.md) |  |
+| [TAJ APPS Android C2 Feed - Sources contacting C2s of several Android malware families](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-sources-contacting-c2s-of-several-android-malware-fami-9f5d0ea8-e445-4fee-9b15-1f6052386574-0c24a9a7.md) |  |
+| [TAJ APPS Android C2 Feed - Top Android malware families in the feed](../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-top-android-malware-families-in-the-feed-5f952e43-f55d-4473-b2b7-ff2c931394a1-288e32c7.md) |  |
 
 **In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
 
@@ -327,7 +431,7 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Teams Threat Intelligence Indicator Hit for Domain or URL](../content/github-only-teams-threat-intelligence-indicator-hit-for-domain-or-url-2e7cda70-c3cd-4173-945e-6b5c14b05817-afe28fba.md) |  |
 
-### Workbooks (23)
+### Workbooks (28)
 
 **In solution [CiscoMeraki](../solutions/ciscomeraki.md):**
 
@@ -359,6 +463,12 @@ This table is ingested by the following connectors:
 |:-------------|
 | [DORACompliance](../content/dora-compliance-doracompliance-21bcc12f.md) |
 
+**In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [ElliotByVision](../content/elliot-by-vision-elliotbyvision-086de240.md) |  |
+
 **In solution [GreyNoiseThreatIntelligence](../solutions/greynoisethreatintelligence.md):** `ObservableKey startswith "domain-name"`<br>`ObservableKey startswith "email"`<br>`ObservableKey startswith "file"`<br>`ObservableKey startswith "url"`<br>`SourceSystem == "GreyNoise"`
 
 | Workbook |
@@ -389,11 +499,23 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Lumen-Threat-Feed-Overview](../content/lumen-defender-threat-feed-lumen-threat-feed-overview-139c887c.md) |  |
 
+**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [MalantaThreatIntelligence](../content/malanta-pre-attack-intelligence-&-prevention-malantathreatintelligence-d42afbf5.md) |  |
+
 **In solution [PRODAFT USTA - IoC Threat Intelligence](../solutions/prodaft-usta-ioc-threat-intelligence.md):** `SourceSystem startswith "PRODAFT USTA"`
 
 | Workbook |
 |:-------------|
 | [PRODAFTUstaIoCOverview](../content/prodaft-usta-ioc-threat-intelligence-prodaftustaiocoverview-c05c3e08.md) |
+
+**In solution [PolySwarm](../solutions/polyswarm.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [PolySwarmStatus](../content/polyswarm-polyswarmstatus-3bcb742f.md) |  |
 
 **In solution [Recorded Future](../solutions/recorded-future.md):**
 
@@ -416,6 +538,12 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [SalesforceServiceCloud](../content/salesforce-service-cloud-salesforceservicecloud-a9451acb.md) |  |
 
+**In solution [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [TajAppsAndroidC2Feed](../content/taj-apps-android-c2-feed-tajappsandroidc2feed-87467840.md) |  |
+
 **In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
 
 | Workbook | Selection Criteria |
@@ -435,17 +563,21 @@ This table is ingested by the following connectors:
 | [IntsightsIOCWorkbook](../content/github-only-intsightsiocworkbook-88f7baed.md) |  |
 | [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) |  |
 | [OptimizationWorkbook](../content/github-only-optimizationworkbook-7387c8bb.md) |  |
+| [PolySwarmStatus](../content/github-only-polyswarmstatus-e3dff4dd.md) |  |
 | [ThreatIntelligence](../content/github-only-threatintelligence-250cda74.md) |  |
 
-## Parsers Using This Table (4)
+## Parsers Using This Table (7)
 
-### Other Parsers (4)
+### Other Parsers (7)
 
 | Parser | Solution | Selection Criteria |
 |:-------|:---------|:-------------------|
-| [CybleThreatIntel](../parsers/cyblethreatintel.md) | *(Legacy)* |  |
+| [Cyble Threat Intelligence Parser](../parsers/cyble-threat-intelligence-parser.md) | *(Legacy)* |  |
 | [CyjaxCorrelate](../parsers/cyjaxcorrelate.md) | [Cyjax](../solutions/cyjax.md) |  |
 | [CyjaxThreatIndicator](../parsers/cyjaxthreatindicator.md) | [Cyjax](../solutions/cyjax.md) |  |
+| [MalantaIndicators](../parsers/malantaindicators.md) | [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) |  |
+| [TajAppsAndroidC2Delivery](../parsers/tajappsandroidc2delivery.md) | [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) | `SourceSystem == "TAJ APPS Android C2 Feed"` |
+| [TajAppsAndroidC2Indicators](../parsers/tajappsandroidc2indicators.md) | [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) | `SourceSystem == "TAJ APPS Android C2 Feed"` |
 | [ThreatIntelIndicatorsv2](../parsers/threatintelindicatorsv2.md) | [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md) |  |
 
 ## Resource Types
@@ -454,41 +586,62 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/threatintelligence`
 
-## Selection Criteria Summary (19 criteria, 33 total references)
+## Selection Criteria Summary (28 criteria, 48 total references)
 
-References by type: 9 connectors, 24 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 12 connectors, 34 content items, 0 ASIM parsers, 2 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `SourceSystem == "CybleVisionIOC"` | 1 | 5 | - | - | **6** |
 | `ObservableKey == "ipv4-addr:value"` | - | 5 | - | - | **5** |
 | `ObservableKey == "domain-name:value"` | - | 3 | - | - | **3** |
 | `ObservableKey == "url:value"` | - | 3 | - | - | **3** |
-| `SourceSystem startswith "PRODAFT USTA"` | 1 | 1 | - | - | **2** |
 | `ObservableKey in "domain-name:value,ipv4-addr:value"`<br>`SourceSystem == "Lumen"` | 2 | - | - | - | **2** |
+| `SourceSystem startswith "PRODAFT USTA"` | 1 | 1 | - | - | **2** |
 | `ObservableKey == "domain-name:value"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
 | `ObservableKey contains "file:hashes"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
 | `ObservableKey == "ipv4-addr:value"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
 | `ObservableKey == "url:value"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
+| `SourceSystem == "TAJ APPS Android C2 Feed"` | - | - | - | 2 | **2** |
+| `LastUpdateMethod == "PolySwarm hunting"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
+| `SourceSystem == "CrowdStrike Falcon Adversary Intelligence"` | 1 | - | - | - | **1** |
+| `LastUpdateMethod == "PolySwarm curated feed"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
 | `SourceSystem == "Cyjax-IOCs"` | 1 | - | - | - | **1** |
 | `ObservableKey in "domain-name:value,ipv4-addr:value,url:value"`<br>`SourceSystem == "Feedly"` | 1 | - | - | - | **1** |
 | `SourceSystem == "GreyNoise"` | 1 | - | - | - | **1** |
 | `SourceSystem !contains "VMRay"`<br>`SourceSystem contains "VMRay"` | 1 | - | - | - | **1** |
-| `SourceSystem == "CrowdStrike Falcon Adversary Intelligence"` | 1 | - | - | - | **1** |
 | `SourceSystem == "MISP"` | 1 | - | - | - | **1** |
+| `ObservableKey has "file:hashes"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
+| `ObservableKey == "domain-name:value"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
+| `ObservableKey in "file:hashes.,file:hashes.MD5,file:hashes.SHA-1,file:hashes.SHA-256"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
+| `ObservableKey == "ipv4-addr:value"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
+| `ObservableKey == "url:value"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
 | `ObservableKey contains "file:hashes"` | - | 1 | - | - | **1** |
 | `ObservableKey contains "file:hashes."`<br>`ObservableKey contains "network-traffic"` | - | 1 | - | - | **1** |
 | `ObservableKey startswith "domain-name"`<br>`ObservableKey startswith "email"`<br>`ObservableKey startswith "file"`<br>`ObservableKey startswith "url"`<br>`SourceSystem == "GreyNoise"` | - | 1 | - | - | **1** |
 | `ObservableKey == "ipv4-addr:value"`<br>`SourceSystem startswith "HoneyLabs"` | - | 1 | - | - | **1** |
-| **Total** | **9** | **24** | **0** | **0** | **33** |
+| **Total** | **12** | **34** | **0** | **2** | **48** |
+
+### LastUpdateMethod
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `PolySwarm hunting` | 1 | - | - | - | **1** |
+| `PolySwarm curated feed` | 1 | - | - | - | **1** |
 
 ### ObservableKey
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `ipv4-addr:value` | 3 | 8 | - | - | **11** |
-| `domain-name:value` | 3 | 5 | - | - | **8** |
-| `url:value` | 1 | 5 | - | - | **6** |
+| `ipv4-addr:value` | 3 | 9 | - | - | **12** |
+| `domain-name:value` | 3 | 6 | - | - | **9** |
+| `url:value` | 1 | 6 | - | - | **7** |
 | `contains file:hashes` | - | 3 | - | - | **3** |
+| `has file:hashes` | - | 1 | - | - | **1** |
+| `file:hashes.` | - | 1 | - | - | **1** |
+| `file:hashes.MD5` | - | 1 | - | - | **1** |
+| `file:hashes.SHA-1` | - | 1 | - | - | **1** |
+| `file:hashes.SHA-256` | - | 1 | - | - | **1** |
 | `contains file:hashes.` | - | 1 | - | - | **1** |
 | `contains network-traffic` | - | 1 | - | - | **1** |
 | `startswith domain-name` | - | 1 | - | - | **1** |
@@ -501,14 +654,17 @@ References by type: 9 connectors, 24 content items, 0 ASIM parsers, 0 other pars
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `Google Threat Intelligence` | - | 8 | - | - | **8** |
-| `startswith PRODAFT USTA` | 1 | 1 | - | - | **2** |
+| `PolySwarm` | 2 | 5 | - | - | **7** |
+| `CybleVisionIOC` | 1 | 5 | - | - | **6** |
 | `Lumen` | 2 | - | - | - | **2** |
+| `startswith PRODAFT USTA` | 1 | 1 | - | - | **2** |
 | `GreyNoise` | 1 | 1 | - | - | **2** |
+| `TAJ APPS Android C2 Feed` | - | - | - | 2 | **2** |
+| `CrowdStrike Falcon Adversary Intelligence` | 1 | - | - | - | **1** |
 | `Cyjax-IOCs` | 1 | - | - | - | **1** |
 | `Feedly` | 1 | - | - | - | **1** |
 | `!contains VMRay` | 1 | - | - | - | **1** |
 | `contains VMRay` | 1 | - | - | - | **1** |
-| `CrowdStrike Falcon Adversary Intelligence` | 1 | - | - | - | **1** |
 | `MISP` | 1 | - | - | - | **1** |
 | `startswith HoneyLabs` | - | 1 | - | - | **1** |
 

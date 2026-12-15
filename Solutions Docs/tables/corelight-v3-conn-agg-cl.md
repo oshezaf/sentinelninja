@@ -128,7 +128,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (3)
+## Content Items Using This Table (4)
 
 ### Analytic Rules (2)
 
@@ -139,13 +139,14 @@ This table is ingested by the following connectors:
 | [Corelight - Forced External Outbound SMB](../content/corelight-corelight-forced-external-outbound-smb-73f23aa2-5cc4-4507-940b-75c9092e9e01-7d9f3286.md) |  |
 | [Corelight - Network Service Scanning Multiple IP Addresses](../content/corelight-corelight-network-service-scanning-multiple-ip-addresses-599570d4-06f8-4939-8e29-95cd003f1abd-442ae0cd.md) |  |
 
-### Workbooks (1)
+### Workbooks (2)
 
 **In solution [Corelight](../solutions/corelight.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [Corelight_Data_Explorer](../content/corelight-corelight-data-explorer-258d9f06.md) |  |
+| [Corelight_Data_Insights](../content/corelight-corelight-data-insights-e22362fc.md) |  |
 
 ## Parsers Using This Table (1)
 

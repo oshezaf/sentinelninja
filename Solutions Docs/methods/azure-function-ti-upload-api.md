@@ -29,6 +29,7 @@ The collection method for these connectors could not be automatically determined
 |:----------|:----------|:------:|:---------|
 | [Cofense Intelligence Threat Indicators Ingestion](../connectors/cofenseintelligence.md) ⚠️ | Cofense | 2 | [CofenseIntelligence](../solutions/cofenseintelligence.md) |
 | [Cofense Triage Threat Indicators Ingestion](../connectors/cofensetriage.md) ⚠️ 🔶 | Cofense | 3 | [CofenseTriage](../solutions/cofensetriage.md) |
+| [Cognyte Luminar Threat Intelligence](../connectors/cognyteluminar.md) | Cognyte Technologies Israel Ltd | 2 | [CognyteLuminar](../solutions/cognyteluminar.md) |
 | [CrowdStrike Falcon Adversary Intelligence ](../connectors/crowdstrikefalconadversaryintelligence.md) | CrowdStrike | 2 | [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md) |
 | [Cyjax Threat Intelligence IOC Connector](../connectors/cyjaxiocapi.md) | Cyjax | 2 | [Cyjax](../solutions/cyjax.md) |
 | [Datalake2Sentinel](../connectors/datalake2sentinelconnector.md) | Orange Cyberdefense | 2 | [Datalake2Sentinel](../solutions/datalake2sentinel.md) |
@@ -38,7 +39,6 @@ The collection method for these connectors could not be automatically determined
 | [JoeSandboxThreatIntelligence](../connectors/joesandbox.md) | Joe Security LLC | 2 | [JoeSandbox](../solutions/joesandbox.md) |
 | [Lumen Defender Threat Feed Data Connector V2](../connectors/lumenthreatfeedconnectorv2.md) | Lumen Technologies, Inc. | 2 | [Lumen Defender Threat Feed](../solutions/lumen-defender-threat-feed.md) |
 | [Lumen Defender Threat Feed Data Connector V2 (using Azure Functions Flex Consumption Plan with Private Networking)](../connectors/lumenthreatfeedconnectorv2privatenetworking.md) | Lumen Technologies, Inc. | 2 | [Lumen Defender Threat Feed](../solutions/lumen-defender-threat-feed.md) |
-| [Luminar IOCs and Leaked Credentials](../connectors/cognyteluminar.md) | Cognyte Technologies Israel Ltd | 1 | [CognyteLuminar](../solutions/cognyteluminar.md) |
 | [MISP2Sentinel](../connectors/misp2sentinelconnector.md) | MISP project & cudeso.be | 2 | [MISP2Sentinel](../solutions/misp2sentinel.md) |
 | [VMRayThreatIntelligence](../connectors/vmray.md) | VMRay | 2 | [VMRay](../solutions/vmray.md) |
 

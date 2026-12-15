@@ -21,7 +21,7 @@
 - [Content Items](#content-items-using-this-table)
 - [Parsers](#parsers-using-this-table)
 
-## Schema (18 columns)
+## Schema (22 columns)
 
 **Source:** [Data Collection Rule definition](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Filewall%20for%20Microsoft%20365/Data%20Connectors/FilewallM365Logs_CCP/FilewallM365_DCR.json)
 
@@ -29,8 +29,10 @@
 |:------------|:-----|
 | application | string |
 | attachments | dynamic |
+| direction | string |
 | event_id | string |
 | event_type | string |
+| internet_message_id | string |
 | mail_id | string |
 | policy_id | string |
 | policy_name | string |
@@ -38,7 +40,9 @@
 | release_by_admin | string |
 | release_reason | string |
 | release_timestamp | string |
+| report_url | string |
 | sender | string |
+| source_folder | string |
 | state | string |
 | status | string |
 | subject | string |
@@ -68,15 +72,24 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (3)
+## Content Items Using This Table (5)
 
-### Analytic Rules (1)
+### Analytic Rules (2)
 
 **In solution [Filewall for Microsoft 365](../solutions/filewall-for-microsoft-365.md):**
 
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
-| [Filewall - Blocked emails](../content/filewall-for-microsoft-365-filewall-blocked-emails-9b784b65-2d16-4c9f-9f59-2a5d4c659f42-395f5a5b.md) |  |
+| [Filewall - File Filewall blocked as malicious or suspicious seen on a device](../content/filewall-for-microsoft-365-filewall-file-filewall-blocked-as-malicious-or-suspicious-seen-on-a-device-c75ef60d-c480-42ce-9dcf-5806bbec8e4a-14a84160.md) |  |
+| [Filewall - Malicious or suspicious email attachment blocked](../content/filewall-for-microsoft-365-filewall-malicious-or-suspicious-email-attachment-blocked-9b784b65-2d16-4c9f-9f59-2a5d4c659f42-75602ce2.md) |  |
+
+### Hunting Queries (1)
+
+**In solution [Filewall for Microsoft 365](../solutions/filewall-for-microsoft-365.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [Filewall - Original of a file Filewall sanitized seen on a device](../content/filewall-for-microsoft-365-filewall-original-of-a-file-filewall-sanitized-seen-on-a-device-5eec737b-2efd-4aa4-b2a7-3be10b62ddc2-253b8cfb.md) |  |
 
 ### Workbooks (2)
 

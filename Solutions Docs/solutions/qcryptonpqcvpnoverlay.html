@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QCrypton PQC VPN Overlay &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#solutions" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="qcrypton-pqc-vpn-overlay">QCrypton PQC VPN Overlay</h1>
+<p><em>Solution: QCryptonPQCVPNOverlay</em></p>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/qcrypton.svg" alt="QCryptonPQCVPNOverlay Logo" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">QCrypton, Inc.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Tier</strong></td>
+  <td style="text-align:left">Partner</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Link</strong></td>
+  <td style="text-align:left"><a href="https://www.qcrypton.com/support">https://www.qcrypton.com/support</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Categories</strong></td>
+  <td style="text-align:left">Security - Cloud Security,Security - Network Security,Security - Threat Protection</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">3.0.0</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Author</strong></td>
+  <td style="text-align:left">QCrypton, Inc.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>First Published</strong></td>
+  <td style="text-align:left">2026-11-01</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Last Updated</strong></td>
+  <td style="text-align:left">2026-11-24</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution Folder</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/QCryptonPQCVPNOverlay">QCryptonPQCVPNOverlay</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Marketplace</strong></td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/qcryptoninc1788706847984.qcrypton-pqc-vpn-overlay-sentinel">Azure Marketplace</a> · Popularity: ⚪ Very Low (4%)</td>
+</tr>
+</tbody>
+</table>
+<p>Hybrid post-quantum WireGuard tunnel telemetry for Microsoft Sentinel. The QCrypton PQC VPN Overlay extends WireGuard with ML-KEM-768 key encapsulation and ML-DSA-65 digital signatures, providing quantum-resistant tunnels with backward compatibility. Ingests tunnel lifecycle events, PQC adoption metrics, HNDL risk indicators, classical fallback warnings, and policy enforcement decisions via the Codeless Connector Framework (RestApiPoller). Ships with 1 data connector, 6 analytic rules, workbook, and Teams-notification playbook.</p>
+<p><strong>Underlying Microsoft Technologies used:</strong></p>
+<p>This solution takes a dependency on the following technologies, and some of these dependencies either may be in <a href="https://azure.microsoft.com/support/legal/preview-supplemental-terms/">Preview</a> state or might result in additional ingestion or operational costs:</p>
+<p>• <a href="https://aka.ms/Sentinel-CCP_Platform">Microsoft Sentinel Codeless Connector Framework</a></p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#content-items">Content Items</a></li>
+</ul>
+<h2 id="data-connectors">Data Connectors</h2>
+<p>This solution provides <strong>1 data connector(s)</strong>:</p>
+<ul>
+<li><a href="../connectors/qcryptonpqcvpnoverlayccpdefinition.html">QCrypton PQC VPN Overlay (via Codeless Connector Framework)</a></li>
+</ul>
+<h2 id="tables-used">Tables Used</h2>
+<p>This solution uses <strong>1 table(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/pqcvpnoverlay-cl.html"><code>PQCVPNOverlay_CL</code></a></td>
+  <td><a href="../connectors/qcryptonpqcvpnoverlayccpdefinition.html">QCrypton PQC VPN Overlay (via Codeless Connector Framework)</a></td>
+  <td>Analytics, Workbooks</td>
+</tr>
+</tbody>
+</table>
+<h2 id="content-items">Content Items</h2>
+<p>This solution includes <strong>8 content item(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Type</th>
+  <th style="text-align:left">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">6</td>
+</tr>
+<tr>
+  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Playbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="analytic-rules">Analytic Rules</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Severity</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcvpnoverlay-classical-fallback-pqc-vpn-tunnel-established-without-quantum-protection-3c4d5e6f-7a8b-4c9d-0e1f-aabbccddeef3-ef94fe24.html">Classical fallback - PQC VPN tunnel established without quantum protection</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">Discovery</td>
+  <td style="text-align:left"><a href="../tables/pqcvpnoverlay-cl.html"><code>PQCVPNOverlay_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcvpnoverlay-excessive-tunnel-rekeying-on-pqc-vpn-overlay-5e6f7a8b-9c0d-4e1f-2a3b-aabbccddeef5-f73e3c32.html">Excessive tunnel rekeying on PQC VPN Overlay</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">Impact</td>
+  <td style="text-align:left"><a href="../tables/pqcvpnoverlay-cl.html"><code>PQCVPNOverlay_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcvpnoverlay-high-harvest-now-decrypt-later-risk-rate-across-vpn-tunnels-4d5e6f7a-8b9c-4d0e-1f2a-aabbccddeef4-f2886dfd.html">High harvest-now-decrypt-later risk rate across VPN tunnels</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">Discovery</td>
+  <td style="text-align:left"><a href="../tables/pqcvpnoverlay-cl.html"><code>PQCVPNOverlay_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcvpnoverlay-new-peer-connected-without-pqc-quantum-protection-not-available-6f7a8b9c-0d1e-4f2a-3b4c-aabbccddeef6-e38df08e.html">New peer connected without PQC - quantum protection not available</a></td>
+  <td style="text-align:left">Informational</td>
+  <td style="text-align:left">Discovery</td>
+  <td style="text-align:left"><a href="../tables/pqcvpnoverlay-cl.html"><code>PQCVPNOverlay_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcvpnoverlay-pqc-vpn-policy-blocked-a-connection-2b3c4d5e-6f7a-4b8c-9d0e-aabbccddeef2-fa039765.html">PQC VPN policy blocked a connection</a></td>
+  <td style="text-align:left">High</td>
+  <td style="text-align:left">InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/pqcvpnoverlay-cl.html"><code>PQCVPNOverlay_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcvpnoverlay-pqc-vpn-tunnel-handshake-failure-1a2b3c4d-5e6f-4a7b-8c9d-aabbccddeef1-9d46835c.html">PQC VPN tunnel handshake failure</a></td>
+  <td style="text-align:left">High</td>
+  <td style="text-align:left">InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/pqcvpnoverlay-cl.html"><code>PQCVPNOverlay_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="workbooks">Workbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcvpnoverlay-qcryptonpqcvpnoverlayposture-a6fd0e56.html">QCryptonPQCVPNOverlayPosture</a></td>
+  <td style="text-align:left"><a href="../tables/pqcvpnoverlay-cl.html"><code>PQCVPNOverlay_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="playbooks">Playbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcvpnoverlay-qcrypton-pqc-vpn-overlay-%E2%80%94-notify-on-handshake-failure-or-policy-block-fc8d01c1.html">QCrypton PQC VPN Overlay — notify on handshake failure or policy block</a></td>
+  <td style="text-align:left">Logic App playbook: on Microsoft Sentinel incident trigger, post a card to a Microsoft Teams channel...</td>
+  <td style="text-align:left">-</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-notes">Release Notes</h2>
+<table>
+<thead>
+<tr>
+  <th><strong>Version</strong></th>
+  <th><strong>Date Modified (DD-MM-YYYY)</strong></th>
+  <th><strong>Change History</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>3.0.0</td>
+  <td>01-11-2026</td>
+  <td>Initial release of the QCrypton PQC VPN Overlay solution. Includes 1 <strong>Data Connector</strong> (Codeless Connector Framework — RestApiPoller), 6 <strong>Analytic Rules</strong>, 1 <strong>Workbook</strong>, and 1 <strong>Playbook</strong>.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+
+</div>
+
+</body>
+</html>

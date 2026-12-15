@@ -13,10 +13,10 @@
 | **Parser Name** | `ASimUserManagement` (parameter-less) · `imUserManagement` (filtering) |
 | **Built-in Parser** | `_ASim_UserManagement` (parameter-less) · `_Im_UserManagement` (filtering) |
 | **Schema** | UserManagement |
-| **Schema Version** | 0.1.0 |
+| **Schema Version** | 1.0.0 |
 | **Parser Type** | 📦 Union (schema-level) |
-| **Parser Version** | 0.1.5 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimUserManagement/CHANGELOG/ASimUserManagement.md)) |
-| **Last Updated** | Oct 26, 2026 |
+| **Parser Version** | 0.1.7 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimUserManagement/CHANGELOG/ASimUserManagement.md)) |
+| **Last Updated** | Dec 03, 2026 |
 | **Source File** | [Parsers\ASimUserManagement\Parsers\ASimUserManagement.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimUserManagement/Parsers/ASimUserManagement.yaml) |
 
 ## Description
@@ -37,6 +37,7 @@ This union parser includes parsers for the following products:
 | Microsoft Security Event | [_ASim_UserManagement_MicrosoftSecurityEvent](asimusermanagementmicrosoftsecurityevent.md) | [Windows Security Events](../solutions/windows-security-events.md) |
 | Microsoft Windows Event | [_ASim_UserManagement_MicrosoftWindowsEvent](asimusermanagementmicrosoftwindowsevent.md) | [Windows Forwarded Events](../solutions/windows-forwarded-events.md) |
 | Native | [_ASim_UserManagement_Native](asimusermanagementnative.md) | [SynqlyIntegrationConnector](../solutions/synqlyintegrationconnector.md) |
+| Salesforce Real-Time Event Monitoring | [_ASim_UserManagement_SalesforceRealTimeEventMonitoring](asimusermanagementsalesforcerealtimeeventmonitoring.md) | [Salesforce Service Cloud](../solutions/salesforce-service-cloud.md) |
 | SentinelOne | [_ASim_UserManagement_SentinelOne](asimusermanagementsentinelone.md) | [SentinelOne (legacy connector)](../solutions/sentinelone.md) |
 
 ## Parameters

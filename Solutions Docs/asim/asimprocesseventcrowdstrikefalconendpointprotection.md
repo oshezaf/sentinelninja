@@ -16,8 +16,8 @@
 | **Schema Version** | 1.0.0 |
 | **Parser Type** | 🔌 Source (product-specific) |
 | **Product** | CrowdStrike Falcon Endpoint Protection |
-| **Parser Version** | 0.1.1 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimProcessEvent/CHANGELOG/ASimProcessEventCrowdStrikeFalconEndpointProtection.md)) |
-| **Last Updated** | Oct 29, 2026 |
+| **Parser Version** | 0.1.2 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimProcessEvent/CHANGELOG/ASimProcessEventCrowdStrikeFalconEndpointProtection.md)) |
+| **Last Updated** | Dec 01, 2026 |
 | **Unifying Parser** | [ASimProcessEvent](asimprocessevent.md) |
 | **Source File** | [Parsers\ASimProcessEvent\Parsers\ASimProcessEventCrowdStrikeFalconEndpointProtection.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimProcessEvent/Parsers/ASimProcessEventCrowdStrikeFalconEndpointProtection.yaml) |
 
@@ -40,6 +40,7 @@ This parser reads from the following tables:
 | Name | Type | Default |
 |:-----|:-----|:--------|
 | `disabled` | bool | False |
+| `cutofftime` | datetime | datetime(null) |
 
 ## Associated Connectors
 

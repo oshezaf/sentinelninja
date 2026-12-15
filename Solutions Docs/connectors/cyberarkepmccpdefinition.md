@@ -17,7 +17,7 @@
 | **Connector Definition Files** | [CyberArkEPM_DataConnectorDefinition.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/CyberArkEPM/Data%20Connectors/CyberArkEPM_CCF/CyberArkEPM_DataConnectorDefinition.json) |
 | **DCR Definition Files** | [CyberArkEPM_DCR.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/CyberArkEPM/Data%20Connectors/CyberArkEPM_CCF/CyberArkEPM_DCR.json) |
 | **CCF Configuration** | [CyberArkEPM_PollingConfig.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/CyberArkEPM/Data%20Connectors/CyberArkEPM_CCF/CyberArkEPM_PollingConfig.json) |
-| **CCF Capabilities** | `OAuth2`, `Nested` |
+| **CCF Capabilities** | `OAuth2`, `POST`, `Nested` |
 | **Ingestion API** | [Log Ingestion API](../methods/log-ingestion-api.md) — *Sibling ARM template declares DCR / Log Ingestion API resources* |
 | **Microsoft Learn** | [View on Learn](https://learn.microsoft.com/azure/sentinel/data-connectors-reference#idira-epm) |
 
@@ -51,6 +51,9 @@ Follow the configuration steps [here](https://docs.cyberark.com/epm/latest/en/co
 - **Web App ID**: The OAuth2 server web app ApplicationID
 - **Region based Tenant URL**: e.g. api-na.epm.cyberark.cloud
 - **Identity Endpoint**: e.g. kln9281.id.cyberark.cloud
+- **Disable usage reporting** (select)
+  - No
+  - Yes
 - **OAuth Configuration**:
   - Oauth Username
   - Oauth Password

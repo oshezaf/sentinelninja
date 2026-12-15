@@ -31,7 +31,7 @@
 <tbody>
 <tr>
   <td style="text-align:left"><strong>Supports Transformations</strong></td>
-  <td style="text-align:left">✗ No</td>
+  <td style="text-align:left">✓ Yes</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Ingestion API Supported</strong></td>
@@ -39,7 +39,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Lake-Only Ingestion</strong></td>
-  <td style="text-align:left">✗ No (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
+  <td style="text-align:left">✓ Yes (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -66,357 +66,357 @@
 <tr>
   <td style="text-align:left">AgentType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Type of agent that submitted the statement.</td>
 </tr>
 <tr>
   <td style="text-align:left">AuthnEventId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Authentication event that established the session, linking the query to a sign-in record.</td>
 </tr>
 <tr>
   <td style="text-align:left">BindValues</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Bind variable values supplied with the statement.</td>
 </tr>
 <tr>
   <td style="text-align:left">BytesDeleted</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Volume of data removed by the statement, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">BytesReadFromResult</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Volume read from a cached result set, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">BytesScanned</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Volume of data scanned while executing the statement, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">BytesSentOverTheNetwork</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Volume transferred over the network during execution, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">BytesSpilledToLocalStorage</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Volume spilled to local disk when the statement exceeded memory, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">BytesSpilledToRemoteStorage</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Volume spilled to remote storage when the statement exceeded local disk, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">BytesWritten</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Volume of data written by the statement, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">BytesWrittenToResult</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Volume written to the result set, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">ChildQueriesWaitTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time spent waiting on child statements, in milliseconds.</td>
 </tr>
 <tr>
   <td style="text-align:left">ClusterNumber</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Cluster within a multi-cluster warehouse that executed the query.</td>
 </tr>
 <tr>
   <td style="text-align:left">CompilationTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time spent compiling the statement, in milliseconds.</td>
 </tr>
 <tr>
   <td style="text-align:left">CreditsUsedCloudServices</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Snowflake credits consumed by cloud services for this statement.</td>
 </tr>
 <tr>
   <td style="text-align:left">DatabaseId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier of the database in use when the query ran.</td>
 </tr>
 <tr>
   <td style="text-align:left">DatabaseName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Database in use when the query ran.</td>
 </tr>
 <tr>
   <td style="text-align:left">EndTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the statement finished executing.</td>
 </tr>
 <tr>
   <td style="text-align:left">ErrorCode</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Snowflake error code returned when the statement failed.</td>
 </tr>
 <tr>
   <td style="text-align:left">ErrorMessage</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Reason the statement failed.</td>
 </tr>
 <tr>
   <td style="text-align:left">ExecutionStatus</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Final state of the statement, such as SUCCESS, FAIL or INCIDENT.</td>
 </tr>
 <tr>
   <td style="text-align:left">ExecutionTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time spent executing the statement, in milliseconds.</td>
 </tr>
 <tr>
   <td style="text-align:left">ExternalFunctionTotalInvocations</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Number of times external functions were called during execution.</td>
 </tr>
 <tr>
   <td style="text-align:left">ExternalFunctionTotalReceivedBytes</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Volume received back from external functions, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">ExternalFunctionTotalReceivedRows</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Rows received back from external functions.</td>
 </tr>
 <tr>
   <td style="text-align:left">ExternalFunctionTotalSentBytes</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Volume sent to external functions, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">ExternalFunctionTotalSentRows</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Rows sent to external functions during execution.</td>
 </tr>
 <tr>
   <td style="text-align:left">FaultHandlingTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time spent handling faults during execution, in milliseconds.</td>
 </tr>
 <tr>
   <td style="text-align:left">Generation</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Generation of the compute resources that served the statement.</td>
 </tr>
 <tr>
   <td style="text-align:left">InboundDataTransferBytes</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Volume transferred into the region or cloud, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">InboundDataTransferCloud</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Cloud provider that data was transferred in from.</td>
 </tr>
 <tr>
   <td style="text-align:left">InboundDataTransferRegion</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Region that data was transferred in from.</td>
 </tr>
 <tr>
   <td style="text-align:left">IsClientGeneratedStatement</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether the statement was generated by the client driver rather than submitted by a user.</td>
 </tr>
 <tr>
   <td style="text-align:left">ListExternalFilesTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time spent listing files in external stages, in milliseconds.</td>
 </tr>
 <tr>
   <td style="text-align:left">OutboundDataTransferBytes</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Volume transferred out of the region or cloud, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">OutboundDataTransferCloud</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Cloud provider that data was transferred out to.</td>
 </tr>
 <tr>
   <td style="text-align:left">OutboundDataTransferRegion</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Region that data was transferred out to.</td>
 </tr>
 <tr>
   <td style="text-align:left">PartitionsScanned</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Number of micro-partitions scanned while executing the statement.</td>
 </tr>
 <tr>
   <td style="text-align:left">PartitionsTotal</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Total micro-partitions in the objects the statement referenced.</td>
 </tr>
 <tr>
   <td style="text-align:left">PercentageScannedFromCache</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Proportion of scanned data served from the local warehouse cache.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueryAccelerationBytesScanned</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Volume scanned by the query acceleration service, in bytes.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueryAccelerationPartitionsScanned</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Micro-partitions scanned by the query acceleration service.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueryAccelerationUpperLimitScaleFactor</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Highest scale factor the query acceleration service could have applied.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueryHash</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Hash of the statement text, used to group identical statements.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueryHashVersion</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Version of the algorithm used to compute the statement hash.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueryId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier Snowflake assigned to this query.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueryLoadPercent</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Approximate share of warehouse compute the statement consumed.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueryParameterizedHash</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Hash of the statement with literals removed, grouping statements that differ only by parameters.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueryParameterizedHashVersion</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Version of the algorithm used to compute the parameterized hash.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueryRetryCause</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Reason the statement was retried.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueryRetryTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time spent retrying the statement after a failure, in milliseconds.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueryTag</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Value of the QUERY_TAG session parameter set by the client.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueryText</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">SQL statement text submitted for execution.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueryType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Category of the statement, such as SELECT, INSERT or CREATE_TABLE.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueuedOverloadTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time spent waiting because the warehouse was overloaded, in milliseconds.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueuedProvisioningTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time spent waiting while warehouse compute was provisioned, in milliseconds.</td>
 </tr>
 <tr>
   <td style="text-align:left">QueuedRepairTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time spent waiting while the warehouse was being repaired, in milliseconds.</td>
 </tr>
 <tr>
   <td style="text-align:left">ReleaseVersion</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Snowflake release that served the statement.</td>
 </tr>
 <tr>
   <td style="text-align:left">ResourceConstraint</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Resource constraint applied to the statement.</td>
 </tr>
 <tr>
   <td style="text-align:left">RoleName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Role active in the session when the query ran.</td>
 </tr>
 <tr>
   <td style="text-align:left">RoleType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Type of the active role, such as ROLE or DATABASE_ROLE.</td>
 </tr>
 <tr>
   <td style="text-align:left">RowsDeleted</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Number of rows removed by the statement.</td>
 </tr>
 <tr>
   <td style="text-align:left">RowsInserted</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Number of rows inserted by the statement.</td>
 </tr>
 <tr>
   <td style="text-align:left">RowsProduced</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Number of rows returned or produced by the statement.</td>
 </tr>
 <tr>
   <td style="text-align:left">RowsUnloaded</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Number of rows exported during a data unload operation.</td>
 </tr>
 <tr>
   <td style="text-align:left">RowsUpdated</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Number of rows updated by the statement.</td>
 </tr>
 <tr>
   <td style="text-align:left">RowsWrittenToResult</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Number of rows written to the result set.</td>
 </tr>
 <tr>
   <td style="text-align:left">SchemaId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier of the schema in use when the query ran.</td>
 </tr>
 <tr>
   <td style="text-align:left">SchemaName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Schema in use when the query ran.</td>
 </tr>
 <tr>
   <td style="text-align:left">SecondaryRoleStats</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Information about secondary roles active during execution.</td>
 </tr>
 <tr>
   <td style="text-align:left">SessionId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Session in which the statement was submitted.</td>
 </tr>
 <tr>
   <td style="text-align:left">SnowflakeAccountIdentifier</td>
@@ -426,77 +426,77 @@
 <tr>
   <td style="text-align:left">StartTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the statement began executing.</td>
 </tr>
 <tr>
   <td style="text-align:left">TimeGenerated</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time.</td>
 </tr>
 <tr>
   <td style="text-align:left">TotalElapsedTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Wall-clock duration of the statement, in milliseconds.</td>
 </tr>
 <tr>
   <td style="text-align:left">TransactionBlockedTime</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time blocked by a concurrent transaction holding a lock, in milliseconds.</td>
 </tr>
 <tr>
   <td style="text-align:left">TransactionId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Transaction the statement executed within.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserDatabaseId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier of the database associated with the submitting account.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserDatabaseName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Database associated with the submitting account.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Snowflake user that submitted the query.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserSchemaId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier of the schema associated with the submitting account.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserSchemaName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Schema associated with the submitting account.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Category of the submitting account, such as PERSON or SERVICE.</td>
 </tr>
 <tr>
   <td style="text-align:left">WarehouseId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Internal identifier of the virtual warehouse that executed the query.</td>
 </tr>
 <tr>
   <td style="text-align:left">WarehouseName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Virtual warehouse that executed the query.</td>
 </tr>
 <tr>
   <td style="text-align:left">WarehouseSize</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Size of the virtual warehouse at execution time, such as X-Small or Large.</td>
 </tr>
 <tr>
   <td style="text-align:left">WarehouseType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Type of the virtual warehouse, such as STANDARD or SNOWPARK-OPTIMIZED.</td>
 </tr>
 </tbody>
 </table>

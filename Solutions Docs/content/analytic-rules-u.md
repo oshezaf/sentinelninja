@@ -1,6 +1,6 @@
 # Analytic Rules - U
 
-**80 analytic rules** starting with 'U'.
+**82 analytic rules** starting with 'U'.
 
 **Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
@@ -30,6 +30,7 @@
 | [Unauthorized PLC changes (Microsoft Defender for IoT)](iototthreatmonitoringwithdefenderforiot-unauthorized-plc-changes-microsoft-defender-for-iot-c2fb27c7-5f67-49c4-aaf3-d82934234a69-06e12e1b.md) | Medium | 📦 [IoTOTThreatMonitoringwithDefenderforIoT](../solutions/iototthreatmonitoringwithdefenderforiot.md) |
 | [Unauthorized remote access to the network (Microsoft Defender for IoT)](iototthreatmonitoringwithdefenderforiot-unauthorized-remote-access-to-the-network-microsoft-defender-for-1ff4fa3d-150b-4c87-b733-26c289af0d49-1d4743ff.md) | Medium | 📦 [IoTOTThreatMonitoringwithDefenderforIoT](../solutions/iototthreatmonitoringwithdefenderforiot.md) |
 | [Unauthorized user access across AWS and Azure](multi-cloud-attack-coverage-essentials-resource-abuse-unauthorized-user-access-across-aws-and-azure-60f31001-018a-42bf-8045-a92e1f361b7b-6d3ff85e.md) | Medium | 📦 [Multi Cloud Attack Coverage Essentials - Resource Abuse](../solutions/multi-cloud-attack-coverage-essentials-resource-abuse.md) |
+| [Uncommon package loaded by LSA or SAM](standalone-content-uncommon-package-loaded-by-lsa-or-sam-2d920e74-687d-4639-952a-8021297a5e66-db60a3e1.md) | Medium | 📄 Standalone Content |
 | [UniFi Site Manager: Console firmware likely security-relevant](unifi-site-manager-ccf-unifi-site-manager-console-firmware-likely-security-relevant-4f7b9e6c-5d1a-4392-8c2b-3e4f5a6b7c8d-efd1cdee.md) | High | 📦 [UniFi Site Manager (CCF)](../solutions/unifi-site-manager-ccf.md) |
 | [UniFi Site Manager: Controller Connection State Change](unifi-site-manager-ccf-unifi-site-manager-controller-connection-state-change-ac1efe0f-654e-264e-07be-c1b60e698343-3c91e6f0.md) | Medium | 📦 [UniFi Site Manager (CCF)](../solutions/unifi-site-manager-ccf.md) |
 | [UniFi Site Manager: Data Connector Health](unifi-site-manager-ccf-unifi-site-manager-data-connector-health-1fb5c195-9bff-e18b-3e8f-5123f46bff9d-d7ce8ffe.md) | Medium | 📦 [UniFi Site Manager (CCF)](../solutions/unifi-site-manager-ccf.md) |
@@ -66,6 +67,7 @@
 | [Unusual identity creation using exchange powershell](standalone-content-unusual-identity-creation-using-exchange-powershell-0a3f4f4f-46ad-4562-acd6-f17730a5aef4-15284931.md) | High | 📄 Standalone Content |
 | [Unusual Volume of file deletion by users](microsoft-defender-xdr-unusual-volume-of-file-deletion-by-users-e5f8e196-3544-4a8b-96a9-17c1b6a49710-7af46276.md) | High | 📦 [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md) |
 | [Unusual Volume of Password Updated or Removed](lastpass-enterprise-activity-monitoring-unusual-volume-of-password-updated-or-removed-a3bbdf60-0a6d-4cc2-b1d1-dd70aca184ce-bcbcf9a8.md) | Low | 📦 [Lastpass Enterprise Activity Monitoring](../solutions/lastpass-enterprise-activity-monitoring.md) |
+| [Upstream backend connection failures on PQC Proxy](qcryptonpqcproxy-upstream-backend-connection-failures-on-pqc-proxy-c0e503d8-766c-4201-bf3b-c9101278707e-6d113f23.md) | Medium | 📦 [QCryptonPQCProxy](../solutions/qcryptonpqcproxy.md) |
 | [URL Added to Application from Unknown Domain](standalone-content-url-added-to-application-from-unknown-domain-017e095a-94d8-430c-a047-e51a11fb737b-9b989540.md) | High | 📄 Standalone Content |
 | [User Accessed Suspicious URL Categories](symantecproxysg-user-accessed-suspicious-url-categories-fb0f4a93-d8ad-4b54-9931-85bdb7550f90-b9a254cd.md) | Medium | 📦 [SymantecProxySG](../solutions/symantecproxysg.md) |
 | [User account added to built in domain local or global group](standalone-content-user-account-added-to-built-in-domain-local-or-global-group-a35f2c18-1b97-458f-ad26-e033af18eb99-fb766415.md) | Low | 📄 Standalone Content |

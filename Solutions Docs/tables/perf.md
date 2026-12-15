@@ -32,21 +32,21 @@ Reference for Perf table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | BucketEndTime | datetime |  |
 | BucketStartTime | datetime |  |
 | Computer | string | Computer that the counter was collected from. |
 | CounterName | string | Name of the performance counter. |
-| CounterPath | string | Full path of the counter in the form \<Computer>\ObjectName(InstanceName)\CounterName. |
+| CounterPath | string | Full path of the counter in the form \&lt;Computer&gt;\ObjectName(InstanceName)\CounterName. |
 | CounterValue | real | Value of the performance counter sample. |
 | InstanceName | string | Counter instance name. Empty when no instance applies. |
 | Max | real |  |
 | Min | real |  |
 | ObjectName | string | Performance object for the counter. |
 | SampleCount | int |  |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | StandardDeviation | real |  |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Date and time the counter was recorded. |

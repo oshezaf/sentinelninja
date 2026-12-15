@@ -21,7 +21,7 @@
 | **First Published** | 2023-07-27 |
 | **Last Updated** | 2026-09-21 |
 | **Solution Folder** | [Egress Defend](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Egress%20Defend) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/egress1589289169584.egress-sentinel-defend) · Popularity: 🔵 Medium (54%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/egress1589289169584.egress-sentinel-defend) · Popularity: ⚪ Very Low (0%) |
 
 Egress Defend for Microsoft Sentinel provides details of processed emails, including the type of phishing attack, payload type and information to show if the user interacted with the email in a positive (clicking on banners or submitting the phish sample) or negative (clicking on an unsafe URL) manner.
 

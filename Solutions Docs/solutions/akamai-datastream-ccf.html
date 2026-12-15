@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ Akamai DataStream CCF &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#solutions" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="akamai-datastream-ccf">⚠️ Akamai DataStream CCF</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Azure_Sentinel.svg" alt="Akamai DataStream CCF Logo" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">Konstantinos Lianos</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Tier</strong></td>
+  <td style="text-align:left">Community</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Link</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/issues">https://github.com/Azure/Azure-Sentinel/issues</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Categories</strong></td>
+  <td style="text-align:left">Networking,Security - Network</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">3.0.0</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Author</strong></td>
+  <td style="text-align:left">Konstantinos Lianos - Konstantinos_lianos@hotmail.com</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>First Published</strong></td>
+  <td style="text-align:left">2026-12-01</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution Folder</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Akamai%20DataStream%20CCF">Akamai DataStream CCF</a></td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="https://techdocs.akamai.com/datastream2/docs">Akamai DataStream 2</a> solution provides the capability to ingest Akamai edge HTTP access logs (web logs) into Microsoft Sentinel using the Codeless Connector Framework (CCF) and Azure Blob Storage. Akamai DataStream 2 delivers logs as gzip-compressed JSON blobs to an Azure Storage container, and the connector reads them through the CCF blob pattern. Refer to <a href="https://techdocs.akamai.com/datastream2/docs">Akamai DataStream 2 documentation</a> for more information.</p>
+<p><strong>Underlying Microsoft Technologies used:</strong></p>
+<p>a. <a href="https://learn.microsoft.com/en-us/azure/sentinel/create-codeless-connector">Codeless Connector Framework</a></p>
+<p>b. <a href="https://learn.microsoft.com/en-us/azure/sentinel/data-connection-rules-reference-azure-storage">Azure Storage Blob CCF data connector</a></p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#additional-documentation">Additional Documentation</a></li>
+</ul>
+<h2 id="data-connectors">Data Connectors</h2>
+<p>This solution provides <strong>1 data connector(s)</strong>:</p>
+<ul>
+<li><a href="../connectors/akamaidatastreamdefinition.html">Akamai DataStream 2 Web Logs (Using Blob Container) (via Codeless Connector Framework)</a></li>
+</ul>
+<h2 id="tables-used">Tables Used</h2>
+<p>This solution uses <strong>1 table(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/akamaidatastreamweblog-cl.html"><code>AkamaiDataStreamWebLog_CL</code></a></td>
+  <td><a href="../connectors/akamaidatastreamdefinition.html">Akamai DataStream 2 Web Logs (Using Blob Container) (via Codeless Connector Framework)</a></td>
+  <td>-</td>
+</tr>
+</tbody>
+</table>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Akamai%20DataStream%20CCF/README.md">Akamai DataStream CCF/README.md</a></em></p>
+</blockquote>
+<h1 id="akamai-datastream-2-web-logs-ccf---implementation-guide">Akamai DataStream 2 Web Logs (CCF) - Implementation Guide</h1>
+<p>This guide describes how to onboard Akamai DataStream 2 web logs (the Delivery / CDN
+edge HTTP access traffic) into Microsoft Sentinel using the Codeless Connector
+Framework (CCF) blob pattern.</p>
+<p>Akamai DataStream 2 delivers the logs as gzip-compressed JSON blobs to an Azure Storage
+container. The connector subscribes to blob-created events through Event Grid and an
+Azure Storage queue, fetches each blob, applies a Data Collection Rule (DCR)
+transformation, and writes the result to the <code>AkamaiDataStreamWebLog_CL</code> table. There is
+no agent and no on-premises collector.</p>
+<blockquote>
+<p>This connector is for the Akamai CDN web logs. It is separate from the Akamai Security
+Events (SIEM) connector, which only carries requests that triggered a security rule.
+The two run side by side and populate different tables.</p>
+</blockquote>
+<h2 id="prerequisites">Prerequisites</h2>
+<ul>
+<li>A Microsoft Sentinel enabled Log Analytics workspace.</li>
+<li>Microsoft Sentinel Contributor or workspace Contributor role.</li>
+<li>Owner or User Access Administrator on the storage account, so the connector service
+principal role assignments can be created at Connect.</li>
+<li>The Azure Storage account and the Microsoft Sentinel workspace must be in the <strong>same
+subscription and the same resource group</strong>. Otherwise Connect fails with
+<code>CreateDataFlowResources not defined</code>.</li>
+<li>The storage account must have <strong>hierarchical namespace enabled (ADLS Gen2)</strong>.</li>
+<li>The <code>Microsoft.EventGrid</code> resource provider registered on the subscription.</li>
+<li>Akamai Control Center access with DataStream enabled on the contract.</li>
+</ul>
+<h2 id="1-create-the-azure-resources">1. Create the Azure resources</h2>
+<h3 id="11-create-the-storage-account">1.1 Create the storage account</h3>
+<ol>
+<li>In the Azure Portal, search for <strong>Storage accounts</strong> and click <strong>Create</strong>.</li>
+<li>Under <strong>Project details</strong>, select the same subscription and resource group as the
+Sentinel workspace.</li>
+<li>Enter a <strong>Storage account name</strong> (for example <code>akamaidatastream1</code>) and a <strong>Region</strong>.</li>
+<li>Set <strong>Primary service</strong> to Azure Blob Storage or Azure Data Lake Storage, and
+<strong>Primary workload</strong> to <strong>Big Data Analytics</strong>. This enables hierarchical namespace.</li>
+<li>Keep <strong>Performance</strong> on Standard and choose a redundancy option.</li>
+</ol>
+<p>![Storage account Basics tab with the Big Data Analytics workload</p>
+<ol start="6">
+<li><p>On the <strong>Advanced</strong> tab, confirm <strong>Enable hierarchical namespace</strong> is ticked. This is
+the mandatory setting for the CCF blob connector.</p>
+</li>
+<li><p>Click <strong>Review and create</strong>, then <strong>Create</strong>.</p>
+</li>
+</ol>
+<h3 id="12-create-the-blob-container">1.2 Create the blob container</h3>
+<ol>
+<li><p>Open the storage account, go to <strong>Data storage</strong> then <strong>Containers</strong>.</p>
+</li>
+<li><p>Click <strong>Add container</strong>, name it (for example <code>akamai-weblogs</code>), keep access level
+<strong>Private</strong>, and click <strong>Create</strong>.</p>
+</li>
+<li><p>Open the container properties and note the container URL. It is used in both Akamai
+and the Sentinel Connect step:</p>
+</li>
+</ol>
+<pre><code>https://akamaidatastream1.blob.core.windows.net/akamai-weblogs
+</code></pre>
+<h3 id="13-register-the-event-grid-provider">1.3 Register the Event Grid provider</h3>
+<ol>
+<li>Open the subscription, go to <strong>Settings</strong> then <strong>Resource providers</strong>.</li>
+</ol>
+<p><em>[Content truncated...]</em></p>
+<h2 id="release-notes">Release Notes</h2>
+<table>
+<thead>
+<tr>
+  <th><strong>Version</strong></th>
+  <th><strong>Date Modified (DD-MM-YYYY)</strong></th>
+  <th><strong>Change History</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>3.0.0</td>
+  <td>27-11-2026</td>
+  <td>Initial release. Akamai DataStream 2 web logs CCF connector (StorageAccountBlobContainer) ingesting Akamai edge HTTP access logs from Azure Blob Storage into AkamaiDataStreamWebLog_CL.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+
+</div>
+
+</body>
+</html>

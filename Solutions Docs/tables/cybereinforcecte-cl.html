@@ -30,8 +30,16 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><strong>Supports Transformations</strong></td>
+  <td style="text-align:left">✓ Yes</td>
+</tr>
+<tr>
   <td style="text-align:left"><strong>Ingestion API Supported</strong></td>
   <td style="text-align:left">✓ Yes</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Lake-Only Ingestion</strong></td>
+  <td style="text-align:left">✓ Yes (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -43,8 +51,8 @@
 <li><a href="#connectors">Connectors</a></li>
 <li><a href="#content-items-using-this-table">Content Items</a></li>
 </ul>
-<h2 id="schema">Schema (10 columns)</h2>
-<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/.script/tests/KqlvalidationsTests/CustomTables/CybereinforceCTE_CL.json">KQL validation test schema</a></p>
+<h2 id="schema">Schema (13 columns)</h2>
+<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cybereinforce%5CData%20Connectors%5CCybereinforce_CCF/CybereinforceCTE_Tables.json">Connector definition</a></p>
 <table id="schema-table">
 <thead>
 <tr>
@@ -62,8 +70,12 @@
   <td style="text-align:left">string</td>
 </tr>
 <tr>
+  <td style="text-align:left">CteTenantId</td>
+  <td style="text-align:left">string</td>
+</tr>
+<tr>
   <td style="text-align:left">Details</td>
-  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">string</td>
 </tr>
 <tr>
   <td style="text-align:left">Entity</td>
@@ -74,7 +86,15 @@
   <td style="text-align:left">string</td>
 </tr>
 <tr>
+  <td style="text-align:left">EventTime</td>
+  <td style="text-align:left">datetime</td>
+</tr>
+<tr>
   <td style="text-align:left">EventType</td>
+  <td style="text-align:left">string</td>
+</tr>
+<tr>
+  <td style="text-align:left">Product</td>
   <td style="text-align:left">string</td>
 </tr>
 <tr>
@@ -116,7 +136,7 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../connectors/cybereinforce-cte.html">Cybereinforce Threat Enforcement (CTE)</a></td>
+  <td style="text-align:left"><a href="../connectors/cybereinforcecteconnectordefinition.html">Cybereinforce (via Codeless Connector Platform)</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>

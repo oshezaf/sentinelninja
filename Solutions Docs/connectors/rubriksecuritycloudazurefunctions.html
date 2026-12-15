@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rubrik Security Cloud data connector &mdash; Solutions Analyzer</title>
+<title>🚫 DEPRECATED Rubrik Security Cloud data connector &mdash; Solutions Analyzer</title>
 <link rel="stylesheet" href="../../css/page.css">
 
 </head>
@@ -15,7 +15,10 @@
     </div>
 </nav>
 <div class="doc-content">
-<h1 id="rubrik-security-cloud-data-connector">Rubrik Security Cloud data connector</h1>
+<h1 id="deprecated-rubrik-security-cloud-data-connector">🚫 [DEPRECATED] Rubrik Security Cloud data connector</h1>
+<blockquote>
+<p>🚫 <strong>Deprecated:</strong> This connector has been deprecated and may be removed in future versions.</p>
+</blockquote>
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/rubrikLogo.svg" alt="" width="75" height="75">
 
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
@@ -51,7 +54,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Ingestion API</strong></td>
-  <td style="text-align:left"><a href="../methods/http-data-collector-api.html">HTTP Data Collector API</a> — <em>Azure Function code uses SharedKey/HTTP Data Collector API</em></td>
+  <td style="text-align:left"><a href="../methods/log-ingestion-api.html">Log Ingestion API</a> — <em>Sibling ARM template declares DCR / Log Ingestion API resources</em></td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Custom Log V1 Tables</strong></td>
@@ -64,6 +67,8 @@
 </tbody>
 </table>
 <p>The Rubrik Security Cloud data connector enables security operations teams to integrate insights from Rubrik's Data Observability services into Microsoft Sentinel. The insights include identification of anomalous filesystem behavior associated with ransomware and mass deletion, assess the blast radius of a ransomware attack, and sensitive data operators to prioritize and more rapidly investigate potential incidents.</p>
+<p><span style='color:red; font-weight:bold;'>NOTE</span>: This data connector has been deprecated, consider moving to the <b>Rubrik Security Cloud Security Events (Push)</b> CCF data connector available in this solution, which replaces ingestion via the <a href='https://learn.microsoft.com/en-us/azure/azure-monitor/logs/custom-logs-migrate' style='color:#1890F1;'>deprecated HTTP Data Collector API</a>.</p>
+
 <h2 id="tables-ingested">Tables Ingested</h2>
 <p>This connector ingests data into the following tables:</p>
 <table>
@@ -100,6 +105,12 @@
   <td style="text-align:center">✓</td>
   <td style="text-align:center">✓</td>
 </tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/rubrik-violation-data-cl.html"><code>Rubrik_Violation_Data_CL</code></a> 🔶</td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
 </tbody>
 </table>
 <blockquote>
@@ -127,34 +138,29 @@
 </blockquote>
 <p><strong>STEP 1 - Choose ONE from the following two deployment options to deploy the connector and the associated Azure Function</strong></p>
 <blockquote>
-<p><strong>IMPORTANT:</strong> Before deploying the Rubrik Microsoft Sentinel data connector, have the Workspace ID and Workspace Primary Key (can be copied from the following) readily available..</p>
+<p><strong>IMPORTANT:</strong> This connector uses the Azure Monitor Log Ingestion API. Authentication uses the Function App's System-Assigned Managed Identity, which the ARM template grants the Monitoring Metrics Publisher role on the Data Collection Rules. No shared workspace key is required. The Data Collection Endpoint and Data Collection Rule immutable IDs are created and wired automatically by the ARM template.</p>
 </blockquote>
-<ul>
-<li><strong>Workspace ID</strong>: <code>WorkspaceId</code><blockquote>
-<p><em>Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.</em></p>
-</blockquote>
-</li>
-<li><strong>Primary Key</strong>: <code>PrimaryKey</code><blockquote>
-<p><em>Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.</em></p>
-</blockquote>
-</li>
-</ul>
 <p><strong>2. Option 1 - Azure Resource Manager (ARM) Template</strong></p>
 <p>Use this method for automated deployment of the Rubrik connector.</p>
 <ol>
-<li><p>Click the <strong>Deploy to Azure</strong> button below.</p>
-<p><a href="https://aka.ms/sentinel-RubrikWebhookEvents-azuredeploy"><img src="https://aka.ms/deploytoazurebutton" alt="Deploy To Azure" /></a></p>
+<li><p>Click the <strong>Deploy to Azure</strong> (Commercial) or <strong>Deploy to Azure Gov</strong> button below.</p>
+<p><a href="https://aka.ms/sentinel-RubrikWebhookEvents-azuredeploy"><img src="https://aka.ms/deploytoazurebutton" alt="Deploy To Azure" /></a>
+<a href="https://aka.ms/sentinel-RubrikWebhookEvents-azuredeploy-gov"><img src="https://aka.ms/deploytoazuregovernbutton" alt="Deploy To Azure Gov" /></a></p>
 </li>
 <li><p>Select the preferred <strong>Subscription</strong>, <strong>Resource Group</strong> and <strong>Location</strong>.</p>
 </li>
-<li><p>Enter the below information :
+<li><p>Enter the below information:
 Function Name
-Workspace ID
-Workspace Key
+Workspace Resource ID
+Location
 AnomaliesTableName
 RansomwareAnalysisTableName
 ThreatHuntsTableName
 EventsTableName
+ViolationTableName
+RubrikInstanceUrl
+RubrikClientId
+RubrikClientSecret
 LogLevel</p>
 </li>
 <li><p>Mark the checkbox labeled <strong>I agree to the terms and conditions stated above</strong>.</p>
@@ -169,7 +175,7 @@ LogLevel</p>
 <p><strong>NOTE:</strong> You will need to <a href="https://docs.microsoft.com/azure/azure-functions/functions-create-first-function-python#prerequisites">prepare VS code</a> for Azure function development.</p>
 </blockquote>
 <ol>
-<li><p>Download the <a href="https://aka.ms/sentinel-RubrikWebhookEvents-functionapp">Azure Function App</a> file. Extract archive to your local development computer.</p>
+<li><p>Download the <a href="https://aka.ms/sentinel-RubrikDataConnector-functionapp">Azure Function App</a> file. Extract archive to your local development computer.</p>
 </li>
 <li><p>Start VS Code. Choose File in the main menu and select Open Folder.</p>
 </li>
@@ -184,7 +190,7 @@ If you're already signed in, go to the next step.</p>
 <p>b. <strong>Select Subscription:</strong> Choose the subscription to use.</p>
 <p>c. Select <strong>Create new Function App in Azure</strong> (Don't choose the Advanced option)</p>
 <p>d. <strong>Enter a globally unique name for the function app:</strong> Type a name that is valid in a URL path. The name you type is validated to make sure that it's unique in Azure Functions. (e.g. RubrikXXXXX).</p>
-<p>e. <strong>Select a runtime:</strong> Choose Python 3.8 or above.</p>
+<p>e. <strong>Select a runtime:</strong> Choose Python 3.12.</p>
 <p>f. Select a location for new resources. For better performance and lower costs choose the same <a href="https://azure.microsoft.com/regions/">region</a> where Microsoft Sentinel is located.</p>
 </li>
 <li><p>Deployment will begin. A notification is displayed after your function app is created and the deployment package is applied.</p>
@@ -197,17 +203,26 @@ If you're already signed in, go to the next step.</p>
 <li>In the Function App, select the Function App Name and select <strong>Configuration</strong>.</li>
 <li>In the <strong>Application settings</strong> tab, select <strong>+ New application setting</strong>.</li>
 <li>Add each of the following application settings individually, with their respective values (case-sensitive):
-WorkspaceID
-WorkspaceKey
+WorkspaceResourceId
+Location
 AnomaliesTableName
 RansomwareAnalysisTableName
 ThreatHuntsTableName
 EventsTableName
-LogLevel
-logAnalyticsUri (optional)</li>
+ViolationTableName
+AZURE_DATA_COLLECTION_ENDPOINT
+DCR_WEBHOOK_RULE_ID
+DCR_EVENTS_RULE_ID
+SCOPE
+RubrikInstanceUrl
+RubrikClientId
+RubrikClientSecret
+LogLevel</li>
 </ol>
 <ul>
-<li>Use logAnalyticsUri to override the log analytics API endpoint for dedicated cloud. For example, for public cloud, leave the value empty; for Azure GovUS cloud environment, specify the value in the following format: https://<CustomerId>.ods.opinsights.azure.us.</li>
+<li>For Azure Government, set SCOPE to https://monitor.azure.us/.default and use the Gov Data Collection Endpoint.</li>
+<li>This connector authenticates using the Function App's System-Assigned Managed Identity, which is granted the Monitoring Metrics Publisher role on the Data Collection Rules by the ARM template.</li>
+<li>RubrikInstanceUrl / RubrikClientId / RubrikClientSecret are the Rubrik Security Cloud service-account credentials used only by the Violation classification hit-count gate.</li>
 </ul>
 <ol start="4">
 <li>Once all application settings have been entered, click <strong>Save</strong>.</li>
@@ -228,10 +243,11 @@ logAnalyticsUri (optional)</li>
 <li>Select the EventType as Anomaly</li>
 <li>Select the following severity levels: Critical, Warning, Informational</li>
 <li>Choose multiple log types, if desired, when running <strong>&quot;RubrikEventsOrchestrator&quot;</strong></li>
-<li>Repeat the same steps to add webhooks for Anomaly Detection Analysis, Threat Hunt and Other Events.</li>
+<li>Repeat the same steps to add webhooks for Anomaly Detection Analysis, Threat Hunt, Other Events and Violation.</li>
 </ol>
-<p>NOTE: while adding webhooks for Anomaly Detection Analysis, Threat Hunt and Other Events, replace <strong>{functionname}</strong>  with <strong>&quot;RubrikRansomwareOrchestrator&quot;</strong>, <strong>&quot;RubrikThreatHuntOrchestrator&quot;</strong> and <strong>&quot;RubrikEventsOrchestrator&quot;</strong> respectively in copied function-url.</p>
-<p><em>Now we are done with the rubrik Webhook configuration. Once the webhook events triggered , you should be able to see the Anomaly, Anomaly Detection Analysis, Threat Hunt events and Other Events from the Rubrik into respective LogAnalytics workspace table called &quot;Rubrik_Anomaly_Data_CL&quot;, &quot;Rubrik_Ransomware_Data_CL&quot;, &quot;Rubrik_ThreatHunt_Data_CL&quot;, and &quot;Rubrik_Events_Data_CL&quot;.</em></p>
+<p>NOTE: while adding webhooks for Anomaly Detection Analysis, Threat Hunt, Other Events and Violation, replace <strong>{functionname}</strong>  with <strong>&quot;RubrikRansomwareOrchestrator&quot;</strong>, <strong>&quot;RubrikThreatHuntOrchestrator&quot;</strong>, <strong>&quot;RubrikEventsOrchestrator&quot;</strong> and <strong>&quot;RubrikViolationOrchestrator&quot;</strong> respectively in copied function-url.</p>
+<p>NOTE: For Violation (classification) events, <strong>&quot;RubrikViolationOrchestrator&quot;</strong> applies a hit-count gate: classification-results events are ingested only when Rubrik Security Cloud reports policy hits &gt; 0. This gate uses the <strong>RubrikInstanceUrl</strong>, <strong>RubrikClientId</strong>, and <strong>RubrikClientSecret</strong> application settings configured in Step 2.</p>
+<p><em>Now we are done with the rubrik Webhook configuration. Once the webhook events triggered , you should be able to see the Anomaly, Anomaly Detection Analysis, Threat Hunt events, Other Events and Violation events from the Rubrik into respective LogAnalytics workspace table called &quot;Rubrik_Anomaly_Data_CL&quot;, &quot;Rubrik_Ransomware_Data_CL&quot;, &quot;Rubrik_ThreatHunt_Data_CL&quot;, &quot;Rubrik_Events_Data_CL&quot;, and &quot;Rubrik_Violation_Data_CL&quot;.</em></p>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>

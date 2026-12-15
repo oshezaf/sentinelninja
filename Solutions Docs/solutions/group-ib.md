@@ -1,6 +1,6 @@
-# ⚠️ Group-IB
+# Group-IB TI Integration with Azure
 
-> ⚠️ **Unpublished:** This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.
+*Solution: Group-IB*
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/GIB_Logo.svg" alt="Group-IB Logo" width="75" height="75">
 
@@ -19,7 +19,9 @@
 | **Version** | 3.0.0 |
 | **Author** | Group-IB - integration@group-ib.com |
 | **First Published** | 2026-10-01 |
+| **Last Updated** | 2026-11-09 |
 | **Solution Folder** | [Group-IB](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Group-IB) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/group-ibglobalprivatelimited1790772078716.azure-integration-gib-ti) · Popularity: 🟡 Low (24%) |
 
 The [Group-IB Threat Intelligence](https://www.group-ib.com/products/threat-intelligence/) solution for Microsoft Sentinel connects the Group-IB Threat Intelligence platform to Microsoft Sentinel with Azure Logic Apps playbooks. Scheduled collector playbooks poll the Group-IB TI collections and deliver two kinds of content: threat indicators (IP addresses, domains, URLs and file hashes) uploaded to Microsoft Sentinel Threat Intelligence as STIX 2.1 objects, and context records (threat actor profiles, APT and hacktivist reports, malware intelligence, vulnerabilities, leaked credentials, compromised cards and public leaks) written to Log Analytics custom tables through the Logs Ingestion API. Enrichment playbooks, triggered from an incident or an entity, add Group-IB IOC search, WHOIS and IP scoring results as incident comments.
 

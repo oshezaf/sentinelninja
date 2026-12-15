@@ -21,7 +21,7 @@
 | **First Published** | 2026-08-18 |
 | **Last Updated** | 2026-09-17 |
 | **Solution Folder** | [CatoNetworks](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/CatoNetworks) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/catonetworks.cato-networks-sentinel-ccf-push) · Popularity: 🟡 Low (15%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/catonetworks.cato-networks-sentinel-ccf-push) · Popularity: 🟡 Low (47%) |
 
 The Cato Networks solution pushes security and networking events from the Cato Management Application directly into Microsoft Sentinel using the Codeless Connector Framework (CCF) Push pattern. Events are delivered in near real time from the Cato Cloud into a custom Log Analytics table for hunting, analytics, and visualization.
 

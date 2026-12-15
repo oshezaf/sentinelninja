@@ -8,7 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
+| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
+| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -18,18 +20,21 @@
 - [Connectors](#connectors)
 - [Content Items](#content-items-using-this-table)
 
-## Schema (10 columns)
+## Schema (13 columns)
 
-**Source:** [KQL validation test schema](https://github.com/Azure/Azure-Sentinel/blob/master/.script/tests/KqlvalidationsTests/CustomTables/CybereinforceCTE_CL.json)
+**Source:** [Connector definition](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cybereinforce%5CData%20Connectors%5CCybereinforce_CCF/CybereinforceCTE_Tables.json)
 
 | Column Name | Type |
 |:------------|:-----|
 | Actor | string |
 | Category | string |
-| Details | dynamic |
+| CteTenantId | string |
+| Details | string |
 | Entity | string |
 | EntityId | string |
+| EventTime | datetime |
 | EventType | string |
+| Product | string |
 | Severity | string |
 | Source | string |
 | TenantId | guid |
@@ -53,7 +58,7 @@ This table is ingested by the following connectors:
 
 | Connector | Selection Criteria |
 |:----------|:-------------------|
-| [Cybereinforce Threat Enforcement (CTE)](../connectors/cybereinforce-cte.md) |  |
+| [Cybereinforce (via Codeless Connector Platform)](../connectors/cybereinforcecteconnectordefinition.md) |  |
 
 ---
 

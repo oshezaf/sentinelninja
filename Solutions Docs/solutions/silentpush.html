@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.1.0</td>
+  <td style="text-align:left">3.2.0</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -60,7 +60,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-10-09</td>
+  <td style="text-align:left">2026-12-11</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/silentpushinc1618175309468.azure-sentinel-solution-silentpush">Azure Marketplace</a> · Popularity: 🔵 Medium (59%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/silentpushinc1618175309468.azure-sentinel-solution-silentpush">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
 </tr>
 </tbody>
 </table>
@@ -130,22 +130,22 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/silentpush-silentpush-domainexportenrichment-full-12dc3b20.html">SilentPush-DomainExportEnrichment-Full</a></td>
-  <td style="text-align:left">Silent Push domains export with enrichment and TI upload</td>
+  <td style="text-align:left">Silent Push domains export with enrichment and TI upload. Flow: Every 24 hours -&gt; Export (needs user...</td>
   <td style="text-align:left">-</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/silentpush-silentpush-domainexportenrichment-sample-a0489986.html">SilentPush-DomainExportEnrichment-Sample</a></td>
-  <td style="text-align:left">Silent Push domains export with enrichment</td>
+  <td style="text-align:left">Silent Push domains export with enrichment. Flow: Every 24 hours -&gt; Export (needs user input) -&gt; Enr...</td>
   <td style="text-align:left">-</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/silentpush-silentpush-ipexportenrichment-full-dc1b4017.html">SilentPush-IPExportEnrichment-Full</a></td>
-  <td style="text-align:left">Silent Push IPs export with enrichment and TI upload</td>
+  <td style="text-align:left">Silent Push IPs export with enrichment and TI upload. Flow: Every 24 hours -&gt; Export (needs user inp...</td>
   <td style="text-align:left">-</td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/silentpush-silentpush-ipexportenrichment-sample-c4239c43.html">SilentPush-IPExportEnrichment-Sample</a></td>
-  <td style="text-align:left">Silent Push IPs export with enrichment</td>
+  <td style="text-align:left">Silent Push IPs export with enrichment. Flow: Every 24 hours -&gt; Export (needs user input) -&gt; Enrich ...</td>
   <td style="text-align:left">-</td>
 </tr>
 </tbody>
@@ -160,6 +160,26 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.2.0</td>
+  <td>01-12-2026</td>
+  <td>Feeds data connector now supports multiple feeds: add each feed export from the connector page (one poller per feed, all writing to SLP_Feeds_CL). Data source is now required.</td>
+</tr>
+<tr>
+  <td>3.1.3</td>
+  <td>23-11-2026</td>
+  <td>Fixed the data connector error &quot;total retention 30 is smaller than the retention 90&quot; (the table now uses the workspace retention). Fixed &quot;Create playbook&quot; errors for the Full playbooks. SLP_Feeds_CL numeric, boolean and date columns now use proper types.</td>
+</tr>
+<tr>
+  <td>3.1.2</td>
+  <td>10-11-2026</td>
+  <td>Feeds data connector now polls once every 24 hours. Fixed the Marketplace install error about an empty location. Export playbooks no longer use a fixed export: choose the export_category and file_name in the Export action before enabling.</td>
+</tr>
+<tr>
+  <td>3.1.1</td>
+  <td>04-11-2026</td>
+  <td>Added custom connector &quot;deploy it first&quot; link. Fixed errors when creating the Full playbooks from templates.</td>
+</tr>
 <tr>
   <td>3.1.0</td>
   <td>16-09-2026</td>

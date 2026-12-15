@@ -6,7 +6,7 @@
 
 ---
 
-Parser for ESET Protect Platform detections. Normalizes data from both the legacy Azure Functions connector (IntegrationTable_CL) and the Codeless Connector Framework (CCF) connector (IntegrationTableV2_CL) so that downstream content works regardless of which data connector is deployed.
+Normalizes ESET Protect Platform detections from the Azure Functions table (IntegrationTable_CL) and CCF table (IntegrationTableV2_CL).
 
 ## Parser Information
 
@@ -27,7 +27,7 @@ This parser reads from the following tables:
 
 | Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
 |:------|:-------------|:---------------:|:-------------:|:---------:|
-| [`IntegrationTableV2_CL`](../tables/integrationtablev2-cl.md) |  | ? | ✓ | ? |
+| [`IntegrationTableV2_CL`](../tables/integrationtablev2-cl.md) |  | ✗ | ✓ | ✗ |
 | [`IntegrationTable_CL`](../tables/integrationtable-cl.md) |  | ✓ | ✓ | ✓ |
 
 ---

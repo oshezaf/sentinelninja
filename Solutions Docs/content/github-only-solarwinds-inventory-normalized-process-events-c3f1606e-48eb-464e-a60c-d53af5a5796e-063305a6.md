@@ -6,7 +6,7 @@
 
 ---
 
-Beyond your internal software management systems, it is possible you may not have visibility into your entire footprint of SolarWinds installations.  This is intended to help use process exection information to discovery any systems that have SolarWinds processes
+Beyond your internal software management systems, it is possible you may not have visibility into your entire footprint of SolarWinds installations.  This is intended to help use process execution information to discovery any systems that have SolarWinds processes
 
 | Attribute | Value |
 |:----------|:------|

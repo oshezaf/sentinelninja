@@ -25,14 +25,14 @@ Reference for ConfigurationChange table in Azure Monitor Logs.
 - [Content Items](#content-items-using-this-table)
 - [Resource Types](#resource-types)
 
-## Schema (57 columns)
+## Schema (58 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/configurationchange)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Acls | string | The Access-Control List specifies which users or system processes are granted access to objects |
@@ -50,6 +50,7 @@ Reference for ConfigurationChange table in Azure Monitor Logs.
 | LastSnapshotAge | long | Age of the last snapshot |
 | Location | string |  |
 | ManagementGroupName | string | Name of a resource's assigned management group |
+| Name | string |  |
 | Previous | string | Previous value |
 | PreviousAcls | string | Previous Acl value |
 | PreviousAttributes | string | Previous attributes value |
@@ -66,7 +67,7 @@ Reference for ConfigurationChange table in Azure Monitor Logs.
 | SoftwareName | string | Name of the software |
 | SoftwareType | string | Type of the software: Application Package Update |
 | SourceComputerId | string |  |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | SvcAccount | string | User account that is associated with the service executable explicitly to provide a security context for the service |
 | SvcChangeType | string | Service property that was changed |
 | SvcController | string | Parent process for the daemon |
@@ -95,26 +96,19 @@ Official Microsoft Learn documentation for field/column information:
 
 - [ConfigurationChange Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/configurationchange)
 
-## Solutions (4)
+## Solutions (3)
 
 This table is used by the following solutions:
 
-- [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md)
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [NISTSP80053](../solutions/nistsp80053.md)
 - [SOX IT Compliance](../solutions/sox-it-compliance.md)
 
 ---
 
-## Content Items Using This Table (5)
+## Content Items Using This Table (4)
 
-### Workbooks (5)
-
-**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [CybersecurityMaturityModelCertification_CMMCV2](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmcv2-34fb58b0.md) |  |
+### Workbooks (4)
 
 **In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `ConfigChangeType == "Registry"`
 

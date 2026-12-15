@@ -16,12 +16,12 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://www.virustotal.com/gui/contact-us](https://www.virustotal.com/gui/contact-us) |
 | **Categories** | Security - Threat Intelligence |
-| **Version** | 3.3.1 |
+| **Version** | 3.3.2 |
 | **Author** | Google |
 | **First Published** | 2024-10-26 |
-| **Last Updated** | 2026-09-01 |
+| **Last Updated** | 2026-12-10 |
 | **Solution Folder** | [Google Threat Intelligence](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Google%20Threat%20Intelligence) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/virustotalsl1681486227461.azure-sentinel-solution-google) · Popularity: 🟡 Low (44%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/virustotalsl1681486227461.azure-sentinel-solution-google) · Popularity: 🟡 Low (32%) |
 
 This Google Threat Intelligence Solution contains Playbooks that can help enrich incident information with threat information and intelligence for IPs, file hashes and URLs from Google Threat Intelligence. Enriched information can help drive focused investigations in Security Operations.<br><br><b>Important — Custom Connector prerequisite:</b> The Playbooks in this solution depend on the <b>Google Threat Intelligence custom Logic Apps connector</b>, which is <b>not deployed automatically</b> when you install the solution from Content Hub. Before running any of the Playbooks, you must manually deploy the custom connector into the same resource group and region as the Playbooks, using the Deploy to Azure button in the connector's <a href="https://github.com/Azure/Azure-Sentinel/tree/master/Solutions/Google%20Threat%20Intelligence/Playbooks/CustomConnector/GTICustomConnector">readme</a>. Without it, the Playbooks will fail to authenticate to the Google Threat Intelligence API.
 
@@ -142,6 +142,7 @@ This solution includes **37 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                             |
 |-------------|--------------------------------|------------------------------------------------|
+| 3.3.2       | 03-11-2026                     | - Updated **Playbook** *GTI Threat List*: the hourly request now uses the threat list generated 2 hours before the current UTC time (T-2h) as required by the Threat List API, replacing the time zone based offset. <br/>- Added the `WorkspaceName` parameter to the **Playbook** *GTI Threat List* and passed the resolved workspace ID to the *Upload STIX Objects* action. |
 | 3.3.1       | 07-10-2026                     | - Added **Playbook** *GTI Session Assistant*. <br/>- Added `x-tool: ms-sentinel-gti` header to all GTI API calls. |
 | 3.3.0       | 23-07-2026                     | - Added **Data Connector** *GTI Vulnerabilities* (Codeless Connector Framework, Log Ingestion API). <br/>- Added **Parser** *GTIVulnerabilities*, **Analytics Rules**, **Playbooks** and **Workbook** *Google Threat Intelligence*.|
 | 3.2.3       | 04-06-2026                     | - Added **Data Connector** *GTI Relevance System Alerts* (Azure Function App, Log Ingestion API). <br/>- Added **Parser** *GTIRelevanceSystemAlerts*. <br/>- Added **Analytics Rules**: GTI High Relevance Alerts, GTI High & Critical Priority Alerts, GTI Data Leak Alerts, GTI Initial Access Broker Alerts, GTI Insider Threat Alerts, GTI Relevance System Alerts Incident by Alert ID. <br/>- Added Custom **Connector** manual prerequisite for Playbooks. |

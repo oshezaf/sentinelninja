@@ -25,7 +25,7 @@ Reference for NWPacketCaptureNetworkSession table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | DestinationIp | string | IP address of the flow responder. |
@@ -49,7 +49,7 @@ Reference for NWPacketCaptureNetworkSession table in Azure Monitor Logs.
 | SourcePackets | long | Count of observed packets sent from SourceIp. |
 | SourcePayloadBytes | long | Count of data bytes sent from SourceIp, excluding network and transport headers for complete TCP captures. |
 | SourcePort | int | Port number at SourceIp for TCP or UDP traffic. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TcpGracefulCloseObserved | bool | Whether a graceful TCP close was observed. |
 | TcpHandshakeComplete | bool | Whether the captured traffic confirms a completed TCP handshake. |
 | TcpMidstreamStart | bool | Whether capture of this TCP connection began after the connection started. |

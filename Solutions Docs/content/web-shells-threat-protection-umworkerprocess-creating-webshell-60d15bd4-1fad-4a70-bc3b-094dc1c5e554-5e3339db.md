@@ -13,7 +13,7 @@ This query detects unusual file content created by UMWorkerProcess, indicating e
 | **Type** | Hunting Query |
 | **Solution** | [Web Shells Threat Protection](../solutions/web-shells-threat-protection.md) |
 | **ID** | `60d15bd4-1fad-4a70-bc3b-094dc1c5e554` |
-| **Tactics** | Execution, Persistence, Exploit |
+| **Tactics** | Execution, Persistence, InitialAccess |
 | **Required Connectors** | [MicrosoftThreatProtection](../connectors/microsoftthreatprotection.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Web%20Shells%20Threat%20Protection/Hunting%20Queries/umworkerprocess-creating-webshell.yaml) |
 

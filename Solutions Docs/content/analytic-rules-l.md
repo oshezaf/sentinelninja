@@ -1,6 +1,6 @@
 # Analytic Rules - L
 
-**27 analytic rules** starting with 'L'.
+**28 analytic rules** starting with 'L'.
 
 **Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
@@ -31,6 +31,7 @@
 | [Lookout - Critical Smishing and Phishing Alerts (v2)](lookout-lookout-critical-smishing-and-phishing-alerts-v2-7a3e5f9b-4c8d-4a2e-9f1b-6d8e2a4c7f9e-766d3a1e.md) | High | 📦 [Lookout](../solutions/lookout.md) |
 | [Lookout - Device Compliance and Security Status Changes (v2)](lookout-lookout-device-compliance-and-security-status-changes-v2-9c5b6d8f-3a02-4e9b-af4c-2d7e9b1f5a8c-f6dcf4b4.md) | Medium | 📦 [Lookout](../solutions/lookout.md) |
 | [Lookout - High Severity Mobile Threats Detected (v2)](lookout-lookout-high-severity-mobile-threats-detected-v2-8b4a5c7e-2f91-4d8a-9e3b-1c6f8a2d4e9f-6f91a43d.md) | High | 📦 [Lookout](../solutions/lookout.md) |
+| [Lookout - Mobile Threat Defense connector not ingesting data (v2)](lookout-lookout-mobile-threat-defense-connector-not-ingesting-data-v2-8384f1df-d854-45b3-adb4-0d4d3e62c3cc-d8c5b871.md) | Medium | 📦 [Lookout](../solutions/lookout.md) |
 | [Lookout - New Threat events found.](lookout-lookout-new-threat-events-found.-7593cc60-e294-402d-9202-279fb3c7d55f-4c60e079.md) | High | 📦 [Lookout](../solutions/lookout.md) |
 | [LSASS Credential Dumping with Procdump](microsoft-defender-xdr-lsass-credential-dumping-with-procdump-c332b840-61e4-462e-a201-0e2d69bad45d-36f7eb44.md) | High | 📦 [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md) |
 | [Lumen TI domain in DnsEvents](lumen-defender-threat-feed-lumen-ti-domain-in-dnsevents-29bf5bcd-6795-4c79-a91f-aaef5a618bab-3483c267.md) | Medium | 📦 [Lumen Defender Threat Feed](../solutions/lumen-defender-threat-feed.md) |

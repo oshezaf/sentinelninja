@@ -1,6 +1,6 @@
 # Analytic Rules - N
 
-**101 analytic rules** starting with 'N'.
+**103 analytic rules** starting with 'N'.
 
 **Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
@@ -49,6 +49,7 @@
 | [Netskope - WebTransaction Error Detection](netskopev2-netskope-webtransaction-error-detection-66c4cd4c-d391-47e8-b4e6-93e55d86ca9f-9bf88cfb.md) | Medium | 📦 [Netskopev2](../solutions/netskopev2.md) |
 | [Netskope Client - Internet Security disabled by user](netskopev2-netskope-client-internet-security-disabled-by-user-3e9b7d54-2a6c-4f18-b0e5-c7a94d21f6b8-7c9a19fc.md) | Medium | 📦 [Netskopev2](../solutions/netskopev2.md) |
 | [Netskope Client - Private Access disabled by user](netskopev2-netskope-client-private-access-disabled-by-user-8c1f6a2e-4b7d-4e3a-9f21-5d0c7b9e6a41-3f0d1037.md) | Medium | 📦 [Netskopev2](../solutions/netskopev2.md) |
+| [Network appliance serving quantum-vulnerable certificate](qcryptonpqcscanneragent-network-appliance-serving-quantum-vulnerable-certificate-a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d-d11ffd07.md) | High | 📦 [QCryptonPQCScannerAgent](../solutions/qcryptonpqcscanneragent.md) |
 | [Network endpoint to host executable correlation](network-threat-protection-essentials-network-endpoint-to-host-executable-correlation-01f64465-b1ef-41ea-a7f5-31553a11ad43-f4ed06da.md) | Medium | 📦 [Network Threat Protection Essentials](../solutions/network-threat-protection-essentials.md) |
 | [Network Port Sweep from External Network (ASIM Network Session schema)](network-session-essentials-network-port-sweep-from-external-network-asim-network-session-schema-cd8faa84-4464-4b4e-96dc-b22f50c27541-330ca527.md) | High | 📦 [Network Session Essentials](../solutions/network-session-essentials.md) |
 | [NetworkSecurityGroups Alert From Prancer](prancer-pensuiteai-integration-networksecuritygroups-alert-from-prancer-a8babf91-b844-477c-8abf-d31e3df74933-eb7ac46a.md) | High | 📦 [Prancer PensuiteAI Integration](../solutions/prancer-pensuiteai-integration.md) |
@@ -65,9 +66,10 @@
 | [New High Severity Vulnerability Detected Across Multiple Hosts](qualysvm-new-high-severity-vulnerability-detected-across-multiple-hosts-6116dc19-475a-4148-84b2-efe89c073e27-fbfde951.md) | Medium | 📦 [QualysVM](../solutions/qualysvm.md) |
 | [New onmicrosoft domain added to tenant](microsoft-entra-id-new-onmicrosoft-domain-added-to-tenant-4f42b94f-b210-42d1-a023-7fa1c51d969f-9b50862e.md) | Medium | 📦 [Microsoft Entra ID](../solutions/microsoft-entra-id.md) |
 | [New PA, PCA, or PCAS added to Azure DevOps](azuredevopsauditing-new-pa,-pca,-or-pcas-added-to-azure-devops-35ce9aff-1708-45b8-a295-5e9a307f5f17-639b0632.md) | Medium | 📦 [AzureDevOpsAuditing](../solutions/azuredevopsauditing.md) |
+| [New peer connected without PQC - quantum protection not available](qcryptonpqcvpnoverlay-new-peer-connected-without-pqc-quantum-protection-not-available-6f7a8b9c-0d1e-4f2a-3b4c-aabbccddeef6-e38df08e.md) | Informational | 📦 [QCryptonPQCVPNOverlay](../solutions/qcryptonpqcvpnoverlay.md) |
+| [New quantum-vulnerable appliance or internal resource appeared](qcryptonpqcscanneragent-new-quantum-vulnerable-appliance-or-internal-resource-appeared-c3d4e5f6-a7b8-4c9d-0e1f-2a3b4c5d6e7f-13e63990.md) | Informational | 📦 [QCryptonPQCScannerAgent](../solutions/qcryptonpqcscanneragent.md) |
 | [New quantum-vulnerable resource appeared](qcryptonpqcscanner-new-quantum-vulnerable-resource-appeared-9b8c7d6e-5f4a-3b2c-1d0e-9f8a7b6c5d4e-6a180ae7.md) | Informational | 📦 [QCryptonPQCScanner](../solutions/qcryptonpqcscanner.md) |
 | [New service account gained access to IaaS resource](authomize-new-service-account-gained-access-to-iaas-resource-6c17f270-cd56-48cc-9196-1728ffea6538-08838a9a.md) | Informational | 📦 [Authomize](../solutions/authomize.md) |
-| [New Sonrai Ticket](sonraisecurity-new-sonrai-ticket-bcc3362d-b6f9-4de0-b41c-707fafd5a416-2812a685.md) | Medium | 📦 [SonraiSecurity](../solutions/sonraisecurity.md) |
 | [New User Assigned to Privileged Role](microsoft-entra-id-new-user-assigned-to-privileged-role-050b9b3d-53d0-4364-a3da-1b678b8211ec-fad23221.md) | High | 📦 [Microsoft Entra ID](../solutions/microsoft-entra-id.md) |
 | [New user created and added to the built-in administrators group](standalone-content-new-user-created-and-added-to-the-built-in-administrators-group-aa1eff90-29d4-49dc-a3ea-b65199f516db-5300f307.md) | Low | 📄 Standalone Content |
 | [New UserAgent observed in last 24 hours](network-threat-protection-essentials-new-useragent-observed-in-last-24-hours-b725d62c-eb77-42ff-96f6-bdc6745fc6e0-a94f1913.md) | Low | 📦 [Network Threat Protection Essentials](../solutions/network-threat-protection-essentials.md) |
@@ -86,15 +88,15 @@
 | [No traffic on Sensor Detected (Microsoft Defender for IoT)](iototthreatmonitoringwithdefenderforiot-no-traffic-on-sensor-detected-microsoft-defender-for-iot-208c3f5b-3ba2-49b5-9bca-c44e58cd5fd3-d7b2b3ed.md) | High | 📦 [IoTOTThreatMonitoringwithDefenderforIoT](../solutions/iototthreatmonitoringwithdefenderforiot.md) |
 | [Non Domain Controller Active Directory Replication](windows-security-events-non-domain-controller-active-directory-replication-b9d2eebc-5dcb-4888-8165-900db44443ab-b36ed5cd.md) | High | 📦 [Windows Security Events](../solutions/windows-security-events.md) |
 | [Non-admin guest](senservapro-non-admin-guest-9b6558c4-ba23-40ac-b95f-42f8a29a3b35-5eee1e43.md) | Low | 📦 [SenservaPro](../solutions/senservapro.md) |
-| [NordPass - Activity token revocation](nordpass-nordpass-activity-token-revocation-800314a6-759a-4575-93e2-1e080b1d33f9-4469b0a8.md) | Medium | 📦 [NordPass](../solutions/nordpass.md) |
-| [NordPass - Declined invitation](nordpass-nordpass-declined-invitation-283d7506-f3c6-419a-ae9c-d9afe6a15d6d-905a2cf5.md) | Low | 📦 [NordPass](../solutions/nordpass.md) |
-| [NordPass - Deleting items of deleted member](nordpass-nordpass-deleting-items-of-deleted-member-0068dca4-dea0-46a3-a970-655e067a145f-3d5122fd.md) | High | 📦 [NordPass](../solutions/nordpass.md) |
-| [NordPass - Domain data detected in breach](nordpass-nordpass-domain-data-detected-in-breach-e3f2b6c9-df0c-4b36-a376-bb2762e4dbdc-374248c3.md) | High | 📦 [NordPass](../solutions/nordpass.md) |
-| [NordPass - Manual invitation, suspension, or deletion](nordpass-nordpass-manual-invitation,-suspension,-or-deletion-693c5217-e840-427f-9661-3fa0ef266040-050ce107.md) | Medium | 📦 [NordPass](../solutions/nordpass.md) |
-| [NordPass - User data detected in breach](nordpass-nordpass-user-data-detected-in-breach-c4d2eb42-a4ab-4db6-a270-3d2ed7e057a0-7d9dfaf4.md) | High | 📦 [NordPass](../solutions/nordpass.md) |
-| [NordPass - User deletes items in bulk](nordpass-nordpass-user-deletes-items-in-bulk-f72f630f-c890-49fe-b747-80f4fb3b6348-63e3aff5.md) | High | 📦 [NordPass](../solutions/nordpass.md) |
-| [NordPass - User fails authentication](nordpass-nordpass-user-fails-authentication-27b261dc-68f3-489a-944f-bc252e0c1960-90f54b58.md) | High | 📦 [NordPass](../solutions/nordpass.md) |
-| [NordPass - Vault export](nordpass-nordpass-vault-export-c7f14b43-7625-4516-b137-30b7fda65bcf-aff9055e.md) | High | 📦 [NordPass](../solutions/nordpass.md) |
+| [NordPass - Activity token revoked](nordpass-nordpass-activity-token-revoked-800314a6-759a-4575-93e2-1e080b1d33f9-240568f9.md) | Medium | 📦 [NordPass](../solutions/nordpass.md) |
+| [NordPass - Bulk item deletion](nordpass-nordpass-bulk-item-deletion-f72f630f-c890-49fe-b747-80f4fb3b6348-0ae9933e.md) | High | 📦 [NordPass](../solutions/nordpass.md) |
+| [NordPass - Domain found in breach](nordpass-nordpass-domain-found-in-breach-e3f2b6c9-df0c-4b36-a376-bb2762e4dbdc-d950cecb.md) | High | 📦 [NordPass](../solutions/nordpass.md) |
+| [NordPass - Invitation declined](nordpass-nordpass-invitation-declined-283d7506-f3c6-419a-ae9c-d9afe6a15d6d-1433e25a.md) | Low | 📦 [NordPass](../solutions/nordpass.md) |
+| [NordPass - Member data found in breach](nordpass-nordpass-member-data-found-in-breach-c4d2eb42-a4ab-4db6-a270-3d2ed7e057a0-b1f16f4b.md) | High | 📦 [NordPass](../solutions/nordpass.md) |
+| [NordPass - Member status changed](nordpass-nordpass-member-status-changed-693c5217-e840-427f-9661-3fa0ef266040-8e2bdfd1.md) | Medium | 📦 [NordPass](../solutions/nordpass.md) |
+| [NordPass - Repeated login failure](nordpass-nordpass-repeated-login-failure-27b261dc-68f3-489a-944f-bc252e0c1960-bcf05432.md) | High | 📦 [NordPass](../solutions/nordpass.md) |
+| [NordPass - Unassigned items deleted](nordpass-nordpass-unassigned-items-deleted-0068dca4-dea0-46a3-a970-655e067a145f-8e94fc84.md) | High | 📦 [NordPass](../solutions/nordpass.md) |
+| [NordPass - Vault exported](nordpass-nordpass-vault-exported-c7f14b43-7625-4516-b137-30b7fda65bcf-92f8b27b.md) | High | 📦 [NordPass](../solutions/nordpass.md) |
 | [NRT Authentication Methods Changed for VIP Users](microsoft-entra-id-nrt-authentication-methods-changed-for-vip-users-29e99017-e28d-47be-8b9a-c8c711f8a903-12365352.md) | Medium | 📦 [Microsoft Entra ID](../solutions/microsoft-entra-id.md) |
 | [NRT Azure DevOps Audit Stream Disabled](azuredevopsauditing-nrt-azure-devops-audit-stream-disabled-74ed028d-e392-40b7-baef-e69627bf89d1-cfc3503c.md) | High | 📦 [AzureDevOpsAuditing](../solutions/azuredevopsauditing.md) |
 | [NRT Base64 Encoded Windows Process Command-lines](windows-security-events-nrt-base64-encoded-windows-process-command-lines-c3e5dbaa-a540-408c-8b36-68bdfb3df088-bed67057.md) | Medium | 📦 [Windows Security Events](../solutions/windows-security-events.md) |

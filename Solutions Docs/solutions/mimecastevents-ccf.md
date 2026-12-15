@@ -16,7 +16,7 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://www.obrela.com/](https://www.obrela.com/) |
 | **Categories** | Security - Threat Protection |
-| **Version** | 3.0.0 |
+| **Version** | 3.0.1 |
 | **Author** | SecDevOps - secdevops@obrela.com |
 | **First Published** | 2026-07-06 |
 | **Solution Folder** | [MimecastEvents-CCF](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/MimecastEvents-CCF) |
@@ -42,15 +42,22 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`MimecastEvents_CL`](../tables/mimecastevents-cl.md) | [Mimecast Security Events (via Codeless Connector Framework)](../connectors/mimecasteventsccfdefinition.md) | - |
+| [`MimecastEvents_CL`](../tables/mimecastevents-cl.md) | [Mimecast Security Events (via Codeless Connector Framework)](../connectors/mimecasteventsccfdefinition.md) | Workbooks |
 
 ## Content Items
 
-This solution includes **7 content item(s)**:
+This solution includes **8 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Parsers | 7 |
+| Workbooks | 1 |
+
+### Workbooks
+
+| Name | Tables Used |
+|:-----|:------------|
+| [MimecastSecurityEventsDashboard](../content/mimecastevents-ccf-mimecastsecurityeventsdashboard-53af9c53.md) | [`MimecastEvents_CL`](../tables/mimecastevents-cl.md) |
 
 ### Parsers
 
@@ -128,9 +135,10 @@ Derived from the legacy Function App tables' real schemas and sanitized samples:
 
 ## Release Notes
 
-| **Version** | **Date Modified (DD-MM-YYYY)** | **Change History** |
-|-------------|--------------------------------|--------------------|
-| 3.0.0 | 06-07-2026 | Initial release: Mimecast Event Push CCF (Push) data connector, 7 parsers. |
+|**Version**|**Date Modified (DD-MM-YYYY)**|**Change History**|
+|-|-|-|
+|3.0.1|06-11-2026|Added Workbook for Mimecast security events monitoring.|
+|3.0.0|06-07-2026|Initial release: Mimecast Event Push CCF (Push) data connector, 7 parsers.|
 
 ---
 

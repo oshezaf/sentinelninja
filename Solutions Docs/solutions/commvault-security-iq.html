@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.0.7</td>
+  <td style="text-align:left">3.0.8</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -60,7 +60,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-09-03</td>
+  <td style="text-align:left">2026-11-05</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/commvault.microsoft-sentinel-solution-commvaultsecurityiq">Azure Marketplace</a> · Popularity: 🟡 Low (48%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/commvault.microsoft-sentinel-solution-commvaultsecurityiq">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
 </tr>
 </tbody>
 </table>
@@ -180,7 +180,7 @@
 <p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Commvault%20Security%20IQ/README.md">Commvault Security IQ/README.md</a></em></p>
 </blockquote>
 <h1 id="commvault-security-iq---microsoft-sentinel-integration">Commvault Security IQ - Microsoft Sentinel Integration</h1>
-<p>This integration connects Commvault Cloud with Microsoft Sentinel to enable anomaly ingestion, incident creation, investigation, and response through analytic rules, playbooks, and the Commvault Security Investigation Agent.</p>
+<p>This integration connects Commvault Cloud with Microsoft Sentinel to enable threat indicator anomaly ingestion, incident creation, investigation, and response through analytic rules, playbooks, and the Commvault Security Investigation Agent.</p>
 <h2 id="table-of-contents">Table of Contents</h2>
 <ul>
 <li><a href="#overview">Overview</a></li>
@@ -194,9 +194,9 @@
 <h2 id="overview">Overview</h2>
 <p>This solution provides:</p>
 <ul>
-<li><strong>Data Ingestion</strong>: Automated collection of Commvault client anomaly events via the Codeless Connector Framework</li>
-<li><strong>Incident Creation</strong>: Creation of Microsoft Sentinel incidents from Commvault anomaly detections after the analytic rule is created and enabled</li>
-<li><strong>AI-powered Insights</strong>: Use the Commvault Security Investigation Agent in Microsoft Security Copilot to correlate Commvault anomaly events with signals from tools such as CrowdStrike, Netskope, and Palo Alto to validate impact on affected hosts and speed investigation</li>
+<li><strong>Data Ingestion</strong>: Automated collection of Commvault client threat indicator anomaly events via the Codeless Connector Framework</li>
+<li><strong>Incident Creation</strong>: Creation of Microsoft Sentinel incidents from Commvault threat indicator anomaly detections after the analytic rule is created and enabled</li>
+<li><strong>AI-powered Insights</strong>: Use the Commvault Security Investigation Agent in Microsoft Security Copilot to correlate Commvault threat indicator anomaly events with signals from tools such as CrowdStrike, Netskope, and Palo Alto to validate impact on affected hosts and speed investigation</li>
 <li><strong>Incident Response</strong>: Playbook templates for remediation actions such as disabling users, disabling SAML identity providers, and disabling data aging</li>
 </ul>
 <h2 id="prerequisites">Prerequisites</h2>
@@ -216,9 +216,8 @@
 <li><strong>Response automation resources</strong>: A Key Vault and an Automation Account are required only if you deploy and use the included incident response playbooks</li>
 </ul>
 <h2 id="required-azure-resources">Required Azure Resources</h2>
-<p>The <strong>Commvault Security IQ (via Codeless Connector Framework)</strong> data connector collects Commvault anomaly events in Microsoft Sentinel. After you connect the connector, events are available in the <code>CommvaultAlertsCCF_CL</code> table.</p>
+<p>The <strong>Commvault Security IQ (via Codeless Connector Framework)</strong> data connector collects Commvault threat indicator anomaly events in Microsoft Sentinel. After you connect the connector, events are available in the <code>CommvaultAlertsCCF_CL</code> table.</p>
 <p>After you select <strong>Add connector</strong> and click <strong>Connect</strong>, Microsoft Sentinel creates the connector resources and starts polling the Commvault API.</p>
-<p>The included response playbooks have separate prerequisites: they use an Azure Key Vault to retrieve Commvault credentials and an Azure Automation Account to run the remediation runbooks. These resources are not required for CCF data ingestion.</p>
 <p><em>[Content truncated...]</em></p>
 <h2 id="release-notes">Release Notes</h2>
 <table>
@@ -230,6 +229,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.0.8</td>
+  <td>05-10-2026</td>
+  <td>Enhanced <strong>Commvault Security IQ (via Codeless Connector Framework)</strong> data connector with configurable <strong>Ingestion Mode</strong> options: <strong>Incremental (Time Window)</strong> and <strong>All Active Threat Indicator Anomalies (No Time Window)</strong>, and transitioned connector to General Availability. Fixed the CCF poller to send <code>fromTime</code> and <code>toTime</code> as query string parameters in <strong>Incremental (Time Window)</strong> mode.</td>
+</tr>
 <tr>
   <td>3.0.7</td>
   <td>27-08-2026</td>

@@ -14,7 +14,7 @@ Reference for GoogleCloudSCC table in Azure Monitor Logs.
 | **Basic Logs Eligible** | ✓ Yes ([source](https://learn.microsoft.com/azure/azure-monitor/reference/tables-features)) |
 | **Supports Transformations** | ✓ Yes ([source](https://learn.microsoft.com/azure/azure-monitor/reference/tables-features)) |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✓ Yes |
+| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 | **Azure Monitor Tables Reference** | [View Documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/googlecloudscc) |
 | **Azure Monitor Logs Ingestion API** | [View Documentation](https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview) |
 
@@ -25,6 +25,7 @@ Reference for GoogleCloudSCC table in Azure Monitor Logs.
 - [Solutions](#solutions)
 - [Connectors](#connectors)
 - [Content Items](#content-items-using-this-table)
+- [Parsers](#parsers-using-this-table)
 
 ## Schema (9 columns)
 
@@ -33,11 +34,11 @@ Reference for GoogleCloudSCC table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | Findings | dynamic | A Dynamic array of all the findings associated with the resource. |
 | FindingsResource | dynamic | A Dynamic array of the resource that was affected by the security finding. |
 | SourceProperties | dynamic | A map of additional properties about the source of the security finding. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The time at which the security finding was first detected. |
 | Type | string | The name of the table |
@@ -64,7 +65,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (10)
+## Content Items Using This Table (11)
 
 ### Analytic Rules (5)
 
@@ -89,6 +90,22 @@ This table is ingested by the following connectors:
 | [Identify GCP Service Account with Overly Permissive Roles](../content/google-cloud-platform-security-command-center-identify-gcp-service-account-with-overly-permissive-roles-f26cff6f-1a57-4462-a956-162639d14c3f-9e1c9851.md) |  |
 | [Identify GCP User-Managed Service Account Keys](../content/google-cloud-platform-security-command-center-identify-gcp-user-managed-service-account-keys-47375801-ba85-4296-a548-7d748e3c7601-2fe8ed87.md) |  |
 | [Identify Public GCP Storage Buckets](../content/google-cloud-platform-security-command-center-identify-public-gcp-storage-buckets-86b3c2e5-9f44-4f7a-9d2d-2f1a3b4c5d6e-443b5d30.md) |  |
+
+### Workbooks (1)
+
+**In solution [Google Cloud Platform Security Command Center](../solutions/google-cloud-platform-security-command-center.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [GCPSecurityCommandCenter](../content/google-cloud-platform-security-command-center-gcpsecuritycommandcenter-9721ba4c.md) |  |
+
+## Parsers Using This Table (1)
+
+### ASIM Parsers (1)
+
+| Parser | Schema | Product | Selection Criteria |
+|:-------|:-------|:--------|:-------------------|
+| [ASimAlertEventGoogleCloudSCC](../asim/asimalerteventgooglecloudscc.md) | AlertEvent | Google Cloud Security Command Center |  |
 
 ---
 

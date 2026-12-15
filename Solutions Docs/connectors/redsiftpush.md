@@ -19,7 +19,7 @@
 | **Ingestion API** | [Log Ingestion API](../methods/log-ingestion-api.md) — *CCF Push connectors use DCR-based Log Ingestion API* |
 | **Microsoft Learn** | [View on Learn](https://learn.microsoft.com/azure/sentinel/data-connectors-reference#red-sift-events-ccp-push) |
 
-The [Red Sift](https://redsift.com/) connector provides the capability to ingest Red Sift authentication and email forensics events into Microsoft Sentinel using the CCP push model with DCE + DCR.
+The [Red Sift](https://redsift.com/) connector provides the capability to ingest Red Sift authentication, email forensics, OnDMARC source fail, API activity and OnDMARC saved view alert events into Microsoft Sentinel using the CCP push model with DCE + DCR.
 
 ## Tables Ingested
 
@@ -27,8 +27,11 @@ This connector ingests data into the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
+| [`RedSiftApiActivity_CL`](../tables/redsiftapiactivity-cl.md) | ✗ | ✓ | ✗ |
 | [`RedSiftAuth_CL`](../tables/redsiftauth-cl.md) | ✗ | ✓ | ✗ |
 | [`RedSiftEmailForensics_CL`](../tables/redsiftemailforensics-cl.md) | ✗ | ✓ | ✗ |
+| [`RedSiftSavedViewAlert_CL`](../tables/redsiftsavedviewalert-cl.md) | ✗ | ✓ | ✗ |
+| [`RedSiftSourceFail_CL`](../tables/redsiftsourcefail-cl.md) | ✗ | ✓ | ✗ |
 
 > 💡 **Tip:** Tables with Ingestion API support allow data ingestion via the [Azure Monitor Data Collector API](https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview), which also enables custom transformations during ingestion.
 
@@ -67,6 +70,9 @@ Use the following parameters to configure Red Sift to send events to Microsoft S
   > *Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.*
 - **Auth Events Stream Name**: `Custom-RedSiftAuth`
 - **Email Forensics Events Stream Name**: `Custom-RedSiftEmailForensics`
+- **Source Fail Events Stream Name**: `Custom-RedSiftSourceFail`
+- **API Activity Events Stream Name**: `Custom-RedSiftApiActivity`
+- **Saved View Alert Events Stream Name**: `Custom-RedSiftSavedViewAlert`
 
 ---
 

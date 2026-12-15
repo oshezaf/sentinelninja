@@ -19,9 +19,9 @@
 | **Version** | 3.0.1 |
 | **Author** | Synqly |
 | **First Published** | 2026-01-30 |
-| **Last Updated** | 2026-08-31 |
+| **Last Updated** | 2026-11-12 |
 | **Solution Folder** | [SynqlyIntegrationConnector](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SynqlyIntegrationConnector) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/synqlyinc1759267074521.azure-sentinel-solution-synqly-integration) · Popularity: 🔵 Medium (56%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/synqlyinc1759267074521.azure-sentinel-solution-synqly-integration) · Popularity: ⚪ Very Low (0%) |
 
 The Synqly Integration Connector for Microsoft Sentinel enables push-based ingestion of security events and asset entities using ASIM normalization across 13 supported schema types.
 

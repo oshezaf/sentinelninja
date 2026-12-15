@@ -31,7 +31,7 @@
 <tbody>
 <tr>
   <td style="text-align:left"><strong>Supports Transformations</strong></td>
-  <td style="text-align:left">✗ No</td>
+  <td style="text-align:left">✓ Yes</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Ingestion API Supported</strong></td>
@@ -39,7 +39,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Lake-Only Ingestion</strong></td>
-  <td style="text-align:left">✗ No (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
+  <td style="text-align:left">✓ Yes (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -66,62 +66,62 @@
 <tr>
   <td style="text-align:left">CreatedOn</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the privilege was granted.</td>
 </tr>
 <tr>
   <td style="text-align:left">DeletedOn</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the grant was revoked, if it is no longer active.</td>
 </tr>
 <tr>
   <td style="text-align:left">GrantedBy</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Role that issued the grant.</td>
 </tr>
 <tr>
   <td style="text-align:left">GrantedByRoleType</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Type of the role that issued the grant.</td>
 </tr>
 <tr>
   <td style="text-align:left">GrantedOn</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Type of object the privilege applies to, such as TABLE or DATABASE.</td>
 </tr>
 <tr>
   <td style="text-align:left">GrantedTo</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Type of grantee receiving the privilege, such as ROLE or DATABASE_ROLE.</td>
 </tr>
 <tr>
   <td style="text-align:left">GranteeName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Role that received the privilege.</td>
 </tr>
 <tr>
   <td style="text-align:left">GrantOption</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Whether the grantee may grant this privilege on to others.</td>
 </tr>
 <tr>
   <td style="text-align:left">ModifiedOn</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the grant was last modified.</td>
 </tr>
 <tr>
   <td style="text-align:left">Name</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Name of the object the privilege was granted on.</td>
 </tr>
 <tr>
   <td style="text-align:left">ObjectInstance</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Instance of the object the privilege applies to.</td>
 </tr>
 <tr>
   <td style="text-align:left">Privilege</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Privilege conferred by the grant, such as SELECT or OWNERSHIP.</td>
 </tr>
 <tr>
   <td style="text-align:left">SnowflakeAccountIdentifier</td>
@@ -131,17 +131,17 @@
 <tr>
   <td style="text-align:left">TableCatalog</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Database containing the object the privilege was granted on.</td>
 </tr>
 <tr>
   <td style="text-align:left">TableSchema</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Schema containing the object the privilege was granted on.</td>
 </tr>
 <tr>
   <td style="text-align:left">TimeGenerated</td>
   <td style="text-align:left">datetime</td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left">Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time.</td>
 </tr>
 </tbody>
 </table>

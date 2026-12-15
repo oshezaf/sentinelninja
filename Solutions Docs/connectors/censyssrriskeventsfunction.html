@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ Censys Supplier Risk using Azure Functions &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#connectors" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="censys-supplier-risk">⚠️ Censys Supplier Risk (using Azure Functions)</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Censys.svg" alt="" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Connector ID</strong></td>
+  <td style="text-align:left"><code>CensysSRRiskEventsFunction</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">Censys</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Used in Solutions</strong></td>
+  <td style="text-align:left"><a href="../solutions/censys-supplier-risk.html">Censys Supplier Risk</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Collection Method</strong></td>
+  <td style="text-align:left"><a href="../methods/azure-function.html">Azure Function</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Connector Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Censys%20Supplier%20Risk/Data%20Connectors/CensysRiskEventsFunctionConnector/CensysSR_RiskEvents_FunctionApp.json">CensysSR_RiskEvents_FunctionApp.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Ingestion API</strong></td>
+  <td style="text-align:left"><a href="../methods/log-ingestion-api.html">Log Ingestion API</a> — <em>Sibling ARM template declares DCR / Log Ingestion API resources</em></td>
+</tr>
+</tbody>
+</table>
+<p>The Censys Supplier Risk data connector brings the Censys risk-events change feed (<code>/v1/supplychains/default/risk-events</code>) into Microsoft Sentinel using Azure Functions and the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Logs Ingestion API</a>. The function runs on a schedule and remembers the <code>inserted_at</code> and <code>id</code> of the last event it ingested, so each run continues where the previous one stopped. Events are written to the table <code>CensysRiskEvents_CL</code> through a data collection endpoint and a data collection rule that the deployment template creates. Suppliers and risks can be selected by name; the connector keeps the supplier names and risk names with their ids in storage tables.</p>
+<h2 id="tables-ingested">Tables Ingested</h2>
+<p>This connector ingests data into the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/censysriskevents-cl.html"><code>CensysRiskEvents_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>Tip:</strong> Tables with Ingestion API support allow data ingestion via the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Data Collector API</a>, which also enables custom transformations during ingestion.</p>
+</blockquote>
+<h2 id="permissions">Permissions</h2>
+<p><strong>Resource Provider Permissions:</strong></p>
+<ul>
+<li><strong>Workspace</strong> (Workspace): read and write permissions on the workspace are required.</li>
+</ul>
+<p><strong>Custom Permissions:</strong></p>
+<ul>
+<li><strong>Microsoft.Web/sites permissions</strong>: Read and write permissions to Azure Functions to create a Function App is required. <a href="https://docs.microsoft.com/azure/azure-functions/">See the documentation to learn more about Azure Functions</a>.</li>
+<li><strong>REST API Credentials/permissions</strong>: A Censys personal access token and the Censys Organization ID are required. Users on Starter, Search, and Core plans need the API Access role. <a href="https://accounts.censys.io/settings/personal-access-tokens">Create a token</a>.</li>
+<li><strong>Microsoft Entra application</strong>: An app registration with a client secret is required. Permission to create role assignments on the data collection rule (Owner or User Access Administrator) is required to give the application the Monitoring Metrics Publisher role.</li>
+</ul>
+<h2 id="setup-instructions">Setup Instructions</h2>
+<blockquote>
+<p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
+</blockquote>
+<blockquote>
+<p><strong>NOTE:</strong> This connector uses Azure Functions to connect to the Censys API to pull risk events into Microsoft Sentinel using the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Logs Ingestion API</a>. The deployment template creates the table CensysRiskEvents_CL, a data collection endpoint and a data collection rule in the workspace. A second function, CensysSRSuppliersAndRisks, keeps the lists of supplier names and risk names, with their ids, in storage tables of the Function App (nothing is sent to Microsoft Sentinel), so supplier names and risk names can be used as an input. This might result in additional data ingestion costs. Check the <a href="https://azure.microsoft.com/pricing/details/functions/">Azure Functions pricing page</a> for details.</p>
+</blockquote>
+<blockquote>
+<p><strong>(Optional Step)</strong> Securely store the Censys API token and the client secret in Azure Key Vault. Azure Key Vault provides a secure mechanism to store and retrieve key values. <a href="https://docs.microsoft.com/azure/app-service/app-service-key-vault-references">Follow these instructions</a> to use Azure Key Vault with an Azure Function App.</p>
+</blockquote>
+<p><strong>STEP 1 - Steps to Create/Get a Censys Personal Access Token and Organization ID</strong></p>
+<p>Follow these instructions to get the values needed by this connector:</p>
+<ol>
+<li>Sign in to Censys and open <a href="https://accounts.censys.io/settings/personal-access-tokens">Personal access tokens</a>.</li>
+<li>Create a personal access token. Users on Starter, Search, and Core plans need the <strong>API Access</strong> role.</li>
+<li>Copy the token. It is shown only once.</li>
+<li>Copy the <strong>Organization ID</strong> (UUID) of the Censys organization you want to collect risk events for.</li>
+</ol>
+<p><strong>STEP 2 - Get the name of the Log Analytics workspace</strong></p>
+<p>The deployment template creates the table, the data collection endpoint and the data collection rule in the workspace of Microsoft Sentinel, so deploy it in the resource group of that workspace. You need the <strong>name</strong> of the workspace (workspace Overview page).</p>
+<p><strong>STEP 3 - App Registration steps for the Application in Microsoft Entra ID</strong></p>
+<p>This integration requires an App registration in the Azure portal. Follow the steps in this section to create a new application in Microsoft Entra ID:</p>
+<ol>
+<li>Sign in to the <a href="https://portal.azure.com/">Azure portal</a>.</li>
+<li>Search for and select <strong>Microsoft Entra ID</strong>.</li>
+<li>Under <strong>Manage</strong>, select <strong>App registrations &gt; New registration</strong>.</li>
+<li>Enter a display <strong>Name</strong> for your application.</li>
+<li>Select <strong>Register</strong> to complete the initial app registration.</li>
+<li>When registration finishes, the Azure portal displays the app registration's Overview pane. You see the <strong>Application (client) ID</strong> and <strong>Tenant ID</strong>. The client ID and Tenant ID are required as configuration parameters for the execution of the Censys SR data connector.</li>
+</ol>
+<blockquote>
+<p><strong>Reference link:</strong> <a href="https://learn.microsoft.com/azure/active-directory/develop/quickstart-register-app">https://learn.microsoft.com/azure/active-directory/develop/quickstart-register-app</a></p>
+</blockquote>
+<p><strong>STEP 4 - Add a client secret for application in Microsoft Entra ID</strong></p>
+<p>Sometimes called an application password, a client secret is a string value required for the execution of the Censys SR data connector. Follow the steps in this section to create a new Client Secret:</p>
+<ol>
+<li>In the Azure portal, in <strong>App registrations</strong>, select your application.</li>
+<li>Select <strong>Certificates &amp; secrets &gt; Client secrets &gt; New client secret</strong>.</li>
+<li>Add a description for your client secret.</li>
+<li>Select an expiration for the secret or specify a custom lifetime. Limit is 24 months.</li>
+<li>Select <strong>Add</strong>.</li>
+<li><em>Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.</em> The secret value is required as configuration parameter for the execution of the Censys SR data connector.</li>
+</ol>
+<blockquote>
+<p><strong>Reference link:</strong> <a href="https://learn.microsoft.com/azure/active-directory/develop/quickstart-register-app#add-a-client-secret">https://learn.microsoft.com/azure/active-directory/develop/quickstart-register-app#add-a-client-secret</a></p>
+</blockquote>
+<p><strong>STEP 5 - Get Object ID of your application in Microsoft Entra ID</strong></p>
+<p>After creating your app registration, follow the steps in this section to get Object ID:</p>
+<ol>
+<li>Go to <strong>Microsoft Entra ID</strong>.</li>
+<li>Select <strong>Enterprise applications</strong> from the left menu.</li>
+<li>Find your newly created application in the list (you can search by the name you provided).</li>
+<li>Click on the application.</li>
+<li>On the overview page, copy the <strong>Object ID</strong>. This is the <strong>Azure_Entra_Object_Id</strong> needed for your ARM template role assignment. The template gives this application the <strong>Monitoring Metrics Publisher</strong> role on the data collection rule, so no other role needs to be assigned.</li>
+</ol>
+<p><strong>STEP 6 - Choose ONE from the following two deployment options to deploy the connector and the associated Azure Function</strong></p>
+<blockquote>
+<p><strong>IMPORTANT:</strong> Before deploying the Censys SR data connector, have the Censys API token, the organization ID, the workspace name and the Azure credentials (client ID, client secret, tenant ID, object ID) ready.</p>
+</blockquote>
+<p><strong>7. Option 1 - Azure Resource Manager (ARM) Template</strong></p>
+<p>Use this method for automated deployment of the Censys SR connector.</p>
+<ol>
+<li><p>Click the <strong>Deploy to Azure</strong> button below.</p>
+<p><a href="https://aka.ms/sentinel-CensysSRRiskEventsFunction-azuredeploy"><img src="https://aka.ms/deploytoazurebutton" alt="Deploy To Azure" /></a></p>
+</li>
+<li><p>Select the preferred <strong>Subscription</strong> and <strong>Resource Group</strong>. Use the resource group of the Log Analytics workspace of Microsoft Sentinel.</p>
+</li>
+<li><p>Enter the below information :</p>
+<p>a. <strong>Censys SR Function Name</strong> - Name prefix of the Azure Function App to be created, up to 10 characters. Default is CensysSR.</p>
+<p>b. <strong>Censys Api Key</strong> - Enter your Censys personal access token.</p>
+<p>c. <strong>Censys Organization Id</strong> - Enter the UUID of the Censys organization to collect risk events for, for example 00000000-0000-0000-0000-000000000000.</p>
+<p>d. <strong>Censys Start Date Time</strong> - Optional. UTC time to start collecting from, in the form 2026-10-01T00:00:00Z. It must not be in the future. Leave empty for full history (all events Censys still retains).</p>
+<p>e. <strong>Censys Supplier Names</strong> - Optional. Names of the suppliers to collect risk events for, separated by an asterisk (<em>). For example: OpenAI</em>Harvey*Acme, Inc. Names are not case-sensitive and can be picked from the Censys Supplier Risk UI. Names that are not found among your suppliers are skipped with a warning. Leave empty to collect all suppliers. A change applies from the next run and continues from the current position, so avoid changing it often. Maximum 500 characters.</p>
+<p>f. <strong>Censys Risk Names</strong> - Optional. Names of the risks to collect risk events for, separated by an asterisk (<em>). For example: Log4Shell</em>Exposed Redis. Names are not case-sensitive and must match the risk name shown in the Censys Supplier Risk UI. Names that are not found among the risks of your supply chain are skipped with a warning. Leave empty to collect all risks. A change applies from the next run and continues from the current position, so avoid changing it often. Maximum 500 characters.</p>
+<p>g. <strong>Censys Change Types</strong> - Optional. Comma-separated change types: opened, resolved, reopened. Other values stop the run with an error. Leave empty for all.</p>
+<p>h. <strong>Censys Severity</strong> - Optional. Comma-separated severities: CRITICAL, HIGH, MEDIUM, LOW. Other values stop the run with an error. Leave empty for all.</p>
+<p>i. <strong>Censys Rapid Response</strong> - Optional. Select true for rapid response findings only, false to exclude them. Leave empty for both.</p>
+<p>j. <strong>Azure_Client_Id</strong> - Enter the Azure client ID of the app registration you created.</p>
+<p>k. <strong>Azure_Client_Secret</strong> - Enter the client secret you created for the app registration.</p>
+<p>l. <strong>Azure_Tenant_Id</strong> - Enter the Azure tenant ID of your Microsoft Entra ID.</p>
+<p>m. <strong>Azure_Entra_Object_Id</strong> - Enter the object ID of your Microsoft Entra app (Enterprise application).</p>
+<p>n. <strong>WorkspaceName</strong> - Name of the Log Analytics workspace of Microsoft Sentinel. The deployment creates the table CensysRiskEvents_CL, a data collection endpoint and a data collection rule in it.</p>
+<p>o. <strong>Location</strong> - Region of the data collection endpoint and rule. It must be the region of the workspace. Default is the region of the resource group.</p>
+<p>p. <strong>Censys Risk Events Table Name</strong> - Name of the table in the workspace that the risk events are written to. Default is CensysRiskEvents_CL (the suffix _CL is added, or corrected, when it is missing or in another case). Maximum 52 characters. Warning: the parser, the workbook, the analytic rule and the connector status check of this solution read CensysRiskEvents_CL. If you use another name, update these resources to read the new table.</p>
+<p>q. <strong>Censys Risk Events Collection Schedule</strong> - Please enter a valid Quartz cron-expression, for example 0 */10 * * * *. <strong>Warning:</strong> keep the frequency at least 10 minutes for a better experience. Default is 0 */10 * * * * (every 10 minutes).</p>
+<p>r. <strong>Censys Supplier and Risk List Refresh Schedule</strong> - Quartz cron-expression for how often the function that refreshes the lists of supplier names and risk names with their ids runs, for example 0 */30 * * * *. It also runs once when the app starts. <strong>Warning:</strong> keep the frequency at least 10 minutes for a better experience. Default is every 30 minutes.</p>
+<p>s. <strong>AppInsightsWorkspaceResourceID</strong> - Use 'Log Analytic Workspace &gt; Properties' blade having 'Resource ID' property value. This is a fully qualified resource ID which is in format '/subscriptions/{subscription-id}/resourceGroups/{resource-group-name}/providers/Microsoft.OperationalInsights/workspaces/{workspace-name}'.</p>
+<p>t. <strong>Censys SR Function Log Level</strong> - Select log level or log severity value from DEBUG, INFO, ERROR. By default it is set to INFO.</p>
+</li>
+<li><p>Mark the checkbox labeled <strong>I agree to the terms and conditions stated above</strong>.</p>
+</li>
+<li><p>Click <strong>Purchase</strong> to deploy.</p>
+</li>
+</ol>
+<p><strong>8. Option 2 - Manual Deployment of Azure Functions</strong></p>
+<p>Use the following step-by-step instructions to deploy the Censys SR data connector manually with Azure Functions (Deployment via Visual Studio Code).</p>
+<p><strong>1. Deploy a Function App</strong></p>
+<blockquote>
+<p><strong>NOTE:</strong> You will need to <a href="https://docs.microsoft.com/azure/azure-functions/functions-create-first-function-python#prerequisites">prepare VS code</a> for Azure function development.</p>
+</blockquote>
+<ol>
+<li><p>Download the <a href="https://aka.ms/sentinel-CensysSR100-functionapp">Azure Function App</a> file. Extract archive to your local development computer.</p>
+</li>
+<li><p>Start VS Code. Choose File in the main menu and select Open Folder.</p>
+</li>
+<li><p>Select the top level folder from extracted files.</p>
+</li>
+<li><p>Choose the Azure icon in the Activity bar, then in the <strong>Azure: Functions</strong> area, choose the <strong>Deploy to function app</strong> button.
+If you aren't already signed in, choose the Azure icon in the Activity bar, then in the <strong>Azure: Functions</strong> area, choose <strong>Sign in to Azure</strong>
+If you're already signed in, go to the next step.</p>
+</li>
+<li><p>Provide the following information at the prompts:</p>
+<p>a. <strong>Select folder:</strong> Choose a folder from your workspace or browse to one that contains your function app.</p>
+<p>b. <strong>Select Subscription:</strong> Choose the subscription to use.</p>
+<p>c. Select <strong>Create new Function App in Azure</strong> (Don't choose the Advanced option)</p>
+<p>d. <strong>Enter a globally unique name for the function app:</strong> Type a name that is valid in a URL path. The name you type is validated to make sure that it's unique in Azure Functions. (e.g. CensysSRXXXXX).</p>
+<p>e. <strong>Select a runtime:</strong> Choose Python 3.14 (the packages in the zip are built for it).</p>
+<p>f. Select a location for new resources. For better performance and lower costs choose the same <a href="https://azure.microsoft.com/regions/">region</a> where Microsoft Sentinel is located.</p>
+</li>
+<li><p>Deployment will begin. A notification is displayed after your function app is created and the deployment package is applied.</p>
+</li>
+<li><p>Go to Azure Portal for the Function App configuration.</p>
+</li>
+<li><p>In the Function App, enable the system-assigned managed identity if you want to use it for the function app storage.</p>
+</li>
+<li><p>The manual method needs the table CensysRiskEvents_CL, a data collection endpoint and a data collection rule. Deploy the template of Option 1 once to create them, or create them yourself.</p>
+</li>
+<li><p>Give the Microsoft Entra application the <strong>Monitoring Metrics Publisher</strong> role on the data collection rule: open the rule, select <strong>Access control (IAM) &gt; Add role assignment</strong>, choose the role and select your application.</p>
+</li>
+</ol>
+<p><strong>2. Configure the Function App</strong></p>
+<ol>
+<li><p>In the Function App, select the Function App Name and select <strong>Configuration</strong>.</p>
+</li>
+<li><p>In the <strong>Application settings</strong> tab, select <strong>+ New application setting</strong>.</p>
+</li>
+<li><p>Add each of the following application settings individually, with their respective values (case-sensitive):</p>
+<p>a. <strong>CensysApiToken</strong> - Enter your Censys personal access token.</p>
+<p>b. <strong>OrganizationId</strong> - Enter the UUID of the Censys organization, for example 00000000-0000-0000-0000-000000000000.</p>
+<p>c. <strong>InitialStartTime</strong> - Optional. UTC start time in the form 2026-10-01T00:00:00Z. It must not be in the future. Leave empty for all events Censys still retains.</p>
+<p>d. <strong>SupplierNames</strong> - Optional. Supplier names separated by an asterisk (<em>), for example OpenAI</em>Harvey*Acme, Inc. Pick the names from the Censys Supplier Risk UI. Maximum 500 characters.</p>
+<p>e. <strong>RiskNames</strong> - Optional. Risk names separated by an asterisk (<em>), for example Log4Shell</em>Exposed Redis. Pick the names from the Censys Supplier Risk UI. Maximum 500 characters.</p>
+<p>f. <strong>ChangeTypes</strong> - Optional. Comma-separated: opened, resolved, reopened. Other values stop the run with an error.</p>
+<p>g. <strong>Severity</strong> - Optional. Comma-separated: CRITICAL, HIGH, MEDIUM, LOW. Other values stop the run with an error.</p>
+<p>h. <strong>RapidResponse</strong> - Optional. true or false.</p>
+<p>i. <strong>AZURE_CLIENT_ID</strong> - Azure Client Id of your Microsoft Entra app.</p>
+<p>j. <strong>AZURE_CLIENT_SECRET</strong> - Client secret of your Microsoft Entra app.</p>
+<p>k. <strong>AZURE_TENANT_ID</strong> - Azure Tenant Id of your Microsoft Entra ID.</p>
+<p>l. <strong>AZURE_DATA_COLLECTION_ENDPOINT</strong> - Logs ingestion URL of the data collection endpoint created for this connector (Monitor &gt; Data Collection Endpoints &gt; the endpoint &gt; Logs Ingestion).</p>
+<p>m. <strong>AZURE_DATA_COLLECTION_RULE_ID</strong> - Immutable ID of the data collection rule created for this connector (Monitor &gt; Data Collection Rules &gt; the rule &gt; JSON View &gt; immutableId).</p>
+<p>n. <strong>StreamName</strong> - Input stream of that data collection rule, Custom-CensysRiskEvents_CL.</p>
+<p>o. <strong>SCOPE</strong> - https://monitor.azure.com/.default</p>
+<p>p. <strong>Schedule</strong> - Quartz cron-expression, for example 0 */10 * * * *. <strong>Warning:</strong> keep the frequency at least 10 minutes for a better experience. Default is 0 */10 * * * *.</p>
+<p>q. <strong>SuppliersAndRisksSchedule</strong> - Quartz cron-expression of the function that refreshes the supplier names and risk names with their ids. <strong>Warning:</strong> keep the frequency at least 10 minutes for a better experience. Default is 0 */30 * * * *.</p>
+<p>r. <strong>LogLevel</strong> - DEBUG, INFO or ERROR. Default is INFO.</p>
+</li>
+<li><p>Once all application settings have been entered, click <strong>Save</strong>.</p>
+</li>
+</ol>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: [Censys Supplier Risk\Data Connectors\CensysRiskEventsFunctionConnector\README.md](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Censys Supplier Risk\Data Connectors\CensysRiskEventsFunctionConnector\README.md)</em></p>
+</blockquote>
+<h1 id="censys-supplier-risk-data-connector">Censys Supplier Risk Data Connector</h1>
+<ul>
+<li><a href="#Introduction">Introduction</a></li>
+<li><a href="#Description">Description</a></li>
+<li><a href="#Folders">Folders</a></li>
+<li><a href="#Prerequisites">Prerequisites</a></li>
+<li><a href="#Configuration">Configuration</a></li>
+<li><a href="#Installing-for-the-users">Installing for the users</a></li>
+<li><a href="#Installing-for-testing">Installing for testing</a></li>
+</ul>
+<h2 id="introduction">Introduction<a name="Introduction"></a></h2>
+<p>This folder contains the Azure function time trigger code for Censys Supplier Risk Data Connector. The connector will run periodically and ingest the Censys risk events into the Microsoft Sentinel logs custom table <code>CensysRiskEvents_CL</code>.</p>
+<h2 id="description">Description<a name="Description"></a></h2>
+<p>The <a href="https://censys.com/">Censys</a> Supplier Risk Data Connector brings the risk events of the Censys Supplier Risk change feed (<code>/v1/supplychains/default/risk-events</code>) into Microsoft Sentinel. Each event is one state change (opened, resolved or reopened) of a risk on an asset of one of your suppliers.</p>
+<ul>
+<li>The events are sent to the table <code>CensysRiskEvents_CL</code> with the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Logs Ingestion API</a>, through a data collection endpoint and a data collection rule that the deployment template creates.</li>
+<li>The connector saves the position of the last ingested event after every page, so each run continues where the previous one stopped.</li>
+<li>Suppliers and risks can be selected by name. A second function keeps the supplier names and risk names, with their ids, in storage tables of the Function App (nothing from it is sent to Microsoft Sentinel).</li>
+<li>The solution parsers <code>CensysRiskEvents</code> (one row per event) and <code>CensysRisks</code> (the current state of each risk) read the table.</li>
+</ul>
+<h2 id="folders">Folders<a name="Folders"></a></h2>
+<ol>
+<li><code>CensysRiskEventsFunctionConnector/</code> - This contains the package, requirements, ARM JSON file, connector page template JSON, and other dependencies.</li>
+<li><code>CensysSRRiskEvents/</code> - This contains the Azure function source code to ingest the data of below mentioned endpoint.<ul>
+<li>Risk events (<code>/v1/supplychains/default/risk-events</code>)</li>
+</ul>
+</li>
+<li><code>CensysSRSuppliersAndRisks/</code> - This contains the Azure function source code that keeps the names and ids of the suppliers and risks in storage tables, to be used by the <code>SupplierNames</code> and <code>RiskNames</code> inputs. It reads the below mentioned endpoints.<ul>
+<li>Suppliers (<code>/v1/supplychains/default/suppliers</code>)</li>
+<li>Risks (<code>/v1/supplychains/default/risks</code>)</li>
+</ul>
+</li>
+<li><code>SharedCode/</code> - This contains the constants, logger, exceptions, Censys API client, checkpoint, input validation, supplier and risk lookup and Logs Ingestion code used in each azure function.</li>
+</ol>
+<h2 id="prerequisites">Prerequisites<a name="Prerequisites"></a></h2>
+<ol>
+<li>A Censys personal access token and the Censys Organization ID are required. Users on Starter, Search, and Core plans need the <strong>API Access</strong> role. See the documentation to <a href="https://accounts.censys.io/settings/personal-access-tokens">create a token</a>.</li>
+<li>A Microsoft Entra application (app registration) with a client secret is required. The deployment template gives it the <strong>Monitoring Metrics Publisher</strong> role on the data collection rule.</li>
+<li>Read and write permissions on the Log Analytics workspace of Microsoft Sentinel, and permission to create a Function App and role assignments in its resource group.</li>
+</ol>
+<p>The Function App runs on the Flex Consumption plan (Linux, Python 3.14). Azure Government is not supported.</p>
+<h2 id="configuration">Configuration<a name="Configuration"></a></h2>
+<h3 id="step-1---steps-to-createget-a-censys-personal-access-token-and-organization-id">STEP 1 - Steps to Create/Get a Censys Personal Access Token and Organization ID</h3>
+<p>Follow these instructions to get the values needed by this connector:</p>
+<ol>
+<li>Sign in to Censys and open <a href="https://accounts.censys.io/settings/personal-access-tokens">Personal access tokens</a>.</li>
+<li>Create a personal access token. Users on Starter, Search, and Core plans need the <strong>API Access</strong> role.</li>
+<li>Copy the token. It is shown only once.</li>
+<li>Copy the <strong>Organization ID</strong> (UUID) of the Censys organization you want to collect risk events for.</li>
+</ol>
+<p>Supplier names and risk names, used by the optional filters, can be picked from the Censys Supplier Risk UI.</p>
+<h3 id="step-2---get-the-name-of-the-log-analytics-workspace">STEP 2 - Get the name of the Log Analytics workspace</h3>
+<p>The deployment template creates the table, the data collection endpoint and the data collection rule in the workspace of Microsoft Sentinel, so deploy it in the resource group of that workspace. You need the <strong>name</strong> of the workspace (workspace Overview page).</p>
+<h3 id="step-3---app-registration-steps-for-the-application-in-microsoft-entra-id">STEP 3 - App Registration steps for the Application in Microsoft Entra ID</h3>
+<p>This integration requires an App registration in the Azure portal. Follow the steps in this section to create a new application in Microsoft Entra ID:</p>
+<ol>
+<li>Sign in to the Azure portal.</li>
+<li>Search for and select Microsoft Entra ID.</li>
+<li>Under Manage, select App registrations &gt; New registration.</li>
+<li>Enter a display Name for your application.</li>
+<li>Select Register to complete the initial app registration.</li>
+<li>When registration finishes, the Azure portal displays the app registration's Overview pane. You see the Application (client) ID and Tenant ID. The client ID and Tenant ID are required as configuration parameters for the execution of Censys Supplier Risk Data Connector.</li>
+</ol>
+<ul>
+<li>Reference link: https://learn.microsoft.com/azure/active-directory/develop/quickstart-register-app</li>
+</ul>
+<h3 id="step-4---add-a-client-secret-for-application-in-microsoft-entra-id">STEP 4 - Add a client secret for application in Microsoft Entra ID</h3>
+<p>Sometimes called an application password, a client secret is a string value required for the execution of Censys Supplier Risk Data Connector. Follow the steps in this section to create a new Client Secret:</p>
+<ol>
+<li>In the Azure portal, in App registrations, select your application.</li>
+<li>Select Certificates &amp; secrets &gt; Client secrets &gt; New client secret.</li>
+<li>Add a description for your client secret.</li>
+<li>Select an expiration for the secret or specify a custom lifetime. Limit is 24 months.</li>
+<li>Select Add.</li>
+<li>Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page. The secret value is required as configuration parameter for the execution of Censys Supplier Risk Data Connector.</li>
+</ol>
+<ul>
+<li>Reference link: https://learn.microsoft.com/azure/active-directory/develop/quickstart-register-app#add-a-client-secret</li>
+</ul>
+<h3 id="step-5---get-object-id-of-your-application-in-microsoft-entra-id">STEP 5 - Get Object ID of your application in Microsoft Entra ID</h3>
+<p>After creating your app registration, follow the steps in this section to get the Object ID:</p>
+<ol>
+<li>Go to Microsoft Entra ID.</li>
+<li>Select Enterprise applications from the left menu.</li>
+<li>Find your newly created application in the list (you can search by the name you provided).</li>
+<li>Click on the application.</li>
+<li>On the overview page, copy the Object ID. This is the <strong>Azure_Entra_Object_Id</strong> needed for the ARM template role assignment. The template gives this application the <strong>Monitoring Metrics Publisher</strong> role on the data collection rule, so no other role needs to be assigned.</li>
+</ol>
+<h2 id="installing-for-the-users">Installing for the users<a name="Installing-for-the-users"></a></h2>
+<p>After the solution is published, we can find the connector in the connector gallery of Microsoft Sentinel among other connectors in Data connectors section of Microsoft Sentinel.</p>
+<p>i. Go to Microsoft Sentinel -&gt; Data Connectors</p>
+<p>ii. Click on the Censys Supplier Risk (using Azure Functions), connector page will open.</p>
+<p>iii. Click on Deploy to Azure</p>
+<p><a href="https://aka.ms/sentinel-CensysSRRiskEventsFunction-azuredeploy"><img src="https://aka.ms/deploytoazurebutton" alt="Deploy To Azure" /></a></p>
+<p>It will lead to a custom deployment page where user need to select <strong>Subscription</strong> and <strong>Resource Group</strong> (use the resource group of the Log Analytics workspace of Microsoft Sentinel).
+And need to enter below information to configure Censys Supplier Risk Data Connector.</p>
+<table>
+<thead>
+<tr>
+  <th>User Inputs</th>
+  <th>Default Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Censys SR Function Name</td>
+  <td>CensysSR (name prefix, up to 10 characters)</td>
+</tr>
+<tr>
+  <td>Censys Api Key</td>
+  <td>None</td>
+</tr>
+<tr>
+  <td>Censys Organization Id</td>
+  <td>None</td>
+</tr>
+<tr>
+  <td>Censys Start Date Time</td>
+  <td>Empty (all events Censys still retains)</td>
+</tr>
+<tr>
+  <td>Censys Supplier Names</td>
+  <td>Empty (all suppliers)</td>
+</tr>
+<tr>
+  <td>Censys Risk Names</td>
+  <td>Empty (all risks)</td>
+</tr>
+<tr>
+  <td>Censys Change Types</td>
+  <td>Empty (opened, resolved and reopened)</td>
+</tr>
+<tr>
+  <td>Censys Severity</td>
+  <td>Empty (all severities)</td>
+</tr>
+<tr>
+  <td>Censys Rapid Response</td>
+  <td>Empty (both)</td>
+</tr>
+<tr>
+  <td>Azure_Client_Id</td>
+  <td>None</td>
+</tr>
+<tr>
+  <td>Azure_Client_Secret</td>
+  <td>None</td>
+</tr>
+<tr>
+  <td>Azure_Tenant_Id</td>
+  <td>None</td>
+</tr>
+<tr>
+  <td>Azure_Entra_Object_Id</td>
+  <td>None</td>
+</tr>
+<tr>
+  <td>WorkspaceName</td>
+  <td>None</td>
+</tr>
+<tr>
+  <td>Location</td>
+  <td>Location of the resource group</td>
+</tr>
+<tr>
+  <td>Censys Risk Events Table Name</td>
+  <td>CensysRiskEvents_CL</td>
+</tr>
+<tr>
+  <td>Censys Risk Events Collection Schedule</td>
+  <td>0 */10 * * * *</td>
+</tr>
+<tr>
+  <td>Censys Supplier and Risk List Refresh Schedule</td>
+  <td>0 */30 * * * *</td>
+</tr>
+<tr>
+  <td>AppInsightsWorkspaceResourceID</td>
+  <td>None</td>
+</tr>
+<tr>
+  <td>Censys SR Function Log Level</td>
+  <td>INFO</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Censys Start Date Time:</strong> UTC time to start collecting from, for example <code>2026-10-01T00:00:00Z</code>. It must not be in the future.</li>
+<li><strong>Censys Supplier Names / Censys Risk Names:</strong> names separated by an asterisk (*), for example <code>OpenAI*Harvey*Acme, Inc.</code> or <code>Log4Shell*Exposed Redis</code>. Pick the names from the Censys Supplier Risk UI. Names are not case-sensitive and the maximum is 500 characters. A name that is not found is skipped with a warning in the log. If none of the names of a setting is found, nothing is collected in that run and the next run tries again.</li>
+<li><strong>Censys Change Types:</strong> comma-separated <code>opened</code>, <code>resolved</code>, <code>reopened</code>. <strong>Censys Severity:</strong> comma-separated <code>CRITICAL</code>, <code>HIGH</code>, <code>MEDIUM</code>, <code>LOW</code>. <strong>Censys Rapid Response:</strong> <code>true</code> for rapid response findings only, <code>false</code> to exclude them.</li>
+<li>A wrong value in an input stops the run with an error that names the input, and nothing is sent. A change of a filter applies from the next run and continues from the current position, so avoid changing the filters often.</li>
+<li><strong>Warning:</strong> keep the frequency of both schedules at least 10 minutes for a better experience. The schedules are NCRONTAB expressions with six fields (second, minute, hour, day, month, day of week).</li>
+</ul>
+<p>The template creates the table <code>CensysRiskEvents_CL</code>, a data collection endpoint, a data collection rule, the Application Insights component, the storage account and the Function App.</p>
+<p>The connector should start ingesting the data into the logs at every time interval specified in Censys Risk Events Collection Schedule during configuration. The function that refreshes the supplier and risk lists runs once when the app starts and then at every time interval specified in Censys Supplier and Risk List Refresh Schedule.</p>
+<h2 id="installing-for-testing">Installing for testing<a name="Installing-for-testing"></a></h2>
+<p>i. Log in to Azure portal using the URL - <a href="https://ms.portal.azure.com/?feature.BringYourOwnConnector=true&amp;feature.experimentationflights=ConnectorsKO#home">Azure Portal-Home</a>.</p>
+<p>ii. Go to Microsoft Sentinel -&gt; Data Connectors</p>
+<p>iii. Click the “import” button at the top and select the json file <code>CensysSR_RiskEvents_FunctionApp.json</code> downloaded on your local machine from Github.</p>
+<p>iv. This will load the connector page and rest of the process will be same as the Installing for users guideline above.</p>
+<p>Each invocation and its logs of the function can be seen in Function App service of Azure, available in the Azure Portal outside the Microsoft Sentinel.</p>
+<p>i. Go to Function App and click on the function which you have deployed, identified with the given name at the deployment stage.</p>
+<p>ii. Go to Functions -&gt; <code>CensysSRRiskEvents</code> or <code>CensysSRSuppliersAndRisks</code> -&gt; Monitor</p>
+<p>iii. By clicking on invocation time, you can see all the logs for that run. The log lines start with <code>CensysSR</code>. Set the Censys SR Function Log Level to <code>DEBUG</code> for more detail.</p>
+<p><strong>Note: Furthermore we can check logs in Application Insights of the given function in detail if needed. We can search the logs by operation ID in Transaction search section.</strong></p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+
+</div>
+
+</body>
+</html>

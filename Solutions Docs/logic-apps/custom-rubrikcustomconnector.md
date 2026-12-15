@@ -7,7 +7,7 @@
 | Attribute | Value |
 |:----------|:------|
 | **Type** | Custom |
-| **Playbooks using** | 9 |
+| **Playbooks using** | 11 |
 | **Solutions** | 1 |
 | **Microsoft Learn** | — |
 
@@ -18,7 +18,9 @@
 | [Rubrik Advanced Threat Hunt](../content/rubriksecuritycloud-rubrik-advanced-threat-hunt-f99aa45a.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 1 |
 | [Rubrik Anomaly Analysis](../content/rubriksecuritycloud-rubrik-anomaly-analysis-bb96264b.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 1 |
 | [Rubrik Data Object Discovery](../content/rubriksecuritycloud-rubrik-data-object-discovery-a4b676ba.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 1 |
+| [Rubrik DSPM Violation Remediation](../content/rubriksecuritycloud-rubrik-dspm-violation-remediation-dd445d4a.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 1 |
 | [Rubrik IOC Scan](../content/rubriksecuritycloud-rubrik-ioc-scan-bb9c8030.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 1 |
+| [Rubrik IR Violation](../content/rubriksecuritycloud-rubrik-ir-violation-35c16a06.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 1 |
 | [Rubrik Poll Async Result](../content/rubriksecuritycloud-rubrik-poll-async-result-e7e4eb05.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 1 |
 | [Rubrik Ransomware Discovery and File Recovery](../content/rubriksecuritycloud-rubrik-ransomware-discovery-and-file-recovery-ed889b97.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 1 |
 | [Rubrik Ransomware Discovery and VM Recovery](../content/rubriksecuritycloud-rubrik-ransomware-discovery-and-vm-recovery-d3cd3154.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 1 | 1 |

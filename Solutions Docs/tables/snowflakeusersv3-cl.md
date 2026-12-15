@@ -8,9 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✗ No |
+| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
+| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -27,46 +27,46 @@
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
-| BypassMfaUntil | string |  |
-| Comment | string |  |
-| CreatedOn | string |  |
-| DatabaseId | string |  |
-| DatabaseName | string |  |
-| DefaultNamespace | string |  |
-| DefaultRole | string |  |
-| DefaultSecondaryRole | string |  |
-| DefaultWarehouse | string |  |
-| DeletedOn | string |  |
-| Disabled | string |  |
-| DisplayName | string |  |
-| Email | string |  |
-| ExpiresAt | string |  |
-| ExtAuthnDuo | string |  |
-| ExtAuthnUid | string |  |
-| FirstName | string |  |
-| HasMfa | string |  |
-| HasPassword | string |  |
-| HasPat | string |  |
-| HasRsaPublicKey | string |  |
-| HasWorkloadIdentity | string |  |
-| IsEmailVerified | string |  |
-| IsFromOrganizationUser | string |  |
-| LastName | string |  |
-| LastSuccessLogin | string |  |
-| LockedUntilTime | string |  |
-| LoginName | string |  |
-| MustChangePassword | string |  |
-| Name | string |  |
-| Owner | string |  |
-| PasswordLastSetTime | string |  |
-| ProvisionedBy | string |  |
-| SchemaId | string |  |
-| SchemaName | string |  |
+| BypassMfaUntil | string | Time until which multi-factor authentication is temporarily bypassed. |
+| Comment | string | Free-text comment recorded against the user. |
+| CreatedOn | string | Time the user account was created. |
+| DatabaseId | string | Internal identifier of the database associated with the account. |
+| DatabaseName | string | Database associated with the account. |
+| DefaultNamespace | string | Database and schema used for the user's sessions when none is specified. |
+| DefaultRole | string | Role activated for the user's sessions when none is specified. |
+| DefaultSecondaryRole | string | Secondary roles activated for the user's sessions by default. |
+| DefaultWarehouse | string | Warehouse used for the user's sessions when none is specified. |
+| DeletedOn | string | Time the user account was dropped, if it no longer exists. |
+| Disabled | string | Whether the account is disabled and cannot authenticate. |
+| DisplayName | string | Name shown for the user in the Snowflake interface. |
+| Email | string | Email address recorded for the user. |
+| ExpiresAt | string | Time at which the account expires. |
+| ExtAuthnDuo | string | Whether Duo external multi-factor authentication is enabled for the account. |
+| ExtAuthnUid | string | Identifier used for the account in the external authentication provider. |
+| FirstName | string | Given name recorded for the user. |
+| HasMfa | string | Whether multi-factor authentication is enrolled on the account. |
+| HasPassword | string | Whether a password credential is set on the account. |
+| HasPat | string | Whether a programmatic access token is issued for the account. |
+| HasRsaPublicKey | string | Whether an RSA public key is registered for key-pair authentication. |
+| HasWorkloadIdentity | string | Whether a workload identity is configured for the account. |
+| IsEmailVerified | string | Whether the recorded email address has been verified. |
+| IsFromOrganizationUser | string | Whether the account originates from an organization-level user. |
+| LastName | string | Family name recorded for the user. |
+| LastSuccessLogin | string | Time of the most recent successful sign-in by the user. |
+| LockedUntilTime | string | Time until which the account remains locked. |
+| LoginName | string | Name the user supplies when signing in. |
+| MustChangePassword | string | Whether the user must change their password at next sign-in. |
+| Name | string | Name of the user account. |
+| Owner | string | Role that owns the user object. |
+| PasswordLastSetTime | string | Time the account password was last changed. |
+| ProvisionedBy | string | Mechanism that provisioned the account, such as SCIM. |
+| SchemaId | string | Internal identifier of the schema associated with the account. |
+| SchemaName | string | Schema associated with the account. |
 | SnowflakeAccountIdentifier | string | Snowflake account identifier configured for this connection; hard-coded on every record so it can be differentiated. |
-| SnowflakeLock | string |  |
-| TimeGenerated | datetime |  |
-| UserId | string |  |
-| UserType | string |  |
+| SnowflakeLock | string | Whether Snowflake has locked the account, typically after repeated failed sign-ins. |
+| TimeGenerated | datetime | Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time. |
+| UserId | string | Internal identifier Snowflake assigned to the user. |
+| UserType | string | Category of the account, such as PERSON, SERVICE or LEGACY_SERVICE. |
 
 ## Schema References
 

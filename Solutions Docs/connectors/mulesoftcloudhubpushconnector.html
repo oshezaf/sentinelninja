@@ -71,7 +71,7 @@
 </tr>
 </tbody>
 </table>
-<p>MuleSoft CloudHub Log4j push-based connector for receiving application logs directly from MuleSoft CloudHub via Log4j HTTP appender. This connector allows customers to stream logs in real-time as recommended by MuleSoft, avoiding API rate limiting and duplicate data issues. Configure your MuleSoft applications with the provided Log4j HTTP appender configuration to stream logs to Microsoft Sentinel.</p>
+<p>Receive MuleSoft CloudHub application logs through the Azure Monitor Logs Ingestion API. Configure each application with a compatible custom asynchronous Log4j appender, or forward through an external collector that supports this API and the connector's schema. This connector deploys the receiving resources; it does not include a sender, discover applications, or call the CloudHub application/log APIs. Use the setup steps below to configure and validate your sender.</p>
 <h2 id="tables-ingested">Tables Ingested</h2>
 <p>This connector ingests data into the following tables:</p>
 <table>
@@ -86,9 +86,9 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../tables/mulesoftcloudhublogs-cl.html"><code>MuleSoftCloudhubLogs_CL</code></a></td>
-  <td style="text-align:center">?</td>
   <td style="text-align:center">✓</td>
-  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
 </tr>
 </tbody>
 </table>
@@ -110,67 +110,37 @@
 <blockquote>
 <p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
 </blockquote>
-<p><strong>1. Create ARM Resources and Provide the Required Permissions</strong></p>
-<p>This connector receives data from external security systems that push logs to Microsoft Sentinel. The external system must be configured to send raw event data to the Microsoft Sentinel Ingestion API. Clicking on <strong>Deploy</strong> will trigger the creation of Log Analytics tables and a Data Collection Rule (DCR). It will then create an Entra application, link the DCR to it, and set the entered secret in the application. This setup enables data to be sent securely to the DCR using an Entra token.</p>
-<p><a href="https://review.learn.microsoft.com/azure/sentinel/create-push-codeless-connector">Learn more about the connector setup process</a></p>
-<h2 id="azure-resource-deployment">Azure Resource Deployment</h2>
-<p>The deployment process will create the following resources:</p>
-<ul>
-<li>Log Analytics custom table(s)</li>
-<li>Data Collection Endpoint (DCE)</li>
-<li>Data Collection Rule (DCR)</li>
-<li>Entra ID Application Registration</li>
-<li>Role assignments for data ingestion
-Deploy MuleSoft CloudHub Log4j connector resources</li>
-</ul>
-<h3 id="configuration-values">Configuration Values</h3>
-<p>After deployment, copy the following values to configure your external security system:</p>
+<p><strong>1. Deploy the receiving resources</strong></p>
+<p>Select Deploy to provision the receiving resources and obtain the configuration values below. Deployment does not configure MuleSoft applications or start forwarding logs. Your sender needs an Entra access token and Monitoring Metrics Publisher access on the DCR. See the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Logs Ingestion API overview</a>.
+Deploy the Log Analytics table, Data Collection Endpoint (DCE), Data Collection Rule (DCR), and Entra application with ingestion permissions.
+Deploy MuleSoft CloudHub Logs receiving resources</p>
+<h3 id="sender-configuration">Sender configuration</h3>
+<p>Copy these values into your compatible appender or external collector. The DCR value below is its immutable ID, not its ARM resource ID. Use Entra application credentials, not MuleSoft Connected App credentials.</p>
 <ul>
 <li><strong>Tenant ID (Directory ID)</strong>: <code>{0}</code></li>
 <li><strong>Entra App Registration Application ID</strong>: <code>{0}</code></li>
 <li><strong>Entra App Registration Secret</strong>: <code>{0}</code></li>
 <li><strong>Data Collection Endpoint Url</strong>: <code>{0}</code></li>
 <li><strong>Data Collection Rule Immutable ID</strong>: <code>{0}</code></li>
-<li><strong>Stream Name (MuleSoftCloudhubLogs)</strong>: <code>Custom-MuleSoftCloudhubLogs_CL</code></li>
+<li><strong>Stream Name</strong>: <code>Custom-MuleSoftCloudhubLogs_CL</code></li>
 </ul>
-<p>ℹ️ Keep these values secure. You will need them to configure your external security system.</p>
-<p><strong>2. Configure your external system to push logs</strong></p>
-<p>Use the following parameters to configure your external security system to send logs to the workspace.</p>
-<h3 id="configuration-steps">Configuration Steps</h3>
+<p>ℹ️ Store the client secret in protected application or collector configuration. Do not hardcode it in log4j2.xml or include it in logs.</p>
+<p><strong>2. Configure application log forwarding</strong></p>
 <ol>
-<li>Access your external security system's configuration interface.</li>
-<li>Navigate to the data forwarding, integration, or SIEM settings.</li>
-<li>Select <strong>Azure Monitor</strong> or <strong>Microsoft Sentinel</strong> as the destination.</li>
-<li>Select <strong>Data Collection Endpoint</strong> as the authentication method.</li>
-<li>Configure the required fields using the values from the previous step:<ul>
-<li><strong>Tenant ID</strong>: Copy from above</li>
-<li><strong>Application (Client) ID</strong>: Copy from above</li>
-<li><strong>Client Secret</strong>: Copy from above</li>
-<li><strong>Data Collection Endpoint</strong>: Copy from above</li>
-<li><strong>Data Collection Rule Immutable ID</strong>: Copy from above</li>
-<li><strong>Stream Name</strong>: Copy the appropriate stream name from above</li>
-</ul>
-</li>
-<li>Save the configuration and enable/start the forwarder.</li>
+<li>Choose a custom asynchronous Log4j appender that supports Azure Monitor Logs Ingestion, or send logs to an external collector that implements it. No ready-made sender is supplied with this connector; a generic HTTP appender alone does not implement Entra token refresh or schema mapping.</li>
+<li>Add the appender dependency to your Mule application's <code>pom.xml</code> and configure <code>src/main/resources/log4j2.xml</code> using that appender's instructions. Repeat for each application, or use your deployment automation. Follow the guide for your platform: <a href="https://docs.mulesoft.com/cloudhub/custom-log-appender">CloudHub 1.0</a> or <a href="https://docs.mulesoft.com/cloudhub-2/ch2-integrate-log-system">CloudHub 2.0</a>. Do not use the 1.0 file/appender configuration unchanged on 2.0.</li>
+<li>Configure the sender with the tenant ID, client ID, protected client secret, DCE URL, DCR immutable ID and stream name from step 1. It must acquire and refresh an Entra token with scope <code>https://monitor.azure.com/.default</code>, then POST a JSON array to <code>{DCE}/dataCollectionRules/{DCR-immutable-ID}/streams/Custom-MuleSoftCloudhubLogs_CL?api-version=2023-01-01</code> with <code>Authorization: Bearer &lt;token&gt;</code> and <code>Content-Type: application/json</code>.</li>
+<li>Map records to the DCR fields: <code>EventTime</code> (UTC timestamp), <code>Level</code>, <code>Logger</code>, <code>Message</code>, <code>Thread</code>, <code>Exception</code>, <code>ApplicationDomainName</code>, <code>InstanceId</code>, <code>WorkerId</code>, <code>Environment</code>, <code>Region</code>, and <code>ApplicationData</code> (JSON object). Configure batching, retry/backoff and delivery monitoring in the sender. See <a href="https://learn.microsoft.com/azure/azure-monitor/logs/tutorial-logs-ingestion-code">Logs Ingestion API examples</a>.</li>
+<li>Deploy a test application and verify forwarding before rolling out to other applications or disabling existing logging.</li>
 </ol>
-<h3 id="validation">Validation</h3>
-<blockquote>
-<p><strong>Note</strong>: Data will appear in the <strong>MuleSoftCloudhubLogs</strong> table in your Log Analytics workspace within a few minutes.</p>
-</blockquote>
-<p>To verify data is being received, run the following query in your Log Analytics workspace:</p>
-<pre><code class="language-kusto">MuleSoftCloudhubLogs
+<p><strong>3. Verify ingestion</strong></p>
+<p>Generate a uniquely identifiable test log and confirm its message and application context in <code>MuleSoftCloudhubLogs_CL</code>:</p>
+<pre><code class="language-kusto">MuleSoftCloudhubLogs_CL
 | where TimeGenerated &gt; ago(1h)
+| project TimeGenerated, ApplicationDomainName, Level, Message
 | take 10
 </code></pre>
-<h3 id="troubleshooting">Troubleshooting</h3>
-<p>If data is not appearing:</p>
-<ul>
-<li>Verify the configuration values are correct</li>
-<li>Check that the forwarder/integration is enabled and running</li>
-<li>Review logs in your external security system for any errors</li>
-<li>Ensure network connectivity from your system to Azure</li>
-<li>Verify the Entra application has the correct permissions</li>
-</ul>
+<p>If the record is missing, inspect sender delivery errors: check the Entra token for 401, DCR permissions for 403, and the stream name and JSON field types for 400. Confirm connectivity to the DCE and token endpoint. Receiving-resource deployment alone does not confirm end-to-end ingestion.</p>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>

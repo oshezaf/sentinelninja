@@ -40,26 +40,26 @@ This page provides comprehensive statistics across all Microsoft Sentinel soluti
 
 | Metric | Total | Published | Unpublished ⚠️ |
 |:-------|------:|----------:|------------:|
-| Solutions | **584** | 506 | 78 |
-| With Connectors | **400** | 345 | 55 |
-| With Content | **469** | 412 | 57 |
+| Solutions | **604** | 516 | 88 |
+| With Connectors | **419** | 353 | 66 |
+| With Content | **486** | 422 | 64 |
 
 ### Support Ownership
 
 | Support Tier | Total | Published | Unpublished ⚠️ |
 |:-------------|------:|----------:|------------:|
-| Microsoft | **253** | 241 | 12 |
-| Partner | **305** | 251 | 54 |
-| Community | **16** | 11 | 5 |
+| Microsoft | **253** | 242 | 11 |
+| Partner | **323** | 260 | 63 |
+| Community | **18** | 11 | 7 |
 | Unknown | **10** | 3 | 7 |
-| **Total** | **584** | **506** | **78** |
+| **Total** | **604** | **516** | **88** |
 
 ### Other Metrics
 
 | Metric | Count |
 |:-------|------:|
-| Unique Connectors | 582 |
-| Tables Used | 1287 |
+| Unique Connectors | 608 |
+| Tables Used | 1320 |
 
 ## Connectors
 
@@ -69,38 +69,38 @@ This page provides comprehensive statistics across all Microsoft Sentinel soluti
 
 | Metric | Total | Active | Deprecated 🚫 | Unpublished ⚠️ |
 |:-------|------:|-------:|-----------:|------------:|
-| In Solutions | **582** | 483 | 50 | 49 |
-| Discovered 🔍 | **142** | 0 | 113 | 29 |
-| **Total** | **724** | **483** | **163** | **78** |
+| In Solutions | **608** | 494 | 51 | 63 |
+| Discovered 🔍 | **143** | 0 | 113 | 30 |
+| **Total** | **751** | **494** | **164** | **93** |
 
 ### Support Ownership
 
 | Support Tier | Total | Active | Deprecated 🚫 | Unpublished ⚠️ |
 |:-------------|------:|-------:|-----------:|------------:|
-| Microsoft | **275** | 165 | 97 | 13 |
-| Partner | **418** | 303 | 58 | 57 |
-| Community | **27** | 13 | 8 | 6 |
+| Microsoft | **279** | 170 | 97 | 12 |
+| Partner | **439** | 309 | 59 | 71 |
+| Community | **29** | 13 | 8 | 8 |
 | Unknown | **4** | 2 | 0 | 2 |
-| **Total** | **724** | **483** | **163** | **78** |
+| **Total** | **751** | **494** | **164** | **93** |
 
 ### Collection Methods
 
 | Collection Method | Total | Active | Deprecated 🚫 | Unpublished ⚠️ |
 |:-----------------|------:|-------:|-----------:|------------:|
-| [CCF](methods/ccf.md) | **251** | 218 | 5 | 28 |
-| [AMA](methods/ama.md) | **168** | 37 | 122 | 9 |
-| [Azure Function](methods/azure-function.md) | **130** | 77 | 33 | 20 |
-| [CCF Push](methods/ccf-push.md) | **58** | 55 | 0 | 3 |
-| [REST Pull API](methods/rest-pull-api.md) | **51** | 35 | 1 | 15 |
+| [CCF](methods/ccf.md) | **274** | 233 | 5 | 36 |
+| [AMA](methods/ama.md) | **169** | 37 | 122 | 10 |
+| [Azure Function](methods/azure-function.md) | **131** | 75 | 34 | 22 |
+| [CCF Push](methods/ccf-push.md) | **62** | 56 | 0 | 6 |
+| [REST Pull API](methods/rest-pull-api.md) | **48** | 32 | 1 | 15 |
+| [Azure Diagnostics](methods/azure-diagnostics.md) | **18** | 17 | 0 | 1 |
 | [Native](methods/native.md) | **17** | 15 | 1 | 1 |
-| [Azure Diagnostics](methods/azure-diagnostics.md) | **17** | 17 | 0 | 0 |
 | [Azure Function (TI Upload API)](methods/azure-function-ti-upload-api.md) | **15** | 12 | 1 | 2 |
 | [Unknown](methods/unknown.md) | **12** | 12 | 0 | 0 |
 | [Unknown (Custom Log)](methods/unknown-custom-log.md) | **2** | 2 | 0 | 0 |
 | [Defender](methods/defender.md) | **1** | 1 | 0 | 0 |
 | [Azure Function (TI Upload API)\|Unknown](methods/azure-function-ti-upload-api-unknown.md) | **1** | 1 | 0 | 0 |
 | [MMA](methods/mma.md) | **1** | 1 | 0 | 0 |
-| **Total** | **724** | **483** | **163** | **78** |
+| **Total** | **751** | **494** | **164** | **93** |
 
 ### Collection Methods by Support Tier
 
@@ -108,44 +108,44 @@ Each cell shows: Active / Deprecated / Unpublished / **Total**
 
 | Collection Method | Microsoft | Partner | Community | Unknown |
 |:-----------------|:---------:|:---------:|:---------:|:---------:|
-| [CCF](methods/ccf.md) | 83 / 1 / 6 / **90** | 135 / 4 / 17 / **156** | 0 / 0 / 5 / **5** | - |
-| [AMA](methods/ama.md) | 16 / 73 / 2 / **91** | 17 / 41 / 5 / **63** | 4 / 8 / 0 / **12** | 0 / 0 / 2 / **2** |
-| [Azure Function](methods/azure-function.md) | 13 / 22 / 2 / **37** | 63 / 11 / 17 / **91** | 1 / 0 / 1 / **2** | - |
-| [CCF Push](methods/ccf-push.md) | 3 / 0 / 0 / **3** | 49 / 0 / 3 / **52** | 3 / 0 / 0 / **3** | - |
-| [REST Pull API](methods/rest-pull-api.md) | 3 / 0 / 2 / **5** | 26 / 1 / 13 / **40** | 4 / 0 / 0 / **4** | 2 / 0 / 0 / **2** |
+| [CCF](methods/ccf.md) | 87 / 1 / 5 / **93** | 146 / 4 / 25 / **175** | 0 / 0 / 6 / **6** | - |
+| [AMA](methods/ama.md) | 16 / 73 / 2 / **91** | 17 / 41 / 6 / **64** | 4 / 8 / 0 / **12** | 0 / 0 / 2 / **2** |
+| [Azure Function](methods/azure-function.md) | 14 / 22 / 2 / **38** | 60 / 12 / 19 / **91** | 1 / 0 / 1 / **2** | - |
+| [CCF Push](methods/ccf-push.md) | 3 / 0 / 0 / **3** | 50 / 0 / 6 / **56** | 3 / 0 / 0 / **3** | - |
+| [REST Pull API](methods/rest-pull-api.md) | 3 / 0 / 2 / **5** | 23 / 1 / 13 / **37** | 4 / 0 / 0 / **4** | 2 / 0 / 0 / **2** |
+| [Azure Diagnostics](methods/azure-diagnostics.md) | 17 / 0 / 0 / **17** | - | 0 / 0 / 1 / **1** | - |
 | [Native](methods/native.md) | 15 / 1 / 1 / **17** | - | - | - |
-| [Azure Diagnostics](methods/azure-diagnostics.md) | 17 / 0 / 0 / **17** | - | - | - |
 | [Azure Function (TI Upload API)](methods/azure-function-ti-upload-api.md) | 1 / 0 / 0 / **1** | 10 / 1 / 2 / **13** | 1 / 0 / 0 / **1** | - |
 | [Unknown](methods/unknown.md) | 12 / 0 / 0 / **12** | - | - | - |
 | [Unknown (Custom Log)](methods/unknown-custom-log.md) | - | 2 / 0 / 0 / **2** | - | - |
 | [Defender](methods/defender.md) | 1 / 0 / 0 / **1** | - | - | - |
 | [Azure Function (TI Upload API)\|Unknown](methods/azure-function-ti-upload-api-unknown.md) | - | 1 / 0 / 0 / **1** | - | - |
 | [MMA](methods/mma.md) | 1 / 0 / 0 / **1** | - | - | - |
-| **Total** | 165 / 97 / 13 / **275** | 303 / 58 / 57 / **418** | 13 / 8 / 6 / **27** | 2 / 0 / 2 / **4** |
+| **Total** | 170 / 97 / 12 / **279** | 309 / 59 / 71 / **439** | 13 / 8 / 8 / **29** | 2 / 0 / 2 / **4** |
 
 ### CCF Capabilities
 
 | Metric | Count |
 |:-------|------:|
-| CCF Connectors (polling) | 251 |
-| CCF Push Connectors | 58 |
+| CCF Connectors (polling) | 274 |
+| CCF Push Connectors | 62 |
 | CCF Legacy Connectors | 0 |
-| **Total CCF** | **309** |
-| With config file | 281 |
-| With capabilities detected | 294 |
+| **Total CCF** | **336** |
+| With config file | 308 |
+| With capabilities detected | 321 |
 
 **Connector Kind** (non-default kinds; REST Pull API polling is the default):
 
 | Kind | Count |
 |:-----|------:|
-| REST Pull API Polling *(default)* | 190 |
-| Push | 58 |
+| REST Pull API Polling *(default)* | 209 |
+| Push | 62 |
 | GCP | 16 |
 | AmazonWebServicesS3 | 14 |
-| StorageAccountBlobContainer | 4 |
+| StorageAccountBlobContainer | 5 |
+| PurviewAudit | 5 |
 | CiscoDuo | 3 |
 | AliCloudSlsV1 | 2 |
-| PurviewAudit | 2 |
 | EdgeGrid | 1 |
 | None | 1 |
 | OCI | 1 |
@@ -156,21 +156,21 @@ Each cell shows: Active / Deprecated / Unpublished / **Total**
 
 | Auth Type | Count |
 |:----------|------:|
-| APIKey | 105 |
-| OAuth2 | 43 |
+| APIKey | 120 |
+| OAuth2 | 45 |
 | JwtToken | 28 |
-| Basic | 18 |
-| ServicePrincipal | 4 |
-| *(none detected)* | 96 |
+| Basic | 20 |
+| ServicePrincipal | 5 |
+| *(none detected)* | 103 |
 
 **Request Features:**
 
 | Feature | Count |
 |:--------|------:|
-| Paging | 158 |
-| POST | 31 |
-| Nested | 20 |
-| MvExpand | 3 |
+| Paging | 176 |
+| POST | 37 |
+| Nested | 22 |
+| MvExpand | 2 |
 
 ### Ingestion API
 
@@ -178,22 +178,22 @@ API-based connectors use one of two APIs to send data to the workspace:
 
 | Ingestion API | Total | Active | Deprecated 🚫 | Unpublished ⚠️ |
 |:-------------|------:|-------:|-----------:|------------:|
-| [Log Ingestion API](methods/log-ingestion-api.md) | **117** | 110 | 0 | 7 |
-| [HTTP Data Collector API](methods/http-data-collector-api.md) | **120** | 58 | 34 | 28 |
+| [Log Ingestion API](methods/log-ingestion-api.md) | **123** | 110 | 1 | 12 |
+| [HTTP Data Collector API](methods/http-data-collector-api.md) | **116** | 54 | 34 | 28 |
 | [Undetermined](methods/undetermined.md) | **3** | 1 | 0 | 2 |
-| **Total** | **265** | **189** | **35** | **41** |
+| **Total** | **267** | **185** | **36** | **46** |
 
 **By Collection Method:**
 
 | Collection Method | [Log Ingestion API](methods/log-ingestion-api.md) | [HTTP Data Collector API](methods/http-data-collector-api.md) | [Undetermined](methods/undetermined.md) | **Total** |
 |:-----------------|------:|------:|------:|------:|
-| [Azure Function](methods/azure-function.md) | 47 | 70 | 3 | **120** |
-| [CCF Push](methods/ccf-push.md) | 58 | - | - | **58** |
-| [REST Pull API](methods/rest-pull-api.md) | 1 | 50 | - | **51** |
+| [Azure Function](methods/azure-function.md) | 49 | 69 | 3 | **121** |
+| [CCF Push](methods/ccf-push.md) | 62 | - | - | **62** |
+| [REST Pull API](methods/rest-pull-api.md) | 1 | 47 | - | **48** |
 | [Azure Function (TI Upload API)](methods/azure-function-ti-upload-api.md) | - | - | - | **0** |
 | [CCF](methods/ccf.md) | 11 | - | - | **11** |
 | [Azure Function (TI Upload API)\|Unknown](methods/azure-function-ti-upload-api-unknown.md) | - | - | - | **0** |
-| **Total** | **117** | **120** | **3** | **240** |
+| **Total** | **123** | **116** | **3** | **242** |
 
 ### Custom Log V1 (CLv1) 🔶
 
@@ -201,38 +201,38 @@ Connectors that use at least one Custom Log V1 table (identified by type-suffixe
 
 | Metric | Count |
 |:-------|------:|
-| CLv1 Connectors | **149** |
-| Active | 83 |
-| Deprecated 🚫 | 35 |
-| Unpublished ⚠️ | 31 |
+| CLv1 Connectors | **148** |
+| Active | 80 |
+| Deprecated 🚫 | 36 |
+| Unpublished ⚠️ | 32 |
 
 **By Collection Method:**
 
 | Collection Method | CLv1 Connectors |
 |:-----------------|----------------:|
 | [Azure Function](methods/azure-function.md) | 64 |
-| [REST Pull API](methods/rest-pull-api.md) | 38 |
+| [REST Pull API](methods/rest-pull-api.md) | 36 |
 | [CCF](methods/ccf.md) | 17 |
 | [Azure Diagnostics](methods/azure-diagnostics.md) | 14 |
-| [CCF Push](methods/ccf-push.md) | 8 |
+| [CCF Push](methods/ccf-push.md) | 9 |
 | [AMA](methods/ama.md) | 7 |
 | [Azure Function (TI Upload API)](methods/azure-function-ti-upload-api.md) | 1 |
-| **Total** | **149** |
+| **Total** | **148** |
 
 **By Ingestion API:**
 
 | Ingestion API | CLv1 Connectors |
 |:-------------|----------------:|
-| [Log Ingestion API](methods/log-ingestion-api.md) | 10 |
-| [HTTP Data Collector API](methods/http-data-collector-api.md) | 99 |
+| [Log Ingestion API](methods/log-ingestion-api.md) | 12 |
+| [HTTP Data Collector API](methods/http-data-collector-api.md) | 96 |
 | *(no API)* | 37 |
-| **Total** | **149** |
+| **Total** | **148** |
 
 ## Tables
 
 ### Overview
 
-**2533 tables** documented across all discovery sources. **2349 tables** have schema information.
+**2571 tables** documented across all discovery sources. **2387 tables** have schema information.
 
 ### Discovery Sources
 
@@ -240,15 +240,15 @@ Each table is assigned a single discovery source ("Discovered Via") by priority:
 
 | Discovery Source | Discovered Via | Total |
 |:-----------------|---------------:|------:|
-| Connector | 1287 | 1287 |
-| Content | 288 | 987 |
-| [Azure Monitor Tables Reference](https://learn.microsoft.com/azure/azure-monitor/reference/tables/tables-resourcetype) | 729 | 941 |
+| Connector | 1320 | 1320 |
+| Content | 289 | 1015 |
+| [Azure Monitor Tables Reference](https://learn.microsoft.com/azure/azure-monitor/reference/tables/tables-resourcetype) | 731 | 944 |
 | [Defender XDR Advanced Hunting Schema](https://learn.microsoft.com/defender-xdr/advanced-hunting-schema-tables) | 17 | 66 |
-| [Sentinel Tables and Connectors Reference](https://learn.microsoft.com/azure/sentinel/data-connectors-reference) | 21 | 669 |
-| [Azure Monitor Logs Table Feature Support](https://learn.microsoft.com/azure/azure-monitor/reference/tables-features) | 0 | 941 |
-| [Azure Monitor Logs Ingestion API](https://learn.microsoft.com/azure/azure-monitor/reference/tables-features) | 0 | 109 |
-| Schema | 191 | 2349 |
-| **Total** | **2533** | |
+| [Sentinel Tables and Connectors Reference](https://learn.microsoft.com/azure/sentinel/data-connectors-reference) | 22 | 694 |
+| [Azure Monitor Logs Table Feature Support](https://learn.microsoft.com/azure/azure-monitor/reference/tables-features) | 0 | 944 |
+| [Azure Monitor Logs Ingestion API](https://learn.microsoft.com/azure/azure-monitor/reference/tables-features) | 0 | 111 |
+| Schema | 192 | 2387 |
+| **Total** | **2571** | |
 
 *22 tables are available in Defender XDR but not in Azure Monitor Log Analytics.*
 
@@ -258,15 +258,15 @@ Tables with schema information, by schema source. A single table may have schema
 
 | Schema Source | Tables |
 |:-------------|-------:|
-| Azure Monitor docs | 963 |
-| DCR | 31 |
-| KQL validation | 1098 |
-| Connector definition | 257 |
-| **Total unique tables with schema** | **2349** |
+| Azure Monitor docs | 966 |
+| DCR | 34 |
+| KQL validation | 1113 |
+| Connector definition | 274 |
+| **Total unique tables with schema** | **2387** |
 
 ### Custom Log V1 (CLv1) 🔶
 
-**355** of 2533 tables are Custom Log V1 tables, identified by type-suffixed columns or `_CL` suffix with compatible collection method.
+**355** of 2571 tables are Custom Log V1 tables, identified by type-suffixed columns or `_CL` suffix with compatible collection method.
 
 **By Table Category:**
 
@@ -284,18 +284,18 @@ Tables with schema information, by schema source. A single table may have schema
 
 | Metric | Total | 📦 In Solution | 📦 Discovered | 📦 Unpublished | 📄 Standalone | 🔗 GitHub Only |
 |:-------|------:|---------------:|--------------:|---------------:|--------------:|---------------:|
-| **Content Items** | **7,650** | 5,632 | 140 | 501 | 515 | 1,363 |
+| **Content Items** | **7,893** | 5,832 | 136 | 465 | 558 | 1,367 |
 
 ### Content Items by Type
 
 | Type | Total | 📦 In Solution | 📦 Discovered | 📦 Unpublished | 📄 Standalone | 🔗 GitHub Only |
 |:-----|------:|---------------:|--------------:|---------------:|--------------:|---------------:|
-| Analytic Rules | 2,538 | 2,343 | 23 | 208 | 160 | 12 |
-| Hunting Queries | 2,686 | 1,397 | 26 | 79 | 158 | 1,105 |
-| Playbooks | 997 | 718 | 52 | 127 | 190 | 37 |
-| Workbooks | 637 | 420 | 14 | 44 | 0 | 203 |
-| Parsers* | 706 | 681 | 25 | 35 | 0 | 0 |
-| Watchlists | 59 | 53 | 0 | 8 | 0 | 6 |
+| Analytic Rules | 2,617 | 2,417 | 23 | 205 | 165 | 12 |
+| Hunting Queries | 2,769 | 1,446 | 23 | 95 | 195 | 1,105 |
+| Playbooks | 1,028 | 748 | 52 | 68 | 191 | 37 |
+| Workbooks | 656 | 436 | 13 | 47 | 0 | 207 |
+| Parsers* | 730 | 705 | 25 | 42 | 0 | 0 |
+| Watchlists | 66 | 60 | 0 | 8 | 0 | 6 |
 | Summary Rules | 27 | 20 | 0 | 0 | 7 | 0 |
 
 *\* Parsers from solution content. See [Parsers](parsers/parsers-index.md) section for all parsers including legacy.*
@@ -306,31 +306,31 @@ Connectors and built-in actions referenced by playbooks. Managed/custom rows com
 
 | Metric | Count |
 |:-------|------:|
-| Playbooks using Logic App connectors / built-ins | 997 |
-| Total connector / built-in usages (rows) | 2,540 |
-| Unique managed/custom connector types | 149 |
+| Playbooks using Logic App connectors / built-ins | 1,028 |
+| Total connector / built-in usages (rows) | 2,637 |
+| Unique managed/custom connector types | 150 |
 | &nbsp;&nbsp;Managed (Microsoft-published) | 97 |
-| &nbsp;&nbsp;Custom | 56 |
+| &nbsp;&nbsp;Custom | 57 |
 | Unique built-in action types | 3 |
-| Total built-in action invocations | 1,751 |
+| Total built-in action invocations | 1,915 |
 
 **Top managed connectors by playbook usage**
 
 | Connector | Playbooks |
 |:----------|----------:|
-| [`azuresentinel`](logic-apps/managed-azuresentinel.md) | 757 |
-| [`keyvault`](logic-apps/managed-keyvault.md) | 171 |
-| [`teams`](logic-apps/managed-teams.md) | 103 |
-| [`azuremonitorlogs`](logic-apps/managed-azuremonitorlogs.md) | 92 |
+| [`azuresentinel`](logic-apps/managed-azuresentinel.md) | 785 |
+| [`keyvault`](logic-apps/managed-keyvault.md) | 192 |
+| [`teams`](logic-apps/managed-teams.md) | 110 |
+| [`azuremonitorlogs`](logic-apps/managed-azuremonitorlogs.md) | 93 |
+| [`office365`](logic-apps/managed-office365.md) | 77 |
 | [`azureloganalyticsdatacollector`](logic-apps/managed-azureloganalyticsdatacollector.md) | 74 |
-| [`office365`](logic-apps/managed-office365.md) | 73 |
 | [`microsoftsentinel`](logic-apps/managed-microsoftsentinel.md) | 35 |
 | [`wdatp`](logic-apps/managed-wdatp.md) | 32 |
 | [`azuread`](logic-apps/managed-azuread.md) | 29 |
 | [`riskiqpassivetotal`](logic-apps/managed-riskiqpassivetotal.md) | 27 |
 | [`hyasinsight`](logic-apps/managed-hyasinsight.md) | 25 |
 | [`virustotal`](logic-apps/managed-virustotal.md) | 24 |
-| [`azureblob`](logic-apps/managed-azureblob.md) | 21 |
+| [`azureblob`](logic-apps/managed-azureblob.md) | 23 |
 | [`azuresentinel_1`](logic-apps/managed-azuresentinel-1.md) | 14 |
 | [`recordedfuturev2`](logic-apps/managed-recordedfuturev2.md) | 14 |
 
@@ -338,26 +338,26 @@ Connectors and built-in actions referenced by playbooks. Managed/custom rows com
 
 | Action type | Playbooks | Action invocations |
 |:------------|----------:|-------------------:|
-| [`http`](logic-apps/builtin-http.md) | 504 | 1485 |
-| [`workflow`](logic-apps/builtin-workflow.md) | 66 | 122 |
-| [`function`](logic-apps/builtin-function.md) | 61 | 144 |
+| [`http`](logic-apps/builtin-http.md) | 532 | 1648 |
+| [`workflow`](logic-apps/builtin-workflow.md) | 67 | 124 |
+| [`function`](logic-apps/builtin-function.md) | 60 | 143 |
 
 ## Parsers
 
 | Category | Count |
 |:---------|------:|
 | Legacy Parsers | 36 |
-| Solution Parsers (in Solution JSON) | 682 |
+| Solution Parsers (in Solution JSON) | 706 |
 | Discovered Parsers 🔍 | 27 |
-| **Total Parsers** | **745** |
-| Solutions with Parsers | 187 |
+| **Total Parsers** | **769** |
+| Solutions with Parsers | 194 |
 
 ## ASIM Parsers
 
 | Metric | Count |
 |:-------|------:|
 | **Schemas** | 14 |
-| **Source Parser Pairs*** | 115 |
+| **Source Parser Pairs*** | 129 |
 | **Union Parser Pairs*** | 8 |
 | **Empty Parsers** | 0 |
 
@@ -367,10 +367,10 @@ Connectors and built-in actions referenced by playbooks. Managed/custom rows com
 
 | Metric | Count |
 |:-------|------:|
-| **Products** | 125 |
-| **Source Parser Pairs*** | 115 |
-| **Schemas Covered** | 13 |
-| **Tables Used** | 122 |
+| **Products** | 127 |
+| **Source Parser Pairs*** | 129 |
+| **Schemas Covered** | 14 |
+| **Tables Used** | 130 |
 
 \* *Each parser pair consists of an ASim filtering parser and a vim parameter-based parser.*
 
@@ -380,18 +380,19 @@ Connectors and built-in actions referenced by playbooks. Managed/custom rows com
 |:-------|--------:|
 | Authentication | 43 |
 | NetworkSession | 37 |
+| AuditEvent | 21 |
 | WebSession | 21 |
-| AuditEvent | 20 |
 | Dns | 16 |
-| FileEvent | 15 |
-| AlertEvent | 12 |
+| FileEvent | 16 |
+| AlertEvent | 15 |
 | ProcessEvent | 11 |
-| UserManagement | 9 |
+| UserManagement | 10 |
 | RegistryEvent | 8 |
-| EmailEvent | 4 |
+| EmailEvent | 6 |
+| AgentEvent | 2 |
 | DhcpEvent | 2 |
-| AgentEvent | 1 |
-| **Total** | **125** |
+| AssetEntity | 1 |
+| **Total** | **127** |
 
 ## Pre-requisites
 
@@ -399,15 +400,15 @@ Connectors and built-in actions referenced by playbooks. Managed/custom rows com
 
 | Metric | Total | Explicit (required) | ASIM (optional) |
 |:-------|------:|--------------------:|----------------:|
-| Dependency records | **238** | 238 | 0 |
-| Solutions with dependencies | **108** | 108 | 0 |
-| Unique dependency targets | **40** | 40 | 0 |
+| Dependency records | **241** | 241 | 0 |
+| Solutions with dependencies | **111** | 111 | 0 |
+| Unique dependency targets | **41** | 41 | 0 |
 
 ### Most Depended-Upon Solutions
 
 | Solution | Depended On By |
 |:---------|---------------:|
-| [Common Event Format](solutions/common-event-format.md) | 47 |
+| [Common Event Format](solutions/common-event-format.md) | 48 |
 | [Syslog](solutions/syslog.md) | 31 |
 | [CustomLogsAma](solutions/customlogsama.md) | 14 |
 | [Microsoft Entra ID](solutions/microsoft-entra-id.md) | 10 |
@@ -425,4 +426,4 @@ Connectors and built-in actions referenced by playbooks. Managed/custom rows com
 
 ---
 
-*Generated by Solutions Analyzer - October 2026*
+*Generated by Solutions Analyzer - December 2026*

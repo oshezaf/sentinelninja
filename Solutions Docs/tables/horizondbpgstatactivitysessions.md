@@ -30,7 +30,7 @@ Reference for HorizonDBPgStatActivitySessions table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Application | string | Name of the application that is connected to the backend that generates the event. |
@@ -47,7 +47,7 @@ Reference for HorizonDBPgStatActivitySessions table in Azure Monitor Logs.
 | ProcessId | int | Process ID (PID) of this backend. |
 | QueryStartTime | datetime | Time when the active query starts. If state is not active, this represents the time when last executed query started. |
 | Role | string | Role of the replica. Possible values are Unknown, ReadWrite, and ReadOnly. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | State | string | State, at collection time, of the backend that generates the event. |
 | StateChangeTime | datetime | Time when the state was last changed. |
 | TenantId | string | The Log Analytics workspace ID |

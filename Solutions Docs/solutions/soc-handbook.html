@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.0.7</td>
+  <td style="text-align:left">3.2.3</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -60,7 +60,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-01-15</td>
+  <td style="text-align:left">2026-12-11</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/microsoftsentinelcommunity.azure-sentinel-solution-sochandbook">Azure Marketplace</a> · Rating: ★★★★★ 5.0/5 (1 ratings) · Popularity: 🔵 Medium (68%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/microsoftsentinelcommunity.azure-sentinel-solution-sochandbook">Azure Marketplace</a> · Rating: ★★★★★ 5.0/5 (1 ratings) · Popularity: ⚪ Very Low (2%)</td>
 </tr>
 </tbody>
 </table>
@@ -106,10 +106,6 @@
   <td>Workbooks</td>
 </tr>
 <tr>
-  <td><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a></td>
-  <td>Workbooks</td>
-</tr>
-<tr>
   <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
   <td>Workbooks</td>
 </tr>
@@ -123,6 +119,10 @@
 </tr>
 <tr>
   <td><a href="../tables/dnsevents.html"><code>DnsEvents</code></a></td>
+  <td>Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/heartbeat.html"><code>Heartbeat</code></a></td>
   <td>Workbooks</td>
 </tr>
 <tr>
@@ -274,7 +274,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-azuresentinelcost-81caaf3b.html">AzureSentinelCost</a></td>
-  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a><br><a href="../tables/usage.html"><code>Usage</code></a></td>
+  <td style="text-align:left"><a href="../tables/heartbeat.html"><code>Heartbeat</code></a><br><a href="../tables/usage.html"><code>Usage</code></a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-azuresentinelsecurityalerts-8f5f1c6c.html">AzureSentinelSecurityAlerts</a></td>
@@ -320,6 +320,21 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.2.3</td>
+  <td>06-11-2026</td>
+  <td>Updated the <em>AzureSentinelCost</em> <strong>Workbook</strong> (version 1.6.0) and corresponding Defender <strong>XDR Workbook</strong> with default-on Help tips, read-only retention planning, clearer cost and eligibility guidance, accurate partial-window usage allocation, UTC-day grant caps, and improved data-lake and commitment-tier estimates.</td>
+</tr>
+<tr>
+  <td>3.2.2</td>
+  <td>20-04-2026</td>
+  <td>Added Defender <strong>XDR Workbooks</strong> (<em>AnomaliesVisualization</em>, <em>AttackSurfaceReduction</em>, <em>AzureSentinelCost</em>, <em>AzureSentinelSecurityAlerts</em>, <em>IntsightsIOCWorkbook</em>, <em>MITREAttack</em>, and <em>SecurityOperationsEfficiency</em>) and repackaged <strong>Solution</strong> with V3.1.</td>
+</tr>
+<tr>
+  <td>3.0.8</td>
+  <td>31-08-2026</td>
+  <td>Reorganized <em>AzureSentinelCost</em> <strong>Workbook</strong> into collapsible sections and added Free Sentinel Data, Retention, Commitment Tier, and Data Lake cost estimates. Charts now scale their time grain to the selected range, license grants are prorated per interval, the commitment tier recommendation is withheld with a countdown until 31 days of data are available, and Logic App scoping was corrected to use explicit resource IDs.</td>
+</tr>
 <tr>
   <td>3.0.7</td>
   <td>21-07-2026</td>

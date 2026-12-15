@@ -16,8 +16,8 @@
 | **Schema Version** | 1.0.0 |
 | **Parser Type** | 🔌 Source (product-specific) |
 | **Product** | Gigamon V-Series Application Metadata Intelligence |
-| **Parser Version** | 1.0.0 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimDns/CHANGELOG/ASimDnsGigamonVSeries.md)) |
-| **Last Updated** | Sep 02, 2026 |
+| **Parser Version** | 1.1.0 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimDns/CHANGELOG/ASimDnsGigamonVSeries.md)) |
+| **Last Updated** | Nov 20, 2026 |
 | **Unifying Parser** | [ASimDns](asimdns.md) |
 | **Source File** | [Parsers\ASimDns\Parsers\ASimDnsGigamonVSeries.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimDns/Parsers/ASimDnsGigamonVSeries.yaml) |
 
@@ -39,6 +39,7 @@ This parser reads from the following tables:
 | Name | Type | Default |
 |:-----|:-----|:--------|
 | `disabled` | bool | False |
+| `pack` | bool | False |
 
 ## Associated Connectors
 

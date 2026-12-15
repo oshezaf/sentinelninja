@@ -14,7 +14,7 @@ Search for emails with high score of 'suspect' filter classifier value.
 | **Solution** | [Proofpoint On demand(POD) Email Security](../solutions/proofpoint-on-demand-pod-email-security.md) |
 | **ID** | `bc619ce8-0807-4b13-93ea-0d7b79c7ee68` |
 | **Tactics** | InitialAccess |
-| **Required Connectors** | [ProofpointPOD](../connectors/proofpointpod.md) |
+| **Required Connectors** | [ProofpointCCPDefinition](../connectors/proofpointccpdefinition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Proofpoint%20On%20demand%28POD%29%20Email%20Security/Hunting%20Queries/ProofpointPODHighScoreSuspectValue.yaml) |
 
 ## Tables Used

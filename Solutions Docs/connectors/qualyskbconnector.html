@@ -67,7 +67,7 @@
 </tr>
 </tbody>
 </table>
-<p>Ingest Qualys Knowledge Base Vulnerability Data into Microsoft Sentinel using version 4.0 of the Qualys API. Configure API endpoint and credentials below.</p>
+<p>Ingest Qualys Knowledge Base Vulnerability Data into Microsoft Sentinel using version 4.0 of the Qualys API. Add independent connections for multiple Qualys instances, each with its own API endpoint, credentials, and filters.</p>
 <h2 id="tables-ingested">Tables Ingested</h2>
 <p>This connector ingests data into the following tables:</p>
 <table>
@@ -104,22 +104,51 @@
 <blockquote>
 <p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
 </blockquote>
-<h2 id="step-1-set-credentials">Step 1: Set Credentials</h2>
-<p>Provide your Qualys API credentials to enable data ingestion from the Qualys Knowledge Base.
-To gather data from Qualys VM, you need to provide the following resources:</p>
+<p><strong>1. Upgrade an existing connection</strong>
+Before upgrading, open the existing Qualys KB connector page, select <strong>Disconnect Qualys KB</strong>, and confirm the legacy connection is disconnected. After upgrading, select <strong>Add Connection</strong> and reconnect using a unique <strong>Connection Alias</strong>.</p>
+<p>If you already upgraded and cannot see or manage the legacy connection, an empty grid does not mean it stopped. Do not add a connection for the same source until the legacy connection is confirmed disconnected.</p>
+<p><strong>2. Qualys KB connections</strong></p>
+<p>Add a connection for each Qualys instance. Select connections in the grid to delete them without affecting other connections.
+<strong>Connector Management Interface</strong></p>
+<p>This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.</p>
+<p>📊 <strong>View Existing Collectors</strong>: A management table displays all currently configured data collectors with the following information:</p>
 <ul>
-<li><strong>API Credentials</strong>: username and password for an account with read access to the Knowledge Base API. You can find the exact permissions needed in the <a href="https://docs.qualys.com/en/vm/qweb-all-api/get_started/get_started.htm">Qualys API documentation</a>.</li>
-<li><strong>API Server URL</strong>: the Qualys API server URL specific to your region. You can find the exact API server URL for your region <a href="https://www.qualys.com/platform-identification/#api-urls">here</a></li>
-<li><strong>API Server URL</strong>: Enter API Server URL</li>
-<li><strong>Username</strong>: Enter Qualys username</li>
-<li><strong>Password</strong>: (password field)</li>
+<li><strong>Connection Alias</strong></li>
+<li><strong>API Server URL</strong></li>
+</ul>
+<p>➕ <strong>Add New Collector</strong>: Click the &quot;Add new collector&quot; button to configure a new data collector (see configuration form below).</p>
+<p>🔧 <strong>Manage Collectors</strong>: Use the actions menu to delete or modify existing collectors.</p>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration interface is only available when viewing the connector in the Microsoft Sentinel portal. You cannot configure data collectors through this static documentation.</p>
+</blockquote>
+<p><strong>Add Qualys KB connection</strong></p>
+<p><em>Configure a Qualys instance</em></p>
+<p>When you click the &quot;Add Connection&quot; button in the portal, a configuration form will open. You'll need to provide:</p>
+<p><em>Connection settings</em></p>
+<ul>
+<li><strong>Connection Alias</strong> (required): Enter a unique alias for this connection</li>
+</ul>
+<h2 id="step-1-set-credentials">Step 1: Set Credentials</h2>
+<p>Provide your Qualys API credentials to enable data ingestion from the Qualys Knowledge Base.</p>
+<p>To gather data from Qualys VM, you need to provide the following resources:</p>
+<ul>
+<li><p><strong>API Credentials</strong>: username and password for an account with read access to the Knowledge Base API. You can find the exact permissions needed in the <a href="https://docs.qualys.com/en/vm/qweb-all-api/get_started/get_started.htm">Qualys API documentation</a>.</p>
+</li>
+<li><p><strong>API Server URL</strong>: the Qualys API server URL specific to your region. You can find the exact API server URL for your region <a href="https://www.qualys.com/platform-identification/#api-urls">here</a></p>
+</li>
+<li><p><strong>API Server URL</strong> (required): Enter API Server URL</p>
+</li>
+<li><p><strong>Username</strong> (required): Enter Qualys username</p>
+</li>
+<li><p><strong>Password</strong> (required): Enter your Qualys password or token</p>
+</li>
 </ul>
 <h2 id="step-2-set-any-optional-filters">Step 2: Set Any Optional Filters</h2>
 <p>Configure optional filters to customize which vulnerabilities are ingested. Learn more about available filters in the <a href="https://docs.qualys.com/en/vm/qweb-all-api/get_started/get_started.htm">Qualys API documentation</a>.</p>
 <h3 id="2a-filter-by-patch-status">2a. Filter by Patch Status</h3>
 <p>Choose to only show vulnerabilities that are patchable or not patchable.</p>
 <ul>
-<li><strong>Include vulnerabilities that are:</strong> (select)<ul>
+<li><strong>Include vulnerabilities that are:</strong> (required): Select from available options<ul>
 <li>Both patchable and unpatchable (default)</li>
 <li>Patchable only</li>
 <li>Unpatchable only</li>
@@ -129,7 +158,7 @@ To gather data from Qualys VM, you need to provide the following resources:</p>
 <h3 id="2b-filter-by-discovery-method-and-authentication-types">2b. Filter by Discovery Method and Authentication Types</h3>
 <p>Choose to only receive vulnerabilities assigned a certain discovery method or having specific authentication types.</p>
 <ul>
-<li><strong>Discovery Method</strong> (select)<ul>
+<li><strong>Discovery Method</strong> (required): Select from available options<ul>
 <li>All methods (default)</li>
 <li>Remote</li>
 <li>Authenticated</li>
@@ -138,15 +167,15 @@ To gather data from Qualys VM, you need to provide the following resources:</p>
 <li>... and 1 more options</li>
 </ul>
 </li>
-<li><strong>Discovery Authentication Types</strong>: e.g., Windows, Oracle, Unix, SNMP (comma-separated)</li>
+<li><strong>Discovery Authentication Types</strong> (optional): e.g., Windows, Oracle, Unix, SNMP (comma-separated)</li>
 </ul>
-<h2 id="step-3-review-and-enable">Step 3: Review and Enable</h2>
-<p>Review your configuration settings and enable the connector to start ingesting Qualys Knowledge Base data into Microsoft Sentinel.</p>
-<ul>
-<li>Click 'Connect Qualys KB' to establish connection</li>
-</ul>
-<h2 id="step-4-complete-migration">Step 4: Complete Migration</h2>
-<p>After validating that CCF &amp; Azure Function (if applicable) records are available in 'QualysKB', disable the legacy Azure Function to prevent duplicate ingestion.</p>
+<h2 id="step-3-review-and-connect">Step 3: Review and Connect</h2>
+<p>Review this instance's API endpoint, credentials, and filters, then connect to start ingesting Qualys Knowledge Base data into Microsoft Sentinel.</p>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration form is only available in the Microsoft Sentinel portal.</p>
+</blockquote>
+<p><strong>3. Complete Azure Function migration</strong>
+After validating that CCF &amp; Azure Function (if applicable) records are available in 'QualysKB', disable the legacy Azure Function for the migrated source to prevent duplicate ingestion.</p>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>

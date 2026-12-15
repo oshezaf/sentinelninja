@@ -44,17 +44,45 @@ This connector ingests data into the following tables:
 
 > ⚠️ **Note**: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.
 
-**1. Configuration**
+**1. Upgrade an existing connection**
 
-Follow the instructions to configure the TheHive connector.
-- **TheHive Base URL**: TheHive instance base URL (e.g., https://thehive.example.com)
-> Get the api Key from your TheHive user profile settings. (or a dedicated user created for this purpose)
-- **Api Key**: (password field)
+Disconnect the legacy connection before upgrading.
+Before upgrading, open the existing TheHive connector page and select **Disconnect**. After upgrading, add a connection with a unique alias, TheHive base URL, and API key, then verify that data is arriving.
 
-**2. Connect**
+If you already upgraded and cannot see or manage the legacy connection, an empty grid does not mean it stopped. Do not add a connection for the same endpoint until the legacy connection is confirmed disconnected.
 
-Enable the TheHive connector.
-- Click 'Connect' to establish connection
+**2. TheHive connections**
+
+Add independent TheHive connections. Select one or more connections to delete them.
+**Connector Management Interface**
+
+This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.
+
+📊 **View Existing Collectors**: A management table displays all currently configured data collectors with the following information:
+- **Connection Alias**
+- **TheHive Base URL**
+
+➕ **Add New Collector**: Click the "Add new collector" button to configure a new data collector (see configuration form below).
+
+🔧 **Manage Collectors**: Use the actions menu to delete or modify existing collectors.
+
+> 💡 **Portal-Only Feature**: This configuration interface is only available when viewing the connector in the Microsoft Sentinel portal. You cannot configure data collectors through this static documentation.
+
+**Add TheHive connection**
+
+*Configure a new connection*
+
+When you click the "Add Connection" button in the portal, a configuration form will open. You'll need to provide:
+
+*Connection settings*
+
+- **Connection Alias** (required): Enter a unique alias for this connection
+- **TheHive Base URL** (required): https://thehive.example.com
+Get the API key from your TheHive user profile settings (or a dedicated user created for this purpose).
+
+- **API Key** (required): API key for TheHive API
+
+> 💡 **Portal-Only Feature**: This configuration form is only available in the Microsoft Sentinel portal.
 
 ---
 

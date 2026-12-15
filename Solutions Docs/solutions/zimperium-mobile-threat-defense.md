@@ -16,12 +16,12 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://www.zimperium.com/support/](https://www.zimperium.com/support/) |
 | **Categories** | Security - Threat Protection |
-| **Version** | 3.1.0 |
+| **Version** | 3.2.0 |
 | **Author** | Zimperium |
 | **First Published** | 2022-05-02 |
-| **Last Updated** | 2026-08-11 |
+| **Last Updated** | 2026-10-22 |
 | **Solution Folder** | [Zimperium Mobile Threat Defense](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Zimperium%20Mobile%20Threat%20Defense) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/zimperiuminc.zimperium_mobile_threat_defense_mss) · Popularity: 🟡 Low (31%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/zimperiuminc.zimperium_mobile_threat_defense_mss) · Popularity: ⚪ Very Low (4%) |
 
 The [Zimperium](https://www.zimperium.com/) Mobile Threat Defense solution gives you the ability to connect the [Zimperium Mobile Threat Defense](https://www.zimperium.com/mtd-maturity-model/) log with Microsoft Sentinel to view dashboards, create custom alerts, and improve investigation.
 
@@ -84,10 +84,11 @@ This solution includes **2 content item(s)** (1 in solution, 1 discovered 🔍):
 
 ## Release Notes
 
-| **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                          |
-|-------------|--------------------------------|---------------------------------------------|
+| **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                                                                                                 |
+|-------------|--------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| 3.2.0       | 22-10-2026                     | Added new fields `monitor_only` & `threat_link`to the `ZimperiumThreatLogV2_CL` and `ZimperiumMitigationLogV2_CL` table.                               |
 | 3.1.0       | 11-06-2026                     | Added new tables `ZimperiumIncidentLog_CL` and `ZimperiumIncidentMitigationLog_CL` and corresponding data collection rules to ingest incident logs. |
-| 3.0.0       | 28-04-2026                     | Added data ingestion support using CCF (Codeless Connector Framework) **Push connector**.|
+| 3.0.0       | 28-04-2026                     | Added data ingestion support using CCF (Codeless Connector Framework) **Push connector**.                                                          |
 
 ---
 

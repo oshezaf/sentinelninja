@@ -85,7 +85,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">AlertLink</td>
@@ -262,7 +262,7 @@
 </ul>
 <h2 id="additional-information">Additional Information</h2>
 <p>📖 <strong>Related Documentation:</strong> <a href="https://learn.microsoft.com/azure/sentinel/security-alert-schema">Security alert schema reference</a> - Describes the SecurityAlert table schema and field definitions</p>
-<h2 id="solutions">Solutions (51)</h2>
+<h2 id="solutions">Solutions (55)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a></li>
@@ -280,6 +280,7 @@
 <li><a href="../solutions/dpdp-compliance.html">DPDP Compliance</a></li>
 <li><a href="../solutions/dragos.html">Dragos</a></li>
 <li><a href="../solutions/dynatrace.html">Dynatrace</a></li>
+<li><a href="../solutions/elliot-by-vision.html">Elliot by Vision</a></li>
 <li><a href="../solutions/extrahop.html">ExtraHop</a></li>
 <li><a href="../solutions/gdpr-compliance-&amp;-data-security.html">GDPR Compliance &amp; Data Security</a></li>
 <li><a href="../solutions/greynoisethreatintelligence.html">GreyNoiseThreatIntelligence</a></li>
@@ -289,6 +290,7 @@
 <li><a href="../solutions/iototthreatmonitoringwithdefenderforiot.html">IoTOTThreatMonitoringwithDefenderforIoT</a></li>
 <li><a href="../solutions/legacy-ioc-based-threat-protection.html">Legacy IOC based Threat Protection</a></li>
 <li><a href="../solutions/lumen-defender-threat-feed.html">Lumen Defender Threat Feed</a></li>
+<li><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></li>
 <li><a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a></li>
 <li><a href="../solutions/microsoft-active-directory-tier-model.html">Microsoft Active Directory Tier Model</a></li>
 <li><a href="../solutions/microsoft-business-applications.html">Microsoft Business Applications</a></li>
@@ -302,6 +304,7 @@
 <li><a href="../solutions/multi-cloud-attack-coverage-essentials-resource-abuse.html">Multi Cloud Attack Coverage Essentials - Resource Abuse</a></li>
 <li><a href="../solutions/nistsp80053.html">NISTSP80053</a></li>
 <li><a href="../solutions/network-session-essentials.html">Network Session Essentials</a></li>
+<li><a href="../solutions/polyswarm.html">PolySwarm</a></li>
 <li><a href="../solutions/reversinglabs.html">ReversingLabs</a></li>
 <li><a href="../solutions/sap-btp.html">SAP BTP</a></li>
 <li><a href="../solutions/soc-handbook.html">SOC Handbook</a></li>
@@ -314,12 +317,13 @@
 <li><a href="../solutions/vectra-xdr.html">Vectra XDR</a></li>
 <li><a href="../solutions/web-session-essentials.html">Web Session Essentials</a></li>
 <li><a href="../solutions/web-shells-threat-protection.html">Web Shells Threat Protection</a></li>
+<li><a href="../solutions/whoisxml-api.html">WhoisXML API</a></li>
 <li><a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a></li>
 <li><a href="../solutions/zinc-open-source.html">Zinc Open Source</a></li>
 </ul>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (178)</h2>
-<h3 id="analytic-rules">Analytic Rules (56)</h3>
+<h2 id="content-items-using-this-table">Content Items Using This Table (189)</h2>
+<h3 id="analytic-rules">Analytic Rules (63)</h3>
 <p><strong>In solution <a href="../solutions/azuredevopsauditing.html">AzureDevOpsAuditing</a>:</strong> <code>ProviderName == &quot;IPC&quot;</code></p>
 <table>
 <thead>
@@ -345,6 +349,25 @@
 <tr>
   <td style="text-align:left"><a href="../content/dragos-dragos-notifications-9a74fe72-4c21-4ac5-80d9-37434e809721-264e8545.html">Dragos Notifications</a></td>
   <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/elliot-by-vision.html">Elliot by Vision</a>:</strong> <code>AlertName startswith &quot;Vision&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-dns-resolution-of-flagged-domain-asim-dns-57b8111f-0f79-4c3f-b43d-df647336b036-dcce7ad2.html">Vision - DNS resolution of flagged domain (ASIM DNS)</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-network-contact-with-flagged-infrastructure-asim-network-session-3e74924a-c54c-4128-8f61-d59acfaf7a79-9478b0af.html">Vision - network contact with flagged infrastructure (ASIM Network Session)</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-vision-sign-in-from-flagged-infrastructure-entra-id-7a0bc7b1-5e64-4594-bde2-aafa4df4d807-cbeeb12c.html">Vision - sign-in from flagged infrastructure (Entra ID)</a></td>
 </tr>
 </tbody>
 </table>
@@ -416,6 +439,19 @@
 <tr>
   <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-unauthorized-remote-access-to-the-network-microsoft-defender-for-1ff4fa3d-150b-4c87-b733-26c289af0d49-1d4743ff.html">Unauthorized remote access to the network (Microsoft Defender for IoT)</a></td>
   <td style="text-align:left"><code>AlertName == &quot;Unauthorized SSH Access&quot;</code><br><code>ProviderName == &quot;IoTSecurity&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong> <code>AlertName !has &quot;not blocked within&quot;</code><br><code>AlertName startswith &quot;Malanta&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-iopa-contact-not-blocked-within-24-hours-0f74d49b-3623-4aec-958d-21792b341bb9-43a83ae2.html">Malanta - IoPA contact not blocked within 24 hours</a></td>
 </tr>
 </tbody>
 </table>
@@ -630,6 +666,29 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/web-shells-threat-protection-malicious-web-application-requests-linked-with-microsoft-defender-for-endpo-fbfbf530-506b-49a4-81ad-4030885a195c-8a9494a2.html">Malicious web application requests linked with Microsoft Defender for Endpoint (formerly Microsoft Defender ATP) alerts</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/whoisxml-api.html">WhoisXML API</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-lookalike-of-your-brand-resolved-by-internal-host-ea7fe4e0-c9a5-47b8-ac0d-08cc22cd43f5-294c6de6.html">WhoisXML API - Lookalike of your brand resolved by internal host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-newly-registered-domain-resolved-by-internal-host-d8ff49bd-f76d-43de-8256-bdb84683965b-6e152573.html">WhoisXML API - Newly registered domain resolved by internal host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-user-clicked-link-to-newly-registered-domain-b2f6c507-a28a-40d2-a6de-f5482ce484a3-43d556c1.html">WhoisXML API - User clicked link to newly registered domain</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -922,7 +981,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (73)</h3>
+<h3 id="workbooks">Workbooks (77)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
 <table>
 <thead>
@@ -1072,6 +1131,21 @@
 </tr>
 </tbody>
 </table>
+<p><strong>In solution <a href="../solutions/elliot-by-vision.html">Elliot by Vision</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/elliot-by-vision-elliotbyvision-086de240.html">ElliotByVision</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/extrahop.html">ExtraHop</a>:</strong> <code>ProductName == &quot;ExtraHop&quot;</code></p>
 <table>
 <thead>
@@ -1174,6 +1248,19 @@
 <tr>
   <td style="text-align:left"><a href="../content/lumen-defender-threat-feed-lumen-threat-feed-overview-139c887c.html">Lumen-Threat-Feed-Overview</a></td>
   <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong> <code>AlertName !has &quot;not blocked within&quot;</code><br><code>AlertName !startswith &quot;Malanta feed:&quot;</code><br><code>AlertName startswith &quot;Malanta&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malantathreatintelligence-d42afbf5.html">MalantaThreatIntelligence</a></td>
 </tr>
 </tbody>
 </table>
@@ -1295,6 +1382,21 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/network-session-essentials-networksessionessentialsv2-9408ac84.html">NetworkSessionEssentialsV2</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/polyswarm.html">PolySwarm</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/polyswarm-polyswarmstatus-3bcb742f.html">PolySwarmStatus</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -1548,6 +1650,10 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/github-only-polyswarmstatus-e3dff4dd.html">PolySwarmStatus</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/github-only-sentinelworkspacerecontools-74b07e4a.html">SentinelWorkspaceReconTools</a></td>
   <td style="text-align:left"></td>
 </tr>
@@ -1581,8 +1687,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="parsers-using-this-table">Parsers Using This Table (2)</h2>
-<h3 id="other-parsers">Other Parsers (2)</h3>
+<h2 id="parsers-using-this-table">Parsers Using This Table (3)</h2>
+<h3 id="other-parsers">Other Parsers (3)</h3>
 <table>
 <thead>
 <tr>
@@ -1602,6 +1708,11 @@
   <td style="text-align:left"><a href="../solutions/dragos.html">Dragos</a></td>
   <td style="text-align:left"></td>
 </tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/malantaresponsedecision.html">MalantaResponseDecision</a></td>
+  <td style="text-align:left"><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></td>
+  <td style="text-align:left"></td>
+</tr>
 </tbody>
 </table>
 <h2 id="resource-types">Resource Types</h2>
@@ -1609,8 +1720,8 @@
 <ul>
 <li><code>microsoft.securityinsights/securityinsights</code></li>
 </ul>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (45 criteria, 59 total references)</h2>
-<p>References by type: 0 connectors, 59 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (48 criteria, 64 total references)</h2>
+<p>References by type: 0 connectors, 64 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -1646,6 +1757,14 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>AlertName startswith &quot;Vision&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>ProductName == &quot;Microsoft 365 Insider Risk Management&quot;</code></td>
@@ -1761,6 +1880,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>AlertName == &quot;Unauthorized SSH Access&quot;</code><br><code>ProviderName == &quot;IoTSecurity&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>AlertName !has &quot;not blocked within&quot;</code><br><code>AlertName startswith &quot;Malanta&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1944,6 +2071,14 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>AlertName !has &quot;not blocked within&quot;</code><br><code>AlertName !startswith &quot;Malanta feed:&quot;</code><br><code>AlertName startswith &quot;Malanta&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>AlertType has &quot;DISCOVERY&quot;</code><br><code>ProductName == &quot;Microsoft Cloud App Security&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -1986,10 +2121,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>59</strong></td>
+  <td style="text-align:center"><strong>64</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>59</strong></td>
+  <td style="text-align:center"><strong>64</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2006,6 +2141,14 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td style="text-align:left"><code>startswith Vision</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
 <tr>
   <td style="text-align:left"><code>contains PII</code></td>
   <td style="text-align:center">-</td>
@@ -2069,6 +2212,22 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!has not blocked within</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>startswith Malanta</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Suspicion of Denial Of Service Attack</code></td>
@@ -2448,6 +2607,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>has_any Vulnerability Exploitation</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!startswith Malanta feed:</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

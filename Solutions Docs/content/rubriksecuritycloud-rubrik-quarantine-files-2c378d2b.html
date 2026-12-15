@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rubrik Quarantine Files &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="rubrik-quarantine-files">Rubrik Quarantine Files</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<p>This playbook is an HTTP Request-triggered child playbook that quarantines a batch of files reported by a Rubrik Security Cloud DSPM violation. It is called by the RubrikDSPMViolationRemediation playbook with the whole files array in a single call and iterates internally, so it runs once per incident instead of once per file. It branches on objectType into three paths: ONEDRIVE files are quarantined via Microsoft Graph (the analyst is asked once per run for a share link to a single destination q</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Playbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/rubriksecuritycloud.html">RubrikSecurityCloud</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/RubrikSecurityCloud/Playbooks/RubrikQuarantineFiles/azuredeploy.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="logic-app-connectors">Logic App Connectors</h2>
+<p>This playbook uses <strong>3</strong> Logic App connectors / built-in actions:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector / Action</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:center">Connections</th>
+  <th style="text-align:center">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-keyvault.html"><code>keyvault</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-teams.html"><code>teams</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">0</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/builtin-http.html"><code>http</code></a></td>
+  <td style="text-align:left">Built-in</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">15</td>
+</tr>
+</tbody>
+</table>
+<details><summary>Action parameters (URLs, paths, function IDs)</summary>
+
+<h4 id="keyvault"><a href="../logic-apps/managed-keyvault.html"><code>keyvault</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_Graph_Client_Id</td>
+  <td style="text-align:left">get</td>
+  <td style="text-align:left"><code>/secrets/@{encodeURIComponent('Graph-App-ClientId')}/value</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Get_Graph_Client_Secret</td>
+  <td style="text-align:left">get</td>
+  <td style="text-align:left"><code>/secrets/@{encodeURIComponent('Graph-App-ClientSecret')}/value</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="http"><a href="../logic-apps/builtin-http.html"><code>http</code></a> (Built-in)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Get_Graph_Token</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>[uri(environment().authentication.loginEndpoint, format('{0}/oauth2/v2.0/token', parameters('TenantId')))]</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Resolve_quarantine_share_link</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{variables('Graph_Base_URL')}/v1.0/shares/u!@{replace(replace(replace(trim(base64(variables('Quarantine_Share_Link'))), '=', ''), '/', '_'), '+', '-')}/driveItem</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Batch_get_site_by_url</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{variables('Graph_Base_URL')}/v1.0/sites/@{first(split(replace(replace(trim(coalesce(first(coalesce(triggerBody()?['files'], json('[]')))?['siteUrl'], '')), 'https://', ''), 'http://', ''), '/'))}:@{if(greater(length(split(replace(replace(trim(coalesce(first(coalesce(triggerBody()?['files'], json('[]')))?['siteUrl'], '')), 'https://', ''), 'http://', ''), '/')), 1), join(createArray('', join(skip(split(replace(replace(trim(coalesce(first(coalesce(triggerBody()?['files'], json('[]')))?['siteUrl'], '')), 'https://', ''), 'http://', ''), '/'), 1), '/')), '/'), '')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Batch_get_site_drives</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{variables('Graph_Base_URL')}/v1.0/sites/@{encodeURIComponent(coalesce(body('Batch_get_site_by_url')?['id'], ''))}/drives</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Get_user_drive</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{variables('Graph_Base_URL')}/v1.0/users/@{encodeURIComponent(trim(items('For_each_file')?['driveOwnerUpn']))}/drive</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Get_item_by_path</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{variables('Graph_Base_URL')}/v1.0/drives/@{encodeURIComponent(variables('Target_Drive_Id'))}/root:/@{replace(encodeURIComponent(variables('Item_Path_Final')), '%2F', '/')}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Copy_to_quarantine</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('Graph_Base_URL')}/v1.0/drives/@{encodeURIComponent(variables('Matched_Resource')?['parentReference']?['driveId'])}/items/@{encodeURIComponent(variables('Matched_Resource')?['id'])}/copy?@{concat('@', 'microsoft.graph.conflictBehavior')}=rename</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Get_copy_status</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{outputs('Copy_to_quarantine')?['headers']?['Location']}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Get_quarantine_item</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{variables('Graph_Base_URL')}/v1.0/drives/@{encodeURIComponent(variables('Quarantine_Drive_Id'))}/items/@{encodeURIComponent(body('Get_copy_status')?['resourceId'])}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Delete_source_file</td>
+  <td style="text-align:left">DELETE</td>
+  <td style="text-align:left"><code>@{variables('Graph_Base_URL')}/v1.0/drives/@{encodeURIComponent(variables('Matched_Resource')?['parentReference']?['driveId'])}/items/@{encodeURIComponent(variables('Matched_Resource')?['id'])}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Get_MDE_Token</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>[uri(environment().authentication.loginEndpoint, format('{0}/oauth2/v2.0/token', parameters('TenantId')))]</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Get_MDE_Machine</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{variables('MDE_Base_URL')}/api/machines?$filter=computerDnsName eq '@{replace(coalesce(items('For_each_ntfs_file')?['physicalHost'], ''), '''', '''''')}'</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Run_advanced_hunting_for_sha1</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('MDE_Base_URL')}/api/advancedqueries/run</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Create_stop_and_quarantine</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{variables('MDE_Base_URL')}/api/machines/@{encodeURIComponent(variables('MDE_Machine_Id'))}/StopAndQuarantineFile</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Get_action_status</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{variables('MDE_Base_URL')}/api/machineactions/@{encodeURIComponent(variables('MDE_Action_Id'))}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/RubrikSecurityCloud/Playbooks/RubrikQuarantineFiles/readme.md">RubrikQuarantineFiles/readme.md</a></em></p>
+</blockquote>
+<h2 id="summary">Summary</h2>
+<p>This is a child (HTTP Request-triggered) playbook that quarantines a batch of files reported in a Rubrik DSPM violation. The caller (RubrikDSPMViolationRemediation) passes the whole files array in a single call, and this playbook iterates internally and routes on <code>objectType</code>: OneDrive / SharePoint files are moved to a quarantine folder via Microsoft Graph, and Windows file-share (NTFS) files are quarantined on their host via Microsoft Defender for Endpoint. It returns a per-file result set to the caller.</p>
+<p>Template version: <strong>3.2.0</strong> (<code>hidden-SentinelTemplateVersion</code>).</p>
+<h3 id="request-and-response-contract">Request and response contract</h3>
+<p>The caller sends the whole batch in one call:</p>
+<pre><code class="language-json">{
+  &quot;objectType&quot;: &quot;O365_ONEDRIVE&quot;,
+  &quot;files&quot;: [
+    {
+      &quot;filename&quot;:      &quot;OrgwideFile.json&quot;,
+      &quot;filePath&quot;:      &quot;/Documents/CrestTesting/OrgwideFile.json&quot;,
+      &quot;nativePath&quot;:    &quot;/Documents/CrestTesting/OrgwideFile.json&quot;,
+      &quot;directory&quot;:     &quot;/Documents/CrestTesting&quot;,
+      &quot;ownerUpn&quot;:      &quot;admin@contoso.com&quot;,
+      &quot;objectType&quot;:    &quot;O365&quot;,
+      &quot;physicalHost&quot;:  &quot;fileserver01.contoso.com&quot;,
+      &quot;driveOwnerUpn&quot;: &quot;alex.carter@contoso.com&quot;,
+      &quot;siteUrl&quot;:       &quot;https://contoso.sharepoint.com/sites/Finance&quot;
+    }
+  ]
+}
+</code></pre>
+<p>The response carries the overall status, the per-file results and a top-level error summary:</p>
+<pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;results&quot;: [
+    { &quot;filename&quot;: &quot;OrgwideFile.json&quot;, &quot;status&quot;: &quot;Success&quot;,
+      &quot;newLocation&quot;: &quot;https://contoso.sharepoint.com/.../Quarantine/OrgwideFile.json&quot;,
+      &quot;error&quot;: &quot;&quot; }
+  ],
+  &quot;error&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>status</code> is <code>success</code> only when no per-file result is <code>Failed</code>. The caller uses exactly this value to decide whether the violation may be marked <code>REMEDIATED</code>.</p>
+<h3 id="routing-on-objecttype">Routing on objectType</h3>
+<p><code>objectType</code> is taken from the request body, falling back to the first file's own <code>objectType</code>, and is upper-cased before matching. Raw RSC object types are accepted directly — there is no need for the caller to normalise them:</p>
+<table>
+<thead>
+<tr>
+  <th>Routed to</th>
+  <th>Matches</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>OneDrive / SharePoint (Graph)</td>
+  <td>anything containing <code>ONEDRIVE</code>, plus <code>O365_SITE</code>, <code>O365_ONEDRIVE</code>, <code>O365_MAILBOX</code>, <code>O365_SHAREPOINT_DRIVE</code></td>
+</tr>
+<tr>
+  <td>NTFS (Defender for Endpoint)</td>
+  <td>anything containing <code>WINDOWS_FILESET</code>, <code>WINDOWS_FILESHARE</code> or <code>NTFS</code></td>
+</tr>
+<tr>
+  <td>Unsupported</td>
+  <td>anything else — reported as an unknown object type, nothing is modified</td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-o365-files-are-located">How O365 files are located (v3.2.0)</h3>
+<p>Each O365 file is resolved <strong>directly by drive and path</strong> — never by a tenant-wide search:</p>
+<ol>
+<li><p>The target drive comes from the RSC snappable identity supplied by the caller:</p>
+<ul>
+<li><code>driveOwnerUpn</code> (from <code>O365Onedrive.userPrincipalName</code>) -&gt; <code>GET /v1.0/users/{upn}/drive</code></li>
+<li><code>siteUrl</code> (from <code>O365Site.url</code>) -&gt; <code>GET /v1.0/sites/{host}:{path}</code> -&gt; <code>GET /v1.0/sites/{siteId}/drives</code></li>
+</ul>
+</li>
+<li><p>The item comes from <code>filePath</code> (RSC <code>nativePath</code>). RSC may prefix this with the
+document-library name (e.g. <code>/Documents/CrestTesting/report.csv</code>), but Graph's
+<code>root:</code> <strong>is</strong> that library — so the playbook strips a leading segment matching the
+resolved drive's own <code>name</code> before the lookup:
+<code>GET /v1.0/drives/{driveId}/root:/{path}</code></p>
+<p>The strip uses the actual drive name, so it works for any library name, is a no-op
+for unprefixed paths, and will not remove a genuine folder that merely looks similar.</p>
+</li>
+</ol>
+<p>Backslashes in <code>filePath</code> are normalised to forward slashes and any leading slash is removed before the lookup.</p>
+<h4 id="sites-with-multiple-document-libraries">Sites with multiple document libraries</h4>
+<p>A SharePoint site can host more than the default <code>Documents</code> library, and the library
+can vary <strong>file by file within a single violation</strong> (e.g. one violation containing both
+<code>/Documents/report.csv</code> and <code>/TestLibrary2/hr-records.csv</code>).</p>
+<p>The playbook therefore enumerates <strong>all</strong> libraries for the site once per file batch via
+<code>GET /v1.0/sites/{siteId}/drives</code>, then for each file matches the leading segment of
+<code>filePath</code> against each library's <code>name</code> — and, as a fallback, the last segment of its
+<code>webUrl</code> (these differ for renamed libraries, e.g. display name <code>Documents</code> vs URL
+segment <code>Shared Documents</code>). The matched library supplies the <code>driveId</code> used for the
+lookup, and the leading segment is then stripped from the path.</p>
+<p>If no library matches the leading segment, the playbook falls back to the site's default
+library and treats the whole path as drive-relative — the original behavior, which is
+correct for single-library sites and for paths that carry no library prefix.</p>
+<p>This is a per-file match against one already-fetched list, not a per-library probe: there
+is exactly one extra-cost-free Graph call per site (<code>/drives</code> replaces <code>/drive</code>), and no
+retry loop. The quarantine folder and the moved copy are created in the <strong>same</strong> library
+as the source file, because every downstream call derives its drive from the resolved
+item's own <code>parentReference.driveId</code>.</p>
+<p>If the file cannot be resolved at that exact drive and path, it is reported as <code>Failed</code> and **nothing is</p>
+<p><em>[Content truncated...]</em></p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="playbooks.html">Back to Playbooks</a> · <a href="../solutions/rubriksecuritycloud.html">Back to RubrikSecurityCloud</a></p>
+
+</div>
+
+</body>
+</html>

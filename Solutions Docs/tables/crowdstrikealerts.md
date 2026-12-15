@@ -24,14 +24,14 @@ Reference for CrowdStrikeAlerts table in Azure Monitor Logs.
 - [Schema References](#schema-references)
 - [Parsers](#parsers-using-this-table)
 
-## Schema (110 columns)
+## Schema (111 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/crowdstrikealerts)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AgentId | string | Unique identifier for the CrowdStrike agent that generated the alert. |
 | AggregateId | string | Identifier for aggregated alerts from the same source. |
 | AlertType | string | The type or category of the CrowdStrike alert. |
@@ -85,6 +85,7 @@ Reference for CrowdStrikeAlerts table in Azure Monitor Logs.
 | LogonDomain | string | Domain used for user logon associated with the alert. |
 | Md5 | string | MD5 hash of the file associated with the alert. |
 | MitreAttack | dynamic | MITRE ATT&CK tactics and techniques associated with the alert. |
+| Name | string | Name of the alert. |
 | Objective | string | The attacker's presumed objective. |
 | OriginalCorrelationRulesEntitiesCount | int | Original count of correlation rule entities. |
 | OriginalIndicatorEntitiesCount | int | Original count of indicator entities. |
@@ -118,7 +119,7 @@ Reference for CrowdStrikeAlerts table in Azure Monitor Logs.
 | SourceEndpointAddressIp6 | string | IPv6 address of the source endpoint. |
 | SourceIps | dynamic | List of source IP addresses associated with the alert. |
 | SourceProducts | dynamic | List of products that contributed to this alert. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | SourceVendors | dynamic | List of vendors associated with the alert sources. |
 | StartTime | string | Timestamp when the alert activity started. |
 | Status | string | Current status of the alert. |

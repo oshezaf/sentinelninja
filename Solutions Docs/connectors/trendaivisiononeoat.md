@@ -78,7 +78,7 @@ When you click the "Add Connection" button in the portal, a configuration form w
   - Singapore (api.sg.xdr.trendmicro.com)
   - Japan (api.xdr.trendmicro.co.jp)
   - Australia (api.au.xdr.trendmicro.com)
-  - ... and 5 more options
+  - ... and 7 more options
 - **Vision One Business ID** (required): The cid value from the Vision One API token
 - **API Token** (required): Paste your TrendAI Vision One™ API token here
 - **TMV1-Filter (Optional)** (optional): (riskLevel eq 'high') and (endpointName eq 'my-computer')

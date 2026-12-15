@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.5.4</td>
+  <td style="text-align:left">3.5.6</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -60,7 +60,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-10-26</td>
+  <td style="text-align:left">2026-12-15</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/rubrik_inc.rubrik_sentinel">Azure Marketplace</a> · Rating: ★★★★★ 5.0/5 (1 ratings) · Popularity: 🟡 Low (21%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/rubrik_inc.rubrik_sentinel">Azure Marketplace</a> · Rating: ★★★★★ 5.0/5 (1 ratings) · Popularity: 🟡 Low (10%)</td>
 </tr>
 </tbody>
 </table>
@@ -84,10 +84,9 @@
 <li><a href="#content-items">Content Items</a></li>
 </ul>
 <h2 id="data-connectors">Data Connectors</h2>
-<p>This solution provides <strong>3 data connector(s)</strong>:</p>
+<p>This solution provides <strong>2 data connector(s)</strong>:</p>
 <ul>
-<li><a href="../connectors/rubrikprotectionstatus.html">Rubrik Security Cloud Protection Status (using Codeless Connector Framework)</a></li>
-<li><a href="../connectors/rubriksecuritycloudazurefunctions.html">Rubrik Security Cloud data connector</a> 🔶</li>
+<li><a href="../connectors/rubriksecuritycloudazurefunctions.html">[DEPRECATED] Rubrik Security Cloud data connector</a> 🔶</li>
 <li><a href="../connectors/rubriksecurityeventspush.html">Rubrik Security Cloud Security Events (Push)</a> 🔶</li>
 </ul>
 <blockquote>
@@ -105,29 +104,29 @@
 </thead>
 <tbody>
 <tr>
-  <td><a href="../tables/rubrikprotectionstatus-cl.html"><code>RubrikProtectionStatus_CL</code></a></td>
-  <td><a href="../connectors/rubrikprotectionstatus.html">Rubrik Security Cloud Protection Status (using Codeless Connector Framework)</a></td>
-  <td>-</td>
-</tr>
-<tr>
   <td><a href="../tables/rubrik-anomaly-data-cl.html"><code>Rubrik_Anomaly_Data_CL</code></a> 🔶</td>
-  <td><a href="../connectors/rubriksecurityeventspush.html">Rubrik Security Cloud Security Events (Push)</a>, <a href="../connectors/rubriksecuritycloudazurefunctions.html">Rubrik Security Cloud data connector</a></td>
+  <td><a href="../connectors/rubriksecurityeventspush.html">Rubrik Security Cloud Security Events (Push)</a>, <a href="../connectors/rubriksecuritycloudazurefunctions.html">[DEPRECATED] Rubrik Security Cloud data connector</a></td>
   <td>Analytics</td>
 </tr>
 <tr>
   <td><a href="../tables/rubrik-events-data-cl.html"><code>Rubrik_Events_Data_CL</code></a> 🔶</td>
-  <td><a href="../connectors/rubriksecurityeventspush.html">Rubrik Security Cloud Security Events (Push)</a>, <a href="../connectors/rubriksecuritycloudazurefunctions.html">Rubrik Security Cloud data connector</a></td>
+  <td><a href="../connectors/rubriksecurityeventspush.html">Rubrik Security Cloud Security Events (Push)</a>, <a href="../connectors/rubriksecuritycloudazurefunctions.html">[DEPRECATED] Rubrik Security Cloud data connector</a></td>
   <td>Analytics</td>
 </tr>
 <tr>
   <td><a href="../tables/rubrik-ransomware-data-cl.html"><code>Rubrik_Ransomware_Data_CL</code></a> 🔶</td>
-  <td><a href="../connectors/rubriksecurityeventspush.html">Rubrik Security Cloud Security Events (Push)</a>, <a href="../connectors/rubriksecuritycloudazurefunctions.html">Rubrik Security Cloud data connector</a></td>
+  <td><a href="../connectors/rubriksecurityeventspush.html">Rubrik Security Cloud Security Events (Push)</a>, <a href="../connectors/rubriksecuritycloudazurefunctions.html">[DEPRECATED] Rubrik Security Cloud data connector</a></td>
   <td>-</td>
 </tr>
 <tr>
   <td><a href="../tables/rubrik-threathunt-data-cl.html"><code>Rubrik_ThreatHunt_Data_CL</code></a> 🔶</td>
-  <td><a href="../connectors/rubriksecurityeventspush.html">Rubrik Security Cloud Security Events (Push)</a>, <a href="../connectors/rubriksecuritycloudazurefunctions.html">Rubrik Security Cloud data connector</a></td>
+  <td><a href="../connectors/rubriksecurityeventspush.html">Rubrik Security Cloud Security Events (Push)</a>, <a href="../connectors/rubriksecuritycloudazurefunctions.html">[DEPRECATED] Rubrik Security Cloud data connector</a></td>
   <td>-</td>
+</tr>
+<tr>
+  <td><a href="../tables/rubrik-violation-data-cl.html"><code>Rubrik_Violation_Data_CL</code></a> 🔶</td>
+  <td><a href="../connectors/rubriksecuritycloudazurefunctions.html">[DEPRECATED] Rubrik Security Cloud data connector</a></td>
+  <td>Analytics</td>
 </tr>
 </tbody>
 </table>
@@ -135,7 +134,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>19 content item(s)</strong>:</p>
+<p>This solution includes <strong>25 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -146,11 +145,11 @@
 <tbody>
 <tr>
   <td style="text-align:left">Playbooks</td>
-  <td style="text-align:left">17</td>
+  <td style="text-align:left">20</td>
 </tr>
 <tr>
   <td style="text-align:left">Analytic Rules</td>
-  <td style="text-align:left">2</td>
+  <td style="text-align:left">5</td>
 </tr>
 </tbody>
 </table>
@@ -165,6 +164,24 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/rubriksecuritycloud-create-incident-for-classification-events-for-non-dspm-license-users-9563dc15-ea0a-438a-9d50-7ab243378241-56b33746.html">Create Incident for Classification events for non DSPM license users</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">Collection</td>
+  <td style="text-align:left"><a href="../tables/rubrik-violation-data-cl.html"><code>Rubrik_Violation_Data_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/rubriksecuritycloud-create-incident-for-data-security-violation-events-for-dspm-license-users-5b70b78e-397c-474c-a556-f6c37fccbb18-9b5b2cab.html">Create Incident for Data Security Violation events for DSPM license users</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">Exfiltration</td>
+  <td style="text-align:left"><a href="../tables/rubrik-violation-data-cl.html"><code>Rubrik_Violation_Data_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/rubriksecuritycloud-create-incident-for-identity-security-violation-and-identity-alerts-events-for-ir-vi-77e7519f-be7e-41fc-8f02-76bb0a7d5496-9309d2bd.html">Create Incident for Identity Security Violation and Identity Alerts events for IR violations</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/rubrik-violation-data-cl.html"><code>Rubrik_Violation_Data_CL</code></a></td>
+</tr>
 <tr>
   <td style="text-align:left"><a href="../content/rubriksecuritycloud-rubrik-critical-anomaly-54c70d21-696f-4f03-9238-9d7118d079fe-12070b5e.html">Rubrik Critical Anomaly</a></td>
   <td style="text-align:left">Medium</td>
@@ -210,6 +227,11 @@
   <td style="text-align:left">-</td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/rubriksecuritycloud-rubrik-dspm-violation-remediation-dd445d4a.html">Rubrik DSPM Violation Remediation</a></td>
+  <td style="text-align:left">Incident-triggered playbook that remediates Rubrik Security Cloud (RSC) DSPM violations. Branches on...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/rubriksecuritycloud-rubrik-data-object-discovery-a4b676ba.html">Rubrik Data Object Discovery</a></td>
   <td style="text-align:left">This playbook queries Rubrik Security Cloud to enrich the incoming event with additional information...</td>
   <td style="text-align:left">-</td>
@@ -230,8 +252,18 @@
   <td style="text-align:left">-</td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/rubriksecuritycloud-rubrik-ir-violation-35c16a06.html">Rubrik IR Violation</a></td>
+  <td style="text-align:left">Incident-triggered playbook that reads a Rubrik IR (Identity) violation ID from the Microsoft Sentin...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/rubriksecuritycloud-rubrik-poll-async-result-e7e4eb05.html">Rubrik Poll Async Result</a></td>
   <td style="text-align:left">This playbook is used by other playbooks to poll for results from some of the asynchronous API calls...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/rubriksecuritycloud-rubrik-quarantine-files-2c378d2b.html">Rubrik Quarantine Files</a></td>
+  <td style="text-align:left">This playbook is an HTTP Request-triggered child playbook that quarantines a batch of files reported...</td>
   <td style="text-align:left">-</td>
 </tr>
 <tr>
@@ -286,9 +318,15 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.5.6</td>
+  <td>18-11-2026</td>
+  <td>Removed the unreleased RubrikSecurityCloud CCF (Protection Status) data connector. Marked the Azure Function based Rubrik Security Cloud data connector as deprecated, with guidance to migrate to the Rubrik Security Cloud Security Events (Push) CCF data connector.</td>
+</tr>
 </tbody>
 </table>
-<p>| 3.5.4       | 12-10-2026                     | Updated Events Data table schema for CCF Connector.
+<p>| 3.5.5       | 26-10-2026                     | Added support of DSPM &amp; IR Violation events collection as part of Azure function app based dta connector, Added analytic rules and playbooks rleated DSPM &amp; IR Violation and quarntine.
+| 3.5.4       | 12-10-2026                     | Updated Events Data table schema for CCF Connector.
 | 3.5.3       | 03-09-2026                     | Added RubrikCCFConnector to ingest Anomaly, Ransomware, ThreatHunt and other events data along with audit logs via webhook. |
 | 3.5.2       | 16-07-2026                     | Added RubrikSecurityCloud CCF (Codeless Connector Framework) Data Connector for ingesting Rubrik Protection Status data into Microsoft Sentinel. Enables backup compliance monitoring, ransomware recovery assessment, and incident correlation with protection status for Azure VMs. Update python package version to resolve vulnerability |
 | 3.5.1       | 05-11-2025                     | Updated API Host Name default value in playbooks and custom connector |

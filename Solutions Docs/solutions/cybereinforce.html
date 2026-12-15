@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>⚠️ Cybereinforce &mdash; Solutions Analyzer</title>
+<title>Cybereinforce for Microsoft Sentinel &mdash; Solutions Analyzer</title>
 <link rel="stylesheet" href="../../css/page.css">
 
 </head>
@@ -15,10 +15,8 @@
     </div>
 </nav>
 <div class="doc-content">
-<h1 id="cybereinforce">⚠️ Cybereinforce</h1>
-<blockquote>
-<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
-</blockquote>
+<h1 id="cybereinforce-for-microsoft-sentinel">Cybereinforce for Microsoft Sentinel</h1>
+<p><em>Solution: Cybereinforce</em></p>
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/Cybereinforce/Logo/cybereinforce-logo.png" alt="Cybereinforce Logo" width="75" height="75">
 
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
@@ -50,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.0.0</td>
+  <td style="text-align:left">3.1.0</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -62,15 +60,19 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-08-12</td>
+  <td style="text-align:left">2026-11-30</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
   <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cybereinforce">Cybereinforce</a></td>
 </tr>
+<tr>
+  <td style="text-align:left"><strong>Marketplace</strong></td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/93934030.cybereinforce-sentinel-solution">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
+</tr>
 </tbody>
 </table>
-<p>The <a href="https://cybereinforce.com">Cybereinforce Threat Enforcement</a> solution for Microsoft Sentinel ingests browser-level URL blocking, threat-intelligence match, and audit/administration events via a scheduled Logic App and the Azure Monitor Logs Ingestion API. It includes a data connector with deployment instructions, a workbook for SOC operational visibility, and analytics rules covering URL enforcement, threat-intel matches, device risk patterns, and license/capacity health.</p>
+<p>The <a href="https://cybereinforce.com">Cybereinforce</a> solution for Microsoft Sentinel brings events from every Cybereinforce product into Sentinel: Browser protection (URL blocks, threat-intelligence matches, devices, rules), Email Security, Host Enforcement, Brand Protection and platform audit events, told apart by the Product column. The data connector lets Microsoft Sentinel collect new events every 5 minutes with a single Cybereinforce MicrosoftToken. The solution also includes a workbook for SOC operational visibility and analytics rules covering URL enforcement, threat-intel matches, device risk patterns, and license/capacity health.</p>
 <h2 id="contents">Contents</h2>
 <ul>
 <li><a href="#data-connectors">Data Connectors</a></li>
@@ -81,7 +83,7 @@
 <h2 id="data-connectors">Data Connectors</h2>
 <p>This solution provides <strong>1 data connector(s)</strong>:</p>
 <ul>
-<li><a href="../connectors/cybereinforce-cte.html">Cybereinforce Threat Enforcement (CTE)</a></li>
+<li><a href="../connectors/cybereinforcecteconnectordefinition.html">Cybereinforce (via Codeless Connector Platform)</a></li>
 </ul>
 <h2 id="tables-used">Tables Used</h2>
 <p>This solution uses <strong>1 table(s)</strong>:</p>
@@ -96,7 +98,7 @@
 <tbody>
 <tr>
   <td><a href="../tables/cybereinforcecte-cl.html"><code>CybereinforceCTE_CL</code></a></td>
-  <td><a href="../connectors/cybereinforce-cte.html">Cybereinforce Threat Enforcement (CTE)</a></td>
+  <td><a href="../connectors/cybereinforcecteconnectordefinition.html">Cybereinforce (via Codeless Connector Platform)</a></td>
   <td>Analytics, Workbooks</td>
 </tr>
 </tbody>
@@ -275,11 +277,11 @@
 <p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cybereinforce/README.md">Cybereinforce/README.md</a></em></p>
 </blockquote>
 <h1 id="cybereinforce-threat-enforcement-cte-for-microsoft-sentinel">Cybereinforce Threat Enforcement (CTE) for Microsoft Sentinel</h1>
-<p><a href="https://cybereinforce.com">Cybereinforce Threat Enforcement</a> enforces Microsoft Defender threat intelligence directly at the browser (Chrome, Firefox, Safari) on enrolled endpoints, blocking access to known-malicious and policy-restricted URLs before they load.</p>
-<p>This solution brings Cybereinforce's enforcement and audit activity into Microsoft Sentinel for SOC investigation, hunting, and alerting.</p>
+<p><a href="https://cybereinforce.com">Cybereinforce</a> enforces Microsoft Defender and Cybereinforce threat intelligence at the browser, in the inbox and on the host.</p>
+<p>This solution brings events from every Cybereinforce product into Microsoft Sentinel for SOC investigation, hunting, and alerting: Browser protection (URL blocks, threat-intelligence matches, devices, rules), Email Security, Host Enforcement, Brand Protection and platform audit events. The <code>Product</code> column tells them apart.</p>
 <h2 id="contents">Contents</h2>
 <ul>
-<li><strong>Data Connectors</strong>: 1 - scheduled Logic App that polls the Cybereinforce API and ingests events into the <code>CybereinforceCTE_CL</code> custom table via the Azure Monitor Logs Ingestion API.</li>
+<li><strong>Data Connectors</strong>: 1 - Codeless Connector Platform (RestApiPoller): Microsoft Sentinel collects new events every 5 minutes from the Cybereinforce API into the <code>CybereinforceCTE_CL</code> custom table. The only value to enter is a Cybereinforce MicrosoftToken.</li>
 <li><strong>Workbooks</strong>: 1 - ingestion health, URL blocks, audit activity, and IOC synchronization.</li>
 <li><strong>Analytic Rules</strong>: 18 - covering URL enforcement, threat-intelligence matches, device risk patterns (repeated/spiking blocks, suspected compromise, company-wide campaigns), administrative/audit activity, and license/rule capacity health.</li>
 </ul>
@@ -287,7 +289,7 @@
 <ul>
 <li>An active Cybereinforce Threat Enforcement subscription.</li>
 <li>A Microsoft Sentinel workspace.</li>
-<li>Admin access to the <a href="https://cybereinforce.com/admin/">Cybereinforce Admin portal</a> to generate a MicrosoftToken (see the data connector's in-product deployment instructions).</li>
+<li>Tenant Administration access to the <a href="https://cybereinforce.com/admin/">Cybereinforce admin console</a> to generate a MicrosoftToken (Deployment -&gt; Tokens &amp; Deployment).</li>
 </ul>
 <h2 id="support">Support</h2>
 <p>See <a href="./SolutionMetadata.json">SolutionMetadata.json</a> for support contact details, or visit <a href="https://cybereinforce.com/support.html">cybereinforce.com/support.html</a>.</p>
@@ -302,6 +304,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.1.0</td>
+  <td>26-11-2026</td>
+  <td>Added the Cybereinforce data connector (Codeless Connector Framework, RestApiPoller): Microsoft Sentinel collects events from all Cybereinforce products (Browser, Email Security, Host Enforcement, Brand Protection, platform audit) every 5 minutes with only a Cybereinforce MicrosoftToken. New Product column on CybereinforceCTE_CL. Replaces the scheduled Logic App connector (Logic Apps already deployed keep working).</td>
+</tr>
 <tr>
   <td>3.0.0</td>
   <td>14-08-2026</td>

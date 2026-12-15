@@ -89,7 +89,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">_ResourceId</td>
@@ -944,7 +944,7 @@
 <tr>
   <td style="text-align:left">ShareName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The name of accessed network share. The format is: *\SHARE_NAME.</td>
+  <td style="text-align:left">The name of accessed network share. The format is: \*\SHARE_NAME.</td>
 </tr>
 <tr>
   <td style="text-align:left">SidHistory</td>
@@ -959,7 +959,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">Status</td>
@@ -1169,7 +1169,7 @@
 <tr>
   <td style="text-align:left">TransmittedServices</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The list of transmitted services. Transmitted services are populated if the logon was a result of a S4U (Service For User) logon process. S4U is a Microsoft extension to the Kerberos Protocol to allow an application service to obtain a Kerberos service ticket on behalf of a user - most commonly done by a front-end website to access an internal resource on behalf of a user. For more information about S4U, seehttps://msdn.microsoft.com/library/cc246072.aspx.</td>
+  <td style="text-align:left">The list of transmitted services. Transmitted services are populated if the logon was a result of a S4U (Service For User) logon process. S4U is a Microsoft extension to the Kerberos Protocol to allow an application service to obtain a Kerberos service ticket on behalf of a user - most commonly done by a front-end website to access an internal resource on behalf of a user. For more information about S4U, see https://msdn.microsoft.com/library/cc246072.aspx.</td>
 </tr>
 <tr>
   <td style="text-align:left">Type</td>
@@ -1184,7 +1184,7 @@
 <tr>
   <td style="text-align:left">UserParameters</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">If you change any setting using Active Directory Users and Computers management console in Dial-in tab of user's account properties, then you will see &lt;value changed, but not displayed&gt; in this field. For local accounts, this field is not applicable and always has <value not set> value.</td>
+  <td style="text-align:left">If you change any setting using Active Directory Users and Computers management console in Dial-in tab of user's account properties, then you will see &lt;value changed, but not displayed&gt; in this field. For local accounts, this field is not applicable and always has &lt;value not set&gt; value.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserPrincipalName</td>
@@ -1228,12 +1228,13 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/securityevent">SecurityEvent Schema Reference (Azure Monitor)</a></li>
 </ul>
-<h2 id="solutions">Solutions (34)</h2>
+<h2 id="solutions">Solutions (36)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/attacker-tools-threat-protection-essentials.html">Attacker Tools Threat Protection Essentials</a></li>
 <li><a href="../solutions/azuresecuritybenchmark.html">AzureSecurityBenchmark</a></li>
 <li><a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a></li>
+<li><a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a></li>
 <li><a href="../solutions/cyborg-security-hunter.html">Cyborg Security HUNTER</a></li>
 <li><a href="../solutions/dpdp-compliance.html">DPDP Compliance</a></li>
 <li><a href="../solutions/dev-0270-detection-and-hunting.html">Dev 0270 Detection and Hunting</a></li>
@@ -1253,6 +1254,7 @@
 <li><a href="../solutions/nistsp80053.html">NISTSP80053</a></li>
 <li><a href="../solutions/network-threat-protection-essentials.html">Network Threat Protection Essentials</a></li>
 <li><a href="../solutions/pci-dss-compliance.html">PCI DSS Compliance</a></li>
+<li><a href="../solutions/polyswarm.html">PolySwarm</a></li>
 <li><a href="../solutions/sap-logserv.html">SAP LogServ</a></li>
 <li><a href="../solutions/soc-handbook.html">SOC Handbook</a></li>
 <li><a href="../solutions/sox-it-compliance.html">SOX IT Compliance</a></li>
@@ -1307,8 +1309,8 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (267)</h2>
-<h3 id="analytic-rules">Analytic Rules (107)</h3>
+<h2 id="content-items-using-this-table">Content Items Using This Table (270)</h2>
+<h3 id="analytic-rules">Analytic Rules (109)</h3>
 <p><strong>In solution <a href="../solutions/attacker-tools-threat-protection-essentials.html">Attacker Tools Threat Protection Essentials</a>:</strong></p>
 <table>
 <thead>
@@ -1547,6 +1549,21 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/network-threat-protection-essentials-network-endpoint-to-host-executable-correlation-01f64465-b1ef-41ea-a7f5-31553a11ad43-f4ed06da.html">Network endpoint to host executable correlation</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/polyswarm.html">PolySwarm</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/polyswarm-polyswarm-malicious-file-observed-8c1ad849-0d24-429f-9b6e-aeb1baa2b470-197a39f1.html">PolySwarm malicious file observed</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -1879,6 +1896,10 @@
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-solorigate-named-pipe-11b4c19d-2a79-4da3-af38-b067e1273dee-7c9da0a1.html">Solorigate Named Pipe</a></td>
   <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-uncommon-package-loaded-by-lsa-or-sam-2d920e74-687d-4639-952a-8021297a5e66-db60a3e1.html">Uncommon package loaded by LSA or SAM</a></td>
+  <td style="text-align:left"><code>EventID in &quot;4610,4614,4622&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-unusual-identity-creation-using-exchange-powershell-0a3f4f4f-46ad-4562-acd6-f17730a5aef4-15284931.html">Unusual identity creation using exchange powershell</a></td>
@@ -2482,7 +2503,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (43)</h3>
+<h3 id="workbooks">Workbooks (44)</h3>
 <p><strong>In solution <a href="../solutions/azuresecuritybenchmark.html">AzureSecurityBenchmark</a>:</strong> <code>Account !contains &quot;ANONYMOUS LOGON&quot;</code><br><code>AuthenticationPackageName == &quot;NTLM&quot;</code><br><code>EventID in &quot;2889,3000,4624,4768,4769,4776&quot;</code><br><code>LmPackageName == &quot;NTLM V1&quot;</code><br><code>PackageName contains &quot;WDigest&quot;</code></p>
 <table>
 <thead>
@@ -2507,6 +2528,21 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/continuousdiagnostics&amp;mitigation-continuousdiagnostics&amp;mitigation-d91b4b8c.html">ContinuousDiagnostics&amp;Mitigation</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmcv2-34fb58b0.html">CybersecurityMaturityModelCertification_CMMCV2</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -2891,8 +2927,8 @@
 <li><code>microsoft.scvmm/virtualmachines</code></li>
 <li><code>microsoft.compute/virtualmachinescalesets</code></li>
 </ul>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (132 criteria, 184 total references)</h2>
-<p>References by type: 1 connectors, 177 content items, 5 ASIM parsers, 1 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (133 criteria, 185 total references)</h2>
+<p>References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -3331,6 +3367,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>EventID == &quot;4720&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>EventID in &quot;4610,4614,4622&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -3964,10 +4008,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>1</strong></td>
-  <td style="text-align:center"><strong>177</strong></td>
+  <td style="text-align:center"><strong>178</strong></td>
   <td style="text-align:center"><strong>5</strong></td>
   <td style="text-align:center"><strong>1</strong></td>
-  <td style="text-align:center"><strong>184</strong></td>
+  <td style="text-align:center"><strong>185</strong></td>
 </tr>
 </tbody>
 </table>
@@ -5224,6 +5268,30 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>4662</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4610</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4614</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4622</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

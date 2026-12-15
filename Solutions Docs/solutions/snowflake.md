@@ -14,12 +14,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Application |
-| **Version** | 3.2.2 |
+| **Version** | 3.2.4 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2021-10-23 |
-| **Last Updated** | 2026-10-29 |
+| **Last Updated** | 2026-11-25 |
 | **Solution Folder** | [Snowflake](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Snowflake) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-snowflake) · Rating: ★☆☆☆☆ 1.0/5 (2 ratings) · Popularity: 🟢 High (95%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-snowflake) · Rating: ★☆☆☆☆ 1.0/5 (2 ratings) · Popularity: 🔵 Medium (64%) |
 
 The Snowflake CCF data connector provides the capability to ingest Snowflake [Login History Logs](https://docs.snowflake.com/en/sql-reference/account-usage/login_history), [Query History Logs](https://docs.snowflake.com/en/sql-reference/account-usage/query_history), [User-Grant Logs](https://docs.snowflake.com/en/sql-reference/account-usage/grants_to_users), [Role-Grant Logs](https://docs.snowflake.com/en/sql-reference/account-usage/grants_to_roles), [Load History Logs](https://docs.snowflake.com/en/sql-reference/account-usage/load_history), [Materialized View Refresh History Logs](https://docs.snowflake.com/en/sql-reference/account-usage/materialized_view_refresh_history), [Roles Logs](https://docs.snowflake.com/en/sql-reference/account-usage/roles), [Tables Logs](https://docs.snowflake.com/en/sql-reference/account-usage/tables), [Table Storage Metrics Logs](https://docs.snowflake.com/en/sql-reference/account-usage/table_storage_metrics), [Users Logs](https://docs.snowflake.com/en/sql-reference/account-usage/users) into Microsoft Sentinel using the Snowflake SQL API. Refer to [Snowflake SQL API documentation](https://docs.snowflake.com/en/developer-guide/sql-api/reference) for more information. 
 
@@ -145,6 +145,8 @@ This solution includes **22 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                 |
 |-------------|--------------------------------|--------------------------------------------------------------------|
+| 3.2.4       | 29-11-2026                     | Corrected the **CCF Data Connector** OAuth redirect URI to the documented `portal.azure.com` host |
+| 3.2.3       | 20-11-2026                     | Migrated to Snowflake OAuth |
 | 3.2.2       | 21-10-2026                     | Migrated **Analytic Rules** to Microsoft Defender XDR **Custom Detections** (XDR Detections) and the **Workbook** to an XDR Workbook; fixed EventType field in 2 login-failure **Analytic Rules** (LoginEventType). |
 | 3.2.0       | 22-09-2026                     | Added V3 Snowflake tables for nested ingestion. |
 | 3.1.0       | 04-08-2026                     | Updated **CCF Data Connector** to fix pagination and migrate to V2 tables |

@@ -19,6 +19,7 @@ The following connectors provide data for this content item:
 | Connector | Solution |
 |:----------|:---------|
 | [SquadraTechnologiesSecRMM](../connectors/squadratechnologiessecrmm.md) | [Squadra Technologies SecRmm](../solutions/squadra-technologies-secrmm.md) |
+| [SquadraTechnologiesSecRMMPush](../connectors/squadratechnologiessecrmmpush.md) | [Squadra Technologies SecRmm](../solutions/squadra-technologies-secrmm.md) |
 
 **Solutions:** [Squadra Technologies SecRmm](../solutions/squadra-technologies-secrmm.md)
 

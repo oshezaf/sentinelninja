@@ -18,15 +18,15 @@
 - [Schema References](#schema-references)
 - [Solutions](#solutions)
 - [Connectors](#connectors)
-- [Parsers](#parsers-using-this-table)
 
-## Schema (13 columns)
+## Schema (14 columns)
 
 **Source:** [Connector definition](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Mulesoft%5CData%20Connectors%5CMulesoftCloudHubAlerts_CCF/table_MulesoftCloudhubAlerts.json)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | Actions | dynamic | Alert actions configuration including notification settings |
+| CloudHubVersion | string | CloudHub deployment platform: 1.0 or 2.0; empty for records ingested before consolidation |
 | Condition | dynamic | Alert condition configuration including type, resources, and resource type |
 | CreatedAt | datetime | Timestamp when the alert was created (Unix epoch milliseconds) |
 | Enabled | bool | Whether the alert is enabled |
@@ -38,7 +38,7 @@
 | OrganizationId | string | Mulesoft organization identifier |
 | ProductName | string | Product name (e.g., cloudhub) |
 | Severity | string | Alert severity level |
-| TimeGenerated | datetime |  |
+| TimeGenerated | datetime | UTC timestamp when the alert was last modified, or created when no modification timestamp is available. |
 
 ## Schema References
 
@@ -61,14 +61,6 @@ This table is ingested by the following connectors:
 | [Mulesoft CloudHub Alerts Connector (via Codeless Connector Framework)](../connectors/mulesoftcloudhubconnector.md) |  |
 
 ---
-
-## Parsers Using This Table (1)
-
-### Other Parsers (1)
-
-| Parser | Solution | Selection Criteria |
-|:-------|:---------|:-------------------|
-| [MuleSoftCloudhub](../parsers/mulesoftcloudhub.md) | [Mulesoft](../solutions/mulesoft.md) |  |
 
 ---
 

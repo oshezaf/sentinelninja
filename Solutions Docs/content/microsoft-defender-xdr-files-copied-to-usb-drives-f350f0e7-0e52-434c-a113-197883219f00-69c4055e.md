@@ -6,7 +6,7 @@
 
 ---
 
-This query lists files copied to USB external drives with USB drive information based on FileCreated events associated with most recent USBDriveMount events befor file creations.
+This query lists files copied to USB external drives with USB drive information based on FileCreated events associated with most recent USBDriveMount events before file creations.
 
 | Attribute | Value |
 |:----------|:------|

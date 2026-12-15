@@ -20,6 +20,7 @@ This content item queries data from the following tables:
 |:------|:-------------|:---------------:|:-------------:|:---------:|
 | [`Corelight_v3_anomaly_CL`](../tables/corelight-v3-anomaly-cl.md) |  | ? | ✓ | ? |
 | [`Corelight_v3_conn_CL`](../tables/corelight-v3-conn-cl.md) |  | ? | ✓ | ? |
+| [`Corelight_v3_conn_agg_CL`](../tables/corelight-v3-conn-agg-cl.md) |  | ? | ✓ | ? |
 | [`Corelight_v3_conn_long_CL`](../tables/corelight-v3-conn-long-cl.md) |  | ? | ✓ | ? |
 | [`Corelight_v3_conn_red_CL`](../tables/corelight-v3-conn-red-cl.md) |  | ? | ✓ | ? |
 | [`Corelight_v3_dns_CL`](../tables/corelight-v3-dns-cl.md) |  | ? | ✓ | ? |

@@ -23,14 +23,14 @@ Reference for OTelSpans table in Azure Monitor Logs.
 - [Schema References](#schema-references)
 - [Resource Types](#resource-types)
 
-## Schema (56 columns)
+## Schema (57 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/otelspans)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Attributes | dynamic | A collection of key-value pairs representing properties of the span. |
@@ -55,6 +55,7 @@ Reference for OTelSpans table in Azure Monitor Logs.
 | Kind | string | The kind of span that this record represents. Can be Unspecified, Internal, Server, Client, Producer, or Consumer. |
 | Links | dynamic | References from this span to other spans. |
 | Measurements | dynamic | Application-defined measurements associated with this span. |
+| Name | string | Human-readable name of the span. |
 | OperationName | string | Service-defined name of the overall operation. |
 | ParentSpanId | string | The identifier of the parent of this span. |
 | PerformanceBucket | string | A low cardinality binning of the duration of this span. |
@@ -71,7 +72,7 @@ Reference for OTelSpans table in Azure Monitor Logs.
 | ServiceVersion | string | Version information associated with the service. |
 | SessionId | string | Service-defined session id. |
 | Source | string | Friendly name of the direct source of this span, when known. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | SpanId | string | A unique identifier for the span. |
 | StatusCode | string | The status of the span. Example values include OK and Error. |
 | StatusMessage | string | Human-readable error message for the span. |

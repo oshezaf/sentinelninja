@@ -7,8 +7,8 @@
 | Attribute | Value |
 |:----------|:------|
 | **Type** | Built-in |
-| **Playbooks using** | 504 |
-| **Solutions** | 82 |
+| **Playbooks using** | 532 |
+| **Solutions** | 89 |
 | **Microsoft Learn** | [View Documentation](https://learn.microsoft.com/en-us/azure/connectors/connectors-native-http) |
 
 ## Playbooks Using This Connector
@@ -78,6 +78,7 @@
 | [AusCtisExportTaggedIndicators](../content/australian-cyber-security-centre-ausctisexporttaggedindicators-3aa6557f.md) | [Australian Cyber Security Centre](../solutions/australian-cyber-security-centre.md) | 0 | 3 |
 | [AutoConnect-ASCSubscriptions](../content/standalone-content-autoconnect-ascsubscriptions-c97cf156.md) | 📄 Standalone | 0 | 1 |
 | [Base playbook - F5 BIG-IP](../content/standalone-content-base-playbook-f5-big-ip-d24437dc.md) | 📄 Standalone | 0 | 1 |
+| [BigID DSPM - Fetch Full Case Catalog Objects (Workbook On-Demand)](../content/bigid-bigid-dspm-fetch-full-case-catalog-objects-workbook-on-demand-2bd64dd7.md) | [BigID](../solutions/bigid.md) | 0 | 5 |
 | [Block AAD user or admin - Alert](../content/standalone-content-block-aad-user-or-admin-alert-be81bbe4.md) | 📄 Standalone | 0 | 6 |
 | [Block AAD user or admin - incident](../content/standalone-content-block-aad-user-or-admin-incident-b3f3b83e.md) | 📄 Standalone | 0 | 6 |
 | [Block Entra ID user - Incident](../content/microsoft-entra-id-block-entra-id-user-incident-ae4509be.md) | [Microsoft Entra ID](../solutions/microsoft-entra-id.md) | 0 | 2 |
@@ -114,6 +115,7 @@
 | [Close Cohesity Helios Incident](../content/cohesitysecurity-close-cohesity-helios-incident-efbb903e.md) | [CohesitySecurity](../solutions/cohesitysecurity.md) | 0 | 1 |
 | [Close-Incident-MCAS](../content/standalone-content-close-incident-mcas-e13fac57.md) | 📄 Standalone | 0 | 1 |
 | [Close-SentinelIncident-from-ServiceNow](../content/standalone-content-close-sentinelincident-from-servicenow-f9663b3f.md) | 📄 Standalone | 0 | 2 |
+| [Conditional Access Emergency Access Safeguard](../content/conditionalaccessemergencyaccesssafeguard-conditional-access-emergency-access-safeguard-949d1cac.md) | [ConditionalAccessEmergencyAccessSafeguard](../solutions/conditionalaccessemergencyaccesssafeguard.md) | 0 | 3 |
 | [Create an Attack Simulator training simulation for users who did not report a phishing attempt](../content/microsoft-defender-xdr-create-an-attack-simulator-training-simulation-for-users-who-did-not-report-a-phishing-attempt-3caa7964.md) | [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md) | 0 | 3 |
 | [Create-AzureSnapshot](../content/github-only-playbookname-02bb67cb.md) | 🔗 GitHub Only | 0 | 2 |
 | [CrowdSecurity-Suspicious-Login-Detection](../content/github-only-crowdsecurity-suspicious-login-detection-72d88141.md) | 🔗 GitHub Only | 0 | 1 |
@@ -140,11 +142,14 @@
 | [Druva Quarantine Playbook for Sharepoint](../content/druvadatasecuritycloud-druva-quarantine-playbook-for-sharepoint-5c23f878.md) | [DruvaDataSecurityCloud](../solutions/druvadatasecuritycloud.md) | 0 | 3 |
 | [Druva Quarantine Using Resource id](../content/druvadatasecuritycloud-druva-quarantine-using-resource-id-e2b3388d.md) | [DruvaDataSecurityCloud](../solutions/druvadatasecuritycloud.md) | 0 | 2 |
 | [Dynamic-Summaries-API-Upsert](../content/standalone-content-dynamic-summaries-api-upsert-bb334b42.md) | 📄 Standalone | 0 | 1 |
+| [Elliot by Vision - Incident Triage](../content/elliot-by-vision-elliot-by-vision-incident-triage-a120ec63.md) | [Elliot by Vision](../solutions/elliot-by-vision.md) | 0 | 25 |
 | [Endpoint enrichment - Crowdstrike](../content/crowdstrike-falcon-endpoint-protection-endpoint-enrichment-crowdstrike-9fdce9cc.md) | [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md) | 0 | 4 |
 | [Enrich Dynatrace Application Security Attack Incident](../content/dynatrace-enrich-dynatrace-application-security-attack-incident-f7a6fb98.md) | [Dynatrace](../solutions/dynatrace.md) | 0 | 1 |
 | [Enrich Dynatrace Application Security Attack with related Microsoft Defender XDR insights](../content/dynatrace-enrich-dynatrace-application-security-attack-with-related-microsoft-defender-xdr-insights-92196b5f.md) | [Dynatrace](../solutions/dynatrace.md) | 0 | 2 |
 | [Enrich Dynatrace Application Security Attack with related Microsoft Sentinel Security Alerts](../content/dynatrace-enrich-dynatrace-application-security-attack-with-related-microsoft-sentinel-security-alerts-55a24730.md) | [Dynatrace](../solutions/dynatrace.md) | 0 | 2 |
 | [Enrich file hash entities - Intezer Analyze](../content/standalone-content-enrich-file-hash-entities-intezer-analyze-de32bdd5.md) | 📄 Standalone | 0 | 1 |
+| [Enrich incident with Privara Unmask](../content/privara-unmask-enrich-incident-with-privara-unmask-3845769c.md) | [Privara Unmask](../solutions/privara-unmask.md) | 0 | 1 |
+| [Enrich incident with the TAJ APPS Android C2 Feed](../content/taj-apps-android-c2-feed-enrich-incident-with-the-taj-apps-android-c2-feed-9f35ff81.md) | [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) | 0 | 2 |
 | [Enrich multiple entities - AlienVault-OTX](../content/standalone-content-enrich-multiple-entities-alienvault-otx-61725fdf.md) | 📄 Standalone | 0 | 4 |
 | [Enrich-SentinelIncident-MDATPTVM](../content/standalone-content-enrich-sentinelincident-mdatptvm-dbb4a954.md) | 📄 Standalone | 0 | 1 |
 | [Enrichment IP - F5 BIG-IP](../content/standalone-content-enrichment-ip-f5-big-ip-6acfa6fd.md) | 📄 Standalone | 0 | 2 |
@@ -230,6 +235,7 @@
 | [HoneyLabs-EnrichIncident-IP](../content/honeylabs-honeylabs-enrichincident-ip-e06c1d7f.md) | [HoneyLabs](../solutions/honeylabs.md) | 0 | 1 |
 | [Illusive-SentinelIncident-Enrichment](../content/illusive-active-defense-illusive-sentinelincident-enrichment-dde1bbd9.md) | [Illusive Active Defense](../solutions/illusive-active-defense.md) | 0 | 5 |
 | [Illusive-SentinelIncident-Response](../content/illusive-active-defense-illusive-sentinelincident-response-793f8fd5.md) | [Illusive Active Defense](../solutions/illusive-active-defense.md) | 0 | 33 |
+| [Import Privara Unmask C2 to Threat Intelligence](../content/privara-unmask-import-privara-unmask-c2-to-threat-intelligence-124acd81.md) | [Privara Unmask](../solutions/privara-unmask.md) | 0 | 1 |
 | [Incident Assignment Shifts](../content/sentinelsoaressentials-incident-assignment-shifts-da9095cc.md) | [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) | 0 | 1 |
 | [Infoblox Import AISCOMM Weekly](../content/infoblox-cloud-data-connector-infoblox-import-aiscomm-weekly-dd357716.md) | [Infoblox Cloud Data Connector](../solutions/infoblox-cloud-data-connector.md) | 0 | 6 |
 | [Infoblox Import Emails Weekly](../content/infoblox-cloud-data-connector-infoblox-import-emails-weekly-d5f265d1.md) | [Infoblox Cloud Data Connector](../solutions/infoblox-cloud-data-connector.md) | 0 | 6 |
@@ -268,6 +274,7 @@
 | [IronNet_UpdateIronDefenseAlerts](../content/ironnet-irondefense-ironnet-updateirondefensealerts-20819590.md) | [IronNet IronDefense](../solutions/ironnet-irondefense.md) | 0 | 11 |
 | [IronNet_UpdateSentinelIncidents](../content/ironnet-irondefense-ironnet-updatesentinelincidents-cc18ec68.md) | [IronNet IronDefense](../solutions/ironnet-irondefense.md) | 0 | 3 |
 | [IronNet_Validate_IronNet_API](../content/ironnet-irondefense-ironnet-validate-ironnet-api-1e64f62c.md) | [IronNet IronDefense](../solutions/ironnet-irondefense.md) | 0 | 9 |
+| [IsMalicious Enrich Incident IPs](../content/standalone-content-ismalicious-enrich-incident-ips-402212d0.md) | 📄 Standalone | 0 | 1 |
 | [Isolate endpoint - Crowdstrike](../content/crowdstrike-falcon-endpoint-protection-isolate-endpoint-crowdstrike-8e772c42.md) | [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md) | 0 | 3 |
 | [Isolate-AzureStorageAccount](../content/standalone-content-isolate-azurestorageaccount-c56920ad.md) | 📄 Standalone | 0 | 3 |
 | [Isolate-AzureVMtoNSG](../content/standalone-content-isolate-azurevmtonsg-11cd6fac.md) | 📄 Standalone | 0 | 7 |
@@ -283,6 +290,9 @@
 | [Joshua Intel Enrichment File](../content/joshua-cyberiskvision-joshua-intel-enrichment-file-3020e9ce.md) | [Joshua-Cyberiskvision](../solutions/joshua-cyberiskvision.md) | 0 | 1 |
 | [Joshua Intel Enrichment IP](../content/joshua-cyberiskvision-joshua-intel-enrichment-ip-0c365f63.md) | [Joshua-Cyberiskvision](../solutions/joshua-cyberiskvision.md) | 0 | 1 |
 | [Joshua Intel Enrichment URL](../content/joshua-cyberiskvision-joshua-intel-enrichment-url-2e268a91.md) | [Joshua-Cyberiskvision](../solutions/joshua-cyberiskvision.md) | 0 | 1 |
+| [Malanta - Enrich incident](../content/malanta-pre-attack-intelligence-&-prevention-malanta-enrich-incident-ad1de9fd.md) | [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) | 0 | 14 |
+| [Malanta - Look up a domain or IP](../content/malanta-pre-attack-intelligence-&-prevention-malanta-look-up-a-domain-or-ip-8a93cf4b.md) | [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) | 0 | 13 |
+| [Malanta - Preventive response (Defender for Endpoint)](../content/malanta-pre-attack-intelligence-&-prevention-malanta-preventive-response-defender-for-endpoint-61873079.md) | [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) | 0 | 8 |
 | [MDTI-Automated-Triage](../content/microsoft-defender-threat-intelligence-mdti-automated-triage-400e9aca.md) | [Microsoft Defender Threat Intelligence](../solutions/microsoft-defender-threat-intelligence.md) | 0 | 2 |
 | [MDTI-Data-Cookies](../content/microsoft-defender-threat-intelligence-mdti-data-cookies-7c8799f9.md) | [Microsoft Defender Threat Intelligence](../solutions/microsoft-defender-threat-intelligence.md) | 0 | 2 |
 | [MDTI-Data-PassiveDns](../content/microsoft-defender-threat-intelligence-mdti-data-passivedns-5b8a0b63.md) | [Microsoft Defender Threat Intelligence](../solutions/microsoft-defender-threat-intelligence.md) | 0 | 2 |
@@ -307,6 +317,21 @@
 | [Notify-ASCAlertAzureResource](../content/standalone-content-notify-ascalertazureresource-d81909cc.md) | 📄 Standalone | 0 | 2 |
 | [OktaEvents-to-Sentinel](../content/standalone-content-oktaevents-to-sentinel-f59de14f.md) | 📄 Standalone | 0 | 1 |
 | [Open-ServiceDeskPlusOnDemand-Ticket](../content/standalone-content-open-servicedeskplusondemand-ticket-cea26c5c.md) | 📄 Standalone | 0 | 1 |
+| [PolySwarm - Check Quota](../content/polyswarm-polyswarm-check-quota-33cea5fd.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 1 |
+| [PolySwarm - Domain Association Enrichment - Entity Triggered](../content/polyswarm-polyswarm-domain-association-enrichment-entity-triggered-c7d77589.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 2 |
+| [PolySwarm - Domain Association Enrichment - Incident Triggered](../content/polyswarm-polyswarm-domain-association-enrichment-incident-triggered-b277aeb4.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 2 |
+| [PolySwarm - FileHash Enrichment - Entity Triggered](../content/polyswarm-polyswarm-filehash-enrichment-entity-triggered-b46651be.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 3 |
+| [PolySwarm - FileHash Enrichment - Incident Triggered](../content/polyswarm-polyswarm-filehash-enrichment-incident-triggered-125af72c.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 3 |
+| [PolySwarm - IP Association Enrichment - Entity Triggered](../content/polyswarm-polyswarm-ip-association-enrichment-entity-triggered-a5f8a12e.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 2 |
+| [PolySwarm - IP Association Enrichment - Incident Triggered](../content/polyswarm-polyswarm-ip-association-enrichment-incident-triggered-981206d1.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 2 |
+| [PolySwarm - Sandbox Defender File Detonation - Entity Triggered (Preview)](../content/polyswarm-polyswarm-sandbox-defender-file-detonation-entity-triggered-preview-0329075f.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 11 |
+| [PolySwarm - Sandbox Defender File Detonation - Incident Triggered (Preview)](../content/polyswarm-polyswarm-sandbox-defender-file-detonation-incident-triggered-preview-5e36130f.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 11 |
+| [PolySwarm - Sandbox Outlook Attachment Detonation - Incident Triggered (Preview)](../content/polyswarm-polyswarm-sandbox-outlook-attachment-detonation-incident-triggered-preview-2a2faac0.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 5 |
+| [PolySwarm - Sandbox Storage Blob Detonation - Incident Triggered](../content/polyswarm-polyswarm-sandbox-storage-blob-detonation-incident-triggered-9b61906e.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 5 |
+| [PolySwarm - Sandbox URL Detonation - Entity Triggered](../content/polyswarm-polyswarm-sandbox-url-detonation-entity-triggered-31225268.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 5 |
+| [PolySwarm - Sandbox URL Detonation - Incident Triggered](../content/polyswarm-polyswarm-sandbox-url-detonation-incident-triggered-99b9209a.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 5 |
+| [PolySwarm - URL Enrichment - Entity Triggered](../content/polyswarm-polyswarm-url-enrichment-entity-triggered-577ff949.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 1 |
+| [PolySwarm - URL Enrichment - Incident Triggered](../content/polyswarm-polyswarm-url-enrichment-incident-triggered-270d0d95.md) | [PolySwarm](../solutions/polyswarm.md) | 0 | 1 |
 | [Post Message Slack Via Webhook](../content/standalone-content-post-message-slack-via-webhook-e50cb593.md) | 📄 Standalone | 0 | 1 |
 | [Post-Tags-And-Comments-To-Your-IntSights-Account](../content/standalone-content-post-tags-and-comments-to-your-intsights-account-771a2367.md) | 📄 Standalone | 0 | 2 |
 | [PRODAFT USTA - Backfill Malicious URLs](../content/prodaft-usta-ioc-threat-intelligence-prodaft-usta-backfill-malicious-urls-4dfc7c81.md) | [PRODAFT USTA - IoC Threat Intelligence](../solutions/prodaft-usta-ioc-threat-intelligence.md) | 0 | 1 |
@@ -362,10 +387,13 @@
 | [Rubrik Anomaly Analysis](../content/rubriksecuritycloud-rubrik-anomaly-analysis-bb96264b.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 9 |
 | [Rubrik Anomaly Generate Downloadable Link](../content/rubriksecuritycloud-rubrik-anomaly-generate-downloadable-link-81d9c2dd.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 2 |
 | [Rubrik Data Object Discovery](../content/rubriksecuritycloud-rubrik-data-object-discovery-a4b676ba.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 3 |
+| [Rubrik DSPM Violation Remediation](../content/rubriksecuritycloud-rubrik-dspm-violation-remediation-dd445d4a.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 14 |
 | [Rubrik File Object Context Analysis](../content/rubriksecuritycloud-rubrik-file-object-context-analysis-30d5a377.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 5 |
 | [Rubrik Fileset Ransomware Discovery](../content/rubriksecuritycloud-rubrik-fileset-ransomware-discovery-b9e9d03e.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 1 |
 | [Rubrik IOC Scan](../content/rubriksecuritycloud-rubrik-ioc-scan-bb9c8030.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 4 |
+| [Rubrik IR Violation](../content/rubriksecuritycloud-rubrik-ir-violation-35c16a06.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 2 |
 | [Rubrik Poll Async Result](../content/rubriksecuritycloud-rubrik-poll-async-result-e7e4eb05.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 2 |
+| [Rubrik Quarantine Files](../content/rubriksecuritycloud-rubrik-quarantine-files-2c378d2b.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 15 |
 | [Rubrik Ransomware Discovery and File Recovery](../content/rubriksecuritycloud-rubrik-ransomware-discovery-and-file-recovery-ed889b97.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 4 |
 | [Rubrik Ransomware Discovery and VM Recovery](../content/rubriksecuritycloud-rubrik-ransomware-discovery-and-vm-recovery-d3cd3154.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 9 |
 | [Rubrik Retrieve User Intelligence Information](../content/rubriksecuritycloud-rubrik-retrieve-user-intelligence-information-063a46dd.md) | [RubrikSecurityCloud](../solutions/rubriksecuritycloud.md) | 0 | 2 |

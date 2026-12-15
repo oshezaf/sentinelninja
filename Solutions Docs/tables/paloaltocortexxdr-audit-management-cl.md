@@ -19,31 +19,32 @@
 - [Solutions](#solutions)
 - [Connectors](#connectors)
 
-## Schema (19 columns)
+## Schema (20 columns)
 
-**Source:** [Connector definition](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cortex%20XDR%5CData%20Connectors%5CCortexXDR_ccp/table_managment.json)
+**Source:** [Connector definition](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Palo%20Alto%20Cortex%20XDR%5CData%20Connectors%5CCortexXDR_ccp/table_managment.json)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
-| AuditAssetJSON | dynamic | JSON object containing the audit asset details |
-| AuditAssetNames | string | Names of the assets involved in the audit |
-| AuditCaseId | int | Case ID related to the audit event |
-| AuditDescription | string | Description of the audit event |
-| AuditEntity | string | Entity type associated with the audit event |
-| AuditEntitySubtype | string | Subtype of the audit entity (e.g., Login) |
-| AuditHostName | string | Host name associated with the audit event |
-| AuditId | int | Unique identifier for the audit event |
-| AuditInsertTime | datetime | Time when the audit record was inserted into the system. |
-| AuditOwnerEmail | string | Email address of the audit owner |
-| AuditOwnerName | string | Name of the owner who initiated the audit event |
-| AuditReason | string | Reason for the audit event |
-| AuditResult | string | Result of the audit event (e.g., SUCCESS) |
-| AuditSessionId | int | Session ID related to the audit event |
-| AuditSeverity | string | The Severity of the Audit log. |
-| AuditSourceIp | string | The source Ip of the audit log. |
-| AuditUserAgent | string | The User Agent of the audit user. |
-| AuditUserRoles | dynamic | The roles of the audit user. |
-| TimeGenerated | datetime | The time when the record was generated |
+| AuditAssetJSON | dynamic | Audit asset json |
+| AuditAssetNames | string | Audit asset names |
+| AuditCaseId | int | Audit case id |
+| AuditDescription | string | Audit description |
+| AuditEntity | string | Audit entity |
+| AuditEntitySubtype | string | Audit entity subtype |
+| AuditHostName | string | Audit host name |
+| AuditId | int | Audit id |
+| AuditInsertTime | datetime | Audit insert time |
+| AuditOwnerEmail | string | Audit owner email |
+| AuditOwnerName | string | Audit owner name |
+| AuditReason | string | Audit reason |
+| AuditResult | string | Audit result |
+| AuditSessionId | int | Audit session id |
+| AuditSeverity | string | Audit severity |
+| AuditSourceIp | string | Audit source ip |
+| AuditUserAgent | string | Audit user agent |
+| AuditUserRoles | dynamic | Audit user roles |
+| ConnectorName | string | Connector name |
+| TimeGenerated | datetime |  |
 
 ## Schema References
 
@@ -51,11 +52,10 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Data Source Schema Reference](https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference)
 
-## Solutions (2)
+## Solutions (1)
 
 This table is used by the following solutions:
 
-- [Cortex XDR](../solutions/cortex-xdr.md)
 - [Palo Alto Cortex XDR](../solutions/palo-alto-cortex-xdr.md)
 
 ## Connectors (1)
@@ -64,7 +64,7 @@ This table is ingested by the following connectors:
 
 | Connector | Selection Criteria |
 |:----------|:-------------------|
-| [Palo Alto Cortex XDR](../connectors/cortexxdrdataconnector.md) |  |
+| [Palo Alto Cortex XDR (via Codeless Connector Framework)](../connectors/cortexxdrdataconnector.md) |  |
 
 ---
 

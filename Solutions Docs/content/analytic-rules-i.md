@@ -1,6 +1,6 @@
 # Analytic Rules - I
 
-**62 analytic rules** starting with 'I'.
+**63 analytic rules** starting with 'I'.
 
 **Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
@@ -72,6 +72,7 @@
 | [Insider Risk_Microsoft Purview Insider Risk Management Alert Observed](microsoftpurviewinsiderriskmanagement-insider-risk-microsoft-purview-insider-risk-management-alert-obser-69660e65-0e5c-4700-8b99-5caf59786606-3217bb57.md) | High | 📦 [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md) |
 | [Insider Risk_Risky User Access By Application](microsoftpurviewinsiderriskmanagement-insider-risk-risky-user-access-by-application-15386bba-dc70-463f-a09f-d392e7731c63-dfb68560.md) | Medium | 📦 [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md) |
 | [Insider Risk_Sensitive Data Access Outside Organizational Geo-location](microsoftpurviewinsiderriskmanagement-insider-risk-sensitive-data-access-outside-organizational-geo-loca-b81ed294-28cf-48c3-bac8-ac60dcef293b-93531af5.md) | High | 📦 [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md) |
+| [Internal endpoint using TLS protocol below 1.3](qcryptonpqcscanneragent-internal-endpoint-using-tls-protocol-below-1.3-b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e-1173c37a.md) | Medium | 📦 [QCryptonPQCScannerAgent](../solutions/qcryptonpqcscanneragent.md) |
 | [Internet Access (Microsoft Defender for IoT)](iototthreatmonitoringwithdefenderforiot-internet-access-microsoft-defender-for-iot-9ff3b13b-287a-4ed0-8f6b-7e7b66cbbcbd-e6f35abc.md) | High | 📦 [IoTOTThreatMonitoringwithDefenderforIoT](../solutions/iototthreatmonitoringwithdefenderforiot.md) |
 | [Invalid Code for Multi-Factor Authentication Entered](veeam-invalid-code-for-multi-factor-authentication-entered-5220a0b0-ab15-43cf-a77e-2273d35cfe8e-1dc5cb8d.md) | High | 📦 [Veeam](../solutions/veeam.md) |
 | [IP address of Windows host encoded in web request](standalone-content-ip-address-of-windows-host-encoded-in-web-request-a4ce20ae-a2e4-4d50-b40d-d49f1353b6cc-f6bf2fcd.md) | Medium | 📄 Standalone Content |

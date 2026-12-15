@@ -14,12 +14,12 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://mimecastsupport.zendesk.com/](https://mimecastsupport.zendesk.com/) |
 | **Categories** | Security - Network |
-| **Version** | 3.1.0 |
+| **Version** | 3.1.1 |
 | **Author** | Mimecast - dlapi@mimecast.com |
 | **First Published** | 2024-09-10 |
 | **Last Updated** | 2024-09-10 |
 | **Solution Folder** | [Mimecast](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Mimecast) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/mimecastnorthamerica1584469118674.azure-sentinel-solution-mimecast) · Popularity: 🔵 Medium (53%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/mimecastnorthamerica1584469118674.azure-sentinel-solution-mimecast) · Popularity: 🟡 Low (10%) |
 
 An Azure app to enable Mimecast data to be viewed using analytical tables and charts which are brought into Azure.
 
@@ -31,17 +31,18 @@ An Azure app to enable Mimecast data to be viewed using analytical tables and ch
 
 ## Data Connectors
 
-This solution provides **5 data connector(s)**:
+This solution provides **6 data connector(s)**:
 
 - [Mimecast Awareness Training](../connectors/mimecastatapi.md)
 - [Mimecast Audit](../connectors/mimecastauditapi.md)
 - [Mimecast Cloud Integrated](../connectors/mimecastciapi.md)
+- [Mimecast Human Risk (via Codeless Connector Framework)](../connectors/mimecasthumanriskccf.md)
 - [Mimecast Secure Email Gateway](../connectors/mimecastsegapi.md)
 - [Mimecast Targeted Threat Protection](../connectors/mimecastttpapi.md)
 
 ## Tables Used
 
-This solution uses **12 table(s)**:
+This solution uses **16 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
@@ -52,6 +53,10 @@ This solution uses **12 table(s)**:
 | [`Awareness_Watchlist_Details_CL`](../tables/awareness-watchlist-details-cl.md) | [Mimecast Awareness Training](../connectors/mimecastatapi.md) | Workbooks |
 | [`Cloud_Integrated_CL`](../tables/cloud-integrated-cl.md) | [Mimecast Cloud Integrated](../connectors/mimecastciapi.md) | Workbooks |
 | [`MimecastEvents_CL`](../tables/mimecastevents-cl.md) | - | Analytics, Workbooks |
+| [`MimecastHumanRisk_Attacks_CL`](../tables/mimecasthumanrisk-attacks-cl.md) | [Mimecast Human Risk (via Codeless Connector Framework)](../connectors/mimecasthumanriskccf.md) | Workbooks |
+| [`MimecastHumanRisk_Behaviors_CL`](../tables/mimecasthumanrisk-behaviors-cl.md) | [Mimecast Human Risk (via Codeless Connector Framework)](../connectors/mimecasthumanriskccf.md) | Workbooks |
+| [`MimecastHumanRisk_Individuals_CL`](../tables/mimecasthumanrisk-individuals-cl.md) | [Mimecast Human Risk (via Codeless Connector Framework)](../connectors/mimecasthumanriskccf.md) | Workbooks |
+| [`MimecastHumanRisk_Organization_CL`](../tables/mimecasthumanrisk-organization-cl.md) | [Mimecast Human Risk (via Codeless Connector Framework)](../connectors/mimecasthumanriskccf.md) | Workbooks |
 | [`Seg_Cg_CL`](../tables/seg-cg-cl.md) | [Mimecast Secure Email Gateway](../connectors/mimecastsegapi.md) | Analytics, Workbooks |
 | [`Seg_Dlp_CL`](../tables/seg-dlp-cl.md) | [Mimecast Secure Email Gateway](../connectors/mimecastsegapi.md) | Analytics, Workbooks |
 | [`Ttp_Attachment_CL`](../tables/ttp-attachment-cl.md) | [Mimecast Targeted Threat Protection](../connectors/mimecastttpapi.md) | Analytics, Workbooks |
@@ -60,13 +65,13 @@ This solution uses **12 table(s)**:
 
 ## Content Items
 
-This solution includes **30 content item(s)**:
+This solution includes **35 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
+| Parsers | 15 |
 | Analytic Rules | 13 |
-| Parsers | 11 |
-| Workbooks | 5 |
+| Workbooks | 6 |
 | Playbooks | 1 |
 
 ### Analytic Rules
@@ -94,6 +99,7 @@ This solution includes **30 content item(s)**:
 | [Mimecast_Audit_Workbook](../content/mimecast-mimecast-audit-workbook-2c0dd88f.md) | [`Audit_CL`](../tables/audit-cl.md)<br>[`MimecastEvents_CL`](../tables/mimecastevents-cl.md) |
 | [Mimecast_Awareness_Training_Workbook](../content/mimecast-mimecast-awareness-training-workbook-daf0a27a.md) | [`Awareness_SafeScore_Details_CL`](../tables/awareness-safescore-details-cl.md)<br>[`Awareness_User_Data_CL`](../tables/awareness-user-data-cl.md)<br>[`Awareness_Watchlist_Details_CL`](../tables/awareness-watchlist-details-cl.md) |
 | [Mimecast_Cloud_Integrated_Workbook](../content/mimecast-mimecast-cloud-integrated-workbook-5bb9e2b3.md) | [`Cloud_Integrated_CL`](../tables/cloud-integrated-cl.md) |
+| [Mimecast_HumanRisk_Workbook](../content/mimecast-mimecast-humanrisk-workbook-79f3f8c5.md) | [`MimecastHumanRisk_Attacks_CL`](../tables/mimecasthumanrisk-attacks-cl.md)<br>[`MimecastHumanRisk_Behaviors_CL`](../tables/mimecasthumanrisk-behaviors-cl.md)<br>[`MimecastHumanRisk_Individuals_CL`](../tables/mimecasthumanrisk-individuals-cl.md)<br>[`MimecastHumanRisk_Organization_CL`](../tables/mimecasthumanrisk-organization-cl.md) |
 | [Mimecast_SEG_Workbook](../content/mimecast-mimecast-seg-workbook-c2026bf1.md) | [`MimecastEvents_CL`](../tables/mimecastevents-cl.md)<br>[`Seg_Cg_CL`](../tables/seg-cg-cl.md)<br>[`Seg_Dlp_CL`](../tables/seg-dlp-cl.md) |
 | [Mimecast_TTP_Workbook](../content/mimecast-mimecast-ttp-workbook-c40cabd0.md) | [`MimecastEvents_CL`](../tables/mimecastevents-cl.md)<br>[`Ttp_Attachment_CL`](../tables/ttp-attachment-cl.md)<br>[`Ttp_Impersonation_CL`](../tables/ttp-impersonation-cl.md)<br>[`Ttp_Url_CL`](../tables/ttp-url-cl.md) |
 
@@ -113,6 +119,10 @@ This solution includes **30 content item(s)**:
 | [Mimecast_AT_Watchlist](../parsers/mimecast-at-watchlist.md) | - | - |
 | [Mimecast_Audit](../parsers/mimecast-audit.md) | - | - |
 | [Mimecast_Cloud_Integrated](../parsers/mimecast-cloud-integrated.md) | - | - |
+| [Mimecast_HumanRisk_Attacks](../parsers/mimecast-humanrisk-attacks.md) | - | - |
+| [Mimecast_HumanRisk_Behaviors](../parsers/mimecast-humanrisk-behaviors.md) | - | - |
+| [Mimecast_HumanRisk_Individuals](../parsers/mimecast-humanrisk-individuals.md) | - | - |
+| [Mimecast_HumanRisk_Organization](../parsers/mimecast-humanrisk-organization.md) | - | - |
 | [Mimecast_SEG_CG](../parsers/mimecast-seg-cg.md) | - | - |
 | [Mimecast_SEG_DLP](../parsers/mimecast-seg-dlp.md) | - | - |
 | [Mimecast_TTP_Attachment](../parsers/mimecast-ttp-attachment.md) | - | - |
@@ -123,6 +133,7 @@ This solution includes **30 content item(s)**:
 
 | **Version**   | **Date Modified**              | **Change History**                                                     |
 |---------------|--------------------------------|------------------------------------------------------------------------|
+| 3.1.1         | 23-10-2026                     | Added Mimecast Human Risk **Data Connector** (CCF) with **Parsers** and **Workbook**. |
 | 3.1.0         | 29-10-2025                     | Added Log Ingestion API support in **Data Connectors**. Added Government button for support.                                                                                                                  |
 | 3.0.1         | 12-02-2025                     | Updated default table for MimecastAudit to get the Connected label on **Data Connector** UI page.                                                     |
 | 3.0.0         | 09-09-2024                     | Initial Solution Release                                               |

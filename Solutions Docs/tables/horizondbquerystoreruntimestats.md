@@ -30,7 +30,7 @@ Reference for HorizonDBQueryStoreRuntimeStats table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | BlkReadTime | real | Total time the statement spent reading blocks in milliseconds for all calls in this time window. Only available if track_io_timing is enabled, otherwise zero. |
@@ -62,7 +62,7 @@ Reference for HorizonDBQueryStoreRuntimeStats table in Azure Monitor Logs.
 | SharedBlksHit | long | Total number of shared block cache hits by the statement for all calls in this time window. |
 | SharedBlksRead | long | Total number of shared blocks read by the statement for all calls in this time window. |
 | SharedBlksWritten | long | Total number of shared blocks written by the statement for all calls in this time window. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | StartTime | datetime | Start time corresponding to the time window for this entry. Statistics for queries are aggregated by time window. |
 | StdDevExecDurationMs | real | Standard deviation of the query execution duration time in milliseconds in this time window. |
 | TempBlksRead | long | Total number of temporary file blocks read by the statement for all calls in this time window. |

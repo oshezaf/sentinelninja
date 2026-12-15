@@ -7,37 +7,37 @@ Logic Apps connectors and built-in actions referenced by Microsoft Sentinel play
 | Type | Count | Description |
 |:-----|------:|:------------|
 | Managed connectors | 97 | `Microsoft.Web/connections` resources backed by Microsoft-published APIs (`/providers/Microsoft.Web/locations/.../managedApis/...`). |
-| Custom connectors | 56 | Solution-specific APIs (`/customApis/...`). |
+| Custom connectors | 57 | Solution-specific APIs (`/customApis/...`). |
 | Built-in action types | 3 | Workflow actions of type `Http`, `Function`, `Workflow`, or `ApiManagement` that don't use a connection resource. |
-| Playbooks using Logic App connectors / built-ins | 997 | |
+| Playbooks using Logic App connectors / built-ins | 1,028 | |
 
 | Connector / Action | Type | Playbooks | Solutions | Microsoft Learn |
 |:-------------------|:-----|----------:|----------:|:----------------|
-| [`azuresentinel`](managed-azuresentinel.md) | Managed | 757 | 134 | [Learn](https://learn.microsoft.com/en-us/connectors/azuresentinel/) |
-| [`http`](builtin-http.md) | Built-in | 504 | 82 | [Learn](https://learn.microsoft.com/en-us/azure/connectors/connectors-native-http) |
-| [`keyvault`](managed-keyvault.md) | Managed | 171 | 28 | [Learn](https://learn.microsoft.com/en-us/connectors/keyvault/) |
-| [`teams`](managed-teams.md) | Managed | 103 | 34 | [Learn](https://learn.microsoft.com/en-us/connectors/teams/) |
-| [`azuremonitorlogs`](managed-azuremonitorlogs.md) | Managed | 92 | 27 | [Learn](https://learn.microsoft.com/en-us/connectors/azuremonitorlogs/) |
+| [`azuresentinel`](managed-azuresentinel.md) | Managed | 785 | 143 | [Learn](https://learn.microsoft.com/en-us/connectors/azuresentinel/) |
+| [`http`](builtin-http.md) | Built-in | 532 | 89 | [Learn](https://learn.microsoft.com/en-us/azure/connectors/connectors-native-http) |
+| [`keyvault`](managed-keyvault.md) | Managed | 192 | 31 | [Learn](https://learn.microsoft.com/en-us/connectors/keyvault/) |
+| [`teams`](managed-teams.md) | Managed | 110 | 38 | [Learn](https://learn.microsoft.com/en-us/connectors/teams/) |
+| [`azuremonitorlogs`](managed-azuremonitorlogs.md) | Managed | 93 | 28 | [Learn](https://learn.microsoft.com/en-us/connectors/azuremonitorlogs/) |
+| [`office365`](managed-office365.md) | Managed | 77 | 22 | [Learn](https://learn.microsoft.com/en-us/connectors/office365/) |
 | [`azureloganalyticsdatacollector`](managed-azureloganalyticsdatacollector.md) | Managed | 74 | 18 | [Learn](https://learn.microsoft.com/en-us/connectors/azureloganalyticsdatacollector/) |
-| [`office365`](managed-office365.md) | Managed | 73 | 20 | [Learn](https://learn.microsoft.com/en-us/connectors/office365/) |
-| [`workflow`](builtin-workflow.md) | Built-in | 66 | 14 | [Learn](https://learn.microsoft.com/en-us/azure/connectors/connectors-native-logic-apps) |
-| [`function`](builtin-function.md) | Built-in | 61 | 17 | [Learn](https://learn.microsoft.com/en-us/azure/connectors/connectors-native-azurefunctions) |
+| [`workflow`](builtin-workflow.md) | Built-in | 67 | 14 | [Learn](https://learn.microsoft.com/en-us/azure/connectors/connectors-native-logic-apps) |
+| [`function`](builtin-function.md) | Built-in | 60 | 16 | [Learn](https://learn.microsoft.com/en-us/azure/connectors/connectors-native-azurefunctions) |
 | [`microsoftsentinel`](managed-microsoftsentinel.md) | Managed | 35 | 12 | — |
 | [`wdatp`](managed-wdatp.md) | Managed | 32 | 4 | [Learn](https://learn.microsoft.com/en-us/connectors/wdatp/) |
 | [`azuread`](managed-azuread.md) | Managed | 29 | 5 | [Learn](https://learn.microsoft.com/en-us/connectors/azuread/) |
 | [`riskiqpassivetotal`](managed-riskiqpassivetotal.md) | Managed | 27 | 1 | [Learn](https://learn.microsoft.com/en-us/connectors/riskiqpassivetotal/) |
 | [`hyasinsight`](managed-hyasinsight.md) | Managed | 25 | 1 | [Learn](https://learn.microsoft.com/en-us/connectors/hyasinsight/) |
 | [`virustotal`](managed-virustotal.md) | Managed | 24 | 4 | [Learn](https://learn.microsoft.com/en-us/connectors/virustotal/) |
-| [`azureblob`](managed-azureblob.md) | Managed | 21 | 10 | [Learn](https://learn.microsoft.com/en-us/connectors/azureblob/) |
+| [`azureblob`](managed-azureblob.md) | Managed | 23 | 12 | [Learn](https://learn.microsoft.com/en-us/connectors/azureblob/) |
 | [`azuresentinel_1`](managed-azuresentinel-1.md) | Managed | 14 | 7 | — |
 | [`recordedfuturev2`](managed-recordedfuturev2.md) | Managed | 14 | 2 | [Learn](https://learn.microsoft.com/en-us/connectors/recordedfuturev2/) |
 | [`azureadip`](managed-azureadip.md) | Managed | 11 | 3 | [Learn](https://learn.microsoft.com/en-us/connectors/azureadip/) |
+| [`RubrikCustomConnector`](custom-rubrikcustomconnector.md) | Custom | 11 | 1 | — |
 | [`microsoftgraphsecurity`](managed-microsoftgraphsecurity.md) | Managed | 10 | 6 | [Learn](https://learn.microsoft.com/en-us/connectors/microsoftgraphsecurity/) |
 | [`paloaltoconnector`](managed-paloaltoconnector.md) | Managed | 10 | 2 | — |
 | [`recordedfuture`](managed-recordedfuture.md) | Managed | 10 | 1 | [Learn](https://learn.microsoft.com/en-us/connectors/recordedfuture/) |
 | [`farsightdnsdb`](managed-farsightdnsdb.md) | Managed | 9 | 2 | [Learn](https://learn.microsoft.com/en-us/connectors/farsightdnsdb/) |
 | [`jira`](managed-jira.md) | Managed | 9 | 7 | [Learn](https://learn.microsoft.com/en-us/connectors/jira/) |
-| [`RubrikCustomConnector`](custom-rubrikcustomconnector.md) | Custom | 9 | 1 | — |
 | [`service-now`](managed-service-now.md) | Managed | 9 | 6 | [Learn](https://learn.microsoft.com/en-us/connectors/service-now/) |
 | [`googlethreatintelligence`](managed-googlethreatintelligence.md) | Managed | 8 | 1 | — |
 | [`GoogleThreatIntelligence-CustomConnector`](custom-googlethreatintelligence-customconnector.md) | Custom | 8 | 1 | — |
@@ -66,6 +66,7 @@ Logic Apps connectors and built-in actions referenced by Microsoft Sentinel play
 | [`PAN-OSXmlApiCustomConnector`](custom-pan-osxmlapicustomconnector.md) | Custom | 4 | 2 | — |
 | [`QualysCustomConnector`](custom-qualyscustomconnector.md) | Custom | 4 | 1 | — |
 | [`RecordedFuture-CustomConnector`](custom-recordedfuture-customconnector.md) | Custom | 4 | 1 | — |
+| [`SilentPush-API`](custom-silentpush-api.md) | Custom | 4 | 1 | — |
 | [`silentpushcustomconnector`](managed-silentpushcustomconnector.md) | Managed | 4 | 1 | — |
 | [`wildfireconnector`](managed-wildfireconnector.md) | Managed | 4 | 1 | — |
 | [`AbuseIPDBAPI`](custom-abuseipdbapi.md) | Custom | 3 | 1 | — |

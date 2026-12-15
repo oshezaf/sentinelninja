@@ -18,6 +18,7 @@
 | **DCR Definition Files** | [MiroAIInteractionLogs_DCR.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Miro/Data%20Connectors/MiroAIInteractionLogs_CCF/MiroAIInteractionLogs_DCR.json) |
 | **CCF Configuration** | [MiroAIInteractionLogs_PollingConfig.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Miro/Data%20Connectors/MiroAIInteractionLogs_CCF/MiroAIInteractionLogs_PollingConfig.json) |
 | **CCF Capabilities** | `APIKey`, `Paging` |
+| **Microsoft Learn** | [View on Learn](https://learn.microsoft.com/azure/sentinel/data-connectors-reference#miro-ai-interaction-logs-beta-enterprise-plan--enterprise-guard) |
 
 The [Miro AI Interaction Logs](https://developers.miro.com/reference/enterprise-get-ai-interaction-logs) data connector enables you to ingest AI interaction logs from Miro into Microsoft Sentinel. AI interaction logs capture user interactions with AI features in Miro: the prompt received from the user, the response returned to them, and the model and tool calls made in between.
 
@@ -61,7 +62,7 @@ This connector ingests data into the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`MiroAIInteractionLogs_CL`](../tables/miroaiinteractionlogs-cl.md) | ? | ✓ | ? |
+| [`MiroAIInteractionLogs_CL`](../tables/miroaiinteractionlogs-cl.md) | ✓ | ✓ | ✓ |
 
 > 💡 **Tip:** Tables with Ingestion API support allow data ingestion via the [Azure Monitor Data Collector API](https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview), which also enables custom transformations during ingestion.
 

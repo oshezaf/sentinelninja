@@ -14,19 +14,19 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Automation (SOAR),Security - Network |
-| **Version** | 3.0.9 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2021-08-13 |
-| **Last Updated** | 2026-05-25 |
+| **Last Updated** | 2026-11-10 |
 | **Solution Folder** | [Fortinet FortiGate Next-Generation Firewall connector for Microsoft Sentinel](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Fortinet%20FortiGate%20Next-Generation%20Firewall%20connector%20for%20Microsoft%20Sentinel) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-fortinetfortigate) · Rating: ★★★☆☆ 3.0/5 (1 ratings) · Popularity: 🔵 Medium (75%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-fortinetfortigate) · Rating: ★★★☆☆ 3.0/5 (1 ratings) · Popularity: 🔵 Medium (71%) |
 | **Pre-requisites** | [Common Event Format](common-event-format.md) |
 
 Gain insight into your organization's network and improve your security operation capabilities with the [Fortinet FortiGate Next-generation Firewall](https://www.fortinet.com/products/next-generation-firewall) Solution for Microsoft Sentinel. It allows you to easily connect your FortiGate logs with Microsoft Sentinel. This enables you to view dashboards, create custom alerts, and improve investigation. 
 
  Playbooks are included to help in automated remediation 
 
- For questions about [FortiGate](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/fortinet.fortinet_fortigate-vm_v5?tab=Overview), please contact Fortinet at [azuresales@fortinet.com](mailto:azuresales@fortinet.com).
+ For questions about [FortiGate](https://azuremarketplace.microsoft.com/marketplace/apps/fortinet.fortinet_fortigate-vm_v5?tab=Overview), please contact Fortinet at [azuresales@fortinet.com](mailto:azuresales@fortinet.com).
 
  This solution is dependent on the Common Event Format solution containing the CEF via AMA connector to collect the logs. The CEF solution will be installed as part of this solution installation. 
 
@@ -96,6 +96,8 @@ This solution includes **4 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                                      |
 |-------------|--------------------------------|-----------------------------------------------------------------------------------------|
+| 3.2.2       | 04-11-2026                     | Added Defender XDR **Workbook** (`Fortigate.json`) and repackaged solution with V3.1 packaging. |
+| 3.0.10      | 23-10-2026                     | Removed unused "WEBSITE_NODE_DEFAULT_VERSION": "~10" from the FortinetFortigateFunctionApp **Playbook** deployment configuration.|
 | 3.0.9       | 21-05-2026                     |Updated Fortinetfortigate **Playbook** Function app to fix authlevel                     |                         |
 | 3.0.8       | 26-02-2025                     |**Playbook** functionApp code change                                                     |
 | 3.0.7       | 11-11-2024                     |Removed Deprecated data connectors                                                       |

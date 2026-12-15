@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QCrypton PQC Proxy &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#solutions" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="qcrypton-pqc-proxy">QCrypton PQC Proxy</h1>
+<p><em>Solution: QCryptonPQCProxy</em></p>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/qcrypton.svg" alt="QCryptonPQCProxy Logo" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">QCrypton, Inc.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Tier</strong></td>
+  <td style="text-align:left">Partner</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Link</strong></td>
+  <td style="text-align:left"><a href="https://www.qcrypton.com/support">https://www.qcrypton.com/support</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Categories</strong></td>
+  <td style="text-align:left">Security - Cloud Security,Security - Network,Security - Threat Protection</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">3.2.2</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Author</strong></td>
+  <td style="text-align:left">QCrypton, Inc. - support@qcrypton.com</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>First Published</strong></td>
+  <td style="text-align:left">2026-10-29</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Last Updated</strong></td>
+  <td style="text-align:left">2026-11-25</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution Folder</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/QCryptonPQCProxy">QCryptonPQCProxy</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Marketplace</strong></td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/qcryptoninc1788706847984.qcrypton-pqc-proxy-sentinel">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
+</tr>
+</tbody>
+</table>
+<p>QCrypton PQC Proxy is a hybrid post-quantum TLS 1.3 reverse proxy (X25519MLKEM768) that protects traffic against harvest-now-decrypt-later attacks. This Microsoft Sentinel solution ingests handshake telemetry from PQC Proxy instances, enabling detection of PQC downgrade attacks, certificate health monitoring, and post-quantum adoption tracking across your infrastructure. Ships with 1 data connector, 6 analytic rules, workbook, and Teams-notification playbook.</p>
+<p><strong>Underlying Microsoft Technologies used:</strong></p>
+<p>This solution takes a dependency on the following technologies, and some of these dependencies either may be in <a href="https://azure.microsoft.com/support/legal/preview-supplemental-terms/">Preview</a> state or might result in additional ingestion or operational costs:</p>
+<p>• <a href="https://aka.ms/Sentinel-CCP_Platform">Microsoft Sentinel Codeless Connector Framework</a></p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#content-items">Content Items</a></li>
+</ul>
+<h2 id="data-connectors">Data Connectors</h2>
+<p>This solution provides <strong>1 data connector(s)</strong>:</p>
+<ul>
+<li><a href="../connectors/qcryptonpqcproxyccpdefinition.html">QCrypton PQC Proxy (via Codeless Connector Framework)</a></li>
+</ul>
+<h2 id="tables-used">Tables Used</h2>
+<p>This solution uses <strong>1 table(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/pqcproxy-cl.html"><code>PQCProxy_CL</code></a></td>
+  <td><a href="../connectors/qcryptonpqcproxyccpdefinition.html">QCrypton PQC Proxy (via Codeless Connector Framework)</a></td>
+  <td>Analytics, Workbooks</td>
+</tr>
+</tbody>
+</table>
+<h2 id="content-items">Content Items</h2>
+<p>This solution includes <strong>8 content item(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Type</th>
+  <th style="text-align:left">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">6</td>
+</tr>
+<tr>
+  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Playbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="analytic-rules">Analytic Rules</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Severity</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-high-percentage-of-clients-connecting-without-pqc-support-47a5a834-60f3-4a3f-ac03-dc9c77dfde9b-82dc1558.html">High percentage of clients connecting without PQC support</a></td>
+  <td style="text-align:left">Informational</td>
+  <td style="text-align:left">Discovery</td>
+  <td style="text-align:left"><a href="../tables/pqcproxy-cl.html"><code>PQCProxy_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-pqc-proxy-certificate-expiring-within-30-days-e751b3fa-9425-498d-8712-8c328bfb6cec-2f82519a.html">PQC Proxy certificate expiring within 30 days</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">Impact</td>
+  <td style="text-align:left"><a href="../tables/pqcproxy-cl.html"><code>PQCProxy_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-pqc-proxy-certificate-expiring-within-7-days-immediate-renewal-required-cda7c17a-6453-48de-9437-43ac9f15ef32-7f5eddb6.html">PQC Proxy certificate expiring within 7 days - immediate renewal required</a></td>
+  <td style="text-align:left">High</td>
+  <td style="text-align:left">Impact</td>
+  <td style="text-align:left"><a href="../tables/pqcproxy-cl.html"><code>PQCProxy_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-pqc-downgrade-detected-client-offered-hybrid-but-classical-was-negotiated-b52ab49e-5c30-46e7-ad04-b9293602a6aa-5e9b1118.html">PQC downgrade detected - client offered hybrid but classical was negotiated</a></td>
+  <td style="text-align:left">High</td>
+  <td style="text-align:left">CredentialAccess, Collection</td>
+  <td style="text-align:left"><a href="../tables/pqcproxy-cl.html"><code>PQCProxy_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-tls-handshake-failure-spike-on-pqc-proxy-a1b0d0b5-3731-4e41-ad1e-b8fd9db4a764-7d0abb68.html">TLS handshake failure spike on PQC Proxy</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">Impact</td>
+  <td style="text-align:left"><a href="../tables/pqcproxy-cl.html"><code>PQCProxy_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-upstream-backend-connection-failures-on-pqc-proxy-c0e503d8-766c-4201-bf3b-c9101278707e-6d113f23.html">Upstream backend connection failures on PQC Proxy</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">Impact</td>
+  <td style="text-align:left"><a href="../tables/pqcproxy-cl.html"><code>PQCProxy_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="workbooks">Workbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-qcryptonpqcproxyposture-4c4e32d4.html">QCryptonPQCProxyPosture</a></td>
+  <td style="text-align:left"><a href="../tables/pqcproxy-cl.html"><code>PQCProxy_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="playbooks">Playbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-qcrypton-pqc-proxy-%E2%80%94-notify-on-pqc-downgrade-or-certificate-alert-b7949603.html">QCrypton PQC Proxy — notify on PQC downgrade or certificate alert</a></td>
+  <td style="text-align:left">Logic App playbook: on Microsoft Sentinel incident trigger, post a card to a Microsoft Teams channel...</td>
+  <td style="text-align:left">-</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-notes">Release Notes</h2>
+<table>
+<thead>
+<tr>
+  <th><strong>Version</strong></th>
+  <th><strong>Date Modified (DD-MM-YYYY)</strong></th>
+  <th><strong>Change History</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>3.2.2</td>
+  <td>16-11-2026</td>
+  <td>Initial release with 1 <strong>Data Connector</strong> (CCF), 6 <strong>Analytic Rules</strong>, 1 <strong>Workbook</strong>, and 1 <strong>Playbook</strong>; replaced T1499 with T1498 in TLSHandshakeFailureSpike and UpstreamConnectionFailures analytic rules; added WorkbooksMetadata entry with correct domain</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+
+</div>
+
+</body>
+</html>

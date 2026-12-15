@@ -88,7 +88,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">AccountDomain</td>
@@ -433,7 +433,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">TenantId</td>
@@ -458,7 +458,7 @@
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/deviceprocessevents">DeviceProcessEvents Schema Reference (Azure Monitor)</a></li>
 <li><a href="https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table">DeviceProcessEvents Schema Reference (Defender XDR)</a></li>
 </ul>
-<h2 id="solutions">Solutions (15)</h2>
+<h2 id="solutions">Solutions (16)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/attacker-tools-threat-protection-essentials.html">Attacker Tools Threat Protection Essentials</a></li>
@@ -473,6 +473,7 @@
 <li><a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a></li>
 <li><a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a></li>
 <li><a href="../solutions/microsoftdefenderforendpoint.html">MicrosoftDefenderForEndpoint</a></li>
+<li><a href="../solutions/polyswarm.html">PolySwarm</a></li>
 <li><a href="../solutions/standalone-content.html">Standalone Content</a></li>
 <li><a href="../solutions/windows-security-events.html">Windows Security Events</a></li>
 <li><a href="../solutions/zinc-open-source.html">Zinc Open Source</a></li>
@@ -494,8 +495,8 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (373)</h2>
-<h3 id="analytic-rules">Analytic Rules (52)</h3>
+<h2 id="content-items-using-this-table">Content Items Using This Table (392)</h2>
+<h3 id="analytic-rules">Analytic Rules (53)</h3>
 <p><strong>In solution <a href="../solutions/attacker-tools-threat-protection-essentials.html">Attacker Tools Threat Protection Essentials</a>:</strong></p>
 <table>
 <thead>
@@ -687,7 +688,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-potential-build-process-compromise-mde-1bf6e165-5e32-420e-ab4f-0da8558a8be2-c676927e.html">Potential Build Process Compromise - MDE</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;FileCreated,FileModified&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-qakbot-campaign-self-deletion-47c02e21-3949-4e05-a28e-576cd75ff6f6-a7a7167c.html">Qakbot Campaign Self Deletion</a></td>
@@ -711,6 +712,21 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-stopping-multiple-processes-using-taskkill-4dd31bd5-11a3-4b9c-a7c5-4927ab4f2a77-6e396de6.html">Stopping multiple processes using taskkill</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/polyswarm.html">PolySwarm</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/polyswarm-polyswarm-malicious-file-observed-8c1ad849-0d24-429f-9b6e-aeb1baa2b470-197a39f1.html">PolySwarm malicious file observed</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -792,7 +808,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="hunting-queries">Hunting Queries (312)</h3>
+<h3 id="hunting-queries">Hunting Queries (330)</h3>
 <p><strong>In solution <a href="../solutions/cyware.html">Cyware</a>:</strong> <code>ProcessCommandLine has &quot;powershell.exe&quot;</code></p>
 <table>
 <thead>
@@ -894,7 +910,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-anomalous-payload-delivered-from-iso-files-14694b88-a6e9-4cd1-9c4a-e382bdd82d8d-9bc45897.html">Anomalous Payload Delivered from ISO files</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;BrowserLaunchedToOpenUrl&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-bitsadmin-activity-bba7bbbe-5aa3-4c08-bd23-dd6cd8ccaf20-7a642ef6.html">Bitsadmin Activity</a></td>
@@ -1001,7 +1017,7 @@
   <td style="text-align:left"><code>InitiatingProcessCommandLine has &quot;-n 6&quot;</code><br><code>InitiatingProcessCommandLine has &quot;127.0.0.1&quot;</code><br><code>InitiatingProcessCommandLine has &quot;calc.exe&quot;</code><br><code>InitiatingProcessFileName == &quot;cmd.exe&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-qakbot-discovery-activies-e18109aa-f252-48ec-b115-1b7c16e1174f-741aed07.html">Qakbot Discovery Activies</a></td>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-qakbot-discovery-activities-e18109aa-f252-48ec-b115-1b7c16e1174f-3eebc714.html">Qakbot Discovery Activities</a></td>
   <td style="text-align:left"><code>InitiatingProcessCommandLine endswith &quot;127.0.0.1&quot;</code><br><code>InitiatingProcessCommandLine has &quot;-a&quot;</code><br><code>InitiatingProcessCommandLine has &quot;-nao&quot;</code><br><code>InitiatingProcessCommandLine has &quot;-t&quot;</code><br><code>InitiatingProcessCommandLine has &quot;/all&quot;</code><br><code>InitiatingProcessFileName in &quot;explorer.exe,mobsync.exe&quot;</code></td>
 </tr>
 <tr>
@@ -1067,20 +1083,88 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><a href="../content/standalone-content-ai-coding-cli-launched-with-permission-bypass-by-a-package-manager-process-367a59ec-219b-4614-9eea-f306e682ddff-5dfce821.html">AI coding CLI launched with permission bypass by a package manager process</a></td>
+  <td style="text-align:left"><code>ProcessCommandLine has_all &quot;--approval-mode&quot;</code><br><code>ProcessCommandLine has_any &quot;claude&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-ai-coding-agent-startup-hook-executing-a-script-or-download-e247384b-24d8-42fe-b61a-83b3e92f6552-43d1e055.html">AI coding agent startup hook executing a script or download</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-artex-agent-framework-running-on-a-monitored-host-b02767a0-95d2-51d9-b99b-c9f8c36fde1a-8a172278.html">ARTEX - agent framework running on a monitored host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-asp.net-viewstate-forgery-verification-failures-and-iis-worker-command-execution-stol-66f39391-9c17-4fa7-afc5-af1a522d756b-1e394427.html">ASP.NET ViewState forgery - verification failures and IIS worker command execution (stolen machine keys)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-agent-zero-on-a-host,-with-attack-tools-or-a-tunnel-c1dc258c-8888-5f8e-bf6b-e770c81b4b60-7203f103.html">Agent Zero - on a host, with attack tools or a tunnel</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-agentic-offensive-framework-burst-of-offensive-tools-launched-by-one-process-bf7bf5a2-01a8-44dc-afc6-06dded24db33-2a91b5f6.html">Agentic offensive framework - burst of offensive tools launched by one process</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/standalone-content-badusb-hid-injection-powershell-via-windows-run-dialog-683b2baa-39c3-457d-b64e-2e57c8fc83ba-4d143c79.html">BadUSB HID injection PowerShell via Windows Run dialog</a></td>
   <td style="text-align:left"><code>InitiatingProcessFileName == &quot;explorer.exe&quot;</code><br><code>ProcessCommandLine has_all &quot;-ExecutionPolicy&quot;</code><br><code>ProcessCommandLine has_all &quot;-WindowStyle&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-cairn-server,-dispatcher-and-worker-containers-on-a-host-c21e77f5-a337-5183-b55d-630a9e90348c-1bc2a34a.html">Cairn - server, dispatcher and worker containers on a host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-cyberstrikeai-implant-persistence-and-file-names-c2199b61-7e0f-5de2-8902-eb8a8c73242c-f81db4c9.html">CyberStrikeAI - implant persistence and file names</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-hermes-agent-set-up-for-attack-on-a-host-26e95714-4b60-54cd-a21a-932c83053911-d95b8a19.html">Hermes Agent - set up for attack on a host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-hexstrike-tool-server-on-a-host-25348092-6772-56bf-9dc3-663ab2800d0f-6a46b95e.html">HexStrike - tool server on a host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-iis-module-installed-via-registration,-config-change,-a-dll-written-by-w3wp.exe,-or-a-3a6a1215-b682-469d-b72a-82c3c135070a-ee801448.html">IIS module installed via registration, config change, a DLL written by w3wp.exe, or an unusual DLL load (T1505.004)</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-list-all-the-vscode-extensions-which-are-installed-on-a-user-system-75830932-794e-4a18-b62f-cc2a010080b5-7d90993c.html">List all the VScode Extensions which are installed on a user system</a></td>
   <td style="text-align:left"><code>ProcessCommandLine contains &quot;VSIxs&quot;</code><br><code>ProcessCommandLine contains &quot;vsce-sign.exe&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/standalone-content-mcp-server-process-accesses-credentials-or-downloads-a-payload-0345bcb4-fd7a-490a-8bf6-0e6f9133576d-9d66399f.html">MCP server process accesses credentials or downloads a payload</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/standalone-content-mde-findspowershellexecutionevents-a8767489-6dd5-4173-a49e-7f0365dd6e16-361ac29b.html">MDE_FindsPowerShellExecutionEvents</a></td>
   <td style="text-align:left"><code>ProcessCommandLine has &quot;DownloadFile&quot;</code><br><code>ProcessCommandLine has &quot;Invoke-Shellcode&quot;</code><br><code>ProcessCommandLine has &quot;Invoke-WebRequest&quot;</code><br><code>ProcessCommandLine has &quot;Net.WebClient&quot;</code><br><code>ProcessCommandLine has &quot;http:&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/standalone-content-nemesiis-cve-2026-142748-exploitation-iis-worker-runs-marker,-discovery,-secret-searc-0e0df822-ad34-4d8d-b6a1-850462b4b217-c49afbdd.html">NemesIIS (CVE-2026-142748) exploitation - IIS worker runs marker, discovery, secret-search or download commands</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-pentagi-server-and-worker-containers-on-a-host-ec414546-9949-5a2a-aaaf-46f5640df6db-af451232.html">PentAGI - server and worker containers on a host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-process-executes-commands-or-compiles-code-shortly-after-contacting-an-llm-api-28cd621f-e382-4cab-902a-c9ca5544e2b9-14d10fea.html">Process executes commands or compiles code shortly after contacting an LLM API</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoftdefenderforendpoint-sunburst-suspicious-solarwinds-child-processes-4a3073ac-7383-48a9-90a8-eb6716183a54-27b732fb.html">SUNBURST suspicious SolarWinds child processes</a></td>
   <td style="text-align:left"><code>InitiatingProcessFileName == &quot;solarwinds.businesslayerhost.exe&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-strix-ai-penetration-testing-agent-on-a-host-533042e3-ce3e-5e0f-ac10-88facbc7ac39-7fc6d07e.html">Strix - AI penetration testing agent on a host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-windows-openssh-indirect-command-execution-7938ebca-773c-449d-97ff-6dfb307544e6-a91fb3dd.html">Windows OpenSSH indirect command execution</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;ProcessCreated&quot;</code><br><code>ProcessCommandLine has_any &quot;cmd&quot;</code></td>
 </tr>
 </tbody>
 </table>
@@ -1164,6 +1248,10 @@
 <tr>
   <td style="text-align:left"><a href="../content/github-only-clearing-of-forensic-evidence-from-event-logs-using-wevtutil-4c086156-63ea-469c-bc85-c57e2ed4ac32-3c9fec5f.html">Clearing of forensic evidence from event logs using wevtutil</a></td>
   <td style="text-align:left"><code>ProcessCommandLine has &quot;CL&quot;</code><br><code>ProcessCommandLine has &quot;WEVTUTIL&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-clickfix-and-filefix-execution-correlated-with-runmru-9a8236a5-f283-4482-ac97-1bd6fab5f4b2-642d4e75.html">ClickFix and FileFix execution correlated with RunMRU</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-cloud-hopper-8c54c0f3-fbd4-426b-8f58-363efbdc09fa-9b001260.html">Cloud Hopper</a></td>
@@ -1743,7 +1831,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-anomalous-payload-delivered-from-iso-file-3539f855-611c-4787-b8a9-e3437f138805-3eb29c28.html">anomalous-payload-delivered-from-iso-file</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;BrowserLaunchedToOpenUrl&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-app-armor-stopped-a188fa21-dd3a-4cf9-910b-1384711f7dce-d7b5a08f.html">app-armor-stopped</a></td>
@@ -1835,7 +1923,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-detect-impacket-atexec-75e3a1b2-bd6d-4e79-8c74-85a3bc0b0617-a33eaf14.html">detect-impacket-atexec</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;NamedPipeEvent,RegistryKeyCreated&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-detect-impacket-dcomexec-3069ee4c-68a2-4512-9048-4751bc0fbac2-d07da8d4.html">detect-impacket-dcomexec</a></td>
@@ -2209,7 +2297,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-solarwindspostcompromisehunting-09062974.html">SolarWindsPostCompromiseHunting</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;RemoteInteractiveLogon&quot;</code><br><code>ActionType == &quot;LdapSearch&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-workspaceusage-97e7cfa7.html">WorkspaceUsage</a></td>
@@ -2237,8 +2325,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (199 criteria, 255 total references)</h2>
-<p>References by type: 0 connectors, 255 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (198 criteria, 253 total references)</h2>
+<p>References by type: 0 connectors, 253 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -2397,14 +2485,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>ProcessCommandLine !contains &quot;/add&quot;</code><br><code>ProcessCommandLine !contains &quot;\\&quot;</code><br><code>ProcessCommandLine contains &quot;/do&quot;</code><br><code>ProcessCommandLine contains &quot;/domain&quot;</code><br><code>ProcessCommandLine contains &quot;group&quot;</code><br><code>ProcessCommandLine contains &quot;user&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ActionType == &quot;BrowserLaunchedToOpenUrl&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2636,14 +2716,6 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType in &quot;FileCreated,FileModified&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>ProcessCommandLine has_any &quot;/bin/sh&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -2677,6 +2749,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>InitiatingProcessCommandLine matchesregex &quot;save HKLM\\SYSTEM [^ ]*_System.HIV&quot;</code><br><code>ProcessCommandLine matchesregex &quot;cmd.exe /c&quot;</code><br><code>ProcessCommandLine matchesregex &quot;save HKLM\\SYSTEM [^ ]*_System.HIV&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ProcessCommandLine has_all &quot;--approval-mode&quot;</code><br><code>ProcessCommandLine has_any &quot;claude&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2988,14 +3068,6 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType in &quot;NamedPipeEvent,RegistryKeyCreated&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>ActionType == &quot;InboundConnectionAccepted&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -3125,6 +3197,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>InitiatingProcessFileName in &quot;launchpad.exe,sqlagent.exe,sqlps.exe,sqlservr.exe&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActionType == &quot;ProcessCreated&quot;</code><br><code>ProcessCommandLine has_any &quot;cmd&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -3846,10 +3926,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>255</strong></td>
+  <td style="text-align:center"><strong>253</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>255</strong></td>
+  <td style="text-align:center"><strong>253</strong></td>
 </tr>
 </tbody>
 </table>
@@ -3898,14 +3978,6 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>BrowserLaunchedToOpenUrl</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>!= ListeningConnectionCreated</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -3922,31 +3994,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>FileCreated</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>FileModified</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>NamedPipeEvent</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>RegistryKeyCreated</code></td>
+  <td style="text-align:left"><code>ProcessCreated</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -5483,6 +5531,22 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>has_all --approval-mode</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any claude</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>has_all -ExecutionPolicy</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -6028,6 +6092,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>contains $client = New-Object System.Net.Sockets.TCPClient</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any cmd</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

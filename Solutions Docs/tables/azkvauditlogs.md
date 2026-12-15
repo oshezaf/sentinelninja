@@ -30,7 +30,7 @@ Reference for AZKVAuditLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AddressAuthorizationType | string | Address type (Public IP, subnet, private connection) |
@@ -38,7 +38,7 @@ Reference for AZKVAuditLogs table in Azure Monitor Logs.
 | AppliedAssignmentId | string | AssignmentId that either granted or denied access as part of access check |
 | CallerIpAddress | string | IP address of the client that made the request |
 | CertificateIssuerProperties | dynamic | Information about certificate issuer properties including provider, id |
-| CertificatePolicyProperties | dynamic | Information about certificate policy properties includingkeyproperties,secretproperties,issuerproperties |
+| CertificatePolicyProperties | dynamic | Information about certificate policy properties including `keyproperties`, `secretproperties`, `issuerproperties` |
 | CertificateProperties | dynamic | Information about certificate audit properties including attributes, subject, hashing algorithm |
 | CertificateRequestProperties | dynamic | Boolean value indicating if certificate request operation was canceled |
 | ClientInfo | string | User agent information |
@@ -70,16 +70,16 @@ Reference for AZKVAuditLogs table in Azure Monitor Logs.
 | SecretProperties | dynamic | Information about secret properties including type, attributes |
 | Sku | dynamic | Information about vault including family, name, and capacity |
 | SoftDeleteRetentionInDays | int | Specifies soft delete retention in days |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
-| StorageAccountProperties | dynamic | Information about storage account properties includingactivekeyname,resourceid |
-| StorageSasDefinitionProperties | dynamic | Information about storage sas definition properties includingsastype,validityperiod |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| StorageAccountProperties | dynamic | Information about storage account properties including `activekeyname`, `resourceid` |
+| StorageSasDefinitionProperties | dynamic | Information about storage sas definition properties including `sastype`, `validityperiod` |
 | SubnetId | string | Id of subnet if request comes from a known subnet |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Timestamp (in UTC) when operation occurred. |
 | Tlsversion | string | Network crypto protocol |
 | TrustedService | string | Specifies whether the principal access the service is a trusted Service. If this field is null, principal is not a trusted service |
 | Type | string | The name of the table |
-| VaultProperties | dynamic | Detailed vault properties containingaccesspolicy,iprule,virtualnetworketc. |
+| VaultProperties | dynamic | Detailed vault properties containing `accesspolicy`, `iprule`, `virtualnetwork` etc. |
 
 ## Schema References
 

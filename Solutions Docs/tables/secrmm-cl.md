@@ -19,13 +19,12 @@
 - [Connectors](#connectors)
 - [Content Items](#content-items-using-this-table)
 
-## Schema (33 columns)
+## Schema (27 columns)
 
-**Source:** [KQL validation test schema](https://github.com/Azure/Azure-Sentinel/blob/master/.script/tests/KqlvalidationsTests/CustomTables/secRMM_CL.json)
+**Source:** [Data Collection Rule definition](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Squadra%20Technologies%20SecRmm/Data%20Connectors/secRMM_ccf/secRMM_DCR.json)
 
 | Column Name | Type |
 |:------------|:-----|
-| _ResourceId | string |
 | AdditionalProgramInfo_s | string |
 | Computer | string |
 | ConfigurationTarget_s | string |
@@ -33,9 +32,7 @@
 | Drive_s | string |
 | Event_s | string |
 | InternalID_s | string |
-| ManagementGroupName | string |
-| Message | string |
-| MG | string |
+| Message_s | string |
 | Model_s | string |
 | PreviousPropertyValue_s | string |
 | ProgramName_s | string |
@@ -49,12 +46,9 @@
 | SourceFile_s | string |
 | SourceFileLastWrite_s | string |
 | SourceFileSize_s | string |
-| SourceSystem | string |
 | TargetFile_s | string |
-| TenantId | string |
 | Time_s | string |
 | TimeGenerated | datetime |
-| Type | string |
 | User_s | string |
 | UserSID_s | string |
 | Volume_s | string |
@@ -71,13 +65,14 @@ This table is used by the following solutions:
 
 - [Squadra Technologies SecRmm](../solutions/squadra-technologies-secrmm.md)
 
-## Connectors (1)
+## Connectors (2)
 
 This table is ingested by the following connectors:
 
 | Connector | Selection Criteria |
 |:----------|:-------------------|
 | [Squadra Technologies secRMM](../connectors/squadratechnologiessecrmm.md) |  |
+| [Squadra Technologies secRMM (via Codeless Connector Framework)](../connectors/squadratechnologiessecrmmpush.md) |  |
 
 ---
 

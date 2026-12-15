@@ -16,14 +16,14 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://www.redsift.com/contact](https://www.redsift.com/contact) |
 | **Categories** | Security - Threat Protection,Identity |
-| **Version** | 3.0.0 |
+| **Version** | 3.1.0 |
 | **Author** | Red Sift - support@redsift.com |
 | **First Published** | 2026-04-10 |
-| **Last Updated** | 2026-08-21 |
+| **Last Updated** | 2026-12-01 |
 | **Solution Folder** | [Red Sift](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Red%20Sift) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/redsift.redsift-sentinel-events) · Popularity: ⚪ Very Low (9%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/redsift.redsift-sentinel-events) · Popularity: ⚪ Very Low (0%) |
 
-The [Red Sift](https://redsift.com/) solution for Microsoft Sentinel provides the capability to ingest authentication events from Red Sift Pulse and email forensics events from OnDMARC into your Microsoft Sentinel workspace using the Codeless Connector Framework (CCF) Push pattern.
+The [Red Sift](https://redsift.com/) solution for Microsoft Sentinel provides the capability to ingest authentication events from Red Sift Pulse, API key audit events from Red Sift products, and email forensics, source fail and saved view alert events from OnDMARC into your Microsoft Sentinel workspace using the Codeless Connector Framework (CCF) Push pattern.
 
 **Underlying Microsoft Technologies used:**
 
@@ -49,12 +49,15 @@ This solution provides **1 data connector(s)**:
 
 ## Tables Used
 
-This solution uses **2 table(s)**:
+This solution uses **5 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
+| [`RedSiftApiActivity_CL`](../tables/redsiftapiactivity-cl.md) | [Red Sift Events (CCP Push)](../connectors/redsiftpush.md) | - |
 | [`RedSiftAuth_CL`](../tables/redsiftauth-cl.md) | [Red Sift Events (CCP Push)](../connectors/redsiftpush.md) | Analytics |
 | [`RedSiftEmailForensics_CL`](../tables/redsiftemailforensics-cl.md) | [Red Sift Events (CCP Push)](../connectors/redsiftpush.md) | Analytics |
+| [`RedSiftSavedViewAlert_CL`](../tables/redsiftsavedviewalert-cl.md) | [Red Sift Events (CCP Push)](../connectors/redsiftpush.md) | - |
+| [`RedSiftSourceFail_CL`](../tables/redsiftsourcefail-cl.md) | [Red Sift Events (CCP Push)](../connectors/redsiftpush.md) | - |
 
 ## Content Items
 
@@ -78,6 +81,7 @@ This solution includes **5 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                          |
 |-------------|--------------------------------|---------------------------------------------|
+| 3.1.0       | 24-11-2026                     | Added **Source Fail**, **API Activity** and **Saved View Alert** event streams (Custom-RedSiftSourceFail, Custom-RedSiftApiActivity, Custom-RedSiftSavedViewAlert) and their tables (RedSiftSourceFail_CL, RedSiftApiActivity_CL, RedSiftSavedViewAlert_CL) to the **CCF Data Connector** |
 | 3.0.0       | 10-04-2026                     | Initial release with **CCF Data Connector** and 5 **Analytic Rules** |
 
 ---

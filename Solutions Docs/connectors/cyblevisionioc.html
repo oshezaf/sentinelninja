@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyble Vision IOC &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#connectors" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="cyble-vision-ioc">Cyble Vision IOC</h1>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/CybleLogo.svg" alt="" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Connector ID</strong></td>
+  <td style="text-align:left"><code>CybleVisionIOC</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">Cyble</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Used in Solutions</strong></td>
+  <td style="text-align:left"><a href="../solutions/cyble-vision.html">Cyble Vision</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Collection Method</strong></td>
+  <td style="text-align:left"><a href="../methods/ccf.html">CCF</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Connector Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cyble%20Vision/Data%20Connectors/CybleVisionIOC_CCF/CybleVisionIOC_DataConnectorDefinition.json">CybleVisionIOC_DataConnectorDefinition.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DCR Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cyble%20Vision/Data%20Connectors/CybleVisionIOC_CCF/CybleVisionIOC_DCR.json">CybleVisionIOC_DCR.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Configuration</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cyble%20Vision/Data%20Connectors/CybleVisionIOC_CCF/CybleVisionIOC_PollingConfig.json">CybleVisionIOC_PollingConfig.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Capabilities</strong></td>
+  <td style="text-align:left"><code>APIKey</code>, <code>Paging</code>, <code>POST</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Microsoft Learn</strong></td>
+  <td style="text-align:left"><a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference#cyble-vision-ioc">View on Learn</a></td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>Cyble Vision IOC</strong> CCF Data Connector ingests Indicators of Compromise (IPs, domains, URLs, email addresses and file hashes) from the Cyble Vision Threat Intelligence API into the native <a href="https://learn.microsoft.com/azure/azure-monitor/reference/tables/threatintelindicators">ThreatIntelIndicators</a> table using the Codeless Connector Framework. Indicators are written with <code>SourceSystem == &quot;CybleVisionIOC&quot;</code>, so they participate in Microsoft Sentinel threat-intelligence matching (TI Map analytics rules), hunting and enrichment like any other threat-intelligence source.</p>
+<h2 id="tables-ingested">Tables Ingested</h2>
+<p>This connector ingests data into the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:left">Selection Criteria</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+  <td style="text-align:left"><code>SourceSystem == &quot;CybleVisionIOC&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>Tip:</strong> Tables with Ingestion API support allow data ingestion via the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Data Collector API</a>, which also enables custom transformations during ingestion.</p>
+</blockquote>
+<h2 id="permissions">Permissions</h2>
+<p><strong>Resource Provider Permissions:</strong></p>
+<ul>
+<li><strong>Workspace</strong> (Workspace): Read and Write permissions are required.</li>
+</ul>
+<p><strong>Custom Permissions:</strong></p>
+<ul>
+<li><strong>Cyble Vision API token</strong>: An API Token from Cyble Vision Platform with access to the Threat Intelligence IOC API is required.</li>
+</ul>
+<h2 id="setup-instructions">Setup Instructions</h2>
+<blockquote>
+<p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
+</blockquote>
+<p><strong>1. Step 1 - Generating API Token from Cyble Platform</strong></p>
+<p>Navigate to <a href="https://cyble.ai/utilities/access-apis">Cyble Platform</a> and log in using your Cyble Vision credentials.</p>
+<p>Once logged in, go to the left-hand panel and scroll down to <strong>Utilities</strong>. Click on <strong>Access APIs</strong>. On the top-right corner of the page, click the <strong>+ (Add)</strong> icon to generate a new API key. Provide an alias (a friendly name for your key) and click <strong>Generate</strong>. Copy the generated API token and store it securely.</p>
+<p><strong>2. STEP 2 - Configure the Data Connector</strong></p>
+<p>Return to Microsoft Sentinel and open the <strong>Cyble Vision IOC</strong> data connector configuration page. Paste your Cyble API Token into the <strong>API Token</strong> field and set the polling interval.</p>
+<p>Indicators are written to the native <strong>ThreatIntelIndicators</strong> table. Query them with:
+<code>ThreatIntelIndicators | where SourceSystem == &quot;CybleVisionIOC&quot;</code></p>
+<ul>
+<li><strong>API Token</strong>: (password field)</li>
+<li><strong>IOC Types</strong> (multi-select)<ul>
+<li>Domain</li>
+<li>FileHash-MD5</li>
+<li>FileHash-SHA1</li>
+<li>FileHash-SHA256</li>
+<li>IPv4</li>
+<li>... and 3 more options</li>
+</ul>
+</li>
+<li><strong>Minimum Risk Score (0-100)</strong></li>
+<li><strong>Maximum Risk Score (0-100)</strong></li>
+<li><strong>Confidence Rating</strong></li>
+<li><strong>Target Regions (optional)</strong> (multi-select)<ul>
+<li>Asia &amp; Pacific (APAC)</li>
+<li>Australia and New Zealand (ANZ)</li>
+<li>Europe &amp; UK</li>
+<li>Middle East &amp; Africa (MEA)</li>
+<li>North America (NA)</li>
+<li>... and 2 more options</li>
+</ul>
+</li>
+<li><strong>Target Industries (optional)</strong> (multi-select)<ul>
+<li>Aerospace &amp; Defense</li>
+<li>Agriculture &amp; Livestock</li>
+<li>Automotive</li>
+<li>BFSI</li>
+<li>Chemicals</li>
+<li>... and 22 more options</li>
+</ul>
+</li>
+<li><strong>Target Countries (optional)</strong> (multi-select)<ul>
+<li>Afghanistan</li>
+<li>Aland Islands</li>
+<li>Albania</li>
+<li>Algeria</li>
+<li>American Samoa</li>
+<li>... and 242 more options</li>
+</ul>
+</li>
+<li><strong>Behaviour Tags (optional)</strong>: All behaviour tags</li>
+<li><strong>Threat Actors (optional)</strong>: All threat actors</li>
+<li><strong>Malwares (optional)</strong>: All malwares</li>
+<li><strong>Query Interval (in minutes)</strong>: Enter Time in Minutes (e.g., 60)</li>
+<li>Click 'Connect' to establish connection</li>
+</ul>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+
+</div>
+
+</body>
+</html>

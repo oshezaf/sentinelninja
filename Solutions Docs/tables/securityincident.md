@@ -31,7 +31,7 @@ Reference for SecurityIncident table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AdditionalData | dynamic | Additional data on the incident |
 | AlertIds | dynamic | The IDs of the alerts related to the incident |
 | BookmarkIds | dynamic | The IDs of the bookmarks related to the incident |
@@ -56,7 +56,7 @@ Reference for SecurityIncident table in Azure Monitor Logs.
 | ProviderName | string | The name of the source provider that generated the incident |
 | RelatedAnalyticRuleIds | dynamic | The IDs of the Analytic rules associated with the incident |
 | Severity | string | The severity of the incident |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | Status | string | The status of the incident |
 | Tasks | dynamic | The tasks added to the incident |
 | TenantId | string | The Log Analytics workspace ID |
@@ -70,7 +70,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [SecurityIncident Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/securityincident)
 
-## Solutions (37)
+## Solutions (39)
 
 This table is used by the following solutions:
 
@@ -84,6 +84,7 @@ This table is used by the following solutions:
 - [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md)
 - [DORA Compliance](../solutions/dora-compliance.md)
 - [DPDP Compliance](../solutions/dpdp-compliance.md)
+- [Elliot by Vision](../solutions/elliot-by-vision.md)
 - [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md)
 - [GreyNoiseThreatIntelligence](../solutions/greynoisethreatintelligence.md)
 - [HIPAA Compliance](../solutions/hipaa-compliance.md)
@@ -91,6 +92,7 @@ This table is used by the following solutions:
 - [Infoblox SOC Insights](../solutions/infoblox-soc-insights.md)
 - [IoTOTThreatMonitoringwithDefenderforIoT](../solutions/iototthreatmonitoringwithdefenderforiot.md)
 - [Lumen Defender Threat Feed](../solutions/lumen-defender-threat-feed.md)
+- [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md)
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [Microsoft Active Directory Tier Model](../solutions/microsoft-active-directory-tier-model.md)
 - [Microsoft Defender Threat Intelligence](../solutions/microsoft-defender-threat-intelligence.md)
@@ -114,9 +116,15 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (74)
+## Content Items Using This Table (78)
 
-### Analytic Rules (3)
+### Analytic Rules (4)
+
+**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [Malanta - IoPA contact not blocked within 24 hours](../content/malanta-pre-attack-intelligence-&-prevention-malanta-iopa-contact-not-blocked-within-24-hours-0f74d49b-3623-4aec-958d-21792b341bb9-43a83ae2.md) |  |
 
 **In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):**
 
@@ -131,7 +139,13 @@ This table is used by the following solutions:
 |:-------------|
 | [SOCRadar Unsynced Closed Incident](../content/socradar-socradar-unsynced-closed-incident-6e2f8d4b-5a71-4c9e-b3f6-8a1c9d4e7b2a-ea970a79.md) |
 
-### Hunting Queries (1)
+### Hunting Queries (2)
+
+**In solution [Elliot by Vision](../solutions/elliot-by-vision.md):** `Title has_any "travel"`
+
+| Hunting Query |
+|:-------------|
+| [Vision - location incidents with relay context, for analyst review](../content/elliot-by-vision-vision-location-incidents-with-relay-context,-for-analyst-review-9a4c2f70-1d6b-4b8e-a3f5-2c7e9d0b4a61-2435bad0.md) |
 
 **In solution [SOCRadar](../solutions/socradar.md):** `Labels has "SOCRadar"`
 
@@ -139,7 +153,7 @@ This table is used by the following solutions:
 |:-------------|
 | [SOCRadar Incident Correlation](../content/socradar-socradar-incident-correlation-3a665ce4-b824-4a79-861b-c9f80ab4daba-143cdc23.md) |
 
-### Workbooks (62)
+### Workbooks (64)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
 
@@ -201,6 +215,12 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [DPDPCompliance](../content/dpdp-compliance-dpdpcompliance-18571e87.md) |  |
 
+**In solution [Elliot by Vision](../solutions/elliot-by-vision.md):** `Classification in "BenignPositive,FalsePositive,TruePositive"`<br>`Classification !in "TruePositive,BenignPositive,FalsePositive"`<br>`Title has_any "travel"`<br>`Title startswith "VH LAB"`<br>`Title startswith "VH TEST"`
+
+| Workbook |
+|:-------------|
+| [ElliotByVision](../content/elliot-by-vision-elliotbyvision-086de240.md) |
+
 **In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):**
 
 | Workbook | Selection Criteria |
@@ -243,6 +263,12 @@ This table is used by the following solutions:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [Lumen-Threat-Feed-Overview](../content/lumen-defender-threat-feed-lumen-threat-feed-overview-139c887c.md) |  |
+
+**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):** `Classification in "BenignPositive,FalsePositive,TruePositive"`<br>`Classification has "IOC"`<br>`Classification has "IOPA"`<br>`Title !has "not blocked within"`<br>`Title !startswith "Malanta feed:"`<br>`Title has "Malanta"`<br>`Title startswith "Malanta"`
+
+| Workbook |
+|:-------------|
+| [MalantaThreatIntelligence](../content/malanta-pre-attack-intelligence-&-prevention-malantathreatintelligence-d42afbf5.md) |
 
 **In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
@@ -383,20 +409,23 @@ This table is used by the following solutions:
 | [User_Analytics_Workbook](../content/github-only-user-analytics-workbook-b95f3e5a.md) |  |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
 
-## Selection Criteria Summary (16 criteria, 17 total references)
+## Selection Criteria Summary (19 criteria, 20 total references)
 
-References by type: 0 connectors, 17 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 20 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `ModifiedBy !in "Alert Grouping,Fusion,Incident created from alert"` | - | 2 | - | - | **2** |
 | `Labels has "SOCRadar"`<br>`Labels has "Synced"` | - | 1 | - | - | **1** |
+| `Title has_any "travel"` | - | 1 | - | - | **1** |
 | `Labels has "SOCRadar"` | - | 1 | - | - | **1** |
 | `Severity == "High"`<br>`Title !contains "URL"`<br>`Title !contains "net"`<br>`Title !contains "normalization"`<br>`Title !contains "web"`<br>`Title contains "AAD"`<br>`Title contains "Account"`<br>`Title contains "Identity"`<br>`Title contains "Login"`<br>`Title contains "Sign"`<br>`Title contains "User"`<br>`Title contains "WAF"`<br>`Title contains "access"`<br>`Title contains "anti"`<br>`Title contains "app"`<br>`Title contains "auth"`<br>`Title contains "cert"`<br>`Title contains "certificate"`<br>`Title contains "cred"`<br>`Title contains "data"`<br>`Title contains "dns"`<br>`Title contains "dos"`<br>`Title contains "exploit"`<br>`Title contains "impersonate"`<br>`Title contains "inject"`<br>`Title contains "intrusion"`<br>`Title contains "key"`<br>`Title contains "mal"`<br>`Title contains "mining"`<br>`Title contains "password"`<br>`Title contains "program"`<br>`Title contains "secret"`<br>`Title contains "sensitive"`<br>`Title contains "service principal"`<br>`Title contains "tool"`<br>`Title contains "travel"`<br>`Title contains "virus"`<br>`Title contains "ware"`<br>`Title contains "worm"` | - | 1 | - | - | **1** |
 | `ModifiedBy contains "playbook - censys"` | - | 1 | - | - | **1** |
 | `Classification in "BenignPositive,FalsePositive,TruePositive,Undetermined"`<br>`Severity == "High"`<br>`Title contains "PII"`<br>`Title contains "USB"`<br>`Title contains "access"`<br>`Title contains "account"`<br>`Title contains "backdoor"`<br>`Title contains "beacon"`<br>`Title contains "brute"`<br>`Title contains "c2"`<br>`Title contains "confidential"`<br>`Title contains "cred"`<br>`Title contains "data"`<br>`Title contains "deny"`<br>`Title contains "drive"`<br>`Title contains "execution"`<br>`Title contains "exfil"`<br>`Title contains "exploit"`<br>`Title contains "file"`<br>`Title contains "intellectual"`<br>`Title contains "leak"`<br>`Title contains "logon"`<br>`Title contains "loss"`<br>`Title contains "media"`<br>`Title contains "removable"`<br>`Title contains "restricted"`<br>`Title contains "sensitive"`<br>`Title contains "shared"`<br>`Title contains "sign"`<br>`Title contains "software"`<br>`Title contains "spill"`<br>`Title contains "storage"`<br>`Title contains "test"`<br>`Title contains "tool"`<br>`Title contains "trojan"`<br>`Title contains "usb"`<br>`Title contains "virus"`<br>`Title contains "ware"` | - | 1 | - | - | **1** |
+| `Classification in "BenignPositive,FalsePositive,TruePositive"`<br>`Classification !in "TruePositive,BenignPositive,FalsePositive"`<br>`Title has_any "travel"`<br>`Title startswith "VH LAB"`<br>`Title startswith "VH TEST"` | - | 1 | - | - | **1** |
 | `Title has "Infoblox - IQ for TD Insight"` | - | 1 | - | - | **1** |
 | `AdditionalData contains "T0801"`<br>`AdditionalData contains "T0803"`<br>`AdditionalData contains "T0806"`<br>`AdditionalData contains "T0807"`<br>`AdditionalData contains "T0809"`<br>`AdditionalData contains "T0811"`<br>`AdditionalData contains "T0814"`<br>`AdditionalData contains "T0816"`<br>`AdditionalData contains "T0817"`<br>`AdditionalData contains "T0821"`<br>`AdditionalData contains "T0822"`<br>`AdditionalData contains "T0826"`<br>`AdditionalData contains "T0828"`<br>`AdditionalData contains "T0831"`<br>`AdditionalData contains "T0836"`<br>`AdditionalData contains "T0838"`<br>`AdditionalData contains "T0839"`<br>`AdditionalData contains "T0842"`<br>`AdditionalData contains "T0843"`<br>`AdditionalData contains "T0845"`<br>`AdditionalData contains "T0846"`<br>`AdditionalData contains "T0847"`<br>`AdditionalData contains "T0848"`<br>`AdditionalData contains "T0849"`<br>`AdditionalData contains "T0851"`<br>`AdditionalData contains "T0855"`<br>`AdditionalData contains "T0857"`<br>`AdditionalData contains "T0858"`<br>`AdditionalData contains "T0859"`<br>`AdditionalData contains "T0861"`<br>`AdditionalData contains "T0863"`<br>`AdditionalData contains "T0865"`<br>`AdditionalData contains "T0866"`<br>`AdditionalData contains "T0867"`<br>`AdditionalData contains "T0869"`<br>`AdditionalData contains "T0871"`<br>`AdditionalData contains "T0874"`<br>`AdditionalData contains "T0874T0812"`<br>`AdditionalData contains "T0881"`<br>`AdditionalData contains "T0882"`<br>`AdditionalData contains "T0883"`<br>`AdditionalData contains "T0884"`<br>`AdditionalData contains "T0885"`<br>`AdditionalData contains "T0886"`<br>`AdditionalData contains "T0889"`<br>`Severity in "High,Low,Medium"`<br>`Title contains "(MDIoT)"` | - | 1 | - | - | **1** |
+| `Classification in "BenignPositive,FalsePositive,TruePositive"`<br>`Classification has "IOC"`<br>`Classification has "IOPA"`<br>`Title !has "not blocked within"`<br>`Title !startswith "Malanta feed:"`<br>`Title has "Malanta"`<br>`Title startswith "Malanta"` | - | 1 | - | - | **1** |
 | `Severity in "High,Informational,Low,Medium"` | - | 1 | - | - | **1** |
 | `Classification == "TruePositive"` | - | 1 | - | - | **1** |
 | `Comments !contains "Comment created from playbook"` | - | 1 | - | - | **1** |
@@ -405,7 +434,7 @@ References by type: 0 connectors, 17 content items, 0 ASIM parsers, 0 other pars
 | `SourceSystem startswith "ThreatConnect-"` | - | 1 | - | - | **1** |
 | `Title contains "Critical"`<br>`Title contains "IPS"`<br>`Title contains "adopted"`<br>`Title contains "data connector"`<br>`Title contains "log shipping"`<br>`Title startswith "UniFi Site Manager"` | - | 1 | - | - | **1** |
 | `AdditionalData contains "Microsoft Defender for Endpoint"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **17** | **0** | **0** | **17** |
+| **Total** | **0** | **20** | **0** | **0** | **20** |
 
 ### AdditionalData
 
@@ -462,10 +491,15 @@ References by type: 0 connectors, 17 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `TruePositive` | - | 2 | - | - | **2** |
-| `BenignPositive` | - | 1 | - | - | **1** |
-| `FalsePositive` | - | 1 | - | - | **1** |
+| `TruePositive` | - | 4 | - | - | **4** |
+| `BenignPositive` | - | 3 | - | - | **3** |
+| `FalsePositive` | - | 3 | - | - | **3** |
 | `Undetermined` | - | 1 | - | - | **1** |
+| `!= TruePositive` | - | 1 | - | - | **1** |
+| `!= BenignPositive` | - | 1 | - | - | **1** |
+| `!= FalsePositive` | - | 1 | - | - | **1** |
+| `has IOC` | - | 1 | - | - | **1** |
+| `has IOPA` | - | 1 | - | - | **1** |
 
 ### Comments
 
@@ -521,6 +555,7 @@ References by type: 0 connectors, 17 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `has_any travel` | - | 2 | - | - | **2** |
 | `contains access` | - | 2 | - | - | **2** |
 | `contains cred` | - | 2 | - | - | **2** |
 | `contains data` | - | 2 | - | - | **2** |
@@ -587,8 +622,14 @@ References by type: 0 connectors, 17 content items, 0 ASIM parsers, 0 other pars
 | `contains test` | - | 1 | - | - | **1** |
 | `contains trojan` | - | 1 | - | - | **1** |
 | `contains usb` | - | 1 | - | - | **1** |
+| `startswith VH LAB` | - | 1 | - | - | **1** |
+| `startswith VH TEST` | - | 1 | - | - | **1** |
 | `has Infoblox - IQ for TD Insight` | - | 1 | - | - | **1** |
 | `contains (MDIoT)` | - | 1 | - | - | **1** |
+| `!has not blocked within` | - | 1 | - | - | **1** |
+| `!startswith Malanta feed:` | - | 1 | - | - | **1** |
+| `has Malanta` | - | 1 | - | - | **1** |
+| `startswith Malanta` | - | 1 | - | - | **1** |
 | `contains Critical` | - | 1 | - | - | **1** |
 | `contains IPS` | - | 1 | - | - | **1** |
 | `contains adopted` | - | 1 | - | - | **1** |

@@ -10,8 +10,8 @@
 
 | Metric | Count |
 |:-------|------:|
-| Total Connectors | **9** |
-| Active | 9 |
+| Total Connectors | **10** |
+| Active | 10 |
 | Deprecated 🚫 | 0 |
 | Unpublished ⚠️ | 0 |
 
@@ -19,9 +19,9 @@
 
 | Collection Method | Count |
 |:-----------------|------:|
-| [Azure Function (TI Upload API)](../methods/azure-function-ti-upload-api.md) | 8 |
+| [Azure Function (TI Upload API)](../methods/azure-function-ti-upload-api.md) | 9 |
 | [Azure Function (TI Upload API)\|Unknown](../methods/azure-function-ti-upload-api-unknown.md) | 1 |
-| **Total** | **9** |
+| **Total** | **10** |
 
 ## Connectors Using This API
 
@@ -29,6 +29,7 @@
 
 | Connector | Collection Method | Publisher | Tables | Solution |
 |:----------|:------------------|:----------|:------:|:---------|
+| [Cognyte Luminar Threat Intelligence](../connectors/cognyteluminar.md) | [Azure Function (TI Upload API)](../methods/azure-function-ti-upload-api.md) | Cognyte Technologies Israel Ltd | 2 | [CognyteLuminar](../solutions/cognyteluminar.md) |
 | [Cyjax Threat Intelligence IOC Connector](../connectors/cyjaxiocapi.md) | [Azure Function (TI Upload API)](../methods/azure-function-ti-upload-api.md) | Cyjax | 2 | [Cyjax](../solutions/cyjax.md) |
 | [Datalake2Sentinel](../connectors/datalake2sentinelconnector.md) | [Azure Function (TI Upload API)](../methods/azure-function-ti-upload-api.md) | Orange Cyberdefense | 2 | [Datalake2Sentinel](../solutions/datalake2sentinel.md) |
 | [GreyNoise Threat Intelligence](../connectors/greynoise2sentinelapi.md) | [Azure Function (TI Upload API)](../methods/azure-function-ti-upload-api.md) | GreyNoise, Inc. and BlueCycle LLC | 2 | [GreyNoiseThreatIntelligence](../solutions/greynoisethreatintelligence.md) |

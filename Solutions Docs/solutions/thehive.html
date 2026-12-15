@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.0.2</td>
+  <td style="text-align:left">3.1.0</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -60,7 +60,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-10-27</td>
+  <td style="text-align:left">2026-12-07</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-thehive">Azure Marketplace</a> · Rating: ★★★★★ 5.0/5 (1 ratings) · Popularity: ⚪ Very Low (0%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-thehive">Azure Marketplace</a> · Rating: ★★★★★ 5.0/5 (1 ratings) · Popularity: 🟡 Low (19%)</td>
 </tr>
 </tbody>
 </table>
@@ -81,6 +81,7 @@
 <li><a href="#data-connectors">Data Connectors</a></li>
 <li><a href="#tables-used">Tables Used</a></li>
 <li><a href="#content-items">Content Items</a></li>
+<li><a href="#additional-documentation">Additional Documentation</a></li>
 </ul>
 <h2 id="data-connectors">Data Connectors</h2>
 <p>This solution provides <strong>1 data connector(s)</strong> (plus 1 discovered⚠️):</p>
@@ -193,6 +194,18 @@
 <blockquote>
 <p>⚠️ Items marked with ⚠️ are not listed in the Solution JSON file. They were discovered by scanning the solution folder and may be legacy items, under development, or excluded from the official solution package.</p>
 </blockquote>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/TheHive/README.md">TheHive/README.md</a></em></p>
+</blockquote>
+<p>The TheHive data connector polls the TheHive REST API for cases, tasks, and alerts. For information about sending data to TheHive from Microsoft Sentinel, see the <a href="Playbooks/readme.html">TheHive playbooks</a>.</p>
+<h2 id="upgrade-an-existing-data-connection">Upgrade an existing data connection</h2>
+<ol>
+<li><strong>Before upgrading</strong>, open the existing TheHive data connector page in Microsoft Sentinel and select <strong>Disconnect</strong> for the legacy connection.</li>
+<li>Upgrade the TheHive solution. Open the updated data connector page and select <strong>Add Connection</strong>. Enter a unique <strong>Connection Alias</strong>, the <strong>TheHive Base URL</strong>, and your API key. Reusing an alias updates that connection rather than adding an independent one.</li>
+<li>Use the connector's data queries to verify that new records from TheHive are arriving. Historical records alone don't confirm that the new connection is working.</li>
+</ol>
+<p>If you already upgraded and cannot see or manage your legacy connection, an empty grid does not mean the legacy poller has stopped. Do not add a connection for the same endpoint until the legacy connection is confirmed disconnected. Upgrading the solution does not migrate legacy connection metadata.</p>
 <h2 id="release-notes">Release Notes</h2>
 <table>
 <thead>
@@ -203,6 +216,16 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.1.0</td>
+  <td>03-12-2026</td>
+  <td>Added TheHive data connector upgrade guidance: disconnect the legacy connection before upgrading, reconnect with a unique alias, and verify ingestion. Expanded the TheHiveData_CL column descriptions.</td>
+</tr>
+<tr>
+  <td>3.0.3</td>
+  <td>06-11-2026</td>
+  <td>Adding multi-instance support</td>
+</tr>
 <tr>
   <td>3.0.2</td>
   <td>06-04-2026</td>

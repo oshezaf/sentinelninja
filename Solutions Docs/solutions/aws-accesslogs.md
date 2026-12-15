@@ -16,12 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Cloud Security |
-| **Version** | 3.0.0 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2025-02-06 |
-| **Last Updated** | 2026-08-25 |
+| **Last Updated** | 2026-11-03 |
 | **Solution Folder** | [AWS_AccessLogs](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/AWS_AccessLogs) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-awsaccesslogs) · Popularity: ⚪ Very Low (0%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-awsaccesslogs) · Popularity: 🟡 Low (46%) |
 
 The AWS S3 Server Access Logs connector for Microsoft Sentinel allows you to track and analyze access requests to your S3 buckets. It helps you monitor who is accessing your data, what actions they are performing, and any issues that arise.
 
@@ -46,8 +46,9 @@ This solution uses **1 table(s)**:
 
 ## Release Notes
 
-**Version** | **Date Modified (DD-MM-YYYY)**| **ChangeHistory**                                                                         |
-|------------|-------------------------------|-------------------------------------------------------------------------------------------|
+| **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                                        |
+|-------------|--------------------------------|-------------------------------------------------------------------------------------------|
+| 3.2.2       | 02-11-2026                     | Migrated and repackaged AWS S3 Server Access Log **Data Connector** solution with V3.1 packaging. |
 | 3.0.2      | 05-02-2026                    | Resolved vulnerability reported in AWS Access log in CloudFoundation template file.  |
 | 3.0.1      | 10-06-2025                    | AWS S3 Server Access Log CCF **Data Connector** Moving to GA.  |
 | 3.0.0      | 08-08-2025                    | Initial Solution Release. <br/>New CCF **Data Connector** for AWS_AccessLogs.  |

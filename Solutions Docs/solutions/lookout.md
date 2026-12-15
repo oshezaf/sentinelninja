@@ -16,12 +16,12 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://www.lookout.com/support](https://www.lookout.com/support) |
 | **Categories** | Security - Threat Protection |
-| **Version** | 3.0.6 |
+| **Version** | 3.0.7 |
 | **Author** | Lookout |
 | **First Published** | 2021-10-18 |
-| **Last Updated** | 2026-07-14 |
+| **Last Updated** | 2026-12-11 |
 | **Solution Folder** | [Lookout](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Lookout) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/lookoutinc.lookout_mtd_sentinel) · Rating: ★☆☆☆☆ 1.0/5 (2 ratings) · Popularity: 🔵 Medium (65%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/lookoutinc.lookout_mtd_sentinel) · Rating: ★☆☆☆☆ 1.0/5 (2 ratings) · Popularity: ⚪ Very Low (0%) |
 
 The [Lookout](https://lookout.com) solution provides the capability to ingest [Lookout events](https://www.lookout.com/products/mobile-endpoint-security) into Microsoft Sentinel through the Mobile Risk API. It can get events which helps to examine potential security risks and more. Refer to [API documentation](https://www.lookout.com/products/mobile-endpoint-security) for more information.
 
@@ -49,7 +49,7 @@ b. [Microsoft Sentinel Codeless Connector Platform](https://aka.ms/Sentinel-CCP_
 This solution provides **2 data connector(s)**:
 
 - [[DEPRECATED] Lookout](../connectors/lookoutapi.md) 🔶
-- [Lookout Mobile Threat Detection Connector (via Codeless Connector Framework) (Preview)](../connectors/lookoutstreaming-definition.md)
+- [Lookout Mobile Threat Detection Connector (via Codeless Connector Framework)](../connectors/lookoutstreaming-definition.md)
 
 > 🔶 **CLv1:** This connector ingests into a table that uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
@@ -60,7 +60,7 @@ This solution uses **2 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) | [Lookout Mobile Threat Detection Connector (via Codeless Connector Framework) (Preview)](../connectors/lookoutstreaming-definition.md) | Analytics, Hunting, Workbooks |
+| [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) | [Lookout Mobile Threat Detection Connector (via Codeless Connector Framework)](../connectors/lookoutstreaming-definition.md) | Analytics, Hunting, Workbooks |
 | [`Lookout_CL`](../tables/lookout-cl.md) 🔶 | [[DEPRECATED] Lookout](../connectors/lookoutapi.md) | Analytics |
 
 
@@ -68,11 +68,11 @@ This solution uses **2 table(s)**:
 
 ## Content Items
 
-This solution includes **15 content item(s)**:
+This solution includes **16 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
-| Analytic Rules | 5 |
+| Analytic Rules | 6 |
 | Workbooks | 5 |
 | Playbooks | 3 |
 | Hunting Queries | 1 |
@@ -82,10 +82,11 @@ This solution includes **15 content item(s)**:
 
 | Name | Severity | Tactics | Tables Used |
 |:-----|:---------|:--------|:------------|
-| [Lookout - Critical Audit and Policy Changes (v2)](../content/lookout-lookout-critical-audit-and-policy-changes-v2-6b2d4e8a-5f7c-4b9e-8a1d-3c5e7a9b2f4d-c2a4c32f.md) | Medium | DefenseEvasion, Persistence, PrivilegeEscalation, Impact | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
-| [Lookout - Critical Smishing and Phishing Alerts (v2)](../content/lookout-lookout-critical-smishing-and-phishing-alerts-v2-7a3e5f9b-4c8d-4a2e-9f1b-6d8e2a4c7f9e-766d3a1e.md) | High | InitialAccess, CredentialAccess, Collection, Discovery | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
+| [Lookout - Critical Audit and Policy Changes (v2)](../content/lookout-lookout-critical-audit-and-policy-changes-v2-6b2d4e8a-5f7c-4b9e-8a1d-3c5e7a9b2f4d-c2a4c32f.md) | Medium | DefenseEvasion, Persistence, PrivilegeEscalation | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
+| [Lookout - Critical Smishing and Phishing Alerts (v2)](../content/lookout-lookout-critical-smishing-and-phishing-alerts-v2-7a3e5f9b-4c8d-4a2e-9f1b-6d8e2a4c7f9e-766d3a1e.md) | High | InitialAccess, CredentialAccess, Collection | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
 | [Lookout - Device Compliance and Security Status Changes (v2)](../content/lookout-lookout-device-compliance-and-security-status-changes-v2-9c5b6d8f-3a02-4e9b-af4c-2d7e9b1f5a8c-f6dcf4b4.md) | Medium | Discovery, DefenseEvasion, Persistence | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
 | [Lookout - High Severity Mobile Threats Detected (v2)](../content/lookout-lookout-high-severity-mobile-threats-detected-v2-8b4a5c7e-2f91-4d8a-9e3b-1c6f8a2d4e9f-6f91a43d.md) | High | Discovery, DefenseEvasion, Persistence, PrivilegeEscalation | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
+| [Lookout - Mobile Threat Defense connector not ingesting data (v2)](../content/lookout-lookout-mobile-threat-defense-connector-not-ingesting-data-v2-8384f1df-d854-45b3-adb4-0d4d3e62c3cc-d8c5b871.md) | Medium | DefenseEvasion | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
 | [Lookout - New Threat events found.](../content/lookout-lookout-new-threat-events-found.-7593cc60-e294-402d-9202-279fb3c7d55f-4c60e079.md) | High | Discovery | [`Lookout_CL`](../tables/lookout-cl.md) |
 
 ### Hunting Queries
@@ -189,6 +190,7 @@ Solutions/Lookout/
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                 |
 |-------------|--------------------------------|--------------------------------------------------------------------|
+| 3.0.7       | 02-12-2026                     | Mapped analytic rules, hunting query and workbooks to the CCF connector (`LookoutStreaming_Definition`) and fixed connector metadata. Rewrote the V2 analytic rules against the MRA v2 API and added a connector health rule, corrected parser, DCR and workbook field paths, added `LookoutMtdV2_CL` column descriptions, and consolidated packaging; reconnect the connector after updating to apply the new DCR. |
 | 3.0.6       | 25-06-2026                     | **Cursor timeout fix**: Changed CCF `pagingType` from `PersistentToken` to `NextPageToken`. The persistent `oid` cursor expired server-side after ~24 hours causing the connector to silently stop ingesting. `NextPageToken` scopes the `last_oid` cursor to within-cycle pagination only; between cycles the CCF uses `start_time` time-window advancement, eliminating cross-cycle cursor staleness. **DCR field path fixes**: corrected `threat.id` → `threat.guid`, `threat.action` → `threat.details.response`, `device.email_address` → `device.info.email`, `smishing_alert.id` → `smishing_alert.guid` in DCR `transformKql`, `LookoutEvents` parser, and `LookoutEvents.json` workbook. Removed `logResponseContent: true` from PollingConfig. |
 | 3.0.5       | 01-06-2026                     | **Streaming CCF data-loss fix**: Lookout Mobile Risk API v2 returns the unique event identifier in the top-level `oid` field, not `id`. The DCR `streamDeclarations` did not declare `oid`, so the identifier was silently dropped on ingest, leaving `LookoutMtdV2_CL.id` empty for every record and breaking `EventId`-based correlation in analytic rules, hunting queries, and workbooks. Added `oid` to the DCR `streamDeclarations` and to the `LookoutMtdV2_CL` custom table schema, updated the DCR `transformKql` to populate `id = coalesce(tostring(id), tostring(oid))`, and updated the `LookoutEvents` parser `EventId` projection to the same `coalesce` so existing detections continue to work unchanged. **Branding fix**: `Workbooks/WorkbooksMetadata.json` — `Azure Sentinel Solution` → `Microsoft Sentinel Solution` for `LookoutEventsV2`. **Analytic rules / workbooks**: updated to use `LookoutAPI` connector with `LookoutEvents` data type. Streaming connector upgraded to `RestApiPoller`. Threat detection rule (`LookoutThreatEventV2`) now filters to `ThreatStatus in ("OPEN", "ACTIVE")` and `ThreatAction == "DETECTED"` to suppress alerts on already-remediated incidents. **Packaging**: regenerated with the supported V3 tool; package version aligned across all components. |
 | 3.0.4       | 24-04-2026                     | Fixed `APIKey` bracket escaping in `mainTemplate.json`: changed `[[parameters('applicationKey')]]` to `[[parameters('applicationKey')]` to prevent ARM expression evaluation error (`expected token 'EndOfData' and actual 'RightSquareBracket'`) when Sentinel instantiates the ResourcesDataConnector template. |

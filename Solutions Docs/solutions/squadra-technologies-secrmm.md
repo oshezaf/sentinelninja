@@ -16,10 +16,10 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://www.squadratechnologies.com/Contact.aspx](https://www.squadratechnologies.com/Contact.aspx) |
 | **Categories** | Security - Information Protection,Security - Threat Protection |
-| **Version** | 3.0.0 |
+| **Version** | 3.2.2 |
 | **Author** | Squadra Technologies |
 | **First Published** | 2022-05-09 |
-| **Last Updated** | 2026-01-19 |
+| **Last Updated** | 2026-12-14 |
 | **Solution Folder** | [Squadra Technologies SecRmm](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Squadra%20Technologies%20SecRmm) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/squadratechnologies.secrmmsentinel) · Popularity: ⚪ Very Low (7%) |
 
@@ -33,20 +33,24 @@ The [Squadra Technologies SecRMM](https://www.squadratechnologies.com/Products/s
 
 ## Data Connectors
 
-This solution provides **1 data connector(s)**:
+This solution provides **1 data connector(s)** (plus 1 discovered⚠️):
 
-- [Squadra Technologies secRMM](../connectors/squadratechnologiessecrmm.md) 🔶
+- [Squadra Technologies secRMM](../connectors/squadratechnologiessecrmm.md) ⚠️ 🔶
+- [Squadra Technologies secRMM (via Codeless Connector Framework)](../connectors/squadratechnologiessecrmmpush.md) 🔶
+
+> 🔍 **Discovered:** This item was discovered by scanning the solution folder but is not listed in the Solution JSON file.
 
 > 🔶 **CLv1:** This connector ingests into a table that uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 
 ## Tables Used
 
-This solution uses **1 table(s)**:
+This solution uses **2 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`secRMM_CL`](../tables/secrmm-cl.md) 🔶 | [Squadra Technologies secRMM](../connectors/squadratechnologiessecrmm.md) | Analytics, Workbooks |
+| [`Event`](../tables/event.md) | - | Workbooks |
+| [`secRMM_CL`](../tables/secrmm-cl.md) 🔶 | [Squadra Technologies secRMM](../connectors/squadratechnologiessecrmm.md), [Squadra Technologies secRMM (via Codeless Connector Framework)](../connectors/squadratechnologiessecrmmpush.md) | Analytics, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
@@ -70,12 +74,13 @@ This solution includes **2 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [AzureSentinelWorkbookForRemovableStorageSecurityEvents](../content/squadra-technologies-secrmm-azuresentinelworkbookforremovablestoragesecurityevents-c1ab5ac4.md) | [`secRMM_CL`](../tables/secrmm-cl.md) |
+| [AzureSentinelWorkbookForRemovableStorageSecurityEvents](../content/squadra-technologies-secrmm-azuresentinelworkbookforremovablestoragesecurityevents-c1ab5ac4.md) | [`Event`](../tables/event.md)<br>[`secRMM_CL`](../tables/secrmm-cl.md) |
 
 ## Release Notes
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                          |
 |-------------|--------------------------------|---------------------------------------------|
+| 3.2.2       | 09-12-2026                     | Replaced the **Data Connector** with a Codeless Connector Framework (CCF) Push connector that uses the Logs Ingestion API (supports Microsoft Sentinel data lake). The previous Azure Function / HTTP Data Collector API connector is no longer part of the solution. Updated the **Workbook**: tabs for charts, all events, writes, online/offline, devices, authorization failures, administration changes, encryption, models and users; time range, computer and user filters; fixed the Microsoft Defender query. |
 | 3.0.0       | 15-11-2025                     | Added **Analytical Rule** 					 |
 
 ---

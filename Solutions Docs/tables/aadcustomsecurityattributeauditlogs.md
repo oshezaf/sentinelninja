@@ -24,7 +24,7 @@ Reference for AADCustomSecurityAttributeAuditLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AADOperationType | string | Type of the operation. Possible values are Add Update Delete and Other. |
 | AADTenantId | string | ID of the AAD tenant. |
 | ActivityDateTime | datetime | Date and time the activity was performed in UTC. |
@@ -46,7 +46,7 @@ Reference for AADCustomSecurityAttributeAuditLogs table in Azure Monitor Logs.
 | ResultReason | string | Describes cause of failure or timeout results. |
 | ResultSignature | string | Contains the error code, if any, for the audit operation. |
 | ResultType | string | The result of the audit operation can be Success or Failure. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TargetResources | dynamic | Indicates information on which resource was changed due to the activity. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The date and time of the event in UTC. |

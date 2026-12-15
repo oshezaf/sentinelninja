@@ -1,6 +1,4 @@
-# Integration: ESET PROTECT Platform and Microsoft Sentinel SIEM and SOAR
-
-*Solution: ESET Protect Platform*
+# ESET Protect Platform
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/eset-logo.svg" alt="ESET Protect Platform Logo" width="75" height="75">
 
@@ -12,16 +10,16 @@
 
 | Attribute | Value |
 |:------------------------|:------|
-| **Publisher** | ESET Enterprise Integrations |
-| **Support Tier** | Partner |
-| **Support Link** | [https://help.eset.com/eset_connect/en-US/integrations.html](https://help.eset.com/eset_connect/en-US/integrations.html) |
+| **Publisher** | Microsoft Corporation |
+| **Support Tier** | Microsoft |
+| **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Automation (SOAR),Security - Threat Protection |
-| **Version** | 3.3.0 |
-| **Author** | ESET |
+| **Version** | 3.3.1 |
+| **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2024-10-29 |
-| **Last Updated** | 2025-06-17 |
+| **Last Updated** | 2026-11-25 |
 | **Solution Folder** | [ESET Protect Platform](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ESET%20Protect%20Platform) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/esetresearch1579795941720.eset-protect-platform-solution) · Popularity: 🔵 Medium (61%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-eset-protect-platform) · Popularity: ⚪ Very Low (0%) |
 
 ESET Protect Platform solution for Microsoft Sentinel ingests detections from [ESET Protect Platform](https://www.eset.com/int/business/protect-platform/) using the provided [Integration REST API](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ESET%20Protect%20Platform/Data%20Connectors). 
 
@@ -76,12 +74,13 @@ This solution includes **1 content item(s)**:
 
 | Name | Description | Tables Used |
 |:-----|:------------|:------------|
-| [ESETProtectPlatform](../parsers/esetprotectplatform.md) | Parser for ESET Protect Platform detections. Normalizes data from both the legacy Azure Functions co... | [`IntegrationTableV2_CL`](../tables/integrationtablev2-cl.md) *(read)*<br>[`IntegrationTable_CL`](../tables/integrationtable-cl.md) *(read)* |
+| [ESETProtectPlatform](../parsers/esetprotectplatform.md) | Normalizes ESET Protect Platform detections from the Azure Functions table (IntegrationTable_CL) and... | [`IntegrationTableV2_CL`](../tables/integrationtablev2-cl.md) *(read)*<br>[`IntegrationTable_CL`](../tables/integrationtable-cl.md) *(read)* |
 
 ## Release Notes
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                         |
 |-------------|--------------------------------|----------------------------------------------------------------------------|
+| 3.3.1       | 20-11-2026                     | Corrected RestApiPoller delta-token property names and placement for incremental detection and incident ingestion. Transferred solution publisher and support ownership to Microsoft; the CCF connector is in public preview. |
 | 3.3.0       | 02-07-2026                     | Created a new CCF Connector for all the products of ESET Protect Platform and updated the **Parser** to normalize data from both the legacy Azure Functions connector (IntegrationTable_CL) and the new CCF connector (IntegrationTableV2_CL)  |
 | 3.1.1       | 25-04-2025                     | Add the location parameter to ARM template and update the email address.   |
 | 3.1.0       | 06-02-2025                     | Updated **Data Connector** FunctionApp code to work with old param and new |

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Azure Sentinel Integrations for Purview DSPM &mdash; Solutions Analyzer</title>
+<title>BigID Integration for Azure Sentinel &mdash; Solutions Analyzer</title>
 <link rel="stylesheet" href="../../css/page.css">
 
 </head>
@@ -15,7 +15,7 @@
     </div>
 </nav>
 <div class="doc-content">
-<h1 id="azure-sentinel-integrations-for-purview-dspm">Azure Sentinel Integrations for Purview DSPM</h1>
+<h1 id="bigid-integration-for-azure-sentinel">BigID Integration for Azure Sentinel</h1>
 <p><em>Solution: BigID</em></p>
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/bigid.svg" alt="BigID Logo" width="75" height="75">
 
@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.0.0</td>
+  <td style="text-align:left">3.1.0</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -60,7 +60,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-03-02</td>
+  <td style="text-align:left">2026-12-11</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -68,18 +68,28 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/big-id.azure-sentinel-solution-bigid">Azure Marketplace</a> · Popularity: 🟡 Low (43%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/big-id.azure-sentinel-solution-bigid">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
 </tr>
 </tbody>
 </table>
-<p>The BigID solution for Microsoft Sentinel enables you to ingest BigID DSPM cases and affected objects into Microsoft Sentinel.</p>
+<p>The <a href="https://bigid.com/data-security-posture-management/">BigID</a> solution for Microsoft Sentinel enables you to ingest BigID DSPM cases, classifier inventory, data source context, and affected catalog objects into Microsoft Sentinel, with a normalizing KQL parser (BigIDDSPMCases), an interactive DSPM Posture &amp; Case Triage Workbook, and an on-demand 1,000-object evidence Playbook.</p>
+<p><strong>Underlying Microsoft Technologies used:</strong></p>
+<p>This solution takes a dependency on the following technologies, and some of these dependencies either may be in <a href="https://azure.microsoft.com/support/legal/preview-supplemental-terms/">Preview</a> state or might result in additional ingestion or operational costs:</p>
+<p>a. <a href="https://learn.microsoft.com/azure/sentinel/create-codeless-connector">Codeless Connector Framework (CCF) and Azure Monitor Logs Ingestion API</a></p>
+<p>b. <a href="https://learn.microsoft.com/azure/logic-apps/logic-apps-overview">Azure Logic Apps</a></p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#content-items">Content Items</a></li>
+</ul>
 <h2 id="data-connectors">Data Connectors</h2>
 <p>This solution provides <strong>1 data connector(s)</strong>:</p>
 <ul>
-<li><a href="../connectors/bigiddspmlogsconnectordefinition.html">BigID DSPM connector</a></li>
+<li><a href="../connectors/bigiddspmcasesconnectordefinition.html">BigID DSPM connector</a></li>
 </ul>
 <h2 id="tables-used">Tables Used</h2>
-<p>This solution uses <strong>2 table(s)</strong>:</p>
+<p>This solution uses <strong>5 table(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -90,22 +100,132 @@
 </thead>
 <tbody>
 <tr>
-  <td><a href="../tables/bigiddspmassetstore-cl.html"><code>BigIDDSPMAssetStore_CL</code></a></td>
-  <td><a href="../connectors/bigiddspmlogsconnectordefinition.html">BigID DSPM connector</a></td>
-  <td>-</td>
+  <td><a href="../tables/bigiddspmcaseclassifiers-cl.html"><code>BigIDDSPMCaseClassifiers_CL</code></a></td>
+  <td><a href="../connectors/bigiddspmcasesconnectordefinition.html">BigID DSPM connector</a></td>
+  <td>Workbooks</td>
 </tr>
 <tr>
-  <td><a href="../tables/bigiddspmcatalog-cl.html"><code>BigIDDSPMCatalog_CL</code></a></td>
-  <td><a href="../connectors/bigiddspmlogsconnectordefinition.html">BigID DSPM connector</a></td>
+  <td><a href="../tables/bigiddspmcases-cl.html"><code>BigIDDSPMCases_CL</code></a></td>
+  <td><a href="../connectors/bigiddspmcasesconnectordefinition.html">BigID DSPM connector</a></td>
+  <td>Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/bigiddspmevidence-cl.html"><code>BigIDDSPMEvidence_CL</code></a></td>
+  <td><a href="../connectors/bigiddspmcasesconnectordefinition.html">BigID DSPM connector</a></td>
+  <td>Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/operation.html"><code>Operation</code></a></td>
   <td>-</td>
+  <td>Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/usage.html"><code>Usage</code></a></td>
+  <td>-</td>
+  <td>Workbooks</td>
+</tr>
+</tbody>
+</table>
+<h2 id="content-items">Content Items</h2>
+<p>This solution includes <strong>3 content item(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Type</th>
+  <th style="text-align:left">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Playbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Parsers</td>
+  <td style="text-align:left">1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="workbooks">Workbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/bigid-bigiddspmoverview-bc448c44.html">BigIDDSPMOverview</a></td>
+  <td style="text-align:left"><a href="../tables/bigiddspmcaseclassifiers-cl.html"><code>BigIDDSPMCaseClassifiers_CL</code></a><br><a href="../tables/bigiddspmcases-cl.html"><code>BigIDDSPMCases_CL</code></a><br><a href="../tables/bigiddspmevidence-cl.html"><code>BigIDDSPMEvidence_CL</code></a><br><a href="../tables/operation.html"><code>Operation</code></a><br><a href="../tables/usage.html"><code>Usage</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="playbooks">Playbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/bigid-bigid-dspm-fetch-full-case-catalog-objects-workbook-on-demand-2bd64dd7.html">BigID DSPM - Fetch Full Case Catalog Objects (Workbook On-Demand)</a></td>
+  <td style="text-align:left">On-demand Microsoft Sentinel Playbook invoked from the BigID DSPM Workbook via ARM Action. Queries B...</td>
+  <td style="text-align:left">-</td>
+</tr>
+</tbody>
+</table>
+<h3 id="parsers">Parsers</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../parsers/bigiddspmcases.html">BigIDDSPMCases</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/bigiddspmcaseclassifiers-cl.html"><code>BigIDDSPMCaseClassifiers_CL</code></a> <em>(read)</em><br><a href="../tables/bigiddspmcases-cl.html"><code>BigIDDSPMCases_CL</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>
 <h2 id="release-notes">Release Notes</h2>
-<p><strong>Version</strong> | <strong>Date Modified (DD-MM-YYYY)</strong>| <strong>ChangeHistory</strong>                                                                         |
-|------------|-------------------------------|-------------------------------------------------------------------------------------------|
-| 3.0.0      | 13-01-2026    | First version of a BigID DSPM CCF Connector. <br/> BigID DSPM CCF Connector now using JWT user token authentication <br/> BigID DSPM Asset expansion and mapping|
-| 3.0.1      | 28-06-2026    | Catalog query adjusted to fix an issue where CCF doesn't poll any catalog object in specific environments |</p>
+<table>
+<thead>
+<tr>
+  <th><strong>Version</strong></th>
+  <th><strong>Date Modified (DD-MM-YYYY)</strong></th>
+  <th><strong>Change History</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>3.1.0</td>
+  <td>23-11-2026</td>
+  <td>Updated BigID DSPM CCF <strong>Data Connector</strong> to ingest DSPM cases (<code>BigIDDSPMCases_CL</code>), classifier inventory (<code>BigIDDSPMCaseClassifiers_CL</code>), and on-demand full catalog evidence (<code>BigIDDSPMEvidence_CL</code>), added <code>BigIDDSPMCases</code> KQL <strong>Parser</strong>, interactive <code>BigIDDSPMOverview</code> <strong>Workbook</strong>, and on-demand 1,000-object catalog evidence <strong>Playbook</strong> (<code>BigID-GetCaseAssetEvidence</code>).</td>
+</tr>
+<tr>
+  <td>3.0.1</td>
+  <td>28-06-2026</td>
+  <td>Catalog query adjusted to fix an issue where CCF doesn't poll any catalog object in specific environments</td>
+</tr>
+<tr>
+  <td>3.0.0</td>
+  <td>13-01-2026</td>
+  <td>First version of a BigID DSPM CCF Connector. <br/> BigID DSPM CCF Connector now using JWT user token authentication <br/> BigID DSPM Asset expansion and mapping</td>
+</tr>
+</tbody>
+</table>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>

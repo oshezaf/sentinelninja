@@ -1,6 +1,6 @@
 # Analytic Rules - X
 
-**4 analytic rules** starting with 'X'.
+**5 analytic rules** starting with 'X'.
 
 **Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
@@ -18,6 +18,7 @@
 | [XbowLowFindings](xbow-xbowlowfindings-d2e4f1a8-7c9b-4356-8e0d-5a2b7c8e9f01-be196e24.md) | Low | 📦 [XBOW](../solutions/xbow.md) |
 | [XbowMediumFindings](xbow-xbowmediumfindings-b3c5e2f9-6a8d-4127-9b2e-4f6a8c9d0e12-25358c30.md) | Medium | 📦 [XBOW](../solutions/xbow.md) |
 | [XbowNewAssetDiscovered](xbow-xbownewassetdiscovered-e4c6a8b2-9d7f-4285-a1e3-6b9c2e4f1a85-196d4b10.md) | Medium | 📦 [XBOW](../solutions/xbow.md) |
+| [XposedOrNot - New Breach Exposure Detected](xposedornot-xposedornot-new-breach-exposure-detected-4fefb861-f370-4196-a9fd-07fe1ddbdcfc-b4b8f9c7.md) | Medium | 📦 [XposedOrNot](../solutions/xposedornot.md) |
 
 ---
 

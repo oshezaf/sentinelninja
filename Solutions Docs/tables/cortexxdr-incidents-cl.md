@@ -17,6 +17,8 @@
 
 - [Schema](#schema)
 - [Schema References](#schema-references)
+- [Solutions](#solutions)
+- [Content Items](#content-items-using-this-table)
 - [Parsers](#parsers-using-this-table)
 
 ## Schema (43 columns)
@@ -75,15 +77,32 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Data Source Schema Reference](https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference)
 
+## Solutions (1)
+
+This table is used by the following solutions:
+
+- [Palo Alto Cortex XDR](../solutions/palo-alto-cortex-xdr.md)
+
 ---
 
-## Parsers Using This Table (2)
+## Content Items Using This Table (3)
 
-### Other Parsers (2)
+### Analytic Rules (3)
+
+**In solution [Palo Alto Cortex XDR](../solutions/palo-alto-cortex-xdr.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [Cortex XDR Incident - High](../content/palo-alto-cortex-xdr-cortex-xdr-incident-high-06263265-ff65-43ff-8b15-6ac82325a672-38ff1458.md) |  |
+| [Cortex XDR Incident - Low](../content/palo-alto-cortex-xdr-cortex-xdr-incident-low-0d3fbeba-f9c9-40c7-9b71-8afb1816d7b2-8a53b87c.md) |  |
+| [Cortex XDR Incident - Medium](../content/palo-alto-cortex-xdr-cortex-xdr-incident-medium-2e638f3d-611f-4281-81b1-1fd4aa240ffb-e5042f93.md) |  |
+
+## Parsers Using This Table (1)
+
+### Other Parsers (1)
 
 | Parser | Solution | Selection Criteria |
 |:-------|:---------|:-------------------|
-| [CortexXDR_Incidents_CL](../parsers/cortexxdr-incidents-cl.md) | [Cortex XDR](../solutions/cortex-xdr.md) |  |
 | [PaloAltoCortexXDR_Incidents](../parsers/paloaltocortexxdr-incidents.md) | [Palo Alto Cortex XDR](../solutions/palo-alto-cortex-xdr.md) |  |
 
 ---

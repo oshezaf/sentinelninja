@@ -14,12 +14,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Threat Protection |
-| **Version** | 3.0.2 |
+| **Version** | 3.0.3 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2026-05-20 |
 | **Last Updated** | 2026-10-21 |
 | **Solution Folder** | [Checkpoint Email Security](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Checkpoint%20Email%20Security) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-checkpoint-email-security) · Popularity: 🔵 Medium (79%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-checkpoint-email-security) · Popularity: ⚪ Very Low (0%) |
 
 The [Check Point Email Security (Harmony Email & Collaboration)](https://www.checkpoint.com/harmony/email-security/) Solution for Microsoft Sentinel enables you to ingest security events, anti-phishing exceptions, spam exceptions, and audit logs from Check Point's Email Security platform into Microsoft Sentinel using the Codeless Connector Framework (CCF). This solution provides visibility into advanced email threats including zero-day threats, phishing, account takeover, data leakage, and shadow IT discovery.
 
@@ -100,8 +100,8 @@ Before configuring the connector, you need:
 
 1. **Microsoft Sentinel workspace** with read and write permissions
 2. **Check Point Infinity Portal account** with access to:
-   - Harmony Email & Collaboration service
-   - Logs as a Service capability
+   - Email & Collaboration service for security events and exceptions
+   - Infinity Portal service for audit logs
 
 ### API Credentials Required
 
@@ -109,8 +109,10 @@ You need **two separate API keys** from the Check Point Infinity Portal:
 
 | Credential | Service | Purpose |
 |------------|---------|---------|
-| Client ID + Client Secret | Harmony Email & Collaboration | Security events and exceptions |
-| Audit Client ID + Audit Client Secret | Logs as a Service | Audit logs |
+| Client ID + Client Secret | Email & Collaboration | Security events and exceptions |
+| Audit Client ID + Audit Client Secret | Infinity Portal | Audit logs |
+
+A Logs as a Service API key is not used by this connector.
 
 ## How to Connect
 
@@ -119,10 +121,10 @@ You need **two separate API keys** from the Check Point Infinity Portal:
 1. Log in to your [Check Point Infinity Portal](https://portal.checkpoint.com)
 2. Navigate to **Global Settings** > **API Keys**
 3. Create the first API key:
-   - Select service: **Harmony Email & Collaboration**
+   - Select service: **Email & Collaboration**
    - Save the **Client ID** and **Client Secret**
 4. Create the second API key:
-   - Select service: **Logs as a Service**
+   - Select service: **Infinity Portal** (not Logs as a Service)
    - Save the **Audit Client ID** and **Audit Client Secret**
 
 ### Step 2: Identify Your API Base URL
@@ -139,9 +141,6 @@ The API Base URL is region-specific. Use the appropriate URL for your tenant:
 
 1. In Microsoft Sentinel, navigate to **Data connectors**
 2. Search for **Check Point Email Security (via Codeless Connector Framework)**
-3. Click **Open connector page**
-4. Click **Add Connection**
-5. Enter the following:
 
 *[Content truncated...]*
 
@@ -149,6 +148,7 @@ The API Base URL is region-specific. Use the appropriate URL for your tenant:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History** |
 |-------------|--------------------------------|--------------------|
+| 3.0.3       | 01-12-2026                     | Corrected API key guidance in the **Data Connector** page and README: audit logs require an Infinity Portal service API key (not Logs as a Service); security events and exceptions use an Email & Collaboration service key. |
 | 3.0.2       | 08-10-2026                     | Fixed CheckPointEmailSecurityEvents pagination by sending the scroll ID under requestData, reduced duplicate exception data with daily polling and deduplicating parsers, set API request timeouts to 30 seconds for connectivity-check compatibility, and added DCR dependencies on all custom tables to prevent first-deployment races. |
 | 3.0.1       | 21-07-2026                     | Promote CCF Data Connector to GA. |
 | 3.0.0       | 08-07-2026                     | Initial release. Added **Data Connector** for Check Point Email Security (via Codeless Connector Framework) ingesting Security Events, Anti-Phishing Exceptions, Spam Exceptions, and Audit Logs data streams. |

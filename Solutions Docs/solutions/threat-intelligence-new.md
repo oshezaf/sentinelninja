@@ -14,12 +14,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com/](https://support.microsoft.com/) |
 | **Categories** | Security - Threat Intelligence |
-| **Version** | 3.0.21 |
+| **Version** | 3.2.3 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2025-04-02 |
-| **Last Updated** | 2026-07-31 |
+| **Last Updated** | 2026-12-02 |
 | **Solution Folder** | [Threat Intelligence (NEW)](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Threat%20Intelligence%20%28NEW%29) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-threatintelligence-updated) · Popularity: 🟢 High (92%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-threatintelligence-updated) · Popularity: 🔵 Medium (72%) |
 
 Microsoft Sentinel has recently improved its threat intelligence hunting experience by incorporating support for STIX objects like Threat Actor, Attack Pattern, Identity, and Relationship. As a result, we have updated our TI Solutions to leverage the new ThreatIntelIndicator table.
 [Work with STIX objects and indicators to enhance threat intelligence and threat hunting in Microsoft Sentinel (Preview) - Microsoft Sentinel | Microsoft Learn](https://learn.microsoft.com/azure/sentinel/work-with-stix-objects-indicators).
@@ -185,6 +185,8 @@ This solution includes **59 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                          |
 |-------------|--------------------------------|---------------------------------------------|
+| 3.2.3       | 23-11-2026                     | Fixed Microsoft Graph validation error in **XDR Detection** (`imDns_DomainEntity_DnsEvents.yaml`) by replacing incomplete DNS entity mapping with `DNSDomainName` in `customDetails`, synchronized `querySha256` in 3 **XDR Detections** (`DomainEntity_CommonSecurityLog.yaml`, `DomainEntity_PaloAlto.yaml`, `URLEntity_PaloAlto.yaml`), and added `GitHubAudit` dataType metadata to `Threat Intel Matches to GitHub Audit Logs.yaml`. |
+| 3.2.2       | 26-10-2026                     | Added 52 Defender XDR Custom Detections. Updated **Analytic Rule** (`DomainEntity_PaloAlto.yaml`) and **Workbook** (`ThreatIntelligenceNew.json`).                     |
 | 3.0.21      | 29-07-2026                     | Removed the `Premium Microsoft Defender Threat Intelligence` Data Connector from the **Threat Intelligence (NEW)** Solution.  |
 | 3.0.20      | 21-07-2026                     | Updated the URLEntity AuditLogs analytic rule to 1.2.11 and refine its URL extraction and lowercase normalization so URL IoC matches in AuditLogs are more reliable. |
 | 3.0.19      | 21-06-2026                     | Standardized naming and corrected the incorrect mapping for `dataTypes: EmailEvents` and `dataTypes: EmailUrlInfo` with `connectorId: Office365` and `connectorId: AzureActiveDirectory` across multiple **Analytic Rules**.  |

@@ -18,7 +18,7 @@ A TLS or Key Vault certificate has an expiry date after 2030-01-01 and is signed
 | **Kind** | Scheduled |
 | **Tactics** | Persistence |
 | **Techniques** | T1556 |
-| **Required Connectors** | [QCryptonPQCScanner](../connectors/qcryptonpqcscanner.md) |
+| **Required Connectors** | [QCryptonPQCScannerCCPDefinition](../connectors/qcryptonpqcscannerccpdefinition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/QCryptonPQCScanner/Analytic%20Rules/CertExpiresAfter2030Classical.yaml) |
 
 ## Tables Used
@@ -27,7 +27,7 @@ This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`PQReadiness_CL`](../tables/pqreadiness-cl.md) | ? | ✓ | ? |
+| [`PQReadiness_CL`](../tables/pqreadiness-cl.md) | ✗ | ✓ | ✗ |
 
 ---
 

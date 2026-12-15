@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privara Unmask for Microsoft Sentinel &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#solutions" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="privara-unmask-for-microsoft-sentinel">Privara Unmask for Microsoft Sentinel</h1>
+<p><em>Solution: Privara Unmask</em></p>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/PrivaraUnmask.svg" alt="Privara Unmask Logo" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">TAJ APPS</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Tier</strong></td>
+  <td style="text-align:left">Partner</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Link</strong></td>
+  <td style="text-align:left"><a href="https://tajapps.com/unmask/">https://tajapps.com/unmask/</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Categories</strong></td>
+  <td style="text-align:left">Security - Threat Intelligence,Security - Threat Protection</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">3.2.3</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Author</strong></td>
+  <td style="text-align:left">TAJ APPS - support@tajapps.com</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>First Published</strong></td>
+  <td style="text-align:left">2026-12-04</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Last Updated</strong></td>
+  <td style="text-align:left">2026-12-09</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution Folder</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Privara%20Unmask">Privara Unmask</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Marketplace</strong></td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/tajapps.azure-sentinel-solution-privaraunmask">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://tajapps.com/unmask/">Privara Unmask</a> is an Android malware sandbox that recovers the command-and-control (C2) server of APK, XAPK, APKM and .apks samples. It detonates each sample on a sandboxed Android 17 phone (with an Android 14 retry), reports every C2 with its evidence, a liveness check and a confidence score, rejects SDK, CDN and analytics hosts, and has an AI verifier double-check the results. You pay per result: $25 for a live C2, $9 for a dead C2, nothing when no C2 is found.</p>
+<p>This solution brings the results of your own Privara Unmask analyses into Microsoft Sentinel and puts them to work:</p>
+<ul>
+<li><strong>Data connector</strong> (Codeless Connector Framework): C2 servers and finished analyses, every five minutes, with a read-only API key.</li>
+<li><strong>Analytics rules</strong>: network sessions, DNS queries and web requests to a recovered C2 server, and analysed samples seen on devices, through ASIM, plus an informational rule for each new live C2.</li>
+<li><strong>Hunting queries</strong>: retro hunt for past contact with C2 servers, samples on devices, shared C2 infrastructure, and live C2 servers not yet in public feeds.</li>
+<li><strong>Workbook</strong>: C2 servers, outcomes, families, matches in your network and spend.</li>
+<li><strong>Playbooks</strong>: add the analysis of an incident's file hashes as a comment, and import the C2 servers into Microsoft Sentinel threat intelligence as STIX 2.1 indicators.</li>
+</ul>
+<p><strong>Prerequisites:</strong> a Privara Unmask account (<a href="https://tajapps.com/unmask/">free trial: 10 samples or one C2</a>) and an Unmask API key with the read scope from <a href="https://app.tajapps.com/dashboard/unmask/api">app.tajapps.com/dashboard/unmask/api</a>.</p>
+<p><strong>Underlying Microsoft Technologies used:</strong></p>
+<p>This solution takes a dependency on the following technologies, and some of these dependencies either may be in <a href="https://azure.microsoft.com/support/legal/preview-supplemental-terms/">Preview</a> state or might result in additional ingestion or operational costs:</p>
+<p>a. <a href="https://learn.microsoft.com/azure/sentinel/create-codeless-connector">Codeless Connector Framework (CCF)</a></p>
+<p>b. <a href="https://azure.microsoft.com/pricing/details/logic-apps/">Azure Logic Apps</a></p>
+<p>c. <a href="https://azure.microsoft.com/pricing/details/key-vault/">Azure Key Vault</a></p>
+<p>d. <a href="https://learn.microsoft.com/azure/sentinel/stix-objects-api">Threat intelligence upload API (Preview)</a></p>
+<p>e. <a href="https://aka.ms/AboutASIM">Advanced Security Information Model (ASIM)</a></p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#content-items">Content Items</a></li>
+</ul>
+<h2 id="data-connectors">Data Connectors</h2>
+<p>This solution provides <strong>1 data connector(s)</strong>:</p>
+<ul>
+<li><a href="../connectors/privaraunmaskccfdefinition.html">Privara Unmask</a></li>
+</ul>
+<h2 id="tables-used">Tables Used</h2>
+<p>This solution uses <strong>2 table(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/privaraunmaskindicators-cl.html"><code>PrivaraUnmaskIndicators_CL</code></a></td>
+  <td><a href="../connectors/privaraunmaskccfdefinition.html">Privara Unmask</a></td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/privaraunmaskjobs-cl.html"><code>PrivaraUnmaskJobs_CL</code></a></td>
+  <td><a href="../connectors/privaraunmaskccfdefinition.html">Privara Unmask</a></td>
+  <td>Hunting, Workbooks</td>
+</tr>
+</tbody>
+</table>
+<h3 id="internal-tables">Internal Tables</h3>
+<p>The following <strong>1 table(s)</strong> are used internally by this solution's content items:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+  <td>-</td>
+  <td>Playbooks</td>
+</tr>
+</tbody>
+</table>
+<h2 id="content-items">Content Items</h2>
+<p>This solution includes <strong>12 content item(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Type</th>
+  <th style="text-align:left">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">5</td>
+</tr>
+<tr>
+  <td style="text-align:left">Hunting Queries</td>
+  <td style="text-align:left">4</td>
+</tr>
+<tr>
+  <td style="text-align:left">Playbooks</td>
+  <td style="text-align:left">2</td>
+</tr>
+<tr>
+  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="analytic-rules">Analytic Rules</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Severity</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/privara-unmask-privara-unmask-android-malware-sample-with-a-recovered-c2-seen-on-a-device-asim-file-even-54b7a9ca-c557-41e5-bb59-9e84a3a1b8b4-6d1bb654.html">Privara Unmask - Android malware sample with a recovered C2 seen on a device (ASIM File Event)</a></td>
+  <td style="text-align:left">High</td>
+  <td style="text-align:left">Execution, CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/privaraunmaskindicators-cl.html"><code>PrivaraUnmaskIndicators_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/privara-unmask-privara-unmask-dns-query-for-a-recovered-android-c2-domain-asim-dns-972c145b-a67d-49e4-adb8-4e75e4659244-8022ec8a.html">Privara Unmask - DNS query for a recovered Android C2 domain (ASIM DNS)</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/privaraunmaskindicators-cl.html"><code>PrivaraUnmaskIndicators_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/privara-unmask-privara-unmask-network-connection-to-a-recovered-android-c2-ip-address-asim-network-sessi-ea1a48ca-9d80-46f8-abd4-e696d3d02a70-60d1ec5b.html">Privara Unmask - Network connection to a recovered Android C2 IP address (ASIM Network Session)</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/privaraunmaskindicators-cl.html"><code>PrivaraUnmaskIndicators_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/privara-unmask-privara-unmask-new-live-android-c2-server-recovered-19fbd69c-6196-4f49-a460-940176c12700-32fb24c5.html">Privara Unmask - New live Android C2 server recovered</a></td>
+  <td style="text-align:left">Informational</td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/privaraunmaskindicators-cl.html"><code>PrivaraUnmaskIndicators_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/privara-unmask-privara-unmask-web-request-to-a-recovered-android-c2-host-asim-web-session-ce8bf310-7738-4ff2-89dd-a056335c54b8-068ea0ed.html">Privara Unmask - Web request to a recovered Android C2 host (ASIM Web Session)</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/privaraunmaskindicators-cl.html"><code>PrivaraUnmaskIndicators_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="hunting-queries">Hunting Queries</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/privara-unmask-privara-unmask-analysed-android-samples-found-on-devices-74484039-0b98-4fcf-9721-c8b4dab52ff9-b11d88d5.html">Privara Unmask - Analysed Android samples found on devices</a></td>
+  <td style="text-align:left">Execution</td>
+  <td style="text-align:left"><a href="../tables/privaraunmaskjobs-cl.html"><code>PrivaraUnmaskJobs_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/privara-unmask-privara-unmask-any-contact-with-recovered-android-c2-servers-retro-hunt-7eefe16d-bf77-43ac-87f6-961b3dbc9f55-e6823b9e.html">Privara Unmask - Any contact with recovered Android C2 servers (retro hunt)</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/privaraunmaskindicators-cl.html"><code>PrivaraUnmaskIndicators_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/privara-unmask-privara-unmask-c2-servers-shared-by-several-samples-or-families-f99e6fba-bd44-419f-9708-b34a99bcf75e-e52435e6.html">Privara Unmask - C2 servers shared by several samples or families</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/privaraunmaskindicators-cl.html"><code>PrivaraUnmaskIndicators_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/privara-unmask-privara-unmask-live-c2-servers-not-yet-in-public-threat-feeds-e42c8376-46b4-47a5-9eff-4af76c010a47-e252f858.html">Privara Unmask - Live C2 servers not yet in public threat feeds</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/privaraunmaskindicators-cl.html"><code>PrivaraUnmaskIndicators_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="workbooks">Workbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/privara-unmask-privaraunmask-3dacf0ab.html">PrivaraUnmask</a></td>
+  <td style="text-align:left"><a href="../tables/privaraunmaskindicators-cl.html"><code>PrivaraUnmaskIndicators_CL</code></a><br><a href="../tables/privaraunmaskjobs-cl.html"><code>PrivaraUnmaskJobs_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="playbooks">Playbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/privara-unmask-enrich-incident-with-privara-unmask-3845769c.html">Enrich incident with Privara Unmask</a></td>
+  <td style="text-align:left">When an incident is created, looks up every SHA-256 file hash on the incident in your Privara Unmask...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/privara-unmask-import-privara-unmask-c2-to-threat-intelligence-124acd81.html">Import Privara Unmask C2 to Threat Intelligence</a></td>
+  <td style="text-align:left">Every hour, reads the C2 servers that Privara Unmask recovered from your finished analyses (GET /ind...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-notes">Release Notes</h2>
+<table>
+<thead>
+<tr>
+  <th><strong>Version</strong></th>
+  <th><strong>Date Modified (DD-MM-YYYY)</strong></th>
+  <th><strong>Change History</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>3.2.3</td>
+  <td>04-12-2026</td>
+  <td><strong>Workbook</strong>: the overview tiles now add up to &quot;Samples analysed&quot; (new tile &quot;Not completed&quot;, analyses that did not complete and are not charged), and the spend tile also shows how many C2 results were at no charge.</td>
+</tr>
+<tr>
+  <td>3.2.2</td>
+  <td>04-12-2026</td>
+  <td>Initial release: Privara Unmask data connector (Codeless Connector Framework, tables <code>PrivaraUnmaskIndicators_CL</code> and <code>PrivaraUnmaskJobs_CL</code>), 5 analytics rules (ASIM network session, DNS, web session and file event matches, new live C2), 4 hunting queries, the <strong>Privara Unmask</strong> workbook, and 2 playbooks (incident enrichment by SHA-256, C2 import to threat intelligence with the Upload STIX Objects API). A C2 recovered as a dead-drop URL on a shared service (for example a Telegram channel) matches only that exact URL, never the shared host.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+
+</div>
+
+</body>
+</html>

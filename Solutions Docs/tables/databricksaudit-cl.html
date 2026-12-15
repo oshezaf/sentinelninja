@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DatabricksAuditCL &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+<link href="https://cdn.datatables.net/1.13.8/css/dataTables.bootstrap5.min.css" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#tables" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="databricksaudit_cl">DatabricksAudit_CL</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#tables">Back to Tables Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Ingestion API Supported</strong></td>
+  <td style="text-align:left">✓ Yes</td>
+</tr>
+</tbody>
+</table>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#schema">Schema</a></li>
+<li><a href="#schema-references">Schema References</a></li>
+<li><a href="#solutions">Solutions</a></li>
+<li><a href="#connectors">Connectors</a></li>
+<li><a href="#content-items-using-this-table">Content Items</a></li>
+</ul>
+<h2 id="schema">Schema (21 columns)</h2>
+<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Databricks%5CData%20Connectors%5CDatabricksAuditLogs_CCF/DatabricksAuditLogs_Table.json">Connector definition</a></p>
+<table id="schema-table">
+<thead>
+<tr>
+  <th style="text-align:left">Column Name</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">AccountId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Databricks account ID.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ActionName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Action within the service, for example login, createCluster, getSecret.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AuditLevel</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">ACCOUNT_LEVEL or WORKSPACE_LEVEL.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventTime</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">Time of the audit event as recorded by Databricks.</td>
+</tr>
+<tr>
+  <td style="text-align:left">OrgId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Databricks workspace (organisation) ID; 0 for account-level events.</td>
+</tr>
+<tr>
+  <td style="text-align:left">RequestId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Unique request ID.</td>
+</tr>
+<tr>
+  <td style="text-align:left">RequestParams</td>
+  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">Request parameters as delivered by Databricks.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ResponseErrorMessage</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Error message when the request failed.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ResponseResult</td>
+  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">Response result object.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ResponseStatusCode</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">HTTP status code of the response.</td>
+</tr>
+<tr>
+  <td style="text-align:left">SchemaVersion</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Databricks audit log schema version.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ServiceName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Databricks service that emitted the event, for example accounts, clusters, secrets, unityCatalog.</td>
+</tr>
+<tr>
+  <td style="text-align:left">SessionId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Identifier of the Databricks session in which the request was made.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ShardName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Databricks shard (deployment) name.</td>
+</tr>
+<tr>
+  <td style="text-align:left">SourceIPAddress</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Source IP address of the request.</td>
+</tr>
+<tr>
+  <td style="text-align:left">TimeGenerated</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">Event time when it is within the ingestion window, otherwise ingestion time.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UserAgent</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">User agent of the request.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UserEmail</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Email of the user or service principal that made the request.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UserIdentity</td>
+  <td style="text-align:left">dynamic</td>
+  <td style="text-align:left">Full userIdentity object.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UserSubjectName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Subject name from the identity.</td>
+</tr>
+<tr>
+  <td style="text-align:left">WorkspaceId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Workspace ID the event belongs to.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="schema-references">Schema References</h2>
+<p>Official Microsoft Learn documentation for field/column information:</p>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference">Data Source Schema Reference</a></li>
+</ul>
+<h2 id="solutions">Solutions (1)</h2>
+<p>This table is used by the following solutions:</p>
+<ul>
+<li><a href="../solutions/databricks.html">Databricks</a></li>
+</ul>
+<h2 id="connectors">Connectors (1)</h2>
+<p>This table is ingested by the following connectors:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../connectors/databricksauditlogs.html">Databricks Audit Logs via Amazon S3 (via Codeless Connector Framework)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="content-items-using-this-table">Content Items Using This Table (7)</h2>
+<h3 id="analytic-rules">Analytic Rules (4)</h3>
+<p><strong>In solution <a href="../solutions/databricks.html">Databricks</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/databricks-databricks-account-or-workspace-admin-privilege-granted-9e2d4c7a-3b1f-4e8d-a6c5-2d9f0b1e7c43-72b44434.html">Databricks - Account or workspace admin privilege granted</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/databricks-databricks-ip-access-list-or-network-setting-changed-c1f7a9d3-6e4b-4a2c-8f1d-5b3e9c0a7d26-f5d838ba.html">Databricks - IP access list or network setting changed</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/databricks-databricks-multiple-failed-logins-from-a-single-ip-4b8f6b1e-5a3c-4d7e-9c2a-1f0e8d7c6b5a-2d07e304.html">Databricks - Multiple failed logins from a single IP</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/databricks-databricks-personal-access-token-created-with-long-or-no-expiry-7a5c3e1b-9d2f-4b6a-8c4e-0f1d7b9a3e58-78edfd30.html">Databricks - Personal access token created with long or no expiry</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="hunting-queries">Hunting Queries (3)</h3>
+<p><strong>In solution <a href="../solutions/databricks.html">Databricks</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/databricks-databricks-notebook-exports-and-large-result-downloads-8c1b3d5f-7e9a-4f2c-a1d6-3b5e7c9f0a12-489cabeb.html">Databricks - Notebook exports and large result downloads</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/databricks-databricks-secret-reads-outside-business-hours-2d6e8f1a-4c7b-4e9d-b3a5-6f0c1e2d9b74-30631f33.html">Databricks - Secret reads outside business hours</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/databricks-databricks-user-activity-from-a-source-ip-not-seen-in-the-previous-14-days-5f3a7c9e-1b4d-4e6f-9a2c-8d0b2f4e6a91-cdc1c03a.html">Databricks - User activity from a source IP not seen in the previous 14 days</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#tables">Back to Tables Index</a></p>
+
+</div>
+<script>
+$(function() {
+    var t = $('#schema-table');
+    if (!t.length) return;
+    // Add filter row to thead
+    var hdr = t.find('thead');
+    var cols = hdr.find('tr:first th').length;
+    var fr = $('<tr class="filters"></tr>');
+    for (var i = 0; i < cols; i++) fr.append('<th><input type="text" placeholder="Filter…"></th>');
+    hdr.append(fr);
+    // Init DataTable
+    var dt = t.DataTable({
+        paging: false,
+        info: true,
+        orderCellsTop: true,
+        dom: 'frti',
+    });
+    // Per-column filter
+    hdr.find('tr.filters input').each(function(i) {
+        $(this).on('keyup change', function() {
+            dt.column(i).search(this.value).draw();
+        });
+    });
+});
+</script>
+</body>
+</html>

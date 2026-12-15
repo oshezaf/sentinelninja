@@ -88,7 +88,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">ActionType</td>
@@ -318,7 +318,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">TenantId</td>
@@ -343,7 +343,7 @@
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/devicenetworkevents">DeviceNetworkEvents Schema Reference (Azure Monitor)</a></li>
 <li><a href="https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicenetworkevents-table">DeviceNetworkEvents Schema Reference (Defender XDR)</a></li>
 </ul>
-<h2 id="solutions">Solutions (13)</h2>
+<h2 id="solutions">Solutions (16)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a></li>
@@ -353,11 +353,14 @@
 <li><a href="../solutions/falconfriday.html">FalconFriday</a></li>
 <li><a href="../solutions/hipaa-compliance.html">HIPAA Compliance</a></li>
 <li><a href="../solutions/lumen-defender-threat-feed.html">Lumen Defender Threat Feed</a></li>
+<li><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></li>
 <li><a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a></li>
 <li><a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a></li>
 <li><a href="../solutions/standalone-content.html">Standalone Content</a></li>
+<li><a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a></li>
 <li><a href="../solutions/threat-intelligence.html">Threat Intelligence</a></li>
 <li><a href="../solutions/threat-intelligence-new.html">Threat Intelligence (NEW)</a></li>
+<li><a href="../solutions/whoisxml-api.html">WhoisXML API</a></li>
 <li><a href="../solutions/zinc-open-source.html">Zinc Open Source</a></li>
 </ul>
 <h2 id="connectors">Connectors (1)</h2>
@@ -377,8 +380,8 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (165)</h2>
-<h3 id="analytic-rules">Analytic Rules (20)</h3>
+<h2 id="content-items-using-this-table">Content Items Using This Table (179)</h2>
+<h3 id="analytic-rules">Analytic Rules (25)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong> <code>ActionType == &quot;InboundConnectionAccepted&quot;</code></p>
 <table>
 <thead>
@@ -411,6 +414,25 @@
 </tr>
 </tbody>
 </table>
+<p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-defender-for-endpoint-connection-with-malanta-infra-556c4803-bb3a-4ef0-80ea-753a8b396c69-7098ec13.html">Malanta - Defender for Endpoint connection with Malanta infrastructure</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malanta-several-domains-of-one-malanta-cluster-contacted-7c3e9b52-4d1a-4f6e-9a28-5b0d3c8e1f47-756be9c8.html">Malanta - Several domains of one Malanta cluster contacted</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong></p>
 <table>
 <thead>
@@ -439,6 +461,25 @@
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-sunburst-network-beacons-ce1e7025-866c-41f3-9b08-ec170e05e73e-b0c0854f.html">SUNBURST network beacons</a></td>
   <td style="text-align:left"><code>ActionType == &quot;ConnectionSuccess&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-device-connected-to-an-android-malware-c2-microsoft-de-211c9f0e-9d81-4817-8476-8864577804c9-c38e875d.html">TAJ APPS Android C2 Feed - Device connected to an Android malware C2 (Microsoft Defender for Endpoint)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-user-or-device-reached-an-android-malware-delivery-sit-3923ef28-a329-4d8c-bec0-17229cc21a3d-921c3b02.html">TAJ APPS Android C2 Feed - User or device reached an Android malware delivery site</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -477,6 +518,21 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/threat-intelligence-new-ti-map-url-entity-to-devicenetworkevents-4f0356b2-d344-4c19-9375-31b9575d80cb-edd30654.html">TI Map URL Entity to DeviceNetworkEvents</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/whoisxml-api.html">WhoisXML API</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/whoisxml-api-whoisxml-api-connection-to-threat-intelligence-domain-from-endpoint-or-proxy-4f0bbc9b-ad3b-4649-8535-1b5e4e9dacd7-4aef1785.html">WhoisXML API - Connection to threat intelligence domain from endpoint or proxy</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -526,7 +582,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="hunting-queries">Hunting Queries (135)</h3>
+<h3 id="hunting-queries">Hunting Queries (143)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
 <table>
 <thead>
@@ -605,6 +661,21 @@
 </tr>
 </tbody>
 </table>
+<p><strong>In solution <a href="../solutions/taj-apps-android-c2-feed.html">TAJ APPS Android C2 Feed</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/taj-apps-android-c2-feed-taj-apps-android-c2-feed-retro-hunt-of-contact-with-android-c2s-in-the-last-30--2a296f97-12fd-450c-b974-85f866de747b-c823a531.html">TAJ APPS Android C2 Feed - Retro hunt of contact with Android C2s in the last 30 days</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>Standalone Content:</strong></p>
 <table>
 <thead>
@@ -615,12 +686,28 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><a href="../content/standalone-content-artex-agent-framework-running-on-a-monitored-host-b02767a0-95d2-51d9-b99b-c9f8c36fde1a-8a172278.html">ARTEX - agent framework running on a monitored host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-agent-zero-on-a-host,-with-attack-tools-or-a-tunnel-c1dc258c-8888-5f8e-bf6b-e770c81b4b60-7203f103.html">Agent Zero - on a host, with attack tools or a tunnel</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-cairn-server,-dispatcher-and-worker-containers-on-a-host-c21e77f5-a337-5183-b55d-630a9e90348c-1bc2a34a.html">Cairn - server, dispatcher and worker containers on a host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/standalone-content-first-time-network-connection-by-unusual-process-c9250fa4-ddf4-4844-a7ae-c6b2f131637b-0b3c834c.html">First-Time Network Connection by Unusual Process</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-gentlemen-ransomware-c2-domain-connection-8dda012e-8628-41ca-b09f-31a2a849a40e-83656d39.html">Gentlemen Ransomware C2 domain connection</a></td>
   <td style="text-align:left"><code>RemoteUrl has_any &quot;trycloudflare&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-hexstrike-tool-server-on-a-host-25348092-6772-56bf-9dc3-663ab2800d0f-6a46b95e.html">HexStrike - tool server on a host</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-mde-networktrafficgoingtoport-a7ceb6dc-dd6a-4285-8c37-ae40463a1acf-e3f2bd57.html">MDE_Networktrafficgoingtoport</a></td>
@@ -635,7 +722,19 @@
   <td style="text-align:left"><code>ActionType in &quot;ExploitGuardNetworkProtectionBlocked,SmartScreenUrlWarning&quot;</code><br><code>InitiatingProcessAccountName contains &quot;Matt&quot;</code><br><code>InitiatingProcessFileName in &quot;chrome.exe,msedge.exe&quot;</code><br><code>RemoteUrl contains &quot;facebook&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/standalone-content-pentagi-server-and-worker-containers-on-a-host-ec414546-9949-5a2a-aaaf-46f5640df6db-af451232.html">PentAGI - server and worker containers on a host</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/standalone-content-potential-rootkit-network-activity-missing-from-mde-564bf64a-bada-4c6b-8821-53138d660f78-09fce37b.html">Potential rootkit network activity missing from MDE</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-process-executes-commands-or-compiles-code-shortly-after-contacting-an-llm-api-28cd621f-e382-4cab-902a-c9ca5544e2b9-14d10fea.html">Process executes commands or compiles code shortly after contacting an LLM API</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/standalone-content-strix-ai-penetration-testing-agent-on-a-host-533042e3-ce3e-5e0f-ac10-88facbc7ac39-7fc6d07e.html">Strix - AI penetration testing agent on a host</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -651,7 +750,7 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-baseline-comparison-4d17ae75-87e8-4272-9aec-16448b1430bc-6e7e6931.html">Baseline Comparison</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType == &quot;PowerShellCommand&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-cve-2022-22965-network-activity-98b496c6-da2e-4b03-8e38-c038b2e3062d-1a14d783.html">CVE-2022-22965 Network Activity</a></td>
@@ -671,7 +770,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-dnspattern-%5Bnobelium%5D-6c87bdb8-a44e-452a-b782-542640d985e3-79e5127f.html">DNSPattern [Nobelium]</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;DNS query,DnsQueryResponse&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-defender-for-endpoint-telemetry-676912f9-0e47-4599-889a-7b90a3542382-0dc352d3.html">Defender for Endpoint Telemetry</a></td>
@@ -707,7 +806,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-encodeddomainurl-%5Bnobelium%5D-c561bf69-6a6c-4d0a-960a-b69e0e7c8f51-72f5ce64.html">EncodedDomainURL [Nobelium]</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;DNS query,DnsQueryResponse&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-excel-file-download-domain-pattern-1dd47f50-d42d-4e2f-9c2b-6e6c22147916-ed8cb6fe.html">Excel file download domain pattern</a></td>
@@ -1131,7 +1230,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (10)</h3>
+<h3 id="workbooks">Workbooks (11)</h3>
 <p><strong>In solution <a href="../solutions/dora-compliance.html">DORA Compliance</a>:</strong></p>
 <table>
 <thead>
@@ -1171,6 +1270,21 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/lumen-defender-threat-feed-lumen-threat-feed-overview-139c887c.html">Lumen-Threat-Feed-Overview</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malanta-pre-attack-intelligence-&amp;-prevention-malantathreatintelligence-d42afbf5.html">MalantaThreatIntelligence</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -1220,7 +1334,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-exchangecompromisehunting-4fe3c3f0.html">ExchangeCompromiseHunting</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;FileCreated&quot;</code><br><code>InitiatingProcessFileName has_any &quot;umworkerprocess.exe&quot;</code><br><code>InitiatingProcessSHA256 == &quot;256&quot;</code></td>
+  <td style="text-align:left"><code>InitiatingProcessFileName has_any &quot;umworkerprocess.exe&quot;</code><br><code>InitiatingProcessSHA256 == &quot;256&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-microsoftdefenderforendpoint-ac005534.html">MicrosoftDefenderForEndPoint</a></td>
@@ -1236,7 +1350,7 @@
 </tr>
 </tbody>
 </table>
-<h2 id="parsers-using-this-table">Parsers Using This Table (1)</h2>
+<h2 id="parsers-using-this-table">Parsers Using This Table (2)</h2>
 <h3 id="asim-parsers-1-selection-criteria-actiontype-quotconnectionfailedquot">ASIM Parsers (1) — Selection Criteria: <code>ActionType == &quot;ConnectionFailed&quot;</code></h3>
 <table>
 <thead>
@@ -1254,8 +1368,25 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (97 criteria, 115 total references)</h2>
-<p>References by type: 0 connectors, 114 content items, 1 ASIM parsers, 0 other parsers.</p>
+<h3 id="other-parsers">Other Parsers (1)</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Parser</th>
+  <th style="text-align:left">Solution</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../parsers/malantamatches.html">MalantaMatches</a></td>
+  <td style="text-align:left"><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (97 criteria, 114 total references)</h2>
+<p>References by type: 0 connectors, 113 content items, 1 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -1310,14 +1441,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>InitiatingProcessCommandLine has &quot;rundll32.exe&quot;</code><br><code>InitiatingProcessFileName == &quot;rundll32.exe&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ActionType in &quot;DNS query,DnsQueryResponse&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1486,6 +1609,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>ActionType == &quot;ConnectionSuccess&quot;</code><br><code>Protocol == &quot;Tcp&quot;</code><br><code>RemotePort == &quot;443&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActionType == &quot;PowerShellCommand&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2047,10 +2178,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>114</strong></td>
+  <td style="text-align:center"><strong>113</strong></td>
   <td style="text-align:center"><strong>1</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>115</strong></td>
+  <td style="text-align:center"><strong>114</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2100,22 +2231,6 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>DNS query</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>DnsQueryResponse</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>ExploitGuardNetworkProtectionBlocked</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -2133,6 +2248,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>NetworkSignatureInspected</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>PowerShellCommand</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

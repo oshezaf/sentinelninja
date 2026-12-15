@@ -30,7 +30,7 @@ Reference for WVDMultiLinkAdd table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Category | string | The category of the event. |
@@ -45,7 +45,7 @@ Reference for WVDMultiLinkAdd table in Azure Monitor Logs.
 | ServerTransportIP | string | The IP address of the session host used for the transport connection. |
 | ServerTransportType | string | The transport protocol the AVD session host is using for an individual link. |
 | ServerTURNIP | string | The IP address of the TURN server that the AVD client connects to. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Date and time when the report was generated (UTC). |
 | Type | string | The name of the table |

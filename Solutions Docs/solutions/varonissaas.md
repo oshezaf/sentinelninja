@@ -19,9 +19,9 @@
 | **Version** | 3.3.0 |
 | **Author** | Varonis |
 | **First Published** | 2023-11-10 |
-| **Last Updated** | 2026-09-08 |
+| **Last Updated** | 2026-11-10 |
 | **Solution Folder** | [VaronisSaaS](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/VaronisSaaS) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/varonis.microsoft-sentinel-solution-varonissaas) · Popularity: 🟢 High (83%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/varonis.microsoft-sentinel-solution-varonissaas) · Popularity: 🟢 High (84%) |
 
 The Varonis SaaS integration allows you to retrieve Varonis DatAlert alerts, create incident and pull activities related to the alerts for conducting investigations.
 

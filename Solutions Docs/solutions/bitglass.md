@@ -16,9 +16,10 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Network |
-| **Version** | 3.0.0 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2021-10-23 |
+| **Last Updated** | 2026-11-04 |
 | **Solution Folder** | [Bitglass](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Bitglass) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-bitglass) · Popularity: ⚪ Very Low (0%) |
 
@@ -115,6 +116,7 @@ This solution includes **22 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                       |
 |-------------|--------------------------------|--------------------------------------------------------------------------|
+| 3.2.2       | 01-11-2026                     | Migrated Analytic Rules and Workbooks to Microsoft Defender XDR detections and workbooks. |
 | 3.0.0       | 21-10-2024                     | Updated the python runtime version to **3.11** and updated functional URL|
 
 ---

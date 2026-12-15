@@ -31,7 +31,7 @@ Reference for IntuneDevices table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AADTenantId | string | The AAD Tenant ID |
 | AndroidPatchLevel | string | The Android patch level of the device |
 | BatchId | string | The unique ID for the exported report |
@@ -66,7 +66,7 @@ Reference for IntuneDevices table in Azure Monitor Logs.
 | Result | string | The result of the operation |
 | SerialNumber | string | The serial number of the device |
 | SkuFamily | string | The stock-keeping unit family of the device |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | Stats | dynamic | Statistics about the export, including the number of records exported per export |
 | StorageFree | long | The free storage size of the device |
 | StorageTotal | long | The total storage size of the device |
@@ -86,15 +86,24 @@ Official Microsoft Learn documentation for field/column information:
 
 - [IntuneDevices Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/intunedevices)
 
-## Solutions (1)
+## Solutions (2)
 
 This table is used by the following solutions:
 
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
+- [Samsung Knox Asset Intelligence](../solutions/samsung-knox-asset-intelligence.md)
 
 ---
 
-## Content Items Using This Table (4)
+## Content Items Using This Table (5)
+
+### Analytic Rules (1)
+
+**In solution [Samsung Knox Asset Intelligence](../solutions/samsung-knox-asset-intelligence.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [Samsung Knox - Potential Multistage Attack Detected](../content/samsung-knox-asset-intelligence-samsung-knox-potential-multistage-attack-detected-e9c8ebfd-e5bb-4a9e-9858-12907398cf5d-47d39b03.md) |  |
 
 ### Workbooks (4)
 

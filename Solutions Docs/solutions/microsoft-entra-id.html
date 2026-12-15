@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.3.20</td>
+  <td style="text-align:left">3.3.23</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -60,7 +60,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-10-27</td>
+  <td style="text-align:left">2026-12-03</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-azureactivedirectory">Azure Marketplace</a> · Rating: ★★☆☆☆ 2.2/5 (4 ratings) · Popularity: 🟢 High (94%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-azureactivedirectory">Azure Marketplace</a> · Rating: ★★☆☆☆ 2.2/5 (4 ratings) · Popularity: 🟢 High (87%)</td>
 </tr>
 </tbody>
 </table>
@@ -794,6 +794,21 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.3.23</td>
+  <td>30-11-2026</td>
+  <td>Fixed Microsoft Graph validation errors in <strong>XDR Detections</strong> (<code>NRT_AuthenticationMethodsChangedforVIPUsers.yaml</code> and <code>NewOnmicrosoftDomainAdded.yaml</code>) by removing unsupported schedule lookback and replacing incomplete DNS entity mapping with <code>DNSDomainName</code> in <code>customDetails</code>, and updated 6 <code>NRT_*</code> <strong>XDR Detections</strong> to <code>PT1H</code> frequency where <code>mv-apply</code> or <code>mv-expand</code> is used.</td>
+</tr>
+<tr>
+  <td>3.3.22</td>
+  <td>26-11-2026</td>
+  <td>Fixed case-sensitive guest matching in the <strong>External guest invitation followed by Microsoft Entra ID PowerShell signin</strong> <strong>Analytic Rule</strong> and its XDR Detection copy.</td>
+</tr>
+<tr>
+  <td>3.3.21</td>
+  <td>18-11-2026</td>
+  <td>Corrected the required data type of the <strong>Account Created and Deleted in Short Timeframe</strong> <strong>Analytic Rule</strong> and its XDR Detection copy from SigninLogs to AuditLogs. Corrected the <strong>XDR Detection</strong> schedule lookback property and MITRE subtechnique mappings.</td>
+</tr>
 <tr>
   <td>3.3.20</td>
   <td>25-10-2026</td>

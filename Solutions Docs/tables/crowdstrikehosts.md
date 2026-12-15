@@ -31,7 +31,7 @@ Reference for CrowdStrikeHosts table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AgentLoadFlags | string | Flags indicating the load status of the CrowdStrike agent. |
 | AgentLocalTime | string | Local time of the system where the agent is installed. |
 | AgentVersion | string | Version of the installed CrowdStrike agent. |
@@ -119,7 +119,7 @@ Reference for CrowdStrikeHosts table in Azure Monitor Logs.
 | ServiceProvider | string | Cloud service provider hosting the system. |
 | ServiceProviderAccountId | string | Account identifier from the cloud service provider. |
 | SiteName | string | Name of the site where the host is located. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | Status | string | Current operational status of the host. |
 | SystemManufacturer | string | Manufacturer of the system hardware. |
 | SystemProductName | string | Product name or model of the system. |

@@ -14,11 +14,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com/](https://support.microsoft.com/) |
 | **Categories** | Compliance |
-| **Version** | 3.0.0 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2025-10-08 |
+| **Last Updated** | 2026-11-03 |
 | **Solution Folder** | [HIPAA Compliance](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/HIPAA%20Compliance) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-hipaacompliance) · Popularity: 🔵 Medium (76%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-hipaacompliance) · Popularity: ⚪ Very Low (0%) |
 
 This Solution enables Microsoft Sentinel users to harness the power of their SIEM to assist in meeting HIPAA requirements. This Solution comes with pre-defined dashboards, visualizations, and reports, providing users with immediate insights in their HIPAA environment.
 
@@ -79,6 +80,7 @@ This solution includes **1 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                               |
 |-------------|--------------------------------|------------------------------------------------------------------|
+|  3.2.2      |  02-11-2026                    | Added Defender XDR Workbook `HIPAACompliance.json` and repackaged to `3.2.2` |
 |  3.0.0      |  22-10-2025                    | Initial Solution release 										  |
 
 ---

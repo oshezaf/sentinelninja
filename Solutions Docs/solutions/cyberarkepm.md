@@ -16,12 +16,12 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://www.cyberark.com/services-support/technical-support-contact/](https://www.cyberark.com/services-support/technical-support-contact/) |
 | **Categories** | Security - Threat Protection,Identity |
-| **Version** | 3.2.0 |
+| **Version** | 3.2.1 |
 | **Author** | Idira by Palo Alto Networks - cybr-bizdevtech@paloaltonetworks.com |
 | **First Published** | 2022-04-10 |
-| **Last Updated** | 2026-10-27 |
+| **Last Updated** | 2026-11-19 |
 | **Solution Folder** | [CyberArkEPM](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/CyberArkEPM) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/cyberark.cybr_epm_sentinel) · Rating: ★☆☆☆☆ 1.0/5 (1 ratings) · Popularity: 🔵 Medium (75%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/cyberark.cybr_epm_sentinel) · Rating: ★☆☆☆☆ 1.0/5 (1 ratings) · Popularity: 🔵 Medium (51%) |
 
 Idira Endpoint Privilege Manager, a critical and foundational endpoint control addresses the underlying weaknesses of endpoint defenses against a privileged attacker and helps enterprises defend against these attacks.
 
@@ -103,6 +103,7 @@ This solution includes **22 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                   |
 |-------------|--------------------------------|----------------------------------------------------------------------|
+| 3.2.1       | 10-11-2026                     | CCF connector: add Feature Adoption usage reporting with a *Disable usage reporting* opt-out; remove legacy x-cybr-telemetry header |
 | 3.2.0       | 23-09-2026                     | Add CCF implementation data connector and rebrand to Idira           |
 | 3.1.0       | 19-05-2026                     | Update reporting mechanism to use DCR. Switch to Oauth login for EPM |
 | 3.0.1       | 28-04-2025                     | Updated deployment instructions to use Python 3.10 version           |

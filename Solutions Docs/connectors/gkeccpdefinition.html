@@ -68,6 +68,7 @@
 </tbody>
 </table>
 <p>The Google Kubernetes Engine (GKE) Logs enable you to capture cluster activity, workload behavior, and security events, allowing you to monitor Kubernetes workloads, analyze performance, and detect potential threats across GKE clusters.</p>
+<p><strong>Use one collector per Pub/Sub subscription.</strong> Never share a subscription across Google/GCP data connectors, such as this connector and GCP Pub/Sub Audit Logs. Collectors compete for messages, and the wrong collector can acknowledge a message without ingesting it, causing data loss in Microsoft Sentinel. We strongly recommend using the <a href="https://github.com/Azure/Azure-Sentinel/tree/master/DataConnectors/GCP/Terraform/sentinel_resources_creation">provided Terraform setup scripts</a> to create GCP resources with a dedicated subscription for each connector.</p>
 <h2 id="tables-ingested">Tables Ingested</h2>
 <p>This connector ingests data into the following tables:</p>
 <table>
@@ -148,8 +149,45 @@ You must have the following GCP resources defined and configured: topic, subscri
 </ul>
 <h4 id="2-enable-kubernetes-engine-logging">2. Enable Kubernetes Engine Logging</h4>
 <p>In your GCP account, navigate to the Kubernetes Engine section. Enable Cloud Logging for your clusters. Within Cloud Logging, ensure that the specific logs you want to ingest—such as API server, scheduler, controller manager, HPA decision, and application logs—are enabled for effective monitoring and security analysis.</p>
-<h4 id="3-connect-new-collectors">3. Connect new collectors</h4>
-<p>To enable GKE Logs for Microsoft Sentinel, click the <strong>Add new collector</strong> button, fill in the required information in the context pane, and click <strong>Connect</strong>.
+<h4 id="how-logs-are-routed">How logs are routed</h4>
+<p>The connector checks the full Cloud Logging <code>logName</code> (for example, <code>projects/PROJECT_ID/logs/cloudaudit.googleapis.com%2Factivity</code>) against each table's filter. <code>%2F</code> is an encoded slash.</p>
+<table>
+<thead>
+<tr>
+  <th>Sentinel table</th>
+  <th>Filter on <code>logName</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>GKEAudit</code></td>
+  <td>Has <code>cloudaudit.googleapis.com%2Factivity</code>, <code>cloudaudit.googleapis.com%2Fdata_access</code>, or <code>container.googleapis.com%2Fcluster-autoscaler-visibility</code></td>
+</tr>
+<tr>
+  <td><code>GKEAPIServer</code></td>
+  <td>Has <code>container.googleapis.com%2Fapiserver</code></td>
+</tr>
+<tr>
+  <td><code>GKEScheduler</code></td>
+  <td>Has <code>container.googleapis.com%2Fscheduler</code></td>
+</tr>
+<tr>
+  <td><code>GKEControllerManager</code></td>
+  <td>Contains <code>container.googleapis.com%2Fcontroller-manager</code></td>
+</tr>
+<tr>
+  <td><code>GKEHPADecision</code></td>
+  <td>Has <code>container.googleapis.com%2Fhpa-controller</code></td>
+</tr>
+<tr>
+  <td><code>GKEApplication</code></td>
+  <td>Has <code>stdout</code> or <code>stderr</code></td>
+</tr>
+</tbody>
+</table>
+<p>Logs that match none of these filters are not ingested into these tables. When querying the stored log name, use <code>logName</code> in <code>GKEAudit</code> and <code>LogName</code> in the other five tables.</p>
+<h4 id="3-connect-one-collector-per-pubsub-subscription">3. Connect one collector per Pub/Sub subscription</h4>
+<p>One collector routes logs to all six GKE tables. If upgrading from the six-collector configuration, save the connection settings and disconnect all existing GKE collectors for this subscription before connecting the replacement. Keep the GCP subscription and topic in place so messages can queue during the switch. Click <strong>Add new collector</strong>, enter the settings, and click <strong>Connect</strong> once.
 <strong>GCP Collector Management</strong></p>
 <p>📊 <strong>View GCP Collectors</strong>: A management interface displays your configured Google Cloud Platform data collectors.</p>
 <p>➕ <strong>Add New Collector</strong>: Click &quot;Add new collector&quot; to configure a new GCP data connection.</p>
@@ -166,6 +204,49 @@ You must have the following GCP resources defined and configured: topic, subscri
 <blockquote>
 <p>💡 <strong>Portal-Only Feature</strong>: This configuration form is only available in the Microsoft Sentinel portal.</p>
 </blockquote>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: [Google Kubernetes Engine\Data Connectors\GoogleKubernetesEngineLogs_ccp\README.md](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Google Kubernetes Engine\Data Connectors\GoogleKubernetesEngineLogs_ccp\README.md)</em></p>
+</blockquote>
+<h1 id="test-the-gke-logs-connector">Test the GKE logs connector</h1>
+<p>Use a non-production cluster and workspace. Complete the <a href="../../README.md#prepare-a-test-deployment">connector and Google Cloud setup</a> first. In particular, enable <strong>Admin Read</strong> and <strong>Data Read</strong> for <strong>Kubernetes Engine API</strong>, grant the Cloud Logging reader <strong>Private Logs Viewer</strong> or access to a suitable log view, and enable the required cluster logging components. The <strong>node</strong> autoscaler supplies autoscaler visibility logs; use an autoscaled lab cluster without forcing node scale-up.</p>
+<h2 id="1-generate-real-logs">1. Generate real logs</h2>
+<p>Run the following in Google Cloud Shell with Python 3, <code>gcloud</code>, and <code>kubectl</code>. Start in this connector directory (<code>GoogleKubernetesEngineLogs_ccp</code>) in your checkout, or upload the files from <a href="tests/"><code>tests/</code></a> to a <code>tests</code> folder in Cloud Shell and start in its parent. The test identity needs Kubernetes permission to create/delete a test namespace and manage its workload.</p>
+<pre><code class="language-bash">PROJECT='your-gcp-project'
+gcloud container clusters list --project=&quot;$PROJECT&quot; --format='table(name,location,status)'
+CLUSTER='your-lab-cluster'
+LOCATION='your-cluster-region-or-zone'
+gcloud container clusters get-credentials &quot;$CLUSTER&quot; --location=&quot;$LOCATION&quot; --project=&quot;$PROJECT&quot;
+kubectl config current-context  # Expect gke_&lt;project&gt;_&lt;location&gt;_&lt;cluster&gt;
+kubectl auth can-i create namespaces
+gcloud container clusters describe &quot;$CLUSTER&quot; --location=&quot;$LOCATION&quot; --project=&quot;$PROJECT&quot; \
+  --format='yaml(loggingConfig,nodePools.autoscaling)'
+
+RUN=&quot;$HOME/gke-e2e-$(date -u +%Y%m%dT%H%M%SZ)&quot;
+python3 tests/generate_gke_logs.py generate \
+  --project &quot;$PROJECT&quot; --cluster &quot;$CLUSTER&quot; --location &quot;$LOCATION&quot; \
+  --out &quot;$RUN&quot; --minutes 8
+</code></pre>
+<p>The script creates a disposable namespace, performs Kubernetes reads and writes, emits stdout/stderr from a small workload, and exercises an HPA. It requests cleanup of that namespace on exit after checking its UID. If interrupted, use <code>run.json</code> to verify the context, namespace, and UID before cleaning up only that namespace. If needed, use <code>--image</code> to select an approved image with <code>sh</code> and <code>sleep</code>.</p>
+<h2 id="2-verify-sampled-delivery-and-routing">2. Verify sampled delivery and routing</h2>
+<p>After allowing a few minutes for Cloud Logging and Sentinel ingestion, run:</p>
+<pre><code class="language-bash">python3 tests/generate_gke_logs.py collect --out &quot;$RUN&quot; --samples 5
+CAPTURE=$(ls -td &quot;$RUN&quot;/capture-* | head -1)
+cat &quot;$CAPTURE/verify.kql&quot;
+</code></pre>
+<p>The collector checks nine log names: Admin Activity, Data Access, and autoscaler visibility go to <code>GKEAudit</code>; API server, scheduler, controller manager, and HPA go to their respective tables; stdout and stderr go to <code>GKEApplication</code>. <code>9/9</code> means all source types were observed. If a category has zero source samples, it is <strong>untested</strong>, not a Sentinel loss finding. For Data Access, check audit settings, reader access, and the Cloud Logging query scope. Rerun <code>collect</code> on the same <code>$RUN</code> for late-visible records, or generate a new run after changing logging settings.</p>
+<p>Paste <code>verify.kql</code> into <strong>Log Analytics &gt; Logs</strong> in the connected workspace, with the time picker covering the run. Expect <code>OK</code> for each sampled entry. The query checks the log name, <code>InsertId</code>, destination table, and audit operation stage; it uses lowercase <code>logName</code> for <code>GKEAudit</code>. Recheck <code>MISSING</code> after ingestion has settled and investigate any <code>WRONG_TABLE</code>. For an audit row reported missing, an ID-only lookup can distinguish an absent row from a row with an empty or different <code>logName</code>.</p>
+<p>If <code>verify.kql</code> reports <code>DUPLICATE</code>, use <a href="tests/inspect_duplicate.kql"><code>tests/inspect_duplicate.kql</code></a> with that result's ID and run window to compare the event timestamps, ingestion times, and operation fields; <strong>Kubernetes can emit distinct first and last audit entries with the same <code>InsertId</code>, so matching on ID alone can produce a false duplicate.</strong> The current verifier separates those stages and still flags repeated copies of a sampled stage. Keep the original result and confirm whether the rows are distinct before calling them duplicate deliveries.</p>
+<h2 id="3-check-the-full-test-window-for-loss-and-extra-copies">3. Check the full test window for loss and extra copies</h2>
+<p>The sample query alone cannot establish that all records in a window arrived. After the run has settled, compare the complete <strong>visible</strong> Cloud Logging window against all six destination tables:</p>
+<pre><code class="language-bash">CHECK=&quot;${RUN}-reconcile&quot;
+python3 tests/reconcile_gke_logs.py prepare --run &quot;$RUN/run.json&quot; --out &quot;$CHECK&quot;
+cat &quot;$CHECK/sentinel.kql&quot;
+</code></pre>
+<p>Run <code>sentinel.kql</code> in the same workspace with the time picker covering the test window. Export the entire results grid as CSV (including the <code>control</code> row), upload it to Cloud Shell as <code>$CHECK/sentinel.csv</code>, then run:</p>
+<pre><code class="language-bash">python3 tests/reconcile_gke_logs.py compare --dir &quot;$CHECK&quot; --result &quot;$CHECK/sentinel.csv&quot;
+</code></pre>
+<p>Pass criteria: all nine source log names are present and the comparator reports <code>MATCH</code> with no missing, wrong-table, or excess rows. Keep <code>source.json</code>, the LA export, and the differences CSV as evidence. The source capture has a size cap and the LA export is checked for truncation. An apparent LA-only or extra row can also come from a Cloud Logging query that hides same-timestamp duplicates; confirm the source operation fields or compare with raw exports from a separate observer subscription created before the test. <strong>Never pull from the connector's own subscription.</strong> The result is limited to this cluster, time window, and the logs visible to the reader; it is not an exactly-once guarantee.</p>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>

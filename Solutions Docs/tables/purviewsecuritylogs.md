@@ -30,7 +30,7 @@ Reference for PurviewSecurityLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | CallerIdentities | dynamic | Contains information about the identity that performed the operation. May contain the objectId, username, PUID etc. of the identity. |
@@ -41,7 +41,7 @@ Reference for PurviewSecurityLogs table in Azure Monitor Logs.
 | Properties | dynamic | Additional properties of the operation. |
 | ResultDescription | string | Description of the result of the operation. May also contain the error description if the operation failed. |
 | ResultType | string | Result of the operation. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The timestamp (UTC) when the log was generated. |
 | Type | string | The name of the table |

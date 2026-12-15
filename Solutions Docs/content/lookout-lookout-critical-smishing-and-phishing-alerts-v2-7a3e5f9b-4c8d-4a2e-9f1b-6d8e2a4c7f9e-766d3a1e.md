@@ -6,7 +6,7 @@
 
 ---
 
-Detects critical smishing (SMS phishing) and phishing alerts from Lookout Mobile Risk API v2. This rule identifies sophisticated social engineering attacks including CEO fraud, credential harvesting, and malicious link campaigns targeting mobile devices. Leverages enhanced v2 smishing detection capabilities for comprehensive mobile threat protection.
+Detects new smishing (SMS phishing) alerts from Lookout Mobile Risk API v2, including fraud detections, embedded phishing URLs and suspicious-intent messages. Fraud and URL detections are raised as High severity, suspicious detections as Medium. The impersonated employee, sender and phishing URL are included when Lookout reports them.
 
 | Attribute | Value |
 |:----------|:------|
@@ -16,9 +16,9 @@ Detects critical smishing (SMS phishing) and phishing alerts from Lookout Mobile
 | **Severity** | High |
 | **Status** | Available |
 | **Kind** | Scheduled |
-| **Tactics** | InitialAccess, CredentialAccess, Collection, Discovery |
-| **Techniques** | T1660, T1417, T1423 |
-| **Required Connectors** | [LookoutAPI](../connectors/lookoutapi.md) |
+| **Tactics** | InitialAccess, CredentialAccess, Collection |
+| **Techniques** | T1660, T1417 |
+| **Required Connectors** | [LookoutStreaming_Definition](../connectors/lookoutstreaming-definition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Lookout/Analytic%20Rules/LookoutSmishingAlertV2.yaml) |
 
 ## Tables Used

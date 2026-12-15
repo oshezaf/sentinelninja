@@ -21,7 +21,7 @@
 | **Ingestion API** | [Log Ingestion API](../methods/log-ingestion-api.md) — *Sibling ARM template declares DCR / Log Ingestion API resources* |
 | **Microsoft Learn** | [View on Learn](https://learn.microsoft.com/azure/sentinel/data-connectors-reference#commvault-security-iq-via-codeless-connector-framework) |
 
-The Commvault Security IQ data connector ingests anomaly detection events from Commvault environments into Microsoft Sentinel, enabling detection and response for threats targeting backup infrastructure such as ransomware and suspicious file operations. Events are stored in the `CommvaultAlertsCCF_CL` table.
+The Commvault Security IQ data connector ingests threat indicator anomaly events from Commvault environments into Microsoft Sentinel, enabling detection and response for threats targeting backup infrastructure such as ransomware and suspicious file operations. Events are stored in the `CommvaultAlertsCCF_CL` table.
 
 ## Tables Ingested
 
@@ -50,7 +50,7 @@ This connector ingests data into the following tables:
 Manage your Commvault Security IQ connector instances. Each instance connects to one Commvault environment.
 ## Commvault Security IQ Connector Instances
 
-This connector polls Commvault every 30 minutes and ingests threat anomaly events into the `CommvaultAlertsCCF_CL` table.
+This connector polls Commvault every 30 minutes and ingests threat indicator anomaly events into the `CommvaultAlertsCCF_CL` table.
 **Connector Management Interface**
 
 This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.
@@ -76,6 +76,9 @@ Provide your Commvault environment endpoint URL and API token.
 
 - **Commvault Environment Endpoint URL** (required): https://your-environment.metallic.io/commandcenter/api
 - **API token** (required): Enter your Commvault API token
+- **Ingestion Mode** (required): Select from available options
+  - Incremental (Time Window)
+  - All Active Threat Indicator Anomalies (No Time Window)
 
 > 💡 **Portal-Only Feature**: This configuration form is only available in the Microsoft Sentinel portal.
 

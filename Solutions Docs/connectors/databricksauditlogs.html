@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ Databricks Audit Logs via Amazon S3 via Codeless Connector Framework &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#connectors" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="databricks-audit-logs-via-amazon-s3">⚠️ Databricks Audit Logs via Amazon S3 (via Codeless Connector Framework)</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Azure_Sentinel.svg" alt="" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Connector ID</strong></td>
+  <td style="text-align:left"><code>DatabricksAuditLogs</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">LevelBlue</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Used in Solutions</strong></td>
+  <td style="text-align:left"><a href="../solutions/databricks.html">Databricks</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Collection Method</strong></td>
+  <td style="text-align:left"><a href="../methods/azure-diagnostics.html">Azure Diagnostics</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Connector Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Databricks/Data%20Connectors/DatabricksAuditLogs_CCF/DatabricksAuditLogs_ConnectorDefinition.json">DatabricksAuditLogs_ConnectorDefinition.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DCR Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Databricks/Data%20Connectors/DatabricksAuditLogs_CCF/DatabricksAuditLogs_DCR.json">DatabricksAuditLogs_DCR.json</a></td>
+</tr>
+</tbody>
+</table>
+<p>Ingests the account and workspace audit logs that <a href="https://docs.databricks.com/aws/en/admin/account-settings/audit-logs">Databricks on AWS</a> delivers to an Amazon S3 bucket. Microsoft Sentinel polls an Amazon SQS queue for new objects, reads them from S3 with an IAM role it assumes through OpenID Connect, and writes one row per audit event to the <strong>DatabricksAudit_CL</strong> table through a data collection rule. No code runs in your subscription and no AWS access keys are stored.</p>
+<p>Azure Databricks is not covered by this connector; it writes to Log Analytics through diagnostic settings.</p>
+<h2 id="tables-ingested">Tables Ingested</h2>
+<p>This connector ingests data into the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/databricksaudit-cl.html"><code>DatabricksAudit_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>Tip:</strong> Tables with Ingestion API support allow data ingestion via the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Data Collector API</a>, which also enables custom transformations during ingestion.</p>
+</blockquote>
+<h2 id="permissions">Permissions</h2>
+<p><strong>Resource Provider Permissions:</strong></p>
+<ul>
+<li><strong>Workspace</strong> (Workspace): Read and Write permissions are required.</li>
+</ul>
+<p><strong>Custom Permissions:</strong></p>
+<ul>
+<li><strong>Databricks</strong>: A Databricks account on the Premium or Enterprise tier with audit log delivery to Amazon S3 configured (log type AUDIT_LOGS, output format JSON).</li>
+<li><strong>AWS</strong>: Permission to create an IAM role and OpenID Connect provider, an SQS queue, and an S3 bucket notification in the account that holds the Databricks delivery bucket.</li>
+</ul>
+<h2 id="setup-instructions">Setup Instructions</h2>
+<blockquote>
+<p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
+</blockquote>
+<h3 id="1-databricks-deliver-audit-logs-to-s3">1. Databricks: deliver audit logs to S3</h3>
+<p>In the Databricks account console, configure audit log delivery with <code>log_type</code> <strong>AUDIT_LOGS</strong>, <code>output_format</code> <strong>JSON</strong> and, optionally, a <code>delivery_path_prefix</code>. Databricks writes objects to <code>&lt;prefix&gt;/workspaceId=&lt;id&gt;/date=&lt;yyyy-mm-dd&gt;/auditlogs_&lt;id&gt;.json</code>, one JSON object per line; without a prefix the <code>workspaceId=</code> folders are at the top of the bucket. Confirm with <code>aws s3 ls s3://&lt;bucket&gt;/&lt;prefix&gt;/</code> that <code>workspaceId=</code> folders exist before continuing.</p>
+<h3 id="2-aws-identity-provider-role-queue-and-notification">2. AWS: identity provider, role, queue and notification</h3>
+<p>Deploy the two CloudFormation templates from the solution's <code>Data Connectors/CloudFormationTemplates</code> folder in the <a href="https://aka.ms/awsCloudFormationLink#/stacks/create">AWS CloudFormation console</a>.</p>
+<ol>
+<li><strong>OIDCWebIdProvider.json</strong>: the OpenID Connect provider for Microsoft Sentinel. Skip it if another Microsoft Sentinel AWS connector already created it in this account.</li>
+<li><strong>DatabricksAuditLogsResources.json</strong>: the IAM role (name must start with <code>OIDC_</code>), the SQS queue and dead-letter queue, and the queue policy. Enter the Workspace ID below as the <code>SentinelWorkspaceId</code> parameter and the Databricks bucket and prefix as <code>BucketName</code> and <code>DeliveryPathPrefix</code> (leave the prefix empty if the <code>workspaceId=</code> folders are at the top of the bucket).</li>
+<li>If the bucket already exists (the usual case, since Databricks writes to it), add an <strong>ObjectCreated</strong> event notification on the bucket to the queue the stack created, filtered on the stack output <code>NotificationPrefix</code>. The template does this for you only when it creates the bucket.</li>
+</ol>
+<p>Note the <strong>Role ARN</strong> and <strong>Queue URL</strong> from the stack outputs.</p>
+<ul>
+<li><strong>Workspace ID</strong>: <code>WorkspaceId</code><blockquote>
+<p><em>Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.</em></p>
+</blockquote>
+</li>
+<li><strong>OpenID Connect provider URL</strong>: <code>sts.windows.net/33e01921-4d64-4f8c-a055-5bdaffd5e33d/</code></li>
+<li><strong>Audience</strong>: <code>api://1462b192-27f7-4cb9-8523-0f4ecb54b47e</code></li>
+</ul>
+<h3 id="3-connect-new-collectors">3. Connect new collectors</h3>
+<p>Click <strong>Add new collector</strong>, paste the Role ARN and the Queue URL, and click <strong>Connect</strong>. Rows appear in the table within 5 to 15 minutes of the next object being written to S3. Objects already in the bucket are not read.
+<strong>Connector Management Interface</strong></p>
+<p>This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.</p>
+<p>📊 <strong>View Existing Collectors</strong>: A management table displays all currently configured data collectors with the following information:</p>
+<ul>
+<li><strong>Role ARN</strong></li>
+<li><strong>Queue URL</strong></li>
+</ul>
+<p>➕ <strong>Add New Collector</strong>: Click the &quot;Add new collector&quot; button to configure a new data collector (see configuration form below).</p>
+<p>🔧 <strong>Manage Collectors</strong>: Use the actions menu to delete or modify existing collectors.</p>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration interface is only available when viewing the connector in the Microsoft Sentinel portal. You cannot configure data collectors through this static documentation.</p>
+</blockquote>
+<p><strong>Add new collector</strong></p>
+<p><em>Databricks audit logs via Amazon S3</em></p>
+<p>When you click the &quot;Add new collector&quot; button in the portal, a configuration form will open. You'll need to provide:</p>
+<p><em>AWS details</em></p>
+<ul>
+<li><strong>Role ARN</strong> (required)</li>
+<li><strong>Queue URL</strong> (required)</li>
+</ul>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration form is only available in the Microsoft Sentinel portal.</p>
+</blockquote>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: [Databricks\Data Connectors\README.md](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Databricks\Data Connectors\README.md)</em></p>
+</blockquote>
+<h1 id="databricks-audit-logs-via-amazon-s3-setup-guide">Databricks audit logs via Amazon S3: setup guide</h1>
+<p>This connector ingests the account and workspace audit logs that Databricks on AWS delivers to an Amazon S3 bucket into the <code>DatabricksAudit_CL</code> table. Microsoft Sentinel's S3 poller reads each new file. Nothing is hosted in your environment and no AWS access keys are used.</p>
+<h2 id="how-it-works">How it works</h2>
+<ol>
+<li>Databricks writes audit events as JSON lines to <code>s3://&lt;bucket&gt;/&lt;prefix&gt;/workspaceId=&lt;id&gt;/date=&lt;yyyy-mm-dd&gt;/auditlogs_&lt;id&gt;.json</code>. Account-level events use <code>workspaceId=0</code>. Without a delivery path prefix the <code>workspaceId=</code> folders are at the top of the bucket.</li>
+<li>S3 sends an <code>ObjectCreated</code> message for each new file under the prefix (or under <code>workspaceId=</code> when there is no prefix) to an SQS queue.</li>
+<li>The Microsoft Sentinel S3 poller signs in to AWS with Microsoft Sentinel's own Entra ID identity and assumes an IAM role in your account through the IAM OpenID Connect provider.</li>
+<li>It reads messages from the queue.</li>
+<li>It downloads each file the messages name.</li>
+<li>It sends the lines to the data collection endpoint.</li>
+<li>The data collection rule reshapes each line and writes it to <code>DatabricksAudit_CL</code>.</li>
+<li>It deletes the message. A file that keeps failing is retried, then moved to the dead-letter queue. Status is written to <code>SentinelHealth</code>.</li>
+</ol>
+<h2 id="steps">Steps</h2>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Where</th>
+  <th>Check before the next step</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. Prerequisites and values</td>
+  <td>Databricks, AWS, Azure</td>
+  <td><code>workspaceId=</code> folders exist in the bucket, under the prefix if there is one</td>
+</tr>
+<tr>
+  <td>2. Install the solution</td>
+  <td>Microsoft Sentinel content hub</td>
+  <td>Connector listed in Data connectors; Workspace ID noted</td>
+</tr>
+<tr>
+  <td>3. Role and queues</td>
+  <td>AWS CloudFormation console</td>
+  <td>Stack outputs: Role ARN, Queue URL, Queue ARN</td>
+</tr>
+<tr>
+  <td>4. S3 event notification</td>
+  <td>S3 console</td>
+  <td>An <code>s3:TestEvent</code> message in the queue</td>
+</tr>
+<tr>
+  <td>5. Add the collector</td>
+  <td>Connector page</td>
+  <td>Collector listed with your Role ARN and Queue URL</td>
+</tr>
+<tr>
+  <td>6. Validate</td>
+  <td>Microsoft Sentinel Logs</td>
+  <td><code>SentinelHealth</code> Success; rows in <code>DatabricksAudit_CL</code></td>
+</tr>
+</tbody>
+</table>
+<p>If a check fails, fix it there. Later steps only fail with less specific errors.</p>
+<h2 id="step-1-prerequisites-and-values">Step 1. Prerequisites and values</h2>
+<ul>
+<li><strong>Databricks</strong>: Premium or Enterprise tier, with <a href="https://docs.databricks.com/aws/en/admin/account-settings/audit-logs">audit log delivery</a> to S3 configured: <code>log_type</code> AUDIT_LOGS, <code>output_format</code> JSON, and optionally a <code>delivery_path_prefix</code>.</li>
+<li><strong>AWS</strong>: rights in the account that owns the bucket to deploy CloudFormation stacks that create IAM resources, and to add an S3 event notification.</li>
+<li><strong>Azure</strong>: Microsoft Sentinel Contributor on the workspace and Contributor on its resource group.</li>
+</ul>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Value</th>
+  <th>Where to find it</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Workspace ID</td>
+  <td>Connector page (step 2), or the Log Analytics workspace Overview</td>
+  <td><code>1a2b3c4d-1234-5678-9abc-def012345678</code></td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Bucket name and region</td>
+  <td>S3 console</td>
+  <td><code>acme-databricks-logs</code>, <code>us-east-1</code></td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Delivery path prefix</td>
+  <td>The folder that holds the <code>workspaceId=</code> folders, no slashes. Empty if they are at the top of the bucket</td>
+  <td><code>audit-logs</code>, or empty</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>KMS key ARN</td>
+  <td>Only if the bucket uses SSE-KMS</td>
+  <td><code>arn:aws:kms:us-east-1:123456789012:key/...</code></td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Role ARN</td>
+  <td>Stack output <code>SentinelRoleArn</code> (step 3)</td>
+  <td><code>arn:aws:iam::123456789012:role/OIDC_MicrosoftSentinelDatabricksAudit</code></td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Queue URL</td>
+  <td>Stack output <code>SentinelSQSQueueURL</code> (step 3)</td>
+  <td><code>https://sqs.us-east-1.amazonaws.com/123456789012/MicrosoftSentinelDatabricksAuditSqs</code></td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>Queue ARN</td>
+  <td>Stack output <code>SentinelSQSQueueArn</code> (step 3)</td>
+  <td><code>arn:aws:sqs:us-east-1:123456789012:MicrosoftSentinelDatabricksAuditSqs</code></td>
+</tr>
+</tbody>
+</table>
+<p>The Workspace ID, tenant ID and subscription ID are all GUIDs. Only the Workspace ID is used here. Fixed values, the same in every installation: OpenID Connect provider <code>https://sts.windows.net/33e01921-4d64-4f8c-a055-5bdaffd5e33d/</code>, audience <code>api://1462b192-27f7-4cb9-8523-0f4ecb54b47e</code>.</p>
+<h2 id="step-2-install-the-solution">Step 2. Install the solution</h2>
+<ol>
+<li>Microsoft Sentinel, <strong>Content hub</strong>, search &quot;Databricks&quot;, select the solution, <strong>Install</strong>.</li>
+<li>Turn on health monitoring: Microsoft Sentinel settings, <strong>Auditing and health monitoring</strong>, <strong>Enable</strong>. Without it <code>SentinelHealth</code> stays empty.</li>
+<li>Microsoft Sentinel, <strong>Configuration</strong>, <strong>Data connectors</strong>, search &quot;Databricks&quot;, select <strong>Databricks Audit Logs via Amazon S3 (via Codeless Connector Framework)</strong>, <strong>Open connector page</strong>. Copy the <strong>Workspace ID</strong> (value 1).</li>
+</ol>
+<h2 id="step-3-role-and-queues">Step 3. Role and queues (AWS CloudFormation console)</h2>
+<p>Work in the bucket's region. The templates are in <code>Data Connectors/CloudFormationTemplates/</code>.</p>
+<h3 id="3a-check-for-an-existing-identity-provider">3a. Check for an existing identity provider</h3>
+<p>Open <strong>IAM</strong>, <strong>Identity providers</strong>. If <code>sts.windows.net/33e01921-4d64-4f8c-a055-5bdaffd5e33d/</code> is listed, another Microsoft Sentinel AWS connector already created it: check that its <strong>Audiences</strong> include <code>api://1462b192-27f7-4cb9-8523-0f4ecb54b47e</code> (add it if not) and skip 3b.</p>
+<h3 id="3b-stack-1-oidcwebidproviderjson">3b. Stack 1: OIDCWebIdProvider.json</h3>
+<ol>
+<li><strong>CloudFormation</strong>, <strong>Create stack</strong>, <strong>With new resources (standard)</strong>, <strong>Choose an existing template</strong>, <strong>Upload a template file</strong>, <code>OIDCWebIdProvider.json</code>, <strong>Next</strong>.</li>
+<li>Stack name <code>MicrosoftSentinel-OIDC</code>. The template has no parameters. <strong>Next</strong>, <strong>Next</strong>, <strong>Submit</strong>.</li>
+<li>Wait for <strong>CREATE_COMPLETE</strong>.</li>
+</ol>
+<h3 id="3c-stack-2-databricksauditlogsresourcesjson">3c. Stack 2: DatabricksAuditLogsResources.json</h3>
+<ol>
+<li><strong>Create stack</strong>, <strong>With new resources (standard)</strong>, <strong>Choose an existing template</strong>, <strong>Upload a template file</strong>, <code>DatabricksAuditLogsResources.json</code>, <strong>Next</strong>.</li>
+<li>Stack name <code>MicrosoftSentinel-DatabricksAudit</code>.</li>
+</ol>
+<p>Fill in the first parameter group, <strong>Enter your values</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th>Field</th>
+  <th>Enter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Microsoft Sentinel Workspace ID</td>
+  <td>Value 1</td>
+</tr>
+<tr>
+  <td>Databricks S3 bucket name</td>
+  <td>Value 2, the name only (no <code>s3://</code>)</td>
+</tr>
+<tr>
+  <td>Databricks delivery path prefix (empty if none)</td>
+  <td>Value 3, no slashes; leave it empty if there is no prefix</td>
+</tr>
+<tr>
+  <td>KMS key ARN (SSE-KMS buckets only)</td>
+  <td>Value 4, or empty</td>
+</tr>
+</tbody>
+</table>
+<p>Leave the second group, <strong>Keep the defaults</strong>, as it is: IAM role name <code>OIDC_MicrosoftSentinelDatabricksAudit</code> (it must start with <code>OIDC_</code>), SQS queue name <code>MicrosoftSentinelDatabricksAuditSqs</code>, Create a new bucket <code>false</code>. The form rejects a Workspace ID that is not a GUID, a bucket written as <code>s3://...</code> and a prefix with a leading or trailing slash.</p>
+<p>Then:</p>
+<ol>
+<li><strong>Next</strong>, <strong>Next</strong>. On <strong>Review</strong>, tick <strong>I acknowledge that AWS CloudFormation might create IAM resources with custom names</strong>, <strong>Submit</strong>.</li>
+<li>Wait for <strong>CREATE_COMPLETE</strong>. On <strong>ROLLBACK_COMPLETE</strong>, the first <strong>CREATE_FAILED</strong> event on the <strong>Events</strong> tab gives the reason; delete the failed stack before trying again.</li>
+<li>From the <strong>Outputs</strong> tab, record <strong>SentinelRoleArn</strong> (value 5), <strong>SentinelSQSQueueURL</strong> (value 6), <strong>SentinelSQSQueueArn</strong> (value 7) and <strong>NotificationPrefix</strong>.</li>
+</ol>
+<table>
+<thead>
+<tr>
+  <th>Event message</th>
+  <th>Cause</th>
+  <th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Stack 1: <code>already exists</code></td>
+  <td>The identity provider exists</td>
+  <td>Delete the failed stack and skip 3b</td>
+</tr>
+<tr>
+  <td>Stack 2: <code>Invalid principal in policy</code></td>
+  <td>The identity provider does not exist</td>
+  <td>Deploy stack 1, then stack 2 again</td>
+</tr>
+<tr>
+  <td>Stack 2: role or queue <code>already exists</code></td>
+  <td>Names used by another stack</td>
+  <td>Delete the old stack, or change the names in the second group</td>
+</tr>
+<tr>
+  <td><code>Requires capabilities: [CAPABILITY_NAMED_IAM]</code></td>
+  <td>Acknowledgement not ticked</td>
+  <td>Create the stack again and tick it</td>
+</tr>
+</tbody>
+</table>
+<h2 id="step-4-s3-event-notification">Step 4. S3 event notification</h2>
+<p>CloudFormation cannot add a notification to a bucket it did not create.</p>
+<ol>
+<li>S3, the bucket, <strong>Properties</strong>, <strong>Event notifications</strong>, <strong>Create event notification</strong>.</li>
+<li>Name <code>databricks-audit-to-sentinel</code>. Prefix: the <strong>NotificationPrefix</strong> output, exactly as shown: value 3 with a trailing slash (for example <code>audit-logs/</code>), or <code>workspaceId%3D</code> if value 3 is empty. Type <code>%3D</code>, not <code>=</code>: S3 needs special characters in filter values URL-encoded, and a prefix written <code>workspaceId=</code> matches no file, so S3 sends nothing. The same applies to any character in value 3 other than letters, digits and <code>- _ . /</code>. Suffix: <code>.json</code>, or empty. Event types: <strong>All object create events</strong>.</li>
+<li>Destination <strong>SQS queue</strong>, the queue from step 3 (or value 7). <strong>Save changes</strong>.</li>
+</ol>
+<p>Check: in SQS, open the queue, <strong>Send and receive messages</strong>, <strong>Poll for messages</strong>. A message containing <code>s3:TestEvent</code> is there. S3 sends it whatever the prefix, so it shows the queue accepts messages from the bucket, not that the prefix matches the files. Polling is safe now; do not poll the queue in the console after step 5, because it hides messages from the collector and counts toward the five reads before a message moves to the dead-letter queue.</p>
+<ul>
+<li><strong>Unable to validate the following destination configurations</strong>: the queue policy does not allow this bucket. The bucket name in stack 2 does not match.</li>
+<li><strong>Configurations overlap</strong>: the bucket already sends object-create events for this prefix to another destination. S3 allows one destination per overlapping prefix and event type.</li>
+</ul>
+<p>With the AWS CLI instead of the console (merge with any existing notifications; read them first with <code>get-bucket-notification-configuration</code>):</p>
+<pre><code class="language-bash">aws s3api put-bucket-notification-configuration --bucket &lt;bucket&gt; --notification-configuration '{
+  &quot;QueueConfigurations&quot;: [{
+    &quot;Id&quot;: &quot;databricks-audit-to-sentinel&quot;,
+    &quot;QueueArn&quot;: &quot;&lt;SentinelSQSQueueArn&gt;&quot;,
+    &quot;Events&quot;: [&quot;s3:ObjectCreated:*&quot;],
+    &quot;Filter&quot;: {&quot;Key&quot;: {&quot;FilterRules&quot;: [{&quot;Name&quot;: &quot;prefix&quot;, &quot;Value&quot;: &quot;&lt;NotificationPrefix&gt;&quot;}, {&quot;Name&quot;: &quot;suffix&quot;, &quot;Value&quot;: &quot;.json&quot;}]}}
+  }]
+}'
+</code></pre>
+<h2 id="step-5-add-the-collector">Step 5. Add the collector</h2>
+<p>On the connector page, <strong>Add new collector</strong>. <strong>Role ARN</strong>: value 5. <strong>Queue URL</strong>: value 6 (the URL, not the ARN). <strong>Connect</strong>. The grid on the connector page lists the collector.</p>
+<p>Files already in the bucket before step 4 are not read.</p>
+<h2 id="step-6-validate">Step 6. Validate</h2>
+<p>Rows arrive 5 to 15 minutes after the next Databricks file lands. Then run these in Microsoft Sentinel <strong>Logs</strong>:</p>
+<pre><code class="language-kusto">// Latest collector status: expect Success
+SentinelHealth
+| where TimeGenerated &gt; ago(1d)
+| where SentinelResourceKind == &quot;AmazonWebServicesS3&quot;
+| summarize arg_max(TimeGenerated, Status, Description) by SentinelResourceName, OperationName
+</code></pre>
+<pre><code class="language-kusto">// Polling failures: expect no rows
+SentinelHealth
+| where TimeGenerated &gt; ago(1d)
+| where SentinelResourceKind == &quot;AmazonWebServicesS3&quot; and OperationName == &quot;Data fetch failure summary&quot;
+| mv-expand F = ExtendedProperties[&quot;FailureSummary&quot;]
+| project TimeGenerated, SentinelResourceName, StatusCode = tostring(F[&quot;StatusCode&quot;]), StatusMessage = tostring(F[&quot;StatusMessage&quot;])
+</code></pre>
+<pre><code class="language-kusto">// Rows and field mapping: Rows &gt; 0, the other counts 0
+DatabricksAudit_CL
+| where TimeGenerated &gt; ago(1d)
+| summarize Rows = count(), NoEventTime = countif(isnull(EventTime)), NoAction = countif(isempty(ActionName)), NoRequestId = countif(isempty(RequestId)), LastIngested = max(ingestion_time())
+</code></pre>
+<p>In AWS, the queue's <strong>Monitoring</strong> tab should show messages returning to 0, and the <code>-dlq</code> queue should stay at 0.</p>
+<h2 id="without-cloudformation">Without CloudFormation</h2>
+<p>Create the same resources by hand, in the bucket's region and in this order. Replace <code>&lt;account-id&gt;</code>, <code>&lt;region&gt;</code>, <code>&lt;workspace-id&gt;</code>, <code>&lt;bucket&gt;</code> and <code>&lt;prefix&gt;</code> (no slashes) before pasting. If there is no prefix, use <code>arn:aws:s3:::&lt;bucket&gt;/workspaceId=*</code> for <code>s3:GetObject</code> and <code>workspaceId%3D</code> as the notification prefix.</p>
+<ol>
+<li><strong>Identity provider</strong> (skip if it exists, see 3a): IAM, <strong>Identity providers</strong>, <strong>Add provider</strong>, <strong>OpenID Connect</strong>, URL <code>https://sts.windows.net/33e01921-4d64-4f8c-a055-5bdaffd5e33d/</code>, audience <code>api://1462b192-27f7-4cb9-8523-0f4ecb54b47e</code>.</li>
+<li><strong>Role</strong>: IAM, <strong>Roles</strong>, <strong>Create role</strong>, <strong>Custom trust policy</strong>:</li>
+</ol>
+<pre><code class="language-json">{
+  &quot;Version&quot;: &quot;2012-10-17&quot;,
+  &quot;Statement&quot;: [{
+    &quot;Effect&quot;: &quot;Allow&quot;,
+    &quot;Principal&quot;: { &quot;Federated&quot;: &quot;arn:aws:iam::&lt;account-id&gt;:oidc-provider/sts.windows.net/33e01921-4d64-4f8c-a055-5bdaffd5e33d/&quot; },
+    &quot;Action&quot;: &quot;sts:AssumeRoleWithWebIdentity&quot;,
+    &quot;Condition&quot;: { &quot;StringEquals&quot;: {
+      &quot;sts.windows.net/33e01921-4d64-4f8c-a055-5bdaffd5e33d/:aud&quot;: &quot;api://1462b192-27f7-4cb9-8523-0f4ecb54b47e&quot;,
+      &quot;sts:RoleSessionName&quot;: &quot;MicrosoftSentinel_&lt;workspace-id&gt;&quot;
+    } }
+  }]
+}
+</code></pre>
+<p>Name it <code>OIDC_MicrosoftSentinelDatabricksAudit</code> (it must start with <code>OIDC_</code>), then add this inline policy. If the bucket uses SSE-KMS, add a statement allowing <code>kms:Decrypt</code> on the key.</p>
+<pre><code class="language-json">{
+  &quot;Version&quot;: &quot;2012-10-17&quot;,
+  &quot;Statement&quot;: [
+    { &quot;Effect&quot;: &quot;Allow&quot;,
+      &quot;Action&quot;: [&quot;sqs:ReceiveMessage&quot;, &quot;sqs:DeleteMessage&quot;, &quot;sqs:ChangeMessageVisibility&quot;, &quot;sqs:GetQueueAttributes&quot;, &quot;sqs:GetQueueUrl&quot;],
+      &quot;Resource&quot;: &quot;arn:aws:sqs:&lt;region&gt;:&lt;account-id&gt;:MicrosoftSentinelDatabricksAuditSqs&quot; },
+    { &quot;Effect&quot;: &quot;Allow&quot;, &quot;Action&quot;: &quot;s3:GetObject&quot;, &quot;Resource&quot;: &quot;arn:aws:s3:::&lt;bucket&gt;/&lt;prefix&gt;/*&quot; },
+    { &quot;Effect&quot;: &quot;Allow&quot;, &quot;Action&quot;: [&quot;s3:ListBucket&quot;, &quot;s3:GetBucketLocation&quot;], &quot;Resource&quot;: &quot;arn:aws:s3:::&lt;bucket&gt;&quot; }
+  ]
+}
+</code></pre>
+<ol start="3">
+<li><strong>Dead-letter queue</strong>: SQS, <strong>Create queue</strong>, Standard, <code>MicrosoftSentinelDatabricksAuditSqs-dlq</code>, retention 14 days.</li>
+<li><strong>Queue</strong>: Standard, <code>MicrosoftSentinelDatabricksAuditSqs</code>, visibility timeout 10 minutes, retention 4 days, dead-letter queue the <code>-dlq</code> queue with maximum receives 5, and this access policy:</li>
+</ol>
+<pre><code class="language-json">{
+  &quot;Version&quot;: &quot;2012-10-17&quot;,
+  &quot;Statement&quot;: [
+    { &quot;Effect&quot;: &quot;Allow&quot;, &quot;Principal&quot;: { &quot;Service&quot;: &quot;s3.amazonaws.com&quot; }, &quot;Action&quot;: &quot;sqs:SendMessage&quot;,
+      &quot;Resource&quot;: &quot;arn:aws:sqs:&lt;region&gt;:&lt;account-id&gt;:MicrosoftSentinelDatabricksAuditSqs&quot;,
+      &quot;Condition&quot;: { &quot;ArnLike&quot;: { &quot;aws:SourceArn&quot;: &quot;arn:aws:s3:*:*:&lt;bucket&gt;&quot; }, &quot;StringEquals&quot;: { &quot;aws:SourceAccount&quot;: &quot;&lt;account-id&gt;&quot; } } },
+    { &quot;Effect&quot;: &quot;Allow&quot;, &quot;Principal&quot;: { &quot;AWS&quot;: &quot;arn:aws:iam::&lt;account-id&gt;:role/OIDC_MicrosoftSentinelDatabricksAudit&quot; },
+      &quot;Action&quot;: [&quot;sqs:ReceiveMessage&quot;, &quot;sqs:DeleteMessage&quot;, &quot;sqs:ChangeMessageVisibility&quot;, &quot;sqs:GetQueueUrl&quot;],
+      &quot;Resource&quot;: &quot;arn:aws:sqs:&lt;region&gt;:&lt;account-id&gt;:MicrosoftSentinelDatabricksAuditSqs&quot; }
+  ]
+}
+</code></pre>
+<ol start="5">
+<li>Continue with step 4.</li>
+</ol>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<table>
+<thead>
+<tr>
+  <th>What you see</th>
+  <th>Cause</th>
+  <th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>SentinelHealth</code> mentions <code>AssumeRoleWithWebIdentity</code> or <code>AccessDenied</code></td>
+  <td>Trust policy does not match</td>
+  <td>Role name starts with <code>OIDC_</code>; <code>sts:RoleSessionName</code> is <code>MicrosoftSentinel_</code> plus the Workspace ID (not the tenant or subscription ID); provider and audience as above</td>
+</tr>
+<tr>
+  <td><code>InvalidIdentityToken</code></td>
+  <td>Identity provider missing or without the audience</td>
+  <td>Step 3a</td>
+</tr>
+<tr>
+  <td><code>NonExistentQueue</code></td>
+  <td>Wrong Queue URL on the collector</td>
+  <td>Delete the collector and add it again with the stack output</td>
+</tr>
+<tr>
+  <td><code>s3:GetObject</code> <code>AccessDenied</code></td>
+  <td>Role cannot read the file</td>
+  <td>The stack's delivery prefix must be the folder holding the <code>workspaceId=</code> folders, or empty if they are at the top of the bucket</td>
+</tr>
+<tr>
+  <td><code>kms:Decrypt</code></td>
+  <td>Bucket uses SSE-KMS</td>
+  <td>Update stack 2 with the KMS key ARN</td>
+</tr>
+<tr>
+  <td>Queue stays at 0</td>
+  <td>Notification missing or prefix wrong</td>
+  <td>Use the stack output <code>NotificationPrefix</code>: the folder holding the <code>workspaceId=</code> folders with a trailing slash, or <code>workspaceId%3D</code> if they are at the top of the bucket</td>
+</tr>
+<tr>
+  <td>Queue stays at 0 while Databricks writes files, prefix <code>workspaceId=</code></td>
+  <td>S3 needs special characters in filter values URL-encoded; an unencoded <code>=</code> matches no file</td>
+  <td>Edit the notification: prefix <code>workspaceId%3D</code></td>
+</tr>
+<tr>
+  <td>Messages deleted, no rows after 30 minutes</td>
+  <td>Rows rejected by the data collection rule</td>
+  <td>Enable diagnostic settings on <code>DatabricksAuditLogs-DCR</code> and check <code>DCRLogErrors</code></td>
+</tr>
+<tr>
+  <td>Messages in the <code>-dlq</code> queue</td>
+  <td>A file failed five reads</td>
+  <td>Poll the <code>-dlq</code> queue to see the file; fix the cause, then <strong>Start DLQ redrive</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="troubleshooting-commands">Troubleshooting commands</h2>
+<p>Use these when the setup looks right but rows do not arrive, or to find when something stopped. Run the AWS commands in CloudShell in the bucket's region. They only read. Set the names first; leave <code>P</code> empty if the <code>workspaceId=</code> folders are at the top of the bucket:</p>
+<pre><code class="language-bash">B=&lt;bucket&gt;; Q=MicrosoftSentinelDatabricksAuditSqs; P=audit-logs/
+</code></pre>
+<p><strong>1. Are Databricks files arriving?</strong> Newest files in one workspace folder (times are UTC):</p>
+<pre><code class="language-bash">aws s3 ls &quot;s3://$B/${P}workspaceId=&lt;workspace id&gt;/&quot; --recursive | sort | tail -5
+</code></pre>
+<p>Recent <code>.json</code> files of a few KB to a few hundred KB are normal. Nothing recent means Databricks log delivery has stopped, which is outside the connector. To count every object in the bucket, run <code>aws s3 ls &quot;s3://$B/&quot; --recursive --summarize | tail -3</code>; on a large bucket this takes minutes.</p>
+<p><strong>2. The notification as S3 holds it.</strong></p>
+<pre><code class="language-bash">aws s3api get-bucket-notification-configuration --bucket &quot;$B&quot;
+</code></pre>
+<p>The prefix must equal the stack output <code>NotificationPrefix</code>: <code>workspaceId%3D</code> when there is no prefix, never <code>workspaceId=</code>. The destination must be the queue from the <code>DatabricksAuditLogsResources.json</code> stack.</p>
+<p><strong>3. Did S3 send events, and did Microsoft Sentinel read them?</strong> Hourly sums for the last 24 hours:</p>
+<pre><code class="language-bash">for M in NumberOfMessagesSent NumberOfMessagesReceived NumberOfMessagesDeleted NumberOfEmptyReceives; do
+  echo &quot;== $M&quot;
+  aws cloudwatch get-metric-statistics --namespace AWS/SQS --metric-name $M \
+    --dimensions Name=QueueName,Value=$Q --statistics Sum --period 3600 \
+    --start-time $(date -u -d '-24 hours' +%FT%TZ) --end-time $(date -u +%FT%TZ) \
+    --query 'sort_by(Datapoints,&amp;Timestamp)[].[Timestamp,Sum]' --output text
+done
+</code></pre>
+<p>Sent 0 while files arrive: the notification does not match. Sent above 0 and Received 0: the collector is not reading the queue. Received above 0 and Deleted 0: the role cannot read the files (dead-letter queue grows). All three above 0: check the Azure side. Each line covers the hour that starts at its timestamp. The metrics lag 5 to 10 minutes. Empty receives of about 36 an hour mean the collector is polling.</p>
+<p><strong>4. When did events start or stop?</strong> Only the hours with messages, over the last 7 days:</p>
+<pre><code class="language-bash">aws cloudwatch get-metric-statistics --namespace AWS/SQS --metric-name NumberOfMessagesSent \
+  --dimensions Name=QueueName,Value=$Q --statistics Sum --period 3600 \
+  --start-time $(date -u -d '-7 days' +%FT%TZ) --end-time $(date -u +%FT%TZ) \
+  --query 'sort_by(Datapoints,&amp;Timestamp)[?Sum&gt;`0`].[Timestamp,Sum]' --output text
+</code></pre>
+<p>A single message right after a notification change is the <code>s3:TestEvent</code>.</p>
+<p><strong>5. What changed the notification, and to what?</strong> CloudTrail keeps 90 days. This prints the time, bucket and filters of each change, without user names:</p>
+<pre><code class="language-bash">aws cloudtrail lookup-events --lookup-attributes AttributeKey=EventName,AttributeValue=PutBucketNotification \
+  --start-time $(date -u -d '-30 days' +%FT%TZ) --query 'Events[].CloudTrailEvent' --output json \
+  | jq -r '.[] | fromjson | &quot;\(.eventTime) \(.requestParameters.bucketName)\n\(.requestParameters.NotificationConfiguration // .requestParameters | tostring)\n&quot;'
+</code></pre>
+<p>If events in step 4 stop at the time of a change, that change is the cause. For the queue or bucket policy, run it again with <code>SetQueueAttributes</code> or <code>PutBucketPolicy</code> as the event name.</p>
+<p><strong>6. How a file was written.</strong> Use a key from step 1:</p>
+<pre><code class="language-bash">aws s3api head-object --bucket &quot;$B&quot; --key &quot;&lt;key&gt;&quot; --query '{Modified:LastModified,Replication:ReplicationStatus,SSE:ServerSideEncryption}'
+</code></pre>
+<p>An empty <code>Replication</code> means Databricks wrote the file directly. <code>REPLICA</code> means S3 replication copied it from another bucket. <code>SSE</code> <code>aws:kms</code> with a customer managed key needs <code>KmsKeyArn</code> in the <code>DatabricksAuditLogsResources.json</code> stack.</p>
+<p><strong>7. File format.</strong> This prints the first bytes and the field names, not the log values:</p>
+<pre><code class="language-bash">F=&quot;&lt;key&gt;&quot;
+aws s3 cp &quot;s3://$B/$F&quot; - | head -c 16 | od -An -tx1 -c
+aws s3 cp &quot;s3://$B/$F&quot; - | head -1 | python3 -c &quot;import sys,json; print(sorted(json.loads(sys.stdin.read()).keys()))&quot;
+</code></pre>
+<p>The first byte must be <code>7b</code> (<code>{</code>): one JSON object per line, uncompressed. <code>1f 8b</code> is gzip and <code>5b</code> (<code>[</code>) is a JSON array; the data collection rule accepts neither. The field names must include <code>timestamp</code>, <code>version</code>, <code>serviceName</code>, <code>actionName</code>, <code>requestId</code> and <code>userIdentity</code>.</p>
+<p><strong>8. Microsoft Sentinel side.</strong> Rows per workspace with the ingestion window and missing fields. Every workspace that delivers should appear; <code>0</code> holds account-level events:</p>
+<pre><code class="language-kusto">DatabricksAudit_CL
+| where ingestion_time() &gt; ago(2d)
+| summarize Rows = count(), FirstIngested = min(ingestion_time()), LastIngested = max(ingestion_time()), LatestEvent = max(EventTime),
+            NoEventTime = countif(isnull(EventTime)), NoService = countif(isempty(ServiceName)),
+            NoAction = countif(isempty(ActionName)), NoRequestId = countif(isempty(RequestId))
+  by WorkspaceId
+| order by Rows desc
+</code></pre>
+<p>Rows per hour of ingestion; a gap shows when ingestion stopped or started:</p>
+<pre><code class="language-kusto">DatabricksAudit_CL
+| where ingestion_time() &gt; ago(7d)
+| summarize Rows = count(), Workspaces = dcount(WorkspaceId), LatestEvent = max(EventTime) by Hour = bin(ingestion_time(), 1h)
+| order by Hour asc
+</code></pre>
+<p><strong>9. Test file.</strong> Checks S3, the queue, the collector and the table without waiting for Databricks:</p>
+<pre><code class="language-bash">T=$(date -u +%s%3N); D=$(date -u +%F)
+printf '{&quot;version&quot;:&quot;2.0&quot;,&quot;timestamp&quot;:%s,&quot;workspaceId&quot;:&quot;0&quot;,&quot;serviceName&quot;:&quot;sentinelTest&quot;,&quot;actionName&quot;:&quot;connectorTest&quot;,&quot;requestId&quot;:&quot;sentinel-test-%s&quot;,&quot;requestParams&quot;:{},&quot;response&quot;:{&quot;statusCode&quot;:200},&quot;userIdentity&quot;:{&quot;email&quot;:&quot;sentinel-test&quot;},&quot;sourceIPAddress&quot;:&quot;127.0.0.1&quot;,&quot;userAgent&quot;:&quot;sentinel-test&quot;}\n' $T $T &gt; test.json
+aws s3 cp test.json &quot;s3://$B/${P}workspaceId=0/date=$D/sentinel-test-$T.json&quot;
+</code></pre>
+<p>Step 3 should show one message sent within 10 minutes, and <code>DatabricksAudit_CL | where ServiceName == &quot;sentinelTest&quot;</code> one row within about 20 minutes.</p>
+<p>Things that mislead:</p>
+<ul>
+<li>The queue list in the SQS console shows 0 messages both when nothing arrives and when everything is read, because Microsoft Sentinel deletes each message within minutes. Use step 3.</li>
+<li>The <code>s3:TestEvent</code> is sent whatever the prefix, so it does not show that the prefix matches the files. The test file in step 9 does.</li>
+<li><code>SentinelHealth</code> returns nothing until health monitoring is turned on (step 2).</li>
+<li><code>DCRLogErrors</code> records errors only from the time its diagnostic setting is added.</li>
+<li>CloudTrail and <code>aws sts</code> output carries user names and access key IDs. The commands above leave them out; remove them from anything you share.</li>
+</ul>
+<h2 id="operations">Operations</h2>
+<ul>
+<li><strong>Daily check</strong>: the first validation query above; save it as a scheduled analytics rule if you want an alert.</li>
+<li><strong>Collector changes</strong>: a collector cannot be edited. To change the Role ARN or Queue URL, delete it on the connector page and add it again.</li>
+<li><strong>Another bucket or Databricks account</strong>: deploy <code>DatabricksAuditLogsResources.json</code> again with a different stack, role and queue name, add a notification on that bucket, and add a second collector.</li>
+<li><strong>Loading history</strong>: only files created after the notification exists are read. Upload older files again under the prefix (or under <code>workspaceId=</code> folders at the top of the bucket) with new names to ingest them.</li>
+<li><strong>Removal</strong>: delete the collector, then the solution in the content hub, the S3 event notification, and the <code>MicrosoftSentinel-DatabricksAudit</code> stack. Keep the identity provider if other Microsoft Sentinel AWS connectors use it.</li>
+</ul>
+<h2 id="known-limits">Known limits</h2>
+<ul>
+<li><code>TimeGenerated</code> is the event time only when the event is under 47 hours old at ingestion; <code>EventTime</code> always carries the Databricks timestamp.</li>
+<li>SQS delivers at least once, so a few duplicate rows are possible. Deduplicate on <code>RequestId</code>.</li>
+<li>Databricks delivers plain JSON. If your pipeline gzips the objects, change <code>dataFormat.IsCompressed</code> to <code>true</code> and <code>compressType</code> to <code>Gzip</code> in the poller configuration.</li>
+</ul>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+
+</div>
+
+</body>
+</html>

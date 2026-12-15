@@ -6,7 +6,7 @@
 
 ---
 
-This query visualises emails submitted as false negatives by users where emails were already detected by MDO but there was an admin definded policy override
+This query visualises emails submitted as false negatives by users where emails were already detected by MDO but there was an admin defined policy override
 
 | Attribute | Value |
 |:----------|:------|

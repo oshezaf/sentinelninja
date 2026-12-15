@@ -16,11 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Others |
-| **Version** | 3.0.3 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft Corporation - support@microsoft.com |
 | **First Published** | 2022-03-30 |
+| **Last Updated** | 2026-11-02 |
 | **Solution Folder** | [SecurityThreatEssentialSolution](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SecurityThreatEssentialSolution) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-securitythreatessentialsol) · Popularity: 🔵 Medium (78%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-securitythreatessentialsol) · Popularity: ⚪ Very Low (0%) |
 | **Pre-requisites** | [Microsoft Entra ID](microsoft-entra-id.md), [Microsoft 365](microsoft-365.md), [Azure Activity](azure-activity.md), [CiscoASA](ciscoasa.md), [PaloAlto-PAN-OS](paloalto-pan-os.md), zscaler1579058425289.zscaler_internet_access_mss |
 
 This solution published by Microsoft is based on the continuous evaluation of threat campaigns and provides out-of-the-box security content that helps you to enhance your security posture.
@@ -123,6 +124,7 @@ This solution includes **9 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                        |
 |-------------|--------------------------------|---------------------------------------------------------------------------|
+| 3.2.2       | 28-10-2026                     | Added 7 Defender XDR Custom Detections (`PossibleAiTMPhishingAttemptAgainstAAD`, `Threat_Essentials_Mail_redirect_via_ExO_transport_rule`, `Threat_Essentials_MultipleAdmin_membership_removals_from_NewAdmin`, `Threat_Essentials_NRT_UseraddedtoPrivilgedGroups`, `Threat_Essentials_TimeSeriesAnomaly-MultiVendor_DataExfiltration`, `Threat_Essentials_TimeSeriesAnomaly_Mass_Cloud_Resource_Deletions`, and `Threat_Essentials_UserAssignedPrivilegedRole`). |
 | 3.0.3       | 05-06-2024                     | Added missing AMA **Data Connector** reference in **Analytic Rule**       |
 | 3.0.2       | 18-03-2024                     | Tagged for dependent solutions for deployment                             |
 | 3.0.1       | 10-11-2023                     | Modified text as there is rebranding from Azure Active Directory to Microsoft Entra ID.  |

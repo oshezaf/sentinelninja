@@ -20,6 +20,7 @@
 | **CCF Capabilities** | `Push` |
 | **Ingestion API** | [Log Ingestion API](../methods/log-ingestion-api.md) — *CCF Push connectors use DCR-based Log Ingestion API* |
 | **Custom Log V1 Tables** | Yes 🔶 — ingests into tables with type-suffixed columns |
+| **Microsoft Learn** | [View on Learn](https://learn.microsoft.com/azure/sentinel/data-connectors-reference#plugin-message-tracking-for-exchange-security-insights-online-collector-azure-monitor) |
 
 Plugin Connector used in addition to Exchange Security Insights Online Collector (Azure Monitor) to collect MOnline Message Tracking using Azure Monitor Ingestion API.
 
@@ -29,7 +30,7 @@ This connector ingests data into the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`ExchangeOnlineMessageTracking_CL`](../tables/exchangeonlinemessagetracking-cl.md) 🔶 | ? | ✓ | ? |
+| [`ExchangeOnlineMessageTracking_CL`](../tables/exchangeonlinemessagetracking-cl.md) 🔶 | ✓ | ✓ | ✓ |
 
 > 💡 **Tip:** Tables with Ingestion API support allow data ingestion via the [Azure Monitor Data Collector API](https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview), which also enables custom transformations during ingestion.
 

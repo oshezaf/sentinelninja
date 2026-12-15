@@ -14,10 +14,10 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Application |
-| **Version** | 3.0.2 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2025-10-01 |
-| **Last Updated** | 2026-04-03 |
+| **Last Updated** | 2026-11-11 |
 | **Solution Folder** | [Microsoft Copilot](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Microsoft%20Copilot) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-microsoftcopilot) · Popularity: 🟢 High (97%) |
 
@@ -85,6 +85,7 @@ This solution includes **7 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                                                |
 |-------------|--------------------------------|---------------------------------------------------------------------------------------------------|
+| 3.2.2       | 11-04-2026                     | Added 4 disabled **Defender XDR Custom Detections** and 1 **Defender XDR Workbook** (`MicrosoftCopilotActivityMonitoring.json`) alongside the existing **Analytic Rules** and **Workbook**, updated the Sentinel and Defender XDR **Workbooks** (`MicrosoftCopilotActivityMonitoring.json`) with `{TimeRange:start} .. {TimeRange:end}`, empty-table resilient parameter fallbacks (`datatable(Value:string, Label:string)["*", "All"]`), and `dynamic([{Param}])` filter bindings, and updated the solution package to 3.2.2. |
 | 3.0.2       | 02-04-2026                     | Update Solution and Connector Descriptions. <br> Added a **Analytic rules**, **Hunting Queries** and **Workbook** for Microsoft Copilot Activity Monitoring and detection. <br> Solution push to GA. |
 | 3.0.1       | 12-12-2025                     | Update copilot table name from LLMActivity to CopilotActivity.                                    |
 | 3.0.0       | 10-09-2025                     | Releasing a new Microsoft Copilot connector solution in Content Hub and **Data Connector** gallery.   |

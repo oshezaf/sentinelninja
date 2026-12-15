@@ -13,7 +13,7 @@ This detection uses Windows security events to look for users reading the local 
 | **Type** | Hunting Query |
 | **Solution** | GitHub Only |
 | **ID** | `9feddda0-6f46-43b4-a54f-5921e2b136b8` |
-| **Tactics** | Credential Access |
+| **Tactics** | CredentialAccess |
 | **Techniques** | T1552 |
 | **Required Connectors** | [SecurityEvents](../connectors/securityevents.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Hunting Queries/SecurityEvent/UsersOpenReadDeviceIdentityKey.yaml) |

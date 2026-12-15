@@ -6,6 +6,8 @@
 
 ---
 
+string,
+
 ## Parser Information
 
 | Attribute | Value |

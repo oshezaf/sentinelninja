@@ -13,7 +13,7 @@ This query displays a Pivot-to-Vision URL from the fields populated within the C
 | **Type** | Hunting Query |
 | **Solution** | [Endace](../solutions/endace.md) |
 | **ID** | `b70b02bd-fe1f-4466-8c4d-64d42adc59b3` |
-| **Tactics** | ResourceDevelopment, InitialAccess, Discovery, LateralMovement, CommandandControl, Exfiltration |
+| **Tactics** | ResourceDevelopment, InitialAccess, Discovery, LateralMovement, CommandAndControl, Exfiltration |
 | **Required Connectors** | [CefAma](../connectors/cefama.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Endace/Hunting%20Queries/Endace_Pivot-to-Vision.yaml) |
 

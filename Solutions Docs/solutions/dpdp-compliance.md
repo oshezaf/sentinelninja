@@ -14,10 +14,10 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Compliance |
-| **Version** | 3.0.0 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2026-01-26 |
-| **Last Updated** | 2026-02-06 |
+| **Last Updated** | 2026-11-04 |
 | **Solution Folder** | [DPDP Compliance](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/DPDP%20Compliance) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-dpdp-compliance) · Popularity: ⚪ Very Low (0%) |
 | **Pre-requisites** | [Microsoft Defender XDR](microsoft-defender-xdr.md), [Microsoft Purview](microsoft-purview.md), [Microsoft Purview Information Protection](microsoft-purview-information-protection.md), [Azure SQL Database solution for sentinel](azure-sql-database-solution-for-sentinel.md), [Microsoft 365](microsoft-365.md), [Microsoft Entra ID](microsoft-entra-id.md) |
@@ -101,6 +101,7 @@ This solution includes **1 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                 								 |
 |-------------|--------------------------------|-----------------------------------------------------------------------------------------------------|
+| 3.2.2       | 01-11-2026                     | Migrated 1 Workbook (`DPDPCompliance.json`) to Defender XDR (`XDR Workbooks/DPDPCompliance.json`) and repackaged solution to v3.2.2. |
 | 3.0.0       | 26-01-2026                     | Initial Solution Release						     |
 
 ---

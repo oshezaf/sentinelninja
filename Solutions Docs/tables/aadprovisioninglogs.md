@@ -32,7 +32,7 @@ Reference for AADProvisioningLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AADTenantId | string | Unique Azure AD tenant ID |
 | Category | string | Category of the event |
 | ChangeId | string | Unique ID of this change in this cycle |
@@ -53,7 +53,7 @@ Reference for AADProvisioningLogs table in Azure Monitor Logs.
 | ResultType | string | The result of the provisioning operation can be Success, Failure, or Skipped |
 | ServicePrincipal | string | Represents the service principal used for provisioning |
 | SourceIdentity | string | Details of source object being provisioned |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TargetIdentity | string | Details of target object being provisioned |
 | TargetSystem | string | Details of target system of the object being provisioned |
 | TenantId | string | The Log Analytics workspace ID |

@@ -18,7 +18,7 @@ Detects when weak TLS ciphers are used.
 | **Kind** | Scheduled |
 | **Tactics** | CommandAndControl |
 | **Techniques** | T1573 |
-| **Required Connectors** | [ProofpointPOD](../connectors/proofpointpod.md) |
+| **Required Connectors** | [ProofpointCCPDefinition](../connectors/proofpointccpdefinition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Proofpoint%20On%20demand%28POD%29%20Email%20Security/Analytic%20Rules/ProofpointPODWeakCiphers.yaml) |
 
 ## Tables Used

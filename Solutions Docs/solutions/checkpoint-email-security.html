@@ -47,7 +47,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.0.2</td>
+  <td style="text-align:left">3.0.3</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -67,7 +67,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-checkpoint-email-security">Azure Marketplace</a> · Popularity: 🔵 Medium (79%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-checkpoint-email-security">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
 </tr>
 </tbody>
 </table>
@@ -186,8 +186,8 @@
 <ol>
 <li><strong>Microsoft Sentinel workspace</strong> with read and write permissions</li>
 <li><strong>Check Point Infinity Portal account</strong> with access to:<ul>
-<li>Harmony Email &amp; Collaboration service</li>
-<li>Logs as a Service capability</li>
+<li>Email &amp; Collaboration service for security events and exceptions</li>
+<li>Infinity Portal service for audit logs</li>
 </ul>
 </li>
 </ol>
@@ -204,28 +204,29 @@
 <tbody>
 <tr>
   <td>Client ID + Client Secret</td>
-  <td>Harmony Email &amp; Collaboration</td>
+  <td>Email &amp; Collaboration</td>
   <td>Security events and exceptions</td>
 </tr>
 <tr>
   <td>Audit Client ID + Audit Client Secret</td>
-  <td>Logs as a Service</td>
+  <td>Infinity Portal</td>
   <td>Audit logs</td>
 </tr>
 </tbody>
 </table>
+<p>A Logs as a Service API key is not used by this connector.</p>
 <h2 id="how-to-connect">How to Connect</h2>
 <h3 id="step-1-generate-api-keys-in-check-point-infinity-portal">Step 1: Generate API Keys in Check Point Infinity Portal</h3>
 <ol>
 <li>Log in to your <a href="https://portal.checkpoint.com">Check Point Infinity Portal</a></li>
 <li>Navigate to <strong>Global Settings</strong> &gt; <strong>API Keys</strong></li>
 <li>Create the first API key:<ul>
-<li>Select service: <strong>Harmony Email &amp; Collaboration</strong></li>
+<li>Select service: <strong>Email &amp; Collaboration</strong></li>
 <li>Save the <strong>Client ID</strong> and <strong>Client Secret</strong></li>
 </ul>
 </li>
 <li>Create the second API key:<ul>
-<li>Select service: <strong>Logs as a Service</strong></li>
+<li>Select service: <strong>Infinity Portal</strong> (not Logs as a Service)</li>
 <li>Save the <strong>Audit Client ID</strong> and <strong>Audit Client Secret</strong></li>
 </ul>
 </li>
@@ -258,9 +259,6 @@
 <ol>
 <li>In Microsoft Sentinel, navigate to <strong>Data connectors</strong></li>
 <li>Search for <strong>Check Point Email Security (via Codeless Connector Framework)</strong></li>
-<li>Click <strong>Open connector page</strong></li>
-<li>Click <strong>Add Connection</strong></li>
-<li>Enter the following:</li>
 </ol>
 <p><em>[Content truncated...]</em></p>
 <h2 id="release-notes">Release Notes</h2>
@@ -273,6 +271,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.0.3</td>
+  <td>01-12-2026</td>
+  <td>Corrected API key guidance in the <strong>Data Connector</strong> page and README: audit logs require an Infinity Portal service API key (not Logs as a Service); security events and exceptions use an Email &amp; Collaboration service key.</td>
+</tr>
 <tr>
   <td>3.0.2</td>
   <td>08-10-2026</td>

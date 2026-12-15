@@ -8,7 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
+| **Supports Transformations** | ✗ No |
 | **Ingestion API Supported** | ✓ Yes |
+| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -46,7 +48,7 @@
 | RoutePath | string | Datadog route associated with the request |
 | Status | string | Status or severity of the audit event |
 | Tags | dynamic | Tags associated with the audit event |
-| TimeGenerated | datetime |  |
+| TimeGenerated | datetime | UTC timestamp of the Datadog audit event, derived from attributes.timestamp. |
 | UserEmail | string | Email address of the user that performed the action |
 | UserId | string | Identifier of the user that performed the action |
 | UserUuid | string | Datadog UUID of the user that performed the action |

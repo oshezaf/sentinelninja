@@ -25,14 +25,14 @@ Reference for IlumioInsights table in Azure Monitor Logs.
 - [Solutions](#solutions)
 - [Connectors](#connectors)
 
-## Schema (38 columns)
+## Schema (39 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/ilumioinsights)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | AzureResourceId | string | The Azure resource ID associated with the event. |
 | CvssSeverity | string | CVSS (Common Vulnerability Scoring System) severity rating. |
 | DestCity | string | City where the destination IP is geolocated. |
@@ -45,6 +45,7 @@ Reference for IlumioInsights table in Azure Monitor Logs.
 | FlowCount | int | Number of flows or sessions detected for this event. |
 | IllumioTenantId | string | Tenant ID assigned by Illumio for multi-tenant environments. |
 | IllumioUrl | string | URL to view the record or associated details in the Illumio console. |
+| Name | string | The name or type of the insight or event. |
 | Port | int | Source or service port involved in the communication. |
 | Proto | string | Protocol used in the communication (e.g., TCP, UDP). |
 | ResourceInternalId | string | Internal identifier for the monitored resource within Illumio. |
@@ -53,7 +54,7 @@ Reference for IlumioInsights table in Azure Monitor Logs.
 | ResourceTenantId | string | Azure tenant ID to which the resource belongs. |
 | ResourceVnetId | string | Identifier for the Virtual Network (VNet) associated with the resource. |
 | Service | string | The name of the detected or used service (e.g., HTTP, SSH). |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | SrcCity | string | City where the source IP is geolocated. |
 | SrcCountry | string | Country where the source IP is located. |
 | SrcIP | string | IP address of the source. |

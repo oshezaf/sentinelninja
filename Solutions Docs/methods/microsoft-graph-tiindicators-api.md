@@ -10,8 +10,8 @@
 
 | Metric | Count |
 |:-------|------:|
-| Total Connectors | **2** |
-| Active | 1 |
+| Total Connectors | **1** |
+| Active | 0 |
 | Deprecated 🚫 | 1 |
 | Unpublished ⚠️ | 0 |
 
@@ -19,16 +19,10 @@
 
 | Collection Method | Count |
 |:-----------------|------:|
-| [Azure Function (TI Upload API)](../methods/azure-function-ti-upload-api.md) | 2 |
-| **Total** | **2** |
+| [Azure Function (TI Upload API)](../methods/azure-function-ti-upload-api.md) | 1 |
+| **Total** | **1** |
 
 ## Connectors Using This API
-
-### Active Connectors
-
-| Connector | Collection Method | Publisher | Tables | Solution |
-|:----------|:------------------|:----------|:------:|:---------|
-| [Luminar IOCs and Leaked Credentials](../connectors/cognyteluminar.md) | [Azure Function (TI Upload API)](../methods/azure-function-ti-upload-api.md) | Cognyte Technologies Israel Ltd | 1 | [CognyteLuminar](../solutions/cognyteluminar.md) |
 
 ### Deprecated Connectors 🚫
 

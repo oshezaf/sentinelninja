@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ CylusOne via Codeless Connector Framework &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#connectors" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="cylusone">⚠️ CylusOne (via Codeless Connector Framework)</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Cylus.svg" alt="" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Connector ID</strong></td>
+  <td style="text-align:left"><code>CylusOnePush</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">Cylus</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Used in Solutions</strong></td>
+  <td style="text-align:left"><a href="../solutions/cylus.html">Cylus</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Collection Method</strong></td>
+  <td style="text-align:left"><a href="../methods/ccf-push.html">CCF Push</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Connector Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cylus/Data%20Connectors/CylusOne_ccf/CylusOne_ConnectorDefinition.json">CylusOne_ConnectorDefinition.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DCR Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cylus/Data%20Connectors/CylusOne_ccf/CylusOne_DCR.json">CylusOne_DCR.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Configuration</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cylus/Data%20Connectors/CylusOne_ccf/CylusOne_dataconnector.json">CylusOne_dataconnector.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Capabilities</strong></td>
+  <td style="text-align:left"><code>Push</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Ingestion API</strong></td>
+  <td style="text-align:left"><a href="../methods/log-ingestion-api.html">Log Ingestion API</a> — <em>CCF Push connectors use DCR-based Log Ingestion API</em></td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="https://www.cylus.com/">CylusOne</a> data connector lets the CylusOne rail cybersecurity platform push security alerts, audit logs and system health logs into Microsoft Sentinel. It uses the Codeless Connector Framework push pattern and the Azure Monitor Logs Ingestion API. No log forwarder is necessary. The events go to the <strong>CommonSecurityLog</strong> table, in the same format as the <strong>CylusOne via AMA</strong> connector.</p>
+<h2 id="tables-ingested">Tables Ingested</h2>
+<p>This connector ingests data into the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:left">Selection Criteria</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+  <td style="text-align:left"><code>DeviceEventCategory == &quot;CylusOneAlert&quot;</code><br><code>DeviceProduct == &quot;CylusOne Platform&quot;</code><br><code>DeviceVendor == &quot;Cylus&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>Tip:</strong> Tables with Ingestion API support allow data ingestion via the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Data Collector API</a>, which also enables custom transformations during ingestion.</p>
+</blockquote>
+<h2 id="permissions">Permissions</h2>
+<p><strong>Resource Provider Permissions:</strong></p>
+<ul>
+<li><strong>Workspace</strong> (Workspace): Read and Write permissions are required.</li>
+</ul>
+<p><strong>Custom Permissions:</strong></p>
+<ul>
+<li><strong>Microsoft Entra</strong>: Permission to create an app registration in Microsoft Entra ID. Typically requires the Application Developer role or higher.</li>
+<li><strong>Microsoft Azure</strong>: Permission to assign the Monitoring Metrics Publisher role on the data collection rule. Typically requires Azure RBAC Owner or User Access Administrator.</li>
+<li><strong>CylusOne</strong>: An administrator account in the CylusOne web console, and outbound HTTPS access from CylusOne to Azure Monitor.</li>
+</ul>
+<h2 id="setup-instructions">Setup Instructions</h2>
+<blockquote>
+<p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
+</blockquote>
+<p><strong>1. Create connector resources</strong></p>
+<p>Deploy the resources that CylusOne uses to send events to this workspace.</p>
+<h4 id="automated-configuration-and-secure-data-ingestion">Automated configuration and secure data ingestion</h4>
+<p>Clicking <strong>Deploy</strong> creates the Data Collection Rule (DCR), Data Collection Endpoint (DCE), Microsoft Entra application, application secret, and role assignment required to ingest CylusOne events through the Azure Monitor Logs Ingestion API. The DCR writes to the standard <strong>CommonSecurityLog</strong> table.
+Deploy CylusOne connector resources</p>
+<p><strong>2. Configure CylusOne</strong></p>
+<p>Use these values to configure the <strong>Sentinel API</strong> integration in CylusOne.</p>
+<ul>
+<li><strong>Tenant ID (Directory ID)</strong>: <code>TenantId</code><blockquote>
+<p><em>Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.</em></p>
+</blockquote>
+</li>
+<li><strong>Entra App Registration Application ID</strong>: <code>ApplicationId</code><blockquote>
+<p><em>Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.</em></p>
+</blockquote>
+</li>
+<li><strong>Entra App Registration Secret</strong>: <code>ApplicationSecret</code><blockquote>
+<p><em>Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.</em></p>
+</blockquote>
+</li>
+<li><strong>Data Collection Endpoint URI</strong>: <code>DataCollectionEndpoint</code><blockquote>
+<p><em>Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.</em></p>
+</blockquote>
+</li>
+<li><strong>Data Collection Rule Immutable ID</strong>: <code>DataCollectionRuleId</code><blockquote>
+<p><em>Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.</em></p>
+</blockquote>
+</li>
+<li><strong>Stream ID</strong>: <code>Custom-CylusOneEvents</code>
+In the CylusOne web console, go to <strong>Settings</strong> &gt; <strong>Integrations</strong>.</li>
+</ul>
+<ol>
+<li>In the <strong>Secret Management</strong> tab, add a secret with the <strong>Entra App Registration Secret</strong> value from above. Copy the secret now: the portal shows it only once.</li>
+<li>In the <strong>Library</strong> tab, click <strong>Add</strong> on the <strong>Sentinel API</strong> card. Fill in the form:<ul>
+<li><strong>URL</strong>: the <strong>Data Collection Endpoint URI</strong>.</li>
+<li><strong>Tenant</strong>: the <strong>Tenant ID</strong>.</li>
+<li><strong>Client ID</strong>: the <strong>Entra App Registration Application ID</strong>.</li>
+<li><strong>DCR</strong>: the <strong>Data Collection Rule Immutable ID</strong>.</li>
+<li><strong>Password</strong>: select the secret that you added in the <strong>Secret Management</strong> tab.</li>
+<li><strong>Certificate</strong>: leave empty.</li>
+<li><strong>Stream ID</strong>: <strong>Custom-CylusOneEvents</strong>.</li>
+<li><strong>Integration Name</strong>: enter a name.</li>
+<li><strong>Content Types</strong>: make sure that <strong>Security Alerts</strong>, <strong>System Health Logs</strong> and <strong>Audit Logs</strong> are selected.</li>
+<li><strong>Filters</strong>: select <strong>Alert Description</strong> and <strong>Affected Assets</strong>. Without these filters, alerts arrive without a description and affected assets.</li>
+</ul>
+</li>
+<li>Click <strong>Confirm</strong>.</li>
+</ol>
+<p>In the <strong>My Integrations</strong> tab, click <strong>Test Integration</strong> to send a test message.</p>
+<p>For help, contact Cylus support at <a href="mailto:support@cylus.com">support@cylus.com</a>.</p>
+<p><strong>3. Validate the connection</strong></p>
+<p>Allow up to 20 minutes for the first events to appear. Run this query to make sure that events arrive:</p>
+<pre><code class="language-kql">CylusOneAlerts
+| take 10
+</code></pre>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+
+</div>
+
+</body>
+</html>

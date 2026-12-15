@@ -19,6 +19,7 @@ The following connectors provide data for this content item:
 | Connector | Solution |
 |:----------|:---------|
 | [CefAma](../connectors/cefama.md) | [Common Event Format](../solutions/common-event-format.md) |
+| [CognyteLuminar](../connectors/cognyteluminar.md) | [CognyteLuminar](../solutions/cognyteluminar.md) |
 | [InfobloxDataConnector](../connectors/infobloxdataconnector.md) | [Infoblox](../solutions/infoblox.md) |
 | [MicrosoftDefenderThreatIntelligence](../connectors/microsoftdefenderthreatintelligence.md) | [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md) |
 | [ThreatIntelligenceTaxii](../connectors/threatintelligencetaxii.md) | [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md) |
@@ -26,8 +27,9 @@ The following connectors provide data for this content item:
 | [VirtualMetricDirectorProxy](../connectors/virtualmetricdirectorproxy.md) | [VirtualMetric DataStream](../solutions/virtualmetric-datastream.md) |
 | [VirtualMetricMSSentinelConnector](../connectors/virtualmetricmssentinelconnector.md) | [VirtualMetric DataStream](../solutions/virtualmetric-datastream.md) |
 | [VirtualMetricMSSentinelDataLakeConnector](../connectors/virtualmetricmssentineldatalakeconnector.md) | [VirtualMetric DataStream](../solutions/virtualmetric-datastream.md) |
+| [VisionFeedsCCFDefinition](../connectors/visionfeedsccfdefinition.md) | [Elliot by Vision](../solutions/elliot-by-vision.md) |
 
-**Solutions:** [Common Event Format](../solutions/common-event-format.md), [Infoblox](../solutions/infoblox.md), [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md), [VirtualMetric DataStream](../solutions/virtualmetric-datastream.md)
+**Solutions:** [CognyteLuminar](../solutions/cognyteluminar.md), [Common Event Format](../solutions/common-event-format.md), [Elliot by Vision](../solutions/elliot-by-vision.md), [Infoblox](../solutions/infoblox.md), [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md), [VirtualMetric DataStream](../solutions/virtualmetric-datastream.md)
 
 ---
 

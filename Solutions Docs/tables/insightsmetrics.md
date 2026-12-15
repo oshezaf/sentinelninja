@@ -25,21 +25,22 @@ Reference for InsightsMetrics table in Azure Monitor Logs.
 - [Content Items](#content-items-using-this-table)
 - [Resource Types](#resource-types)
 
-## Schema (14 columns)
+## Schema (15 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/insightsmetrics)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AgentId | string | Unique ID of the agent that sourced the metric instance |
 | Computer | string | Computer name/Node name that sourced the metric instance |
+| Name | string | Name of the metric |
 | Namespace | string | Name space/Category of the metric. Ex;- 'container.azm.ms/disk' |
 | Origin | string | Source of the metric. Ex;- 'container.azm.ms/telegraf' |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | Tags | string | Dimensions of the metric in json |
 | TimeGenerated | datetime | Date and time the record was created. |
 | Type | string | The name of the table |

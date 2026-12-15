@@ -40,12 +40,11 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Data Source Schema Reference](https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference)
 
-## Solutions (3)
+## Solutions (2)
 
 This table is used by the following solutions:
 
 - [CustomLogsAma](../solutions/customlogsama.md)
-- [OracleWebLogicServer](../solutions/oracleweblogicserver.md)
 - [Tomcat](../solutions/tomcat.md)
 
 ## Connectors (2)
@@ -59,7 +58,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (23)
+## Content Items Using This Table (22)
 
 ### Analytic Rules (10)
 
@@ -96,13 +95,7 @@ This table is ingested by the following connectors:
 | [Tomcat - Top files with error requests](../content/tomcat-tomcat-top-files-with-error-requests-191bd49e-4881-11ec-81d3-0242ac130003-ec63d37a.md) |  |
 | [Tomcat - Uncommon user agent strings](../content/tomcat-tomcat-uncommon-user-agent-strings-d214c244-4881-11ec-81d3-0242ac130003-cf441f7a.md) |  |
 
-### Workbooks (2)
-
-**In solution [OracleWebLogicServer](../solutions/oracleweblogicserver.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [OracleWorkbook](../content/oracleweblogicserver-oracleworkbook-2039f357.md) |  |
+### Workbooks (1)
 
 **In solution [Tomcat](../solutions/tomcat.md):**
 

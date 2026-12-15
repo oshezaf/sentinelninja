@@ -6,7 +6,7 @@
 
 ---
 
-This query visualises the daily amount of user false negative and false postive Teams message submissions
+This query visualises the daily amount of user false negative and false positive Teams message submissions
 
 | Attribute | Value |
 |:----------|:------|

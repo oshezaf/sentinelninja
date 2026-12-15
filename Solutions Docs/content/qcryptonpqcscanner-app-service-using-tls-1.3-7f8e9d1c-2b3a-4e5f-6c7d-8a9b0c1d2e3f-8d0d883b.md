@@ -18,7 +18,7 @@ An Azure App Service is configured to accept inbound TLS below 1.3. Only TLS 1.3
 | **Kind** | Scheduled |
 | **Tactics** | InitialAccess |
 | **Techniques** | T1190 |
-| **Required Connectors** | [QCryptonPQCScanner](../connectors/qcryptonpqcscanner.md) |
+| **Required Connectors** | [QCryptonPQCScannerCCPDefinition](../connectors/qcryptonpqcscannerccpdefinition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/QCryptonPQCScanner/Analytic%20Rules/AppServiceLegacyTLS.yaml) |
 
 ## Tables Used
@@ -27,7 +27,7 @@ This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`PQReadiness_CL`](../tables/pqreadiness-cl.md) | ? | ✓ | ? |
+| [`PQReadiness_CL`](../tables/pqreadiness-cl.md) | ✗ | ✓ | ✗ |
 
 ---
 

@@ -8,9 +8,9 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✗ No |
+| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
+| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -27,14 +27,14 @@
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
-| CreatedOn | string |  |
-| DeletedOn | string |  |
-| GrantedBy | string |  |
-| GrantedTo | string |  |
-| GranteeName | string |  |
-| Role | string |  |
+| CreatedOn | string | Time the role was granted to the user. |
+| DeletedOn | string | Time the role grant was revoked, if it is no longer active. |
+| GrantedBy | string | Role that issued the grant. |
+| GrantedTo | string | Type of grantee receiving the role, which is USER for these records. |
+| GranteeName | string | User that received the role. |
+| Role | string | Role granted to the user. |
 | SnowflakeAccountIdentifier | string | Snowflake account identifier configured for this connection; hard-coded on every record so it can be differentiated. |
-| TimeGenerated | datetime |  |
+| TimeGenerated | datetime | Time the record was ingested into the workspace; set by the data collection rule at ingestion, not the Snowflake event time. |
 
 ## Schema References
 

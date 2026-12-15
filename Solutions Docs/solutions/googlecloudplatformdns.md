@@ -16,9 +16,10 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com/](https://support.microsoft.com/) |
 | **Categories** | Cloud Provider,Networking |
-| **Version** | 3.0.1 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-07-07 |
+| **Last Updated** | 2026-12-11 |
 | **Solution Folder** | [GoogleCloudPlatformDNS](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/GoogleCloudPlatformDNS) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-gcpdns) · Rating: ★☆☆☆☆ 1.0/5 (1 ratings) · Popularity: ⚪ Very Low (0%) |
 
@@ -120,8 +121,9 @@ This solution includes **23 content item(s)**:
 
 ## Release Notes
 
-**Version** | **Date Modified (DD-MM-YYYY)**| **ChangeHistory**                                                                         |
+| **Version** | **Date Modified (DD-MM-YYYY)** | **Change History** |
 |------------|-------------------------------|-------------------------------------------------------------------------------------------|
+| 3.2.2      | 28-10-2026                    | Added Defender XDR analytics detections and workbooks for Google Cloud Platform DNS.      |
 | 3.0.5      | 29-07-2025                    | Removed Deprecated **Data Connector**. | 
 | 3.0.4      | 26-06-2025                    | Moving **CCF Connector** - *Google Cloud Platform DNS* from Public preview to GA.         |
 | 3.0.3      | 09-05-2025                    | Implemented Standard table Functionality to **CCF Connector** - *Google Cloud Platform DNS*.   |

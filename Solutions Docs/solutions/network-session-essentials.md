@@ -16,12 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Network |
-| **Version** | 3.2.2 |
+| **Version** | 3.2.4 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-11-11 |
-| **Last Updated** | 2026-10-29 |
+| **Last Updated** | 2026-11-11 |
 | **Solution Folder** | [Network Session Essentials](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Network%20Session%20Essentials) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-networksession) · Popularity: 🔵 Medium (69%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-networksession) · Popularity: ⚪ Very Low (0%) |
 | **Pre-requisites** | [Amazon Web Services](amazon-web-services.md), [Azure Firewall](azure-firewall.md), [Azure Network Security Groups](azure-network-security-groups.md), [Check Point](check-point.md), [CiscoASA](ciscoasa.md), [CiscoMeraki](ciscomeraki.md), [Corelight](corelight.md), [Fortinet FortiGate Next-Generation Firewall connector for Microsoft Sentinel](fortinet-fortigate-next-generation-firewall-connector-for-microsoft-sentinel.md), [IoTOTThreatMonitoringwithDefenderforIoT](iototthreatmonitoringwithdefenderforiot.md), [Microsoft Defender for Cloud](microsoft-defender-for-cloud.md), [Microsoft Sysmon For Linux](microsoft-sysmon-for-linux.md), [Windows Firewall](windows-firewall.md), [PaloAlto-PAN-OS](paloalto-pan-os.md), [Vectra AI Stream](vectra-ai-stream.md), [Watchguard Firebox](watchguard-firebox.md), zscaler1579058425289.zscaler_internet_access_mss, [IllumioSaaS](illumiosaas.md) |
 
 [Network Session Essentials](https://learn.microsoft.com/azure/sentinel/domain-based-essential-solutions) is a [domain solution](https://learn.microsoft.com/azure/sentinel/sentinel-solutions-catalog#domain-solutions) and does not include any data connectors. The content in this solution requires one of the product solutions below , as well as any other connector or data source normalized to the [ASIM](https://aka.ms/AboutASIM).
@@ -236,6 +236,8 @@ This solution includes **40 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                    |
 |-------------|--------------------------------|-----------------------------------------------------------------------|
+| 3.2.4       | 09-11-2026                     | Consolidated conditional `_Im_NetworkSession` union branches in **Analytic Rules** (`AnomalyFoundInNetworkSessionTraffic`, `DetectPortMisuseByAnomalyBasedDetection`) and **Hunting Query** (`DetectPortMisuseByAnomalyHunting`) into a single `_Im_NetworkSession` lookup filtered by `directLookback` to resolve Kusto `CRT0013` semantic pass visitor limit errors. |
+| 3.2.3       | 09-11-2026                     | Updated **Parser** `NetworkSessionEssentialsCustomParser` to include a fallback empty schema when optional custom summary tables are not present in the workspace. |
 | 3.2.2       | 25-10-2026                     | Added 6 Microsoft Defender XDR custom detections for ASIM Network Session analytics rules and packaged V3.1 solution. |
 | 3.0.13      | 16-09-2026                     | Added  NetworkSessionEssentialsCustomParser to parse and normalize the tables used in dependent Security Content. Updated Workbooks and Analytic rules to use parser. |
 | 3.0.12      | 02-09-2026                     | Added **Summarize Data for Network Session Essentials using log ingestion API** Playbook |

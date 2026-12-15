@@ -18,6 +18,7 @@
 - [Schema References](#schema-references)
 - [Solutions](#solutions)
 - [Connectors](#connectors)
+- [Content Items](#content-items-using-this-table)
 
 ## Schema (28 columns)
 
@@ -75,6 +76,16 @@ This table is ingested by the following connectors:
 | [Akamai Guardicore](../connectors/akamaiguardicore.md) |  |
 
 ---
+
+## Content Items Using This Table (1)
+
+### Workbooks (1)
+
+**In solution [Akamai Guardicore](../solutions/akamai-guardicore.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [GuardicoreInfo](../content/akamai-guardicore-guardicoreinfo-922f455f.md) |  |
 
 ---
 

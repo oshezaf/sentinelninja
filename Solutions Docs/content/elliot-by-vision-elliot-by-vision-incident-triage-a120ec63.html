@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elliot by Vision - Incident Triage &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="elliot-by-vision---incident-triage">Elliot by Vision - Incident Triage</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<p>Runs on incident creation (or manually from an incident). Sends the incident to Elliot, Vision's AI analyst, for a triage verdict (True Positive / False Positive / Needs Review with confidence and explanation) and, in parallel, pulls the Vision intelligence profile of every public IP and domain entity. Posts one comment on the incident: Elliot's verdict, the infrastructure assessment, recommended next step, coverage, infrastructure role and risk evidence per entity, and a link to the incident in</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Playbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/elliot-by-vision.html">Elliot by Vision</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Elliot%20by%20Vision/Playbooks/Elliot-Triage/azuredeploy.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="logic-app-connectors">Logic App Connectors</h2>
+<p>This playbook uses <strong>2</strong> Logic App connectors / built-in actions:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector / Action</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:center">Connections</th>
+  <th style="text-align:center">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a></td>
+  <td style="text-align:left">Managed</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">3</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../logic-apps/builtin-http.html"><code>http</code></a></td>
+  <td style="text-align:left">Built-in</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">25</td>
+</tr>
+</tbody>
+</table>
+<details><summary>Action parameters (URLs, paths, function IDs)</summary>
+
+<h4 id="azuresentinel"><a href="../logic-apps/managed-azuresentinel.html"><code>azuresentinel</code></a> (Managed)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Entities_-_Get_IPs</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/entities/ip</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Entities_-_Get_DNS</td>
+  <td style="text-align:left">post</td>
+  <td style="text-align:left"><code>/entities/dnsresolution</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">Update_incident_-_Severity</td>
+  <td style="text-align:left">put</td>
+  <td style="text-align:left"><code>/Incidents</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<h4 id="http"><a href="../logic-apps/builtin-http.html"><code>http</code></a> (Built-in)</h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Action</th>
+  <th style="text-align:left">Method</th>
+  <th style="text-align:left">Endpoint</th>
+  <th style="text-align:left">Other</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">HTTP_Get_Current_Incident</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Get_Incident_Entities</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}/entities?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Get_Watchlist_Items_More</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@variables('WatchlistNext')</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Get_Watchlist_Items</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{substring(triggerBody()?['object']?['id'], 0, indexOf(triggerBody()?['object']?['id'], '/incidents/'))}/watchlists/VisionInfrastructureContext/watchlistItems?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Get_IP_Profile</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('VisionBaseUrl')}/ip/@{encodeUriComponent(toLower(trim(items('For_each_IP')?['Address'])))}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Get_Domain_Profile</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('VisionBaseUrl')}/domain/@{encodeUriComponent(items('For_each_Domain')?['DomainName'])}</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Get_Comments_For_Triage</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}/comments?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Elliot_Triage</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@{parameters('VisionBaseUrl')}/elliot/triage?platform=ms_sentinel</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Publish_Assessment</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@parameters('EvidenceIngestUrl')</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Get_Existing_Comments</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}/comments?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Get_Incident_Pre_Comment</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Put_Comment</td>
+  <td style="text-align:left">PUT</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}/comments/@{guid()}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Get_Incident</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Put_Incident_Labels</td>
+  <td style="text-align:left">PUT</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Get_Incident_Retry</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Put_Incident_Labels_Retry</td>
+  <td style="text-align:left">PUT</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Get_Incident_Failed</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Put_Incident_Labels_Failed</td>
+  <td style="text-align:left">PUT</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Get_Incident_Retry_Failed</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Put_Incident_Labels_Retry_Failed</td>
+  <td style="text-align:left">PUT</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Get_Incident_Skipped</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Put_Incident_Labels_Skipped</td>
+  <td style="text-align:left">PUT</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Get_Incident_Retry_Skipped</td>
+  <td style="text-align:left">GET</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Put_Incident_Labels_Retry_Skipped</td>
+  <td style="text-align:left">PUT</td>
+  <td style="text-align:left"><code>@{parameters('ArmBaseUrl')}@{triggerBody()?['object']?['id']}?api-version=2024-03-01</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+<tr>
+  <td style="text-align:left">HTTP_Publish_Run</td>
+  <td style="text-align:left">POST</td>
+  <td style="text-align:left"><code>@parameters('EvidenceIngestUrl')</code></td>
+  <td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Elliot%20by%20Vision/Playbooks/Elliot-Triage/readme.md">Elliot-Triage/readme.md</a></em></p>
+</blockquote>
+<h1 id="elliot-triage">Elliot-Triage</h1>
+<p>Sends every new Microsoft Sentinel incident to Elliot, Vision's AI analyst, for a triage verdict, labels the incident with the verdict and the infrastructure class behind it, and writes a dated assessment comment with an entity table and a link to the incident in Elliot.</p>
+<h2 id="quick-deployment">Quick Deployment</h2>
+<p>Set <code>SentinelWorkspaceName</code> to your workspace (in this playbook's resource group) and the template also grants the playbook's managed identity Microsoft Sentinel Responder on the workspace and creates the two automation rules that run the playbook: when an incident is created and when alerts are added to it.</p>
+<p><a href="https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FAzure-Sentinel%2Fmaster%2FSolutions%2FElliot%20by%20Vision%2FPlaybooks%2FElliot-Triage%2Fazuredeploy.json"><img src="https://aka.ms/deploytoazurebutton" alt="Deploy to Azure" /></a>
+<a href="https://portal.azure.us/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FAzure-Sentinel%2Fmaster%2FSolutions%2FElliot%20by%20Vision%2FPlaybooks%2FElliot-Triage%2Fazuredeploy.json"><img src="https://aka.ms/deploytoazuregovbutton" alt="Deploy to Azure Gov" /></a></p>
+<h2 id="prerequisites">Prerequisites</h2>
+<ol>
+<li>A Vision API key (https://www.vision.security). The key is stored as a secure workflow parameter; every call that carries it has secure inputs and outputs, so it never appears in run history.</li>
+<li>A Microsoft Sentinel workspace and permission to assign roles on it (Owner or User Access Administrator) for the post-deployment steps.</li>
+</ol>
+<h2 id="post-deployment">Post-deployment</h2>
+<ol>
+<li>Make sure Microsoft Sentinel may run playbooks in this resource group: Microsoft Sentinel &gt; Settings &gt; Playbook permissions (the Azure Security Insights service principal receives Microsoft Sentinel Automation Contributor).</li>
+<li>Without <code>SentinelWorkspaceName</code> (or with <code>GrantSentinelResponder</code> false): grant the playbook's system-assigned managed identity the <strong>Microsoft Sentinel Responder</strong> role on the workspace, under the workspace's Access control (IAM), not the Logic App's; and create the automation rules yourself: <strong>When incident is created</strong>, action <strong>Run playbook</strong>, this playbook, plus a second rule on <strong>When incident is updated</strong> (alerts added).</li>
+<li>Open a new incident: the labels (for example <code>Vision: C2 (Sliver)</code>, <code>Vision: True positive (high)</code>) and the Elliot comment appear within about a minute. In the Defender portal the comment is under Activities; in the Azure portal under Activity log.</li>
+</ol>
+<h2 id="what-the-playbook-writes">What the playbook writes</h2>
+<ul>
+<li>Labels: one verdict label <code>Vision: &lt;True positive | False positive | Needs review&gt; (&lt;low | moderate | high&gt;)</code> and up to two infrastructure class labels with the real name: <code>Vision: C2 (Sliver)</code>, <code>Vision: Exploit attempts (&lt;CVE or product&gt;)</code>, <code>Vision: Noisy scanner (&lt;scanner&gt;)</code>, <code>Vision: Scanner</code>, <code>Vision: Tor exit</code>, <code>Vision: Anonymizer (&lt;vendor&gt;)</code>, <code>Vision: Residential proxy (&lt;provider&gt;)</code>, <code>Vision: Datacenter proxy (&lt;vendor&gt;)</code>, <code>Vision: Halo (&lt;owner&gt;)</code>, <code>Vision: High-risk (&lt;owner&gt;)</code>, <code>Vision: High-risk domain</code>, <code>Vision: Approved exception</code>. When nothing can be assessed: <code>Vision: Nothing to assess</code>; when Elliot cannot be reached: <code>Vision: Elliot unavailable</code>.</li>
+<li>Identity data is reduced before the triage request (masking has limits, see the install guide): identity entities (Account, Mailbox, MailMessage, SubmissionMail) are sent without names, UPNs, e-mail addresses or directory ids and carry a stable reference instead; the owner is reduced to &quot;assigned&quot;, comment authors to &quot;analyst&quot; / &quot;automation&quot;; every identity value the incident knows is masked wherever it appears in the request, as written, in lower case and in upper case (a value with quotes, backslashes or line breaks included). The masking works inside the text values of the request only: each value that contains an identity is decoded, the identity replaced and the value encoded again, so field names, numbers, booleans and the structure of the request are never changed. Limits: up to 150 identities per incident, values of 4 or more characters; plain numbers are left alone.</li>
+<li>One comment per run (incident created, alerts added, manual Run playbook), each a dated assessment that stays on the incident: the verdict and confidence, Elliot's explanation, a table with one row per public IP or domain entity (entity, class, risk, owner, role and observation dates), the local outcome and the next step, and <strong>Open in Elliot</strong> (the incident in Elliot, by its Microsoft Sentinel incident id). Re-assessments see the earlier assessments, so the comments form a timeline. The playbook never closes an incident and never changes severity unless <code>ChangeSeverity</code> is set to true.</li>
+<li>Eight incidents are assessed at a time per workspace; a larger burst queues (up to 100 waiting) and is worked through at that rate.</li>
+</ul>
+<h2 id="parameters">Parameters</h2>
+<table>
+<thead>
+<tr>
+  <th>Parameter</th>
+  <th>Default</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>PlaybookName</code></td>
+  <td><code>Elliot-Triage</code></td>
+  <td>the comment author reads &quot;playbook - Elliot-Triage&quot;</td>
+</tr>
+<tr>
+  <td><code>VisionApiKey</code></td>
+  <td>-</td>
+  <td>securestring</td>
+</tr>
+</tbody>
+</table>
+<p><em>[Content truncated...]</em></p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="playbooks.html">Back to Playbooks</a> · <a href="../solutions/elliot-by-vision.html">Back to Elliot by Vision</a></p>
+
+</div>
+
+</body>
+</html>

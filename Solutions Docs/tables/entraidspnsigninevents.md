@@ -33,7 +33,7 @@ Microsoft Entra service principal and managed identity sign-ins
 | City | string | City where the account user is located |
 | CorrelationId | string | Unique identifier of the sign-in event |
 | Country | string | Two-letter code indicating the country/region where the client IP address is geolocated |
-| ErrorCode | int | Contains the error code if a sign-in error occurs. To find a description of a specific error code, visithttps://aka.ms/AADsigninsErrorCodes. |
+| ErrorCode | int | Contains the error code if a sign-in error occurs. To find a description of a specific error code, visit https://aka.ms/AADsigninsErrorCodes. |
 | GatewayJA4 | string | JA4 fingerprint derived from the TLS Client Hello request that identifies the client's TLS configuration |
 | IPAddress | string | IP address assigned to the endpoint and used during related network communications |
 | IsConfidentialClient | boolean | Indicates whether the sign-in was performed by a confidential client application |

@@ -14,11 +14,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Network |
-| **Version** | 3.0.2 |
-| **Author** | Microsoft |
+| **Version** | 3.2.2 |
+| **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-05-16 |
+| **Last Updated** | 2026-11-04 |
 | **Solution Folder** | [Symantec VIP](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Symantec%20VIP) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-symantecvip) · Popularity: 🟡 Low (36%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-symantecvip) · Popularity: ⚪ Very Low (0%) |
 | **Pre-requisites** | [Syslog](syslog.md) |
 
 The [Symantec VIP](https://vip.symantec.com/) solution for Microsoft Sentinel enables you to ingest Symantec VIP's authentication logs into Microsoft Sentinel.
@@ -96,10 +97,10 @@ This solution includes **4 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                             |
 |-------------|--------------------------------|------------------------------------------------|
+| 3.2.2       | 28-10-2026                     | Migrated **Analytic Rules** and **Workbooks** to Defender XDR and repackaged with V3.1. |
 | 3.0.2       | 20-01-2025                     | Removed Custom Entity mappings from **Analytic rules**          |
 | 3.0.1       | 31-12-2024                     | Removed Deprecated **Data connector**          |
-| 3.0.0       | 01-08-2024                     | Update **Parser** as part of Syslog migration  |
-|             |                                | Deprecating data connectors                    |
+| 3.0.0       | 01-08-2024                     | Update **Parser** as part of Syslog migration and deprecate **Data connectors** |
 
 ---
 

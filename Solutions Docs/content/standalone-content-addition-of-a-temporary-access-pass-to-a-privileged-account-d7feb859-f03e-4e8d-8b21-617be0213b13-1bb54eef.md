@@ -6,7 +6,7 @@
 
 ---
 
-'Detects when a Temporary Access Pass (TAP) is created for a Privileged Account.   A Temporary Access Pass is a time-limited passcode issued by an admin that satisfies strong authentication requirements and can be used to onboard other authentication methods, including Passwordless ones such as Microsoft Authenticator or even Windows Hello.   A threat actor could use a TAP to register a new authentication method to maintain persistance to an account.   Review any TAP creations to ensure they wer
+'Detects when a Temporary Access Pass (TAP) is created for a Privileged Account.   A Temporary Access Pass is a time-limited passcode issued by an admin that satisfies strong authentication requirements and can be used to onboard other authentication methods, including Passwordless ones such as Microsoft Authenticator or even Windows Hello.   A threat actor could use a TAP to register a new authentication method to maintain persistence to an account.   Review any TAP creations to ensure they wer
 
 | Attribute | Value |
 |:----------|:------|

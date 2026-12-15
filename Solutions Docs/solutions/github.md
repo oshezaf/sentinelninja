@@ -21,7 +21,7 @@
 | **First Published** | 2021-10-18 |
 | **Last Updated** | 2026-10-29 |
 | **Solution Folder** | [GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/GitHub) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/microsoftcorporation1622712991604.sentinel4github) · Rating: ★★☆☆☆ 2.3/5 (3 ratings) · Popularity: 🔵 Medium (77%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/microsoftcorporation1622712991604.sentinel4github) · Rating: ★★☆☆☆ 2.3/5 (3 ratings) · Popularity: 🟡 Low (22%) |
 
 The [GitHub](https://github.com/) Enterprise Audit Log solution for Microsoft Sentinel enables you to ingest GitHub Audit Logs into Microsoft Sentinel using the GitHub Enterprise Audit Log API, to view the data in Workbooks, query it to create custom alerts, and improve your investigation process. The solution also includes 13 XDR Detection rules for Microsoft Defender XDR.
 

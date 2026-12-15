@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SonicWall Cloud Secure Edge &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#solutions" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="sonicwall-cloud-secure-edge">SonicWall Cloud Secure Edge</h1>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/sonicwall_logo.svg" alt="SonicWall Cloud Secure Edge Logo" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">SonicWall</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Tier</strong></td>
+  <td style="text-align:left">Partner</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Link</strong></td>
+  <td style="text-align:left"><a href="https://www.sonicwall.com/support">https://www.sonicwall.com/support</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Categories</strong></td>
+  <td style="text-align:left">Security - Network,Identity</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">3.1.0</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Author</strong></td>
+  <td style="text-align:left">SonicWall</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>First Published</strong></td>
+  <td style="text-align:left">2026-11-17</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Last Updated</strong></td>
+  <td style="text-align:left">2026-11-26</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution Folder</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SonicWall%20Cloud%20Secure%20Edge">SonicWall Cloud Secure Edge</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Marketplace</strong></td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/sonicwall-inc.azure-sentinel-solution-sonicwall-cse">Azure Marketplace</a> · Popularity: ⚪ Very Low (3%)</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="https://www.sonicwall.com/products/cloud-secure-edge">SonicWall Cloud Secure Edge</a> (CSE) solution ingests CSE events into Microsoft Sentinel through the CSE events API, and includes a parser, a workbook, analytic rules, and hunting queries for CSE sign-ins, private access, device trust, and Internet Access.</p>
+<p><strong>Underlying Microsoft Technologies used:</strong></p>
+<p>This solution takes a dependency on the following technologies, and some of these dependencies either may be in <a href="https://azure.microsoft.com/support/legal/preview-supplemental-terms/">Preview</a> state or might result in additional ingestion or operational costs:</p>
+<p>a. <a href="https://learn.microsoft.com/azure/sentinel/create-codeless-connector">Codeless Connector Framework</a></p>
+<p>b. <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Logs Ingestion API</a></p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#content-items">Content Items</a></li>
+</ul>
+<h2 id="data-connectors">Data Connectors</h2>
+<p>This solution provides <strong>1 data connector(s)</strong>:</p>
+<ul>
+<li><a href="../connectors/sonicwallcseevents.html">SonicWall Cloud Secure Edge Events</a></li>
+</ul>
+<h2 id="tables-used">Tables Used</h2>
+<p>This solution uses <strong>2 table(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+  <td><a href="../connectors/sonicwallcseevents.html">SonicWall Cloud Secure Edge Events</a></td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/sentinelhealth.html"><code>SentinelHealth</code></a></td>
+  <td>-</td>
+  <td>Analytics</td>
+</tr>
+</tbody>
+</table>
+<h2 id="content-items">Content Items</h2>
+<p>This solution includes <strong>16 content item(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Type</th>
+  <th style="text-align:left">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">7</td>
+</tr>
+<tr>
+  <td style="text-align:left">Hunting Queries</td>
+  <td style="text-align:left">7</td>
+</tr>
+<tr>
+  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Parsers</td>
+  <td style="text-align:left">1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="analytic-rules">Analytic Rules</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Severity</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwall-cse-device-trust-level-dropped-to-alwaysdeny-2dafed9a-a8ea-4696-82ac-63ec6e5a3dab-92fed04a.html">SonicWall CSE - Device trust level dropped to AlwaysDeny</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">DefenseEvasion</td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwall-cse-event-connector-failing-to-fetch-data-deb9b2cb-3ada-4276-bf1f-b2e3de3adb01-4e0abf45.html">SonicWall CSE - Event connector failing to fetch data</a></td>
+  <td style="text-align:left">High</td>
+  <td style="text-align:left">DefenseEvasion</td>
+  <td style="text-align:left"><a href="../tables/sentinelhealth.html"><code>SentinelHealth</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwall-cse-failed-command-center-admin-login-efeba9d3-9f43-47b5-8fff-be22e0c62208-aa2df388.html">SonicWall CSE - Failed Command Center admin login</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CredentialAccess, InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwall-cse-malware-download-blocked-8d46a42e-41a7-4f62-8708-57a89f5918da-a329bbbb.html">SonicWall CSE - Malware download blocked</a></td>
+  <td style="text-align:left">High</td>
+  <td style="text-align:left">Execution, InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwall-cse-no-events-ingested-3b4df6eb-ad70-4896-a82d-07d27b22f6e8-0fd2b9bd.html">SonicWall CSE - No events ingested</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">DefenseEvasion</td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwall-cse-repeated-access-denials-for-one-user-9bcdb741-9d3d-485d-a6f2-e227c2c1d881-4a42a400.html">SonicWall CSE - Repeated access denials for one user</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">InitialAccess, Discovery</td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwall-cse-sign-in-from-a-new-country-for-a-user-503ad035-2d18-43d5-b059-3ab2e1551707-834d6946.html">SonicWall CSE - Sign-in from a new country for a user</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="hunting-queries">Hunting Queries</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwall-cse-device-registrations-4dbfdb29-3b0d-4d65-8c9f-108d5b2e6c87-49e3f0bb.html">SonicWall CSE - Device registrations</a></td>
+  <td style="text-align:left">Persistence</td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwall-cse-internet-access-blocks-per-user-9e3e97b0-450b-4914-ac6d-a9639bf53360-c7521646.html">SonicWall CSE - Internet Access blocks per user</a></td>
+  <td style="text-align:left">CommandAndControl, InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwall-cse-new-users-0339edc9-58d5-4496-8c99-9d9af67ad89c-46c18f7d.html">SonicWall CSE - New users</a></td>
+  <td style="text-align:left">InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwall-cse-private-services-accessed-per-user-85d79a75-92e8-47d3-bef3-b93616f8fb8d-1acbe1a8.html">SonicWall CSE - Private services accessed per user</a></td>
+  <td style="text-align:left">Discovery, LateralMovement</td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwall-cse-service-tunnel-sessions-per-user-c1d2b481-cf60-45bc-963d-d820c876e33d-7b8300ea.html">SonicWall CSE - Service Tunnel sessions per user</a></td>
+  <td style="text-align:left">InitialAccess, Persistence</td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwall-cse-sign-in-locations-per-user-c2fd48a8-dfb3-439d-8fa8-d3ade70b92a1-92ccea12.html">SonicWall CSE - Sign-in locations per user</a></td>
+  <td style="text-align:left">InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwall-cse-top-sources-of-denials-747c46b5-9183-4672-af58-dfddbd7d879c-fe3d32fc.html">SonicWall CSE - Top sources of denials</a></td>
+  <td style="text-align:left">InitialAccess, CredentialAccess</td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="workbooks">Workbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/sonicwall-cloud-secure-edge-sonicwallcseevents-8dfda6af.html">SonicWallCSEEvents</a></td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="parsers">Parsers</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../parsers/cseevents.html">CSEEvents</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/cseevents-cl.html"><code>CSEEvents_CL</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-notes">Release Notes</h2>
+<table>
+<thead>
+<tr>
+  <th><strong>Version</strong></th>
+  <th><strong>Date Modified (DD-MM-YYYY)</strong></th>
+  <th><strong>Change History</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>3.1.0</td>
+  <td>01-12-2026</td>
+  <td>Connector reads events from the new CSE API response format (data.events); reconnect the connector after upgrading. Records with no event ID are no longer stored. Connector no longer in preview. Workbook 1.3.0, a new hunting query, and two updated analytic rules.</td>
+</tr>
+<tr>
+  <td>3.0.0</td>
+  <td>17-11-2026</td>
+  <td>Initial solution release: CCF connector, CSEEvents parser, workbook, 7 analytic rules, and 6 hunting queries.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+
+</div>
+
+</body>
+</html>

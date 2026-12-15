@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PQCProxyCL &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+<link href="https://cdn.datatables.net/1.13.8/css/dataTables.bootstrap5.min.css" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#tables" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="pqcproxy_cl">PQCProxy_CL</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#tables">Back to Tables Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Supports Transformations</strong></td>
+  <td style="text-align:left">✗ No</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Ingestion API Supported</strong></td>
+  <td style="text-align:left">✓ Yes</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Lake-Only Ingestion</strong></td>
+  <td style="text-align:left">✗ No (<a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference">source</a>)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#schema">Schema</a></li>
+<li><a href="#schema-references">Schema References</a></li>
+<li><a href="#solutions">Solutions</a></li>
+<li><a href="#connectors">Connectors</a></li>
+<li><a href="#content-items-using-this-table">Content Items</a></li>
+</ul>
+<h2 id="schema">Schema (16 columns)</h2>
+<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/QCryptonPQCProxy%5CData%20Connectors%5CQCryptonPQCProxy_CCF/PQCProxy_Table.json">Connector definition</a></p>
+<table id="schema-table">
+<thead>
+<tr>
+  <th style="text-align:left">Column Name</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">CertExpiryDays</td>
+  <td style="text-align:left">real</td>
+  <td style="text-align:left">Days until the served certificate expires. Null for non-cert events.</td>
+</tr>
+<tr>
+  <td style="text-align:left">CertPath</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Path to the TLS certificate served by the proxy.</td>
+</tr>
+<tr>
+  <td style="text-align:left">CipherSuite</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Negotiated TLS 1.3 cipher suite (e.g., TLS_AES_256_GCM_SHA384).</td>
+</tr>
+<tr>
+  <td style="text-align:left">ClientIP</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Remote IP address of the connecting client.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ErrorMessage</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Error details for tls_error and upstream_error events.</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Type of event: handshake, downgrade, cert_expiry, tls_error, upstream_error.</td>
+</tr>
+<tr>
+  <td style="text-align:left">HttpStatus</td>
+  <td style="text-align:left">int</td>
+  <td style="text-align:left">HTTP response status code. 0 for non-HTTP events.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Metadata</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">JSON metadata: {version, pqcGroups, protocol, serverProtocol}.</td>
+</tr>
+<tr>
+  <td style="text-align:left">NegotiatedGroup</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">TLS key exchange group negotiated (e.g., X25519MLKEM768, X25519, P-256).</td>
+</tr>
+<tr>
+  <td style="text-align:left">OfferedGroups</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Colon-separated list of key exchange groups offered by the client.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ProxyHost</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Hostname or IP where the PQC Proxy is running.</td>
+</tr>
+<tr>
+  <td style="text-align:left">ProxyInstanceId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Unique identifier for the PQC Proxy instance.</td>
+</tr>
+<tr>
+  <td style="text-align:left">QuantumPosture</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">PQC posture of the handshake: pqc-hybrid, classical, or downgraded.</td>
+</tr>
+<tr>
+  <td style="text-align:left">RequestLatencyMs</td>
+  <td style="text-align:left">real</td>
+  <td style="text-align:left">Request round-trip time in milliseconds.</td>
+</tr>
+<tr>
+  <td style="text-align:left">TimeGenerated</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">Timestamp of the event.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UpstreamTarget</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Backend upstream URL the request was proxied to.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="schema-references">Schema References</h2>
+<p>Official Microsoft Learn documentation for field/column information:</p>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference">Data Source Schema Reference</a></li>
+</ul>
+<h2 id="solutions">Solutions (1)</h2>
+<p>This table is used by the following solutions:</p>
+<ul>
+<li><a href="../solutions/qcryptonpqcproxy.html">QCryptonPQCProxy</a></li>
+</ul>
+<h2 id="connectors">Connectors (1)</h2>
+<p>This table is ingested by the following connectors:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../connectors/qcryptonpqcproxyccpdefinition.html">QCrypton PQC Proxy (via Codeless Connector Framework)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="content-items-using-this-table">Content Items Using This Table (8)</h2>
+<h3 id="analytic-rules">Analytic Rules (6)</h3>
+<p><strong>In solution <a href="../solutions/qcryptonpqcproxy.html">QCryptonPQCProxy</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-high-percentage-of-clients-connecting-without-pqc-support-47a5a834-60f3-4a3f-ac03-dc9c77dfde9b-82dc1558.html">High percentage of clients connecting without PQC support</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-pqc-proxy-certificate-expiring-within-30-days-e751b3fa-9425-498d-8712-8c328bfb6cec-2f82519a.html">PQC Proxy certificate expiring within 30 days</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-pqc-proxy-certificate-expiring-within-7-days-immediate-renewal-required-cda7c17a-6453-48de-9437-43ac9f15ef32-7f5eddb6.html">PQC Proxy certificate expiring within 7 days - immediate renewal required</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-pqc-downgrade-detected-client-offered-hybrid-but-classical-was-negotiated-b52ab49e-5c30-46e7-ad04-b9293602a6aa-5e9b1118.html">PQC downgrade detected - client offered hybrid but classical was negotiated</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-tls-handshake-failure-spike-on-pqc-proxy-a1b0d0b5-3731-4e41-ad1e-b8fd9db4a764-7d0abb68.html">TLS handshake failure spike on PQC Proxy</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-upstream-backend-connection-failures-on-pqc-proxy-c0e503d8-766c-4201-bf3b-c9101278707e-6d113f23.html">Upstream backend connection failures on PQC Proxy</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="workbooks">Workbooks (2)</h3>
+<p><strong>In solution <a href="../solutions/qcryptonpqcproxy.html">QCryptonPQCProxy</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/qcryptonpqcproxy-qcryptonpqcproxyposture-4c4e32d4.html">QCryptonPQCProxyPosture</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>GitHub Only:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-qcryptonpqcproxyposture-47eacd20.html">QCryptonPQCProxyPosture</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#tables">Back to Tables Index</a></p>
+
+</div>
+<script>
+$(function() {
+    var t = $('#schema-table');
+    if (!t.length) return;
+    // Add filter row to thead
+    var hdr = t.find('thead');
+    var cols = hdr.find('tr:first th').length;
+    var fr = $('<tr class="filters"></tr>');
+    for (var i = 0; i < cols; i++) fr.append('<th><input type="text" placeholder="Filter…"></th>');
+    hdr.append(fr);
+    // Init DataTable
+    var dt = t.DataTable({
+        paging: false,
+        info: true,
+        orderCellsTop: true,
+        dom: 'frti',
+    });
+    // Per-column filter
+    hdr.find('tr.filters input').each(function(i) {
+        $(this).on('keyup change', function() {
+            dt.column(i).search(this.value).draw();
+        });
+    });
+});
+</script>
+</body>
+</html>

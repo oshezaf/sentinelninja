@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.0.3</td>
+  <td style="text-align:left">3.0.4</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -59,12 +59,16 @@
   <td style="text-align:left">2025-01-15</td>
 </tr>
 <tr>
+  <td style="text-align:left"><strong>Last Updated</strong></td>
+  <td style="text-align:left">2026-12-09</td>
+</tr>
+<tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
   <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Samsung%20Knox%20Asset%20Intelligence">Samsung Knox Asset Intelligence</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/samsungelectronics1632791654245.azure-sentinel-solution-samsung-knox-kai">Azure Marketplace</a> · Rating: ★★★★★ 5.0/5 (2 ratings) · Popularity: 🔵 Medium (73%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/samsungelectronics1632791654245.azure-sentinel-solution-samsung-knox-kai">Azure Marketplace</a> · Rating: ★★★★★ 5.0/5 (2 ratings) · Popularity: ⚪ Very Low (0%)</td>
 </tr>
 </tbody>
 </table>
@@ -81,7 +85,7 @@
 <li><a href="../connectors/samsungdcdefinition.html">Samsung Knox Asset Intelligence</a></li>
 </ul>
 <h2 id="tables-used">Tables Used</h2>
-<p>This solution uses <strong>6 table(s)</strong>:</p>
+<p>This solution uses <strong>7 table(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -92,9 +96,14 @@
 </thead>
 <tbody>
 <tr>
+  <td><a href="../tables/intunedevices.html"><code>IntuneDevices</code></a></td>
+  <td>-</td>
+  <td>Analytics</td>
+</tr>
+<tr>
   <td><a href="../tables/samsung-knox-application-cl.html"><code>Samsung_Knox_Application_CL</code></a></td>
   <td><a href="../connectors/samsungdcdefinition.html">Samsung Knox Asset Intelligence</a></td>
-  <td>Workbooks</td>
+  <td>Analytics, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/samsung-knox-audit-cl.html"><code>Samsung_Knox_Audit_CL</code></a></td>
@@ -124,7 +133,7 @@
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>8 content item(s)</strong>:</p>
+<p>This solution includes <strong>9 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -135,7 +144,7 @@
 <tbody>
 <tr>
   <td style="text-align:left">Analytic Rules</td>
-  <td style="text-align:left">7</td>
+  <td style="text-align:left">8</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
@@ -185,6 +194,12 @@
   <td style="text-align:left"><a href="../tables/samsung-knox-system-cl.html"><code>Samsung_Knox_System_CL</code></a></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/samsung-knox-asset-intelligence-samsung-knox-potential-multistage-attack-detected-e9c8ebfd-e5bb-4a9e-9858-12907398cf5d-47d39b03.html">Samsung Knox - Potential Multistage Attack Detected</a></td>
+  <td style="text-align:left">High</td>
+  <td style="text-align:left">InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/intunedevices.html"><code>IntuneDevices</code></a><br><a href="../tables/samsung-knox-application-cl.html"><code>Samsung_Knox_Application_CL</code></a><br><a href="../tables/samsung-knox-user-cl.html"><code>Samsung_Knox_User_CL</code></a></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/samsung-knox-asset-intelligence-samsung-knox-security-log-full-events-bf9be360-7f08-48b2-8e9d-ca240c48b404-349fe6fb.html">Samsung Knox - Security Log Full Events</a></td>
   <td style="text-align:left">High</td>
   <td style="text-align:left">-</td>
@@ -223,6 +238,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.0.4</td>
+  <td>16-10-2026</td>
+  <td>Added new <strong>Analytic rule</strong> (Potential Multistage Attack Detected) &amp; Updated <strong>Data Connector</strong> to support new events and columns.</td>
+</tr>
 <tr>
   <td>3.0.2</td>
   <td>25-07-2025</td>

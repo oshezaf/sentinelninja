@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Integration: ESET PROTECT Platform and Microsoft Sentinel SIEM and SOAR &mdash; Solutions Analyzer</title>
+<title>ESET Protect Platform &mdash; Solutions Analyzer</title>
 <link rel="stylesheet" href="../../css/page.css">
 
 </head>
@@ -15,8 +15,7 @@
     </div>
 </nav>
 <div class="doc-content">
-<h1 id="integration-eset-protect-platform-and-microsoft-sentinel-siem-and-soar">Integration: ESET PROTECT Platform and Microsoft Sentinel SIEM and SOAR</h1>
-<p><em>Solution: ESET Protect Platform</em></p>
+<h1 id="eset-protect-platform">ESET Protect Platform</h1>
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/eset-logo.svg" alt="ESET Protect Platform Logo" width="75" height="75">
 
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
@@ -32,15 +31,15 @@
 <tbody>
 <tr>
   <td style="text-align:left"><strong>Publisher</strong></td>
-  <td style="text-align:left">ESET Enterprise Integrations</td>
+  <td style="text-align:left">Microsoft Corporation</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Support Tier</strong></td>
-  <td style="text-align:left">Partner</td>
+  <td style="text-align:left">Microsoft</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Support Link</strong></td>
-  <td style="text-align:left"><a href="https://help.eset.com/eset_connect/en-US/integrations.html">https://help.eset.com/eset_connect/en-US/integrations.html</a></td>
+  <td style="text-align:left"><a href="https://support.microsoft.com">https://support.microsoft.com</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Categories</strong></td>
@@ -48,11 +47,11 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.3.0</td>
+  <td style="text-align:left">3.3.1</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
-  <td style="text-align:left">ESET</td>
+  <td style="text-align:left">Microsoft - support@microsoft.com</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>First Published</strong></td>
@@ -60,7 +59,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2025-06-17</td>
+  <td style="text-align:left">2026-11-25</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -68,7 +67,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/esetresearch1579795941720.eset-protect-platform-solution">Azure Marketplace</a> · Popularity: 🔵 Medium (61%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-eset-protect-platform">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
 </tr>
 </tbody>
 </table>
@@ -157,7 +156,7 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../parsers/esetprotectplatform.html">ESETProtectPlatform</a></td>
-  <td style="text-align:left">Parser for ESET Protect Platform detections. Normalizes data from both the legacy Azure Functions co...</td>
+  <td style="text-align:left">Normalizes ESET Protect Platform detections from the Azure Functions table (IntegrationTable_CL) and...</td>
   <td style="text-align:left"><a href="../tables/integrationtablev2-cl.html"><code>IntegrationTableV2_CL</code></a> <em>(read)</em><br><a href="../tables/integrationtable-cl.html"><code>IntegrationTable_CL</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
@@ -172,6 +171,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.3.1</td>
+  <td>20-11-2026</td>
+  <td>Corrected RestApiPoller delta-token property names and placement for incremental detection and incident ingestion. Transferred solution publisher and support ownership to Microsoft; the CCF connector is in public preview.</td>
+</tr>
 <tr>
   <td>3.3.0</td>
   <td>02-07-2026</td>

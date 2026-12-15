@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ CylusOne via AMA &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#connectors" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="cylusone-via-ama">⚠️ CylusOne via AMA</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Cylus.svg" alt="" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Connector ID</strong></td>
+  <td style="text-align:left"><code>Cylus</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">Cylus</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Used in Solutions</strong></td>
+  <td style="text-align:left"><a href="../solutions/cylus.html">Cylus</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Collection Method</strong></td>
+  <td style="text-align:left"><a href="../methods/ama.html">AMA</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Connector Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cylus/Data%20Connectors/CylusOne_CEF_AMA.json">CylusOne_CEF_AMA.json</a></td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="https://www.cylus.com/">CylusOne</a> data connector ingests Common Event Format (CEF) logs from the CylusOne rail cybersecurity platform into Microsoft Sentinel. CylusOne sends security alerts, audit logs and system health logs. CEF is an industry standard format on top of Syslog messages, used by many security vendors to allow event interoperability. Logs are collected using the Azure Monitor Agent (AMA) via the Microsoft <strong>Common Event Format (CEF) via AMA</strong> solution, which must be installed in your workspace before configuring this connector.</p>
+<p><a href="https://learn.microsoft.com/azure/sentinel/connect-cef-ama">Learn more about the CEF via AMA connector &gt;</a></p>
+<h2 id="tables-ingested">Tables Ingested</h2>
+<p>This connector ingests data into the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:left">Selection Criteria</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+  <td style="text-align:left"><code>DeviceEventCategory == &quot;CylusOneAlert&quot;</code><br><code>DeviceProduct == &quot;CylusOne Platform&quot;</code><br><code>DeviceVendor == &quot;Cylus&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>Tip:</strong> Tables with Ingestion API support allow data ingestion via the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Data Collector API</a>, which also enables custom transformations during ingestion.</p>
+</blockquote>
+<h2 id="permissions">Permissions</h2>
+<p><strong>Resource Provider Permissions:</strong></p>
+<ul>
+<li><strong>Workspace</strong> (Workspace): read and write permissions are required.</li>
+<li><strong>Keys</strong> (Workspace): read permissions to shared keys for the workspace are required. <a href="https://docs.microsoft.com/azure/azure-monitor/platform/agent-windows#obtain-workspace-id-and-key">See the documentation to learn more about workspace keys</a>.</li>
+</ul>
+<p><strong>Custom Permissions:</strong></p>
+<h2 id="setup-instructions">Setup Instructions</h2>
+<blockquote>
+<p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
+</blockquote>
+<p><strong>1. Install the Common Event Format (CEF) via AMA solution</strong></p>
+<p>This connector relies on the Microsoft <strong>Common Event Format (CEF) via AMA</strong> solution to collect CEF data into your workspace using the Azure Monitor Agent. If you have not already installed it, install it from the Microsoft Marketplace. Then create a Data Collection Rule (DCR) to collect CEF logs from your Linux log forwarder.</p>
+<p><a href="https://marketplace.microsoft.com/en-us/product/saas/azuresentinel.azure-sentinel-solution-commoneventformat">Install Common Event Format (CEF) via AMA from Microsoft Marketplace</a></p>
+<p><strong>2. Configure CylusOne to forward CEF logs</strong></p>
+<p>In the CylusOne web console, go to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Library</strong> and click <strong>Add</strong> on the <strong>Sentinel AMA</strong> card. Fill in the form:</p>
+<ol>
+<li><strong>Address</strong>: the IP address or host name of the Linux log forwarder.</li>
+<li><strong>Port</strong>: <strong>514</strong> (default).</li>
+<li><strong>Message format</strong>: <strong>CEF</strong>.</li>
+<li><strong>Protocol</strong>: <strong>TCP/Syslog</strong> or <strong>TLS/Syslog</strong>. For <strong>TLS/Syslog</strong>, add the forwarder's root CA certificate in the <strong>Certificate Management</strong> tab and select it in <strong>Root CA</strong>.</li>
+<li><strong>Content Types</strong>: select <strong>Security Alerts</strong>, <strong>System Health Logs</strong> and <strong>Audit Logs</strong>.</li>
+<li><strong>Integration Name</strong>: enter a name, then click <strong>Confirm</strong>.</li>
+</ol>
+<p>In the <strong>My Integrations</strong> tab, click <strong>Test Integration</strong> to send a test message.</p>
+<p>For help, contact Cylus support at <a href="mailto:support@cylus.com">support@cylus.com</a>.</p>
+<p><strong>3. Validate the connection</strong></p>
+<p>Allow up to 20 minutes for the first events to appear. Run this query to make sure that events arrive:</p>
+<pre><code class="language-kql">CylusOneAlerts
+| take 10
+</code></pre>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+
+</div>
+
+</body>
+</html>

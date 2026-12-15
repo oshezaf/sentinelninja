@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.2.2</td>
+  <td style="text-align:left">3.2.4</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -60,7 +60,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Last Updated</strong></td>
-  <td style="text-align:left">2026-10-29</td>
+  <td style="text-align:left">2026-11-11</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Solution Folder</strong></td>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Marketplace</strong></td>
-  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-networksession">Azure Marketplace</a> · Popularity: 🔵 Medium (69%)</td>
+  <td style="text-align:left"><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-networksession">Azure Marketplace</a> · Popularity: ⚪ Very Low (0%)</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Pre-requisites</strong></td>
@@ -666,6 +666,16 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.2.4</td>
+  <td>09-11-2026</td>
+  <td>Consolidated conditional <code>_Im_NetworkSession</code> union branches in <strong>Analytic Rules</strong> (<code>AnomalyFoundInNetworkSessionTraffic</code>, <code>DetectPortMisuseByAnomalyBasedDetection</code>) and <strong>Hunting Query</strong> (<code>DetectPortMisuseByAnomalyHunting</code>) into a single <code>_Im_NetworkSession</code> lookup filtered by <code>directLookback</code> to resolve Kusto <code>CRT0013</code> semantic pass visitor limit errors.</td>
+</tr>
+<tr>
+  <td>3.2.3</td>
+  <td>09-11-2026</td>
+  <td>Updated <strong>Parser</strong> <code>NetworkSessionEssentialsCustomParser</code> to include a fallback empty schema when optional custom summary tables are not present in the workspace.</td>
+</tr>
 <tr>
   <td>3.2.2</td>
   <td>25-10-2026</td>

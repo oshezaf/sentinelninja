@@ -16,12 +16,12 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://app.any.run/contact-us/](https://app.any.run/contact-us/) |
 | **Categories** | Security - Threat Protection,Security - Automation (SOAR) |
-| **Version** | 3.0.0 |
+| **Version** | 3.0.1 |
 | **Author** | ANY.RUN - techsupport@any.run |
 | **First Published** | 2026-04-27 |
-| **Last Updated** | 2026-10-22 |
+| **Last Updated** | 2026-11-06 |
 | **Solution Folder** | [ANYRUN](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ANYRUN) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/anyrunfzco1780325080395.azure-sentinel-solution-anyrun) · Popularity: 🔵 Medium (61%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/anyrunfzco1780325080395.azure-sentinel-solution-anyrun) · Popularity: 🟡 Low (47%) |
 
 ANY.RUN Malware Sandbox Integration with Microsoft Sentinel. Enrich incidents with sandbox analysis of URLs and files, extract IOCs and automate threat investigation.
 
@@ -133,6 +133,7 @@ This playbook makes the incident enrichment process in Microsoft Sentinel even m
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                     |
 |-------------|--------------------------------|----------------------------------------|
+| 3.0.1       | 02-11-2026                     | Fixed the location issue in Sentinel-FA/azuredeploy.json and updated logos and images in the respective playbook README.md files.|
 | 3.0.0       | 19-10-2026                     | Initial Solution Release.              |
 
 ---

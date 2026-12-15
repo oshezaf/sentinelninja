@@ -6,7 +6,7 @@
 
 ---
 
-This query visualises the daily ammount of users false negative submission by submission type, including phish simulations reported by users.
+This query visualises the daily amount of users false negative submission by submission type, including phish simulations reported by users.
 
 | Attribute | Value |
 |:----------|:------|

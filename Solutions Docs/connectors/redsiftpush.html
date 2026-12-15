@@ -63,7 +63,7 @@
 </tr>
 </tbody>
 </table>
-<p>The <a href="https://redsift.com/">Red Sift</a> connector provides the capability to ingest Red Sift authentication and email forensics events into Microsoft Sentinel using the CCP push model with DCE + DCR.</p>
+<p>The <a href="https://redsift.com/">Red Sift</a> connector provides the capability to ingest Red Sift authentication, email forensics, OnDMARC source fail, API activity and OnDMARC saved view alert events into Microsoft Sentinel using the CCP push model with DCE + DCR.</p>
 <h2 id="tables-ingested">Tables Ingested</h2>
 <p>This connector ingests data into the following tables:</p>
 <table>
@@ -77,6 +77,12 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><a href="../tables/redsiftapiactivity-cl.html"><code>RedSiftApiActivity_CL</code></a></td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../tables/redsiftauth-cl.html"><code>RedSiftAuth_CL</code></a></td>
   <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
@@ -84,6 +90,18 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../tables/redsiftemailforensics-cl.html"><code>RedSiftEmailForensics_CL</code></a></td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/redsiftsavedviewalert-cl.html"><code>RedSiftSavedViewAlert_CL</code></a></td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/redsiftsourcefail-cl.html"><code>RedSiftSourceFail_CL</code></a></td>
   <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
   <td style="text-align:center">✗</td>
@@ -137,6 +155,9 @@ Deploy Red Sift connector resources</p>
 </li>
 <li><strong>Auth Events Stream Name</strong>: <code>Custom-RedSiftAuth</code></li>
 <li><strong>Email Forensics Events Stream Name</strong>: <code>Custom-RedSiftEmailForensics</code></li>
+<li><strong>Source Fail Events Stream Name</strong>: <code>Custom-RedSiftSourceFail</code></li>
+<li><strong>API Activity Events Stream Name</strong>: <code>Custom-RedSiftApiActivity</code></li>
+<li><strong>Saved View Alert Events Stream Name</strong>: <code>Custom-RedSiftSavedViewAlert</code></li>
 </ul>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>

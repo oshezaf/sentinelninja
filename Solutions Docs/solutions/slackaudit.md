@@ -16,12 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Application |
-| **Version** | 3.0.5 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2021-03-24 |
-| **Last Updated** | 2026-06-18 |
+| **Last Updated** | 2026-11-05 |
 | **Solution Folder** | [SlackAudit](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SlackAudit) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-slackaudit) · Popularity: 🔵 Medium (63%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-slackaudit) · Popularity: 🟡 Low (14%) |
 
 The [Slack](https://slack.com/intl/en-in/) Audit solution provides the capability to ingest [Slack Audit Records](https://api.slack.com/admins/audit-logs) events into Microsoft Sentinel through the REST API. Refer to [API documentation](https://api.slack.com/admins/audit-logs-call) for more information.
  
@@ -119,6 +119,7 @@ This solution includes **21 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                 |
 |-------------|--------------------------------|--------------------------------------------------------------------|
+| 3.2.2       | 20-04-2026                     | Migrated **Analytic Rules** and **Workbooks** to **Defender XDR** Custom Detections and Workbooks and packaged with V3.1. |
 | 3.0.6       | 29-05-2025                     | Updated the **Analytic Rules**, **Hunting Queries** and **Workbook** |
 | 3.0.5       | 12-12-2025                     | Updated the **Parser** yaml file. |
 | 3.0.4       | 28-07-2025                     | Removed Deprecated **Data Connector**. |

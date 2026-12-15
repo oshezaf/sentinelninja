@@ -23,6 +23,7 @@ Reference for PowerPlatformAdminActivity table in Azure Monitor Logs.
 - [Schema References](#schema-references)
 - [Additional Information](#additional-information)
 - [Solutions](#solutions)
+- [Connectors](#connectors)
 - [Content Items](#content-items-using-this-table)
 
 ## Schema (19 columns)
@@ -32,7 +33,7 @@ Reference for PowerPlatformAdminActivity table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | ActorName | string | The UPN (User Principal Name) of the user who performed the action (specified in the Operation property) that resulted in the record being logged; for example, my_name@my_domain_name. Note that records for activity performed by system accounts (such as SHAREPOINT\system or NT AUTHORITY\SYSTEM) are also included. In SharePoint, another value display in the UserId property is app@sharepoint. This indicates that the "user" who performed the activity was an application that has the necessary permissions in SharePoint to perform organization-wide actions (such as search a SharePoint site or OneDrive account) on behalf of a user, admin, or service. For more information, see the app@sharepoint user in audit records. |
 | ActorUserId | string | An alternative ID for the user identified in the UserId property. For example, this property is populated with the passport unique ID (PUID) for events performed by users in SharePoint, OneDrive for Business, and Exchange. This property may also specify the same value as the UserID property for events occurring in other services and events performed by system accounts. |
 | ActorUserType | string | The type of user that performed the operation. For example: Admin, System, Application, Service Principal, Guest or Other. |
@@ -45,7 +46,7 @@ Reference for PowerPlatformAdminActivity table in Azure Monitor Logs.
 | PropertyCollection | dynamic | Additional information property bag for the event. |
 | RecordType | string | The type of operation indicated by the record. See the AuditLogRecordType table for details on the types of audit log records. |
 | RequiresCustomerKeyEncryption | bool | Status of the Customer Key Encryption requirement for the event. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The date and time in (UTC) when the user performed the activity. |
 | Type | string | The name of the table |
@@ -66,6 +67,14 @@ Official Microsoft Learn documentation for field/column information:
 This table is used by the following solutions:
 
 - [Microsoft Business Applications](../solutions/microsoft-business-applications.md)
+
+## Connectors (1)
+
+This table is ingested by the following connectors:
+
+| Connector | Selection Criteria |
+|:----------|:-------------------|
+| [Microsoft Power Platform Admin Activity](../connectors/powerplatformadmin.md) |  |
 
 ---
 

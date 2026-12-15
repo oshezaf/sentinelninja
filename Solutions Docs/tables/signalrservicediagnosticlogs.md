@@ -30,7 +30,7 @@ Reference for SignalRServiceDiagnosticLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | CallerIpAddress | string | The IP of the client or server connects to SignalR service. |
@@ -44,9 +44,9 @@ Reference for SignalRServiceDiagnosticLogs table in Azure Monitor Logs.
 | Location | string | The location of Azure SignalR service. |
 | Message | string | The message of the log event. It describes the log event in detail. |
 | MessageTracingId | long | The tracing ID of the message. It's used for tracing messages. |
-| MessageType | string | The type of the message. Can be 'BroadcastDataMessage', 'MultiConnectionDataMessage', 'GroupBroadcastDataMessage', 'MultiGroupBroadcastDataMessage', 'UserDataMessage', 'MultiUserDataMessage', 'JoinGroupWithAckMessage' and 'LeaveGroupWithAckMessage'. For more information, seehttps://www.nuget.org/packages/Microsoft.Azure.SignalR.Protocols. |
+| MessageType | string | The type of the message. Can be 'BroadcastDataMessage', 'MultiConnectionDataMessage', 'GroupBroadcastDataMessage', 'MultiGroupBroadcastDataMessage', 'UserDataMessage', 'MultiUserDataMessage', 'JoinGroupWithAckMessage' and 'LeaveGroupWithAckMessage'. For more information, see https://www.nuget.org/packages/Microsoft.Azure.SignalR.Protocols. |
 | OperationName | string | The operation name of the log event. it can be used to filter the log based on a specific operation name. |
-| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The timestamp (UTC) of the log. |
 | TransportType | string | The transport type of the connection. Can be 'WebSockets', 'ServerSentEvents', or 'LongPolling'. For more information, see dotnet/api/microsoft.aspnetcore.http.connections.httptransporttype. |

@@ -1,6 +1,6 @@
-# ⚠️ Datadog
+# datadog
 
-> ⚠️ **Unpublished:** This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.
+*Solution: Datadog*
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Azure_Sentinel.svg" alt="Datadog Logo" width="75" height="75">
 
@@ -16,10 +16,12 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com/](https://support.microsoft.com/) |
 | **Categories** | Application |
-| **Version** | 3.1.0 |
+| **Version** | 3.1.1 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2026-08-06 |
+| **Last Updated** | 2026-11-23 |
 | **Solution Folder** | [Datadog](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Datadog) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-datadog) · Popularity: ⚪ Very Low (0%) |
 
 The [Datadog](https://www.datadoghq.com/) solution for Microsoft Sentinel enables you to ingest Datadog audit events, indexed logs, and security signals through the [Datadog API](https://docs.datadoghq.com/api/latest/). These data types provide visibility into administrative activity, application and infrastructure telemetry, and Datadog Security Monitoring detections.
 
@@ -51,6 +53,7 @@ This solution uses **3 table(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                                             |
 |-------------|--------------------------------|--------------------------------------------------------------------------------|
+| 3.1.1       | 08-12-2026                     | Promoted the Datadog CCF **Data Connector** for audit events, indexed logs, and security signals from public preview to general availability. |
 | 3.1.0       | 12-08-2026                     | Replaced the audit-only Datadog CCF **Data Connector** with the combined Datadog connector for audit events, indexed logs, and security signals. |
 | 3.0.0       | 06-08-2026                     | Initial Solution Release. Added the Datadog Audit Logs CCF **Data Connector**. |
 

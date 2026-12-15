@@ -59,7 +59,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>CCF Capabilities</strong></td>
-  <td style="text-align:left"><code>Basic</code>, <code>Paging</code></td>
+  <td style="text-align:left"><code>OAuth2</code>, <code>Paging</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Microsoft Learn</strong></td>
@@ -67,7 +67,7 @@
 </tr>
 </tbody>
 </table>
-<p>The Mulesoft CloudHub data connector enables you to ingest alerts from Mulesoft CloudHub into Microsoft Sentinel through the CloudHub REST API v2. This connector supports configurable endpoints to accommodate different Mulesoft regions and deployment environments including US Commercial Cloud, EU Cloud, Government Cloud, and on-premises deployments. It uses multi-stream support so you can connect to multiple Mulesoft environments simultaneously. Configure the connector with your Anypoint Platform credentials, environment ID, and optional application name filter to begin collecting data. Use the <code>MuleSoftCloudhub</code> parser to query ingested alerts. Refer to <a href="https://anypoint.mulesoft.com/exchange/portals/anypoint-platform/">Mulesoft CloudHub API documentation</a> for more information about the CloudHub APIs.</p>
+<p>Collect MuleSoft CloudHub 1.0 or CloudHub 2.0 alert configuration snapshots into Microsoft Sentinel using Connected App OAuth2. Select the CloudHub deployment platform for each connection. CloudHub 1.0 uses the CloudHub API and requires CloudHub 1.0 entitlement; CloudHub 2.0 uses the organization/environment-scoped AMC Application Manager API. API version v2 does not identify the CloudHub deployment platform. Both platforms write to MulesoftCloudhubAlerts_CL, with CloudHubVersion set to 1.0 or 2.0. The connector polls every 24 hours and may collect unchanged configurations again; it does not collect fired-alert history, application logs or on-premises Runtime Manager alerts. The MuleSoftCloudhub parser also retains access to historical data in the former 2.0 table. See the <a href="https://docs.mulesoft.com/cloudhub/cloudhub-api">CloudHub API</a>, <a href="https://dev-portal.mulesoft.com/apis/amc-application-manager.html">AMC API</a> and <a href="https://docs.mulesoft.com/access-management/creating-connected-apps-dev">Connected App setup</a>.</p>
 <h2 id="tables-ingested">Tables Ingested</h2>
 <p>This connector ingests data into the following tables:</p>
 <table>
@@ -98,43 +98,36 @@
 </ul>
 <p><strong>Custom Permissions:</strong></p>
 <ul>
-<li><strong>Mulesoft CloudHub API access</strong>: <strong>Mulesoft CloudHub API</strong> access with read permissions is required.</li>
+<li><strong>Mulesoft CloudHub API access</strong>: Access to the selected CloudHub deployment platform and Read Alerts permission for the target business group/environment are required. CloudHub 1.0 additionally requires CloudHub 1.0 entitlement. Both platforms use Connected App OAuth2 with an app that acts on its own behalf, not environment client credentials. CloudHub 2.0 also requires the organization/business group ID.</li>
 </ul>
 <h2 id="setup-instructions">Setup Instructions</h2>
 <blockquote>
 <p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
 </blockquote>
-<p><strong>1. Mulesoft CloudHub Connections</strong></p>
-<p>Manage connections to your Mulesoft CloudHub environments</p>
+<p><strong>1. Configuration</strong></p>
+<p>This connector supports MuleSoft CloudHub 1.0 and CloudHub 2.0.</p>
 <h2 id="prerequisites">Prerequisites</h2>
-<p>Before configuring this connector, ensure you have:</p>
 <ol>
-<li><p><strong>Mulesoft Anypoint Platform Account</strong> with appropriate permissions</p>
+<li><p>Choose the <strong>CloudHub deployment platform</strong> used by the environment, not the API version. Customers with both platforms can create separate connections for each.</p>
 </li>
-<li><p><strong>Environment Access</strong> to the CloudHub environment you want to monitor</p>
+<li><p>Both platforms use <strong>Connected App OAuth2</strong>. Create a Connected App under <strong>Access Management &gt; Connected Apps</strong> with <strong>App acts on its own behalf (client credentials)</strong>. Grant <strong>Runtime Manager &gt; Read Alerts</strong> for the target business group and environment. Use its client ID and secret, not an Anypoint username/password or the environment's client credentials.</p>
 </li>
-<li><p><strong>API Access Credentials</strong> (username and password)</p>
+<li><p><strong>CloudHub 1.0</strong> requires CloudHub 1.0 entitlement.</p>
 </li>
-<li><p><strong>Environment ID</strong> from your Mulesoft CloudHub console</p>
+<li><p><strong>CloudHub 2.0</strong> also requires the ID of the organization/business group owning the environment. It uses the AMC API, not <code>/cloudhub/api/v2/alerts</code>.</p>
+</li>
+<li><p>Find the environment ID under <strong>Access Management &gt; Business Groups &gt; Environments</strong>. The environment and business group must match the app's Read Alerts scope.</p>
 </li>
 </ol>
-<h3 id="finding-your-environment-id">Finding Your Environment ID</h3>
-<ol>
-<li><p>Log in to <a href="https://anypoint.mulesoft.com/">Anypoint Platform</a></p>
-</li>
-<li><p>Navigate to <strong>Access Management</strong> &gt; <strong>Environments</strong></p>
-</li>
-<li><p>Select your target environment</p>
-</li>
-<li><p>Copy the Environment ID from the URL or environment details</p>
-</li>
-</ol>
-<p>ℹ️ This connector requires read access to the CloudHub API. Contact your Mulesoft administrator if you don't have the necessary permissions.
+<p>See <a href="https://docs.mulesoft.com/access-management/creating-connected-apps-dev">Connected App setup</a>.</p>
+<p>ℹ️ Both platforms provide alert configuration snapshots, not fired-alert history. Select the platform that owns the environment. CloudHub 2.0-only access does not enable the CloudHub 1.0 API.
 <strong>Connector Management Interface</strong></p>
 <p>This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.</p>
 <p>📊 <strong>View Existing Collectors</strong>: A management table displays all currently configured data collectors with the following information:</p>
 <ul>
 <li><strong>Connection Alias</strong></li>
+<li><strong>CloudHub Platform</strong></li>
+<li><strong>Environment ID</strong></li>
 <li><strong>Stream Type</strong></li>
 <li><strong>Base URL</strong></li>
 </ul>
@@ -151,54 +144,21 @@
 <ul>
 <li><strong>Connection Alias</strong> (required): e.g., US-Production</li>
 <li><strong>Mulesoft API Base URL</strong> (required): https://anypoint.mulesoft.com
-<em>Credentials</em></li>
+<em>CloudHub Platform</em></li>
 </ul>
-<h3 id="authentication">Authentication</h3>
+<p><em>Connected App Authentication</em></p>
 <ul>
-<li><strong>Username</strong> (required): Your Mulesoft Anypoint Platform username</li>
-<li><strong>Password</strong> (required): Your Mulesoft Anypoint Platform password
+<li><strong>Connected App Client ID</strong> (required): Client ID from Access Management &gt; Connected Apps</li>
+<li><strong>Connected App Client Secret</strong> (required): Connected App secret value
 <em>Environment Configuration</em></li>
 </ul>
 <h3 id="environment-settings">Environment Settings</h3>
 <ul>
 <li><strong>Environment ID</strong> (required): CloudHub Environment ID (found in Anypoint Platform)</li>
-<li><strong>Application Name Filter</strong> (optional): Optional: Filter alerts for a specific application</li>
 </ul>
 <blockquote>
 <p>💡 <strong>Portal-Only Feature</strong>: This configuration form is only available in the Microsoft Sentinel portal.</p>
 </blockquote>
-<p><strong>2. Monitor and Validate</strong></p>
-<p>Monitor data ingestion and validate connectivity</p>
-<h3 id="post-connection-steps">Post-Connection Steps</h3>
-<ol>
-<li><p><strong>Monitor Connection Status</strong>: Check the connector status in the Data connectors page</p>
-</li>
-<li><p><strong>Validate Data Flow</strong>: Use the sample queries provided to verify data is being collected</p>
-</li>
-<li><p><strong>Review Logs</strong>: Check Azure Monitor logs for any connection or authentication issues</p>
-</li>
-</ol>
-<h3 id="data-collection-schedule">Data Collection Schedule</h3>
-<ul>
-<li><strong>Alerts</strong>: Polled every 5 minutes from <code>/v2/alerts</code> endpoint</li>
-</ul>
-<h3 id="expected-timeline">Expected Timeline</h3>
-<ul>
-<li><p><strong>Initial Data</strong>: Allow 10-15 minutes for initial data to appear</p>
-</li>
-<li><p><strong>Alerts Data</strong>: Available in the <code>MuleSoftCloudhub</code> table</p>
-</li>
-</ul>
-<h3 id="troubleshooting">Troubleshooting</h3>
-<ul>
-<li><p><strong>Authentication errors</strong>: Verify credentials and environment access</p>
-</li>
-<li><p><strong>No data</strong>: Ensure alerts exist in the specified environment</p>
-</li>
-<li><p><strong>Partial data</strong>: Check environment ID and application filter settings</p>
-</li>
-</ul>
-<p>ℹ️ <strong>Sample Query</strong>: <code>MuleSoftCloudhub | where TimeGenerated &gt; ago(24h) | summarize count() by EventSeverity</code></p>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
