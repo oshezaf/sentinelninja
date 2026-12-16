@@ -102,12 +102,12 @@ This solution includes **43 content item(s)** (42 in solution, 1 discovered 🔍
 
 | Name | Tables Used |
 |:-----|:------------|
-| [NetcraftAdvertResultOperations](../content/netcraftintegrationgateway-netcraftadvertresultoperations-3d43ca25.md) | [`NetcraftAdvertResult_CL`](../tables/netcraftadvertresult-cl.md) |
-| [NetcraftAppResultOperations](../content/netcraftintegrationgateway-netcraftappresultoperations-9d14d9c5.md) | [`NetcraftAppResult_CL`](../tables/netcraftappresult-cl.md) |
-| [NetcraftDdwIntelligenceOperations](../content/netcraftintegrationgateway-netcraftddwintelligenceoperations-a47033fe.md) | [`NetcraftDdwIntelligence_CL`](../tables/netcraftddwintelligence-cl.md) |
-| [NetcraftDomainDetectionOperations](../content/netcraftintegrationgateway-netcraftdomaindetectionoperations-e4a0b68e.md) | [`NetcraftDomainDetection_CL`](../tables/netcraftdomaindetection-cl.md) |
-| [NetcraftSocialResultOperations](../content/netcraftintegrationgateway-netcraftsocialresultoperations-f55f478f.md) | [`NetcraftSocialResult_CL`](../tables/netcraftsocialresult-cl.md) |
-| [NetcraftTakedownOperations](../content/netcraftintegrationgateway-netcrafttakedownoperations-0b55219f.md) | [`NetcraftTakedown_CL`](../tables/netcrafttakedown-cl.md) |
+| [Netcraft Advert - Operations](../content/netcraftintegrationgateway-netcraft-advert-operations-f16fd2f9.md) | [`NetcraftAdvertResult_CL`](../tables/netcraftadvertresult-cl.md) |
+| [Netcraft App - Operations](../content/netcraftintegrationgateway-netcraft-app-operations-da3cd9c5.md) | [`NetcraftAppResult_CL`](../tables/netcraftappresult-cl.md) |
+| [Netcraft DDW Intelligence - Operations](../content/netcraftintegrationgateway-netcraft-ddw-intelligence-operations-b951cc27.md) | [`NetcraftDdwIntelligence_CL`](../tables/netcraftddwintelligence-cl.md) |
+| [Netcraft Domain Detection - Operations](../content/netcraftintegrationgateway-netcraft-domain-detection-operations-2bf9ac28.md) | [`NetcraftDomainDetection_CL`](../tables/netcraftdomaindetection-cl.md) |
+| [Netcraft Social - Operations](../content/netcraftintegrationgateway-netcraft-social-operations-125fd3fc.md) | [`NetcraftSocialResult_CL`](../tables/netcraftsocialresult-cl.md) |
+| [Netcraft Takedown - Operations](../content/netcraftintegrationgateway-netcraft-takedown-operations-8794900b.md) | [`NetcraftTakedown_CL`](../tables/netcrafttakedown-cl.md) |
 | [WorkbooksMetadata](../content/netcraftintegrationgateway-workbooksmetadata-5750a626.md) ⚠️ | - |
 
 ### Parsers

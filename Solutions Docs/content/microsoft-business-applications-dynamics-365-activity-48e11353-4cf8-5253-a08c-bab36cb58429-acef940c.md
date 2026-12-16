@@ -11,7 +11,7 @@
 | **Type** | Defender Workbook |
 | **Solution** | [Microsoft Business Applications](../solutions/microsoft-business-applications.md) |
 | **ID** | `48e11353-4cf8-5253-a08c-bab36cb58429` |
-| **Instance ID** | `41f26f5a-ffd7-55a2-8c84-9c727668067d` |
+| **Instance ID** | `48e11353-4cf8-5253-a08c-bab36cb58429` |
 | **Content Version** | `3.2.4` |
 | **Schema Version** | `1.0.0` |
 | **Resource Type** | `Microsoft.Security/workbooks` |

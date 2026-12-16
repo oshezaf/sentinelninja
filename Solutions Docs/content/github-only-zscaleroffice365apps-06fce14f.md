@@ -12,6 +12,14 @@
 | **Solution** | GitHub Only |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/ZscalerOffice365Apps.json) |
 
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
+|:------|:-------------|:---------------:|:-------------:|:---------:|
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | `DestinationServiceName contains "Microsoft"`<br>`DestinationServiceName contains "Onedrive"`<br>`DestinationServiceName contains "Outlook"`<br>`DestinationServiceName contains "Sharepoint"`<br>`DestinationServiceName contains "Skype"`<br>`DestinationServiceName contains "office.com"`<br>`DeviceCustomString2 == "Phishing"`<br>`DeviceEventClassID !contains "Allow"`<br>`DeviceEventClassID contains "Allow"`<br>`DeviceVendor == "Zscaler"` | ✓ | ✓ | ✓ |
+
 ## Associated Connectors
 
 The following connectors provide data for this content item:

@@ -33,8 +33,8 @@ Machine information, including OS information
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
-| AadDeviceId | string | Unique identifier for the device in Microsoft Entra ID. |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
+| AadDeviceId | string | Unique identifier for the device in Azure Active Directory. |
 | AdditionalFields | dynamic | Additional information about the entity or event. |
 | AssetValue | string | Indicates the value of a device as assigned by the user. |
 | AwsResourceName | string | Unique identifier of the AWS resource associated with the device. |
@@ -57,11 +57,11 @@ Machine information, including OS information
 | GcpFullResourceName | string | Unique identifier of the AWS resource associated with the device. |
 | HardwareUuid | string | Universally Unique Identifier (UUID) of the device's hardware. |
 | HostDeviceId | string | Device ID of the device running Windows Subsystem for Linux. |
-| IsAzureADJoined | bool | Boolean indicator of whether machine is joined to the Microsoft Entra ID. |
+| IsAzureADJoined | bool | Boolean indicator of whether machine is joined to the Azure Active Directory. |
 | IsExcluded | bool | Determines if the device is currently excluded from Microsoft Defender for Vulnerability Management experiences. |
 | IsInternetFacing | bool | Indicates whether the device is internet-facing. |
 | IsTransient | bool | Indicates whether this device is classified as short-lived or transient based on the frequency of appearance of the device on the network. |
-| JoinType | string | The device's Microsoft Entra ID join type. |
+| JoinType | string | The device's Azure Active Directory join type. |
 | LoggedOnUsers | dynamic | List of all users that are logged on the machine at the time of the event in JSON array format. |
 | MachineGroup | string | Machine group used to determine access to the machine and apply group-specific settings. |
 | MergedDeviceIds | string | Previous device IDs that have been assigned to the same device. |
@@ -81,7 +81,7 @@ Machine information, including OS information
 | ReportId | long | Event identifier based on a repeating counter. To identify unique events, this column must be used in conjunction with the ComputerName and EventTime columns.. |
 | RestrictedDeviceSecurityOperations | string | The response categories that have been turned off on a device if its security operations settings is set to restricted. If the device's security operations settings is set to full operations, the value is null. |
 | SensorHealthState | string | Indicates health of the device's EDR sensor, if onboarded to Microsoft Defender For Endpoint. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Date and time the event was recorded by the MDE agent on the endpoint. |
 | Type | string | The name of the table |
@@ -197,7 +197,7 @@ This table is ingested by the following connectors:
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
 | [First-Time Network Connection by Unusual Process](../content/standalone-content-first-time-network-connection-by-unusual-process-c9250fa4-ddf4-4844-a7ae-c6b2f131637b-0b3c834c.md) |  |
-| [MDE_Find_Out_of_date_clients](../content/standalone-content-mde-find-out-of-date-clients-bade21c4-36b2-4661-a895-776790aef6a3-a7c1dba3.md) | `OnboardingStatus == "Onboarded"` |
+| [MDE_Find_Out_of_date_clients](../content/standalone-content-mde-find-out-of-date-clients-bade21c4-36b2-4661-a895-776790aef6a3-a7c1dba3.md) | `OSPlatform contains "Windows"`<br>`OnboardingStatus == "Onboarded"` |
 | [MDE_FindstatuschangefromExposurelevel](../content/standalone-content-mde-findstatuschangefromexposurelevel-c555a09f-361c-4f77-b06d-14bb139ea5ad-09da3633.md) | `ExposureLevel == "High"` |
 | [MDE_ListAllNotOnboardedEnpoints](../content/standalone-content-mde-listallnotonboardedenpoints-cf984ec4-d67e-4d45-a2e5-0c97fb1b4c22-4f65c0aa.md) |  |
 | [Short-lived ephemeral code signing certificates](../content/standalone-content-short-lived-ephemeral-code-signing-certificates-e920899f-edf0-446c-bb13-effbaf61b27b-b620f657.md) |  |
@@ -249,13 +249,13 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) | `ActionType == "AntivirusScanCompleted"`<br>`OnboardingStatus == "Can be onboarded"` |
-| [ExchangeCompromiseHunting](../content/github-only-exchangecompromisehunting-4fe3c3f0.md) |  |
-| [MicrosoftDefenderForEndPoint](../content/github-only-microsoftdefenderforendpoint-ac005534.md) |  |
-| [MicrosoftSecurityLicenseUtilization](../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.md) |  |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `ActionType == "AntivirusScanCompleted"`<br>`OnboardingStatus == "Can be onboarded"` |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) | `ActionType == "AntivirusScanCompleted"`<br>`OnboardingStatus == "Can be onboarded"` |
+| [Exchange Compromise Hunting](../content/github-only-exchange-compromise-hunting-5788af99.md) | `ActionType == "FileCreated"` |
+| [Microsoft Defender For EndPoint](../content/github-only-microsoft-defender-for-endpoint-03b9463c.md) |  |
+| [Microsoft Security Feature & Telemetry Utilization](../content/github-only-microsoft-security-feature-&-telemetry-utilization-6e7bf37f.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [Sentinel Workspace Recon Tools](../content/github-only-sentinel-workspace-recon-tools-a6023dc5.md) |  |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) | `ActionType == "AntivirusScanCompleted"`<br>`OnboardingStatus == "Can be onboarded"` |
 
 ### Defender Workbooks (2)
 
@@ -271,17 +271,26 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Microsoft Defender For EndPoint](../content/microsoft-defender-xdr-microsoft-defender-for-endpoint-05a7425a-fcda-5e24-823d-f8c9dd7a6215-c59c2033.md) |  |
 
-## Selection Criteria Summary (4 criteria, 5 total references)
+## Selection Criteria Summary (6 criteria, 8 total references)
 
-References by type: 0 connectors, 5 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 8 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `OnboardingStatus != "Onboarded"` | - | 2 | - | - | **2** |
+| `ActionType == "AntivirusScanCompleted"`<br>`OnboardingStatus == "Can be onboarded"` | - | 2 | - | - | **2** |
 | `LoggedOnUsers has "MSOL_"` | - | 1 | - | - | **1** |
-| `OnboardingStatus == "Onboarded"` | - | 1 | - | - | **1** |
+| `OSPlatform contains "Windows"`<br>`OnboardingStatus == "Onboarded"` | - | 1 | - | - | **1** |
 | `ExposureLevel == "High"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **5** | **0** | **0** | **5** |
+| `ActionType == "FileCreated"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **8** | **0** | **0** | **8** |
+
+### ActionType
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `AntivirusScanCompleted` | - | 2 | - | - | **2** |
+| `FileCreated` | - | 1 | - | - | **1** |
 
 ### ExposureLevel
 
@@ -295,11 +304,18 @@ References by type: 0 connectors, 5 content items, 0 ASIM parsers, 0 other parse
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `has MSOL_` | - | 1 | - | - | **1** |
 
+### OSPlatform
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `contains Windows` | - | 1 | - | - | **1** |
+
 ### OnboardingStatus
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `!= Onboarded` | - | 2 | - | - | **2** |
+| `Can be onboarded` | - | 2 | - | - | **2** |
 | `Onboarded` | - | 1 | - | - | **1** |
 
 ---

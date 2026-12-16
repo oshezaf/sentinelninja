@@ -29,7 +29,7 @@ This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`CyberpionActionItems_CL`](../tables/cyberpionactionitems-cl.md) 🔶 | ✓ | ✓ | ✓ |
+| [`CyberpionActionItems_CL`](../tables/cyberpionactionitems-cl.md) 🔶 | ✗ | ✓ | ✗ |
 
 ---
 

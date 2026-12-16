@@ -24,7 +24,7 @@ Reference for WaaSInsiderStatus table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | Computer | string |  |
 | ComputerID | string |  |
 | LastScan | datetime |  |
@@ -35,7 +35,7 @@ Reference for WaaSInsiderStatus table in Azure Monitor Logs.
 | OSName | string |  |
 | OSRevisionNumber | int |  |
 | OSVersion | string |  |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TimeGenerated | datetime |  |
 | Type | string | The name of the table |
 

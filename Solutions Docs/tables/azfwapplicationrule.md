@@ -34,13 +34,13 @@ Reference for AZFWApplicationRule table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Action | string | Action taken by the firewall following the Application rule hit. |
-| ActionReason | string | When no rule is triggered for a request, this field contains the reason for the action performed by the firewall. For example: a packet dropped because no rule matched will show `Default Action`. |
+| ActionReason | string | When no rule is triggered for a request, this field contains the reason for the action performed by the firewall. For example: a packet dropped because no rule matched will showDefault Action. |
 | DestinationPort | int | Request's destination port. |
-| Fqdn | string | Request's target address in FQDN (Fully qualified Domain Name). For example: https://www.microsoft.com. |
+| Fqdn | string | Request's target address in FQDN (Fully qualified Domain Name). For example:www.microsoft.com. |
 | IsExplicitProxyRequest | bool | True if the request is received on an explicit proxy port. False otherwise. |
 | IsTlsInspected | bool | True if the connection is TLS inspected. False otherwise. |
 | Policy | string | Name of the policy in which the triggered rule resides. |
@@ -50,8 +50,8 @@ Reference for AZFWApplicationRule table in Azure Monitor Logs.
 | RuleCollectionGroup | string | Name of the rule collection group in which the triggered rule resides. |
 | SourceIp | string | Request's source IP address. |
 | SourcePort | int | Request's source port. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
-| TargetUrl | string | Request's target address URL. Available only for HTTP or TLS-inspected HTTPS requests. For example: https://www.microsoft.com/en-us/about. |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
+| TargetUrl | string | Request's target address URL. Available only for HTTP or TLS-inspected HTTPS requests. For example:https://www.microsoft.com/en-us/about. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Timestamp (UTC) when the data plane log was created. |
 | Type | string | The name of the table |

@@ -31,7 +31,7 @@ Reference for Usage table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AvgLatencyInSeconds | real | Deprecated |
 | BatchesCapped | long | Deprecated |
 | BatchesOutsideSla | long | Deprecated |
@@ -48,7 +48,7 @@ Reference for Usage table in Azure Monitor Logs.
 | QuantityUnit | string | Value is alwais Mbytes. |
 | ResourceUri | string | The URI of the workspace. This will be same for all records in this table in workspace. |
 | Solution | string | Solution about which usage is being reported. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | StartTime | datetime | Start time of the 1 hour aggregation window (same as TimeGenerated). |
 | TimeGenerated | datetime | Date and time the record was created. |
 | TotalBatches | long | Deprecated |
@@ -113,11 +113,11 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [BigIDDSPMOverview](../content/bigid-bigiddspmoverview-bc448c44.md) |  |
 
-**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):**
+**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):** `DataType in "ThreatIntelIndicators,ThreatIntelObjects"`
 
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [MalantaThreatIntelligence](../content/malanta-pre-attack-intelligence-&-prevention-malantathreatintelligence-d42afbf5.md) |  |
+| Workbook |
+|:-------------|
+| [MalantaThreatIntelligence](../content/malanta-pre-attack-intelligence-&-prevention-malantathreatintelligence-d42afbf5.md) |
 
 **In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
@@ -161,24 +161,24 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AWSS3](../content/github-only-awss3-8722dc32.md) |  |
-| [ArchivingBasicLogsRetention](../content/github-only-archivingbasiclogsretention-2a012287.md) |  |
-| [AzureSentinelCost](../content/github-only-azuresentinelcost-2ae05990.md) | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"` |
-| [DCR-Toolkit](../content/github-only-dcr-toolkit-37d84106.md) | `DataType !has "_CL"`<br>`DataType !in "SecurityEvent,WindowsEvent,Syslog,CommonSecurityLog,AzureDiagnostics,Anomalies,BehaviorAnalytics"` |
-| [DataCollectionHealthMonitoring](../content/github-only-datacollectionhealthmonitoring-360bf8be.md) |  |
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) |  |
-| [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) |  |
-| [LogSourcesAndAnalyticRulesCoverage](../content/github-only-logsourcesandanalyticrulescoverage-d4c48df0.md) |  |
-| [MITREAttack](../content/github-only-mitreattack-27c36827.md) |  |
-| [MicrosoftSentinelCostEUR](../content/github-only-microsoftsentinelcosteur-f339a745.md) | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"` |
-| [MicrosoftSentinelCostGBP](../content/github-only-microsoftsentinelcostgbp-451ae793.md) | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"` |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [OptimizationWorkbook](../content/github-only-optimizationworkbook-7387c8bb.md) | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"`<br>`IsBillable == "true"` |
-| [SentinelCosts](../content/github-only-sentinelcosts-07de117e.md) | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"` |
-| [Sentinel_Central](../content/github-only-sentinel-central-2a36f7ae.md) |  |
-| [VisualizationDemo](../content/github-only-visualizationdemo-12456b23.md) |  |
-| [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"`<br>`DataType !endswith "_RST"`<br>`DataType !endswith "_SRCH"`<br>`IsBillable == "true"` |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
+| [AWS S3 Workbook](../content/github-only-aws-s3-workbook-b26ba947.md) |  |
+| [Archiving, Basic Logs, and Retention](../content/github-only-archiving,-basic-logs,-and-retention-ca5a0038.md) |  |
+| [Data Collection Rule Toolkit](../content/github-only-data-collection-rule-toolkit-cf66aa03.md) | `DataType !has "_CL"`<br>`DataType !in "SecurityEvent,WindowsEvent,Syslog,CommonSecurityLog,AzureDiagnostics,Anomalies,BehaviorAnalytics"` |
+| [Data collection health monitoring](../content/github-only-data-collection-health-monitoring-e5a2d0d4.md) |  |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) |  |
+| [Investigation Insights](../content/github-only-investigation-insights-d9dbec57.md) |  |
+| [Log Sources & Analytic Rules Coverage](../content/github-only-log-sources-&-analytic-rules-coverage-67e9d1d2.md) |  |
+| [MITRE ATT&CK Workbook](../content/github-only-mitre-att&ck-workbook-48bd004b.md) |  |
+| [Microsoft Sentinel Cost](../content/github-only-microsoft-sentinel-cost-c3ced90c.md) | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"` |
+| [Microsoft Sentinel Cost (EUR)](../content/github-only-microsoft-sentinel-cost-eur-7be7d5fc.md) | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"` |
+| [Microsoft Sentinel Cost (GBP)](../content/github-only-microsoft-sentinel-cost-gbp-5d8d420c.md) | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"` |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [Microsoft Sentinel Optimization Workbook](../content/github-only-microsoft-sentinel-optimization-workbook-4f8d9513.md) | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"`<br>`IsBillable == "true"` |
+| [Sentinel Central](../content/github-only-sentinel-central-1e8e85ae.md) |  |
+| [Sentinel Costs](../content/github-only-sentinel-costs-5b499ef2.md) | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"` |
+| [Visualizations Demo](../content/github-only-visualizations-demo-898ffe77.md) |  |
+| [Workspace Usage Report](../content/github-only-workspace-usage-report-bc24c7df.md) | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"`<br>`DataType !endswith "_RST"`<br>`DataType !endswith "_SRCH"`<br>`IsBillable == "true"` |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) |  |
 
 ### Defender Workbooks (6)
 
@@ -213,23 +213,74 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
 
-## Selection Criteria Summary (2 criteria, 2 total references)
+## Selection Criteria Summary (7 criteria, 10 total references)
 
-References by type: 0 connectors, 2 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 10 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"` | - | 4 | - | - | **4** |
+| `DataType in "ThreatIntelIndicators,ThreatIntelObjects"` | - | 1 | - | - | **1** |
+| `DataType !has "_CL"`<br>`DataType !in "SecurityEvent,WindowsEvent,Syslog,CommonSecurityLog,AzureDiagnostics,Anomalies,BehaviorAnalytics"` | - | 1 | - | - | **1** |
+| `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"`<br>`IsBillable == "true"` | - | 1 | - | - | **1** |
+| `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"`<br>`DataType !endswith "_RST"`<br>`DataType !endswith "_SRCH"`<br>`IsBillable == "true"` | - | 1 | - | - | **1** |
 | `DataType !contains "RST"`<br>`DataType !contains "SRCH"` | - | 1 | - | - | **1** |
 | `DataType == "Heartbeat"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **2** | **0** | **0** | **2** |
+| **Total** | **0** | **10** | **0** | **0** | **10** |
 
 ### DataType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `AADManagedIdentitySignInLogs` | - | 6 | - | - | **6** |
+| `AADNonInteractiveUserSignInLogs` | - | 6 | - | - | **6** |
+| `AADProvisioningLogs` | - | 6 | - | - | **6** |
+| `AADServicePrincipalSignInLogs` | - | 6 | - | - | **6** |
+| `ADFSSignInLogs` | - | 6 | - | - | **6** |
+| `AlertEvidence` | - | 6 | - | - | **6** |
+| `AuditLogs` | - | 6 | - | - | **6** |
+| `CloudAppEvents` | - | 6 | - | - | **6** |
+| `DeviceEvents` | - | 6 | - | - | **6** |
+| `DeviceFileCertificateInfo` | - | 6 | - | - | **6** |
+| `DeviceFileEvents` | - | 6 | - | - | **6** |
+| `DeviceImageLoadEvents` | - | 6 | - | - | **6** |
+| `DeviceInfo` | - | 6 | - | - | **6** |
+| `DeviceLogonEvents` | - | 6 | - | - | **6** |
+| `DeviceNetworkEvents` | - | 6 | - | - | **6** |
+| `DeviceNetworkInfo` | - | 6 | - | - | **6** |
+| `DeviceProcessEvents` | - | 6 | - | - | **6** |
+| `DeviceRegistryEvents` | - | 6 | - | - | **6** |
+| `EmailAttachmentInfo` | - | 6 | - | - | **6** |
+| `EmailEvents` | - | 6 | - | - | **6** |
+| `EmailPostDeliveryEvents` | - | 6 | - | - | **6** |
+| `EmailUrlInfo` | - | 6 | - | - | **6** |
+| `IdentityDirectoryEvents` | - | 6 | - | - | **6** |
+| `IdentityLogonEvents` | - | 6 | - | - | **6** |
+| `IdentityQueryEvents` | - | 6 | - | - | **6** |
+| `InformationProtectionLogs_CL` | - | 6 | - | - | **6** |
+| `McasShadowItReporting` | - | 6 | - | - | **6** |
+| `SigninLogs` | - | 6 | - | - | **6** |
+| `ThreatIntelIndicators` | - | 1 | - | - | **1** |
+| `ThreatIntelObjects` | - | 1 | - | - | **1** |
+| `!has _CL` | - | 1 | - | - | **1** |
+| `!= SecurityEvent` | - | 1 | - | - | **1** |
+| `!= WindowsEvent` | - | 1 | - | - | **1** |
+| `!= Syslog` | - | 1 | - | - | **1** |
+| `!= CommonSecurityLog` | - | 1 | - | - | **1** |
+| `!= AzureDiagnostics` | - | 1 | - | - | **1** |
+| `!= Anomalies` | - | 1 | - | - | **1** |
+| `!= BehaviorAnalytics` | - | 1 | - | - | **1** |
+| `!endswith _RST` | - | 1 | - | - | **1** |
+| `!endswith _SRCH` | - | 1 | - | - | **1** |
 | `!contains RST` | - | 1 | - | - | **1** |
 | `!contains SRCH` | - | 1 | - | - | **1** |
 | `Heartbeat` | - | 1 | - | - | **1** |
+
+### IsBillable
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `true` | - | 2 | - | - | **2** |
 
 ---
 

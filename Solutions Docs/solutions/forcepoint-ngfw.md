@@ -81,8 +81,8 @@ This solution includes **2 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [ForcepointNGFW](../content/forcepoint-ngfw-forcepointngfw-6b671d61.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [ForcepointNGFWAdvanced](../content/forcepoint-ngfw-forcepointngfwadvanced-b6a3422e.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`Heartbeat`](../tables/heartbeat.md)<br>[`Perf`](../tables/perf.md)<br>[`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) |
+| [Forcepoint Next Generation Firewall (NGFW)](../content/forcepoint-ngfw-forcepoint-next-generation-firewall-ngfw-0a38a600.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [Forcepoint Next Generation Firewall (NGFW) Advanced Workbook](../content/forcepoint-ngfw-forcepoint-next-generation-firewall-ngfw-advanced-workbook-526691a8.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`Heartbeat`](../tables/heartbeat.md)<br>[`Perf`](../tables/perf.md)<br>[`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) |
 
 ## Release Notes
 

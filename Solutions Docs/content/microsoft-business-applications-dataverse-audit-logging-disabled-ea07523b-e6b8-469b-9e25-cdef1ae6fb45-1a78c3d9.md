@@ -6,7 +6,7 @@
 
 ---
 
-Identifies a change in system audit configuration whereby audit logging is turned off.
+Identifies a change in system audit configuration whereby audit logging is turned off. Additional coverage for explicit user access audit disable events is opt-in.
 
 | Attribute | Value |
 |:----------|:------|
@@ -38,7 +38,7 @@ This content item queries data from the following tables:
 
 | Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
 |:------|:-------------|:---------------:|:-------------:|:---------:|
-| [`DataverseActivity`](../tables/dataverseactivity.md) | `Message in "Disable Organization Audit,Update,UpdateAuditSettings"` | ✓ | ✗ | ✓ |
+| [`DataverseActivity`](../tables/dataverseactivity.md) | `Message in "Disable Organization Audit,Update,UpdateAuditSettings,User Access Audit is Disabled on the Organization"` | ✓ | ✗ | ✓ |
 
 ---
 

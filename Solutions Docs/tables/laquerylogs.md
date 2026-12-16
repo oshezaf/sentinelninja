@@ -32,7 +32,7 @@ Reference for LAQueryLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AADClientId | string | AAD ClientId used by the caller. |
@@ -56,7 +56,7 @@ Reference for LAQueryLogs table in Azure Monitor Logs.
 | ResponseDurationMs | real | The duration (in ms) that the query took to execute. |
 | ResponseRowCount | int | The number of rows that were returned. |
 | ScannedGB | real | For billable queries, like Basic logs queries, indicates the total GB of data scanned in the query. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | StatsCPUTimeMs | real | The CPU (in ms) used in the execution of this query. |
 | StatsDataProcessedEnd | datetime | The end time (UTC) of the time range across which the data processed. |
 | StatsDataProcessedStart | datetime | The starting time (UTC) of the time range across which the data processed. |
@@ -134,11 +134,11 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AzureLogCoverage](../content/github-only-azurelogcoverage-05245bb5.md) |  |
-| [LogAnalyticsQueryAnalysis](../content/github-only-loganalyticsqueryanalysis-50cfc93a.md) |  |
-| [LogSourcesAndAnalyticRulesCoverage](../content/github-only-logsourcesandanalyticrulescoverage-d4c48df0.md) | `QueryText !startswith "search"`<br>`QueryText !startswith "top"`<br>`QueryText !startswith "union"`<br>`RequestClientApp in "ASC_Portal,ASI_Portal,AppAnalytics,AppInsightsPortalExtension,AzureInformationProtection,AzureMonitorLogsConnector,IbizaExtension,Sentinel-Investigation-Queries,Sentinel-analyticsManagement-customerQuery"` |
-| [WorkspaceAuditing](../content/github-only-workspaceauditing-b4e840dd.md) | `ResponseCode != "200"` |
-| [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) |  |
+| [Azure Log Coverage](../content/github-only-azure-log-coverage-8fd54311.md) |  |
+| [Log Analytics Query Analysis](../content/github-only-log-analytics-query-analysis-51b7992f.md) |  |
+| [Log Sources & Analytic Rules Coverage](../content/github-only-log-sources-&-analytic-rules-coverage-67e9d1d2.md) | `QueryText !startswith "search"`<br>`QueryText !startswith "top"`<br>`QueryText !startswith "union"`<br>`RequestClientApp in "ASC_Portal,ASI_Portal,AppAnalytics,AppInsightsPortalExtension,AzureInformationProtection,AzureMonitorLogsConnector,IbizaExtension,Sentinel-Investigation-Queries,Sentinel-analyticsManagement-customerQuery"` |
+| [Workspace Usage Report](../content/github-only-workspace-usage-report-bc24c7df.md) |  |
+| [Workspace audit](../content/github-only-workspace-audit-e357361b.md) | `ResponseCode != "200"` |
 
 ### Defender Workbooks (2)
 
@@ -160,19 +160,20 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.operationalinsights/workspaces`
 
-## Selection Criteria Summary (6 criteria, 11 total references)
+## Selection Criteria Summary (7 criteria, 13 total references)
 
-References by type: 0 connectors, 11 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 13 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `RequestClientApp != "Sentinel-General"` | - | 5 | - | - | **5** |
 | `QueryText has_any "_GetWatchlist("` | - | 2 | - | - | **2** |
+| `ResponseCode != "200"` | - | 2 | - | - | **2** |
 | `ResponseRowCount == "10001"` | - | 1 | - | - | **1** |
 | `ResponseCode == "200"` | - | 1 | - | - | **1** |
 | `AADEmail !contains "@"`<br>`RequestClientApp != "AppAnalytics"`<br>`ResponseCode == "200"` | - | 1 | - | - | **1** |
-| `ResponseCode != "200"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **11** | **0** | **0** | **11** |
+| `QueryText !startswith "search"`<br>`QueryText !startswith "top"`<br>`QueryText !startswith "union"`<br>`RequestClientApp in "ASC_Portal,ASI_Portal,AppAnalytics,AppInsightsPortalExtension,AzureInformationProtection,AzureMonitorLogsConnector,IbizaExtension,Sentinel-Investigation-Queries,Sentinel-analyticsManagement-customerQuery"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **13** | **0** | **0** | **13** |
 
 ### AADEmail
 
@@ -185,6 +186,9 @@ References by type: 0 connectors, 11 content items, 0 ASIM parsers, 0 other pars
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `has_any _GetWatchlist(` | - | 2 | - | - | **2** |
+| `!startswith search` | - | 1 | - | - | **1** |
+| `!startswith top` | - | 1 | - | - | **1** |
+| `!startswith union` | - | 1 | - | - | **1** |
 
 ### RequestClientApp
 
@@ -192,13 +196,22 @@ References by type: 0 connectors, 11 content items, 0 ASIM parsers, 0 other pars
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `!= Sentinel-General` | - | 5 | - | - | **5** |
 | `!= AppAnalytics` | - | 1 | - | - | **1** |
+| `ASC_Portal` | - | 1 | - | - | **1** |
+| `ASI_Portal` | - | 1 | - | - | **1** |
+| `AppAnalytics` | - | 1 | - | - | **1** |
+| `AppInsightsPortalExtension` | - | 1 | - | - | **1** |
+| `AzureInformationProtection` | - | 1 | - | - | **1** |
+| `AzureMonitorLogsConnector` | - | 1 | - | - | **1** |
+| `IbizaExtension` | - | 1 | - | - | **1** |
+| `Sentinel-Investigation-Queries` | - | 1 | - | - | **1** |
+| `Sentinel-analyticsManagement-customerQuery` | - | 1 | - | - | **1** |
 
 ### ResponseCode
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `200` | - | 2 | - | - | **2** |
-| `!= 200` | - | 1 | - | - | **1** |
+| `!= 200` | - | 2 | - | - | **2** |
 
 ### ResponseRowCount
 

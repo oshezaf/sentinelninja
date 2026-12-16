@@ -12,7 +12,7 @@
 |:----------|:------|
 | Title | Parser for the TAJ APPS Android C2 Feed (live delivery sites from threat intelligence and the feed table) |
 | Location | Solution |
-| Solution | [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) ⚠️ |
+| Solution | [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
 | Version | 1.0.0 |
 | Last Updated | 2026-12-10 |
 | Category | Microsoft Sentinel Parser |

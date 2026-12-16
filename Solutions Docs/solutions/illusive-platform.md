@@ -83,8 +83,8 @@ This solution includes **3 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [IllusiveADS](../content/illusive-platform-illusiveads-5d29048c.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [IllusiveASM](../content/illusive-platform-illusiveasm-bca1238e.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [Illusive ADS Dashboard](../content/illusive-platform-illusive-ads-dashboard-655236d2.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [Illusive ASM Dashboard](../content/illusive-platform-illusive-asm-dashboard-b6effb32.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 
 ## Release Notes
 

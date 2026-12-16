@@ -89,7 +89,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">_ResourceId</td>
@@ -944,7 +944,7 @@
 <tr>
   <td style="text-align:left">ShareName</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The name of accessed network share. The format is: \*\SHARE_NAME.</td>
+  <td style="text-align:left">The name of accessed network share. The format is: *\SHARE_NAME.</td>
 </tr>
 <tr>
   <td style="text-align:left">SidHistory</td>
@@ -959,7 +959,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">Status</td>
@@ -1169,7 +1169,7 @@
 <tr>
   <td style="text-align:left">TransmittedServices</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The list of transmitted services. Transmitted services are populated if the logon was a result of a S4U (Service For User) logon process. S4U is a Microsoft extension to the Kerberos Protocol to allow an application service to obtain a Kerberos service ticket on behalf of a user - most commonly done by a front-end website to access an internal resource on behalf of a user. For more information about S4U, see https://msdn.microsoft.com/library/cc246072.aspx.</td>
+  <td style="text-align:left">The list of transmitted services. Transmitted services are populated if the logon was a result of a S4U (Service For User) logon process. S4U is a Microsoft extension to the Kerberos Protocol to allow an application service to obtain a Kerberos service ticket on behalf of a user - most commonly done by a front-end website to access an internal resource on behalf of a user. For more information about S4U, seehttps://msdn.microsoft.com/library/cc246072.aspx.</td>
 </tr>
 <tr>
   <td style="text-align:left">Type</td>
@@ -1184,7 +1184,7 @@
 <tr>
   <td style="text-align:left">UserParameters</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">If you change any setting using Active Directory Users and Computers management console in Dial-in tab of user's account properties, then you will see &lt;value changed, but not displayed&gt; in this field. For local accounts, this field is not applicable and always has &lt;value not set&gt; value.</td>
+  <td style="text-align:left">If you change any setting using Active Directory Users and Computers management console in Dial-in tab of user's account properties, then you will see &lt;value changed, but not displayed&gt; in this field. For local accounts, this field is not applicable and always has <value not set> value.</td>
 </tr>
 <tr>
   <td style="text-align:left">UserPrincipalName</td>
@@ -1228,7 +1228,7 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/securityevent">SecurityEvent Schema Reference (Azure Monitor)</a></li>
 </ul>
-<h2 id="solutions">Solutions (36)</h2>
+<h2 id="solutions">Solutions (37)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/attacker-tools-threat-protection-essentials.html">Attacker Tools Threat Protection Essentials</a></li>
@@ -1238,6 +1238,7 @@
 <li><a href="../solutions/cyborg-security-hunter.html">Cyborg Security HUNTER</a></li>
 <li><a href="../solutions/dpdp-compliance.html">DPDP Compliance</a></li>
 <li><a href="../solutions/dev-0270-detection-and-hunting.html">Dev 0270 Detection and Hunting</a></li>
+<li><a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a></li>
 <li><a href="../solutions/eatonforeseer.html">EatonForeseer</a></li>
 <li><a href="../solutions/endpoint-threat-protection-essentials.html">Endpoint Threat Protection Essentials</a></li>
 <li><a href="../solutions/falconfriday.html">FalconFriday</a></li>
@@ -1310,7 +1311,7 @@
 </table>
 <hr />
 <h2 id="content-items-using-this-table">Content Items Using This Table (343)</h2>
-<h3 id="analytic-rules">Analytic Rules (109)</h3>
+<h3 id="analytic-rules">Analytic Rules (110)</h3>
 <p><strong>In solution <a href="../solutions/attacker-tools-threat-protection-essentials.html">Attacker Tools Threat Protection Essentials</a>:</strong></p>
 <table>
 <thead>
@@ -1353,6 +1354,21 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/dev-0270-detection-and-hunting-dev-0270-wmic-discovery-6b652b4f-9810-4eec-9027-7aa88ce4db23-8289b5fe.html">Dev-0270 WMIC  Discovery</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secret-written-to-your-logs-67dbf549-159a-45b8-bbec-ab719f890544-819a4759.html">DugganUSA - key-shaped secret written to your logs</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -2254,7 +2270,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="hunting-queries">Hunting Queries (117)</h3>
+<h3 id="hunting-queries">Hunting Queries (118)</h3>
 <p><strong>In solution <a href="../solutions/attacker-tools-threat-protection-essentials.html">Attacker Tools Threat Protection Essentials</a>:</strong></p>
 <table>
 <thead>
@@ -2318,6 +2334,21 @@
 <tr>
   <td style="text-align:left"><a href="../content/cyborg-security-hunter-rundll32-or-cmd-executing-application-from-explorer-potential-malware-execution-c-3bc6e8ef-9e08-4626-89e9-fda87866cc82-3815ee01.html">Rundll32 or cmd Executing Application from Explorer - Potential Malware Execution Chain</a></td>
   <td style="text-align:left"><code>CommandLine has &quot;cmd.exe&quot;</code><br><code>CommandLine has_any &quot;,.dll&quot;</code><br><code>CommandLine has_any &quot;explorer&quot;</code><br><code>CommandLine matchesregex &quot;\\/[Cc] +[Ss][Tt][Aa][Rr][Tt].*\\.exe&quot;</code><br><code>ParentProcessName has &quot;explorer.exe&quot;</code><br><code>Process has_any &quot;wscript.exe&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secrets-already-in-your-logs-30-day-sweep-9eb2060f-fcd7-4e1e-b779-07a69e7a458c-0dd6ba9f.html">DugganUSA - key-shaped secrets already in your logs (30-day sweep)</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -2679,6 +2710,10 @@
   <td style="text-align:left"><code>CommandLine has &quot;/s&quot;</code><br><code>EventID == &quot;4688&quot;</code><br><code>NewProcessName == &quot;C:\\Windows\\System32\\schtasks.exe&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/windows-security-events-summary-of-failed-user-logons-by-reason-of-failure-e7642e6e-cf27-46ec-a4b9-e4475228fead-bc8b05cf.html">Summary of failed user logons by reason of failure</a></td>
+  <td style="text-align:left"><code>EventID == &quot;4740&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/windows-security-events-summary-of-user-logons-by-logon-type-d0f13bb9-e713-4f89-b610-1806326a1dea-12378152.html">Summary of user logons by logon type</a></td>
   <td style="text-align:left"><code>AccountType == &quot;User&quot;</code><br><code>EventID in &quot;4624,4625&quot;</code></td>
 </tr>
@@ -2825,10 +2860,6 @@
   <td style="text-align:left"><code>CommandLine has &quot;/s&quot;</code><br><code>EventID == &quot;4688&quot;</code><br><code>NewProcessName == &quot;C:\\Windows\\System32\\schtasks.exe&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/windows-security-events-summary-of-failed-user-logons-by-reason-of-failure-e7642e6e-cf27-46ec-a4b9-e4475228fead-bc8b05cf.html">Summary of failed user logons by reason of failure</a></td>
-  <td style="text-align:left"><code>EventID == &quot;4740&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-suspicious-command-line-tokens-in-lolbins-or-lolscripts-4a6030de-c11c-4206-b4ea-cd005ebf80a2-42ab652c.html">Suspicious command line tokens in LolBins or LolScripts</a></td>
   <td style="text-align:left"><code>EventID == &quot;4688&quot;</code><br><code>SubjectUserName != &quot;SYSTEM&quot;</code><br><code>SubjectUserName !endswith &quot;$&quot;</code></td>
 </tr>
@@ -2838,7 +2869,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (45)</h3>
+<h3 id="workbooks">Workbooks (43)</h3>
 <p><strong>In solution <a href="../solutions/azuresecuritybenchmark.html">AzureSecurityBenchmark</a>:</strong> <code>Account !contains &quot;ANONYMOUS LOGON&quot;</code><br><code>AuthenticationPackageName == &quot;NTLM&quot;</code><br><code>EventID in &quot;2889,3000,4624,4768,4769,4776&quot;</code><br><code>LmPackageName == &quot;NTLM V1&quot;</code><br><code>PackageName contains &quot;WDigest&quot;</code></p>
 <table>
 <thead>
@@ -3136,70 +3167,65 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-amamigrationtracker-7a7462f4.html">AMAmigrationTracker</a></td>
+  <td style="text-align:left"><a href="../content/github-only-ama-migration-tracker-d81c8f00.html">AMA migration tracker</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-advancedworkbookconcepts-3495e806.html">AdvancedWorkbookConcepts</a></td>
+  <td style="text-align:left"><a href="../content/github-only-advanced-workbook-concepts-92a4c50b.html">Advanced Workbook Concepts</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-dcr-toolkit-37d84106.html">DCR-Toolkit</a></td>
+  <td style="text-align:left"><a href="../content/github-only-data-collection-rule-toolkit-cf66aa03.html">Data Collection Rule Toolkit</a></td>
   <td style="text-align:left"><code>EventID == &quot;and test !has&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-datacollectionhealthmonitoring-360bf8be.html">DataCollectionHealthMonitoring</a></td>
+  <td style="text-align:left"><a href="../content/github-only-data-latency-workbook-16415617.html">Data Latency Workbook</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-data-latency-workbook-6c04e6e6.html">Data_Latency_Workbook</a></td>
+  <td style="text-align:left"><a href="../content/github-only-data-collection-health-monitoring-e5a2d0d4.html">Data collection health monitoring</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-dodzerotrustworkbook-844294c8.html">DoDZeroTrustWorkbook</a></td>
+  <td style="text-align:left"><a href="../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.html">DoD Zero Trust Strategy Workbook</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-eventanalyzer-fed80a16.html">EventAnalyzer</a></td>
+  <td style="text-align:left"><a href="../content/github-only-event-analyzer-ecaa12c9.html">Event Analyzer</a></td>
   <td style="text-align:left"><code>EventID in &quot;4656,4657,4658,4660,4661,4663,4664,4670,4671,4673,4674,4690,4691,4698,4699,4700,4701,4702,4715,4719,4817,4902,4904,4905,4906,4907,4908,4912,4985,5031,5039,5051,5140,5142,5143,5144,5148,5149,5150,5151,5154,5155,5156,5157,5158,5159,5168,5888,5889,5890&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-exchangecompromisehunting-4fe3c3f0.html">ExchangeCompromiseHunting</a></td>
+  <td style="text-align:left"><a href="../content/github-only-exchange-compromise-hunting-5788af99.html">Exchange Compromise Hunting</a></td>
   <td style="text-align:left"><code>AccessMask in &quot;0x10,0x100,0x2,0x4&quot;</code><br><code>CommandLine contains &quot;-e&quot;</code><br><code>CommandLine has &quot;$client = New-Object System.Net.Sockets.TCPClient&quot;</code><br><code>CommandLine has &quot;https://raw.githubusercontent.com/besimorhino/powercat/master/powercat.ps1&quot;</code><br><code>EventID in &quot;3,4663,4688,5136&quot;</code><br><code>ParentProcessName has_any &quot;umworkerprocess.exe&quot;</code><br><code>Process in &quot;powershell.exe,powershell_ise.exe&quot;</code><br><code>Process has_any &quot;cmd.exe&quot;</code><br><code>Process has_any &quot;powershell.exe&quot;</code><br><code>Process has_any &quot;umworkerprocess.exe&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-identityandaccess-c7aa136c.html">IdentityAndAccess</a></td>
+  <td style="text-align:left"><a href="../content/github-only-identity-&amp;-access-695901e1.html">Identity &amp; Access</a></td>
   <td style="text-align:left"><code>Process != &quot;-&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-insecureprotocols-bd42e6f8.html">InsecureProtocols</a></td>
+  <td style="text-align:left"><a href="../content/github-only-insecure-protocols-c9781489.html">Insecure Protocols</a></td>
   <td style="text-align:left"><code>Account !contains &quot;ANONYMOUS LOGON&quot;</code><br><code>AuthenticationPackageName == &quot;NTLM&quot;</code><br><code>EventID in &quot;2889,3000,4624,4768,4769,4776,5827,5828,5829,5830,5831&quot;</code><br><code>LmPackageName == &quot;NTLM V1&quot;</code><br><code>PackageName contains &quot;WDigest&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-investigationinsights-8694eaf8.html">InvestigationInsights</a></td>
+  <td style="text-align:left"><a href="../content/github-only-investigation-insights-d9dbec57.html">Investigation Insights</a></td>
   <td style="text-align:left"><code>AccountType != &quot;Computer&quot;</code><br><code>AccountType != &quot;Machine&quot;</code><br><code>ErrorCode == &quot;500121&quot;</code><br><code>EventID in &quot;1102,4624,4625,4688,4719,4720,4723,4724,4768,4771,4776&quot;</code><br><code>TargetAccount !contains &quot;NT AUTHORITY&quot;</code><br><code>TargetAccount !endswith &quot;$&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.html">MicrosoftSentinelDeploymentandMigrationTracker</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.html">Microsoft Sentinel Deployment and Migration Tracker</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-securitystatus-c79b09ad.html">SecurityStatus</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-sentinelworkspacerecontools-74b07e4a.html">SentinelWorkspaceReconTools</a></td>
+  <td style="text-align:left"><a href="../content/github-only-sentinel-workspace-recon-tools-a6023dc5.html">Sentinel Workspace Recon Tools</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
-<p>| <a href="../content/github-only-solarwindspostcompromisehunting-09062974.html">SolarWindsPostCompromiseHunting</a> | <code>CommandLine !contains &quot;|&quot;</code><br><code>CommandLine has &quot;$true&quot;</code><br><code>CommandLine has &quot;-mx9&quot;</code><br><code>CommandLine has &quot;/IM&quot;</code><br><code>CommandLine has &quot;Set-MpPreference&quot;</code><br><code>CommandLine has &quot;Start&quot;</code><br><code>CommandLine has &quot;config&quot;</code><br><code>CommandLine has &quot;start&quot;</code><br><code>CommandLine matchesregex &quot;rundll32\\s+c\\:\\\\windows\\\\[a-zA-Z0-9\\.]*\\\\[a-zA-Z0-9\\\\\\.]*\\.dll\\s+[a-zA-Z_]{3,}&quot;</code><br><code>ErrorCode == &quot;0&quot;</code><br><code>EventID in &quot;17,18,4624,4662,4670,4688,5145,87&quot;</code><br><code>LogonType == &quot;10&quot;</code><br><code>MandatoryLabel in &quot;S-1-16-12288,S-1-16-16384&quot;</code><br><code>NewProcessName == &quot;c:\\windows\\syswow64\ etsetupsvc.dll&quot;</code><br><code>NewProcessName has &quot;SolarWinds&quot;</code><br><code>ObjectName contains &quot;&lt;GUID of ADFS Policy Store DKM Group object&quot;</code><br><code>ObjectServer == &quot;DS&quot;</code><br><code>ObjectType == &quot;Key&quot;</code><br><code>ObjectType contains &quot;5cb41ed0-0e4c-11d0-a286-00aa003049e2&quot;</code><br><code>OperationType == &quot;Object Access&quot;</code><br><code>Process in &quot;dllhost.exe,rundll32.exe&quot;</code><br><code>Properties contains &quot;8d3bca50-1d7e-11d0-a081-00aa006c33ed&quot;</code><br><code>RelativeTargetName contains &quot;583da945-62af-10e8-4902-a8f205c72b2e&quot;</code> |
-| <a href="../content/github-only-sysmonthreathunting-ea4856c6.html">SysmonThreatHunting</a> | <code>EventID in &quot;1,10,11,12,13,17,18,22,3,4624,4625,4720,4722,4723,4724,4725,4726,4728,4729,4732,4733,4738,4740,4746,4747,4751,4752,4756,4761,4762,4767,4771,4781,7,8&quot;</code> |
-| <a href="../content/github-only-windowsauditchecker-d8c63df2.html">WindowsAuditChecker</a> | <code>EventID in &quot;4624,4625,4768,4769,4771&quot;</code> |
-| <a href="../content/github-only-windowsfirewall-e0440cb8.html">WindowsFirewall</a> | <code>AccountType == &quot;User&quot;</code><br><code>EventID in &quot;4624,4625&quot;</code><br><code>LogonType == &quot;10&quot;</code> |
-| <a href="../content/github-only-windowsfirewallviaama-c6e9060b.html">WindowsFirewallViaAMA</a> | <code>AccountType == &quot;User&quot;</code><br><code>EventID in &quot;4624,4625&quot;</code><br><code>LogonType == &quot;10&quot;</code> |
-| <a href="../content/github-only-workspaceusage-97e7cfa7.html">WorkspaceUsage</a> | <code>NewUacValue != &quot;-&quot;</code> |
-| <a href="../content/github-only-zerotruststrategyworkbook-cd80dc2b.html">ZeroTrustStrategyWorkbook</a> |  |</p>
+<p>| <a href="../content/github-only-solarwinds-post-compromise-hunting-75a81db2.html">SolarWinds Post Compromise Hunting</a> | <code>CommandLine !contains &quot;|&quot;</code><br><code>CommandLine has &quot;$true&quot;</code><br><code>CommandLine has &quot;-mx9&quot;</code><br><code>CommandLine has &quot;/IM&quot;</code><br><code>CommandLine has &quot;Set-MpPreference&quot;</code><br><code>CommandLine has &quot;Start&quot;</code><br><code>CommandLine has &quot;config&quot;</code><br><code>CommandLine has &quot;start&quot;</code><br><code>CommandLine matchesregex &quot;rundll32\\s+c\\:\\\\windows\\\\[a-zA-Z0-9\\.]*\\\\[a-zA-Z0-9\\\\\\.]*\\.dll\\s+[a-zA-Z_]{3,}&quot;</code><br><code>ErrorCode == &quot;0&quot;</code><br><code>EventID in &quot;17,18,4624,4662,4670,4688,5145,87&quot;</code><br><code>LogonType == &quot;10&quot;</code><br><code>MandatoryLabel in &quot;S-1-16-12288,S-1-16-16384&quot;</code><br><code>NewProcessName == &quot;c:\\windows\\syswow64\ etsetupsvc.dll&quot;</code><br><code>NewProcessName has &quot;SolarWinds&quot;</code><br><code>ObjectName contains &quot;&lt;GUID of ADFS Policy Store DKM Group object&quot;</code><br><code>ObjectServer == &quot;DS&quot;</code><br><code>ObjectType == &quot;Key&quot;</code><br><code>ObjectType contains &quot;5cb41ed0-0e4c-11d0-a286-00aa003049e2&quot;</code><br><code>OperationType == &quot;Object Access&quot;</code><br><code>Process in &quot;dllhost.exe,rundll32.exe&quot;</code><br><code>Properties contains &quot;8d3bca50-1d7e-11d0-a081-00aa006c33ed&quot;</code><br><code>RelativeTargetName contains &quot;583da945-62af-10e8-4902-a8f205c72b2e&quot;</code> |
+| <a href="../content/github-only-sysmon-threat-hunting-e3d95778.html">Sysmon Threat Hunting</a> | <code>EventID in &quot;1,10,11,12,13,17,18,22,3,4624,4625,4720,4722,4723,4724,4725,4726,4728,4729,4732,4733,4738,4740,4746,4747,4751,4752,4756,4761,4762,4767,4771,4781,7,8&quot;</code> |
+| <a href="../content/github-only-windows-audit-checker-d7c55e32.html">Windows Audit Checker</a> | <code>EventID in &quot;4624,4625,4768,4769,4771&quot;</code> |
+| <a href="../content/github-only-windows-firewall-via-ama-1497e7c2.html">Windows Firewall via AMA</a> | <code>AccountType == &quot;User&quot;</code><br><code>EventID in &quot;4624,4625&quot;</code><br><code>LogonType == &quot;10&quot;</code> |
+| <a href="../content/github-only-workspace-usage-report-bc24c7df.html">Workspace Usage Report</a> | <code>NewUacValue != &quot;-&quot;</code> |
+| <a href="../content/github-only-zero-trust-strategy-workbook-ea5dac67.html">Zero Trust Strategy Workbook</a> |  |</p>
 <h3 id="defender-workbooks">Defender Workbooks (15)</h3>
 <p><strong>In solution <a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a>:</strong></p>
 <table>
@@ -3478,8 +3504,8 @@
 <li><code>microsoft.scvmm/virtualmachines</code></li>
 <li><code>microsoft.compute/virtualmachinescalesets</code></li>
 </ul>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (133 criteria, 238 total references)</h2>
-<p>References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (140 criteria, 249 total references)</h2>
+<p>References by type: 1 connectors, 242 content items, 5 ASIM parsers, 1 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -3566,6 +3592,30 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>EventID == &quot;4740&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>AccountType == &quot;User&quot;</code><br><code>EventID in &quot;4624,4625&quot;</code><br><code>LogonType == &quot;10&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>EventID in &quot;4656,4657,4658,4660,4661,4663,4664,4670,4671,4673,4674,4690,4691,4698,4699,4700,4701,4702,4715,4719,4817,4902,4904,4905,4906,4907,4908,4912,4985,5031,5039,5051,5140,5142,5143,5144,5148,5149,5150,5151,5154,5155,5156,5157,5158,5159,5168,5888,5889,5890&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Process != &quot;-&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -3845,31 +3895,15 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>AccountType != &quot;Computer&quot;</code><br><code>AccountType != &quot;Machine&quot;</code><br><code>ErrorCode == &quot;500121&quot;</code><br><code>EventID in &quot;1102,4624,4625,4688,4719,4720,4723,4724,4768,4771,4776&quot;</code><br><code>TargetAccount !contains &quot;NT AUTHORITY&quot;</code><br><code>TargetAccount !endswith &quot;$&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>EventID in &quot;1100,1102,1104,1240,1241,1242,4656,4657,4660,4663,4670,4688,4719,4720,4726,4732,4739,4754,4907&quot;</code><br><code>ObjectName has_any &quot;xlsx&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>AccountType == &quot;User&quot;</code><br><code>EventID in &quot;4624,4625&quot;</code><br><code>LogonType == &quot;10&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>EventID in &quot;4656,4657,4658,4660,4661,4663,4664,4670,4671,4673,4674,4690,4691,4698,4699,4700,4701,4702,4715,4719,4817,4902,4904,4905,4906,4907,4908,4912,4985,5031,5039,5051,5140,5142,5143,5144,5148,5149,5150,5151,5154,5155,5156,5157,5158,5159,5168,5888,5889,5890&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Process != &quot;-&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -4517,7 +4551,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>AccountType != &quot;Computer&quot;</code><br><code>AccountType != &quot;Machine&quot;</code><br><code>ErrorCode == &quot;500121&quot;</code><br><code>EventID in &quot;1102,4624,4625,4688,4719,4720,4723,4724,4768,4771,4776&quot;</code><br><code>TargetAccount !contains &quot;NT AUTHORITY&quot;</code><br><code>TargetAccount !endswith &quot;$&quot;</code></td>
+  <td style="text-align:left"><code>EventID == &quot;and test !has&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -4525,47 +4559,32 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>EventID == &quot;4663&quot;</code><br><code>ObjectType == &quot;File&quot;</code></td>
-  <td style="text-align:center">-</td>
+  <td style="text-align:left"><code>AccessMask in &quot;0x10,0x100,0x2,0x4&quot;</code><br><code>CommandLine contains &quot;-e&quot;</code><br><code>CommandLine has &quot;$client = New-Object System.Net.Sockets.TCPClient&quot;</code><br><code>CommandLine has &quot;https://raw.githubusercontent.com/besimorhino/powercat/master/powercat.ps1&quot;</code><br><code>EventID in &quot;3,4663,4688,5136&quot;</code><br><code>ParentProcessName has_any &quot;umworkerprocess.exe&quot;</code><br><code>Process in &quot;powershell.exe,powershell_ise.exe&quot;</code><br><code>Process has_any &quot;cmd.exe&quot;</code><br><code>Process has_any &quot;powershell.exe&quot;</code><br><code>Process has_any &quot;umworkerprocess.exe&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>EventID == &quot;4689&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>EventID in &quot;4657,4663&quot;</code><br><code>ObjectType == &quot;Key&quot;</code></td>
-  <td style="text-align:center">-</td>
+  <td style="text-align:left"><code>Account !contains &quot;ANONYMOUS LOGON&quot;</code><br><code>AuthenticationPackageName == &quot;NTLM&quot;</code><br><code>EventID in &quot;2889,3000,4624,4768,4769,4776,5827,5828,5829,5830,5831&quot;</code><br><code>LmPackageName == &quot;NTLM V1&quot;</code><br><code>PackageName contains &quot;WDigest&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>EventID in &quot;4744,4748,4749,4753,4759,4763&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><strong>Total</strong></td>
-  <td style="text-align:center"><strong>1</strong></td>
-  <td style="text-align:center"><strong>231</strong></td>
-  <td style="text-align:center"><strong>5</strong></td>
-  <td style="text-align:center"><strong>1</strong></td>
-  <td style="text-align:center"><strong>238</strong></td>
 </tr>
 </tbody>
 </table>
+<p>| <code>CommandLine !contains &quot;|&quot;</code><br><code>CommandLine has &quot;$true&quot;</code><br><code>CommandLine has &quot;-mx9&quot;</code><br><code>CommandLine has &quot;/IM&quot;</code><br><code>CommandLine has &quot;Set-MpPreference&quot;</code><br><code>CommandLine has &quot;Start&quot;</code><br><code>CommandLine has &quot;config&quot;</code><br><code>CommandLine has &quot;start&quot;</code><br><code>CommandLine matchesregex &quot;rundll32\\s+c\\:\\\\windows\\\\[a-zA-Z0-9\\.]*\\\\[a-zA-Z0-9\\\\\\.]*\\.dll\\s+[a-zA-Z_]{3,}&quot;</code><br><code>ErrorCode == &quot;0&quot;</code><br><code>EventID in &quot;17,18,4624,4662,4670,4688,5145,87&quot;</code><br><code>LogonType == &quot;10&quot;</code><br><code>MandatoryLabel in &quot;S-1-16-12288,S-1-16-16384&quot;</code><br><code>NewProcessName == &quot;c:\\windows\\syswow64\ etsetupsvc.dll&quot;</code><br><code>NewProcessName has &quot;SolarWinds&quot;</code><br><code>ObjectName contains &quot;&lt;GUID of ADFS Policy Store DKM Group object&quot;</code><br><code>ObjectServer == &quot;DS&quot;</code><br><code>ObjectType == &quot;Key&quot;</code><br><code>ObjectType contains &quot;5cb41ed0-0e4c-11d0-a286-00aa003049e2&quot;</code><br><code>OperationType == &quot;Object Access&quot;</code><br><code>Process in &quot;dllhost.exe,rundll32.exe&quot;</code><br><code>Properties contains &quot;8d3bca50-1d7e-11d0-a081-00aa006c33ed&quot;</code><br><code>RelativeTargetName contains &quot;583da945-62af-10e8-4902-a8f205c72b2e&quot;</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>EventID in &quot;1,10,11,12,13,17,18,22,3,4624,4625,4720,4722,4723,4724,4725,4726,4728,4729,4732,4733,4738,4740,4746,4747,4751,4752,4756,4761,4762,4767,4771,4781,7,8&quot;</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>EventID in &quot;4624,4625,4768,4769,4771&quot;</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>NewUacValue != &quot;-&quot;</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>EventID == &quot;4663&quot;</code><br><code>ObjectType == &quot;File&quot;</code> | - | - | 1 | - | <strong>1</strong> |
+| <code>EventID == &quot;4689&quot;</code> | - | - | 1 | - | <strong>1</strong> |
+| <code>EventID in &quot;4657,4663&quot;</code><br><code>ObjectType == &quot;Key&quot;</code> | - | - | 1 | - | <strong>1</strong> |
+| <code>EventID in &quot;4744,4748,4749,4753,4759,4763&quot;</code> | - | - | 1 | - | <strong>1</strong> |
+| <strong>Total</strong> | <strong>1</strong> | <strong>242</strong> | <strong>5</strong> | <strong>1</strong> | <strong>249</strong> |</p>
 <h3 id="accessmask">AccessMask</h3>
 <table>
 <thead>
@@ -4582,34 +4601,34 @@
 <tr>
   <td style="text-align:left"><code>0x10</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>0x100</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>0x2</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>0x4</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 </tbody>
 </table>
@@ -4637,10 +4656,10 @@
 <tr>
   <td style="text-align:left"><code>!contains ANONYMOUS LOGON</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>
@@ -4660,26 +4679,26 @@
 <tr>
   <td style="text-align:left"><code>User</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">17</td>
+  <td style="text-align:center">18</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>17</strong></td>
+  <td style="text-align:center"><strong>18</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!= Machine</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">8</td>
+  <td style="text-align:center">9</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>8</strong></td>
+  <td style="text-align:center"><strong>9</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!= Computer</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>
@@ -4754,10 +4773,10 @@
 <tr>
   <td style="text-align:left"><code>NTLM</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>
@@ -4793,420 +4812,68 @@
 </tbody>
 </table>
 <h3 id="commandline">CommandLine</h3>
-<table>
-<thead>
-<tr>
-  <th style="text-align:left">Value</th>
-  <th style="text-align:center">Connectors</th>
-  <th style="text-align:center">Content Items</th>
-  <th style="text-align:center">ASIM Parsers</th>
-  <th style="text-align:center">Other Parsers</th>
-  <th style="text-align:center">Total</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:left"><code>has SysAidServer</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains TVqQAAMAAAAEAAA</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains .decode(</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains .decode64(</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains base64 --decode</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>!has sdelete</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_all accepteula</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has -k GPSvcGroup</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has -s gpsvc</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has sdelete</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_all -s</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_all advfirewall</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains shadow</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has /s</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains .onion</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains http</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains paste.</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any pastebin</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains \\Microsoft\\Windows\\CurrentVersion</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_all Execute</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_all vbscript</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has cmd.exe</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any .dll</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any explorer</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has Checkpoint-Computer</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has create</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has lsass</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any -ma</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains .bat</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains /c</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains cmd.exe</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any AppData</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any -kvm1</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any Invoke-WebRequest</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has GetAgent</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has atera.com</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has integratorLogin</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains delete</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any wmic</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any Administrators</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any group</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has powershell</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any cdn.discordapp.com</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has Add-PSSnapin Microsoft.Exchange.Management.Powershell.Snapin</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has New-MailboxExportRequest</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has Remove-MailboxExportRequest</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has $client = New-Object System.Net.Sockets.TCPClient</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has -e</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_all procdump</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_all rundll32</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-</tbody>
-</table>
+<p>| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| <code>has SysAidServer</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>contains TVqQAAMAAAAEAAA</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>contains .decode(</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>contains .decode64(</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>contains base64 --decode</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>!has sdelete</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>has_all accepteula</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>has -k GPSvcGroup</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>has -s gpsvc</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>has sdelete</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>has_all -s</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>has_all advfirewall</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>contains shadow</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>has $client = New-Object System.Net.Sockets.TCPClient</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>has /s</code> | - | 2 | - | - | <strong>2</strong> |
+| <code>contains .onion</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>contains http</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>contains paste.</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_any pastebin</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>contains \\Microsoft\\Windows\\CurrentVersion</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_all Execute</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_all vbscript</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has cmd.exe</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_any .dll</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_any explorer</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has Checkpoint-Computer</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has create</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has lsass</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_any -ma</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>contains .bat</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>contains /c</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>contains cmd.exe</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_any AppData</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_any -kvm1</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_any Invoke-WebRequest</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has GetAgent</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has atera.com</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has integratorLogin</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>contains delete</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_any wmic</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_any Administrators</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_any group</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has powershell</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_any cdn.discordapp.com</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has Add-PSSnapin Microsoft.Exchange.Management.Powershell.Snapin</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has New-MailboxExportRequest</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has Remove-MailboxExportRequest</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has -e</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_all procdump</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has_all rundll32</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>contains -e</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has https://raw.githubusercontent.com/besimorhino/powercat/master/powercat.ps1</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>!contains |</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has $true</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has -mx9</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has /IM</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has Set-MpPreference</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has Start</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has config</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has start</code> | - | 1 | - | - | <strong>1</strong> |</p>
 <h3 id="computer">Computer</h3>
 <table>
 <thead>
@@ -5253,6 +4920,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>500121</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>0</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -5380,13 +5055,21 @@
 <tr>
   <td style="text-align:left"><code>4688</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">65</td>
+  <td style="text-align:center">68</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>66</strong></td>
+  <td style="text-align:center"><strong>69</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>4624</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">38</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>38</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5136</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">32</td>
   <td style="text-align:center">-</td>
@@ -5394,7 +5077,7 @@
   <td style="text-align:center"><strong>32</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>5136</code></td>
+  <td style="text-align:left"><code>4625</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">31</td>
   <td style="text-align:center">-</td>
@@ -5402,28 +5085,20 @@
   <td style="text-align:center"><strong>31</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>4625</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">27</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>27</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>4663</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">10</td>
+  <td style="text-align:center">12</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>12</strong></td>
+  <td style="text-align:center"><strong>14</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>4657</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">10</td>
+  <td style="text-align:center">11</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>11</strong></td>
+  <td style="text-align:center"><strong>12</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>9208</code></td>
@@ -5460,18 +5135,18 @@
 <tr>
   <td style="text-align:left"><code>4656</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">9</td>
+  <td style="text-align:center">10</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>9</strong></td>
+  <td style="text-align:center"><strong>10</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>4720</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">8</td>
+  <td style="text-align:center">10</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>8</strong></td>
+  <td style="text-align:center"><strong>10</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>4648</code></td>
@@ -5484,13 +5159,29 @@
 <tr>
   <td style="text-align:left"><code>4698</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">6</td>
+  <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
+  <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>4732</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">7</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>7</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4719</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">7</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>7</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4768</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
@@ -5500,37 +5191,149 @@
 <tr>
   <td style="text-align:left"><code>4702</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>5145</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>1102</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4769</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>4726</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4724</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4670</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5156</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>4719</code></td>
+  <td style="text-align:left"><code>4699</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4700</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4701</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>1</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4673</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4728</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4756</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4776</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4723</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4660</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4907</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
@@ -5562,6 +5365,14 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>5143</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>5141</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
@@ -5570,7 +5381,7 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>5156</code></td>
+  <td style="text-align:left"><code>4740</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
@@ -5578,7 +5389,7 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>4699</code></td>
+  <td style="text-align:left"><code>4985</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
@@ -5586,108 +5397,12 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>4700</code></td>
+  <td style="text-align:left"><code>4771</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4701</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>1</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4769</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4673</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4728</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4756</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4724</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4660</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4670</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4907</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4768</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5143</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>501</code></td>
@@ -5698,7 +5413,7 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>4740</code></td>
+  <td style="text-align:left"><code>4662</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -5714,7 +5429,7 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>4776</code></td>
+  <td style="text-align:left"><code>4658</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -5722,7 +5437,7 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>4985</code></td>
+  <td style="text-align:left"><code>4661</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -5730,7 +5445,255 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>4723</code></td>
+  <td style="text-align:left"><code>4664</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4671</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4674</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4690</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4691</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4715</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4817</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4902</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4904</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4905</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4906</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4908</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4912</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5031</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5039</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5051</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5140</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5142</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5144</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5148</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5149</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5150</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5151</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5154</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5155</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5157</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5158</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5159</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5168</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5888</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5889</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5890</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -5786,7 +5749,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>4662</code></td>
+  <td style="text-align:left"><code>8002</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -5794,7 +5757,95 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>8002</code></td>
+  <td style="text-align:left"><code>4729</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4733</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4746</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4747</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4751</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4752</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4761</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4762</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>2889</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>3000</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4722</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4725</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -5850,7 +5901,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>4658</code></td>
+  <td style="text-align:left"><code>3</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -5858,7 +5909,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>4661</code></td>
+  <td style="text-align:left"><code>17</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -5866,255 +5917,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>4664</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4671</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4674</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4690</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4691</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4715</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4817</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4902</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4904</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4905</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4906</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4908</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4912</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5031</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5039</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5051</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5140</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5142</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5144</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5148</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5149</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5150</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5151</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5154</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5155</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5157</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5158</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5159</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5168</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5888</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5889</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>5890</code></td>
+  <td style="text-align:left"><code>18</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -6186,71 +5989,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>4729</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4733</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4746</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4747</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4751</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4752</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>4757</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4761</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4762</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -6274,38 +6013,6 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>2889</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>3000</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4722</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>4725</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>7036</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -6322,7 +6029,135 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>4771</code></td>
+  <td style="text-align:left"><code>and test !has</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5827</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5828</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5829</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5830</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>5831</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>87</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>10</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>11</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>12</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>13</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>22</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4738</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4767</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>4781</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>7</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>8</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -6450,10 +6285,10 @@
 <tr>
   <td style="text-align:left"><code>NTLM V1</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>
@@ -6473,10 +6308,10 @@
 <tr>
   <td style="text-align:left"><code>10</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>3</code></td>
@@ -6527,6 +6362,37 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>7</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="mandatorylabel">MandatoryLabel</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>S-1-16-12288</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>S-1-16-16384</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -6718,6 +6584,31 @@
 </tr>
 </tbody>
 </table>
+<p>| <code>c:\\windows\\syswow64\ etsetupsvc.dll</code> | - | 1 | - | - | <strong>1</strong> |
+| <code>has SolarWinds</code> | - | 1 | - | - | <strong>1</strong> |</p>
+<h3 id="newuacvalue">NewUacValue</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>!= -</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+</tbody>
+</table>
 <h3 id="newvalue">NewValue</h3>
 <table>
 <thead>
@@ -6890,6 +6781,14 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
+<tr>
+  <td style="text-align:left"><code>contains &lt;GUID of ADFS Policy Store DKM Group object</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
 </tbody>
 </table>
 <h3 id="objectserver">ObjectServer</h3>
@@ -6908,10 +6807,10 @@
 <tr>
   <td style="text-align:left"><code>DS</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 </tbody>
 </table>
@@ -6929,15 +6828,23 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><code>File</code></td>
-  <td style="text-align:center">-</td>
+  <td style="text-align:left"><code>Key</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains 5cb41ed0-0e4c-11d0-a286-00aa003049e2</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Key</code></td>
+  <td style="text-align:left"><code>File</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -6977,6 +6884,29 @@
 </tr>
 </tbody>
 </table>
+<h3 id="operationtype">OperationType</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>Object Access</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+</tbody>
+</table>
 <h3 id="packagename">PackageName</h3>
 <table>
 <thead>
@@ -6993,10 +6923,10 @@
 <tr>
   <td style="text-align:left"><code>contains WDigest</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>
@@ -7141,6 +7071,14 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
+<tr>
+  <td style="text-align:left"><code>has_any umworkerprocess.exe</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
 </tbody>
 </table>
 <h3 id="process">Process</h3>
@@ -7159,13 +7097,29 @@
 <tr>
   <td style="text-align:left"><code>!= -</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any cmd.exe</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>has_any cmd.exe</code></td>
+  <td style="text-align:left"><code>has_any powershell.exe</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>powershell.exe</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -7221,15 +7175,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>has_any powershell.exe</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>powershell.exe</code></td>
+  <td style="text-align:left"><code>powershell_ise.exe</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -7285,7 +7231,23 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>powershell_ise.exe</code></td>
+  <td style="text-align:left"><code>has_any umworkerprocess.exe</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>dllhost.exe</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>rundll32.exe</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -7331,6 +7293,14 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
+<tr>
+  <td style="text-align:left"><code>contains 8d3bca50-1d7e-11d0-a081-00aa006c33ed</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
 </tbody>
 </table>
 <h3 id="relativetargetname">RelativeTargetName</h3>
@@ -7372,6 +7342,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>endswith ScheduledTasks.xml</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains 583da945-62af-10e8-4902-a8f205c72b2e</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -7513,18 +7491,18 @@
 <tr>
   <td style="text-align:left"><code>!contains NT AUTHORITY</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!endswith $</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>

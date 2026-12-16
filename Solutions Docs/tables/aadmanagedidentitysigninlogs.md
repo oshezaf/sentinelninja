@@ -33,11 +33,11 @@ Reference for AADManagedIdentitySignInLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AADTenantId | string | The AADTenantId GUID that's associated with the logs |
 | Agent | string | Details of agentic sign-in. |
-| AppId | string | Unique GUID representing the app ID in the Microsoft Entra ID |
-| AppOwnerTenantId | string | The tenant identifier of the owenr of the application in Microsoft Entra ID |
+| AppId | string | Unique GUID representing the app ID in the Azure Active Directory |
+| AppOwnerTenantId | string | The tenant identifier of the owenr of the application in Azure Active Directory |
 | AuthenticationContextClassReferences | string | The authentication contexts of the sign-in |
 | AuthenticationProcessingDetails | string | Provides the details associated with authentication processor |
 | Category | string | Category of the sign-in event |
@@ -73,7 +73,7 @@ Reference for AADManagedIdentitySignInLogs table in Azure Monitor Logs.
 | ServicePrincipalName | string | Service Principal Name of the service principal who initiated the sign-in |
 | SessionId | string | Id of the session that was generated during the signIn. |
 | SourceAppClientId | string | The client ID of the application that initiated the sign-in |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The date and time of the event in UTC |
 | Type | string | The name of the table |
@@ -133,11 +133,11 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AADManagedIdentitySignInLogs](../content/github-only-aadmanagedidentitysigninlogs-e106dbaf.md) | `ResultType == "0"`<br>`ResultType != "0"` |
-| [AzureLogCoverage](../content/github-only-azurelogcoverage-05245bb5.md) |  |
-| [DSTIMWorkbook](../content/github-only-dstimworkbook-062fa645.md) |  |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
+| [AAD Managed Identity Sign In Logs](../content/github-only-aad-managed-identity-sign-in-logs-de59d972.md) | `ResultType == "0"`<br>`ResultType != "0"` |
+| [Azure Log Coverage](../content/github-only-azure-log-coverage-8fd54311.md) |  |
+| [Data Security - Sensitive Data Impact Assessment](../content/github-only-data-security-sensitive-data-impact-assessment-30fa7d6b.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [Sentinel Workspace Recon Tools](../content/github-only-sentinel-workspace-recon-tools-a6023dc5.md) |  |
 
 ### Defender Workbooks (1)
 
@@ -154,6 +154,22 @@ This table is ingested by the following connectors:
 | Parser | Schema | Product | Selection Criteria |
 |:-------|:-------|:--------|:-------------------|
 | [ASimAuthenticationAADManagedIdentitySignInLogs](../asim/asimauthenticationaadmanagedidentitysigninlogs.md) | Authentication | Microsoft Entra ID |  |
+
+## Selection Criteria Summary (1 criteria, 1 total references)
+
+References by type: 0 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
+
+| Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `ResultType == "0"`<br>`ResultType != "0"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **1** | **0** | **0** | **1** |
+
+### ResultType
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `0` | - | 1 | - | - | **1** |
+| `!= 0` | - | 1 | - | - | **1** |
 
 ---
 

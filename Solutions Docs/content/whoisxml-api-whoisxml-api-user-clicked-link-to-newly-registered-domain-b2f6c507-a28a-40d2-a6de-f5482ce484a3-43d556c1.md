@@ -40,7 +40,7 @@ This content item queries data from the following tables:
 |:------|:---------------:|:-------------:|:---------:|
 | [`SecurityAlert`](../tables/securityalert.md) | ✓ | ✗ | ✓ |
 | [`UrlClickEvents`](../tables/urlclickevents.md) | ✓ | ✗ | ✓ |
-| [`WhoisXMLNRD_CL`](../tables/whoisxmlnrd-cl.md) | ✗ | ✓ | ✗ |
+| [`WhoisXMLNRD_CL`](../tables/whoisxmlnrd-cl.md) | ? | ✓ | ? |
 
 ---
 

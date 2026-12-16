@@ -80,7 +80,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (3)
+## Content Items Using This Table (2)
 
 ### Analytic Rules (1)
 
@@ -90,19 +90,13 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [RedRays - Password Security](../content/redrays-sap-security-findings-redrays-password-security-ebd95a4d-cc56-5f01-a1de-36aa67e66794-783e1a51.md) |  |
 
-### Workbooks (2)
+### Workbooks (1)
 
 **In solution [RedRays SAP Security Findings](../solutions/redrays-sap-security-findings.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [RedRaysSAPSecurityFindings](../content/redrays-sap-security-findings-redrayssapsecurityfindings-23093b9e.md) |  |
-
-**GitHub Only:**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [RedRaysSAPSecurityFindings](../content/github-only-redrayssapsecurityfindings-04753d3b.md) |  |
 
 ---
 

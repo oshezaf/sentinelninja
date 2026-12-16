@@ -1,6 +1,4 @@
-# ⚠️ Perimeter 81
-
-> ⚠️ **Unpublished:** This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.
+# Perimeter 81
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Perimeter81_Logo.svg" alt="Perimeter 81 Logo" width="75" height="75">
 
@@ -19,7 +17,9 @@
 | **Version** | 3.0.0 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-05-06 |
+| **Last Updated** | 2026-12-16 |
 | **Solution Folder** | [Perimeter 81](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Perimeter%2081) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-perimeter81) · Popularity: ⚪ Very Low (0%) |
 
 The [Perimeter 81](https://www.perimeter81.com/) Activity Logs connector sends Check Point SASE activity logs to Microsoft Sentinel using the Codeless Connector Framework (CCF) Push pattern and the Azure Monitor Logs Ingestion API. Events are parsed into the Perimeter81ActivityLogsV2 custom table while preserving the original payload.
 

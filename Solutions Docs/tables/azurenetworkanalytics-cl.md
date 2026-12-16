@@ -277,8 +277,8 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AzureLogCoverage](../content/github-only-azurelogcoverage-05245bb5.md) |  |
-| [AzureNetworkWatcher](../content/github-only-azurenetworkwatcher-c62a6efc.md) |  |
+| [Azure Log Coverage](../content/github-only-azure-log-coverage-8fd54311.md) |  |
+| [Azure Network Watcher](../content/github-only-azure-network-watcher-6361a638.md) |  |
 
 ## Parsers Using This Table (1)
 

@@ -25,14 +25,14 @@ Reference for ContainerInventory table in Azure Monitor Logs.
 - [Connectors](#connectors)
 - [Resource Types](#resource-types)
 
-## Schema (25 columns)
+## Schema (24 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/containerinventory)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Command | string | entrypoint and the command executed for all running containers |
@@ -49,10 +49,9 @@ Reference for ContainerInventory table in Azure Monitor Logs.
 | ImageID | string | Container Image ID |
 | ImageTag | string | Container Image Tag |
 | Links | string | Container's legacy Hostconfig links |
-| Name | string | Name of the container |
 | Ports | string | Container's port bindings |
 | Repository | string | Container's Remote repository |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | StartedTime | datetime | Container start time |
 | TimeGenerated | datetime | Date and time the record was created. |
 | Type | string | The name of the table |

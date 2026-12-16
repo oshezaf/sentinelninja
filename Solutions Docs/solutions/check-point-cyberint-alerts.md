@@ -87,7 +87,7 @@ This solution includes **12 content item(s)**:
 
 | Name | Description | Tables Used |
 |:-----|:------------|:------------|
-| [CPEMAlerts](../parsers/cpemalerts.md) | - | [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)*<br>[`TacitRed_Findings_CL`](../tables/tacitred-findings-cl.md) *(read)*<br>*Internal use:*<br>[`BehaviorAnalytics`](../tables/behavioranalytics.md) *(read)* |
+| [CPEMAlerts](../parsers/cpemalerts.md) | - | [`argsentdc_CL`](../tables/argsentdc-cl.md) *(read)* |
 
 ## Additional Documentation
 

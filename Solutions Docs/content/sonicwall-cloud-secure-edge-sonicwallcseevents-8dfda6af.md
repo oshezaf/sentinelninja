@@ -29,7 +29,7 @@ This content item queries data from the following tables:
 
 | Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
 |:------|:-------------|:---------------:|:-------------:|:---------:|
-| [`CSEEvents_CL`](../tables/cseevents-cl.md) |  | ✗ | ✓ | ✗ |
+| [`CSEEvents_CL`](../tables/cseevents-cl.md) |  | ? | ✓ | ? |
 | [`SentinelHealth`](../tables/sentinelhealth.md) | `SentinelResourceKind == "ApiPolling"`<br>`SentinelResourceName endswith "CSEEventsPoller"` | ✓ | ✗ | ✓ |
 
 ---

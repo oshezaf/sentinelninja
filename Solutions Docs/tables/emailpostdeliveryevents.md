@@ -26,19 +26,18 @@ Security events that occur post-delivery, after Microsoft 365 delivers the email
 - [Connectors](#connectors)
 - [Content Items](#content-items-using-this-table)
 
-## Schema (21 columns)
+## Schema (19 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailpostdeliveryevents)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | Action | string | Action taken on the entity |
 | ActionResult | string | Result of the action |
 | ActionTrigger | string | Indicates whether an action was triggered by an administrator (manually or through approval of a pending automated action), or by some special mechanism, such as a ZAP or String Delivery |
 | ActionType | string | Type of activity that triggered the event |
-| ApproverUpn | string | User principal name (UPN) of the person who approved the Remediation Action |
 | DeliveryLocation | string | Delivered email location: Inbox/Folder, On-premises/External, Junk, Quarantine, Failed, Dropped, Deleted items |
 | DetectionMethods | string | Methods used to detect malware, phishing, or other threats found in the email |
 | EmailDirection | string | Direction of the email relative to your network: Inbound, Outbound, Intra-org |
@@ -47,8 +46,7 @@ Security events that occur post-delivery, after Microsoft 365 delivers the email
 | RecipientEmailAddress | string | Recipient email address or email address of the recipient after distribution list expansion |
 | ReportId | string | Unique identifier for the event |
 | SenderFromAddress | string | Sender email address in the FROM header, which is visible to email recipients on their email clients |
-| SourceLocation | string | Location where the email triggered zero-hour auto purge (ZAP) |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | ThreatTypes | string | Verdict from the email filtering stack on whether the email contains malware, phishing, or other threats |
 | TimeGenerated | datetime | Date and time (UTC) when the record was generated |
@@ -91,7 +89,9 @@ This table is ingested by the following connectors:
 | [Automated Remediation Efficiency Over Time](../content/microsoft-defender-xdr-automated-remediation-efficiency-over-time-ca968fd4-2778-4bca-9da3-2dd1f1b38746-6c84cc07.md) |  |
 | [Automated Remediation Manual versus Automatic Approval](../content/microsoft-defender-xdr-automated-remediation-manual-versus-automatic-approval-2a3fe5b0-9a99-467a-b5f9-57825530b22b-56951449.md) |  |
 | [Calculate overall MDO efficacy](../content/microsoft-defender-xdr-calculate-overall-mdo-efficacy-ff56a21d-fc95-4c11-8f9d-cc59c48cd4e6-2e8ef8fb.md) |  |
+| [Email containing malware accessed on a unmanaged device](../content/microsoft-defender-xdr-email-containing-malware-accessed-on-a-unmanaged-device-439f817c-845c-4dda-a8d9-5c1f6831cee9-3e8d09b8.md) |  |
 | [MDO Threat Protection Detections trend over time](../content/microsoft-defender-xdr-mdo-threat-protection-detections-trend-over-time-eb0e4edb-f423-49f8-a02a-4ededdd30dd5-227c1309.md) |  |
+| [MDO daily detection summary report](../content/microsoft-defender-xdr-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-ce48d397.md) |  |
 | [Post Delivery Events by Admin](../content/microsoft-defender-xdr-post-delivery-events-by-admin-21bafecb-ae8f-4667-b7d6-144e047cb602-48001463.md) |  |
 | [Post Delivery Events by Location](../content/microsoft-defender-xdr-post-delivery-events-by-location-5e8d5202-ffdc-4d16-ad33-d56eb319c175-052dc420.md) |  |
 | [Post Delivery Events by ZAP type](../content/microsoft-defender-xdr-post-delivery-events-by-zap-type-dbc25434-bbe7-4517-bf4b-48ad9cb4e980-df5b298c.md) |  |
@@ -109,10 +109,8 @@ This table is ingested by the following connectors:
 | [Automated Remediation Efficiency Over Time](../content/github-only-automated-remediation-efficiency-over-time-e189343d-f3f1-4d2d-a82e-29b4619d9091-cc12d40b.md) |  |
 | [Automated Remediation Manual versus Automatic Approval](../content/github-only-automated-remediation-manual-versus-automatic-approval-6782a329-feee-4dbc-bbca-d31cb12e1437-8f760ec0.md) |  |
 | [Calculate overall MDO efficacy](../content/github-only-calculate-overall-mdo-efficacy-f2206cb7-62ca-4596-9d3a-544b61963799-36a197b0.md) |  |
-| [Email containing malware accessed on a unmanaged device](../content/microsoft-defender-xdr-email-containing-malware-accessed-on-a-unmanaged-device-439f817c-845c-4dda-a8d9-5c1f6831cee9-3e8d09b8.md) |  |
 | [Email containing malware accessed on a unmanaged device](../content/github-only-email-containing-malware-accessed-on-a-unmanaged-device-439f817c-845c-4dda-a8d9-5c1f6831cee9-2e5f8871.md) |  |
 | [MDO Threat Protection Detections trend over time](../content/github-only-mdo-threat-protection-detections-trend-over-time-02698387-5bf0-4111-a6ca-0f592a238a8f-f1170f50.md) |  |
-| [MDO daily detection summary report](../content/microsoft-defender-xdr-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-ce48d397.md) |  |
 | [MDO daily detection summary report](../content/github-only-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-5c96ae0a.md) |  |
 | [Post Delivery Events by Admin](../content/github-only-post-delivery-events-by-admin-ee4dc300-5eaa-4cc5-b455-e53cb427e215-14d67447.md) |  |
 | [Post Delivery Events by Location](../content/github-only-post-delivery-events-by-location-9b83fc5e-1271-4a5b-af84-e7ebf5436180-8ca89243.md) |  |
@@ -134,7 +132,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
 
 ### Defender Workbooks (2)
 

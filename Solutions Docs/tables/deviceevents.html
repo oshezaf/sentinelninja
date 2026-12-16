@@ -87,7 +87,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">AccountDomain</td>
@@ -417,7 +417,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">TenantId</td>
@@ -738,7 +738,7 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-anomalous-payload-delivered-from-iso-files-14694b88-a6e9-4cd1-9c4a-e382bdd82d8d-9bc45897.html">Anomalous Payload Delivered from ISO files</a></td>
-  <td style="text-align:left"><code>RemoteUrl !startswith &quot;C:&quot;</code><br><code>RemoteUrl endswith &quot;.lnk&quot;</code></td>
+  <td style="text-align:left"><code>ActionType == &quot;BrowserLaunchedToOpenUrl&quot;</code><br><code>RemoteUrl !startswith &quot;C:&quot;</code><br><code>RemoteUrl endswith &quot;.lnk&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-c2-namedpipe-f78255b6-8f91-4cf3-a25c-e1144b7b5425-80263449.html">C2-NamedPipe</a></td>
@@ -936,7 +936,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-open-email-link-67be3fdd-6942-45f8-8663-d825b61d1ab9-581f8253.html">Open email link</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType == &quot;BrowserLaunchedToOpenUrl&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-pua-threatname-per-computer-1a954599-aa03-421d-a35f-dbe18859bdd5-f8b0f109.html">PUA ThreatName per Computer</a></td>
@@ -992,7 +992,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-anomalous-payload-delivered-from-iso-file-3539f855-611c-4787-b8a9-e3437f138805-3eb29c28.html">anomalous-payload-delivered-from-iso-file</a></td>
-  <td style="text-align:left"><code>RemoteUrl !startswith &quot;C:&quot;</code><br><code>RemoteUrl endswith &quot;.lnk&quot;</code></td>
+  <td style="text-align:left"><code>ActionType == &quot;BrowserLaunchedToOpenUrl&quot;</code><br><code>RemoteUrl !startswith &quot;C:&quot;</code><br><code>RemoteUrl endswith &quot;.lnk&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-c2-lookup-from-nonbrowser%5Bnobelium%5D-f7dd2c5f-7bb3-4a0a-80a1-45c4d79e4c03-b27a688b.html">c2-lookup-from-nonbrowser[Nobelium]</a></td>
@@ -1008,7 +1008,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-detect-impacket-atexec-75e3a1b2-bd6d-4e79-8c74-85a3bc0b0617-a33eaf14.html">detect-impacket-atexec</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType in &quot;NamedPipeEvent,RegistryKeyCreated&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-detect-impacket-psexec-module-6e6e6486-1bfc-4de0-bcbe-1ed88dfee2a1-ba6e359d.html">detect-impacket-psexec-module</a></td>
@@ -1125,39 +1125,39 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-attacksurfacereduction-31c2d611.html">AttackSurfaceReduction</a></td>
+  <td style="text-align:left"><a href="../content/github-only-attack-surface-reduction-dashboard-2914c74e.html">Attack Surface Reduction Dashboard</a></td>
   <td style="text-align:left"><code>ActionType startswith &quot;Asr&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-dodzerotrustworkbook-844294c8.html">DoDZeroTrustWorkbook</a></td>
+  <td style="text-align:left"><a href="../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.html">DoD Zero Trust Strategy Workbook</a></td>
   <td style="text-align:left"><code>ActionType startswith &quot;Asr&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-exchangecompromisehunting-4fe3c3f0.html">ExchangeCompromiseHunting</a></td>
+  <td style="text-align:left"><a href="../content/github-only-exchange-compromise-hunting-5788af99.html">Exchange Compromise Hunting</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftdefenderforendpoint-ac005534.html">MicrosoftDefenderForEndPoint</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-defender-for-endpoint-03b9463c.html">Microsoft Defender For EndPoint</a></td>
   <td style="text-align:left"><code>ActionType in &quot;AntivirusDetection,PnpDeviceConnected&quot;</code><br><code>ActionType endswith &quot;Audited&quot;</code><br><code>ActionType endswith &quot;Blocked&quot;</code><br><code>ActionType startswith &quot;Asr&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.html">MicrosoftSecurityLicenseUtilization</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-security-feature-&amp;-telemetry-utilization-6e7bf37f.html">Microsoft Security Feature &amp; Telemetry Utilization</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.html">MicrosoftSentinelDeploymentandMigrationTracker</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.html">Microsoft Sentinel Deployment and Migration Tracker</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-solarwindspostcompromisehunting-09062974.html">SolarWindsPostCompromiseHunting</a></td>
+  <td style="text-align:left"><a href="../content/github-only-solarwinds-post-compromise-hunting-75a81db2.html">SolarWinds Post Compromise Hunting</a></td>
   <td style="text-align:left"><code>ActionType contains &quot;ExploitGuardNonMicrosoftSignedBlocked&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-workspaceusage-97e7cfa7.html">WorkspaceUsage</a></td>
+  <td style="text-align:left"><a href="../content/github-only-workspace-usage-report-bc24c7df.html">Workspace Usage Report</a></td>
   <td style="text-align:left"><code>ActionType == &quot;KerberosServiceTicketRequested&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-zerotruststrategyworkbook-cd80dc2b.html">ZeroTrustStrategyWorkbook</a></td>
+  <td style="text-align:left"><a href="../content/github-only-zero-trust-strategy-workbook-ea5dac67.html">Zero Trust Strategy Workbook</a></td>
   <td style="text-align:left"><code>ActionType startswith &quot;Asr&quot;</code></td>
 </tr>
 </tbody>
@@ -1178,7 +1178,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong> <code>ActionType in &quot;FileCreated,UsbDriveMounted&quot;</code></p>
+<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong> <code>ActionType in &quot;Add member to role,Add user,FileCreated,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user,UsbDriveMounted&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -1191,7 +1191,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType in &quot;AntivirusDetection,PnpDeviceConnected&quot;</code><br><code>ActionType endswith &quot;Audited&quot;</code><br><code>ActionType endswith &quot;Blocked&quot;</code><br><code>ActionType startswith &quot;Asr&quot;</code></p>
+<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType in &quot;AntivirusDetection,FileCreated,PnpDeviceConnected,UsbDriveMounted&quot;</code><br><code>ActionType endswith &quot;Audited&quot;</code><br><code>ActionType endswith &quot;Blocked&quot;</code><br><code>ActionType startswith &quot;Asr&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -1217,8 +1217,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (43 criteria, 69 total references)</h2>
-<p>References by type: 0 connectors, 69 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (48 criteria, 77 total references)</h2>
+<p>References by type: 0 connectors, 77 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -1231,6 +1231,14 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td style="text-align:left"><code>ActionType startswith &quot;Asr&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
 <tr>
   <td style="text-align:left"><code>ActionType == &quot;PowerShellCommand&quot;</code></td>
   <td style="text-align:center">-</td>
@@ -1272,15 +1280,7 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType startswith &quot;Asr&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>RemoteUrl !startswith &quot;C:&quot;</code><br><code>RemoteUrl endswith &quot;.lnk&quot;</code></td>
+  <td style="text-align:left"><code>ActionType == &quot;BrowserLaunchedToOpenUrl&quot;</code><br><code>RemoteUrl !startswith &quot;C:&quot;</code><br><code>RemoteUrl endswith &quot;.lnk&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1297,6 +1297,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>ActionType == &quot;DnsQueryResponse&quot;</code><br><code>AdditionalFields has &quot;.avsvmcloud&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActionType == &quot;BrowserLaunchedToOpenUrl&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1345,14 +1353,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>ActionType startswith &quot;ControlledFolderAccess&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ActionType in &quot;FileCreated,UsbDriveMounted&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1448,7 +1448,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType startswith &quot;ScreenshotTaken&quot;</code></td>
+  <td style="text-align:left"><code>ActionType in &quot;NamedPipeEvent,RegistryKeyCreated&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1456,7 +1456,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType == &quot;BrowserLaunchedToOpenUrl&quot;</code></td>
+  <td style="text-align:left"><code>ActionType startswith &quot;ScreenshotTaken&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1576,12 +1576,52 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>ActionType in &quot;FileCreated,UsbDriveMounted&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActionType contains &quot;ExploitGuardNonMicrosoftSignedBlocked&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActionType == &quot;KerberosServiceTicketRequested&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActionType in &quot;Add member to role,Add user,FileCreated,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user,UsbDriveMounted&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActionType in &quot;AntivirusDetection,FileCreated,PnpDeviceConnected,UsbDriveMounted&quot;</code><br><code>ActionType endswith &quot;Audited&quot;</code><br><code>ActionType endswith &quot;Blocked&quot;</code><br><code>ActionType startswith &quot;Asr&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>69</strong></td>
+  <td style="text-align:center"><strong>77</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>69</strong></td>
+  <td style="text-align:center"><strong>77</strong></td>
 </tr>
 </tbody>
 </table>
@@ -1638,6 +1678,14 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><code>startswith Asr</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">11</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>11</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>PowerShellCommand</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">8</td>
@@ -1646,55 +1694,63 @@
   <td style="text-align:center"><strong>8</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>startswith Asr</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">7</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>7</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>PnpDeviceConnected</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>AntivirusDetection</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>endswith Audited</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>NamedPipeEvent</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>NamedPipeEvent</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>FileCreated</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>endswith Blocked</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>UsbDriveMounted</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>BrowserLaunchedToOpenUrl</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
@@ -1727,14 +1783,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>AmsiScriptContent</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>UsbDriveMounted</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -2038,7 +2086,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>startswith ScreenshotTaken</code></td>
+  <td style="text-align:left"><code>RegistryKeyCreated</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2046,7 +2094,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>BrowserLaunchedToOpenUrl</code></td>
+  <td style="text-align:left"><code>startswith ScreenshotTaken</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2135,6 +2183,86 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>startswith SmartScreenUrl</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains ExploitGuardNonMicrosoftSignedBlocked</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>KerberosServiceTicketRequested</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Add member to role</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Add user</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>InteractiveLogon</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>RemoteInteractiveLogon</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Reset user password</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ResourceAccess</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Sign-in</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Update user</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

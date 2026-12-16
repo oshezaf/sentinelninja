@@ -8,7 +8,7 @@
 
 Playbooks are automated workflows built on Azure Logic Apps that respond to alerts and incidents. They can perform actions such as enriching alerts with threat intelligence, isolating compromised devices, blocking malicious IPs, notifying stakeholders, or creating tickets in external systems. [Learn more](https://learn.microsoft.com/azure/sentinel/automate-responses-with-playbooks)
 
-**1028 playbooks** across all Microsoft Sentinel solutions.
+**1029 playbooks** across all Microsoft Sentinel solutions.
 
 **Jump to:** [#](##) | [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [J](#j) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [Z](#z)
 
@@ -603,6 +603,7 @@ Playbooks are automated workflows built on Azure Logic Apps that respond to aler
 | [Ingest Microsoft Sentinel Security Alerts into Dynatrace](dynatrace-ingest-microsoft-sentinel-security-alerts-into-dynatrace-c03a9bfe.md) | 📦 [Dynatrace](../solutions/dynatrace.md) |
 | [Ingest-Prisma](standalone-content-ingest-prisma-05aee65e.md) | 📄 Standalone Content |
 | [Ingestion Cost Alert Playbook](standalone-content-ingestion-cost-alert-playbook-e92ea9a8.md) | 📄 Standalone Content |
+| [Intel 471 Credential Intelligence to Sentinel](intel471-intel-471-credential-intelligence-to-sentinel-af66dee4.md) | 📦 [Intel471](../solutions/intel471.md) |
 | [Intel 471 Malware Intelligence to Sentinel](intel471-intel-471-malware-intelligence-to-sentinel-ba1ab213.md) | 📦 [Intel471](../solutions/intel471.md) |
 | [IP Address Breach Data - SpyCloud Enterprise](spycloud-enterprise-protection-ip-address-breach-data-spycloud-enterprise-4dc87c3d.md) | 📦 [SpyCloud Enterprise Protection](../solutions/spycloud-enterprise-protection.md) |
 | [IP Address Enrichment - Cisco Meraki](ciscomeraki-ip-address-enrichment-cisco-meraki-af9705f2.md) | 📦 [CiscoMeraki](../solutions/ciscomeraki.md) |

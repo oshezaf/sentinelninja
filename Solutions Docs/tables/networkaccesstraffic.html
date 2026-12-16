@@ -64,7 +64,7 @@
 <li><a href="#connectors">Connectors</a></li>
 <li><a href="#content-items-using-this-table">Content Items</a></li>
 </ul>
-<h2 id="schema">Schema (120 columns)</h2>
+<h2 id="schema">Schema (95 columns)</h2>
 <p><strong>Source:</strong> <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/networkaccesstraffic">Azure Monitor documentation</a></p>
 <table id="schema-table">
 <thead>
@@ -83,7 +83,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">AccessType</td>
@@ -93,37 +93,12 @@
 <tr>
   <td style="text-align:left">Action</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The action taken on the network session. Allowed, Denied, Redirect.</td>
-</tr>
-<tr>
-  <td style="text-align:left">AgenticSessionId</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The identifier of the agentic session associated with the traffic.</td>
-</tr>
-<tr>
-  <td style="text-align:left">AgentPlatform</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The platform hosting the AI agent that initiated the transaction. Local, BedrockAws, MicrosoftFoundry, MicrosoftCopilotStudio. Populated for agentic traffic only; null otherwise.</td>
-</tr>
-<tr>
-  <td style="text-align:left">AgentTypeId</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The identifier of the agent type associated with the traffic.</td>
-</tr>
-<tr>
-  <td style="text-align:left">AgentTypeName</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The name of the agent type associated with the traffic.</td>
+  <td style="text-align:left">The action taken on the network session. Allowed, Denied.</td>
 </tr>
 <tr>
   <td style="text-align:left">AgentVersion</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">The version of the agent connecting.</td>
-</tr>
-<tr>
-  <td style="text-align:left">AgentVirtualId</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The virtual identifier of the agent associated with the traffic.</td>
 </tr>
 <tr>
   <td style="text-align:left">AIAgentId</td>
@@ -151,29 +126,9 @@
   <td style="text-align:left">Destination Application ID accessed in Azure AD during the transaction.</td>
 </tr>
 <tr>
-  <td style="text-align:left">ApplicationObjectId</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">Microsoft Entra directory object ID of the Enterprise Application. Distinct from AppId (the application appId/clientId). Applies to Private Access traffic only; null for other transaction types.</td>
-</tr>
-<tr>
-  <td style="text-align:left">AppLoginDeviceId</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">Identifier of the device associated with the transaction. Applies to Private Access traffic only; null for other transaction types.</td>
-</tr>
-<tr>
-  <td style="text-align:left">AppLoginUserId</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">Identifier of the login user associated with the transaction. Applies to Private Access traffic only; null for other transaction types.</td>
-</tr>
-<tr>
   <td style="text-align:left">AppSegmentId</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">Destination Application segment ID from Azure AD accessed during the transaction.</td>
-</tr>
-<tr>
-  <td style="text-align:left">CloudAppActivity</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The activity performed in the cloud application.</td>
 </tr>
 <tr>
   <td style="text-align:left">CloudAppCatalogId</td>
@@ -221,21 +176,6 @@
   <td style="text-align:left">The risk score of the application.</td>
 </tr>
 <tr>
-  <td style="text-align:left">CloudAppSecurityScore</td>
-  <td style="text-align:left">int</td>
-  <td style="text-align:left">The security score of the cloud application.</td>
-</tr>
-<tr>
-  <td style="text-align:left">CloudAppSubActivity</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The sub-activity performed in the cloud application.</td>
-</tr>
-<tr>
-  <td style="text-align:left">ConnectionCreatedTime</td>
-  <td style="text-align:left">datetime</td>
-  <td style="text-align:left">The date and time (UTC) when the connection associated with the traffic was created.</td>
-</tr>
-<tr>
   <td style="text-align:left">ConnectionId</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">Unique identifier representing the connection this traffic log was initiated from.</td>
@@ -244,11 +184,6 @@
   <td style="text-align:left">ConnectionStatus</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">Status of a connection. Status options: Open, Active, Closed.</td>
-</tr>
-<tr>
-  <td style="text-align:left">ConnectorGroupId</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">Identifier of the connector group that served the Private Access transaction. Applies to Private Access traffic only; null for other transaction types.</td>
 </tr>
 <tr>
   <td style="text-align:left">ConnectorId</td>
@@ -264,11 +199,6 @@
   <td style="text-align:left">ConnectorName</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">Private access connector name.</td>
-</tr>
-<tr>
-  <td style="text-align:left">CustomHeaders</td>
-  <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">The custom HTTP headers applied to the transaction, as a JSON array where each element contains HeaderName, PreviousValue and NewValue.</td>
 </tr>
 <tr>
   <td style="text-align:left">Description</td>
@@ -303,7 +233,7 @@
 <tr>
   <td style="text-align:left">DeviceCategory</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Device type the transaction originated from. Client, Branch, Secure Enterprise Browser.</td>
+  <td style="text-align:left">Device type the transaction originated from. Client, Branch.</td>
 </tr>
 <tr>
   <td style="text-align:left">DeviceId</td>
@@ -321,34 +251,9 @@
   <td style="text-align:left">The client connecting operating system version.</td>
 </tr>
 <tr>
-  <td style="text-align:left">DnsQueryName</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The domain name requested in the DNS query.</td>
-</tr>
-<tr>
-  <td style="text-align:left">DnsRecordType</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of DNS record requested.</td>
-</tr>
-<tr>
-  <td style="text-align:left">DnsResponseCode</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The response code returned for the DNS query.</td>
-</tr>
-<tr>
   <td style="text-align:left">DnsResponseOrigin</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">The origin of the DNS response for the traffic. Possible values: Cache, Onprem.</td>
-</tr>
-<tr>
-  <td style="text-align:left">DnsResponseTime</td>
-  <td style="text-align:left">long</td>
-  <td style="text-align:left">The DNS response time reported by the DNS proxy.</td>
-</tr>
-<tr>
-  <td style="text-align:left">DnsTtl</td>
-  <td style="text-align:left">long</td>
-  <td style="text-align:left">The time to live reported for the DNS response.</td>
 </tr>
 <tr>
   <td style="text-align:left">FilteringProfileId</td>
@@ -426,16 +331,6 @@
   <td style="text-align:left">Random number for request/reply matching.</td>
 </tr>
 <tr>
-  <td style="text-align:left">McpPrimitiveName</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The name of the MCP tool, resource, or prompt invoked (for example, delete_file).</td>
-</tr>
-<tr>
-  <td style="text-align:left">McpProtocolVersion</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The negotiated MCP protocol version (for example, 2025-06-18).</td>
-</tr>
-<tr>
   <td style="text-align:left">NetworkProtocol</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">The network protocol, IPv6 or IPv4.</td>
@@ -466,11 +361,6 @@
   <td style="text-align:left">The ID of the rule for which the request was denied by.</td>
 </tr>
 <tr>
-  <td style="text-align:left">PolicyType</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of policy that evaluated the traffic. Possible values: mcpFirewall, promptProtection, threatIntelligence, webContentFiltering.</td>
-</tr>
-<tr>
   <td style="text-align:left">ProcessArgs</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">The process arguments associated with the network request.</td>
@@ -496,11 +386,6 @@
   <td style="text-align:left">The number of bytes received.</td>
 </tr>
 <tr>
-  <td style="text-align:left">RedirectDestination</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The destination the transaction was redirected to. Populated when the action taken on the network session is Redirect; null otherwise.</td>
-</tr>
-<tr>
   <td style="text-align:left">ReferrerHeader</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">The Referer header value.</td>
@@ -509,11 +394,6 @@
   <td style="text-align:left">RemoteNetworkId</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">The ID from which traffic was sent or received, providing visibility into the origin of the traffic.</td>
-</tr>
-<tr>
-  <td style="text-align:left">ResolvedIp</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The IP address or addresses returned for the DNS query, preserved as a string.</td>
 </tr>
 <tr>
   <td style="text-align:left">ResourceTenantId</td>
@@ -529,11 +409,6 @@
   <td style="text-align:left">RuleName</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">The name of the rule associated with the action performed on traffic.</td>
-</tr>
-<tr>
-  <td style="text-align:left">SecurityPrincipalType</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of the security principal that initiated the transaction. User, Device.</td>
 </tr>
 <tr>
   <td style="text-align:left">SentBytes</td>
@@ -563,7 +438,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">TenantId</td>

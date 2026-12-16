@@ -87,7 +87,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">AccountDisplayName</td>
@@ -97,7 +97,7 @@
 <tr>
   <td style="text-align:left">AccountId</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">An identifier for the account as found by Microsoft Cloud App Security. Could be Microsoft Entra object ID, user principal name, or other identifiers</td>
+  <td style="text-align:left">An identifier for the account as found by Microsoft Cloud App Security. Could be Azure Active Directory ID, user principal name, or other identifiers</td>
 </tr>
 <tr>
   <td style="text-align:left">AccountObjectId</td>
@@ -252,7 +252,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">TenantId</td>
@@ -469,6 +469,10 @@
   <td style="text-align:left"><code>ActionType == &quot;AirInvestigationData&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-atp-policy-status-check-518e6938-10ef-4165-af19-82f1287141bc-99dce879.html">ATP policy status check</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;Set-AtpPolicyForO365&quot;</code><br><code>Application == &quot;Microsoft Exchange Online&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-admin-submission-trend-fn-c51b0367-573a-42c3-a4a2-2d8b1ef6bea9-9d96e671.html">Admin Submission Trend (FN)</a></td>
   <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code><br><code>ActionType contains &quot;Submission&quot;</code></td>
 </tr>
@@ -509,6 +513,10 @@
   <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code><br><code>ActionType contains &quot;Submission&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-audit-email-preview-download-action-ba1a91ad-1f99-4386-b191-06a76ef213f8-334fb71d.html">Audit Email Preview-Download action</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-bec-file-sharing-tactics-dropbox-85dea577-1c76-44ff-8cad-b47182874ddb-d6e15c9c.html">BEC - File sharing tactics - Dropbox</a></td>
   <td style="text-align:left"><code>ActionType in &quot;Added users and/or groups to shared file/folder,Invited user to Dropbox</code><br><code>added them to shared file/folder&quot;</code><br><code>Application == &quot;Dropbox&quot;</code><br><code>ObjectType == &quot;File&quot;</code></td>
 </tr>
@@ -525,6 +533,10 @@
   <td style="text-align:left"><code>ActionType == &quot;ChatCreated&quot;</code><br><code>Application == &quot;Microsoft Teams&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-email-containing-malware-accessed-on-a-unmanaged-device-439f817c-845c-4dda-a8d9-5c1f6831cee9-3e8d09b8.html">Email containing malware accessed on a unmanaged device</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-file-malware-detection-trend-817043be-4b30-4e66-a742-8f601a78b08f-46ed5e59.html">File Malware Detection Trend</a></td>
   <td style="text-align:left"><code>ActionType == &quot;FileMalwareDetected&quot;</code></td>
 </tr>
@@ -537,7 +549,43 @@
   <td style="text-align:left"><code>ActionType == &quot;FileMalwareDetected&quot;</code><br><code>UserAgent == &quot;MS Scanner ATP&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-group-quarantine-release-a12cac64-ea6d-46d4-91a6-262b165fb9ad-e8d4ae12.html">Group quarantine release</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-high-confidence-phish-released-9e8faa62-7222-48a5-a78f-ef2d22f866dc-1957e796.html">High Confidence Phish Released</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunt-for-admin-email-access-e55e178e-48ba-4313-918a-2d3e16a95441-f6af219e.html">Hunt for Admin email access</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;AdminMailAccess&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunt-for-tabl-changes-bc2d8214-afb6-4876-b210-25b69325b9b2-61da6233.html">Hunt for TABL changes</a></td>
+  <td style="text-align:left"><code>ActionType contains &quot;TenantAllowBlockListItems&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-10902042.html">Hunt for alerts correlated with Teams messages</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;ChatCreated&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-c0081e9e.html">Identify acting user for reported phish</a></td>
+  <td style="text-align:left"><code>ActionType in &quot;MoveToDeletedItems,MovedToDeletedItems&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-inbox-rule-changes-which-forward-redirect-email-54569b06-47fc-41ae-9b00-f7d9b61337b6-8075b72d.html">Inbox rule changes which forward-redirect email</a></td>
+  <td style="text-align:left"><code>ActionType contains &quot;Set-InboxRule&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-threat-protection-detections-trend-over-time-eb0e4edb-f423-49f8-a02a-4ededdd30dd5-227c1309.html">MDO Threat Protection Detections trend over time</a></td>
+  <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-ce48d397.html">MDO daily detection summary report</a></td>
+  <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,UserSubmission&quot;</code><br><code>ActionType contains &quot;ZAP&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mail-item-accessed-81ede5df-2ec3-40a5-9dff-1fe6a841079d-2af7c70a.html">Mail item accessed</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -561,12 +609,36 @@
   <td style="text-align:left"><code>ActionType == &quot;TeamsImpersonationDetected&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-new-tabl-items-92b76a34-502e-4a53-93ec-9fc37c3b358c-979994c7.html">New TABL Items</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;New-TenantAllowBlockListItems&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-number-of-unique-accounts-performing-teams-message-admin-submissions-dc230eec-acc2-482f-8601-25125c8ff122-d6ba0e2a.html">Number of unique accounts performing Teams message Admin submissions</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-number-of-unique-accounts-performing-teams-message-user-submissions-489ad959-48eb-4c34-bed6-764cfd39214d-5f3551da.html">Number of unique accounts performing Teams message User  submissions</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-quarantine-release-email-details-6f96f6d7-d972-421e-a59f-6b9a8de81324-190bb1b5.html">Quarantine Release Email Details</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-quarantine-release-trend-9f135aef-ad25-4df2-bdab-8399978a36a2-1547d717.html">Quarantine release trend</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-reported-microsoft-teams-calls-225da6aa-6b34-448d-ab0b-72219d52bd44-184ac4aa.html">Reported Microsoft Teams Calls</a></td>
   <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,UserSubmission&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-suspicious-microsoft-teams-callers-by-impersonation-style-identity-37f3d0f5-8ac3-46a3-9b27-a4fd082b6348-8657cfbc.html">Suspicious Microsoft Teams Callers by Impersonation-Style Identity</a></td>
   <td style="text-align:left"><code>ActionType == &quot;CallParticipantDetail&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-suspicious-sign-in-attempts-from-qr-code-phishing-campaigns-3131d0ba-32c9-483e-a25c-82e26a07e116-b0a8170e.html">Suspicious sign-in attempts from QR code phishing campaigns</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;MailItemsAccessed&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-teams-admin-submission-of-malware-and-phish-daily-trend-fc47e222-c348-43ca-ba11-b4628fe243cd-821a40de.html">Teams Admin submission of Malware and Phish daily trend</a></td>
@@ -581,19 +653,51 @@
   <td style="text-align:left"><code>ActionType in &quot;AdminSubmissionTriage,UserSubmissionTriage&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-teams-user-submissions-daily-trend-ace8e98a-660b-4fa9-a877-60644eb83344-25981de9.html">Teams User submissions daily trend</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-detection-overrides-admin-email-submissions-fn-72f939fe-c77b-4c25-91b4-3f784c9c58c3-3cb89584.html">Top 10 Detection Overrides - Admin Email Submissions (FN)</a></td>
   <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-sender-domains-admin-teams-message-submissions-fn-132dffdf-3ee0-4748-8509-fbd3a92e5c9f-45ad68b4.html">Top 10 sender domains - Admin Teams message submissions FN</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-sender-domains-admin-email-submissions-fn-da7eecca-ecb8-4b8e-a111-62d2b48e2e69-9ba81930.html">Top 10 sender domains - Admin email submissions (FN)</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-sender-domains-admin-email-submissions-fp-4c786e9a-b570-47bc-877f-7f3da87a4673-70144cae.html">Top 10 sender domains - Admin email submissions (FP)</a></td>
   <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-sender-domains-teams-user-submissions-fn-or-fp-bebb6652-3c52-4358-a946-ecd63cddf082-b18626f1.html">Top 10 sender domains - Teams user submissions FN or FP</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-senders-teams-users-submissions-fn-or-fp-2d8448f5-c0a2-46d7-a004-e062970ccb7b-7b2596a2.html">Top 10 senders - Teams users submissions FN or FP</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-senders-of-admin-teams-message-submissions-fn-49071a21-fbb6-472f-932f-5b6ca1a25883-bcf9b4fd.html">Top 10 senders of  Admin Teams message submissions FN</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-senders-of-admin-teams-message-submissions-fp-f82f3d63-b7f2-494d-8254-612405702dd4-4652dba3.html">Top 10 senders of  Admin Teams message submissions FP</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-reporters-of-microsoft-teams-calls-and-messages-2324aae0-6628-4842-aa36-ae5bf13f3400-f503aebc.html">Top Reporters of Microsoft Teams Calls and Messages</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-accounts-performing-teams-admin-submissions-fn-or-fp-0a29c9f0-e8d4-4339-a196-52bb3a090a79-83e0c9bf.html">Top accounts performing Teams admin submissions FN or FP</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-accounts-performing-teams-user-submissions-fn-or-fp-9ffbd78f-c87c-4fd2-96ec-fd46e27bbd21-dfe1925c.html">Top accounts performing Teams user submissions FN or FP</a></td>
   <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
 </tr>
 <tr>
@@ -622,7 +726,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-total-number-of-detections-by-mdo-0717b136-a1ef-4af0-a911-e189d0064099-8ced6caf.html">Total number of detections by MDO</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-unusual-volume-of-file-deletion-by-users-2bdd260c-c687-4cb2-9992-87e5ce677678-3b144d45.html">Unusual Volume of file deletion by users</a></td>
@@ -700,6 +804,10 @@
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-user-email-submissions-fn-from-junk-folder-300b0d05-e99e-4349-ab2b-ec12ff5c2da1-b559b01f.html">User email submissions (FN) from Junk Folder</a></td>
   <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
 </tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-user-reported-submissions-0bd33643-c517-48b1-8211-25a7fbd15a50-18ee082b.html">User reported submissions</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
+</tr>
 </tbody>
 </table>
 <p><strong>Standalone Content:</strong></p>
@@ -737,10 +845,6 @@
 <tr>
   <td style="text-align:left"><a href="../content/github-only-air-investigation-actions-insight-28a1ce89-ee88-47b3-872b-fb5c3c8b350c-95763a95.html">AIR investigation actions insight</a></td>
   <td style="text-align:left"><code>ActionType == &quot;AirInvestigationData&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-atp-policy-status-check-518e6938-10ef-4165-af19-82f1287141bc-99dce879.html">ATP policy status check</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;Set-AtpPolicyForO365&quot;</code><br><code>Application == &quot;Microsoft Exchange Online&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-atp-policy-status-check-518e6938-10ef-4165-af19-82f1287141bc-7b521f21.html">ATP policy status check</a></td>
@@ -803,10 +907,6 @@
   <td style="text-align:left"><code>ActionType == &quot;MailItemsAccessed&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-audit-email-preview-download-action-ba1a91ad-1f99-4386-b191-06a76ef213f8-334fb71d.html">Audit Email Preview-Download action</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-audit-email-preview-download-action-ba1a91ad-1f99-4386-b191-06a76ef213f8-137ebb20.html">Audit Email Preview-Download action</a></td>
   <td style="text-align:left"></td>
 </tr>
@@ -843,10 +943,6 @@
   <td style="text-align:left"><code>ActionType == &quot;TeamsImpersonationDetected&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-email-containing-malware-accessed-on-a-unmanaged-device-439f817c-845c-4dda-a8d9-5c1f6831cee9-3e8d09b8.html">Email containing malware accessed on a unmanaged device</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-email-containing-malware-accessed-on-a-unmanaged-device-439f817c-845c-4dda-a8d9-5c1f6831cee9-2e5f8871.html">Email containing malware accessed on a unmanaged device</a></td>
   <td style="text-align:left"></td>
 </tr>
@@ -863,56 +959,28 @@
   <td style="text-align:left"><code>ActionType == &quot;FileMalwareDetected&quot;</code><br><code>UserAgent == &quot;MS Scanner ATP&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-group-quarantine-release-a12cac64-ea6d-46d4-91a6-262b165fb9ad-e8d4ae12.html">Group quarantine release</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-group-quarantine-release-a12cac64-ea6d-46d4-91a6-262b165fb9ad-9e1fce5c.html">Group quarantine release</a></td>
   <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-high-confidence-phish-released-9e8faa62-7222-48a5-a78f-ef2d22f866dc-1957e796.html">High Confidence Phish Released</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-high-confidence-phish-released-9e8faa62-7222-48a5-a78f-ef2d22f866dc-1ada080f.html">High Confidence Phish Released</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunt-for-admin-email-access-e55e178e-48ba-4313-918a-2d3e16a95441-f6af219e.html">Hunt for Admin email access</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;AdminMailAccess&quot;</code></td>
+  <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-hunt-for-admin-email-access-e55e178e-48ba-4313-918a-2d3e16a95441-d5705ebe.html">Hunt for Admin email access</a></td>
   <td style="text-align:left"><code>ActionType == &quot;AdminMailAccess&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunt-for-tabl-changes-bc2d8214-afb6-4876-b210-25b69325b9b2-61da6233.html">Hunt for TABL changes</a></td>
-  <td style="text-align:left"><code>ActionType contains &quot;TenantAllowBlockListItems&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-hunt-for-tabl-changes-bc2d8214-afb6-4876-b210-25b69325b9b2-e8de7769.html">Hunt for TABL changes</a></td>
   <td style="text-align:left"><code>ActionType contains &quot;TenantAllowBlockListItems&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-10902042.html">Hunt for alerts correlated with Teams messages</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;ChatCreated&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-5cff556f.html">Hunt for alerts correlated with Teams messages</a></td>
   <td style="text-align:left"><code>ActionType == &quot;ChatCreated&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-c0081e9e.html">Identify acting user for reported phish</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;MoveToDeletedItems,MovedToDeletedItems&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-a6696a99.html">Identify acting user for reported phish</a></td>
   <td style="text-align:left"><code>ActionType in &quot;MoveToDeletedItems,MovedToDeletedItems&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-inbox-rule-changes-which-forward-redirect-email-54569b06-47fc-41ae-9b00-f7d9b61337b6-8075b72d.html">Inbox rule changes which forward-redirect email</a></td>
-  <td style="text-align:left"><code>ActionType contains &quot;Set-InboxRule&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-inbox-rule-changes-which-forward-redirect-email-54569b06-47fc-41ae-9b00-f7d9b61337b6-0da7ab8f.html">Inbox rule changes which forward-redirect email</a></td>
@@ -924,19 +992,11 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-mdo-threat-protection-detections-trend-over-time-02698387-5bf0-4111-a6ca-0f592a238a8f-f1170f50.html">MDO Threat Protection Detections trend over time</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-ce48d397.html">MDO daily detection summary report</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,UserSubmission&quot;</code><br><code>ActionType contains &quot;ZAP&quot;</code></td>
+  <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-5c96ae0a.html">MDO daily detection summary report</a></td>
   <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,UserSubmission&quot;</code><br><code>ActionType contains &quot;ZAP&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mail-item-accessed-81ede5df-2ec3-40a5-9dff-1fe6a841079d-2af7c70a.html">Mail item accessed</a></td>
-  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-mail-item-accessed-81ede5df-2ec3-40a5-9dff-1fe6a841079d-d3832633.html">Mail item accessed</a></td>
@@ -979,10 +1039,6 @@
   <td style="text-align:left"><code>ActionType in &quot;Remove eligible member from role.,Remove member from role.&quot;</code><br><code>ApplicationId == &quot;11161&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-new-tabl-items-92b76a34-502e-4a53-93ec-9fc37c3b358c-979994c7.html">New TABL Items</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;New-TenantAllowBlockListItems&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-new-tabl-items-92b76a34-502e-4a53-93ec-9fc37c3b358c-0701ce38.html">New TABL Items</a></td>
   <td style="text-align:left"><code>ActionType == &quot;New-TenantAllowBlockListItems&quot;</code></td>
 </tr>
@@ -991,16 +1047,8 @@
   <td style="text-align:left"><code>ActionType in &quot;Add service principal credentials.,Add service principal.,Update application  Certificates</code><br><code>secrets management&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-number-of-unique-accounts-performing-teams-message-admin-submissions-dc230eec-acc2-482f-8601-25125c8ff122-d6ba0e2a.html">Number of unique accounts performing Teams message Admin submissions</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-number-of-unique-accounts-performing-teams-message-admin-submissions-dc230eec-acc2-482f-8601-25125c8ff122-8e35aeb2.html">Number of unique accounts performing Teams message Admin submissions</a></td>
   <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-number-of-unique-accounts-performing-teams-message-user-submissions-489ad959-48eb-4c34-bed6-764cfd39214d-5f3551da.html">Number of unique accounts performing Teams message User  submissions</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-number-of-unique-accounts-performing-teams-message-user-submissions-489ad959-48eb-4c34-bed6-764cfd39214d-0f066014.html">Number of unique accounts performing Teams message User  submissions</a></td>
@@ -1023,15 +1071,7 @@
   <td style="text-align:left"><code>ActionType in &quot;Add owner to policy.,Add policy to service principal.,Add policy.,Delete policy.,Remove-CrossTenantAccessPolicy,Remove-LabelPolicy,Update authorization policy.,Update policy.,Write PolicyAssignments,Write PolicyExemptions&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-quarantine-release-email-details-6f96f6d7-d972-421e-a59f-6b9a8de81324-190bb1b5.html">Quarantine Release Email Details</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-quarantine-release-email-details-6f96f6d7-d972-421e-a59f-6b9a8de81324-4e2cbc7d.html">Quarantine Release Email Details</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-quarantine-release-trend-9f135aef-ad25-4df2-bdab-8399978a36a2-1547d717.html">Quarantine release trend</a></td>
   <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
 </tr>
 <tr>
@@ -1059,10 +1099,6 @@
   <td style="text-align:left"><code>ActionType == &quot;CallParticipantDetail&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-suspicious-sign-in-attempts-from-qr-code-phishing-campaigns-3131d0ba-32c9-483e-a25c-82e26a07e116-b0a8170e.html">Suspicious sign-in attempts from QR code phishing campaigns</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;MailItemsAccessed&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-suspicious-sign-in-attempts-from-qr-code-phishing-campaigns-3131d0ba-32c9-483e-a25c-82e26a07e116-57676ddf.html">Suspicious sign-in attempts from QR code phishing campaigns</a></td>
   <td style="text-align:left"><code>ActionType == &quot;MailItemsAccessed&quot;</code></td>
 </tr>
@@ -1079,10 +1115,6 @@
   <td style="text-align:left"><code>ActionType in &quot;AdminSubmissionTriage,UserSubmissionTriage&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-teams-user-submissions-daily-trend-ace8e98a-660b-4fa9-a877-60644eb83344-25981de9.html">Teams User submissions daily trend</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-teams-user-submissions-daily-trend-ace8e98a-660b-4fa9-a877-60644eb83344-4cd44e87.html">Teams User submissions daily trend</a></td>
   <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
 </tr>
@@ -1091,31 +1123,19 @@
   <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-sender-domains-admin-teams-message-submissions-fn-132dffdf-3ee0-4748-8509-fbd3a92e5c9f-45ad68b4.html">Top 10 sender domains - Admin Teams message submissions FN</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-sender-domains-admin-teams-message-submissions-fn-132dffdf-3ee0-4748-8509-fbd3a92e5c9f-0940b001.html">Top 10 sender domains - Admin Teams message submissions FN</a></td>
   <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-sender-domains-admin-email-submissions-fn-138681b2-442b-46cb-b086-fbe9e407aa2c-3382c095.html">Top 10 sender domains - Admin email submissions (FN)</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-sender-domains-admin-email-submissions-fp-c438f85f-4527-4358-a3b6-fe6a6ff7a202-74967041.html">Top 10 sender domains - Admin email submissions (FP)</a></td>
   <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-sender-domains-teams-user-submissions-fn-or-fp-bebb6652-3c52-4358-a946-ecd63cddf082-b18626f1.html">Top 10 sender domains - Teams user submissions FN or FP</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-sender-domains-teams-user-submissions-fn-or-fp-bebb6652-3c52-4358-a946-ecd63cddf082-b935995d.html">Top 10 sender domains - Teams user submissions FN or FP</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-senders-teams-users-submissions-fn-or-fp-2d8448f5-c0a2-46d7-a004-e062970ccb7b-7b2596a2.html">Top 10 senders - Teams users submissions FN or FP</a></td>
   <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
 </tr>
 <tr>
@@ -1123,15 +1143,7 @@
   <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-senders-of-admin-teams-message-submissions-fn-49071a21-fbb6-472f-932f-5b6ca1a25883-bcf9b4fd.html">Top 10 senders of  Admin Teams message submissions FN</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-senders-of-admin-teams-message-submissions-fn-49071a21-fbb6-472f-932f-5b6ca1a25883-10055242.html">Top 10 senders of  Admin Teams message submissions FN</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-senders-of-admin-teams-message-submissions-fp-f82f3d63-b7f2-494d-8254-612405702dd4-4652dba3.html">Top 10 senders of  Admin Teams message submissions FP</a></td>
   <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
 </tr>
 <tr>
@@ -1143,16 +1155,8 @@
   <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-accounts-performing-teams-admin-submissions-fn-or-fp-0a29c9f0-e8d4-4339-a196-52bb3a090a79-83e0c9bf.html">Top accounts performing Teams admin submissions FN or FP</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-top-accounts-performing-teams-admin-submissions-fn-or-fp-0a29c9f0-e8d4-4339-a196-52bb3a090a79-25958bf1.html">Top accounts performing Teams admin submissions FN or FP</a></td>
   <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-accounts-performing-teams-user-submissions-fn-or-fp-9ffbd78f-c87c-4fd2-96ec-fd46e27bbd21-dfe1925c.html">Top accounts performing Teams user submissions FN or FP</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-top-accounts-performing-teams-user-submissions-fn-or-fp-9ffbd78f-c87c-4fd2-96ec-fd46e27bbd21-2eada9ca.html">Top accounts performing Teams user submissions FN or FP</a></td>
@@ -1184,7 +1188,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-total-number-of-detections-by-mdo-e1903106-9b25-472e-b4b7-4bcc05328a48-65f69a82.html">Total number of detections by MDO</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-unusual-volume-of-file-deletion-by-user.-611ebbc2-c789-42ad-93e3-6dc02bfa5e3d-b849c152.html">Unusual volume of file deletion by user.</a></td>
@@ -1267,10 +1271,6 @@
   <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-user-reported-submissions-0bd33643-c517-48b1-8211-25a7fbd15a50-18ee082b.html">User reported submissions</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-user-reported-submissions-0bd33643-c517-48b1-8211-25a7fbd15a50-b5232da7.html">User reported submissions</a></td>
   <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code></td>
 </tr>
@@ -1339,19 +1339,19 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-copilotforsecuritymonitoring-b67b6028.html">CopilotforSecurityMonitoring</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;Register Microsoft.SecurityCopilot,Write Capacities&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-dodzerotrustworkbook-844294c8.html">DoDZeroTrustWorkbook</a></td>
+  <td style="text-align:left"><a href="../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.html">DoD Zero Trust Strategy Workbook</a></td>
   <td style="text-align:left"><code>ActionType in &quot;Add member to role,Add service principal.,Add user,InteractiveLogon,LogonSuccess,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.html">MicrosoftSentinelDeploymentandMigrationTracker</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-copilot-for-security-monitoring-0b6e671b.html">Microsoft Copilot For Security Monitoring</a></td>
+  <td style="text-align:left"><code>ActionType in &quot;Register Microsoft.SecurityCopilot,Write Capacities&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.html">Microsoft Sentinel Deployment and Migration Tracker</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-zerotruststrategyworkbook-cd80dc2b.html">ZeroTrustStrategyWorkbook</a></td>
+  <td style="text-align:left"><a href="../content/github-only-zero-trust-strategy-workbook-ea5dac67.html">Zero Trust Strategy Workbook</a></td>
   <td style="text-align:left"><code>ActionType in &quot;Add member to role,Add service principal.,Add user,InteractiveLogon,LogonSuccess,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user&quot;</code></td>
 </tr>
 </tbody>
@@ -1409,8 +1409,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (48 criteria, 176 total references)</h2>
-<p>References by type: 0 connectors, 176 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (51 criteria, 189 total references)</h2>
+<p>References by type: 0 connectors, 189 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -1434,10 +1434,10 @@
 <tr>
   <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">28</td>
+  <td style="text-align:center">30</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>28</strong></td>
+  <td style="text-align:center"><strong>30</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,UserSubmission&quot;</code></td>
@@ -1464,6 +1464,14 @@
   <td style="text-align:center"><strong>8</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">8</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>8</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code><br><code>ActionType contains &quot;Submission&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">8</td>
@@ -1472,7 +1480,7 @@
   <td style="text-align:center"><strong>8</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType == &quot;CallParticipantDetail&quot;</code></td>
+  <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
@@ -1480,7 +1488,7 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
+  <td style="text-align:left"><code>ActionType == &quot;CallParticipantDetail&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
@@ -1688,6 +1696,14 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>ActionType in &quot;Add member to role,Add service principal.,Add user,InteractiveLogon,LogonSuccess,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>ActionType in &quot;Add owner to policy.,Add policy to service principal.,Add policy.,Delete policy.,Remove-CrossTenantAccessPolicy,Remove-LabelPolicy,Update authorization policy.,Update policy.,Write PolicyAssignments,Write PolicyExemptions&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -1808,12 +1824,20 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>ActionType in &quot;Register Microsoft.SecurityCopilot,Write Capacities&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>176</strong></td>
+  <td style="text-align:center"><strong>189</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>176</strong></td>
+  <td style="text-align:center"><strong>189</strong></td>
 </tr>
 </tbody>
 </table>
@@ -1833,26 +1857,26 @@
 <tr>
   <td style="text-align:left"><code>UserSubmission</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">56</td>
+  <td style="text-align:center">60</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>56</strong></td>
+  <td style="text-align:center"><strong>60</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>AdminSubmissionSubmitted</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">41</td>
+  <td style="text-align:center">43</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>41</strong></td>
+  <td style="text-align:center"><strong>43</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>AdminSubmission</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">14</td>
+  <td style="text-align:center">18</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>14</strong></td>
+  <td style="text-align:center"><strong>18</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>MailItemsAccessed</code></td>
@@ -1877,6 +1901,30 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>10</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Malware ZAP</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">9</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>9</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Phish ZAP</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">9</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>9</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>QuarantineReleaseMessage</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">8</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>8</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>CallParticipantDetail</code></td>
@@ -1927,20 +1975,68 @@
   <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Malware ZAP</code></td>
+  <td style="text-align:left"><code>Add member to role</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Phish ZAP</code></td>
+  <td style="text-align:left"><code>Add user</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>InteractiveLogon</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>RemoteInteractiveLogon</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Reset user password</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ResourceAccess</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Sign-in</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Update user</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains ZAP</code></td>
@@ -1975,14 +2071,6 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>QuarantineReleaseMessage</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>Add service principal credentials.</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
@@ -1991,71 +2079,15 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Add member to role</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Add user</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>InteractiveLogon</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>RemoteInteractiveLogon</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Reset user password</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ResourceAccess</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Sign-in</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Update user</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>Update application - Certificates</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Add service principal.</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -2343,6 +2375,14 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>LogonSuccess</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>Add owner to policy.</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -2471,14 +2511,6 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Add service principal.</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>Update application  Certificates</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -2528,6 +2560,22 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>Set-Mailbox</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Register Microsoft.SecurityCopilot</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Write Capacities</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

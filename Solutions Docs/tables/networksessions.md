@@ -24,7 +24,7 @@ Reference for NetworkSessions table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AdditionalFields | dynamic | When no respective column in the schema matches, additional fields can be stored in a JSON bag. |
 | CloudAppId | string | The ID of the destination application for an HTTP application as identified by a proxy. This value is usually specific to the proxy used. |
 | CloudAppName | string | The name of the destination application for an HTTP application as identified by a proxy. |
@@ -73,11 +73,11 @@ Reference for NetworkSessions table in Azure Monitor Logs.
 | EventResourceId | string | The resource ID of the device generating the message. |
 | EventResult | string | The result reported for the activity. Empty value when not applicable. |
 | EventResultDetails | string | Reason for the result reported in EventResult |
-| EventSchemaVersion | string | Microsoft Sentinel Schema Version. |
+| EventSchemaVersion | string | Azure Sentinel Schema Version. |
 | EventSeverity | string | If the activity reported has a security impact, denotes the severity of the impact. |
 | EventStartTime | datetime | The time in which the event stated. |
 | EventSubType | string | Additional description of type if applicable. |
-| EventTimeIngested | datetime | The time the event was ingested to Microsoft Sentinel. Will be added by Microsoft Sentinel. |
+| EventTimeIngested | datetime | The time the event was ingested to Azure Sentinel. Will be added by Azure Sentinel. |
 | EventType | string | Type of event being collected. |
 | EventUid | string | Unique identifier used by Sentinel to mark a row. |
 | EventVendor | string | The vendor of the product generating the event. |
@@ -110,7 +110,7 @@ Reference for NetworkSessions table in Azure Monitor Logs.
 | NetworkRuleName | string | The name or ID of the rule by which DeviceAction was decided upon. |
 | NetworkRuleNumber | int | Matched rule number. |
 | NetworkSessionId | string | The session identifier as reported by the reporting device. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | SrcBytes | long | The number of bytes sent from the source to the destination for the connection or session. |
 | SrcDvcDomain | string | Domain of the device from which session was initiated. |
 | SrcDvcFqdn | string | The fully qualified domain name of the host where the log was created. |

@@ -23,14 +23,14 @@ Reference for MicrosoftGraphActivityLogs table in Azure Monitor Logs.
 - [Schema References](#schema-references)
 - [Content Items](#content-items-using-this-table)
 
-## Schema (36 columns)
+## Schema (35 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/microsoftgraphactivitylogs)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AadTenantId | string | The Azure AD tenant ID. |
 | ApiVersion | string | The API version of the event. |
 | AppId | string | The identifier for the application. |
@@ -39,7 +39,6 @@ Reference for MicrosoftGraphActivityLogs table in Azure Monitor Logs.
 | ATContentP | string | Reserved for future use. |
 | ClientAuthMethod | int | Indicates how the client was authenticated. For a public client, the value is 0. If client ID and client secret are used, the value is 1. If a client certificate was used for authentication, the value is 2. |
 | ClientRequestId | string | Optional. The client request identifier when sent. If no client request identifier is sent, the value will be equal to the operation identifier. |
-| ConditionalAccessStatus | string | The Conditional Access status recorded by Microsoft Graph for the request. Empty when no status was recorded. |
 | DeviceId | string | The identifier of the device from which the authentication request originated. |
 | DurationMs | int | The duration of the request in milliseconds. |
 | IdentityProvider | string | The identity provider that authenticated the subject of the token. |
@@ -56,7 +55,7 @@ Reference for MicrosoftGraphActivityLogs table in Azure Monitor Logs.
 | ServicePrincipalId | string | The identifier of the servicePrincipal making the request. |
 | SessionId | string | The unique identifier for the authentication session. |
 | SignInActivityId | string | The identifier representing the sign-in activitys. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The date and time the request was received. |
 | TokenIssuedAt | datetime | The timestamp the token was issued at. |
@@ -83,6 +82,35 @@ Official Microsoft Learn documentation for field/column information:
 | Workbook |
 |:-------------|
 | [MicrosoftGraphActivityLogs](../content/github-only-microsoftgraphactivitylogs-55b4bbfd.md) |
+
+## Selection Criteria Summary (1 criteria, 1 total references)
+
+References by type: 0 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
+
+| Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `ClientAuthMethod == "Unknown"`<br>`ResponseStatusCode in "401,500"`<br>`Scopes has "Directory.ReadWrite.All"`<br>`Scopes has "User.ReadWrite.All"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **1** | **0** | **0** | **1** |
+
+### ClientAuthMethod
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Unknown` | - | 1 | - | - | **1** |
+
+### ResponseStatusCode
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `401` | - | 1 | - | - | **1** |
+| `500` | - | 1 | - | - | **1** |
+
+### Scopes
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `has Directory.ReadWrite.All` | - | 1 | - | - | **1** |
+| `has User.ReadWrite.All` | - | 1 | - | - | **1** |
 
 ---
 

@@ -25,7 +25,7 @@ This parser reads from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`ArmisAuditLog_CL`](../tables/armisauditlog-cl.md) | ✗ | ✓ | ✗ |
+| [`ArmisAuditLog_CL`](../tables/armisauditlog-cl.md) | ? | ✓ | ? |
 
 ---
 

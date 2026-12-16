@@ -84,7 +84,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [Auth0Workbook](../content/github-only-auth0workbook-07316f43.md) |  |
+| [Auth0 Workbook](../content/github-only-auth0-workbook-ae5fdcc2.md) |  |
 
 ## Parsers Using This Table (2)
 

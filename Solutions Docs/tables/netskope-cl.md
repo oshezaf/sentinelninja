@@ -396,7 +396,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [Data_Latency_Workbook](../content/github-only-data-latency-workbook-6c04e6e6.md) |  |
+| [Data Latency Workbook](../content/github-only-data-latency-workbook-16415617.md) |  |
 
 ## Parsers Using This Table (2)
 

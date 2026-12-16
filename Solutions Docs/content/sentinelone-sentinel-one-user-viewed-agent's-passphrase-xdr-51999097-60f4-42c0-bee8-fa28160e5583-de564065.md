@@ -56,7 +56,7 @@ This content item queries data from the following tables:
 | [`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) | ✓ | ✓ | ✓ |
 | [`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) | ✓ | ✓ | ✓ |
 | [`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) | ✓ | ✓ | ✓ |
-| [`SentinelOne_CL`](../tables/sentinelone-cl.md) 🔶 | ? | ✓ | ? |
+| [`SentinelOne_CL`](../tables/sentinelone-cl.md) 🔶 | ✓ | ✓ | ✓ |
 
 ---
 

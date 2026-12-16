@@ -37,7 +37,7 @@ This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`PQCEngine_CL`](../tables/pqcengine-cl.md) | ✗ | ✓ | ✗ |
+| [`PQCEngine_CL`](../tables/pqcengine-cl.md) | ? | ✓ | ? |
 
 ---
 

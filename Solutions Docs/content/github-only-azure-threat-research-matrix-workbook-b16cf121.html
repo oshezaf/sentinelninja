@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Azure Threat Research Matrix Workbook &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="azure-threat-research-matrix-workbook">Azure Threat Research Matrix Workbook</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<p>This Workbook provides detection methods for various tactics &amp; techniques used by threat actors to compromise an Azure resource or Entra ID. This workbook leverages detection methods provided in Azure Threat Research Matrix framework.This Workbook utilizes Azure Activity Logs and Entra ID Audit Logs as a data source.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Workbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left">GitHub Only</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Content Version</strong></td>
+  <td style="text-align:left"><code>1.0.0</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Required Connectors</strong></td>
+  <td style="text-align:left"><a href="../connectors/azureactivity.html">AzureActivity</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/AzureThreatResearchMatrixWorkbook.JSON">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="workbook-catalog-metadata">Workbook Catalog Metadata</h2>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Catalog Key</strong></td>
+  <td style="text-align:left">AzureThreatResearchMatrixWorkbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Title</strong></td>
+  <td style="text-align:left">Azure Threat Research Matrix Workbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Provider</strong></td>
+  <td style="text-align:left">Microsoft Sentinel Community</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">1.0.0</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Data Type Dependencies</strong></td>
+  <td style="text-align:left">AzureActivity</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Data Connector Dependencies</strong></td>
+  <td style="text-align:left">AzureActivity</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Preview Images</strong></td>
+  <td style="text-align:left">AzureThreatResearchMatrixWhite.png, AzureThreatResearchMatrixBlack.png</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tables-used">Tables Used</h2>
+<p>This content item queries data from the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:left">Selection Criteria</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a></td>
+  <td style="text-align:left"><code>ActivityDisplayName == &quot;User has elevated their access to User Access Administrator for their Azure Resources&quot;</code><br><code>OperationName in &quot;Add application,Add conditional access policy,Delete conditional access policy,Invite external user,Redeem external user invite,Update application – Certificates</code><br><code>secrets management,Update conditional access policy&quot;</code><br><code>OperationName in &quot;Add service principal,Add user,Admin deleted security info,Admin registered security info,Admin updated security info,Register device,Unregister device,User changed default security info,User deleted security info,User registered security info&quot;</code><br><code>OperationName has &quot;Add app role assignment to service principal&quot;</code><br><code>OperationName has &quot;Add delegated permission grant&quot;</code><br><code>OperationName has &quot;Consent to application&quot;</code><br><code>OperationName has_any &quot;Update user&quot;</code><br><code>TargetResources has_any &quot;Guest&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a></td>
+  <td style="text-align:left"><code>ActivityStatus == &quot;Succeeded&quot;</code><br><code>ActivityStatusValue in &quot;Accepted,Failed,Start,Succeeded,Success&quot;</code><br><code>ActivityStatusValue != &quot;Start&quot;</code><br><code>ActivityStatusValue has_any &quot;Succeeded&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>CategoryValue == &quot;Security&quot;</code><br><code>OperationNameValue in &quot;MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE,Microsoft.Authorization/policies/deny/action,Microsoft.Authorization/policies/deployIfNotExists/action,Microsoft.Management&quot;</code><br><code>OperationNameValue in &quot;MICROSOFT.COMPUTE/SNAPSHOTS/WRITE,MICROSOFT.COMPUTE/VIRTUALMACHINES/EXTENSIONS/WRITE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/DELETE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/WRITE,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/MOVERESOURCES/ACTION,MICROSOFT.SERIALCONSOLE/SERIALPORTS/CONNECT/ACTION,Microsoft.Compute/disks/BeginGetAccess/action,Microsoft.ManagedServices/registrationAssignments/Write&quot;</code><br><code>OperationNameValue contains &quot;dnszones&quot;</code><br><code>OperationNameValue endswith &quot;write&quot;</code><br><code>OperationNameValue has_any &quot;ipfilterrules&quot;</code><br><code>Properties contains &quot;got moved from tenant&quot;</code><br><code>Properties contains &quot;publicipaddress&quot;</code><br><code>ResourceProviderValue == &quot;MICROSOFT.STORAGE&quot;</code><br><code>_ResourceId contains &quot;VMAccessWindowsPasswordReset&quot;</code></td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+</tbody>
+</table>
+<h2 id="associated-connectors">Associated Connectors</h2>
+<p>The following connectors provide data for this content item:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector</th>
+  <th style="text-align:left">Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../connectors/azureactivedirectory.html">AzureActiveDirectory</a></td>
+  <td style="text-align:left"><a href="../solutions/microsoft-entra-id.html">Microsoft Entra ID</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../connectors/azureactivity.html">AzureActivity</a></td>
+  <td style="text-align:left"><a href="../solutions/azure-activity.html">Azure Activity</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Solutions:</strong> <a href="../solutions/azure-activity.html">Azure Activity</a>, <a href="../solutions/microsoft-entra-id.html">Microsoft Entra ID</a></p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="workbooks.html">Back to Workbooks</a></p>
+
+</div>
+
+</body>
+</html>

@@ -9,13 +9,13 @@ Logic Apps connectors and built-in actions referenced by Microsoft Sentinel play
 | Managed connectors | 97 | `Microsoft.Web/connections` resources backed by Microsoft-published APIs (`/providers/Microsoft.Web/locations/.../managedApis/...`). |
 | Custom connectors | 57 | Solution-specific APIs (`/customApis/...`). |
 | Built-in action types | 3 | Workflow actions of type `Http`, `Function`, `Workflow`, or `ApiManagement` that don't use a connection resource. |
-| Playbooks using Logic App connectors / built-ins | 1,028 | |
+| Playbooks using Logic App connectors / built-ins | 1,029 | |
 
 | Connector / Action | Type | Playbooks | Solutions | Microsoft Learn |
 |:-------------------|:-----|----------:|----------:|:----------------|
 | [`azuresentinel`](managed-azuresentinel.md) | Managed | 785 | 143 | [Learn](https://learn.microsoft.com/en-us/connectors/azuresentinel/) |
-| [`http`](builtin-http.md) | Built-in | 532 | 89 | [Learn](https://learn.microsoft.com/en-us/azure/connectors/connectors-native-http) |
-| [`keyvault`](managed-keyvault.md) | Managed | 192 | 31 | [Learn](https://learn.microsoft.com/en-us/connectors/keyvault/) |
+| [`http`](builtin-http.md) | Built-in | 533 | 89 | [Learn](https://learn.microsoft.com/en-us/azure/connectors/connectors-native-http) |
+| [`keyvault`](managed-keyvault.md) | Managed | 193 | 31 | [Learn](https://learn.microsoft.com/en-us/connectors/keyvault/) |
 | [`teams`](managed-teams.md) | Managed | 110 | 38 | [Learn](https://learn.microsoft.com/en-us/connectors/teams/) |
 | [`azuremonitorlogs`](managed-azuremonitorlogs.md) | Managed | 93 | 28 | [Learn](https://learn.microsoft.com/en-us/connectors/azuremonitorlogs/) |
 | [`office365`](managed-office365.md) | Managed | 77 | 22 | [Learn](https://learn.microsoft.com/en-us/connectors/office365/) |
@@ -27,8 +27,8 @@ Logic Apps connectors and built-in actions referenced by Microsoft Sentinel play
 | [`azuread`](managed-azuread.md) | Managed | 29 | 5 | [Learn](https://learn.microsoft.com/en-us/connectors/azuread/) |
 | [`riskiqpassivetotal`](managed-riskiqpassivetotal.md) | Managed | 27 | 1 | [Learn](https://learn.microsoft.com/en-us/connectors/riskiqpassivetotal/) |
 | [`hyasinsight`](managed-hyasinsight.md) | Managed | 25 | 1 | [Learn](https://learn.microsoft.com/en-us/connectors/hyasinsight/) |
+| [`azureblob`](managed-azureblob.md) | Managed | 24 | 12 | [Learn](https://learn.microsoft.com/en-us/connectors/azureblob/) |
 | [`virustotal`](managed-virustotal.md) | Managed | 24 | 4 | [Learn](https://learn.microsoft.com/en-us/connectors/virustotal/) |
-| [`azureblob`](managed-azureblob.md) | Managed | 23 | 12 | [Learn](https://learn.microsoft.com/en-us/connectors/azureblob/) |
 | [`azuresentinel_1`](managed-azuresentinel-1.md) | Managed | 14 | 7 | — |
 | [`recordedfuturev2`](managed-recordedfuturev2.md) | Managed | 14 | 2 | [Learn](https://learn.microsoft.com/en-us/connectors/recordedfuturev2/) |
 | [`azureadip`](managed-azureadip.md) | Managed | 11 | 3 | [Learn](https://learn.microsoft.com/en-us/connectors/azureadip/) |

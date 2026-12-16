@@ -72,7 +72,7 @@ This solution includes **1 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [BETTER_MTD_Workbook](../content/better-mobile-threat-defense-mtd-better-mtd-workbook-e3655f79.md) | [`BetterMTDAppLog_CL`](../tables/bettermtdapplog-cl.md)<br>[`BetterMTDDeviceLog_CL`](../tables/bettermtddevicelog-cl.md)<br>[`BetterMTDIncidentLog_CL`](../tables/bettermtdincidentlog-cl.md)<br>[`BetterMTDNetflowLog_CL`](../tables/bettermtdnetflowlog-cl.md) |
+| [BETTER Mobile Threat Defense (MTD)](../content/better-mobile-threat-defense-mtd-better-mobile-threat-defense-mtd-f41dd3b2.md) | [`BetterMTDAppLog_CL`](../tables/bettermtdapplog-cl.md)<br>[`BetterMTDDeviceLog_CL`](../tables/bettermtddevicelog-cl.md)<br>[`BetterMTDIncidentLog_CL`](../tables/bettermtdincidentlog-cl.md)<br>[`BetterMTDNetflowLog_CL`](../tables/bettermtdnetflowlog-cl.md) |
 
 ---
 

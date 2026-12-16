@@ -32,7 +32,7 @@ Reference for Update table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | ApprovalSource | string |  |
@@ -69,7 +69,7 @@ Reference for Update table in Azure Monitor Logs.
 | ResourceType | string |  |
 | RevisionNumber | string |  |
 | SourceComputerId | string |  |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | SubscriptionId | string |  |
 | TimeGenerated | datetime |  |
 | Title | string |  |
@@ -113,9 +113,9 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [ASC-ComplianceandProtection](../content/github-only-asc-complianceandprotection-70588a9c.md) | `UpdateState != "Installed"` |
-| [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) | `UpdateState != "Installed"` |
-| [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
+| [ASC Compliance and Protection](../content/github-only-asc-compliance-and-protection-5bbbcf96.md) | `UpdateState != "Installed"` |
+| [Investigation Insights](../content/github-only-investigation-insights-d9dbec57.md) | `UpdateState != "Installed"` |
+| [Sentinel Workspace Recon Tools](../content/github-only-sentinel-workspace-recon-tools-a6023dc5.md) |  |
 
 ### Defender Workbooks (1)
 
@@ -136,20 +136,20 @@ This table collects data from the following Azure resource types:
 - `microsoft.compute/virtualmachinescalesets`
 - `microsoft.automation/automationaccounts`
 
-## Selection Criteria Summary (1 criteria, 1 total references)
+## Selection Criteria Summary (1 criteria, 3 total references)
 
-References by type: 0 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 3 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `UpdateState != "Installed"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **1** | **0** | **0** | **1** |
+| `UpdateState != "Installed"` | - | 3 | - | - | **3** |
+| **Total** | **0** | **3** | **0** | **0** | **3** |
 
 ### UpdateState
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!= Installed` | - | 1 | - | - | **1** |
+| `!= Installed` | - | 3 | - | - | **3** |
 
 ---
 

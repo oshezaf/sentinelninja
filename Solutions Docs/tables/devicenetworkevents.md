@@ -34,7 +34,7 @@ Network connection and related events
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | ActionType | string | Type of activity that triggered the event. |
 | AdditionalFields | dynamic | Additional information about the entity or event. |
 | AppGuardContainerId | string | Identifier for the virtualized container used by Application Guard to isolate browser activity. |
@@ -80,7 +80,7 @@ Network connection and related events
 | RemotePort | int | TCP port on the remote device that was being connected to. |
 | RemoteUrl | string | URL or fully qualified domain name (FQDN) that was being connected to. |
 | ReportId | long | Event identifier based on a repeating counter. To identify unique events, this column must be used in conjunction with the ComputerName and EventTime columns.. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Date and time the event was recorded by the MDE agent on the endpoint. |
 | Type | string | The name of the table |
@@ -92,13 +92,14 @@ Official Microsoft Learn documentation for field/column information:
 - [DeviceNetworkEvents Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/devicenetworkevents)
 - [DeviceNetworkEvents Schema Reference (Defender XDR)](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicenetworkevents-table)
 
-## Solutions (16)
+## Solutions (17)
 
 This table is used by the following solutions:
 
 - [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md)
 - [Cyware](../solutions/cyware.md)
 - [DORA Compliance](../solutions/dora-compliance.md)
+- [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md)
 - [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md)
 - [FalconFriday](../solutions/falconfriday.md)
 - [HIPAA Compliance](../solutions/hipaa-compliance.md)
@@ -123,7 +124,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (189)
+## Content Items Using This Table (193)
 
 ### Analytic Rules (25)
 
@@ -225,7 +226,7 @@ This table is ingested by the following connectors:
 | [Zinc Actor IOCs files - October 2022](../content/zinc-open-source-zinc-actor-iocs-files-october-2022-xdr-9a7f6651-801b-491c-a548-8b454b356eaa-27ea97c7.md) |  |
 | [[Deprecated] - Zinc Actor IOCs domains hashes IPs and useragent - October 2022](../content/zinc-open-source-[deprecated]-zinc-actor-iocs-domains-hashes-ips-and-useragent-october-2022-xdr-95543d6d-f00d-4193-a63f-4edeefb7ec36-12104365.md) |  |
 
-### Hunting Queries (143)
+### Hunting Queries (146)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
 
@@ -238,6 +239,14 @@ This table is ingested by the following connectors:
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
 | [Detecting Suspicious PowerShell Command Executions](../content/cyware-detecting-suspicious-powershell-command-executions-deb99c6f-1903-455b-bb2c-0036614110bc-ec55d474.md) |  |
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSA - device connected to an IP indicator (Defender for Endpoint)](../content/dugganusa-threat-intelligence-dugganusa-device-connected-to-an-ip-indicator-defender-for-endpoint-dc9dd59e-334f-4c42-a07d-fdc78297f4c4-8d3c31ac.md) | `RemoteIPType == "Public"` |
+| [DugganUSA - device reached a domain or URL indicator (Defender for Endpoint)](../content/dugganusa-threat-intelligence-dugganusa-device-reached-a-domain-or-url-indicator-defender-for-endpoint-37912a95-3760-43ff-8f29-a0d781fb2218-f381752d.md) |  |
+| [DugganUSA - retro-hunt, which indicators already reached you (last 30 days)](../content/dugganusa-threat-intelligence-dugganusa-retro-hunt,-which-indicators-already-reached-you-last-30-days-682a9dc2-0ec5-4959-941a-ba34a19b9c25-635cefd5.md) |  |
 
 **In solution [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md):** `InitiatingProcessFileName has "curl"`
 
@@ -405,13 +414,19 @@ This table is ingested by the following connectors:
 | [snip3-revengerat-c2-exfiltration](../content/github-only-snip3-revengerat-c2-exfiltration-8e169e62-be43-4f30-9f25-e003b2cd9c6e-a1b35eda.md) | `RemoteUrl in "asin8988.ddns.net,asin8989.ddns.net,asin8990.ddns.net,h0pe1759.ddns.net,kexa600200.ddns.net,kimjoy.ddns.net,kimjoy007.dyndns.org,mail.alamdarhardware.com,n0ahark2021.ddns.net"` |
 | [successive-tk-domain-calls](../content/github-only-successive-tk-domain-calls-82e47917-b960-49a1-8089-c805eea06ed4-23a9c29d.md) | `RemoteUrl endswith ".tk"` |
 
-### Workbooks (11)
+### Workbooks (12)
 
 **In solution [DORA Compliance](../solutions/dora-compliance.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [DORACompliance](../content/dora-compliance-doracompliance-21bcc12f.md) |  |
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSAThreatIntelligence](../content/dugganusa-threat-intelligence-dugganusathreatintelligence-9990ae2d.md) |  |
 
 **In solution [HIPAA Compliance](../solutions/hipaa-compliance.md):** `ActionType == "ConnectionSuccess"`
 
@@ -447,11 +462,11 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AIGovernance](../content/github-only-aigovernance-b2429b32.md) |  |
-| [ExchangeCompromiseHunting](../content/github-only-exchangecompromisehunting-4fe3c3f0.md) | `ActionType == "FileCreated"`<br>`InitiatingProcessFileName has_any "umworkerprocess.exe"`<br>`InitiatingProcessSHA256 == "256"` |
-| [MicrosoftDefenderForEndPoint](../content/github-only-microsoftdefenderforendpoint-ac005534.md) |  |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) |  |
+| [AI Governance](../content/github-only-ai-governance-08f8560f.md) |  |
+| [Exchange Compromise Hunting](../content/github-only-exchange-compromise-hunting-5788af99.md) | `InitiatingProcessFileName has_any "umworkerprocess.exe"`<br>`InitiatingProcessSHA256 == "256"` |
+| [Microsoft Defender For EndPoint](../content/github-only-microsoft-defender-for-endpoint-03b9463c.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) |  |
 
 ### Defender Workbooks (4)
 
@@ -493,13 +508,13 @@ This table is ingested by the following connectors:
 |:-------|:---------|:-------------------|
 | [MalantaMatches](../parsers/malantamatches.md) | [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) |  |
 
-## Selection Criteria Summary (98 criteria, 117 total references)
+## Selection Criteria Summary (99 criteria, 119 total references)
 
-References by type: 0 connectors, 116 content items, 1 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 118 content items, 1 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `RemoteIPType == "Public"` | - | 6 | - | - | **6** |
+| `RemoteIPType == "Public"` | - | 7 | - | - | **7** |
 | `ActionType !has "ConnectionFailed"` | - | 6 | - | - | **6** |
 | `ActionType == "InboundConnectionAccepted"` | - | 3 | - | - | **3** |
 | `ActionType == "ConnectionSuccess"` | - | 3 | - | - | **3** |
@@ -597,7 +612,8 @@ References by type: 0 connectors, 116 content items, 1 ASIM parsers, 0 other par
 | `InitiatingProcessCommandLine endswith "(@($env:COMPUTERNAME,$env:USERNAME,(get-wmiobject Win32_ComputerSystemProduct).UUID,(random))-join"`<br>`InitiatingProcessFileName == "powershell.exe"` | - | 1 | - | - | **1** |
 | `RemoteUrl has_any "trycloudflare"` | - | 1 | - | - | **1** |
 | `InitiatingProcessCommandLine endswith "-OutFile tim.EXE"`<br>`InitiatingProcessFileName == "powershell.exe"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **116** | **1** | **0** | **117** |
+| `InitiatingProcessFileName has_any "umworkerprocess.exe"`<br>`InitiatingProcessSHA256 == "256"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **118** | **1** | **0** | **119** |
 
 ### ActionType
 
@@ -665,6 +681,7 @@ References by type: 0 connectors, 116 content items, 1 ASIM parsers, 0 other par
 | `has_any go-agent` | - | 1 | - | - | **1** |
 | `startswith fleetdeck` | - | 1 | - | - | **1** |
 | `has level` | - | 1 | - | - | **1** |
+| `has_any umworkerprocess.exe` | - | 1 | - | - | **1** |
 
 ### InitiatingProcessId
 
@@ -682,6 +699,12 @@ References by type: 0 connectors, 116 content items, 1 ASIM parsers, 0 other par
 | `endswith pwsh.exe` | - | 1 | - | - | **1** |
 | `endswith Powershell.exe` | - | 1 | - | - | **1** |
 | `excel.exe` | - | 1 | - | - | **1** |
+
+### InitiatingProcessSHA256
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `256` | - | 1 | - | - | **1** |
 
 ### InitiatingProcessVersionInfoCompanyName
 
@@ -835,7 +858,7 @@ References by type: 0 connectors, 116 content items, 1 ASIM parsers, 0 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Public` | - | 6 | - | - | **6** |
+| `Public` | - | 7 | - | - | **7** |
 | `!= Loopback` | - | 1 | - | - | **1** |
 
 ### RemotePort

@@ -86,7 +86,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (3)
+## Content Items Using This Table (2)
 
 ### Analytic Rules (1)
 
@@ -96,19 +96,13 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [RedRays - ABAP Code Security](../content/redrays-sap-security-findings-redrays-abap-code-security-c9ed9a25-ad18-5cbb-8b43-b6399a802913-f1b8ee76.md) |  |
 
-### Workbooks (2)
+### Workbooks (1)
 
 **In solution [RedRays SAP Security Findings](../solutions/redrays-sap-security-findings.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [RedRaysSAPSecurityFindings](../content/redrays-sap-security-findings-redrayssapsecurityfindings-23093b9e.md) |  |
-
-**GitHub Only:**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [RedRaysSAPSecurityFindings](../content/github-only-redrayssapsecurityfindings-04753d3b.md) |  |
 
 ---
 

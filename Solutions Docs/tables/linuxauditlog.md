@@ -17,14 +17,14 @@ Reference for LinuxAuditLog table in Azure Monitor Logs.
 | **Lake-Only Ingestion** | ✗ No |
 | **Azure Monitor Tables Reference** | [View Documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/linuxauditlog) |
 
-## Schema (67 columns)
+## Schema (66 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/linuxauditlog)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | a0 | string |  |
@@ -66,7 +66,6 @@ Reference for LinuxAuditLog table in Azure Monitor Logs.
 | key | string |  |
 | ManagementGroup | string |  |
 | ManagementGroupName | string |  |
-| name | string |  |
 | node | string |  |
 | op | string |  |
 | path | string |  |

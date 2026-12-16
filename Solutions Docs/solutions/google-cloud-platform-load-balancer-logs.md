@@ -17,7 +17,7 @@
 | **Version** | 3.0.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2025-02-12 |
-| **Last Updated** | 2026-12-11 |
+| **Last Updated** | 2026-12-16 |
 | **Solution Folder** | [Google Cloud Platform Load Balancer Logs](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Google%20Cloud%20Platform%20Load%20Balancer%20Logs) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-gcploadbalancerlogs-api) · Popularity: ⚪ Very Low (0%) |
 

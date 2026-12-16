@@ -81,7 +81,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [CriblWorkbook](../content/github-only-criblworkbook-923de34f.md) |  |
+| [Cribl Workbook](../content/github-only-cribl-workbook-c11af0fb.md) |  |
 
 ## Parsers Using This Table (1)
 

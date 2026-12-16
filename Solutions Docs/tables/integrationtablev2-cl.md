@@ -8,9 +8,7 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✗ No |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -28,7 +26,7 @@
 |:------------|:-----|:------------|
 | Category | string | Category classification of the detection |
 | Circumstances | string | Circumstances surrounding the detection (v2 direct field, v1 nested in context.circumstances) |
-| CloudOfficeTenantUuid | string | Cloud office tenant UUID |
+| CloudOfficeTenantUuid | string | Unique identifier of the ESET Cloud Office Security tenant associated with the detection. |
 | ConnectorName | string | Connector Friendly Name assigned during connector setup |
 | Context | dynamic | Context information about the detection (v1 API) |
 | DetectionUuid | string | Detection UUID (mapped from uuid for compatibility) |

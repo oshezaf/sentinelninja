@@ -80,8 +80,8 @@ This solution includes **3 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [TrendMicroDeepSecurityAttackActivity](../content/trend-micro-deep-security-trendmicrodeepsecurityattackactivity-4ac1a0a6.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [TrendMicroDeepSecurityOverview](../content/trend-micro-deep-security-trendmicrodeepsecurityoverview-abad9508.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [Trend Micro Deep Security ATT&CK Related Activity](../content/trend-micro-deep-security-trend-micro-deep-security-att&ck-related-activity-e79609ed.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [Trend Micro Deep Security Events](../content/trend-micro-deep-security-trend-micro-deep-security-events-1c7d87ad.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 
 ### Parsers
 

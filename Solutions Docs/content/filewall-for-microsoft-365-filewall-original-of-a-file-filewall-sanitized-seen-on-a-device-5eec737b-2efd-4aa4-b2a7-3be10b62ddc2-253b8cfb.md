@@ -36,7 +36,7 @@ This content item queries data from the following tables:
 | Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
 |:------|:-------------|:---------------:|:-------------:|:---------:|
 | [`DeviceFileEvents`](../tables/devicefileevents.md) |  | ✓ | ✗ | ✓ |
-| [`FilewallExchange_CL`](../tables/filewallexchange-cl.md) |  | ✓ | ✓ | ✓ |
+| [`FilewallExchange_CL`](../tables/filewallexchange-cl.md) |  | ? | ✓ | ? |
 
 ---
 

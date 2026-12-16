@@ -78,7 +78,7 @@ This solution includes **1 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [CyberArkEPV](../content/cyberark-privilege-access-manager-pam-events-cyberarkepv-316d29f3.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [CyberArk EPV Events](../content/cyberark-privilege-access-manager-pam-events-cyberark-epv-events-e8086587.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 
 ---
 

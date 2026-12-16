@@ -122,7 +122,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [1Password](../content/github-only-1password-e0428620.md) |  |
+| [1Password Events Workbook](../content/github-only-1password-events-workbook-b1b32edc.md) |  |
 
 ---
 

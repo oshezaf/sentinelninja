@@ -30,11 +30,11 @@ Reference for NSPAccessLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AccessRuleVersion | string | Access rule version of the NSP profile to which PaaS resource is associated. |
-| AppId | string | Unique GUID representing the app ID of resource in the Microsoft Entra ID. |
+| AppId | string | Unique GUID representing the app ID of resource in the Azure Active Directory. |
 | Category | string | NSP access log categories. |
 | Count | int | Total number of aggregated events. |
 | DestinationEmailAddress | string | Email address of destination receiver. It be must specified if available. |
@@ -56,14 +56,14 @@ Reference for NSPAccessLogs table in Azure Monitor Logs.
 | RuleType | string | Indicates where the rule is defined: NSP or PaaS resource. |
 | ServiceFqdn | string | Fully Qualified Domain Name (FQDN) of PaaS resource emitting NSP access logs. |
 | ServiceResourceId | string | Resource ID of PaaS resource emitting NSP access logs. |
-| SourceAppId | string | Unique GUID representing the app ID of source in the Microsoft Entra ID. |
+| SourceAppId | string | Unique GUID representing the app ID of source in the Azure Active Directory. |
 | SourceIpAddress | string | IP address of source making inbound connection, when available. |
 | SourceParameters | string | List of optional source properties in key-value pair format. For example: [ {Param1}: {value1}, {Param2}: {value2}, ...]. |
 | SourcePerimeterGuids | string | List of perimeter GUIDs of source resource. It should be specified only if allowed based on perimeter GUID. |
 | SourcePort | string | Port number of inbound connection, when available. |
 | SourceProtocol | string | Application layer protocol and transport layer protocol used for inbound connection in the format {AppProtocol}:{TransportProtocol}. For example: 'HTTPS:TCP'. It be must specified if available. |
 | SourceResourceId | string | Resource ID of source PaaS resource for an inbound connection, when available. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Timestamp marking the start of event aggregation. |
 | TimeGeneratedEndTime | datetime | Timestamp indicating the end of event aggregation. |

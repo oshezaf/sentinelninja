@@ -12,6 +12,10 @@
 | **Solution** | [Squadra Technologies SecRmm](../solutions/squadra-technologies-secrmm.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Squadra%20Technologies%20SecRmm/Workbooks/AzureSentinelWorkbookForRemovableStorageSecurityEvents.json) |
 
+## Alternative Source Locations
+
+- [Workbooks/SquadraTechnologiesSecRMM.json](https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/SquadraTechnologiesSecRMM.json)
+
 ## Evidence State
 
 | Evidence | State |

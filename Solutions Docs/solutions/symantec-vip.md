@@ -94,7 +94,7 @@ This solution includes **7 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [SymantecVIP](../content/symantec-vip-symantecvip-eae32760.md) | [`Syslog`](../tables/syslog.md) |
+| [Symantec VIP](../content/symantec-vip-symantec-vip-68de4ecb.md) | [`Syslog`](../tables/syslog.md) |
 
 ### Defender Workbook
 

@@ -29,7 +29,7 @@ This content item queries data from the following tables:
 
 | Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
 |:------|:-------------|:---------------:|:-------------:|:---------:|
-| [`CayosoftThreatAlerts_CL`](../tables/cayosoftthreatalerts-cl.md) |  | ✗ | ✓ | ✗ |
+| [`CayosoftThreatAlerts_CL`](../tables/cayosoftthreatalerts-cl.md) |  | ? | ✓ | ? |
 | [`SecurityIncident`](../tables/securityincident.md) |  | ✓ | ✗ | ✓ |
 
 ---

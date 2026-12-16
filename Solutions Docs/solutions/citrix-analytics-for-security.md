@@ -70,7 +70,7 @@ This solution includes **1 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [Citrix](../content/citrix-analytics-for-security-citrix-7f228429.md) | [`CitrixAnalytics_indicatorEventDetails_CL`](../tables/citrixanalytics-indicatoreventdetails-cl.md)<br>[`CitrixAnalytics_indicatorSummary_CL`](../tables/citrixanalytics-indicatorsummary-cl.md)<br>[`CitrixAnalytics_riskScoreChange_CL`](../tables/citrixanalytics-riskscorechange-cl.md)<br>[`CitrixAnalytics_userProfile_CL`](../tables/citrixanalytics-userprofile-cl.md) |
+| [Citrix Analytics](../content/citrix-analytics-for-security-citrix-analytics-10034cf3.md) | [`CitrixAnalytics_indicatorEventDetails_CL`](../tables/citrixanalytics-indicatoreventdetails-cl.md)<br>[`CitrixAnalytics_indicatorSummary_CL`](../tables/citrixanalytics-indicatorsummary-cl.md)<br>[`CitrixAnalytics_riskScoreChange_CL`](../tables/citrixanalytics-riskscorechange-cl.md)<br>[`CitrixAnalytics_userProfile_CL`](../tables/citrixanalytics-userprofile-cl.md) |
 
 ---
 

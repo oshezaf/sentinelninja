@@ -17,7 +17,7 @@
 | **Version** | 3.1.0 |
 | **Author** | SonicWall |
 | **First Published** | 2026-11-17 |
-| **Last Updated** | 2026-11-26 |
+| **Last Updated** | 2026-12-16 |
 | **Solution Folder** | [SonicWall Cloud Secure Edge](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SonicWall%20Cloud%20Secure%20Edge) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/sonicwall-inc.azure-sentinel-solution-sonicwall-cse) · Popularity: ⚪ Very Low (3%) |
 

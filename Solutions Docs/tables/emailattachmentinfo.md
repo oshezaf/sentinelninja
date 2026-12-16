@@ -26,15 +26,14 @@ Information about files attached to emails
 - [Connectors](#connectors)
 - [Content Items](#content-items-using-this-table)
 
-## Schema (22 columns)
+## Schema (21 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailattachmentinfo)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
-| AdditionalFields | dynamic | Additional information about the attachment. |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | DetectionMethods | string | Sender email address in the from header, which is visible to email recipients on their email clients. |
 | FileExtension | string | File extension of the attachment. |
 | FileName | string | Name of the file that the recorded action was applied to. |
@@ -48,7 +47,7 @@ Information about files attached to emails
 | SenderFromAddress | string | Sender domain in the from header, which is visible to email recipients on their email clients. |
 | SenderObjectId | string | Sender email address in the from header, which is visible to email recipients on their email clients. |
 | SHA256 | string | SHA-256 of the file that the recorded action was applied to. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | ThreatNames | string | Sender email address in the from header, which is visible to email recipients on their email clients. |
 | ThreatTypes | string | Verdict from the email filtering stack on whether the email contains malware, phishing, or other threats. |
@@ -97,22 +96,22 @@ This table is ingested by the following connectors:
 
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
+| [Campaign with randomly named attachments](../content/microsoft-defender-xdr-campaign-with-randomly-named-attachments-25150085-015a-4673-9b67-bc6ad9475500-8c3fd9dd.md) |  |
+| [Email containing malware sent by an internal sender](../content/microsoft-defender-xdr-email-containing-malware-sent-by-an-internal-sender-07c85687-6dee-4266-9345-1e34de85d989-56ad4103.md) |  |
+| [Hunt for malicious attachments using external IOC source](../content/microsoft-defender-xdr-hunt-for-malicious-attachments-using-external-ioc-source-0da830c3-5d0e-4b98-bfa1-d5131a8d0ebe-4ace8da6.md) |  |
+| [Hunting for sender patterns](../content/microsoft-defender-xdr-hunting-for-sender-patterns-68aa199c-259b-4bb0-8e7a-8ed6f96c5525-4214a903.md) |  |
+| [JNLP-File-Attachment](../content/microsoft-defender-xdr-jnlp-file-attachment-b6392f39-a1f4-4ec8-8689-4cb9d28c295a-a5972f2c.md) |  |
 | [Potentially malicious svg file delivered to Inbox](../content/microsoft-defender-xdr-potentially-malicious-svg-file-delivered-to-inbox-1b56831b-3713-4c9c-ac75-a7e330623076-ce5f2d67.md) |  |
 
 **GitHub Only:**
 
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
-| [Campaign with randomly named attachments](../content/microsoft-defender-xdr-campaign-with-randomly-named-attachments-25150085-015a-4673-9b67-bc6ad9475500-8c3fd9dd.md) |  |
 | [Campaign with randomly named attachments](../content/github-only-campaign-with-randomly-named-attachments-25150085-015a-4673-9b67-bc6ad9475500-628a7be3.md) |  |
 | [Check for Maalware Baazar (abuse.ch) hashes in your mail flow](../content/github-only-check-for-maalware-baazar-abuse.ch-hashes-in-your-mail-flow-3dfabb54-3553-47cf-b734-5327e9133874-cb51ecac.md) |  |
-| [Email containing malware sent by an internal sender](../content/microsoft-defender-xdr-email-containing-malware-sent-by-an-internal-sender-07c85687-6dee-4266-9345-1e34de85d989-56ad4103.md) |  |
 | [Email containing malware sent by an internal sender](../content/github-only-email-containing-malware-sent-by-an-internal-sender-07c85687-6dee-4266-9345-1e34de85d989-81bd03ba.md) |  |
-| [Hunt for malicious attachments using external IOC source](../content/microsoft-defender-xdr-hunt-for-malicious-attachments-using-external-ioc-source-0da830c3-5d0e-4b98-bfa1-d5131a8d0ebe-4ace8da6.md) |  |
 | [Hunt for malicious attachments using external IOC source](../content/github-only-hunt-for-malicious-attachments-using-external-ioc-source-0da830c3-5d0e-4b98-bfa1-d5131a8d0ebe-c2233519.md) |  |
-| [Hunting for sender patterns](../content/microsoft-defender-xdr-hunting-for-sender-patterns-68aa199c-259b-4bb0-8e7a-8ed6f96c5525-4214a903.md) |  |
 | [Hunting for sender patterns](../content/github-only-hunting-for-sender-patterns-68aa199c-259b-4bb0-8e7a-8ed6f96c5525-a7084d35.md) |  |
-| [JNLP-File-Attachment](../content/microsoft-defender-xdr-jnlp-file-attachment-b6392f39-a1f4-4ec8-8689-4cb9d28c295a-a5972f2c.md) |  |
 | [JNLP-File-Attachment](../content/github-only-jnlp-file-attachment-b6392f39-a1f4-4ec8-8689-4cb9d28c295a-122fd663.md) |  |
 | [Potentially malicious svg file delivered to Inbox](../content/github-only-potentially-malicious-svg-file-delivered-to-inbox-ca777d68-fdd7-4f84-8c56-7c3af68f92d3-1859441b.md) |  |
 | [devices_with_vuln_and_users_received_payload](../content/github-only-devices-with-vuln-and-users-received-payload-fbcb7ff3-0d5a-4565-9caa-fc454138081f-1adec9cd.md) |  |
@@ -128,19 +127,19 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [MicrosoftDefenderForOffice365](../content/microsoft-defender-for-office-365-microsoftdefenderforoffice365-cc793056.md) |  |
 
-**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):** `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"`
 
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [ZeroTrustTIC3](../content/zerotrust-tic3.0-zerotrusttic3-75b06a8b.md) |  |
+| Workbook |
+|:-------------|
+| [ZeroTrustTIC3](../content/zerotrust-tic3.0-zerotrusttic3-75b06a8b.md) |
 
 **GitHub Only:**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [MicrosoftDefenderForOffice365](../content/github-only-microsoftdefenderforoffice365-a5892291.md) |  |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [PhishingAnalysis](../content/github-only-phishinganalysis-8b6323cf.md) |  |
+| [Microsoft Defender For Office 365](../content/github-only-microsoft-defender-for-office-365-aa35bdb1.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [Phishing Analysis](../content/github-only-phishing-analysis-655c2f62.md) |  |
 
 ### Defender Workbooks (2)
 
@@ -156,14 +155,28 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
 
-## Selection Criteria Summary (1 criteria, 1 total references)
+## Selection Criteria Summary (2 criteria, 2 total references)
 
-References by type: 0 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 2 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `SenderFromAddress == "MaliciousSender@example.com"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **1** | **0** | **0** | **1** |
+| `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **2** | **0** | **0** | **2** |
+
+### ActionType
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Add member to role` | - | 1 | - | - | **1** |
+| `Add user` | - | 1 | - | - | **1** |
+| `InteractiveLogon` | - | 1 | - | - | **1** |
+| `RemoteInteractiveLogon` | - | 1 | - | - | **1** |
+| `Reset user password` | - | 1 | - | - | **1** |
+| `ResourceAccess` | - | 1 | - | - | **1** |
+| `Sign-in` | - | 1 | - | - | **1** |
+| `Update user` | - | 1 | - | - | **1** |
 
 ### SenderFromAddress
 

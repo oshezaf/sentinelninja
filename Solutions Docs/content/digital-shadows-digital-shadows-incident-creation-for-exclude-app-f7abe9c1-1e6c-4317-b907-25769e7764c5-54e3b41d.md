@@ -35,7 +35,7 @@ This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`DigitalShadows_V2_CL`](../tables/digitalshadows-v2-cl.md) | ✓ | ✓ | ✓ |
+| [`DigitalShadows_V2_CL`](../tables/digitalshadows-v2-cl.md) | ? | ✓ | ? |
 
 ---
 

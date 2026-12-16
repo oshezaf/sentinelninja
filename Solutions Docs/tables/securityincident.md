@@ -31,7 +31,7 @@ Reference for SecurityIncident table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AdditionalData | dynamic | Additional data on the incident |
 | AlertIds | dynamic | The IDs of the alerts related to the incident |
 | BookmarkIds | dynamic | The IDs of the bookmarks related to the incident |
@@ -46,7 +46,7 @@ Reference for SecurityIncident table in Azure Monitor Logs.
 | FirstModifiedTime | datetime | Timestamp (UTC) of when the incident was first modified |
 | IncidentName | string | The resource name of the incident |
 | IncidentNumber | int | The sequential number of the incident |
-| IncidentUrl | string | The URI to open the incident in Microsoft Sentinel portal |
+| IncidentUrl | string | The URI to open the incident in Azure Sentinel portal |
 | Labels | dynamic | The labels added to the incident |
 | LastActivityTime | datetime | Timestamp (UTC) of when the last activity in the incident occurred |
 | LastModifiedTime | datetime | Timestamp (UTC) of when the incident was last modified |
@@ -56,7 +56,7 @@ Reference for SecurityIncident table in Azure Monitor Logs.
 | ProviderName | string | The name of the source provider that generated the incident |
 | RelatedAnalyticRuleIds | dynamic | The IDs of the Analytic rules associated with the incident |
 | Severity | string | The severity of the incident |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | Status | string | The status of the incident |
 | Tasks | dynamic | The tasks added to the incident |
 | TenantId | string | The Log Analytics workspace ID |
@@ -70,7 +70,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [SecurityIncident Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/securityincident)
 
-## Solutions (40)
+## Solutions (41)
 
 This table is used by the following solutions:
 
@@ -84,6 +84,7 @@ This table is used by the following solutions:
 - [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md)
 - [DORA Compliance](../solutions/dora-compliance.md)
 - [DPDP Compliance](../solutions/dpdp-compliance.md)
+- [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md)
 - [Elliot by Vision](../solutions/elliot-by-vision.md)
 - [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md)
 - [GreyNoiseThreatIntelligence](../solutions/greynoisethreatintelligence.md)
@@ -117,7 +118,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (100)
+## Content Items Using This Table (99)
 
 ### Analytic Rules (4)
 
@@ -154,7 +155,7 @@ This table is used by the following solutions:
 |:-------------|
 | [SOCRadar Incident Correlation](../content/socradar-socradar-incident-correlation-3a665ce4-b824-4a79-861b-c9f80ab4daba-143cdc23.md) |
 
-### Workbooks (69)
+### Workbooks (68)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
 
@@ -215,6 +216,12 @@ This table is used by the following solutions:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [DPDPCompliance](../content/dpdp-compliance-dpdpcompliance-18571e87.md) |  |
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSAThreatIntelligence](../content/dugganusa-threat-intelligence-dugganusathreatintelligence-9990ae2d.md) |  |
 
 **In solution [Elliot by Vision](../solutions/elliot-by-vision.md):** `Classification in "BenignPositive,FalsePositive,TruePositive"`<br>`Classification !in "TruePositive,BenignPositive,FalsePositive"`<br>`Title has_any "travel"`<br>`Title startswith "VH LAB"`<br>`Title startswith "VH TEST"`
 
@@ -400,25 +407,23 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AMAmigrationTracker](../content/github-only-amamigrationtracker-7a7462f4.md) |  |
-| [AdvancedWorkbookConcepts](../content/github-only-advancedworkbookconcepts-3495e806.md) |  |
-| [AnalyticsEfficiency](../content/github-only-analyticsefficiency-b881d5ae.md) |  |
-| [AnalyticsHealthAudit](../content/github-only-analyticshealthaudit-cb1c8682.md) |  |
-| [AnomaliesVisualization](../content/github-only-anomaliesvisualization-9d418617.md) |  |
-| [AnomalyData](../content/github-only-anomalydata-27a3f7c6.md) |  |
-| [AzureKeyVaultWorkbook](../content/github-only-azurekeyvaultworkbook-81485e59.md) |  |
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) |  |
-| [IncidentTasksWorkbook](../content/github-only-incidenttasksworkbook-b100c180.md) | `Owner == "Unassigned"`<br>`Owner != "Unassigned"`<br>`Tasks != "[]"` |
-| [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) |  |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) | `Classification in "BenignPositive,FalsePositive,TruePositive,Undetermined"` |
-| [OptimizationWorkbook](../content/github-only-optimizationworkbook-7387c8bb.md) | `ModifiedBy !has "automation"`<br>`ModifiedBy !has "automation rule"`<br>`ModifiedBy !has "playbook"`<br>`ModifiedBy has "automation"`<br>`ModifiedBy has_any "playbook"`<br>`Tasks != "[]"` |
-| [SecurityOperationsEfficiency](../content/github-only-securityoperationsefficiency-84293023.md) | `ModifiedBy !in "Alert Grouping,Fusion,Incident created from alert"` |
-| [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
-| [Sentinel_Central](../content/github-only-sentinel-central-2a36f7ae.md) |  |
-| [ThreatIntelligence](../content/github-only-threatintelligence-250cda74.md) |  |
-| [UserEntityBehaviorAnalytics](../content/github-only-userentitybehavioranalytics-2c986bb5.md) |  |
-| [User_Analytics_Workbook](../content/github-only-user-analytics-workbook-b95f3e5a.md) |  |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
+| [AMA migration tracker](../content/github-only-ama-migration-tracker-d81c8f00.md) |  |
+| [Advanced Workbook Concepts](../content/github-only-advanced-workbook-concepts-92a4c50b.md) |  |
+| [Analytics Efficiency](../content/github-only-analytics-efficiency-83fc3cb8.md) |  |
+| [Analytics Health & Audit](../content/github-only-analytics-health-&-audit-c03e6850.md) |  |
+| [Azure Key Vault Security](../content/github-only-azure-key-vault-security-eec4c183.md) |  |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) |  |
+| [Incident Tasks Workbook](../content/github-only-incident-tasks-workbook-66259c86.md) | `Owner == "Unassigned"`<br>`Owner != "Unassigned"`<br>`Tasks != "[]"` |
+| [Investigation Insights](../content/github-only-investigation-insights-d9dbec57.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) | `Classification in "BenignPositive,FalsePositive,TruePositive,Undetermined"` |
+| [Microsoft Sentinel Optimization Workbook](../content/github-only-microsoft-sentinel-optimization-workbook-4f8d9513.md) | `ModifiedBy !has "automation"`<br>`ModifiedBy !has "automation rule"`<br>`ModifiedBy !has "playbook"`<br>`ModifiedBy has "automation"`<br>`ModifiedBy has_any "playbook"`<br>`Tasks != "[]"` |
+| [Security Operations Efficiency](../content/github-only-security-operations-efficiency-416c43df.md) | `ModifiedBy !in "Alert Grouping,Fusion,Incident created from alert"` |
+| [Sentinel Central](../content/github-only-sentinel-central-1e8e85ae.md) |  |
+| [Sentinel Workspace Recon Tools](../content/github-only-sentinel-workspace-recon-tools-a6023dc5.md) |  |
+| [Threat Intelligence](../content/github-only-threat-intelligence-f4adda0b.md) |  |
+| [User Analytics](../content/github-only-user-analytics-431a02ba.md) |  |
+| [User And Entity Behavior Analytics](../content/github-only-user-and-entity-behavior-analytics-9461c470.md) |  |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) |  |
 
 ### Defender Workbooks (17)
 
@@ -514,15 +519,16 @@ This table is used by the following solutions:
 |:-------------|
 | [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |
 
-## Selection Criteria Summary (19 criteria, 24 total references)
+## Selection Criteria Summary (21 criteria, 28 total references)
 
-References by type: 0 connectors, 24 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 28 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `ModifiedBy !in "Alert Grouping,Fusion,Incident created from alert"` | - | 3 | - | - | **3** |
+| `ModifiedBy !in "Alert Grouping,Fusion,Incident created from alert"` | - | 4 | - | - | **4** |
 | `Classification in "BenignPositive,FalsePositive,TruePositive,Undetermined"`<br>`Severity == "High"`<br>`Title contains "PII"`<br>`Title contains "USB"`<br>`Title contains "access"`<br>`Title contains "account"`<br>`Title contains "backdoor"`<br>`Title contains "beacon"`<br>`Title contains "brute"`<br>`Title contains "c2"`<br>`Title contains "confidential"`<br>`Title contains "cred"`<br>`Title contains "data"`<br>`Title contains "deny"`<br>`Title contains "drive"`<br>`Title contains "execution"`<br>`Title contains "exfil"`<br>`Title contains "exploit"`<br>`Title contains "file"`<br>`Title contains "intellectual"`<br>`Title contains "leak"`<br>`Title contains "logon"`<br>`Title contains "loss"`<br>`Title contains "media"`<br>`Title contains "removable"`<br>`Title contains "restricted"`<br>`Title contains "sensitive"`<br>`Title contains "shared"`<br>`Title contains "sign"`<br>`Title contains "software"`<br>`Title contains "spill"`<br>`Title contains "storage"`<br>`Title contains "test"`<br>`Title contains "tool"`<br>`Title contains "trojan"`<br>`Title contains "usb"`<br>`Title contains "virus"`<br>`Title contains "ware"` | - | 2 | - | - | **2** |
 | `Classification == "TruePositive"` | - | 2 | - | - | **2** |
+| `Owner == "Unassigned"`<br>`Owner != "Unassigned"`<br>`Tasks != "[]"` | - | 2 | - | - | **2** |
 | `AdditionalData contains "Microsoft Defender for Endpoint"` | - | 2 | - | - | **2** |
 | `Labels has "SOCRadar"`<br>`Labels has "Synced"` | - | 1 | - | - | **1** |
 | `Title has_any "travel"` | - | 1 | - | - | **1** |
@@ -535,11 +541,12 @@ References by type: 0 connectors, 24 content items, 0 ASIM parsers, 0 other pars
 | `Classification in "BenignPositive,FalsePositive,TruePositive"`<br>`Classification has "IOC"`<br>`Classification has "IOPA"`<br>`Title !has "not blocked within"`<br>`Title !startswith "Malanta feed:"`<br>`Title has "Malanta"`<br>`Title startswith "Malanta"` | - | 1 | - | - | **1** |
 | `Severity in "High,Informational,Low,Medium"` | - | 1 | - | - | **1** |
 | `Comments !contains "Comment created from playbook"` | - | 1 | - | - | **1** |
-| `Owner == "Unassigned"`<br>`Owner != "Unassigned"`<br>`Tasks != "[]"` | - | 1 | - | - | **1** |
 | `ModifiedBy != "Incident created from alert"` | - | 1 | - | - | **1** |
 | `SourceSystem startswith "ThreatConnect-"` | - | 1 | - | - | **1** |
 | `Title contains "Critical"`<br>`Title contains "IPS"`<br>`Title contains "adopted"`<br>`Title contains "data connector"`<br>`Title contains "log shipping"`<br>`Title startswith "UniFi Site Manager"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **24** | **0** | **0** | **24** |
+| `Classification in "BenignPositive,FalsePositive,TruePositive,Undetermined"` | - | 1 | - | - | **1** |
+| `ModifiedBy !has "automation"`<br>`ModifiedBy !has "automation rule"`<br>`ModifiedBy !has "playbook"`<br>`ModifiedBy has "automation"`<br>`ModifiedBy has_any "playbook"`<br>`Tasks != "[]"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **28** | **0** | **0** | **28** |
 
 ### AdditionalData
 
@@ -596,10 +603,10 @@ References by type: 0 connectors, 24 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `TruePositive` | - | 6 | - | - | **6** |
-| `BenignPositive` | - | 4 | - | - | **4** |
-| `FalsePositive` | - | 4 | - | - | **4** |
-| `Undetermined` | - | 2 | - | - | **2** |
+| `TruePositive` | - | 7 | - | - | **7** |
+| `BenignPositive` | - | 5 | - | - | **5** |
+| `FalsePositive` | - | 5 | - | - | **5** |
+| `Undetermined` | - | 3 | - | - | **3** |
 | `!= TruePositive` | - | 1 | - | - | **1** |
 | `!= BenignPositive` | - | 1 | - | - | **1** |
 | `!= FalsePositive` | - | 1 | - | - | **1** |
@@ -623,17 +630,22 @@ References by type: 0 connectors, 24 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!= Incident created from alert` | - | 4 | - | - | **4** |
-| `!= Alert Grouping` | - | 3 | - | - | **3** |
-| `!= Fusion` | - | 3 | - | - | **3** |
+| `!= Incident created from alert` | - | 5 | - | - | **5** |
+| `!= Alert Grouping` | - | 4 | - | - | **4** |
+| `!= Fusion` | - | 4 | - | - | **4** |
 | `contains playbook - censys` | - | 1 | - | - | **1** |
+| `!has automation` | - | 1 | - | - | **1** |
+| `!has automation rule` | - | 1 | - | - | **1** |
+| `!has playbook` | - | 1 | - | - | **1** |
+| `has automation` | - | 1 | - | - | **1** |
+| `has_any playbook` | - | 1 | - | - | **1** |
 
 ### Owner
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Unassigned` | - | 1 | - | - | **1** |
-| `!= Unassigned` | - | 1 | - | - | **1** |
+| `Unassigned` | - | 2 | - | - | **2** |
+| `!= Unassigned` | - | 2 | - | - | **2** |
 
 ### Severity
 
@@ -654,7 +666,7 @@ References by type: 0 connectors, 24 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!= []` | - | 1 | - | - | **1** |
+| `!= []` | - | 3 | - | - | **3** |
 
 ### Title
 

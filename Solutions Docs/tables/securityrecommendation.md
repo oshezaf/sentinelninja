@@ -31,7 +31,7 @@ Reference for SecurityRecommendation table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AssessedResourceId | string |  |
 | Description | string |  |
 | DeviceId | string |  |
@@ -184,9 +184,9 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [ASC-ComplianceandProtection](../content/github-only-asc-complianceandprotection-70588a9c.md) | `RecommendationState contains "unhealthy"` |
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) | `RecommendationName == "File integrity monitoring should be enabled on machines"` |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `RecommendationName == "File integrity monitoring should be enabled on machines"` |
+| [ASC Compliance and Protection](../content/github-only-asc-compliance-and-protection-5bbbcf96.md) | `RecommendationState contains "unhealthy"` |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) | `RecommendationName == "File integrity monitoring should be enabled on machines"` |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) | `RecommendationName == "File integrity monitoring should be enabled on machines"` |
 
 ### Defender Workbooks (4)
 
@@ -214,9 +214,9 @@ This table is used by the following solutions:
 |:-------------|
 | [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |
 
-## Selection Criteria Summary (7 criteria, 26 total references)
+## Selection Criteria Summary (9 criteria, 29 total references)
 
-References by type: 0 connectors, 26 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 29 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -227,7 +227,9 @@ References by type: 0 connectors, 26 content items, 0 ASIM parsers, 0 other pars
 | `RecommendationDisplayName contains "AWS"`<br>`RecommendationDisplayName contains "Amazon"`<br>`RecommendationDisplayName contains "certificate"`<br>`RecommendationDisplayName contains "container"`<br>`RecommendationDisplayName contains "database"`<br>`RecommendationDisplayName contains "encrypt"`<br>`RecommendationDisplayName contains "endpoint protection"`<br>`RecommendationDisplayName contains "exploit"`<br>`RecommendationDisplayName contains "key"`<br>`RecommendationDisplayName contains "kube"`<br>`RecommendationDisplayName contains "pod"`<br>`RecommendationDisplayName contains "sql"`<br>`RecommendationDisplayName contains "vault"`<br>`RecommendationDisplayName contains "virus"`<br>`RecommendationDisplayName contains "vuln"`<br>`RecommendationDisplayName has "GCP"`<br>`RecommendationDisplayName has "Google"`<br>`RecommendationState in "Healthy,NotApplicable,Removed,Unhealthy"` | - | 2 | - | - | **2** |
 | `RecommendationDisplayName contains "TPM"`<br>`RecommendationState in "Healthy,Unhealthy"` | - | 2 | - | - | **2** |
 | `RecommendationDisplayName contains "JIT"`<br>`RecommendationDisplayName contains "Just"`<br>`RecommendationDisplayName contains "VPC"`<br>`RecommendationDisplayName contains "Web Application Firewall"`<br>`RecommendationDisplayName contains "account"`<br>`RecommendationDisplayName contains "adaptive"`<br>`RecommendationDisplayName contains "admin"`<br>`RecommendationDisplayName contains "application gateway"`<br>`RecommendationDisplayName contains "audit"`<br>`RecommendationDisplayName contains "authentication"`<br>`RecommendationDisplayName contains "authorized"`<br>`RecommendationDisplayName contains "automation"`<br>`RecommendationDisplayName contains "back"`<br>`RecommendationDisplayName contains "balance"`<br>`RecommendationDisplayName contains "cert"`<br>`RecommendationDisplayName contains "certificate"`<br>`RecommendationDisplayName contains "config"`<br>`RecommendationDisplayName contains "deception"`<br>`RecommendationDisplayName contains "defender"`<br>`RecommendationDisplayName contains "denial"`<br>`RecommendationDisplayName contains "disaster"`<br>`RecommendationDisplayName contains "dns"`<br>`RecommendationDisplayName contains "encrypt"`<br>`RecommendationDisplayName contains "endpoint protection"`<br>`RecommendationDisplayName contains "express"`<br>`RecommendationDisplayName contains "firewall"`<br>`RecommendationDisplayName contains "geo"`<br>`RecommendationDisplayName contains "guest"`<br>`RecommendationDisplayName contains "honey"`<br>`RecommendationDisplayName contains "identity"`<br>`RecommendationDisplayName contains "java"`<br>`RecommendationDisplayName contains "load"`<br>`RecommendationDisplayName contains "log"`<br>`RecommendationDisplayName contains "logic"`<br>`RecommendationDisplayName contains "malware"`<br>`RecommendationDisplayName contains "network access"`<br>`RecommendationDisplayName contains "network gateway"`<br>`RecommendationDisplayName contains "network security group"`<br>`RecommendationDisplayName contains "notification"`<br>`RecommendationDisplayName contains "password"`<br>`RecommendationDisplayName contains "patch"`<br>`RecommendationDisplayName contains "playbook"`<br>`RecommendationDisplayName contains "private"`<br>`RecommendationDisplayName contains "privilege"`<br>`RecommendationDisplayName contains "protected by Azure Firewall"`<br>`RecommendationDisplayName contains "proxy"`<br>`RecommendationDisplayName contains "recover"`<br>`RecommendationDisplayName contains "redundant"`<br>`RecommendationDisplayName contains "region"`<br>`RecommendationDisplayName contains "safe"`<br>`RecommendationDisplayName contains "scale"`<br>`RecommendationDisplayName contains "security group"`<br>`RecommendationDisplayName contains "segment"`<br>`RecommendationDisplayName contains "shared"`<br>`RecommendationDisplayName contains "subnet"`<br>`RecommendationDisplayName contains "update"`<br>`RecommendationDisplayName contains "upgrade"`<br>`RecommendationDisplayName contains "version"`<br>`RecommendationDisplayName contains "vpn"`<br>`RecommendationDisplayName contains "vuln"`<br>`RecommendationDisplayName contains "watcher"`<br>`RecommendationDisplayName contains "web apps"`<br>`RecommendationState in "Healthy,Unhealthy"` | - | 2 | - | - | **2** |
-| **Total** | **0** | **26** | **0** | **0** | **26** |
+| `RecommendationName == "File integrity monitoring should be enabled on machines"` | - | 2 | - | - | **2** |
+| `RecommendationState contains "unhealthy"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **29** | **0** | **0** | **29** |
 
 ### RecommendationDisplayName
 
@@ -345,6 +347,12 @@ References by type: 0 connectors, 26 content items, 0 ASIM parsers, 0 other pars
 | `contains watcher` | - | 2 | - | - | **2** |
 | `contains web apps` | - | 2 | - | - | **2** |
 
+### RecommendationName
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `File integrity monitoring should be enabled on machines` | - | 2 | - | - | **2** |
+
 ### RecommendationState
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
@@ -353,6 +361,7 @@ References by type: 0 connectors, 26 content items, 0 ASIM parsers, 0 other pars
 | `Unhealthy` | - | 24 | - | - | **24** |
 | `NotApplicable` | - | 5 | - | - | **5** |
 | `Removed` | - | 5 | - | - | **5** |
+| `contains unhealthy` | - | 1 | - | - | **1** |
 
 ---
 

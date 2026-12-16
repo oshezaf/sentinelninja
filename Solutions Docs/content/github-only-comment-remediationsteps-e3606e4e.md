@@ -14,6 +14,14 @@ authors: Jordan Ross and Nicholas DiCola
 | **Solution** | GitHub Only |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Playbooks/Comment-RemediationSteps/azuredeploy_alert.json) |
 
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Transformations | Ingestion API | Lake-Only |
+|:------|:---------------:|:-------------:|:---------:|
+| [`SecurityAlert`](../tables/securityalert.md) | ✓ | ✗ | ✓ |
+
 ## Logic App Connectors
 
 This playbook uses **2** Logic App connectors / built-in actions:

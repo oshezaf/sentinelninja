@@ -64,7 +64,7 @@ This solution includes **2 content item(s)** (1 in solution, 1 discovered 🔍):
 
 | Name | Tables Used |
 |:-----|:------------|
-| [OneIdentity](../content/oneidentity-oneidentity-732be1d3.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [One Identity](../content/oneidentity-one-identity-dd80e03d.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 
 ### Parsers
 

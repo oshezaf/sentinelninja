@@ -29,10 +29,10 @@ This content item queries data from the following tables:
 
 | Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
 |:------|:-------------|:---------------:|:-------------:|:---------:|
-| [`GuardicoreAgents_CL`](../tables/guardicoreagents-cl.md) |  | ✗ | ✓ | ✗ |
-| [`GuardicoreApplications_CL`](../tables/guardicoreapplications-cl.md) |  | ✗ | ✓ | ✗ |
-| [`GuardicoreAssets_CL`](../tables/guardicoreassets-cl.md) |  | ✗ | ✓ | ✗ |
-| [`GuardicorePolicyRules_CL`](../tables/guardicorepolicyrules-cl.md) |  | ✗ | ✓ | ✗ |
+| [`GuardicoreAgents_CL`](../tables/guardicoreagents-cl.md) |  | ? | ✓ | ? |
+| [`GuardicoreApplications_CL`](../tables/guardicoreapplications-cl.md) |  | ? | ✓ | ? |
+| [`GuardicoreAssets_CL`](../tables/guardicoreassets-cl.md) |  | ? | ✓ | ? |
+| [`GuardicorePolicyRules_CL`](../tables/guardicorepolicyrules-cl.md) |  | ? | ✓ | ? |
 
 ---
 

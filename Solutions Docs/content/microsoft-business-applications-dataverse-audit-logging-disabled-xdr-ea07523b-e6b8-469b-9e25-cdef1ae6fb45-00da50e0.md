@@ -6,7 +6,7 @@
 
 ---
 
-Identifies a change in system audit configuration whereby audit logging is turned off.
+Identifies a change in system audit configuration whereby audit logging is turned off. Additional coverage for explicit user access audit disable events is opt-in.
 
 | Attribute | Value |
 |:----------|:------|

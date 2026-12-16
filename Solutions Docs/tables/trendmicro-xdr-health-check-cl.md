@@ -53,7 +53,7 @@ Official Microsoft Learn documentation for field/column information:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [Data_Latency_Workbook](../content/github-only-data-latency-workbook-6c04e6e6.md) |  |
+| [Data Latency Workbook](../content/github-only-data-latency-workbook-16415617.md) |  |
 
 ---
 

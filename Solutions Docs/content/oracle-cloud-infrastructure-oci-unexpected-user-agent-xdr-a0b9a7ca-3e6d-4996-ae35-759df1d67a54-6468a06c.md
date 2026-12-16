@@ -13,7 +13,7 @@ Detects unexpected user agent strings.
 | **Type** | Defender Custom Detection |
 | **Solution** | [Oracle Cloud Infrastructure](../solutions/oracle-cloud-infrastructure.md) |
 | **ID** | `xdr-a0b9a7ca-3e6d-4996-ae35-759df1d67a54` |
-| **Content Version** | `3.1.0` |
+| **Content Version** | `3.1.2` |
 | **Schema Version** | `1.0.0` |
 | **Resource Type** | `Microsoft.Security/detectionRules` |
 | **API Version** | `2026-06-01-preview` |
@@ -24,7 +24,7 @@ Detects unexpected user agent strings.
 | **Kind** | CustomDetection |
 | **Tactics** | InitialAccess |
 | **Techniques** | T1190 |
-| **Required Connectors** | [OracleCloudInfrastructureLogsConnector](../connectors/oraclecloudinfrastructurelogsconnector.md) |
+| **Required Connectors** | [OracleCloudInfraConnector](../connectors/oraclecloudinfraconnector.md), [OracleCloudInfrastructureLogsConnector](../connectors/oraclecloudinfrastructurelogsconnector.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Oracle%20Cloud%20Infrastructure/XDR%20Detections/OCIUnexpectedUserAgent.yaml) |
 
 ## Content Provenance

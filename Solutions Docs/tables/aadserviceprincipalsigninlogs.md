@@ -33,11 +33,11 @@ Reference for AADServicePrincipalSignInLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AADTenantId | string | ID of the AAD tenant. |
 | Agent | string | Details of agentic sign-in. |
-| AppId | string | Unique GUID representing the app ID in the Microsoft Entra ID |
-| AppOwnerTenantId | string | The tenant identifier of the owenr of the application in Microsoft Entra ID |
+| AppId | string | Unique GUID representing the app ID in the Azure Active Directory |
+| AppOwnerTenantId | string | The tenant identifier of the owenr of the application in Azure Active Directory |
 | AuthenticationContextClassReferences | string | The authentication contexts of the sign-in |
 | AuthenticationProcessingDetails | string | Provides the details associated with authentication processor |
 | AutonomousSystemNumber | string | Autonomous System Number for the network. |
@@ -72,7 +72,7 @@ Reference for AADServicePrincipalSignInLogs table in Azure Monitor Logs.
 | ServicePrincipalId | string | ID of the service principal who initiated the sign-in |
 | ServicePrincipalName | string | Service Principal Name of the service principal who initiated the sign-in |
 | SessionId | string | Id of the session that was generated during the signIn. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The date and time of the event in UTC |
 | Type | string | The name of the table |
@@ -200,12 +200,12 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AADServicePrincipalSignInLogs](../content/github-only-aadserviceprincipalsigninlogs-7f958a93.md) | `ResultType == "0"`<br>`ResultType != "0"` |
-| [AIGovernance](../content/github-only-aigovernance-b2429b32.md) |  |
-| [AzureLogCoverage](../content/github-only-azurelogcoverage-05245bb5.md) |  |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
-| [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) |  |
+| [AAD Service Principal Sign In Logs](../content/github-only-aad-service-principal-sign-in-logs-761c3916.md) | `ResultType == "0"`<br>`ResultType != "0"` |
+| [AI Governance](../content/github-only-ai-governance-08f8560f.md) |  |
+| [Azure Log Coverage](../content/github-only-azure-log-coverage-8fd54311.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [Sentinel Workspace Recon Tools](../content/github-only-sentinel-workspace-recon-tools-a6023dc5.md) |  |
+| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) |  |
 
 ### Defender Workbooks (1)
 
@@ -223,16 +223,17 @@ This table is ingested by the following connectors:
 |:-------|:-------|:--------|:-------------------|
 | [ASimAuthenticationAADServicePrincipalSignInLogs](../asim/asimauthenticationaadserviceprincipalsigninlogs.md) | Authentication | Microsoft Entra ID |  |
 
-## Selection Criteria Summary (3 criteria, 3 total references)
+## Selection Criteria Summary (4 criteria, 4 total references)
 
-References by type: 0 connectors, 3 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 4 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `ResultType != "50126"` | - | 1 | - | - | **1** |
 | `ConditionalAccessStatus in "failure,notApplied"`<br>`ResultType in "0,Success"` | - | 1 | - | - | **1** |
 | `ResultType == "0"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **3** | **0** | **0** | **3** |
+| `ResultType == "0"`<br>`ResultType != "0"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **4** | **0** | **0** | **4** |
 
 ### ConditionalAccessStatus
 
@@ -245,9 +246,10 @@ References by type: 0 connectors, 3 content items, 0 ASIM parsers, 0 other parse
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `0` | - | 2 | - | - | **2** |
+| `0` | - | 3 | - | - | **3** |
 | `!= 50126` | - | 1 | - | - | **1** |
 | `Success` | - | 1 | - | - | **1** |
+| `!= 0` | - | 1 | - | - | **1** |
 
 ---
 

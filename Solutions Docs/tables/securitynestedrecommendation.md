@@ -31,7 +31,7 @@ Reference for SecurityNestedRecommendation table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AdditionalData | dynamic | Additional details of the sub-assessment |
@@ -54,7 +54,7 @@ Reference for SecurityNestedRecommendation table in Azure Monitor Logs.
 | ResourceDetails | dynamic | Details of the resource that was assessed |
 | ResourceGroup | string | Resource group name |
 | ResourceProviderType | string | Resource provider type of the assessed resource |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | SubAssessmentTimeGeneration | datetime | The date and time the sub-assessment was generated |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The date and time the sub-assessment was exported |
@@ -78,7 +78,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (9)
+## Content Items Using This Table (8)
 
 ### Analytic Rules (2)
 
@@ -102,7 +102,7 @@ This table is used by the following solutions:
 |:-------------|
 | [Vulnerable Machines related to log4j CVE-2021-44228](../content/apache-log4j-vulnerability-detection-vulnerable-machines-related-to-log4j-cve-2021-44228-xdr-3d71fc38-f249-454e-8479-0a358382ef9a-a0abc07b.md) |
 
-### Workbooks (5)
+### Workbooks (4)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):** `RemediationDescription has "CVE-2021-44228"`
 
@@ -126,8 +126,7 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [Log4jPostCompromiseHunting](../content/github-only-log4jpostcompromisehunting-7193cd47.md) | `RemediationDescription has "CVE-2021-44228"` |
-| [MicrosoftSecurityLicenseUtilization](../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.md) |  |
+| [Microsoft Security Feature & Telemetry Utilization](../content/github-only-microsoft-security-feature-&-telemetry-utilization-6e7bf37f.md) |  |
 
 ### Defender Workbooks (1)
 

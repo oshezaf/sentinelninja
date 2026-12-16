@@ -83,7 +83,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">_ResourceId</td>
@@ -118,7 +118,7 @@
 <tr>
   <td style="text-align:left">CounterPath</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Full path of the counter in the form &amp;lt;Computer&gt;\ObjectName(InstanceName)\CounterName.</td>
+  <td style="text-align:left">Full path of the counter in the form &lt;Computer&gt;\ObjectName(InstanceName)\CounterName.</td>
 </tr>
 <tr>
   <td style="text-align:left">CounterValue</td>
@@ -153,7 +153,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">StandardDeviation</td>
@@ -185,8 +185,8 @@
 <li><a href="../solutions/soc-handbook.html">SOC Handbook</a></li>
 </ul>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (7)</h2>
-<h3 id="workbooks">Workbooks (7)</h3>
+<h2 id="content-items-using-this-table">Content Items Using This Table (4)</h2>
+<h3 id="workbooks">Workbooks (4)</h3>
 <p><strong>In solution <a href="../solutions/barracuda-cloudgen-firewall.html">Barracuda CloudGen Firewall</a>:</strong> <code>InstanceName == &quot;BNGF&quot;</code><br><code>ObjectName == &quot;Connections_New&quot;</code></p>
 <table>
 <thead>
@@ -228,30 +228,16 @@
 </tr>
 </tbody>
 </table>
-<p><strong>GitHub Only:</strong></p>
+<p><strong>GitHub Only:</strong> <code>CounterName in &quot;Available MBytes,Available MBytes Memory,Free Megabytes&quot;</code></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Workbook</th>
-  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-barracuda-84e65401.html">Barracuda</a></td>
-  <td style="text-align:left"><code>InstanceName == &quot;BNGF&quot;</code><br><code>ObjectName == &quot;Connections_New&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-datacollectionhealthmonitoring-360bf8be.html">DataCollectionHealthMonitoring</a></td>
-  <td style="text-align:left"><code>CounterName in &quot;Available MBytes,Available MBytes Memory,Free Megabytes&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-forcepointngfwadvanced-901d419d.html">ForcepointNGFWAdvanced</a></td>
-  <td style="text-align:left"><code>CounterName contains &quot;Processor Time&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-securitystatus-c79b09ad.html">SecurityStatus</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><a href="../content/github-only-data-collection-health-monitoring-e5a2d0d4.html">Data collection health monitoring</a></td>
 </tr>
 </tbody>
 </table>
@@ -269,8 +255,8 @@
 <li><code>microsoft.azurestackhci/clusters</code></li>
 <li><code>microsoft.hybridcontainerservice/provisionedclusters</code></li>
 </ul>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (2 criteria, 2 total references)</h2>
-<p>References by type: 0 connectors, 2 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (3 criteria, 3 total references)</h2>
+<p>References by type: 0 connectors, 3 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -300,12 +286,20 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>CounterName in &quot;Available MBytes,Available MBytes Memory,Free Megabytes&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 </tbody>
 </table>
@@ -324,6 +318,30 @@
 <tbody>
 <tr>
   <td style="text-align:left"><code>contains Processor Time</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Available MBytes</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Available MBytes Memory</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Free Megabytes</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

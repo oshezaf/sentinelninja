@@ -35,7 +35,7 @@ Reference for SecurityEvent table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AccessMask | string | Hexadecimal mask for the requested or performed operation. |
@@ -206,10 +206,10 @@ Reference for SecurityEvent table in Azure Monitor Logs.
 | ServiceType | string | Indicates the type of service that was registered with the Service Control Manager. |
 | SessionName | string | The name of the session to which the user was reconnected. |
 | ShareLocalPath | string | The local path of accessed network share. |
-| ShareName | string | The name of accessed network share. The format is: \\*\SHARE_NAME. |
+| ShareName | string | The name of accessed network share. The format is: \*\SHARE_NAME. |
 | SidHistory | string | Contains previous SIDs used for the object if the object was moved from another domain. |
 | SourceComputerId | string | Unique identifier assigned to each computer in a Windows domain. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | Status | string | The reason why logon failed. For this event, it typically has '0xC0000234' value. The most common status codes are listed in Table 12. Windows logon status codes. |
 | StorageAccount | string | Sets the storage account access key. |
 | SubcategoryGuid | string | The unique GUID of changed subcategory. |
@@ -251,10 +251,10 @@ Reference for SecurityEvent table in Azure Monitor Logs.
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The time stamp when the event was generated on the computer. |
 | TokenElevationType | string | Type of token that was assigned to a new process in accordance with User Account Control Policy. |
-| TransmittedServices | string | The list of transmitted services. Transmitted services are populated if the logon was a result of a S4U (Service For User) logon process. S4U is a Microsoft extension to the Kerberos Protocol to allow an application service to obtain a Kerberos service ticket on behalf of a user - most commonly done by a front-end website to access an internal resource on behalf of a user. For more information about S4U, see https://msdn.microsoft.com/library/cc246072.aspx. |
+| TransmittedServices | string | The list of transmitted services. Transmitted services are populated if the logon was a result of a S4U (Service For User) logon process. S4U is a Microsoft extension to the Kerberos Protocol to allow an application service to obtain a Kerberos service ticket on behalf of a user - most commonly done by a front-end website to access an internal resource on behalf of a user. For more information about S4U, seehttps://msdn.microsoft.com/library/cc246072.aspx. |
 | Type | string | The name of the table |
 | UserAccountControl | string | Shows the list of changes in userAccountControl attribute. You will see a line of text for each change. |
-| UserParameters | string | If you change any setting using Active Directory Users and Computers management console in Dial-in tab of user's account properties, then you will see &lt;value changed, but not displayed&gt; in this field. For local accounts, this field is not applicable and always has &lt;value not set&gt; value. |
+| UserParameters | string | If you change any setting using Active Directory Users and Computers management console in Dial-in tab of user's account properties, then you will see <value changed, but not displayed> in this field. For local accounts, this field is not applicable and always has <value not set> value. |
 | UserPrincipalName | string | Internet-style login name for the account, based on the Internet standard RFC 822. By convention this should map to the account's email name. |
 | UserWorkstations | string | Contains the list of NetBIOS or DNS names of the computers from which the user can logon. Each computer name is separated by a comma. The name of a computer is the sAMAccountName property of a computer object. |
 | VendorIds | string | 'Hardware Ids' attribute of device. To see device properties, start Device Manager, open specific device properties, and click 'Details'. |
@@ -269,7 +269,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [SecurityEvent Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/securityevent)
 
-## Solutions (36)
+## Solutions (37)
 
 This table is used by the following solutions:
 
@@ -280,6 +280,7 @@ This table is used by the following solutions:
 - [Cyborg Security HUNTER](../solutions/cyborg-security-hunter.md)
 - [DPDP Compliance](../solutions/dpdp-compliance.md)
 - [Dev 0270 Detection and Hunting](../solutions/dev-0270-detection-and-hunting.md)
+- [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md)
 - [EatonForeseer](../solutions/eatonforeseer.md)
 - [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md)
 - [FalconFriday](../solutions/falconfriday.md)
@@ -328,7 +329,7 @@ This table is ingested by the following connectors:
 
 ## Content Items Using This Table (343)
 
-### Analytic Rules (109)
+### Analytic Rules (110)
 
 **In solution [Attacker Tools Threat Protection Essentials](../solutions/attacker-tools-threat-protection-essentials.md):**
 
@@ -345,6 +346,12 @@ This table is ingested by the following connectors:
 | [Dev-0270 Malicious Powershell usage](../content/dev-0270-detection-and-hunting-dev-0270-malicious-powershell-usage-422ca2bf-598b-4872-82bb-5f7e8fa731e7-02bc41bc.md) |  |
 | [Dev-0270 Registry IOC - September 2022](../content/dev-0270-detection-and-hunting-dev-0270-registry-ioc-september-2022-2566e99f-ad0f-472a-b9ac-d3899c9283e6-d97be37a.md) |  |
 | [Dev-0270 WMIC  Discovery](../content/dev-0270-detection-and-hunting-dev-0270-wmic-discovery-6b652b4f-9810-4eec-9027-7aa88ce4db23-8289b5fe.md) |  |
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSA - key-shaped secret written to your logs](../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secret-written-to-your-logs-67dbf549-159a-45b8-bbec-ab719f890544-819a4759.md) |  |
 
 **In solution [EatonForeseer](../solutions/eatonforeseer.md):** `AccountType == "User"`<br>`EventID in "4624,4625,4634,4647,4648,4675"`
 
@@ -628,7 +635,7 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Zinc Actor IOCs files - October 2022](../content/zinc-open-source-zinc-actor-iocs-files-october-2022-xdr-9a7f6651-801b-491c-a548-8b454b356eaa-27ea97c7.md) |  |
 
-### Hunting Queries (117)
+### Hunting Queries (118)
 
 **In solution [Attacker Tools Threat Protection Essentials](../solutions/attacker-tools-threat-protection-essentials.md):**
 
@@ -650,6 +657,12 @@ This table is ingested by the following connectors:
 | [Prohibited Applications Spawning cmd.exe or powershell.exe](../content/cyborg-security-hunter-prohibited-applications-spawning-cmd.exe-or-powershell.exe-fc36d683-385a-4ec2-842d-2982dbed97a4-e72a0598.md) | `NewProcessName has_any "cmd.exe"`<br>`NewProcessName has_any "winword.exe"` |
 | [Proxy VBScript Execution via CurrentVersion Registry Key](../content/cyborg-security-hunter-proxy-vbscript-execution-via-currentversion-registry-key-3ac1e703-3ed0-45e1-ae1d-0fa60baf99fb-df6259d3.md) | `CommandLine contains "\\Microsoft\\Windows\\CurrentVersion"`<br>`CommandLine has_all "Execute"`<br>`CommandLine has_all "vbscript"`<br>`Process has_any "cmd.exe"` |
 | [Rundll32 or cmd Executing Application from Explorer - Potential Malware Execution Chain](../content/cyborg-security-hunter-rundll32-or-cmd-executing-application-from-explorer-potential-malware-execution-c-3bc6e8ef-9e08-4626-89e9-fda87866cc82-3815ee01.md) | `CommandLine has "cmd.exe"`<br>`CommandLine has_any ",.dll"`<br>`CommandLine has_any "explorer"`<br>`CommandLine matchesregex "\\/[Cc] +[Ss][Tt][Aa][Rr][Tt].*\\.exe"`<br>`ParentProcessName has "explorer.exe"`<br>`Process has_any "wscript.exe"` |
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSA - key-shaped secrets already in your logs (30-day sweep)](../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secrets-already-in-your-logs-30-day-sweep-9eb2060f-fcd7-4e1e-b779-07a69e7a458c-0dd6ba9f.md) |  |
 
 **In solution [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md):**
 
@@ -757,6 +770,7 @@ This table is ingested by the following connectors:
 | [Rare Process Path](../content/windows-security-events-rare-process-path-0ff22697-dc58-4623-b844-a767629840cd-668afb9c.md) | `EventID == "4688"` |
 | [Rare Processes Run by Service Accounts](../content/windows-security-events-rare-processes-run-by-service-accounts-af02987c-949d-47d5-b0ae-64d8e1b674e2-173a9ff0.md) | `EventID in "4624,4688"` |
 | [Remote Task Creation/Update using Schtasks Process](../content/windows-security-events-remote-task-creation-update-using-schtasks-process-1e4a5be3-4a60-4099-b286-2d3642575889-38edc3ad.md) | `CommandLine has "/s"`<br>`EventID == "4688"`<br>`NewProcessName == "C:\\Windows\\System32\\schtasks.exe"` |
+| [Summary of failed user logons by reason of failure](../content/windows-security-events-summary-of-failed-user-logons-by-reason-of-failure-e7642e6e-cf27-46ec-a4b9-e4475228fead-bc8b05cf.md) | `EventID == "4740"` |
 | [Summary of user logons by logon type](../content/windows-security-events-summary-of-user-logons-by-logon-type-d0f13bb9-e713-4f89-b610-1806326a1dea-12378152.md) | `AccountType == "User"`<br>`EventID in "4624,4625"` |
 | [Summary of users created using uncommon/undocumented commandline switches](../content/windows-security-events-summary-of-users-created-using-uncommon-undocumented-commandline-switches-5e76eaf9-79a7-448c-bace-28e5b53b8396-824f28e4.md) | `EventID == "4688"` |
 | [Suspected LSASS Dump](../content/windows-security-events-suspected-lsass-dump-58fe8fc8-54fa-48cd-bac3-197f8d862429-8666c9e8.md) | `CommandLine has_all "procdump"`<br>`CommandLine has_all "rundll32"`<br>`EventID == "4688"` |
@@ -798,11 +812,10 @@ This table is ingested by the following connectors:
 | [Rare firewall rule changes using netsh](../content/github-only-rare-firewall-rule-changes-using-netsh-3dc5dc8b-160b-407e-9925-24a91e3599df-309055ae.md) | `AccountType != "Machine"`<br>`CommandLine has_all "advfirewall"`<br>`EventID == "1"`<br>`Process == "netsh.exe"` |
 | [Recon Activity with Interactive Logon Correlation](../content/github-only-recon-activity-with-interactive-logon-correlation-346d36c9-2e79-4d8f-8c14-1eef73d38737-430a32b6.md) | `EventID == "4624"`<br>`LogonType == "10"` |
 | [Remote Task Creation/Update using Schtasks Process](../content/github-only-remote-task-creation-update-using-schtasks-process-9a5f5afa-8d85-11ec-b909-0242ac120002-98b45ded.md) | `CommandLine has "/s"`<br>`EventID == "4688"`<br>`NewProcessName == "C:\\Windows\\System32\\schtasks.exe"` |
-| [Summary of failed user logons by reason of failure](../content/windows-security-events-summary-of-failed-user-logons-by-reason-of-failure-e7642e6e-cf27-46ec-a4b9-e4475228fead-bc8b05cf.md) | `EventID == "4740"` |
 | [Suspicious command line tokens in LolBins or LolScripts](../content/github-only-suspicious-command-line-tokens-in-lolbins-or-lolscripts-4a6030de-c11c-4206-b4ea-cd005ebf80a2-42ab652c.md) | `EventID == "4688"`<br>`SubjectUserName != "SYSTEM"`<br>`SubjectUserName !endswith "$"` |
 | [Users Opening and Reading the Local Device Identity Key](../content/github-only-users-opening-and-reading-the-local-device-identity-key-9feddda0-6f46-43b4-a54f-5921e2b136b8-8ee3fb2f.md) | `Activity == "5058 - Key file operation."` |
 
-### Workbooks (45)
+### Workbooks (43)
 
 **In solution [AzureSecurityBenchmark](../solutions/azuresecuritybenchmark.md):** `Account !contains "ANONYMOUS LOGON"`<br>`AuthenticationPackageName == "NTLM"`<br>`EventID in "2889,3000,4624,4768,4769,4776"`<br>`LmPackageName == "NTLM V1"`<br>`PackageName contains "WDigest"`
 
@@ -927,28 +940,26 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AMAmigrationTracker](../content/github-only-amamigrationtracker-7a7462f4.md) |  |
-| [AdvancedWorkbookConcepts](../content/github-only-advancedworkbookconcepts-3495e806.md) |  |
-| [DCR-Toolkit](../content/github-only-dcr-toolkit-37d84106.md) | `EventID == "and test !has"` |
-| [DataCollectionHealthMonitoring](../content/github-only-datacollectionhealthmonitoring-360bf8be.md) |  |
-| [Data_Latency_Workbook](../content/github-only-data-latency-workbook-6c04e6e6.md) |  |
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) |  |
-| [EventAnalyzer](../content/github-only-eventanalyzer-fed80a16.md) | `EventID in "4656,4657,4658,4660,4661,4663,4664,4670,4671,4673,4674,4690,4691,4698,4699,4700,4701,4702,4715,4719,4817,4902,4904,4905,4906,4907,4908,4912,4985,5031,5039,5051,5140,5142,5143,5144,5148,5149,5150,5151,5154,5155,5156,5157,5158,5159,5168,5888,5889,5890"` |
-| [ExchangeCompromiseHunting](../content/github-only-exchangecompromisehunting-4fe3c3f0.md) | `AccessMask in "0x10,0x100,0x2,0x4"`<br>`CommandLine contains "-e"`<br>`CommandLine has "$client = New-Object System.Net.Sockets.TCPClient"`<br>`CommandLine has "https://raw.githubusercontent.com/besimorhino/powercat/master/powercat.ps1"`<br>`EventID in "3,4663,4688,5136"`<br>`ParentProcessName has_any "umworkerprocess.exe"`<br>`Process in "powershell.exe,powershell_ise.exe"`<br>`Process has_any "cmd.exe"`<br>`Process has_any "powershell.exe"`<br>`Process has_any "umworkerprocess.exe"` |
-| [IdentityAndAccess](../content/github-only-identityandaccess-c7aa136c.md) | `Process != "-"` |
-| [InsecureProtocols](../content/github-only-insecureprotocols-bd42e6f8.md) | `Account !contains "ANONYMOUS LOGON"`<br>`AuthenticationPackageName == "NTLM"`<br>`EventID in "2889,3000,4624,4768,4769,4776,5827,5828,5829,5830,5831"`<br>`LmPackageName == "NTLM V1"`<br>`PackageName contains "WDigest"` |
-| [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) | `AccountType != "Computer"`<br>`AccountType != "Machine"`<br>`ErrorCode == "500121"`<br>`EventID in "1102,4624,4625,4688,4719,4720,4723,4724,4768,4771,4776"`<br>`TargetAccount !contains "NT AUTHORITY"`<br>`TargetAccount !endswith "$"` |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [SecurityStatus](../content/github-only-securitystatus-c79b09ad.md) |  |
-| [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
-| [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) | `CommandLine !contains "|"`<br>`CommandLine has "$true"`<br>`CommandLine has "-mx9"`<br>`CommandLine has "/IM"`<br>`CommandLine has "Set-MpPreference"`<br>`CommandLine has "Start"`<br>`CommandLine has "config"`<br>`CommandLine has "start"`<br>`CommandLine matchesregex "rundll32\\s+c\\:\\\\windows\\\\[a-zA-Z0-9\\.]*\\\\[a-zA-Z0-9\\\\\\.]*\\.dll\\s+[a-zA-Z_]{3,}"`<br>`ErrorCode == "0"`<br>`EventID in "17,18,4624,4662,4670,4688,5145,87"`<br>`LogonType == "10"`<br>`MandatoryLabel in "S-1-16-12288,S-1-16-16384"`<br>`NewProcessName == "c:\\windows\\syswow64\
+| [AMA migration tracker](../content/github-only-ama-migration-tracker-d81c8f00.md) |  |
+| [Advanced Workbook Concepts](../content/github-only-advanced-workbook-concepts-92a4c50b.md) |  |
+| [Data Collection Rule Toolkit](../content/github-only-data-collection-rule-toolkit-cf66aa03.md) | `EventID == "and test !has"` |
+| [Data Latency Workbook](../content/github-only-data-latency-workbook-16415617.md) |  |
+| [Data collection health monitoring](../content/github-only-data-collection-health-monitoring-e5a2d0d4.md) |  |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) |  |
+| [Event Analyzer](../content/github-only-event-analyzer-ecaa12c9.md) | `EventID in "4656,4657,4658,4660,4661,4663,4664,4670,4671,4673,4674,4690,4691,4698,4699,4700,4701,4702,4715,4719,4817,4902,4904,4905,4906,4907,4908,4912,4985,5031,5039,5051,5140,5142,5143,5144,5148,5149,5150,5151,5154,5155,5156,5157,5158,5159,5168,5888,5889,5890"` |
+| [Exchange Compromise Hunting](../content/github-only-exchange-compromise-hunting-5788af99.md) | `AccessMask in "0x10,0x100,0x2,0x4"`<br>`CommandLine contains "-e"`<br>`CommandLine has "$client = New-Object System.Net.Sockets.TCPClient"`<br>`CommandLine has "https://raw.githubusercontent.com/besimorhino/powercat/master/powercat.ps1"`<br>`EventID in "3,4663,4688,5136"`<br>`ParentProcessName has_any "umworkerprocess.exe"`<br>`Process in "powershell.exe,powershell_ise.exe"`<br>`Process has_any "cmd.exe"`<br>`Process has_any "powershell.exe"`<br>`Process has_any "umworkerprocess.exe"` |
+| [Identity & Access](../content/github-only-identity-&-access-695901e1.md) | `Process != "-"` |
+| [Insecure Protocols](../content/github-only-insecure-protocols-c9781489.md) | `Account !contains "ANONYMOUS LOGON"`<br>`AuthenticationPackageName == "NTLM"`<br>`EventID in "2889,3000,4624,4768,4769,4776,5827,5828,5829,5830,5831"`<br>`LmPackageName == "NTLM V1"`<br>`PackageName contains "WDigest"` |
+| [Investigation Insights](../content/github-only-investigation-insights-d9dbec57.md) | `AccountType != "Computer"`<br>`AccountType != "Machine"`<br>`ErrorCode == "500121"`<br>`EventID in "1102,4624,4625,4688,4719,4720,4723,4724,4768,4771,4776"`<br>`TargetAccount !contains "NT AUTHORITY"`<br>`TargetAccount !endswith "$"` |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [Sentinel Workspace Recon Tools](../content/github-only-sentinel-workspace-recon-tools-a6023dc5.md) |  |
+| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) | `CommandLine !contains "|"`<br>`CommandLine has "$true"`<br>`CommandLine has "-mx9"`<br>`CommandLine has "/IM"`<br>`CommandLine has "Set-MpPreference"`<br>`CommandLine has "Start"`<br>`CommandLine has "config"`<br>`CommandLine has "start"`<br>`CommandLine matchesregex "rundll32\\s+c\\:\\\\windows\\\\[a-zA-Z0-9\\.]*\\\\[a-zA-Z0-9\\\\\\.]*\\.dll\\s+[a-zA-Z_]{3,}"`<br>`ErrorCode == "0"`<br>`EventID in "17,18,4624,4662,4670,4688,5145,87"`<br>`LogonType == "10"`<br>`MandatoryLabel in "S-1-16-12288,S-1-16-16384"`<br>`NewProcessName == "c:\\windows\\syswow64\
 etsetupsvc.dll"`<br>`NewProcessName has "SolarWinds"`<br>`ObjectName contains "<GUID of ADFS Policy Store DKM Group object"`<br>`ObjectServer == "DS"`<br>`ObjectType == "Key"`<br>`ObjectType contains "5cb41ed0-0e4c-11d0-a286-00aa003049e2"`<br>`OperationType == "Object Access"`<br>`Process in "dllhost.exe,rundll32.exe"`<br>`Properties contains "8d3bca50-1d7e-11d0-a081-00aa006c33ed"`<br>`RelativeTargetName contains "583da945-62af-10e8-4902-a8f205c72b2e"` |
-| [SysmonThreatHunting](../content/github-only-sysmonthreathunting-ea4856c6.md) | `EventID in "1,10,11,12,13,17,18,22,3,4624,4625,4720,4722,4723,4724,4725,4726,4728,4729,4732,4733,4738,4740,4746,4747,4751,4752,4756,4761,4762,4767,4771,4781,7,8"` |
-| [WindowsAuditChecker](../content/github-only-windowsauditchecker-d8c63df2.md) | `EventID in "4624,4625,4768,4769,4771"` |
-| [WindowsFirewall](../content/github-only-windowsfirewall-e0440cb8.md) | `AccountType == "User"`<br>`EventID in "4624,4625"`<br>`LogonType == "10"` |
-| [WindowsFirewallViaAMA](../content/github-only-windowsfirewallviaama-c6e9060b.md) | `AccountType == "User"`<br>`EventID in "4624,4625"`<br>`LogonType == "10"` |
-| [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) | `NewUacValue != "-"` |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
+| [Sysmon Threat Hunting](../content/github-only-sysmon-threat-hunting-e3d95778.md) | `EventID in "1,10,11,12,13,17,18,22,3,4624,4625,4720,4722,4723,4724,4725,4726,4728,4729,4732,4733,4738,4740,4746,4747,4751,4752,4756,4761,4762,4767,4771,4781,7,8"` |
+| [Windows Audit Checker](../content/github-only-windows-audit-checker-d7c55e32.md) | `EventID in "4624,4625,4768,4769,4771"` |
+| [Windows Firewall via AMA](../content/github-only-windows-firewall-via-ama-1497e7c2.md) | `AccountType == "User"`<br>`EventID in "4624,4625"`<br>`LogonType == "10"` |
+| [Workspace Usage Report](../content/github-only-workspace-usage-report-bc24c7df.md) | `NewUacValue != "-"` |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) |  |
 
 ### Defender Workbooks (15)
 
@@ -1067,9 +1078,9 @@ This table collects data from the following Azure resource types:
 - `microsoft.scvmm/virtualmachines`
 - `microsoft.compute/virtualmachinescalesets`
 
-## Selection Criteria Summary (133 criteria, 238 total references)
+## Selection Criteria Summary (140 criteria, 249 total references)
 
-References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other parsers.
+References by type: 1 connectors, 242 content items, 5 ASIM parsers, 1 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -1083,6 +1094,9 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 | `AccountType == "User"`<br>`EventID == "4625"` | - | 3 | - | - | **3** |
 | `EventID == "4657"` | - | 3 | - | - | **3** |
 | `EventID == "4740"` | - | 3 | - | - | **3** |
+| `AccountType == "User"`<br>`EventID in "4624,4625"`<br>`LogonType == "10"` | - | 3 | - | - | **3** |
+| `EventID in "4656,4657,4658,4660,4661,4663,4664,4670,4671,4673,4674,4690,4691,4698,4699,4700,4701,4702,4715,4719,4817,4902,4904,4905,4906,4907,4908,4912,4985,5031,5039,5051,5140,5142,5143,5144,5148,5149,5150,5151,5154,5155,5156,5157,5158,5159,5168,5888,5889,5890"` | - | 3 | - | - | **3** |
+| `Process != "-"` | - | 3 | - | - | **3** |
 | `AccountType == "User"`<br>`EventID in "4624,4625,4634,4647,4648,4675"` | - | 2 | - | - | **2** |
 | `EventID in "4624,4625"`<br>`LogonType == "10"` | - | 2 | - | - | **2** |
 | `EventSourceName == "Microsoft-Windows-Eventlog"` | - | 2 | - | - | **2** |
@@ -1117,10 +1131,8 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 | `AccountType == "User"`<br>`EventID in "4624,4625,4634,4647,4648,4675"`<br>`Process != "-"` | - | 2 | - | - | **2** |
 | `ErrorCode == "50126"`<br>`EventID in "4723,4724"` | - | 2 | - | - | **2** |
 | `Activity has "privileged"`<br>`Activity has_any "An account failed to log on"`<br>`SubjectUserName !has "$"` | - | 2 | - | - | **2** |
+| `AccountType != "Computer"`<br>`AccountType != "Machine"`<br>`ErrorCode == "500121"`<br>`EventID in "1102,4624,4625,4688,4719,4720,4723,4724,4768,4771,4776"`<br>`TargetAccount !contains "NT AUTHORITY"`<br>`TargetAccount !endswith "$"` | - | 2 | - | - | **2** |
 | `EventID in "1100,1102,1104,1240,1241,1242,4656,4657,4660,4663,4670,4688,4719,4720,4726,4732,4739,4754,4907"`<br>`ObjectName has_any "xlsx"` | - | 2 | - | - | **2** |
-| `AccountType == "User"`<br>`EventID in "4624,4625"`<br>`LogonType == "10"` | - | 2 | - | - | **2** |
-| `EventID in "4656,4657,4658,4660,4661,4663,4664,4670,4671,4673,4674,4690,4691,4698,4699,4700,4701,4702,4715,4719,4817,4902,4904,4905,4906,4907,4908,4912,4985,5031,5039,5051,5140,5142,5143,5144,5148,5149,5150,5151,5154,5155,5156,5157,5158,5159,5168,5888,5889,5890"` | - | 2 | - | - | **2** |
-| `Process != "-"` | - | 2 | - | - | **2** |
 | `Computer contains "<YOUR CA MACHINE NAME>"`<br>`EventID == "5058"` | - | 1 | - | - | **1** |
 | `Computer contains "<YOUR CA MACHINE NAME>"`<br>`EventID == "5059"` | - | 1 | - | - | **1** |
 | `EventID == "4768"` | - | 1 | - | - | **1** |
@@ -1201,36 +1213,43 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 | `Account !contains "ANONYMOUS LOGON"`<br>`AuthenticationPackageName == "NTLM"`<br>`EventID in "2889,3000,4624,4768,4769,4776"`<br>`LmPackageName == "NTLM V1"`<br>`PackageName contains "WDigest"` | - | 1 | - | - | **1** |
 | `EventID in "4624,4720,4722,4724,4725,4726,7036"` | - | 1 | - | - | **1** |
 | `ClassName == "group"`<br>`ClassName != "dnsNode"`<br>`EventID in "20000,20002,20012,9208,9211,9212"`<br>`EventSourceName in "Semperis-DSP-Notifications,Semperis-DSP-Security,Semperis-Operation-Log"` | - | 1 | - | - | **1** |
-| `AccountType != "Computer"`<br>`AccountType != "Machine"`<br>`ErrorCode == "500121"`<br>`EventID in "1102,4624,4625,4688,4719,4720,4723,4724,4768,4771,4776"`<br>`TargetAccount !contains "NT AUTHORITY"`<br>`TargetAccount !endswith "$"` | - | 1 | - | - | **1** |
+| `EventID == "and test !has"` | - | 1 | - | - | **1** |
+| `AccessMask in "0x10,0x100,0x2,0x4"`<br>`CommandLine contains "-e"`<br>`CommandLine has "$client = New-Object System.Net.Sockets.TCPClient"`<br>`CommandLine has "https://raw.githubusercontent.com/besimorhino/powercat/master/powercat.ps1"`<br>`EventID in "3,4663,4688,5136"`<br>`ParentProcessName has_any "umworkerprocess.exe"`<br>`Process in "powershell.exe,powershell_ise.exe"`<br>`Process has_any "cmd.exe"`<br>`Process has_any "powershell.exe"`<br>`Process has_any "umworkerprocess.exe"` | - | 1 | - | - | **1** |
+| `Account !contains "ANONYMOUS LOGON"`<br>`AuthenticationPackageName == "NTLM"`<br>`EventID in "2889,3000,4624,4768,4769,4776,5827,5828,5829,5830,5831"`<br>`LmPackageName == "NTLM V1"`<br>`PackageName contains "WDigest"` | - | 1 | - | - | **1** |
+| `CommandLine !contains "|"`<br>`CommandLine has "$true"`<br>`CommandLine has "-mx9"`<br>`CommandLine has "/IM"`<br>`CommandLine has "Set-MpPreference"`<br>`CommandLine has "Start"`<br>`CommandLine has "config"`<br>`CommandLine has "start"`<br>`CommandLine matchesregex "rundll32\\s+c\\:\\\\windows\\\\[a-zA-Z0-9\\.]*\\\\[a-zA-Z0-9\\\\\\.]*\\.dll\\s+[a-zA-Z_]{3,}"`<br>`ErrorCode == "0"`<br>`EventID in "17,18,4624,4662,4670,4688,5145,87"`<br>`LogonType == "10"`<br>`MandatoryLabel in "S-1-16-12288,S-1-16-16384"`<br>`NewProcessName == "c:\\windows\\syswow64\
+etsetupsvc.dll"`<br>`NewProcessName has "SolarWinds"`<br>`ObjectName contains "<GUID of ADFS Policy Store DKM Group object"`<br>`ObjectServer == "DS"`<br>`ObjectType == "Key"`<br>`ObjectType contains "5cb41ed0-0e4c-11d0-a286-00aa003049e2"`<br>`OperationType == "Object Access"`<br>`Process in "dllhost.exe,rundll32.exe"`<br>`Properties contains "8d3bca50-1d7e-11d0-a081-00aa006c33ed"`<br>`RelativeTargetName contains "583da945-62af-10e8-4902-a8f205c72b2e"` | - | 1 | - | - | **1** |
+| `EventID in "1,10,11,12,13,17,18,22,3,4624,4625,4720,4722,4723,4724,4725,4726,4728,4729,4732,4733,4738,4740,4746,4747,4751,4752,4756,4761,4762,4767,4771,4781,7,8"` | - | 1 | - | - | **1** |
+| `EventID in "4624,4625,4768,4769,4771"` | - | 1 | - | - | **1** |
+| `NewUacValue != "-"` | - | 1 | - | - | **1** |
 | `EventID == "4663"`<br>`ObjectType == "File"` | - | - | 1 | - | **1** |
 | `EventID == "4689"` | - | - | 1 | - | **1** |
 | `EventID in "4657,4663"`<br>`ObjectType == "Key"` | - | - | 1 | - | **1** |
 | `EventID in "4744,4748,4749,4753,4759,4763"` | - | - | 1 | - | **1** |
-| **Total** | **1** | **231** | **5** | **1** | **238** |
+| **Total** | **1** | **242** | **5** | **1** | **249** |
 
 ### AccessMask
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `0x10` | - | 2 | - | - | **2** |
-| `0x100` | - | 2 | - | - | **2** |
-| `0x2` | - | 2 | - | - | **2** |
-| `0x4` | - | 2 | - | - | **2** |
+| `0x10` | - | 3 | - | - | **3** |
+| `0x100` | - | 3 | - | - | **3** |
+| `0x2` | - | 3 | - | - | **3** |
+| `0x4` | - | 3 | - | - | **3** |
 
 ### Account
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `!endswith $` | - | 2 | - | - | **2** |
-| `!contains ANONYMOUS LOGON` | - | 1 | - | - | **1** |
+| `!contains ANONYMOUS LOGON` | - | 2 | - | - | **2** |
 
 ### AccountType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `User` | - | 17 | - | - | **17** |
-| `!= Machine` | - | 8 | - | - | **8** |
-| `!= Computer` | - | 1 | - | - | **1** |
+| `User` | - | 18 | - | - | **18** |
+| `!= Machine` | - | 9 | - | - | **9** |
+| `!= Computer` | - | 2 | - | - | **2** |
 
 ### Activity
 
@@ -1246,7 +1265,7 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `NTLM` | - | 1 | - | - | **1** |
+| `NTLM` | - | 2 | - | - | **2** |
 
 ### ClassName
 
@@ -1272,6 +1291,7 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 | `has_all -s` | - | 2 | - | - | **2** |
 | `has_all advfirewall` | - | 2 | - | - | **2** |
 | `contains shadow` | - | 2 | - | - | **2** |
+| `has $client = New-Object System.Net.Sockets.TCPClient` | - | 2 | - | - | **2** |
 | `has /s` | - | 2 | - | - | **2** |
 | `contains .onion` | - | 1 | - | - | **1** |
 | `contains http` | - | 1 | - | - | **1** |
@@ -1305,10 +1325,19 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 | `has Add-PSSnapin Microsoft.Exchange.Management.Powershell.Snapin` | - | 1 | - | - | **1** |
 | `has New-MailboxExportRequest` | - | 1 | - | - | **1** |
 | `has Remove-MailboxExportRequest` | - | 1 | - | - | **1** |
-| `has $client = New-Object System.Net.Sockets.TCPClient` | - | 1 | - | - | **1** |
 | `has -e` | - | 1 | - | - | **1** |
 | `has_all procdump` | - | 1 | - | - | **1** |
 | `has_all rundll32` | - | 1 | - | - | **1** |
+| `contains -e` | - | 1 | - | - | **1** |
+| `has https://raw.githubusercontent.com/besimorhino/powercat/master/powercat.ps1` | - | 1 | - | - | **1** |
+| `!contains |` | - | 1 | - | - | **1** |
+| `has $true` | - | 1 | - | - | **1** |
+| `has -mx9` | - | 1 | - | - | **1** |
+| `has /IM` | - | 1 | - | - | **1** |
+| `has Set-MpPreference` | - | 1 | - | - | **1** |
+| `has Start` | - | 1 | - | - | **1** |
+| `has config` | - | 1 | - | - | **1** |
+| `has start` | - | 1 | - | - | **1** |
 
 ### Computer
 
@@ -1321,7 +1350,8 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `50126` | - | 2 | - | - | **2** |
-| `500121` | - | 1 | - | - | **1** |
+| `500121` | - | 2 | - | - | **2** |
+| `0` | - | 1 | - | - | **1** |
 
 ### EventData
 
@@ -1343,99 +1373,115 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `4688` | - | 65 | 1 | - | **66** |
-| `4624` | - | 32 | - | - | **32** |
-| `5136` | - | 31 | - | - | **31** |
-| `4625` | - | 27 | - | - | **27** |
-| `4663` | - | 10 | 2 | - | **12** |
-| `4657` | - | 10 | 1 | - | **11** |
+| `4688` | - | 68 | 1 | - | **69** |
+| `4624` | - | 38 | - | - | **38** |
+| `5136` | - | 32 | - | - | **32** |
+| `4625` | - | 31 | - | - | **31** |
+| `4663` | - | 12 | 2 | - | **14** |
+| `4657` | - | 11 | 1 | - | **12** |
 | `9208` | 1 | 8 | - | 1 | **10** |
 | `9211` | 1 | 8 | - | 1 | **10** |
 | `9212` | 1 | 8 | - | 1 | **10** |
 | `5137` | - | 10 | - | - | **10** |
-| `4656` | - | 9 | - | - | **9** |
-| `4720` | - | 8 | - | - | **8** |
+| `4656` | - | 10 | - | - | **10** |
+| `4720` | - | 10 | - | - | **10** |
 | `4648` | - | 7 | - | - | **7** |
-| `4698` | - | 6 | - | - | **6** |
-| `4732` | - | 6 | - | - | **6** |
-| `4702` | - | 5 | - | - | **5** |
-| `5145` | - | 5 | - | - | **5** |
-| `1102` | - | 5 | - | - | **5** |
-| `4726` | - | 5 | - | - | **5** |
-| `4719` | - | 5 | - | - | **5** |
+| `4698` | - | 7 | - | - | **7** |
+| `4732` | - | 7 | - | - | **7** |
+| `4719` | - | 7 | - | - | **7** |
+| `4768` | - | 6 | - | - | **6** |
+| `4702` | - | 6 | - | - | **6** |
+| `5145` | - | 6 | - | - | **6** |
+| `1102` | - | 6 | - | - | **6** |
+| `4769` | - | 6 | - | - | **6** |
+| `4726` | - | 6 | - | - | **6** |
+| `4724` | - | 6 | - | - | **6** |
+| `4670` | - | 6 | - | - | **6** |
+| `5156` | - | 5 | - | - | **5** |
+| `4699` | - | 5 | - | - | **5** |
+| `4700` | - | 5 | - | - | **5** |
+| `4701` | - | 5 | - | - | **5** |
+| `1` | - | 5 | - | - | **5** |
+| `4673` | - | 5 | - | - | **5** |
+| `4728` | - | 5 | - | - | **5** |
+| `4756` | - | 5 | - | - | **5** |
+| `4776` | - | 5 | - | - | **5** |
+| `4723` | - | 5 | - | - | **5** |
+| `4660` | - | 5 | - | - | **5** |
+| `4907` | - | 5 | - | - | **5** |
 | `4634` | - | 4 | - | - | **4** |
 | `4647` | - | 4 | - | - | **4** |
 | `4675` | - | 4 | - | - | **4** |
+| `5143` | - | 4 | - | - | **4** |
 | `5141` | - | 4 | - | - | **4** |
-| `5156` | - | 4 | - | - | **4** |
-| `4699` | - | 4 | - | - | **4** |
-| `4700` | - | 4 | - | - | **4** |
-| `4701` | - | 4 | - | - | **4** |
-| `1` | - | 4 | - | - | **4** |
-| `4769` | - | 4 | - | - | **4** |
-| `4673` | - | 4 | - | - | **4** |
-| `4728` | - | 4 | - | - | **4** |
-| `4756` | - | 4 | - | - | **4** |
-| `4724` | - | 4 | - | - | **4** |
-| `4660` | - | 4 | - | - | **4** |
-| `4670` | - | 4 | - | - | **4** |
-| `4907` | - | 4 | - | - | **4** |
-| `4768` | - | 3 | - | - | **3** |
-| `5143` | - | 3 | - | - | **3** |
+| `4740` | - | 4 | - | - | **4** |
+| `4985` | - | 4 | - | - | **4** |
+| `4771` | - | 4 | - | - | **4** |
 | `501` | - | 3 | - | - | **3** |
-| `4740` | - | 3 | - | - | **3** |
+| `4662` | - | 3 | - | - | **3** |
 | `4754` | - | 3 | - | - | **3** |
-| `4776` | - | 3 | - | - | **3** |
-| `4985` | - | 3 | - | - | **3** |
-| `4723` | - | 3 | - | - | **3** |
+| `4658` | - | 3 | - | - | **3** |
+| `4661` | - | 3 | - | - | **3** |
+| `4664` | - | 3 | - | - | **3** |
+| `4671` | - | 3 | - | - | **3** |
+| `4674` | - | 3 | - | - | **3** |
+| `4690` | - | 3 | - | - | **3** |
+| `4691` | - | 3 | - | - | **3** |
+| `4715` | - | 3 | - | - | **3** |
+| `4817` | - | 3 | - | - | **3** |
+| `4902` | - | 3 | - | - | **3** |
+| `4904` | - | 3 | - | - | **3** |
+| `4905` | - | 3 | - | - | **3** |
+| `4906` | - | 3 | - | - | **3** |
+| `4908` | - | 3 | - | - | **3** |
+| `4912` | - | 3 | - | - | **3** |
+| `5031` | - | 3 | - | - | **3** |
+| `5039` | - | 3 | - | - | **3** |
+| `5051` | - | 3 | - | - | **3** |
+| `5140` | - | 3 | - | - | **3** |
+| `5142` | - | 3 | - | - | **3** |
+| `5144` | - | 3 | - | - | **3** |
+| `5148` | - | 3 | - | - | **3** |
+| `5149` | - | 3 | - | - | **3** |
+| `5150` | - | 3 | - | - | **3** |
+| `5151` | - | 3 | - | - | **3** |
+| `5154` | - | 3 | - | - | **3** |
+| `5155` | - | 3 | - | - | **3** |
+| `5157` | - | 3 | - | - | **3** |
+| `5158` | - | 3 | - | - | **3** |
+| `5159` | - | 3 | - | - | **3** |
+| `5168` | - | 3 | - | - | **3** |
+| `5888` | - | 3 | - | - | **3** |
+| `5889` | - | 3 | - | - | **3** |
+| `5890` | - | 3 | - | - | **3** |
 | `5138` | - | 2 | - | - | **2** |
 | `5139` | - | 2 | - | - | **2** |
 | `20002` | - | 2 | - | - | **2** |
 | `20012` | - | 2 | - | - | **2** |
 | `412` | - | 2 | - | - | **2** |
 | `4697` | - | 2 | - | - | **2** |
-| `4662` | - | 2 | - | - | **2** |
 | `8002` | - | 2 | - | - | **2** |
+| `4729` | - | 2 | - | - | **2** |
+| `4733` | - | 2 | - | - | **2** |
+| `4746` | - | 2 | - | - | **2** |
+| `4747` | - | 2 | - | - | **2** |
+| `4751` | - | 2 | - | - | **2** |
+| `4752` | - | 2 | - | - | **2** |
+| `4761` | - | 2 | - | - | **2** |
+| `4762` | - | 2 | - | - | **2** |
+| `2889` | - | 2 | - | - | **2** |
+| `3000` | - | 2 | - | - | **2** |
+| `4722` | - | 2 | - | - | **2** |
+| `4725` | - | 2 | - | - | **2** |
 | `1100` | - | 2 | - | - | **2** |
 | `1104` | - | 2 | - | - | **2** |
 | `1240` | - | 2 | - | - | **2** |
 | `1241` | - | 2 | - | - | **2** |
 | `1242` | - | 2 | - | - | **2** |
 | `4739` | - | 2 | - | - | **2** |
-| `4658` | - | 2 | - | - | **2** |
-| `4661` | - | 2 | - | - | **2** |
-| `4664` | - | 2 | - | - | **2** |
-| `4671` | - | 2 | - | - | **2** |
-| `4674` | - | 2 | - | - | **2** |
-| `4690` | - | 2 | - | - | **2** |
-| `4691` | - | 2 | - | - | **2** |
-| `4715` | - | 2 | - | - | **2** |
-| `4817` | - | 2 | - | - | **2** |
-| `4902` | - | 2 | - | - | **2** |
-| `4904` | - | 2 | - | - | **2** |
-| `4905` | - | 2 | - | - | **2** |
-| `4906` | - | 2 | - | - | **2** |
-| `4908` | - | 2 | - | - | **2** |
-| `4912` | - | 2 | - | - | **2** |
-| `5031` | - | 2 | - | - | **2** |
-| `5039` | - | 2 | - | - | **2** |
-| `5051` | - | 2 | - | - | **2** |
-| `5140` | - | 2 | - | - | **2** |
-| `5142` | - | 2 | - | - | **2** |
-| `5144` | - | 2 | - | - | **2** |
-| `5148` | - | 2 | - | - | **2** |
-| `5149` | - | 2 | - | - | **2** |
-| `5150` | - | 2 | - | - | **2** |
-| `5151` | - | 2 | - | - | **2** |
-| `5154` | - | 2 | - | - | **2** |
-| `5155` | - | 2 | - | - | **2** |
-| `5157` | - | 2 | - | - | **2** |
-| `5158` | - | 2 | - | - | **2** |
-| `5159` | - | 2 | - | - | **2** |
-| `5168` | - | 2 | - | - | **2** |
-| `5888` | - | 2 | - | - | **2** |
-| `5889` | - | 2 | - | - | **2** |
-| `5890` | - | 2 | - | - | **2** |
+| `3` | - | 2 | - | - | **2** |
+| `17` | - | 2 | - | - | **2** |
+| `18` | - | 2 | - | - | **2** |
 | `5058` | - | 1 | - | - | **1** |
 | `5059` | - | 1 | - | - | **1** |
 | `30001` | - | 1 | - | - | **1** |
@@ -1444,24 +1490,28 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 | `4622` | - | 1 | - | - | **1** |
 | `4727` | - | 1 | - | - | **1** |
 | `4731` | - | 1 | - | - | **1** |
-| `4729` | - | 1 | - | - | **1** |
-| `4733` | - | 1 | - | - | **1** |
-| `4746` | - | 1 | - | - | **1** |
-| `4747` | - | 1 | - | - | **1** |
-| `4751` | - | 1 | - | - | **1** |
-| `4752` | - | 1 | - | - | **1** |
 | `4757` | - | 1 | - | - | **1** |
-| `4761` | - | 1 | - | - | **1** |
-| `4762` | - | 1 | - | - | **1** |
 | `4616` | - | 1 | - | - | **1** |
 | `7045` | - | 1 | - | - | **1** |
-| `2889` | - | 1 | - | - | **1** |
-| `3000` | - | 1 | - | - | **1** |
-| `4722` | - | 1 | - | - | **1** |
-| `4725` | - | 1 | - | - | **1** |
 | `7036` | - | 1 | - | - | **1** |
 | `20000` | - | 1 | - | - | **1** |
-| `4771` | - | 1 | - | - | **1** |
+| `and test !has` | - | 1 | - | - | **1** |
+| `5827` | - | 1 | - | - | **1** |
+| `5828` | - | 1 | - | - | **1** |
+| `5829` | - | 1 | - | - | **1** |
+| `5830` | - | 1 | - | - | **1** |
+| `5831` | - | 1 | - | - | **1** |
+| `87` | - | 1 | - | - | **1** |
+| `10` | - | 1 | - | - | **1** |
+| `11` | - | 1 | - | - | **1** |
+| `12` | - | 1 | - | - | **1** |
+| `13` | - | 1 | - | - | **1** |
+| `22` | - | 1 | - | - | **1** |
+| `4738` | - | 1 | - | - | **1** |
+| `4767` | - | 1 | - | - | **1** |
+| `4781` | - | 1 | - | - | **1** |
+| `7` | - | 1 | - | - | **1** |
+| `8` | - | 1 | - | - | **1** |
 | `4689` | - | - | 1 | - | **1** |
 | `4744` | - | - | 1 | - | **1** |
 | `4748` | - | - | 1 | - | **1** |
@@ -1483,13 +1533,13 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `NTLM V1` | - | 1 | - | - | **1** |
+| `NTLM V1` | - | 2 | - | - | **2** |
 
 ### LogonType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `10` | - | 5 | - | - | **5** |
+| `10` | - | 7 | - | - | **7** |
 | `3` | - | 5 | - | - | **5** |
 | `2` | - | 1 | - | - | **1** |
 
@@ -1500,6 +1550,13 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 | `10` | - | 1 | - | - | **1** |
 | `2` | - | 1 | - | - | **1** |
 | `7` | - | 1 | - | - | **1** |
+
+### MandatoryLabel
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `S-1-16-12288` | - | 1 | - | - | **1** |
+| `S-1-16-16384` | - | 1 | - | - | **1** |
 
 ### NewProcessName
 
@@ -1526,6 +1583,15 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 | `!has :\\Windows\\System32` | - | 1 | - | - | **1** |
 | `!has :\\Windows\\Syswow64` | - | 1 | - | - | **1** |
 | `endswith \\svchost.exe` | - | 1 | - | - | **1** |
+| `c:\\windows\\syswow64\
+etsetupsvc.dll` | - | 1 | - | - | **1** |
+| `has SolarWinds` | - | 1 | - | - | **1** |
+
+### NewUacValue
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `!= -` | - | 1 | - | - | **1** |
 
 ### NewValue
 
@@ -1554,19 +1620,21 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 | `endswith lsass.exe` | - | 1 | - | - | **1** |
 | `has_any \\software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\User Shell Folders` | - | 1 | - | - | **1** |
 | `has_any \\software\\Microsoft\\Windows\\CurrentVersion\\Run` | - | 1 | - | - | **1** |
+| `contains <GUID of ADFS Policy Store DKM Group object` | - | 1 | - | - | **1** |
 
 ### ObjectServer
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `DS` | - | 2 | - | - | **2** |
+| `DS` | - | 3 | - | - | **3** |
 
 ### ObjectType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Key` | - | 1 | 1 | - | **2** |
+| `contains 5cb41ed0-0e4c-11d0-a286-00aa003049e2` | - | 1 | - | - | **1** |
 | `File` | - | - | 1 | - | **1** |
-| `Key` | - | - | 1 | - | **1** |
 
 ### ObjectValueName
 
@@ -1575,11 +1643,17 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 | `has_any \\Microsoft Visual Studio\\Installer\\` | - | 1 | - | - | **1** |
 | `CrashDumpEnabled` | - | 1 | - | - | **1** |
 
+### OperationType
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Object Access` | - | 1 | - | - | **1** |
+
 ### PackageName
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `contains WDigest` | - | 1 | - | - | **1** |
+| `contains WDigest` | - | 2 | - | - | **2** |
 
 ### ParentProcessName
 
@@ -1601,28 +1675,32 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 | `endswith w3wp.exe` | - | 1 | - | - | **1** |
 | `endswith java.exe` | - | 1 | - | - | **1** |
 | `endswith wmiprvse.exe` | - | 1 | - | - | **1** |
+| `has_any umworkerprocess.exe` | - | 1 | - | - | **1** |
 
 ### Process
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!= -` | - | 4 | - | - | **4** |
-| `has_any cmd.exe` | - | 3 | - | - | **3** |
+| `!= -` | - | 5 | - | - | **5** |
+| `has_any cmd.exe` | - | 4 | - | - | **4** |
+| `has_any powershell.exe` | - | 3 | - | - | **3** |
+| `powershell.exe` | - | 3 | - | - | **3** |
 | `has_any java.exe` | - | 2 | - | - | **2** |
 | `fodhelper.exe` | - | 2 | - | - | **2** |
 | `!= sdelete.exe` | - | 2 | - | - | **2** |
 | `sdelete.exe` | - | 2 | - | - | **2** |
 | `svchost.exe` | - | 2 | - | - | **2** |
 | `netsh.exe` | - | 2 | - | - | **2** |
-| `has_any powershell.exe` | - | 2 | - | - | **2** |
-| `powershell.exe` | - | 2 | - | - | **2** |
+| `powershell_ise.exe` | - | 2 | - | - | **2** |
 | `auditpol.exe` | - | 1 | - | - | **1** |
 | `has powershell.exe` | - | 1 | - | - | **1** |
 | `has_any wscript.exe` | - | 1 | - | - | **1** |
 | `endswith SearchProtocolHost.exe` | - | 1 | - | - | **1** |
 | `has_any schtasks.exe` | - | 1 | - | - | **1** |
 | `cmd.exe` | - | 1 | - | - | **1** |
-| `powershell_ise.exe` | - | 1 | - | - | **1** |
+| `has_any umworkerprocess.exe` | - | 1 | - | - | **1** |
+| `dllhost.exe` | - | 1 | - | - | **1** |
+| `rundll32.exe` | - | 1 | - | - | **1** |
 
 ### Properties
 
@@ -1631,6 +1709,7 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 | `has 1131f6aa-9c07-11d1-f79f-00c04fc2dcd2` | - | 2 | - | - | **2** |
 | `has 1131f6ad-9c07-11d1-f79f-00c04fc2dcd2` | - | 2 | - | - | **2** |
 | `has 89e95b76-444d-4c62-991a-0facbeda640c` | - | 2 | - | - | **2** |
+| `contains 8d3bca50-1d7e-11d0-a081-00aa006c33ed` | - | 1 | - | - | **1** |
 
 ### RelativeTargetName
 
@@ -1640,6 +1719,7 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 | `svcctl` | - | 2 | - | - | **2** |
 | `spoolss` | - | 1 | - | - | **1** |
 | `endswith ScheduledTasks.xml` | - | 1 | - | - | **1** |
+| `contains 583da945-62af-10e8-4902-a8f205c72b2e` | - | 1 | - | - | **1** |
 
 ### ShareName
 
@@ -1669,8 +1749,8 @@ References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!contains NT AUTHORITY` | - | 1 | - | - | **1** |
-| `!endswith $` | - | 1 | - | - | **1** |
+| `!contains NT AUTHORITY` | - | 2 | - | - | **2** |
+| `!endswith $` | - | 2 | - | - | **2** |
 
 ### TargetDomainName
 

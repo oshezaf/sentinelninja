@@ -24,32 +24,23 @@ Reference for NetworkAccessGenerativeAIInsights table in Azure Monitor Logs.
 - [Solutions](#solutions)
 - [Content Items](#content-items-using-this-table)
 
-## Schema (26 columns)
+## Schema (17 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/networkaccessgenerativeaiinsights)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
-| Action | string | The action taken on the content. Possible values: allow, block. |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | Activity | string | The type of generative AI activity being performed. |
-| AIAgentId | string | The identifier of the AI agent associated with the interaction. |
-| AIAgentName | string | The display name of the AI agent associated with the interaction. |
 | Content | string | The content or query associated with the generative AI interaction. |
 | DestinationUrl | string | The URL of the generative AI endpoint accessed. |
-| ErrorCode | string | The upstream MCP error code returned in the response (for example, -32600 or -32601). |
-| ErrorMessage | string | The error message returned in the response. |
 | EventId | string | Unique identifier for the generative AI event. |
 | EventType | string | The type of generative AI event that occurred. |
-| LlmModel | string | The large language model used for the interaction (for example, gpt-4o, gpt-4.1, o3, or claude-3.5-sonnet). |
 | McpClientName | string | The name of the MCP client initiating the MCP communication. |
-| McpPrimitiveCount | int | The number of MCP primitives in the operation. |
-| McpPrimitiveNames | string | The names of the MCP tools, resources, or prompts involved in the operation. |
-| McpProtocolVersion | string | The negotiated MCP protocol version. |
 | McpServerName | string | The name of the MCP server handling the MCP requests. |
 | SessionId | string | Unique identifier for the session. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | SubActivity | string | The specific type of operation within the activity. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The date and time (UTC) that the event was generated. |
@@ -85,7 +76,7 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AIGovernance](../content/github-only-aigovernance-b2429b32.md) |  |
+| [AI Governance](../content/github-only-ai-governance-08f8560f.md) |  |
 
 ### Defender Workbooks (1)
 

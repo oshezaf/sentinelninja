@@ -19,7 +19,7 @@
 | **Version** | 3.0.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2025-05-29 |
-| **Last Updated** | 2026-12-11 |
+| **Last Updated** | 2026-12-16 |
 | **Solution Folder** | [GoogleCloudPlatformNAT](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/GoogleCloudPlatformNAT) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-gcp-nat) · Popularity: 🟡 Low (38%) |
 

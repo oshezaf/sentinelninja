@@ -70,7 +70,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (5)
+## Content Items Using This Table (4)
 
 ### Analytic Rules (2)
 
@@ -89,19 +89,13 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Netcraft App - Result inventory](../content/netcraftintegrationgateway-netcraft-app-result-inventory-b5c6d7e8-f9a0-4123-bcde-f12345678902-c6454b9f.md) |  |
 
-### Workbooks (2)
+### Workbooks (1)
 
 **In solution [NetcraftIntegrationGateway](../solutions/netcraftintegrationgateway.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [NetcraftAppResultOperations](../content/netcraftintegrationgateway-netcraftappresultoperations-9d14d9c5.md) |  |
-
-**GitHub Only:**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [NetcraftAppResultOperations](../content/github-only-netcraftappresultoperations-324d195c.md) |  |
 
 ## Parsers Using This Table (2)
 

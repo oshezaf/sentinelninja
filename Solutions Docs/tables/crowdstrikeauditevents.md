@@ -18,14 +18,14 @@ Reference for CrowdStrikeAuditEvents table in Azure Monitor Logs.
 | **Azure Monitor Tables Reference** | [View Documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/crowdstrikeauditevents) |
 | **Azure Monitor Logs Ingestion API** | [View Documentation](https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview) |
 
-## Schema (201 columns)
+## Schema (199 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/crowdstrikeauditevents)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AccountId | string | Cloud account ID. |
 | AddedPrivileges | string | Privileges that were added to the account. |
 | AgentId | string | Unique identifier for the CrowdStrike agent. |
@@ -49,7 +49,6 @@ Reference for CrowdStrikeAuditEvents table in Azure Monitor Logs.
 | ConnectionDirection | string | Direction of the network connection. |
 | Consumes | string | Content type consumed by the API. |
 | ContextTimeStamp | datetime | Context timestamp of the IDP detection event (Unix epoch). |
-| CrowdStrikeDomain | string | CrowdStrike host/domain configured for this connection; hard-coded on every record so hosts can be differentiated. |
 | CurrentPrivileges | string | Current privilege level of the account. |
 | CustomerId | string | Customer identifier in the CrowdStrike platform. |
 | CustomerIdString | string | The customer ID string. |
@@ -116,7 +115,6 @@ Reference for CrowdStrikeAuditEvents table in Azure Monitor Logs.
 | Message | string | Message associated with the audit event. |
 | MitreAttack | string | JSON string containing MITRE ATT&CK framework details. |
 | MobileDetectionId | string | Unique identifier for the mobile detection. |
-| Name | string | Name of the detection (e.g., Attacker Methodology). |
 | NetworkProfile | string | Network profile identifier. |
 | Nonce | string | A unique nonce value. |
 | NotificationId | string | Unique identifier for the recon notification. |
@@ -194,7 +192,7 @@ Reference for CrowdStrikeAuditEvents table in Azure Monitor Logs.
 | SourceEndpointName | string | Name of the source endpoint. |
 | SourceIp | string | Source IP address. |
 | SourceProducts | string | Products associated with the detection source. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | SourceVendors | string | Vendors associated with the detection source. |
 | SpreadCount | string | Number of hosts the hash has been observed on. |
 | StartTime | datetime | Start time of the event. |

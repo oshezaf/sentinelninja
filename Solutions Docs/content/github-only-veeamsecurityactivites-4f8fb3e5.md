@@ -12,6 +12,19 @@
 | **Solution** | GitHub Only |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/VeeamSecurityActivites.json) |
 
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
+|:------|:-------------|:---------------:|:-------------:|:---------:|
+| [`Syslog`](../tables/syslog.md) | `SyslogMessage has "instanceId"`<br>`SyslogMessage has "predefined_alarm_id"` | ✓ | ✓ | ✓ |
+| [`VeeamAuthorizationEvents_CL`](../tables/veeamauthorizationevents-cl.md) |  | ✓ | ✓ | ✓ |
+| [`VeeamCovewareFindings_CL`](../tables/veeamcovewarefindings-cl.md) |  | ✓ | ✓ | ✓ |
+| [`VeeamMalwareEvents_CL`](../tables/veeammalwareevents-cl.md) |  | ✓ | ✓ | ✓ |
+| [`VeeamOneTriggeredAlarms_CL`](../tables/veeamonetriggeredalarms-cl.md) |  | ✓ | ✓ | ✓ |
+| [`VeeamSecurityComplianceAnalyzer_CL`](../tables/veeamsecuritycomplianceanalyzer-cl.md) |  | ✓ | ✓ | ✓ |
+
 ## Associated Connectors
 
 The following connectors provide data for this content item:

@@ -89,7 +89,7 @@ This solution includes **16 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [CognniIncidentsWorkbook](../content/cognni-cognniincidentsworkbook-5343764a.md) | [`CognniIncidents_CL`](../tables/cognniincidents-cl.md) |
+| [Cognni Important Information Incidents](../content/cognni-cognni-important-information-incidents-e22ea077.md) | [`CognniIncidents_CL`](../tables/cognniincidents-cl.md) |
 
 ---
 

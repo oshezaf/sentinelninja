@@ -28,9 +28,9 @@ This connector ingests data into the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`DatadogAuditLogs_CL`](../tables/datadogauditlogs-cl.md) | ✗ | ✓ | ✗ |
-| [`DatadogLogs_CL`](../tables/datadoglogs-cl.md) | ✓ | ✓ | ✓ |
-| [`DatadogSecurityLogs_CL`](../tables/datadogsecuritylogs-cl.md) | ✗ | ✓ | ✗ |
+| [`DatadogAuditLogs_CL`](../tables/datadogauditlogs-cl.md) | ? | ✓ | ? |
+| [`DatadogLogs_CL`](../tables/datadoglogs-cl.md) | ? | ✓ | ? |
+| [`DatadogSecurityLogs_CL`](../tables/datadogsecuritylogs-cl.md) | ? | ✓ | ? |
 
 > 💡 **Tip:** Tables with Ingestion API support allow data ingestion via the [Azure Monitor Data Collector API](https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview), which also enables custom transformations during ingestion.
 

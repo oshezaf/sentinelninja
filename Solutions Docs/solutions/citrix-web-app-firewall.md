@@ -79,7 +79,7 @@ This solution includes **1 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [CitrixWAF](../content/citrix-web-app-firewall-citrixwaf-f26995f5.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [Citrix WAF (Web App Firewall)](../content/citrix-web-app-firewall-citrix-waf-web-app-firewall-8fa8c025.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 
 ## Release Notes
 

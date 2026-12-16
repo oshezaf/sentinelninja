@@ -62,9 +62,9 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (3)
+## Content Items Using This Table (2)
 
-### Workbooks (3)
+### Workbooks (2)
 
 **In solution [F5 Big-IP](../solutions/f5-big-ip.md):**
 
@@ -76,8 +76,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [Data_Latency_Workbook](../content/github-only-data-latency-workbook-6c04e6e6.md) |  |
-| [F5Networks](../content/github-only-f5networks-1dca2cd9.md) |  |
+| [Data Latency Workbook](../content/github-only-data-latency-workbook-16415617.md) |  |
 
 ---
 

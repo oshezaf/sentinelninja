@@ -35,7 +35,7 @@ Reference for Syslog table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | CollectorHostName | string | Name of the system on which the collector agent is installed. |
@@ -47,7 +47,7 @@ Reference for Syslog table in Azure Monitor Logs.
 | ProcessID | int | ID of the process that generated the message. |
 | ProcessName | string | Name of the process that generated the message. |
 | SeverityLevel | string | Severity level of the event. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | SyslogMessage | string | Text of the message. |
 | TimeGenerated | datetime | Date and time the record was created. |
 | Type | string | The name of the table |
@@ -58,7 +58,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Syslog Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/syslog)
 
-## Solutions (58)
+## Solutions (59)
 
 This table is used by the following solutions:
 
@@ -78,6 +78,7 @@ This table is used by the following solutions:
 - [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md)
 - [DPDP Compliance](../solutions/dpdp-compliance.md)
 - [Digital Guardian Data Loss Prevention](../solutions/digital-guardian-data-loss-prevention.md)
+- [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md)
 - [ESETPROTECT](../solutions/esetprotect.md)
 - [Exabeam Advanced Analytics](../solutions/exabeam-advanced-analytics.md)
 - [Forescout (Legacy)](../solutions/forescout-legacy.md)
@@ -168,9 +169,9 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (503)
+## Content Items Using This Table (496)
 
-### Analytic Rules (246)
+### Analytic Rules (247)
 
 **In solution [CTERA](../solutions/ctera.md):**
 
@@ -237,6 +238,12 @@ This table is ingested by the following connectors:
 | [Digital Guardian - Possible SMTP protocol abuse](../content/digital-guardian-data-loss-prevention-digital-guardian-possible-smtp-protocol-abuse-a374a933-f6c4-4200-8682-70402a9054dd-001679b1.md) |  |
 | [Digital Guardian - Sensitive data transfer over insecure channel](../content/digital-guardian-data-loss-prevention-digital-guardian-sensitive-data-transfer-over-insecure-channel-b52cda18-c1af-40e5-91f3-1fcbf9fa267e-0175d970.md) |  |
 | [Digital Guardian - Unexpected protocol](../content/digital-guardian-data-loss-prevention-digital-guardian-unexpected-protocol-a14f2f95-bbd2-4036-ad59-e3aff132b296-acbf8917.md) |  |
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSA - key-shaped secret written to your logs](../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secret-written-to-your-logs-67dbf549-159a-45b8-bbec-ab719f890544-819a4759.md) |  |
 
 **In solution [ESETPROTECT](../solutions/esetprotect.md):** `ProcessName == "ERAServer"`
 
@@ -713,7 +720,7 @@ This table is ingested by the following connectors:
 | [VMware ESXi - Unexpected disk image](../content/vmwareesxi-vmware-esxi-unexpected-disk-image-xdr-395c5560-ddc2-45b2-aafe-2e3f64528d3d-799b4b07.md) |
 | [VMware ESXi - VM stopped](../content/vmwareesxi-vmware-esxi-vm-stopped-xdr-43889f30-7bce-4d8a-93bb-29c9615ca8dd-172d8e63.md) |
 
-### Hunting Queries (87)
+### Hunting Queries (88)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
 
@@ -779,6 +786,12 @@ This table is ingested by the following connectors:
 | [Digital Guardian - Rare network protocols](../content/digital-guardian-data-loss-prevention-digital-guardian-rare-network-protocols-8ab2f0db-baa1-495c-a8dd-718b81d0b8c7-37c677d6.md) |  |
 | [Digital Guardian - Urls used](../content/digital-guardian-data-loss-prevention-digital-guardian-urls-used-310433ca-67aa-406d-bbdf-c167a474b0a0-6a1b384a.md) |  |
 | [Digital Guardian - Users' incidents](../content/digital-guardian-data-loss-prevention-digital-guardian-users'-incidents-83d5652c-025c-4cee-9f33-3bc114648859-8c54f914.md) |  |
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSA - key-shaped secrets already in your logs (30-day sweep)](../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secrets-already-in-your-logs-30-day-sweep-9eb2060f-fcd7-4e1e-b779-07a69e7a458c-0dd6ba9f.md) |  |
 
 **In solution [McAfee ePolicy Orchestrator](../solutions/mcafee-epolicy-orchestrator.md):** `ProcessName contains "EPOEvents"`<br>`SyslogMessage contains "<EPOevent>"`<br>`SyslogMessage contains "<UpdateEvents>"`
 
@@ -867,7 +880,7 @@ This table is ingested by the following connectors:
 | [SSH password logon for a password-disabled account](../content/standalone-content-ssh-password-logon-for-a-password-disabled-account-928b860d-f424-4bde-a95f-18f12ef2ad9b-e9e9b9a8.md) | `ProcessName startswith "sshd"`<br>`SyslogMessage startswith "Accepted keyboard-interactive"`<br>`SyslogMessage startswith "Accepted password for"` |
 | [Tracking Password Changes](../content/standalone-content-tracking-password-changes-bac44fe4-c0bc-4e90-aa48-2e346fda803f-28bae834.md) |  |
 
-### Workbooks (63)
+### Workbooks (54)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):** `Facility == "user"`<br>`SyslogMessage has "AUOMS_EXECVE"`<br>`SyslogMessage has "jndi"`<br>`SyslogMessage has_any "corba,dns,iiop,ldap,nds,nis,rmi"`
 
@@ -1081,31 +1094,22 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [Barracuda](../content/github-only-barracuda-84e65401.md) |  |
-| [DCR-Toolkit](../content/github-only-dcr-toolkit-37d84106.md) |  |
-| [DataCollectionHealthMonitoring](../content/github-only-datacollectionhealthmonitoring-360bf8be.md) |  |
-| [Data_Latency_Workbook](../content/github-only-data-latency-workbook-6c04e6e6.md) |  |
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) |  |
-| [FirewallLogOptimization](../content/github-only-firewalllogoptimization-99415fb7.md) |  |
+| [Data Collection Rule Toolkit](../content/github-only-data-collection-rule-toolkit-cf66aa03.md) |  |
+| [Data Latency Workbook](../content/github-only-data-latency-workbook-16415617.md) |  |
+| [Data collection health monitoring](../content/github-only-data-collection-health-monitoring-e5a2d0d4.md) |  |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) |  |
+| [Firewall Log Optimization](../content/github-only-firewall-log-optimization-a253ac22.md) |  |
 | [InfobloxNIOS](../content/github-only-infobloxnios-714844bb.md) |  |
-| [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) |  |
-| [LinuxMachines](../content/github-only-linuxmachines-637c38c6.md) |  |
-| [Log4jPostCompromiseHunting](../content/github-only-log4jpostcompromisehunting-7193cd47.md) | `Facility == "user"`<br>`SyslogMessage has "AUOMS_EXECVE"`<br>`SyslogMessage has "jndi"`<br>`SyslogMessage has_any "corba,dns,iiop,ldap,nds,nis,rmi"` |
-| [MicrosoftSecurityLicenseUtilization](../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.md) |  |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [PulseConnectSecure](../content/github-only-pulseconnectsecure-cfc93618.md) |  |
-| [SecurityStatus](../content/github-only-securitystatus-c79b09ad.md) |  |
-| [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
-| [SophosXGFirewall](../content/github-only-sophosxgfirewall-ecabbd5c.md) |  |
-| [SymantecProxySG](../content/github-only-symantecproxysg-6bc65392.md) |  |
-| [SymantecVIP](../content/github-only-symantecvip-4200d062.md) |  |
-| [Syslog-Bifurcation](../content/github-only-syslog-bifurcation-4a1765ba.md) |  |
-| [VeeamDataPlatformMonitoring](../content/github-only-veeamdataplatformmonitoring-93349d26.md) |  |
+| [Investigation Insights](../content/github-only-investigation-insights-d9dbec57.md) |  |
+| [Microsoft Security Feature & Telemetry Utilization](../content/github-only-microsoft-security-feature-&-telemetry-utilization-6e7bf37f.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [Sentinel Workspace Recon Tools](../content/github-only-sentinel-workspace-recon-tools-a6023dc5.md) |  |
+| [Sophos XG Firewall](../content/github-only-sophos-xg-firewall-0c139f27.md) |  |
+| [Syslog Bifurcation](../content/github-only-syslog-bifurcation-09b9547a.md) |  |
+| [Syslog Overview](../content/github-only-syslog-overview-0c096fc3.md) |  |
 | [VeeamSecurityActivites](../content/github-only-veeamsecurityactivites-4f8fb3e5.md) | `SyslogMessage has "instanceId"`<br>`SyslogMessage has "predefined_alarm_id"` |
-| [VeeamSecurityActivities](../content/github-only-veeamsecurityactivities-c31c4544.md) | `SyslogMessage has "instanceId"`<br>`SyslogMessage has "predefined_alarm_id"` |
-| [WatchGuardFireboxWorkbook](../content/github-only-watchguardfireboxworkbook-20acd14a.md) |  |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
-| [syslogoverview](../content/github-only-syslogoverview-74ed5a6a.md) |  |
+| [WatchGuardFirebox Workbook](../content/github-only-watchguardfirebox-workbook-47cc0cb7.md) |  |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) |  |
 
 ### Defender Workbooks (24)
 
@@ -1380,9 +1384,9 @@ This table collects data from the following Azure resource types:
 - `microsoft.compute/virtualmachinescalesets`
 - `microsoft.hybridcontainerservice/provisionedclusters`
 
-## Selection Criteria Summary (104 criteria, 508 total references)
+## Selection Criteria Summary (105 criteria, 509 total references)
 
-References by type: 29 connectors, 399 content items, 22 ASIM parsers, 58 other parsers.
+References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -1397,9 +1401,9 @@ References by type: 29 connectors, 399 content items, 22 ASIM parsers, 58 other 
 | `SyslogMessage contains "managed_device_id"`<br>`SyslogMessage contains "number_of_incidents"` | - | 10 | - | - | **10** |
 | `Facility == "local0"` | 2 | 5 | - | 2 | **9** |
 | `SyslogMessage has "illumio_pce/agent"` | - | 8 | - | 1 | **9** |
-| `ProcessName == "SymantecServer"` | 1 | 6 | - | 1 | **8** |
-| `Facility == "local7"` | 1 | 6 | - | 1 | **8** |
 | `Facility == "local5"` | 1 | 6 | - | 1 | **8** |
+| `Facility == "local7"` | 1 | 6 | - | 1 | **8** |
+| `ProcessName == "SymantecServer"` | 1 | 6 | - | 1 | **8** |
 | `Computer == "datasource"`<br>`Facility == "local0"` | - | 6 | - | 1 | **7** |
 | `Facility == "user"`<br>`SyslogMessage has "AUOMS_EXECVE"` | - | 7 | - | - | **7** |
 | `SyslogMessage !has "response:"`<br>`SyslogMessage has_all "client"` | 2 | 2 | - | 2 | **6** |
@@ -1410,25 +1414,25 @@ References by type: 29 connectors, 399 content items, 22 ASIM parsers, 58 other 
 | `CollectorHostName == "SAPLogServ"`<br>`SourceSystem == "HANADB"` | - | 4 | - | - | **4** |
 | `ProcessName has "sftp"`<br>`SyslogMessage has "bytes read"`<br>`SyslogMessage has "close"`<br>`SyslogMessage has "session opened for"` | - | 4 | - | - | **4** |
 | `SyslogMessage has_all "<Provider Name="` | - | - | 4 | - | **4** |
+| `SyslogMessage contains "AuditLog"`<br>`SyslogMessage contains "Device,"`<br>`SyslogMessage contains "DeviceControl"`<br>`SyslogMessage contains "ScriptControl"`<br>`SyslogMessage contains "Threat"` | 1 | - | - | 2 | **3** |
 | `Facility != "cron"` | 3 | - | - | - | **3** |
 | `ProcessName contains "Exabeam"` | 1 | - | - | 2 | **3** |
-| `SyslogMessage contains "AuditLog"`<br>`SyslogMessage contains "Device,"`<br>`SyslogMessage contains "DeviceControl"`<br>`SyslogMessage contains "ScriptControl"`<br>`SyslogMessage contains "Threat"` | 1 | - | - | 2 | **3** |
 | `Facility == "local7"`<br>`ProcessName == "GitLab-Application-Logs"` | - | 2 | - | 1 | **3** |
 | `ProcessName == "RT_FLOW"`<br>`ProcessName in "RT_IDS,sshd"`<br>`ProcessName !in "sshd,RT_IDS,RT_FLOW"` | 1 | - | - | 1 | **2** |
-| `SyslogMessage contains "SYSTEM_MSG"`<br>`SyslogMessage contains "%LOG_LOCAL"` | 1 | - | - | 1 | **2** |
-| `SyslogMessage has_all "Alert"` | 1 | - | - | 1 | **2** |
-| `ProcessName == "SyslogAlertForwarderNSP"` | 1 | - | - | 1 | **2** |
 | `SyslogMessage has "Stealthwatch"` | 1 | - | - | 1 | **2** |
+| `SyslogMessage has_all "Alert"` | 1 | - | - | 1 | **2** |
 | `ProcessName == "openvpn"` | 1 | - | - | 1 | **2** |
+| `SyslogMessage contains "SYSTEM_MSG"`<br>`SyslogMessage contains "%LOG_LOCAL"` | 1 | - | - | 1 | **2** |
+| `ProcessName == "SyslogAlertForwarderNSP"` | 1 | - | - | 1 | **2** |
 | `Facility == "authpriv"`<br>`SyslogMessage has "authentication failure"`<br>`SyslogMessage has "uid=0"`<br>`SyslogMessage has "user unknown"` | - | 2 | - | - | **2** |
 | `ProcessName == "sshd"`<br>`SyslogMessage contains "Failed password for invalid user"` | - | 2 | - | - | **2** |
 | `ProcessName startswith "sshd"`<br>`SyslogMessage startswith "Accepted keyboard-interactive"`<br>`SyslogMessage startswith "Accepted password for"` | - | 2 | - | - | **2** |
 | `Facility in "auth,authpriv"` | - | 2 | - | - | **2** |
 | `SyslogMessage has_any "ALTER TABLE,CREATE TABLE,DROP TABLE,database modified,schema change"`<br>`SyslogMessage has_any "auditd stopped,logging stopped,rsyslog stopped,syslog stopped"`<br>`SyslogMessage has_any "change,config,edit,modified,updated"`<br>`SyslogMessage has_any "change,config,modified,registry,updated"`<br>`SyslogMessage has_any "checksum mismatch,file deleted,file modified,file tamper"` | - | 2 | - | - | **2** |
 | `ProcessName == "gw-audit"`<br>`SyslogMessage contains "gw-audit[-]:"`<br>`SyslogMessage contains "portal portal[-]:"` | 1 | - | - | - | **1** |
+| `CollectorHostName == "SAPLogServ"` | 1 | - | - | - | **1** |
 | `ProcessName == "sysmon"` | 1 | - | - | - | **1** |
 | `Facility == "local7"`<br>`ProcessName in "GitLab-Access-Logs,GitLab-Application-Logs,GitLab-Audit-Logs"`<br>`SyslogMessage contains "HTTP"`<br>`SyslogMessage has_any "DELETE,GET,PATCH,POST,PUT"` | 1 | - | - | - | **1** |
-| `CollectorHostName == "SAPLogServ"` | 1 | - | - | - | **1** |
 | `SyslogMessage contains "found an infected file"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "Ransomware incident detected"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "Ransom Protect mechanism blocked"` | - | 1 | - | - | **1** |
@@ -1453,6 +1457,7 @@ References by type: 29 connectors, 399 content items, 22 ASIM parsers, 58 other 
 | `SyslogMessage contains "runas"`<br>`SyslogMessage contains "sudo"`<br>`ProcessName has_any "hostd-probe,vmkwarning,vpxd-main"` | - | 1 | - | - | **1** |
 | `SyslogMessage has "instanceId"`<br>`SyslogMessage has "predefined_alarm_id"`<br>`SyslogMessage has "instanceId"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "ACTION=VCF"`<br>`SyslogMessage contains "VCF Alert"` | - | 1 | - | - | **1** |
+| `SyslogMessage has "instanceId"`<br>`SyslogMessage has "predefined_alarm_id"` | - | 1 | - | - | **1** |
 | `ProcessName has_any "fdm,hostd,hostd-probe,vmkernel,vmkwarning,vobd,vpxa,vpxd-main"`<br>`SyslogMessage contains "runas"`<br>`SyslogMessage contains "sudo"` | - | 1 | - | - | **1** |
 | `ProcessName == "DNAC"`<br>`SyslogMessage has "LOGIN_USER_EVENT"`<br>`SyslogMessage has "LOGOFF_USER_EVENT"` | - | - | 1 | - | **1** |
 | `SyslogMessage has "Accepted password"`<br>`SyslogMessage has "Failed password"`<br>`SyslogMessage startswith "%FTD-5-199017"` | - | - | 1 | - | **1** |
@@ -1490,7 +1495,7 @@ References by type: 29 connectors, 399 content items, 22 ASIM parsers, 58 other 
 | `SyslogMessage has "gss_accept_sec_context"` | - | - | - | 1 | **1** |
 | `SyslogMessage has "zone"` | - | - | - | 1 | **1** |
 | `SyslogMessage has "predefined_alarm_id"` | - | - | - | 1 | **1** |
-| **Total** | **29** | **399** | **22** | **58** | **508** |
+| **Total** | **29** | **400** | **22** | **58** | **509** |
 
 ### Facility / ProcessName
 
@@ -1506,10 +1511,10 @@ References by type: 29 connectors, 399 content items, 22 ASIM parsers, 58 other 
 | `local0` |  | 2 | 11 | - | 3 | **16** |
 | `local7` | `GitLab-Audit-Logs` | 1 | 12 | - | 1 | **14** |
 |  | `contains squid` | - | 10 | - | - | **10** |
-|  | `gw-audit` | 1 | 7 | - | - | **8** |
-|  | `SymantecServer` | 1 | 6 | - | 1 | **8** |
-| `local7` |  | 1 | 6 | - | 1 | **8** |
 | `local5` |  | 1 | 6 | - | 1 | **8** |
+|  | `gw-audit` | 1 | 7 | - | - | **8** |
+| `local7` |  | 1 | 6 | - | 1 | **8** |
+|  | `SymantecServer` | 1 | 6 | - | 1 | **8** |
 | `user` |  | - | 8 | - | - | **8** |
 |  | `ERAServer` | 1 | 3 | - | 2 | **6** |
 |  | `sshd` | 1 | 2 | 1 | 1 | **5** |
@@ -1526,8 +1531,8 @@ References by type: 29 connectors, 399 content items, 22 ASIM parsers, 58 other 
 |  | `!= sshd` | 1 | - | - | 1 | **2** |
 |  | `!= RT_IDS` | 1 | - | - | 1 | **2** |
 |  | `!= RT_FLOW` | 1 | - | - | 1 | **2** |
-|  | `SyslogAlertForwarderNSP` | 1 | - | - | 1 | **2** |
 |  | `openvpn` | 1 | - | - | 1 | **2** |
+|  | `SyslogAlertForwarderNSP` | 1 | - | - | 1 | **2** |
 | `local7` | `GitLab-Access-Logs` | 1 | - | - | 1 | **2** |
 | `contains auth` | `!= sudo` | - | 2 | - | - | **2** |
 |  | `sudo` | - | 1 | 1 | - | **2** |
@@ -1589,7 +1594,7 @@ References by type: 29 connectors, 399 content items, 22 ASIM parsers, 58 other 
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has instanceId` | - | 114 | - | 3 | **117** |
+| `has instanceId` | - | 115 | - | 3 | **118** |
 | `contains Oracle Unified Audit` | 1 | 32 | - | 2 | **35** |
 | `contains <EPOevent>` | 1 | 25 | - | 1 | **27** |
 | `contains <UpdateEvents>` | 1 | 25 | - | 1 | **27** |
@@ -1615,10 +1620,11 @@ References by type: 29 connectors, 399 content items, 22 ASIM parsers, 58 other 
 | `contains Threat` | 1 | - | - | 2 | **3** |
 | `startswith Accepted keyboard-interactive` | - | 3 | - | - | **3** |
 | `startswith Accepted password for` | - | 3 | - | - | **3** |
+| `has predefined_alarm_id` | - | 2 | - | 1 | **3** |
+| `has Stealthwatch` | 1 | - | - | 1 | **2** |
+| `has_all Alert` | 1 | - | - | 1 | **2** |
 | `contains SYSTEM_MSG` | 1 | - | - | 1 | **2** |
 | `contains %LOG_LOCAL` | 1 | - | - | 1 | **2** |
-| `has_all Alert` | 1 | - | - | 1 | **2** |
-| `has Stealthwatch` | 1 | - | - | 1 | **2** |
 | `contains HTTP` | 1 | - | - | 1 | **2** |
 | `has_any DELETE` | 1 | - | - | 1 | **2** |
 | `has_any GET` | 1 | - | - | 1 | **2** |
@@ -1657,7 +1663,6 @@ References by type: 29 connectors, 399 content items, 22 ASIM parsers, 58 other 
 | `has_any file deleted` | - | 2 | - | - | **2** |
 | `has_any file modified` | - | 2 | - | - | **2** |
 | `has_any file tamper` | - | 2 | - | - | **2** |
-| `has predefined_alarm_id` | - | 1 | - | 1 | **2** |
 | `has_any AccessRight` | - | - | - | 2 | **2** |
 | `has_any AdminGroup` | - | - | - | 2 | **2** |
 | `has_any AdminMember` | - | - | - | 2 | **2** |

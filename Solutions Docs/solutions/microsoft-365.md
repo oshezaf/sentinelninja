@@ -141,8 +141,8 @@ This solution includes **58 content item(s)** (57 in solution, 1 discovered 🔍
 
 | Name | Tables Used |
 |:-----|:------------|
-| [ExchangeOnline](../content/microsoft-365-exchangeonline-c35f597f.md) | [`OfficeActivity`](../tables/officeactivity.md)<br>[`Operation`](../tables/operation.md) |
-| [Office365](../content/microsoft-365-office365-0c09583c.md) | [`OfficeActivity`](../tables/officeactivity.md)<br>[`Operation`](../tables/operation.md) |
+| [Exchange Online](../content/microsoft-365-exchange-online-a0551a34.md) | [`OfficeActivity`](../tables/officeactivity.md)<br>[`Operation`](../tables/operation.md) |
+| [Office 365](../content/microsoft-365-office-365-910d090a.md) | [`OfficeActivity`](../tables/officeactivity.md)<br>[`Operation`](../tables/operation.md) |
 | [SharePointAndOneDrive](../content/microsoft-365-sharepointandonedrive-f8028d14.md) | [`OfficeActivity`](../tables/officeactivity.md)<br>[`Operation`](../tables/operation.md) |
 
 ### Defender Workbook

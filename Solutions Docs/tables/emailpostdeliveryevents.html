@@ -68,7 +68,7 @@
 <li><a href="#connectors">Connectors</a></li>
 <li><a href="#content-items-using-this-table">Content Items</a></li>
 </ul>
-<h2 id="schema">Schema (21 columns)</h2>
+<h2 id="schema">Schema (19 columns)</h2>
 <p><strong>Source:</strong> <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailpostdeliveryevents">Azure Monitor documentation</a></p>
 <table id="schema-table">
 <thead>
@@ -87,7 +87,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">Action</td>
@@ -108,11 +108,6 @@
   <td style="text-align:left">ActionType</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">Type of activity that triggered the event</td>
-</tr>
-<tr>
-  <td style="text-align:left">ApproverUpn</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">User principal name (UPN) of the person who approved the Remediation Action</td>
 </tr>
 <tr>
   <td style="text-align:left">DeliveryLocation</td>
@@ -155,14 +150,9 @@
   <td style="text-align:left">Sender email address in the FROM header, which is visible to email recipients on their email clients</td>
 </tr>
 <tr>
-  <td style="text-align:left">SourceLocation</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">Location where the email triggered zero-hour auto purge (ZAP)</td>
-</tr>
-<tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">TenantId</td>
@@ -247,7 +237,15 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-email-containing-malware-accessed-on-a-unmanaged-device-439f817c-845c-4dda-a8d9-5c1f6831cee9-3e8d09b8.html">Email containing malware accessed on a unmanaged device</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-threat-protection-detections-trend-over-time-eb0e4edb-f423-49f8-a02a-4ededdd30dd5-227c1309.html">MDO Threat Protection Detections trend over time</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-ce48d397.html">MDO daily detection summary report</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -310,19 +308,11 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-email-containing-malware-accessed-on-a-unmanaged-device-439f817c-845c-4dda-a8d9-5c1f6831cee9-3e8d09b8.html">Email containing malware accessed on a unmanaged device</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-email-containing-malware-accessed-on-a-unmanaged-device-439f817c-845c-4dda-a8d9-5c1f6831cee9-2e5f8871.html">Email containing malware accessed on a unmanaged device</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-mdo-threat-protection-detections-trend-over-time-02698387-5bf0-4111-a6ca-0f592a238a8f-f1170f50.html">MDO Threat Protection Detections trend over time</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-ce48d397.html">MDO daily detection summary report</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -385,7 +375,7 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.html">MicrosoftSentinelDeploymentandMigrationTracker</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.html">Microsoft Sentinel Deployment and Migration Tracker</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>

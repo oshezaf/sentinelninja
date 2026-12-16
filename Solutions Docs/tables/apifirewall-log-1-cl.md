@@ -9,9 +9,7 @@
 | Attribute | Value |
 |:----------|:------|
 | **Custom Log V1** | Yes 🔶 — uses type-suffixed column names |
-| **Supports Transformations** | ✗ No |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -109,7 +107,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [42CrunchAPIProtectionWorkbook](../content/github-only-42crunchapiprotectionworkbook-70156700.md) |  |
+| [42Crunch API Protection Workbook](../content/github-only-42crunch-api-protection-workbook-75c06da0.md) |  |
 
 ## Parsers Using This Table (1)
 

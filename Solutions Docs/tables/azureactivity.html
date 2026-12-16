@@ -85,7 +85,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">_ResourceId</td>
@@ -205,12 +205,12 @@
 <tr>
   <td style="text-align:left">Properties</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Set of &lt;Key Value&gt; pairs (i.e. Dictionary) describing the details of the event. Stored as string. Usage of Properties_d is recommended instead.</td>
+  <td style="text-align:left">Set of <Key Value> pairs (i.e. Dictionary) describing the details of the event. Stored as string. Usage of Properties_d is recommended instead.</td>
 </tr>
 <tr>
   <td style="text-align:left">Properties_d</td>
   <td style="text-align:left">dynamic</td>
-  <td style="text-align:left">Set of &lt;Key Value&gt; pairs (i.e. Dictionary) describing the details of the event. Stored as dynamic column.</td>
+  <td style="text-align:left">Set of <Key Value> pairs (i.e. Dictionary) describing the details of the event. Stored as dynamic column.</td>
 </tr>
 <tr>
   <td style="text-align:left">Resource</td>
@@ -240,7 +240,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">SubscriptionId</td>
@@ -269,7 +269,7 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/azureactivity">AzureActivity Schema Reference (Azure Monitor)</a></li>
 </ul>
-<h2 id="solutions">Solutions (21)</h2>
+<h2 id="solutions">Solutions (22)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a></li>
@@ -279,6 +279,7 @@
 <li><a href="../solutions/cloud-service-threat-protection-essentials.html">Cloud Service Threat Protection Essentials</a></li>
 <li><a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a></li>
 <li><a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a></li>
+<li><a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a></li>
 <li><a href="../solutions/hybrid-attack-cloud-&amp;-identity.html">Hybrid Attack - Cloud &amp; Identity</a></li>
 <li><a href="../solutions/lumen-defender-threat-feed.html">Lumen Defender Threat Feed</a></li>
 <li><a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a></li>
@@ -311,8 +312,8 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (125)</h2>
-<h3 id="analytic-rules">Analytic Rules (26)</h3>
+<h2 id="content-items-using-this-table">Content Items Using This Table (128)</h2>
+<h3 id="analytic-rules">Analytic Rules (27)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
 <table>
 <thead>
@@ -391,6 +392,21 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/azure-activity-suspicious-number-of-resource-creation-or-deployment-activities-361dd1e3-1c11-491e-82a3-bb2e44ac36ba-812975d5.html">Suspicious number of resource creation or deployment activities</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Analytic Rule</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secret-written-to-your-logs-67dbf549-159a-45b8-bbec-ab719f890544-819a4759.html">DugganUSA - key-shaped secret written to your logs</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -627,7 +643,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="hunting-queries">Hunting Queries (39)</h3>
+<h3 id="hunting-queries">Hunting Queries (41)</h3>
 <p><strong>In solution <a href="../solutions/azure-activity.html">Azure Activity</a>:</strong></p>
 <table>
 <thead>
@@ -709,6 +725,25 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/cloud-service-threat-protection-essentials-azure-resources-assigned-public-ip-addresses-8d5996b2-7d4c-4dcf-bb0d-0d7fdf0e2c75-5ca26ce3.html">Azure Resources Assigned Public IP Addresses</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secrets-already-in-your-logs-30-day-sweep-9eb2060f-fcd7-4e1e-b779-07a69e7a458c-0dd6ba9f.html">DugganUSA - key-shaped secrets already in your logs (30-day sweep)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-retro-hunt,-which-indicators-already-reached-you-last-30-days-682a9dc2-0ec5-4959-941a-ba34a19b9c25-635cefd5.html">DugganUSA - retro-hunt, which indicators already reached you (last 30 days)</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -879,7 +914,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/azuresecuritybenchmark.html">AzureSecurityBenchmark</a>:</strong> <code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationName in &quot;Add member to role,Add user,AzureFirewallIDSLog,NetworkSecurityGroupEvents,Reset user password,Update user&quot;</code><br><code>OperationName contains &quot;PIM&quot;</code><br><code>OperationName contains &quot;create&quot;</code><br><code>OperationName contains &quot;delete&quot;</code><br><code>OperationName contains &quot;lockbox&quot;</code><br><code>OperationName contains &quot;remove&quot;</code><br><code>OperationName contains &quot;update&quot;</code><br><code>OperationNameValue contains &quot;recovery&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.KeyVault&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></p>
+<p><strong>In solution <a href="../solutions/azuresecuritybenchmark.html">AzureSecurityBenchmark</a>:</strong> <code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationNameValue contains &quot;recovery&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.KeyVault&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -892,20 +927,22 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a>:</strong> <code>OperationName contains &quot;PIM&quot;</code></p>
+<p><strong>In solution <a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a>:</strong></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/continuousdiagnostics&amp;mitigation-continuousdiagnostics&amp;mitigation-d91b4b8c.html">ContinuousDiagnostics&amp;Mitigation</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong> <code>OperationName in &quot;Add member to role,Add user,NetworkSecurityGroupEvents,Reset user password,Update user&quot;</code><br><code>OperationName contains &quot;Add&quot;</code><br><code>OperationName contains &quot;Audit&quot;</code><br><code>OperationName contains &quot;Change&quot;</code><br><code>OperationName contains &quot;Create&quot;</code><br><code>OperationName contains &quot;Delete&quot;</code><br><code>OperationName contains &quot;Log&quot;</code><br><code>OperationName contains &quot;Monitor&quot;</code><br><code>OperationName contains &quot;PIM&quot;</code><br><code>OperationName contains &quot;Remove&quot;</code><br><code>OperationName contains &quot;Update&quot;</code><br><code>OperationName contains &quot;Write&quot;</code><br><code>OperationName contains &quot;reset&quot;</code><br><code>OperationNameValue contains &quot;Insights&quot;</code></p>
+<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong> <code>OperationNameValue contains &quot;Insights&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -918,7 +955,22 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/hybrid-attack-cloud-&amp;-identity.html">Hybrid Attack - Cloud &amp; Identity</a>:</strong> <code>ActivityStatusValue == &quot;Success&quot;</code><br><code>Caller contains &quot;@&quot;</code><br><code>OperationName in &quot;Add app role assignment to service principal,Add delegated permission grant,Add service principal credentials,Admin deleted security info,Admin registered security info,Admin updated security info,Consent to application,GetBlob,ListBlobs,ListBlobsHierarchySegment,ListContainersSegment,Set domain authentication,Set federation settings on domain,User changed default security info,User deleted security info,User registered security info,User updated security info&quot;</code><br><code>OperationName has_any &quot;clusterrolebindings,rolebindings&quot;</code><br><code>OperationName has_any &quot;cronjobs,daemonsets&quot;</code><br><code>OperationName has_any &quot;cronjobs/create,daemonsets/create&quot;</code><br><code>OperationNameValue == &quot;Microsoft.Authorization/roleAssignments/delete&quot;</code><br><code>OperationNameValue contains &quot;WebApplicationFirewall&quot;</code><br><code>OperationNameValue contains &quot;azureFirewall&quot;</code><br><code>OperationNameValue contains &quot;firewallPolicies&quot;</code><br><code>OperationNameValue contains &quot;networkSecurityGroup&quot;</code><br><code>OperationNameValue contains &quot;roleAssignments&quot;</code><br><code>OperationNameValue contains &quot;routeTable&quot;</code><br><code>OperationNameValue contains &quot;routes/&quot;</code><br><code>OperationNameValue contains &quot;subnets&quot;</code><br><code>OperationNameValue contains &quot;virtualNetworkGateway&quot;</code></p>
+<p><strong>In solution <a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusathreatintelligence-9990ae2d.html">DugganUSAThreatIntelligence</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/hybrid-attack-cloud-&amp;-identity.html">Hybrid Attack - Cloud &amp; Identity</a>:</strong> <code>ActivityStatusValue == &quot;Success&quot;</code><br><code>Caller contains &quot;@&quot;</code><br><code>OperationNameValue == &quot;Microsoft.Authorization/roleAssignments/delete&quot;</code><br><code>OperationNameValue contains &quot;WebApplicationFirewall&quot;</code><br><code>OperationNameValue contains &quot;azureFirewall&quot;</code><br><code>OperationNameValue contains &quot;firewallPolicies&quot;</code><br><code>OperationNameValue contains &quot;networkSecurityGroup&quot;</code><br><code>OperationNameValue contains &quot;roleAssignments&quot;</code><br><code>OperationNameValue contains &quot;routeTable&quot;</code><br><code>OperationNameValue contains &quot;routes/&quot;</code><br><code>OperationNameValue contains &quot;subnets&quot;</code><br><code>OperationNameValue contains &quot;virtualNetworkGateway&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -946,7 +998,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a>:</strong> <code>ActivityStatusValue == &quot;Success&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>OperationName in &quot;Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,Reset user password,Update user&quot;</code><br><code>OperationName !contains &quot;external&quot;</code><br><code>OperationName !contains &quot;invite&quot;</code><br><code>OperationName !contains &quot;licnense&quot;</code><br><code>OperationName contains &quot;group&quot;</code><br><code>OperationName contains &quot;member&quot;</code><br><code>OperationName contains &quot;principal&quot;</code><br><code>OperationName contains &quot;role&quot;</code><br><code>OperationName contains &quot;user&quot;</code><br><code>OperationNameValue contains &quot;Microsoft.Network/loadBalancers/&quot;</code><br><code>OperationNameValue contains &quot;Network&quot;</code><br><code>ResourceProviderValue in &quot;MICROSOFT.CONTAINERSERVICE,MICROSOFT.LOGIC&quot;</code></p>
+<p><strong>In solution <a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a>:</strong> <code>ActivityStatusValue == &quot;Success&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>OperationNameValue contains &quot;Microsoft.Network/loadBalancers/&quot;</code><br><code>OperationNameValue contains &quot;Network&quot;</code><br><code>ResourceProviderValue in &quot;MICROSOFT.CONTAINERSERVICE,MICROSOFT.LOGIC&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -959,7 +1011,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/microsoftpurviewinsiderriskmanagement.html">MicrosoftPurviewInsiderRiskManagement</a>:</strong> <code>ActivityStatus in &quot;Accepted,Succeeded&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>OperationName in &quot;Add member to role,Add user,Consent to application,Create Deployment,Create or Update Virtual Machine,Create role assignment,List Storage Account Keys,Reset user password,Update user&quot;</code><br><code>OperationName in &quot;Set domain authentication,Set federation settings on domain,Sign-in activity&quot;</code><br><code>OperationName != &quot;Consent to application&quot;</code><br><code>OperationName contains &quot;Create&quot;</code><br><code>OperationName contains &quot;Delete&quot;</code><br><code>OperationName contains &quot;Update&quot;</code><br><code>OperationName contains &quot;delet&quot;</code><br><code>OperationName contains &quot;delete&quot;</code><br><code>OperationName contains &quot;remove&quot;</code><br><code>OperationName has &quot;Create&quot;</code><br><code>OperationName has_any &quot;Create,Update&quot;</code><br><code>OperationName has_any &quot;Ip,Security Rule&quot;</code></p>
+<p><strong>In solution <a href="../solutions/microsoftpurviewinsiderriskmanagement.html">MicrosoftPurviewInsiderRiskManagement</a>:</strong> <code>ActivityStatus in &quot;Accepted,Succeeded&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -972,7 +1024,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/nistsp80053.html">NISTSP80053</a>:</strong> <code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationName contains &quot;Delete&quot;</code><br><code>OperationName contains &quot;PIM&quot;</code><br><code>OperationName contains &quot;Remove&quot;</code><br><code>OperationNameValue contains &quot;cluster&quot;</code><br><code>OperationNameValue contains &quot;insights&quot;</code><br><code>OperationNameValue contains &quot;storage&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></p>
+<p><strong>In solution <a href="../solutions/nistsp80053.html">NISTSP80053</a>:</strong> <code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationNameValue contains &quot;cluster&quot;</code><br><code>OperationNameValue contains &quot;insights&quot;</code><br><code>OperationNameValue contains &quot;storage&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -985,16 +1037,18 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/soc-handbook.html">SOC Handbook</a>:</strong> <code>OperationName == &quot;Consent to application&quot;</code><br><code>OperationName == &quot;Disable Strong Authentication&quot;</code><br><code>OperationName contains &quot;password&quot;</code></p>
+<p><strong>In solution <a href="../solutions/soc-handbook.html">SOC Handbook</a>:</strong></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-investigationinsights-6227a80b.html">InvestigationInsights</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -1028,7 +1082,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a>:</strong> <code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationName in &quot;Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,AzureFirewallThreatIntelLog,NetworkSecurityGroupEvents,Reset user password,Update user&quot;</code><br><code>OperationName contains &quot;PIM&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></p>
+<p><strong>In solution <a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a>:</strong> <code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -1051,64 +1105,60 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-azureactivity-31e8481e.html">AzureActivity</a></td>
+  <td style="text-align:left"><a href="../content/github-only-azure-activity-292d0d91.html">Azure Activity</a></td>
   <td style="text-align:left"><code>Level in &quot;Error,Informational,Warning&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-azurelogcoverage-05245bb5.html">AzureLogCoverage</a></td>
+  <td style="text-align:left"><a href="../content/github-only-azure-log-coverage-8fd54311.html">Azure Log Coverage</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-azureservicehealthworkbook-c0a0870d.html">AzureServiceHealthWorkbook</a></td>
-  <td style="text-align:left"><code>CategoryValue == &quot;ServiceHealth&quot;</code><br><code>Level in &quot;Error,Information,Warning&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-azurethreatresearchmatrixworkbook-50f10e78.html">AzureThreatResearchMatrixWorkbook</a></td>
-  <td style="text-align:left"><code>ActivityStatus == &quot;Succeeded&quot;</code><br><code>ActivityStatusValue in &quot;Accepted,Failed,Start,Succeeded,Success&quot;</code><br><code>ActivityStatusValue != &quot;Start&quot;</code><br><code>ActivityStatusValue has_any &quot;Succeeded&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>CategoryValue == &quot;Security&quot;</code><br><code>OperationNameValue in &quot;MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE,Microsoft.Authorization/policies/deny/action,Microsoft.Authorization/policies/deployIfNotExists/action,Microsoft.Management&quot;</code><br><code>OperationNameValue in &quot;MICROSOFT.COMPUTE/SNAPSHOTS/WRITE,MICROSOFT.COMPUTE/VIRTUALMACHINES/EXTENSIONS/WRITE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/DELETE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/WRITE,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/MOVERESOURCES/ACTION,MICROSOFT.SERIALCONSOLE/SERIALPORTS/CONNECT/ACTION,Microsoft.Compute/disks/BeginGetAccess/action,Microsoft.ManagedServices/registrationAssignments/Write&quot;</code><br><code>OperationNameValue contains &quot;dnszones&quot;</code><br><code>OperationNameValue endswith &quot;write&quot;</code><br><code>OperationNameValue has_any &quot;ipfilterrules&quot;</code><br><code>Properties contains &quot;got moved from tenant&quot;</code><br><code>Properties contains &quot;publicipaddress&quot;</code><br><code>ResourceProviderValue == &quot;MICROSOFT.STORAGE&quot;</code><br><code>_ResourceId contains &quot;VMAccessWindowsPasswordReset&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-copilotforsecuritymonitoring-b67b6028.html">CopilotforSecurityMonitoring</a></td>
-  <td style="text-align:left"><code>ActivityStatusValue == &quot;Success&quot;</code><br><code>OperationNameValue in &quot;MICROSOFT.SECURITYCOPILOT/CAPACITIES/WRITE,MICROSOFT.SECURITYCOPILOT/REGISTER/ACTION&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-datacollectionhealthmonitoring-360bf8be.html">DataCollectionHealthMonitoring</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-data-latency-workbook-6c04e6e6.html">Data_Latency_Workbook</a></td>
-  <td style="text-align:left"><code>ResourceProvider == &quot;Microsoft.HybridCompute&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-dodzerotrustworkbook-844294c8.html">DoDZeroTrustWorkbook</a></td>
-  <td style="text-align:left"><code>Caller contains &quot;@&quot;</code><br><code>OperationName in &quot;Add app role assignment grant to user,Add application,Add group,Add member to role,Add member to role completed (PIM activation),Add user,Create access package,Reset user password,Update conditional access policy,Update user,User requests access package assignment&quot;</code><br><code>OperationName contains &quot;PIM&quot;</code><br><code>OperationName contains &quot;create access package&quot;</code><br><code>OperationName contains &quot;permanent&quot;</code><br><code>OperationName has &quot;User requests access package assignment&quot;</code><br><code>OperationName has &quot;application&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-investigationinsights-8694eaf8.html">InvestigationInsights</a></td>
-  <td style="text-align:left"><code>OperationName == &quot;Consent to application&quot;</code><br><code>OperationName == &quot;Disable Strong Authentication&quot;</code><br><code>OperationName contains &quot;password&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.html">MicrosoftSentinelDeploymentandMigrationTracker</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-playbookhealth-6ce06262.html">PlaybookHealth</a></td>
-  <td style="text-align:left"><code>OperationName == &quot;Microsoft.Logic/workflows/workflowRunCompleted&quot;</code><br><code>OperationName has &quot;Create&quot;</code><br><code>OperationName has &quot;Delete&quot;</code><br><code>OperationName has &quot;Disable&quot;</code><br><code>OperationName has &quot;Enable&quot;</code><br><code>OperationName has &quot;set&quot;</code><br><code>OperationName startswith &quot;Microsoft.Logic/workflows/workflowAction&quot;</code><br><code>OperationName startswith &quot;Microsoft.Logic/workflows/workflowRun&quot;</code><br><code>OperationName startswith &quot;Microsoft.Logic/workflows/workflowRunCompleted&quot;</code><br><code>OperationName startswith &quot;Microsoft.Logic/workflows/workflowTrigger&quot;</code><br><code>ResourceProviderValue in &quot;Microsoft.Logic,Microsoft.Web&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-sensitiveoperationsinazureactivitylogreview-eb1864d3.html">SensitiveOperationsinAzureActivityLogReview</a></td>
+  <td style="text-align:left"><a href="../content/github-only-azure-sensitiveoperations-review-workbook-fe770f17.html">Azure SensitiveOperations Review Workbook</a></td>
   <td style="text-align:left"><code>ActivityStatus == &quot;Succeeded&quot;</code><br><code>ActivityStatusValue in &quot;Accepted,Failed&quot;</code><br><code>ActivityStatusValue has_any &quot;Succeeded&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>OperationName == &quot;Create or Update Virtual Machine Extension&quot;</code><br><code>OperationNameValue in &quot;Microsoft.Authorization/policies/deny/action,Microsoft.Authorization/policies/deployIfNotExists/action&quot;</code><br><code>OperationNameValue in &quot;MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,Microsoft.Compute/disks/BeginGetAccess/action,Microsoft.ManagedServices/registrationAssignments/Write&quot;</code><br><code>OperationNameValue contains &quot;dnszones&quot;</code><br><code>OperationNameValue endswith &quot;write&quot;</code><br><code>OperationNameValue has_any &quot;ipfilterrules&quot;</code><br><code>Properties contains &quot;publicipaddress&quot;</code><br><code>_ResourceId contains &quot;VMAccessWindowsPasswordReset&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-sentinelworkspacerecontools-74b07e4a.html">SentinelWorkspaceReconTools</a></td>
+  <td style="text-align:left"><a href="../content/github-only-azure-threat-research-matrix-workbook-b16cf121.html">Azure Threat Research Matrix Workbook</a></td>
+  <td style="text-align:left"><code>ActivityStatus == &quot;Succeeded&quot;</code><br><code>ActivityStatusValue in &quot;Accepted,Failed,Start,Succeeded,Success&quot;</code><br><code>ActivityStatusValue != &quot;Start&quot;</code><br><code>ActivityStatusValue has_any &quot;Succeeded&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>CategoryValue == &quot;Security&quot;</code><br><code>OperationNameValue in &quot;MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE,Microsoft.Authorization/policies/deny/action,Microsoft.Authorization/policies/deployIfNotExists/action,Microsoft.Management&quot;</code><br><code>OperationNameValue in &quot;MICROSOFT.COMPUTE/SNAPSHOTS/WRITE,MICROSOFT.COMPUTE/VIRTUALMACHINES/EXTENSIONS/WRITE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/DELETE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/WRITE,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/MOVERESOURCES/ACTION,MICROSOFT.SERIALCONSOLE/SERIALPORTS/CONNECT/ACTION,Microsoft.Compute/disks/BeginGetAccess/action,Microsoft.ManagedServices/registrationAssignments/Write&quot;</code><br><code>OperationNameValue contains &quot;dnszones&quot;</code><br><code>OperationNameValue endswith &quot;write&quot;</code><br><code>OperationNameValue has_any &quot;ipfilterrules&quot;</code><br><code>Properties contains &quot;got moved from tenant&quot;</code><br><code>Properties contains &quot;publicipaddress&quot;</code><br><code>ResourceProviderValue == &quot;MICROSOFT.STORAGE&quot;</code><br><code>_ResourceId contains &quot;VMAccessWindowsPasswordReset&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-data-latency-workbook-16415617.html">Data Latency Workbook</a></td>
+  <td style="text-align:left"><code>ResourceProvider == &quot;Microsoft.HybridCompute&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-data-collection-health-monitoring-e5a2d0d4.html">Data collection health monitoring</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-workspaceauditing-b4e840dd.html">WorkspaceAuditing</a></td>
+  <td style="text-align:left"><a href="../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.html">DoD Zero Trust Strategy Workbook</a></td>
+  <td style="text-align:left"><code>Caller contains &quot;@&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-investigation-insights-d9dbec57.html">Investigation Insights</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-copilot-for-security-monitoring-0b6e671b.html">Microsoft Copilot For Security Monitoring</a></td>
+  <td style="text-align:left"><code>ActivityStatusValue == &quot;Success&quot;</code><br><code>OperationNameValue in &quot;MICROSOFT.SECURITYCOPILOT/CAPACITIES/WRITE,MICROSOFT.SECURITYCOPILOT/REGISTER/ACTION&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.html">Microsoft Sentinel Deployment and Migration Tracker</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-playbooks-health-monitoring-preview-1e558675.html">Playbooks health monitoring (preview)</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Microsoft.Logic/workflows/workflowRunCompleted&quot;</code><br><code>OperationName has &quot;Create&quot;</code><br><code>OperationName has &quot;Delete&quot;</code><br><code>OperationName has &quot;Disable&quot;</code><br><code>OperationName has &quot;Enable&quot;</code><br><code>OperationName has &quot;set&quot;</code><br><code>OperationName startswith &quot;Microsoft.Logic/workflows/workflowAction&quot;</code><br><code>OperationName startswith &quot;Microsoft.Logic/workflows/workflowRun&quot;</code><br><code>OperationName startswith &quot;Microsoft.Logic/workflows/workflowRunCompleted&quot;</code><br><code>OperationName startswith &quot;Microsoft.Logic/workflows/workflowTrigger&quot;</code><br><code>ResourceProviderValue in &quot;Microsoft.Logic,Microsoft.Web&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-sentinel-workspace-recon-tools-a6023dc5.html">Sentinel Workspace Recon Tools</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-workspace-audit-e357361b.html">Workspace audit</a></td>
   <td style="text-align:left"><code>ActivityStatusValue contains &quot;Failed&quot;</code><br><code>ActivityStatusValue contains &quot;Succeeded&quot;</code><br><code>OperationNameValue contains &quot;SecurityInsights&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-zerotruststrategyworkbook-cd80dc2b.html">ZeroTrustStrategyWorkbook</a></td>
-  <td style="text-align:left"><code>Caller contains &quot;@&quot;</code><br><code>OperationName in &quot;Add app role assignment grant to user,Add application,Add group,Add member to role,Add member to role completed (PIM activation),Add user,Create access package,Reset user password,Update conditional access policy,Update user,User requests access package assignment&quot;</code><br><code>OperationName contains &quot;PIM&quot;</code><br><code>OperationName contains &quot;create access package&quot;</code><br><code>OperationName contains &quot;permanent&quot;</code><br><code>OperationName has &quot;User requests access package assignment&quot;</code><br><code>OperationName has &quot;application&quot;</code></td>
+  <td style="text-align:left"><a href="../content/github-only-zero-trust-strategy-workbook-ea5dac67.html">Zero Trust Strategy Workbook</a></td>
+  <td style="text-align:left"><code>Caller contains &quot;@&quot;</code></td>
 </tr>
 </tbody>
 </table>
@@ -1132,20 +1182,22 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a>:</strong> <code>OperationName contains &quot;PIM&quot;</code></p>
+<p><strong>In solution <a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a>:</strong></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/continuousdiagnostics&amp;mitigation-continuousdiagnostics&amp;mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.html">ContinuousDiagnostics&amp;Mitigation</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong> <code>OperationName in &quot;Add member to role,Add user,NetworkSecurityGroupEvents,Reset user password,Update user&quot;</code><br><code>OperationName contains &quot;Add&quot;</code><br><code>OperationName contains &quot;Audit&quot;</code><br><code>OperationName contains &quot;Change&quot;</code><br><code>OperationName contains &quot;Create&quot;</code><br><code>OperationName contains &quot;Delete&quot;</code><br><code>OperationName contains &quot;Log&quot;</code><br><code>OperationName contains &quot;Monitor&quot;</code><br><code>OperationName contains &quot;PIM&quot;</code><br><code>OperationName contains &quot;Remove&quot;</code><br><code>OperationName contains &quot;Update&quot;</code><br><code>OperationName contains &quot;Write&quot;</code><br><code>OperationName contains &quot;reset&quot;</code><br><code>OperationNameValue contains &quot;Insights&quot;</code></p>
+<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong> <code>OperationNameValue contains &quot;Insights&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -1158,7 +1210,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a>:</strong> <code>ActivityStatusValue == &quot;Success&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>OperationName in &quot;Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,Reset user password,Update user&quot;</code><br><code>OperationName !contains &quot;external&quot;</code><br><code>OperationName !contains &quot;invite&quot;</code><br><code>OperationName !contains &quot;licnense&quot;</code><br><code>OperationName contains &quot;group&quot;</code><br><code>OperationName contains &quot;member&quot;</code><br><code>OperationName contains &quot;principal&quot;</code><br><code>OperationName contains &quot;role&quot;</code><br><code>OperationName contains &quot;user&quot;</code><br><code>OperationNameValue contains &quot;Microsoft.Network/loadBalancers/&quot;</code><br><code>OperationNameValue contains &quot;Network&quot;</code><br><code>ResourceProviderValue in &quot;MICROSOFT.CONTAINERSERVICE,MICROSOFT.LOGIC&quot;</code></p>
+<p><strong>In solution <a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a>:</strong> <code>ActivityStatusValue == &quot;Success&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>OperationNameValue contains &quot;Microsoft.Network/loadBalancers/&quot;</code><br><code>OperationNameValue contains &quot;Network&quot;</code><br><code>ResourceProviderValue in &quot;MICROSOFT.CONTAINERSERVICE,MICROSOFT.LOGIC&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -1171,7 +1223,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/microsoftpurviewinsiderriskmanagement.html">MicrosoftPurviewInsiderRiskManagement</a>:</strong> <code>ActivityStatus in &quot;Accepted,Succeeded&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>OperationName in &quot;Add member to role,Add user,Consent to application,Create Deployment,Create or Update Virtual Machine,Create role assignment,List Storage Account Keys,Reset user password,Update user&quot;</code><br><code>OperationName in &quot;Set domain authentication,Set federation settings on domain,Sign-in activity&quot;</code><br><code>OperationName != &quot;Consent to application&quot;</code><br><code>OperationName contains &quot;Create&quot;</code><br><code>OperationName contains &quot;Delete&quot;</code><br><code>OperationName contains &quot;Update&quot;</code><br><code>OperationName contains &quot;delet&quot;</code><br><code>OperationName contains &quot;delete&quot;</code><br><code>OperationName contains &quot;remove&quot;</code><br><code>OperationName has &quot;Create&quot;</code><br><code>OperationName has_any &quot;Create,Update&quot;</code><br><code>OperationName has_any &quot;Ip,Security Rule&quot;</code></p>
+<p><strong>In solution <a href="../solutions/microsoftpurviewinsiderriskmanagement.html">MicrosoftPurviewInsiderRiskManagement</a>:</strong> <code>ActivityStatus in &quot;Accepted,Succeeded&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -1184,7 +1236,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/nistsp80053.html">NISTSP80053</a>:</strong> <code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationName contains &quot;Delete&quot;</code><br><code>OperationName contains &quot;PIM&quot;</code><br><code>OperationName contains &quot;Remove&quot;</code><br><code>OperationNameValue contains &quot;cluster&quot;</code><br><code>OperationNameValue contains &quot;insights&quot;</code><br><code>OperationNameValue contains &quot;storage&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></p>
+<p><strong>In solution <a href="../solutions/nistsp80053.html">NISTSP80053</a>:</strong> <code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationNameValue contains &quot;cluster&quot;</code><br><code>OperationNameValue contains &quot;insights&quot;</code><br><code>OperationNameValue contains &quot;storage&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -1225,7 +1277,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a>:</strong> <code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationName in &quot;Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,AzureFirewallThreatIntelLog,NetworkSecurityGroupEvents,Reset user password,Update user&quot;</code><br><code>OperationName contains &quot;PIM&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></p>
+<p><strong>In solution <a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a>:</strong> <code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -1395,8 +1447,8 @@
 <li><code>microsoft.network/bastionhosts</code></li>
 <li><code>microsoft.healthcareapis/services</code></li>
 </ul>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (44 criteria, 68 total references)</h2>
-<p>References by type: 0 connectors, 67 content items, 1 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (49 criteria, 74 total references)</h2>
+<p>References by type: 0 connectors, 73 content items, 1 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -1435,6 +1487,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>OperationNameValue endswith &quot;delete&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Level in &quot;Error,Informational,Warning&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -1506,14 +1566,6 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Level in &quot;Error,Informational,Warning&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>CategoryValue == &quot;ServiceHealth&quot;</code><br><code>Level in &quot;Error,Information,Warning&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
@@ -1522,7 +1574,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>OperationName contains &quot;PIM&quot;</code></td>
+  <td style="text-align:left"><code>OperationNameValue contains &quot;Insights&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1530,7 +1582,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>OperationName in &quot;Add member to role,Add user,NetworkSecurityGroupEvents,Reset user password,Update user&quot;</code><br><code>OperationName contains &quot;Add&quot;</code><br><code>OperationName contains &quot;Audit&quot;</code><br><code>OperationName contains &quot;Change&quot;</code><br><code>OperationName contains &quot;Create&quot;</code><br><code>OperationName contains &quot;Delete&quot;</code><br><code>OperationName contains &quot;Log&quot;</code><br><code>OperationName contains &quot;Monitor&quot;</code><br><code>OperationName contains &quot;PIM&quot;</code><br><code>OperationName contains &quot;Remove&quot;</code><br><code>OperationName contains &quot;Update&quot;</code><br><code>OperationName contains &quot;Write&quot;</code><br><code>OperationName contains &quot;reset&quot;</code><br><code>OperationNameValue contains &quot;Insights&quot;</code></td>
+  <td style="text-align:left"><code>ActivityStatusValue == &quot;Success&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>OperationNameValue contains &quot;Microsoft.Network/loadBalancers/&quot;</code><br><code>OperationNameValue contains &quot;Network&quot;</code><br><code>ResourceProviderValue in &quot;MICROSOFT.CONTAINERSERVICE,MICROSOFT.LOGIC&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1538,7 +1590,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActivityStatusValue == &quot;Success&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>OperationName in &quot;Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,Reset user password,Update user&quot;</code><br><code>OperationName !contains &quot;external&quot;</code><br><code>OperationName !contains &quot;invite&quot;</code><br><code>OperationName !contains &quot;licnense&quot;</code><br><code>OperationName contains &quot;group&quot;</code><br><code>OperationName contains &quot;member&quot;</code><br><code>OperationName contains &quot;principal&quot;</code><br><code>OperationName contains &quot;role&quot;</code><br><code>OperationName contains &quot;user&quot;</code><br><code>OperationNameValue contains &quot;Microsoft.Network/loadBalancers/&quot;</code><br><code>OperationNameValue contains &quot;Network&quot;</code><br><code>ResourceProviderValue in &quot;MICROSOFT.CONTAINERSERVICE,MICROSOFT.LOGIC&quot;</code></td>
+  <td style="text-align:left"><code>ActivityStatus in &quot;Accepted,Succeeded&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1546,7 +1598,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActivityStatus in &quot;Accepted,Succeeded&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>OperationName in &quot;Add member to role,Add user,Consent to application,Create Deployment,Create or Update Virtual Machine,Create role assignment,List Storage Account Keys,Reset user password,Update user&quot;</code><br><code>OperationName in &quot;Set domain authentication,Set federation settings on domain,Sign-in activity&quot;</code><br><code>OperationName != &quot;Consent to application&quot;</code><br><code>OperationName contains &quot;Create&quot;</code><br><code>OperationName contains &quot;Delete&quot;</code><br><code>OperationName contains &quot;Update&quot;</code><br><code>OperationName contains &quot;delet&quot;</code><br><code>OperationName contains &quot;delete&quot;</code><br><code>OperationName contains &quot;remove&quot;</code><br><code>OperationName has &quot;Create&quot;</code><br><code>OperationName has_any &quot;Create,Update&quot;</code><br><code>OperationName has_any &quot;Ip,Security Rule&quot;</code></td>
+  <td style="text-align:left"><code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationNameValue contains &quot;cluster&quot;</code><br><code>OperationNameValue contains &quot;insights&quot;</code><br><code>OperationNameValue contains &quot;storage&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1554,7 +1606,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationName contains &quot;Delete&quot;</code><br><code>OperationName contains &quot;PIM&quot;</code><br><code>OperationName contains &quot;Remove&quot;</code><br><code>OperationNameValue contains &quot;cluster&quot;</code><br><code>OperationNameValue contains &quot;insights&quot;</code><br><code>OperationNameValue contains &quot;storage&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></td>
+  <td style="text-align:left"><code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1562,7 +1614,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationName in &quot;Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,AzureFirewallThreatIntelLog,NetworkSecurityGroupEvents,Reset user password,Update user&quot;</code><br><code>OperationName contains &quot;PIM&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></td>
+  <td style="text-align:left"><code>Caller contains &quot;@&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1730,7 +1782,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationName in &quot;Add member to role,Add user,AzureFirewallIDSLog,NetworkSecurityGroupEvents,Reset user password,Update user&quot;</code><br><code>OperationName contains &quot;PIM&quot;</code><br><code>OperationName contains &quot;create&quot;</code><br><code>OperationName contains &quot;delete&quot;</code><br><code>OperationName contains &quot;lockbox&quot;</code><br><code>OperationName contains &quot;remove&quot;</code><br><code>OperationName contains &quot;update&quot;</code><br><code>OperationNameValue contains &quot;recovery&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.KeyVault&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></td>
+  <td style="text-align:left"><code>ActivityStatusValue in &quot;Succeeded,Success&quot;</code><br><code>OperationNameValue contains &quot;recovery&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.KeyVault&quot;</code><br><code>OperationNameValue startswith &quot;Microsoft.Logic&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1738,7 +1790,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActivityStatusValue == &quot;Success&quot;</code><br><code>Caller contains &quot;@&quot;</code><br><code>OperationName in &quot;Add app role assignment to service principal,Add delegated permission grant,Add service principal credentials,Admin deleted security info,Admin registered security info,Admin updated security info,Consent to application,GetBlob,ListBlobs,ListBlobsHierarchySegment,ListContainersSegment,Set domain authentication,Set federation settings on domain,User changed default security info,User deleted security info,User registered security info,User updated security info&quot;</code><br><code>OperationName has_any &quot;clusterrolebindings,rolebindings&quot;</code><br><code>OperationName has_any &quot;cronjobs,daemonsets&quot;</code><br><code>OperationName has_any &quot;cronjobs/create,daemonsets/create&quot;</code><br><code>OperationNameValue == &quot;Microsoft.Authorization/roleAssignments/delete&quot;</code><br><code>OperationNameValue contains &quot;WebApplicationFirewall&quot;</code><br><code>OperationNameValue contains &quot;azureFirewall&quot;</code><br><code>OperationNameValue contains &quot;firewallPolicies&quot;</code><br><code>OperationNameValue contains &quot;networkSecurityGroup&quot;</code><br><code>OperationNameValue contains &quot;roleAssignments&quot;</code><br><code>OperationNameValue contains &quot;routeTable&quot;</code><br><code>OperationNameValue contains &quot;routes/&quot;</code><br><code>OperationNameValue contains &quot;subnets&quot;</code><br><code>OperationNameValue contains &quot;virtualNetworkGateway&quot;</code></td>
+  <td style="text-align:left"><code>ActivityStatusValue == &quot;Success&quot;</code><br><code>Caller contains &quot;@&quot;</code><br><code>OperationNameValue == &quot;Microsoft.Authorization/roleAssignments/delete&quot;</code><br><code>OperationNameValue contains &quot;WebApplicationFirewall&quot;</code><br><code>OperationNameValue contains &quot;azureFirewall&quot;</code><br><code>OperationNameValue contains &quot;firewallPolicies&quot;</code><br><code>OperationNameValue contains &quot;networkSecurityGroup&quot;</code><br><code>OperationNameValue contains &quot;roleAssignments&quot;</code><br><code>OperationNameValue contains &quot;routeTable&quot;</code><br><code>OperationNameValue contains &quot;routes/&quot;</code><br><code>OperationNameValue contains &quot;subnets&quot;</code><br><code>OperationNameValue contains &quot;virtualNetworkGateway&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1746,7 +1798,47 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>OperationName == &quot;Consent to application&quot;</code><br><code>OperationName == &quot;Disable Strong Authentication&quot;</code><br><code>OperationName contains &quot;password&quot;</code></td>
+  <td style="text-align:left"><code>ActivityStatus == &quot;Succeeded&quot;</code><br><code>ActivityStatusValue in &quot;Accepted,Failed,Start,Succeeded,Success&quot;</code><br><code>ActivityStatusValue != &quot;Start&quot;</code><br><code>ActivityStatusValue has_any &quot;Succeeded&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>CategoryValue == &quot;Security&quot;</code><br><code>OperationNameValue in &quot;MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE,Microsoft.Authorization/policies/deny/action,Microsoft.Authorization/policies/deployIfNotExists/action,Microsoft.Management&quot;</code><br><code>OperationNameValue in &quot;MICROSOFT.COMPUTE/SNAPSHOTS/WRITE,MICROSOFT.COMPUTE/VIRTUALMACHINES/EXTENSIONS/WRITE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/DELETE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/WRITE,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/MOVERESOURCES/ACTION,MICROSOFT.SERIALCONSOLE/SERIALPORTS/CONNECT/ACTION,Microsoft.Compute/disks/BeginGetAccess/action,Microsoft.ManagedServices/registrationAssignments/Write&quot;</code><br><code>OperationNameValue contains &quot;dnszones&quot;</code><br><code>OperationNameValue endswith &quot;write&quot;</code><br><code>OperationNameValue has_any &quot;ipfilterrules&quot;</code><br><code>Properties contains &quot;got moved from tenant&quot;</code><br><code>Properties contains &quot;publicipaddress&quot;</code><br><code>ResourceProviderValue == &quot;MICROSOFT.STORAGE&quot;</code><br><code>_ResourceId contains &quot;VMAccessWindowsPasswordReset&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActivityStatusValue == &quot;Success&quot;</code><br><code>OperationNameValue in &quot;MICROSOFT.SECURITYCOPILOT/CAPACITIES/WRITE,MICROSOFT.SECURITYCOPILOT/REGISTER/ACTION&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ResourceProvider == &quot;Microsoft.HybridCompute&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName == &quot;Microsoft.Logic/workflows/workflowRunCompleted&quot;</code><br><code>OperationName has &quot;Create&quot;</code><br><code>OperationName has &quot;Delete&quot;</code><br><code>OperationName has &quot;Disable&quot;</code><br><code>OperationName has &quot;Enable&quot;</code><br><code>OperationName has &quot;set&quot;</code><br><code>OperationName startswith &quot;Microsoft.Logic/workflows/workflowAction&quot;</code><br><code>OperationName startswith &quot;Microsoft.Logic/workflows/workflowRun&quot;</code><br><code>OperationName startswith &quot;Microsoft.Logic/workflows/workflowRunCompleted&quot;</code><br><code>OperationName startswith &quot;Microsoft.Logic/workflows/workflowTrigger&quot;</code><br><code>ResourceProviderValue in &quot;Microsoft.Logic,Microsoft.Web&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActivityStatus == &quot;Succeeded&quot;</code><br><code>ActivityStatusValue in &quot;Accepted,Failed&quot;</code><br><code>ActivityStatusValue has_any &quot;Succeeded&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>OperationName == &quot;Create or Update Virtual Machine Extension&quot;</code><br><code>OperationNameValue in &quot;Microsoft.Authorization/policies/deny/action,Microsoft.Authorization/policies/deployIfNotExists/action&quot;</code><br><code>OperationNameValue in &quot;MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,Microsoft.Compute/disks/BeginGetAccess/action,Microsoft.ManagedServices/registrationAssignments/Write&quot;</code><br><code>OperationNameValue contains &quot;dnszones&quot;</code><br><code>OperationNameValue endswith &quot;write&quot;</code><br><code>OperationNameValue has_any &quot;ipfilterrules&quot;</code><br><code>Properties contains &quot;publicipaddress&quot;</code><br><code>_ResourceId contains &quot;VMAccessWindowsPasswordReset&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActivityStatusValue contains &quot;Failed&quot;</code><br><code>ActivityStatusValue contains &quot;Succeeded&quot;</code><br><code>OperationNameValue contains &quot;SecurityInsights&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1764,10 +1856,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>67</strong></td>
+  <td style="text-align:center"><strong>73</strong></td>
   <td style="text-align:center"><strong>1</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>68</strong></td>
+  <td style="text-align:center"><strong>74</strong></td>
 </tr>
 </tbody>
 </table>
@@ -1787,10 +1879,10 @@
 <tr>
   <td style="text-align:left"><code>Succeeded</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Accepted</code></td>
@@ -1818,18 +1910,18 @@
 <tr>
   <td style="text-align:left"><code>Success</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">11</td>
+  <td style="text-align:center">13</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>11</strong></td>
+  <td style="text-align:center"><strong>13</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Succeeded</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">11</td>
+  <td style="text-align:center">12</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>11</strong></td>
+  <td style="text-align:center"><strong>12</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>startswith Accept</code></td>
@@ -1841,6 +1933,22 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>has_any Succeeded</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Accepted</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Failed</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1856,7 +1964,31 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Accepted</code></td>
+  <td style="text-align:left"><code>Start</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!= Start</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains Failed</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains Succeeded</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1881,18 +2013,18 @@
 <tr>
   <td style="text-align:left"><code>Created</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">9</td>
+  <td style="text-align:center">11</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>9</strong></td>
+  <td style="text-align:center"><strong>11</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>OK</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">8</td>
+  <td style="text-align:center">10</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>8</strong></td>
+  <td style="text-align:center"><strong>10</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Accepted</code></td>
@@ -1943,10 +2075,10 @@
 <tr>
   <td style="text-align:left"><code>contains @</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has @</code></td>
@@ -1982,10 +2114,10 @@
 <tr>
   <td style="text-align:left"><code>Security</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>ServiceHealth</code></td>
@@ -2013,26 +2145,26 @@
 <tr>
   <td style="text-align:left"><code>Error</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Warning</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Informational</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Information</code></td>
@@ -2058,367 +2190,55 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><code>Add member to role</code></td>
+  <td style="text-align:left"><code>Create or Update Virtual Machine Extension</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">9</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>9</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Add user</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">9</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>9</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Reset user password</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">9</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>9</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Update user</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">9</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>9</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains PIM</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">9</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>9</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains Delete</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">6</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>AzureFirewallIDSLog</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>NetworkSecurityGroupEvents</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains delete</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains remove</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains Create</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains Remove</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains Update</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Consent to application</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ApplicationGatewayFirewall</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Create role assignment</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Set domain authentication</code></td>
+  <td style="text-align:left"><code>contains delete</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Set federation settings on domain</code></td>
+  <td style="text-align:left"><code>contains remove</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>contains Add</code></td>
+  <td style="text-align:left"><code>Microsoft.Logic/workflows/workflowRunCompleted</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains Audit</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains Change</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains Log</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains Monitor</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains Write</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains reset</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>!contains external</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>!contains invite</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>!contains licnense</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains group</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains member</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains principal</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains role</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains user</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Create Deployment</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Create or Update Virtual Machine</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>List Storage Account Keys</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Sign-in activity</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>!= Consent to application</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains delet</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has Create</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>has_any Create</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any Update</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any Ip</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any Security Rule</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>AzureFirewallThreatIntelLog</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Create or Update Virtual Machine Extension</code></td>
+  <td style="text-align:left"><code>has Delete</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2426,7 +2246,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>contains create</code></td>
+  <td style="text-align:left"><code>has Disable</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2434,7 +2254,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>contains lockbox</code></td>
+  <td style="text-align:left"><code>has Enable</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2442,7 +2262,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>contains update</code></td>
+  <td style="text-align:left"><code>has set</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2450,7 +2270,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Add app role assignment to service principal</code></td>
+  <td style="text-align:left"><code>startswith Microsoft.Logic/workflows/workflowAction</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2458,7 +2278,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Add delegated permission grant</code></td>
+  <td style="text-align:left"><code>startswith Microsoft.Logic/workflows/workflowRun</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2466,7 +2286,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Add service principal credentials</code></td>
+  <td style="text-align:left"><code>startswith Microsoft.Logic/workflows/workflowRunCompleted</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2474,151 +2294,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Admin deleted security info</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Admin registered security info</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Admin updated security info</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>GetBlob</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ListBlobs</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ListBlobsHierarchySegment</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ListContainersSegment</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>User changed default security info</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>User deleted security info</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>User registered security info</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>User updated security info</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any clusterrolebindings</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any rolebindings</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any cronjobs</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any daemonsets</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any cronjobs/create</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any daemonsets/create</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Disable Strong Authentication</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>contains password</code></td>
+  <td style="text-align:left"><code>startswith Microsoft.Logic/workflows/workflowTrigger</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2682,6 +2358,22 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>endswith delete</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>endswith write</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any ipfilterrules</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -2793,6 +2485,54 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>Microsoft.Authorization/policies/deny/action</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Microsoft.Authorization/policies/deployIfNotExists/action</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Microsoft.Compute/disks/BeginGetAccess/action</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Microsoft.ManagedServices/registrationAssignments/Write</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains dnszones</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>MICROSOFT.INSIGHTS/DIAGNOSTICSETTINGS/DELETE</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -2842,22 +2582,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>microsoft.compute/virtualMachines/write</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>endswith write</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any ipfilterrules</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2969,6 +2693,94 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Microsoft.Management</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>MICROSOFT.COMPUTE/SNAPSHOTS/WRITE</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>MICROSOFT.COMPUTE/VIRTUALMACHINES/EXTENSIONS/WRITE</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/DELETE</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/WRITE</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/MOVERESOURCES/ACTION</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>MICROSOFT.SERIALCONSOLE/SERIALPORTS/CONNECT/ACTION</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>MICROSOFT.SECURITYCOPILOT/CAPACITIES/WRITE</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>MICROSOFT.SECURITYCOPILOT/REGISTER/ACTION</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains SecurityInsights</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>has_any write</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -3001,6 +2813,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>contains publicipaddress</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains got moved from tenant</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -3063,6 +2883,29 @@
 </tr>
 </tbody>
 </table>
+<h3 id="resourceprovider">ResourceProvider</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>Microsoft.HybridCompute</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+</tbody>
+</table>
 <h3 id="resourceprovidervalue">ResourceProviderValue</h3>
 <table>
 <thead>
@@ -3108,6 +2951,30 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
+<tr>
+  <td style="text-align:left"><code>MICROSOFT.STORAGE</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Microsoft.Logic</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Microsoft.Web</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
 </tbody>
 </table>
 <h3 id="_resourceid">_ResourceId</h3>
@@ -3130,6 +2997,14 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>7</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains VMAccessWindowsPasswordReset</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>

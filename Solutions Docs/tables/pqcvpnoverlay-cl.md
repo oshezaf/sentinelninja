@@ -8,9 +8,7 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✗ No |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -91,7 +89,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [QCryptonPQCVPNOverlayPosture](../content/github-only-qcryptonpqcvpnoverlayposture-d96b1cbe.md) |  |
+| [QCrypton PQC VPN Overlay Posture](../content/github-only-qcrypton-pqc-vpn-overlay-posture-47b40726.md) |  |
 
 ---
 

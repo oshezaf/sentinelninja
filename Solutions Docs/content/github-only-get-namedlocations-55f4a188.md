@@ -14,6 +14,14 @@ author: Thijs Lecomte
 | **Solution** | GitHub Only |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Playbooks/Save-NamedLocations/azuredeploy.json) |
 
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Transformations | Ingestion API | Lake-Only |
+|:------|:---------------:|:-------------:|:---------:|
+| [`[variables('Sentinel_LogName')]_CL`](../tables/[variables-'sentinel-logname'-]-cl.md) | ? | ✓ | ? |
+
 ## Logic App Connectors
 
 This playbook uses **3** Logic App connectors / built-in actions:

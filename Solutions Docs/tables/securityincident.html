@@ -82,7 +82,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">AdditionalData</td>
@@ -157,7 +157,7 @@
 <tr>
   <td style="text-align:left">IncidentUrl</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The URI to open the incident in Microsoft Sentinel portal</td>
+  <td style="text-align:left">The URI to open the incident in Azure Sentinel portal</td>
 </tr>
 <tr>
   <td style="text-align:left">Labels</td>
@@ -207,7 +207,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">Status</td>
@@ -246,7 +246,7 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/securityincident">SecurityIncident Schema Reference (Azure Monitor)</a></li>
 </ul>
-<h2 id="solutions">Solutions (40)</h2>
+<h2 id="solutions">Solutions (41)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a></li>
@@ -259,6 +259,7 @@
 <li><a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a></li>
 <li><a href="../solutions/dora-compliance.html">DORA Compliance</a></li>
 <li><a href="../solutions/dpdp-compliance.html">DPDP Compliance</a></li>
+<li><a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a></li>
 <li><a href="../solutions/elliot-by-vision.html">Elliot by Vision</a></li>
 <li><a href="../solutions/gdpr-compliance-&amp;-data-security.html">GDPR Compliance &amp; Data Security</a></li>
 <li><a href="../solutions/greynoisethreatintelligence.html">GreyNoiseThreatIntelligence</a></li>
@@ -291,7 +292,7 @@
 <li><a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a></li>
 </ul>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (100)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (99)</h2>
 <h3 id="analytic-rules">Analytic Rules (4)</h3>
 <p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong></p>
 <table>
@@ -367,7 +368,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (69)</h3>
+<h3 id="workbooks">Workbooks (68)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
 <table>
 <thead>
@@ -508,6 +509,21 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/dpdp-compliance-dpdpcompliance-18571e87.html">DPDPCompliance</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusathreatintelligence-9990ae2d.html">DugganUSAThreatIntelligence</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -972,79 +988,71 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-amamigrationtracker-7a7462f4.html">AMAmigrationTracker</a></td>
+  <td style="text-align:left"><a href="../content/github-only-ama-migration-tracker-d81c8f00.html">AMA migration tracker</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-advancedworkbookconcepts-3495e806.html">AdvancedWorkbookConcepts</a></td>
+  <td style="text-align:left"><a href="../content/github-only-advanced-workbook-concepts-92a4c50b.html">Advanced Workbook Concepts</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-analyticsefficiency-b881d5ae.html">AnalyticsEfficiency</a></td>
+  <td style="text-align:left"><a href="../content/github-only-analytics-efficiency-83fc3cb8.html">Analytics Efficiency</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-analyticshealthaudit-cb1c8682.html">AnalyticsHealthAudit</a></td>
+  <td style="text-align:left"><a href="../content/github-only-analytics-health-&amp;-audit-c03e6850.html">Analytics Health &amp; Audit</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-anomaliesvisualization-9d418617.html">AnomaliesVisualization</a></td>
+  <td style="text-align:left"><a href="../content/github-only-azure-key-vault-security-eec4c183.html">Azure Key Vault Security</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-anomalydata-27a3f7c6.html">AnomalyData</a></td>
+  <td style="text-align:left"><a href="../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.html">DoD Zero Trust Strategy Workbook</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-azurekeyvaultworkbook-81485e59.html">AzureKeyVaultWorkbook</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-dodzerotrustworkbook-844294c8.html">DoDZeroTrustWorkbook</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-incidenttasksworkbook-b100c180.html">IncidentTasksWorkbook</a></td>
+  <td style="text-align:left"><a href="../content/github-only-incident-tasks-workbook-66259c86.html">Incident Tasks Workbook</a></td>
   <td style="text-align:left"><code>Owner == &quot;Unassigned&quot;</code><br><code>Owner != &quot;Unassigned&quot;</code><br><code>Tasks != &quot;[]&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-investigationinsights-8694eaf8.html">InvestigationInsights</a></td>
+  <td style="text-align:left"><a href="../content/github-only-investigation-insights-d9dbec57.html">Investigation Insights</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.html">MicrosoftSentinelDeploymentandMigrationTracker</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.html">Microsoft Sentinel Deployment and Migration Tracker</a></td>
   <td style="text-align:left"><code>Classification in &quot;BenignPositive,FalsePositive,TruePositive,Undetermined&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-optimizationworkbook-7387c8bb.html">OptimizationWorkbook</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-sentinel-optimization-workbook-4f8d9513.html">Microsoft Sentinel Optimization Workbook</a></td>
   <td style="text-align:left"><code>ModifiedBy !has &quot;automation&quot;</code><br><code>ModifiedBy !has &quot;automation rule&quot;</code><br><code>ModifiedBy !has &quot;playbook&quot;</code><br><code>ModifiedBy has &quot;automation&quot;</code><br><code>ModifiedBy has_any &quot;playbook&quot;</code><br><code>Tasks != &quot;[]&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-securityoperationsefficiency-84293023.html">SecurityOperationsEfficiency</a></td>
+  <td style="text-align:left"><a href="../content/github-only-security-operations-efficiency-416c43df.html">Security Operations Efficiency</a></td>
   <td style="text-align:left"><code>ModifiedBy !in &quot;Alert Grouping,Fusion,Incident created from alert&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-sentinelworkspacerecontools-74b07e4a.html">SentinelWorkspaceReconTools</a></td>
+  <td style="text-align:left"><a href="../content/github-only-sentinel-central-1e8e85ae.html">Sentinel Central</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-sentinel-central-2a36f7ae.html">Sentinel_Central</a></td>
+  <td style="text-align:left"><a href="../content/github-only-sentinel-workspace-recon-tools-a6023dc5.html">Sentinel Workspace Recon Tools</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-threatintelligence-250cda74.html">ThreatIntelligence</a></td>
+  <td style="text-align:left"><a href="../content/github-only-threat-intelligence-f4adda0b.html">Threat Intelligence</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-userentitybehavioranalytics-2c986bb5.html">UserEntityBehaviorAnalytics</a></td>
+  <td style="text-align:left"><a href="../content/github-only-user-analytics-431a02ba.html">User Analytics</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-user-analytics-workbook-b95f3e5a.html">User_Analytics_Workbook</a></td>
+  <td style="text-align:left"><a href="../content/github-only-user-and-entity-behavior-analytics-9461c470.html">User And Entity Behavior Analytics</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-zerotruststrategyworkbook-cd80dc2b.html">ZeroTrustStrategyWorkbook</a></td>
+  <td style="text-align:left"><a href="../content/github-only-zero-trust-strategy-workbook-ea5dac67.html">Zero Trust Strategy Workbook</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -1277,8 +1285,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (19 criteria, 24 total references)</h2>
-<p>References by type: 0 connectors, 24 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (21 criteria, 28 total references)</h2>
+<p>References by type: 0 connectors, 28 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -1294,10 +1302,10 @@
 <tr>
   <td style="text-align:left"><code>ModifiedBy !in &quot;Alert Grouping,Fusion,Incident created from alert&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Classification in &quot;BenignPositive,FalsePositive,TruePositive,Undetermined&quot;</code><br><code>Severity == &quot;High&quot;</code><br><code>Title contains &quot;PII&quot;</code><br><code>Title contains &quot;USB&quot;</code><br><code>Title contains &quot;access&quot;</code><br><code>Title contains &quot;account&quot;</code><br><code>Title contains &quot;backdoor&quot;</code><br><code>Title contains &quot;beacon&quot;</code><br><code>Title contains &quot;brute&quot;</code><br><code>Title contains &quot;c2&quot;</code><br><code>Title contains &quot;confidential&quot;</code><br><code>Title contains &quot;cred&quot;</code><br><code>Title contains &quot;data&quot;</code><br><code>Title contains &quot;deny&quot;</code><br><code>Title contains &quot;drive&quot;</code><br><code>Title contains &quot;execution&quot;</code><br><code>Title contains &quot;exfil&quot;</code><br><code>Title contains &quot;exploit&quot;</code><br><code>Title contains &quot;file&quot;</code><br><code>Title contains &quot;intellectual&quot;</code><br><code>Title contains &quot;leak&quot;</code><br><code>Title contains &quot;logon&quot;</code><br><code>Title contains &quot;loss&quot;</code><br><code>Title contains &quot;media&quot;</code><br><code>Title contains &quot;removable&quot;</code><br><code>Title contains &quot;restricted&quot;</code><br><code>Title contains &quot;sensitive&quot;</code><br><code>Title contains &quot;shared&quot;</code><br><code>Title contains &quot;sign&quot;</code><br><code>Title contains &quot;software&quot;</code><br><code>Title contains &quot;spill&quot;</code><br><code>Title contains &quot;storage&quot;</code><br><code>Title contains &quot;test&quot;</code><br><code>Title contains &quot;tool&quot;</code><br><code>Title contains &quot;trojan&quot;</code><br><code>Title contains &quot;usb&quot;</code><br><code>Title contains &quot;virus&quot;</code><br><code>Title contains &quot;ware&quot;</code></td>
@@ -1309,6 +1317,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>Classification == &quot;TruePositive&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Owner == &quot;Unassigned&quot;</code><br><code>Owner != &quot;Unassigned&quot;</code><br><code>Tasks != &quot;[]&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1412,14 +1428,6 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Owner == &quot;Unassigned&quot;</code><br><code>Owner != &quot;Unassigned&quot;</code><br><code>Tasks != &quot;[]&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>ModifiedBy != &quot;Incident created from alert&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -1444,12 +1452,28 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>Classification in &quot;BenignPositive,FalsePositive,TruePositive,Undetermined&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ModifiedBy !has &quot;automation&quot;</code><br><code>ModifiedBy !has &quot;automation rule&quot;</code><br><code>ModifiedBy !has &quot;playbook&quot;</code><br><code>ModifiedBy has &quot;automation&quot;</code><br><code>ModifiedBy has_any &quot;playbook&quot;</code><br><code>Tasks != &quot;[]&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>24</strong></td>
+  <td style="text-align:center"><strong>28</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>24</strong></td>
+  <td style="text-align:center"><strong>28</strong></td>
 </tr>
 </tbody>
 </table>
@@ -1852,34 +1876,34 @@
 <tr>
   <td style="text-align:left"><code>TruePositive</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">6</td>
+  <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
+  <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>BenignPositive</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>FalsePositive</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Undetermined</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!= TruePositive</code></td>
@@ -1993,29 +2017,69 @@
 <tr>
   <td style="text-align:left"><code>!= Incident created from alert</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!= Alert Grouping</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>!= Alert Grouping</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>!= Fusion</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains playbook - censys</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!has automation</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!has automation rule</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!has playbook</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has automation</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any playbook</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2040,18 +2104,18 @@
 <tr>
   <td style="text-align:left"><code>Unassigned</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!= Unassigned</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2141,10 +2205,10 @@
 <tr>
   <td style="text-align:left"><code>!= []</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 </tbody>
 </table>

@@ -35,7 +35,7 @@ Reference for Event table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AzureDeploymentID | string | Azure deployment ID of the cloud service the log belongs to. Only populated when events are collected using Azure Diagnostics agent and collected from Azure storage. |
@@ -46,13 +46,13 @@ Reference for Event table in Azure Monitor Logs.
 | EventLevel | int | Severity of the event in numeric form. |
 | EventLevelName | string | Severity of the event in text form. |
 | EventLog | string | Name of the event log that the event was collected from. |
-| ManagementGroupName | string | Name of the management group for System Center Operations Manager agents. For other agents this value is AOI-&lt;workspace ID&gt; |
+| ManagementGroupName | string | Name of the management group for System Center Operations Manager agents. For other agents this value is AOI-<workspace ID> |
 | Message | string | Event message for the different Languages. The language is defined by the LCID attribute. |
 | ParameterXml | string | Event parameter values in XML format. |
 | RenderedDescription | string | Event description with parameter values. |
 | Role | string | Role of the cloud service the log belongs to. Only populated when events are collected using Azure Diagnostics agent and collected from Azure storage. |
 | Source | string | Source of the event. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TimeGenerated | datetime | Date and time the record was created. |
 | Type | string | The name of the table |
 | UserName | string | User name of the account that logged the event. |
@@ -102,7 +102,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (99)
+## Content Items Using This Table (97)
 
 ### Analytic Rules (30)
 
@@ -270,6 +270,12 @@ This table is ingested by the following connectors:
 | [Known Nylon Typhoon Registry modifications patterns](../content/legacy-ioc-based-threat-protection-known-nylon-typhoon-registry-modifications-patterns-f090f8f4a-b986-42d2-b536-e0795c723e25-f442d105.md) |
 | [SolarWinds Inventory](../content/legacy-ioc-based-threat-protection-solarwinds-inventory-278592b5-612b-48a4-bb38-4c01ff8ee2a5-c7f23741.md) |
 
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [Hunt for alerts correlated with Teams messages](../content/microsoft-defender-xdr-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-10902042.md) |  |
+
 **In solution [Windows Security Events](../solutions/windows-security-events.md):**
 
 | Hunting Query | Selection Criteria |
@@ -290,13 +296,12 @@ This table is ingested by the following connectors:
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
 | [AD FS Database Local SQL Statements](../content/github-only-ad-fs-database-local-sql-statements-81fab62b-ef92-487a-9c35-a91a116309e6-3d6b6fc8.md) | `EventID == "33205"`<br>`EventLog == "Application"`<br>`RenderedDescription has_all "database_name:AdfsConfigurationV4"`<br>`Source == "MSSQL$MICROSOFT##WID"` |
-| [Hunt for alerts correlated with Teams messages](../content/microsoft-defender-xdr-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-10902042.md) |  |
 | [Hunt for alerts correlated with Teams messages](../content/github-only-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-5cff556f.md) |  |
 | [Potential Local Exploitation for Privilege Escalation](../content/github-only-potential-local-exploitation-for-privilege-escalation-a78b826e-f2d1-42f9-b21b-20cf3bc2d391-4c7607f3.md) | `EventID == "1"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` |
 | [Rare firewall rule changes using netsh](../content/github-only-rare-firewall-rule-changes-using-netsh-3dc5dc8b-160b-407e-9925-24a91e3599df-309055ae.md) | `Source == "Microsoft-Windows-Sysmon"` |
 | [Windows System Shutdown/Reboot(Sysmon)](../content/github-only-windows-system-shutdown-reboot-sysmon-024b3726-add7-4e06-842d-932034ba21f7-a74b2f46.md) | `EventID == "1"`<br>`Source == "Microsoft-Windows-Sysmon"` |
 
-### Workbooks (19)
+### Workbooks (17)
 
 **In solution [Azure Web Application Firewall (WAF)](../solutions/azure-web-application-firewall-waf.md):**
 
@@ -352,15 +357,13 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [ExchangeCompromiseHunting](../content/github-only-exchangecompromisehunting-4fe3c3f0.md) | `EventLog == "Application"`<br>`RenderedDescription !contains "System.OutOfMemoryException"`<br>`RenderedDescription contains "MSExchange Unified Messaging"`<br>`RenderedDescription contains "TextFormattingRunProperties"`<br>`RenderedDescription contains "umworkerprocess"`<br>`RenderedDescription startswith "An unhandled exception occurred in a UM worker process"`<br>`RenderedDescription startswith "The Microsoft Exchange Unified Messaging service"`<br>`RenderedDescription startswith "Watson report"`<br>`Source == "Microsoft-Windows-Sysmon"`<br>`Source startswith "MSExchange"` |
-| [InsecureProtocols](../content/github-only-insecureprotocols-bd42e6f8.md) | `EventLog == "Microsoft-Windows-SMBServer/Audit"`<br>`EventLog == "System"`<br>`Source == "NETLOGON"` |
-| [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
-| [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) | `ParameterXml in "<Param>WinDefend</Param>,<Param>sgrmbroker</Param>"`<br>`Source == "Microsoft-Windows-Sysmon"`<br>`Source == "Microsoft-Windows-SENSE"` |
-| [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) | `ParameterXml in "<Param>WinDefend</Param>,<Param>sgrmbroker</Param>"`<br>`Source == "Microsoft-Windows-Sysmon"`<br>`Source == "Microsoft-Windows-SENSE"` |
-| [SquadraTechnologiesSecRMM](../content/github-only-squadratechnologiessecrmm-3e33bcf1.md) |  |
-| [SysmonThreatHunting](../content/github-only-sysmonthreathunting-ea4856c6.md) | `RenderedDescription contains "File create"`<br>`RenderedDescription contains "Image loaded"`<br>`RenderedDescription contains "Network connect"`<br>`RenderedDescription contains "Process access"`<br>`RenderedDescription contains "Process create"`<br>`Source contains "sysmon"` |
-| [VeeamSecurityActivities](../content/github-only-veeamsecurityactivities-c31c4544.md) |  |
-| [WebApplicationFirewallWAFTypeEvents](../content/github-only-webapplicationfirewallwaftypeevents-96b07e7c.md) |  |
+| [Exchange Compromise Hunting](../content/github-only-exchange-compromise-hunting-5788af99.md) | `EventLog == "Application"`<br>`RenderedDescription !contains "System.OutOfMemoryException"`<br>`RenderedDescription contains "MSExchange Unified Messaging"`<br>`RenderedDescription contains "TextFormattingRunProperties"`<br>`RenderedDescription contains "umworkerprocess"`<br>`RenderedDescription startswith "An unhandled exception occurred in a UM worker process"`<br>`RenderedDescription startswith "The Microsoft Exchange Unified Messaging service"`<br>`RenderedDescription startswith "Watson report"`<br>`Source == "Microsoft-Windows-Sysmon"`<br>`Source startswith "MSExchange"` |
+| [Insecure Protocols](../content/github-only-insecure-protocols-c9781489.md) | `EventLog == "Microsoft-Windows-SMBServer/Audit"`<br>`EventLog == "System"`<br>`Source == "NETLOGON"` |
+| [Microsoft Web Application Firewall (WAF) - Azure WAF](../content/github-only-microsoft-web-application-firewall-waf-azure-waf-a5c5f3c6.md) |  |
+| [Sentinel Workspace Recon Tools](../content/github-only-sentinel-workspace-recon-tools-a6023dc5.md) |  |
+| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) | `ParameterXml in "<Param>WinDefend</Param>,<Param>sgrmbroker</Param>"`<br>`Source == "Microsoft-Windows-Sysmon"`<br>`Source == "Microsoft-Windows-SENSE"` |
+| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) | `ParameterXml in "<Param>WinDefend</Param>,<Param>sgrmbroker</Param>"`<br>`Source == "Microsoft-Windows-Sysmon"`<br>`Source == "Microsoft-Windows-SENSE"` |
+| [Sysmon Threat Hunting](../content/github-only-sysmon-threat-hunting-e3d95778.md) | `RenderedDescription contains "File create"`<br>`RenderedDescription contains "Image loaded"`<br>`RenderedDescription contains "Network connect"`<br>`RenderedDescription contains "Process access"`<br>`RenderedDescription contains "Process create"`<br>`Source contains "sysmon"` |
 
 ### Defender Workbooks (4)
 
@@ -426,9 +429,9 @@ This table collects data from the following Azure resource types:
 - `microsoft.compute/virtualmachinescalesets`
 - `microsoft.azurestackhci/clusters`
 
-## Selection Criteria Summary (33 criteria, 82 total references)
+## Selection Criteria Summary (37 criteria, 87 total references)
 
-References by type: 4 connectors, 65 content items, 6 ASIM parsers, 7 other parsers.
+References by type: 4 connectors, 70 content items, 6 ASIM parsers, 7 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -447,16 +450,20 @@ References by type: 4 connectors, 65 content items, 6 ASIM parsers, 7 other pars
 | `EventID in "18,3"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 2 | - | - | **2** |
 | `RenderedDescription contains "Hello"` | - | 2 | - | - | **2** |
 | `EventID in "1001,1069,1205"`<br>`EventLevelName == "Error"`<br>`RenderedDescription has_any "failover"` | - | 2 | - | - | **2** |
+| `ParameterXml in "<Param>WinDefend</Param>,<Param>sgrmbroker</Param>"`<br>`Source == "Microsoft-Windows-Sysmon"`<br>`Source == "Microsoft-Windows-SENSE"` | - | 2 | - | - | **2** |
 | `EventLog == "Application"` | 1 | - | - | - | **1** |
+| `EventLog in "Application,MSExchange Management,System"` | 1 | - | - | - | **1** |
 | `EventLog == "MSExchange Management"` | 1 | - | - | - | **1** |
 | `EventLevel in "1,2,3"`<br>`Source == "ALCWebCTRL"` | 1 | - | - | - | **1** |
-| `EventLog in "Application,MSExchange Management,System"` | 1 | - | - | - | **1** |
 | `EventID in "1,7"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 1 | - | - | **1** |
 | `EventLevelName == "error"`<br>`EventLog == "Application"`<br>`RenderedDescription !contains "System.OutOfMemoryException"`<br>`RenderedDescription contains "MSExchange Unified Messaging"`<br>`RenderedDescription contains "TextFormattingRunProperties"`<br>`RenderedDescription contains "umworkerprocess"`<br>`RenderedDescription startswith "An unhandled exception occurred in a UM worker process"`<br>`RenderedDescription startswith "The Microsoft Exchange Unified Messaging service"`<br>`RenderedDescription startswith "Watson report"`<br>`Source startswith "MSExchange"` | - | 1 | - | - | **1** |
 | `ParameterXml in "<Param>WinDefend</Param>,<Param>sgrmbroker</Param>"`<br>`Source == "Microsoft-Windows-SENSE"` | - | 1 | - | - | **1** |
 | `EventID == "7045"` | - | 1 | - | - | **1** |
 | `EventID == "1"`<br>`EventLog has "shutdown.exe"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 1 | - | - | **1** |
 | `EventID == "33205"`<br>`EventLog == "Application"`<br>`RenderedDescription has_all "database_name:AdfsConfigurationV4"`<br>`Source == "MSSQL$MICROSOFT##WID"` | - | 1 | - | - | **1** |
+| `EventLog == "Application"`<br>`RenderedDescription !contains "System.OutOfMemoryException"`<br>`RenderedDescription contains "MSExchange Unified Messaging"`<br>`RenderedDescription contains "TextFormattingRunProperties"`<br>`RenderedDescription contains "umworkerprocess"`<br>`RenderedDescription startswith "An unhandled exception occurred in a UM worker process"`<br>`RenderedDescription startswith "The Microsoft Exchange Unified Messaging service"`<br>`RenderedDescription startswith "Watson report"`<br>`Source == "Microsoft-Windows-Sysmon"`<br>`Source startswith "MSExchange"` | - | 1 | - | - | **1** |
+| `EventLog == "Microsoft-Windows-SMBServer/Audit"`<br>`EventLog == "System"`<br>`Source == "NETLOGON"` | - | 1 | - | - | **1** |
+| `RenderedDescription contains "File create"`<br>`RenderedDescription contains "Image loaded"`<br>`RenderedDescription contains "Network connect"`<br>`RenderedDescription contains "Process access"`<br>`RenderedDescription contains "Process create"`<br>`Source contains "sysmon"` | - | 1 | - | - | **1** |
 | `EventID == "22"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | - | 1 | - | **1** |
 | `EventID in "11,23,26"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | - | 1 | - | **1** |
 | `EventID == "5"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | - | 1 | - | **1** |
@@ -465,7 +472,7 @@ References by type: 4 connectors, 65 content items, 6 ASIM parsers, 7 other pars
 | `EventID in "1,10,11,12,13,14,15,16,17,18,19,2,20,21,22,23,3,4,5,6,7,8,9"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | - | - | 1 | **1** |
 | `EventID in "1,10,11,12,13,14,15,16,17,18,19,2,20,21,22,23,24,255,3,4,5,6,7,8,9"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | - | - | 1 | **1** |
 | `EventID in "1,10,11,12,13,14,15,16,17,18,19,2,20,21,3,4,5,6,7,8,9"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | - | - | 1 | **1** |
-| **Total** | **4** | **65** | **6** | **7** | **82** |
+| **Total** | **4** | **70** | **6** | **7** | **87** |
 
 ### EventID
 
@@ -524,45 +531,53 @@ References by type: 4 connectors, 65 content items, 6 ASIM parsers, 7 other pars
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `Microsoft-Windows-Sysmon/Operational` | - | 20 | - | - | **20** |
-| `Application` | 2 | 6 | - | - | **8** |
+| `Application` | 2 | 7 | - | - | **9** |
 | `MSExchange Management` | 2 | 5 | - | 1 | **8** |
-| `System` | 1 | - | - | - | **1** |
+| `System` | 1 | 1 | - | - | **2** |
 | `has shutdown.exe` | - | 1 | - | - | **1** |
+| `Microsoft-Windows-SMBServer/Audit` | - | 1 | - | - | **1** |
 
 ### ParameterXml
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `<Param>WinDefend</Param>` | - | 1 | - | - | **1** |
-| `<Param>sgrmbroker</Param>` | - | 1 | - | - | **1** |
+| `<Param>WinDefend</Param>` | - | 3 | - | - | **3** |
+| `<Param>sgrmbroker</Param>` | - | 3 | - | - | **3** |
 
 ### RenderedDescription
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `has_any Downloaded` | - | 4 | - | - | **4** |
+| `!contains System.OutOfMemoryException` | - | 2 | - | - | **2** |
+| `contains MSExchange Unified Messaging` | - | 2 | - | - | **2** |
+| `contains TextFormattingRunProperties` | - | 2 | - | - | **2** |
+| `contains umworkerprocess` | - | 2 | - | - | **2** |
+| `startswith An unhandled exception occurred in a UM worker process` | - | 2 | - | - | **2** |
+| `startswith The Microsoft Exchange Unified Messaging service` | - | 2 | - | - | **2** |
+| `startswith Watson report` | - | 2 | - | - | **2** |
 | `contains Hello` | - | 2 | - | - | **2** |
 | `has_any failover` | - | 2 | - | - | **2** |
-| `!contains System.OutOfMemoryException` | - | 1 | - | - | **1** |
-| `contains MSExchange Unified Messaging` | - | 1 | - | - | **1** |
-| `contains TextFormattingRunProperties` | - | 1 | - | - | **1** |
-| `contains umworkerprocess` | - | 1 | - | - | **1** |
-| `startswith An unhandled exception occurred in a UM worker process` | - | 1 | - | - | **1** |
-| `startswith The Microsoft Exchange Unified Messaging service` | - | 1 | - | - | **1** |
-| `startswith Watson report` | - | 1 | - | - | **1** |
 | `has_all database_name:AdfsConfigurationV4` | - | 1 | - | - | **1** |
+| `contains File create` | - | 1 | - | - | **1** |
+| `contains Image loaded` | - | 1 | - | - | **1** |
+| `contains Network connect` | - | 1 | - | - | **1** |
+| `contains Process access` | - | 1 | - | - | **1** |
+| `contains Process create` | - | 1 | - | - | **1** |
 
 ### Source
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Microsoft-Windows-Sysmon` | - | 24 | 6 | 5 | **35** |
+| `Microsoft-Windows-Sysmon` | - | 27 | 6 | 5 | **38** |
 | `Service Control Manager` | - | 4 | - | - | **4** |
 | `MOVEit DMZ Audit` | - | 4 | - | - | **4** |
+| `Microsoft-Windows-SENSE` | - | 3 | - | - | **3** |
+| `startswith MSExchange` | - | 2 | - | - | **2** |
 | `ALCWebCTRL` | 1 | - | - | - | **1** |
-| `startswith MSExchange` | - | 1 | - | - | **1** |
-| `Microsoft-Windows-SENSE` | - | 1 | - | - | **1** |
 | `MSSQL$MICROSOFT##WID` | - | 1 | - | - | **1** |
+| `NETLOGON` | - | 1 | - | - | **1** |
+| `contains sysmon` | - | 1 | - | - | **1** |
 | `contains MSSQL` | - | - | - | 1 | **1** |
 
 ---

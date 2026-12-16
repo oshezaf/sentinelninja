@@ -48,7 +48,7 @@ Microsoft Entra interactive and non-interactive sign-ins
 | DeviceTrustType | string | Indicates the trust type of the device that signed in. For managed device scenarios only. Possible values are Workplace, AzureAd, and ServerAd. |
 | EndpointCall | string | Information about the Microsoft Entra ID endpoint that the request was sent to and the type of request sent during sign in |
 | EntraIdDeviceId | string | Unique identifier for the device in Microsoft Entra ID |
-| ErrorCode | int | Contains the error code if a sign-in error occurs. To find a description of a specific error code, visit https://aka.ms/AADsigninsErrorCodes. |
+| ErrorCode | int | Contains the error code if a sign-in error occurs. To find a description of a specific error code, visithttps://aka.ms/AADsigninsErrorCodes. |
 | GatewayJA4 | string | JA4 fingerprint derived from the TLS Client Hello request that identifies the client's TLS configuration |
 | IPAddress | string | IP address assigned to the device during communication |
 | IsCompliant | int | Indicates whether the device that initiated the sign-in is compliant (1) or non-compliant (0) |

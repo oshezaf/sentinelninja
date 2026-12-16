@@ -37,7 +37,7 @@ This content item queries data from the following tables:
 
 | Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
 |:------|:-------------|:---------------:|:-------------:|:---------:|
-| [`CybereinforceCTE_CL`](../tables/cybereinforcecte-cl.md) |  | ✓ | ✓ | ✓ |
+| [`CybereinforceCTE_CL`](../tables/cybereinforcecte-cl.md) |  | ? | ✓ | ? |
 
 ---
 

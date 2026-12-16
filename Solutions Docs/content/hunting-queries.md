@@ -8,7 +8,7 @@
 
 Hunting queries enable proactive threat hunting by security analysts. Unlike analytic rules that run automatically, hunting queries are designed for manual investigation to uncover hidden threats, explore suspicious patterns, and identify indicators of compromise that automated detection may have missed. [Learn more](https://learn.microsoft.com/azure/sentinel/hunting)
 
-**2769 hunting queries** across all Microsoft Sentinel solutions.
+**2777 hunting queries** across all Microsoft Sentinel solutions.
 
 **Jump to:** [#](##) | [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [J](#j) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [Z](#z)
 
@@ -793,6 +793,14 @@ Hunting queries enable proactive threat hunting by security analysts. Unlike ana
 | [Dropbox downloads linked from other site](github-only-dropbox-downloads-linked-from-other-site-de93670b-a1db-4c8c-80aa-5b3146428631-d523e10d.md) | - | 🔗 GitHub Only |
 | [Dropping Payload via certutil](microsoft-defender-xdr-dropping-payload-via-certutil-4d11f63f-5b64-416e-8d77-266e4c6d382e-5c641ea8.md) | InitialAccess, DefenseEvasion | 📦 [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md) |
 | [Dropping payload via certutil](github-only-dropping-payload-via-certutil-f5ff5b00-a90e-40b8-b241-9427a8ec5189-47bd6693.md) | Initial access, Defense evasion | 🔗 GitHub Only |
+| [DugganUSA - device connected to an IP indicator (Defender for Endpoint)](dugganusa-threat-intelligence-dugganusa-device-connected-to-an-ip-indicator-defender-for-endpoint-dc9dd59e-334f-4c42-a07d-fdc78297f4c4-8d3c31ac.md) | CommandAndControl | 📦 [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
+| [DugganUSA - device reached a domain or URL indicator (Defender for Endpoint)](dugganusa-threat-intelligence-dugganusa-device-reached-a-domain-or-url-indicator-defender-for-endpoint-37912a95-3760-43ff-8f29-a0d781fb2218-f381752d.md) | CommandAndControl | 📦 [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
+| [DugganUSA - domain indicator resolved in DNS](dugganusa-threat-intelligence-dugganusa-domain-indicator-resolved-in-dns-55c04d14-991c-4a2c-a103-68dea284c8bd-866e4525.md) | CommandAndControl | 📦 [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
+| [DugganUSA - email carried an indicator, and who clicked (Defender for Office 365)](dugganusa-threat-intelligence-dugganusa-email-carried-an-indicator,-and-who-clicked-defender-for-office--a952f95b-beae-444d-b308-1e7bcaafb1af-952f6d7e.md) | InitialAccess | 📦 [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
+| [DugganUSA - file or process matched a file-hash indicator (Defender for Endpoint)](dugganusa-threat-intelligence-dugganusa-file-or-process-matched-a-file-hash-indicator-defender-for-endpo-f9398de3-89c5-4fa6-9193-3bc04814d65a-70449c4f.md) | Execution | 📦 [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
+| [DugganUSA - IP indicator seen in network sessions](dugganusa-threat-intelligence-dugganusa-ip-indicator-seen-in-network-sessions-0ea80425-2d10-4c67-b546-f8b456a98184-cf8cdb2b.md) | CommandAndControl, InitialAccess | 📦 [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
+| [DugganUSA - key-shaped secrets already in your logs (30-day sweep)](dugganusa-threat-intelligence-dugganusa-key-shaped-secrets-already-in-your-logs-30-day-sweep-9eb2060f-fcd7-4e1e-b779-07a69e7a458c-0dd6ba9f.md) | CredentialAccess | 📦 [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
+| [DugganUSA - retro-hunt, which indicators already reached you (last 30 days)](dugganusa-threat-intelligence-dugganusa-retro-hunt,-which-indicators-already-reached-you-last-30-days-682a9dc2-0ec5-4959-941a-ba34a19b9c25-635cefd5.md) | InitialAccess, CommandAndControl | 📦 [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
 | [Dump LSASS via Renamed procdump](intel471-dump-lsass-via-renamed-procdump-3e8f06d3-4946-4c4a-85b0-cd2804d3401b-0416a344.md) | CredentialAccess | 📦 [Intel471](../solutions/intel471.md) |
 
 ## E

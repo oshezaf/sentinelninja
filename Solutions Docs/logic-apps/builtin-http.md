@@ -7,7 +7,7 @@
 | Attribute | Value |
 |:----------|:------|
 | **Type** | Built-in |
-| **Playbooks using** | 532 |
+| **Playbooks using** | 533 |
 | **Solutions** | 89 |
 | **Microsoft Learn** | [View Documentation](https://learn.microsoft.com/en-us/azure/connectors/connectors-native-http) |
 
@@ -268,6 +268,7 @@
 | [InfrequentCountryTriage](../content/github-only-infrequentcountrytriage-2941a459.md) | 🔗 GitHub Only | 0 | 6 |
 | [Ingest Microsoft Defender XDR insights into Dynatrace](../content/dynatrace-ingest-microsoft-defender-xdr-insights-into-dynatrace-d6ce2895.md) | [Dynatrace](../solutions/dynatrace.md) | 0 | 1 |
 | [Ingest Microsoft Sentinel Security Alerts into Dynatrace](../content/dynatrace-ingest-microsoft-sentinel-security-alerts-into-dynatrace-c03a9bfe.md) | [Dynatrace](../solutions/dynatrace.md) | 0 | 1 |
+| [Intel 471 Credential Intelligence to Sentinel](../content/intel471-intel-471-credential-intelligence-to-sentinel-af66dee4.md) | [Intel471](../solutions/intel471.md) | 0 | 2 |
 | [Intel 471 Malware Intelligence to Sentinel](../content/intel471-intel-471-malware-intelligence-to-sentinel-ba1ab213.md) | [Intel471](../solutions/intel471.md) | 0 | 1 |
 | [IP Enrichment - Virus Total Report  - Incident Triggered using Log Ingestion API](../content/virustotal-ip-enrichment-virus-total-report-incident-triggered-using-log-ingestion-api-7d47e0b2.md) | [VirusTotal](../solutions/virustotal.md) | 0 | 2 |
 | [IP Enrichment - Virus Total Report - Alert Triggered using Log Ingestion API](../content/virustotal-ip-enrichment-virus-total-report-alert-triggered-using-log-ingestion-api-d8973213.md) | [VirusTotal](../solutions/virustotal.md) | 0 | 2 |

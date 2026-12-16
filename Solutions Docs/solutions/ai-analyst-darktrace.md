@@ -75,7 +75,7 @@ This solution includes **1 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [AIA-Darktrace](../content/ai-analyst-darktrace-aia-darktrace-c99f20ad.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [AI Analyst Darktrace Model Breach Summary](../content/ai-analyst-darktrace-ai-analyst-darktrace-model-breach-summary-d9930d05.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 
 ## Release Notes
 

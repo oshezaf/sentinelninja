@@ -33,7 +33,7 @@ Reference for DnsInventory table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Computer | string |  |
@@ -45,7 +45,7 @@ Reference for DnsInventory table in Azure Monitor Logs.
 | ResourceRecordName | string |  |
 | ResourceRecordType | string |  |
 | ServerIPs | string |  |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | SubType | string |  |
 | TimeGenerated | datetime |  |
 | Type | string | The name of the table |
@@ -88,7 +88,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [Dns](../content/github-only-dns-ff664046.md) |  |
+| [DNS](../content/github-only-dns-8a6569a0.md) |  |
 
 ## Resource Types
 

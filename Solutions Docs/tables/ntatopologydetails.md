@@ -17,14 +17,14 @@ Reference for NTATopologyDetails table in Azure Monitor Logs.
 | **Lake-Only Ingestion** | ✗ No |
 | **Azure Monitor Tables Reference** | [View Documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/ntatopologydetails) |
 
-## Schema (122 columns)
+## Schema (118 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/ntatopologydetails)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | Access | string | Access(Allow/Deny) associated with network security group rule. |
 | AddressPrefixes | string | The address prefixes associated with the discovered resource. |
 | AllowForwardedTraffic | bool | Whether the forwarded traffic from the VMs in the local virtual network will be allowed/disallowed in remote virtual network. |
@@ -71,9 +71,7 @@ Reference for NTATopologyDetails table in Azure Monitor Logs.
 | LocalNetworkGateway | string | The reference to local network gateway resource. |
 | LocalPreference | string | Local preference value as set with the set local-preference route-map configuration command of the express route circuit route. |
 | MacAddress | string | MAC address of the discovered NIC. |
-| Name | string | Name of the discovered resource. |
 | Network | string | IP address of a network entity associated with the express route circuit route. |
-| NetworkGroups | string | List of network groups that a virtual network belongs to. Format: &lt;Network manager subscriptionId&gt;/&lt;Network manager resource group&gt;/&lt;Network manager name&gt;:&lt;Comma separated list of network groups&gt; |
 | NextHopIp | string | The IP address packets should be forwarded to. Next hop values are only allowed in routes where the next hop type is virtual appliance. |
 | NextHopType | string | The type of azure hop the packet should be sent to. |
 | Nsg | string | The reference to the network security group resource. |
@@ -87,11 +85,9 @@ Reference for NTATopologyDetails table in Azure Monitor Logs.
 | PrimaryNextHop | string | Primary next hop address of the express route circuit route. |
 | PrimaryPeerAddressPrefix | string | The primary peer address prefix of express route circuit peering. |
 | Priority | int | Specifies the priority for the virtual machine. Minimum api-version: 2019-03-01. |
-| PrivateEndpointConnectionIds | string | Comma-separated list of private endpoint connection IDs. |
 | PrivateEndpointResourceId | string | Resource ID of the private endpoint resource. |
 | PrivateFrontendIps | string | Front end private IP addresses associated with the application gateway resource. |
 | PrivateIpAddresses | string | Private IP address of the IP configuration. |
-| PrivateLinkId | string | Unique identifier of the Private Link associated with the topology entity, used to correlate resources that participate in a Private Link connection. |
 | PrivateLinkResourceId | string | Resource ID of the private link service. |
 | Protocol | string | Protocol associated with network security group rule. |
 | PublicFrontendIps | string | Front end public IP addresses associated with the application gateway resource. |
@@ -112,7 +108,7 @@ Reference for NTATopologyDetails table in Azure Monitor Logs.
 | SkuDetail | string | "The SKU of express route circuit. Express route circuit SKU detail semicolon seperated "Family;Name;Tier"". |
 | SourceAddressPrefix | string | Source address prefix associated with network security group rule. |
 | SourcePortRange | string | Source port range associated with network security group rule. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | State | string | The peering state of express route circuit peering. |
 | Status | string | Status of the ingestion. Possible values can be Completed/Partial/Failed. |
 | Subnet1 | string | Subnet associated with the discovered subnetwork connection. |

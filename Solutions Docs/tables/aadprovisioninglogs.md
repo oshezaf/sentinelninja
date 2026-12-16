@@ -32,7 +32,7 @@ Reference for AADProvisioningLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AADTenantId | string | Unique Azure AD tenant ID |
 | Category | string | Category of the event |
 | ChangeId | string | Unique ID of this change in this cycle |
@@ -53,7 +53,7 @@ Reference for AADProvisioningLogs table in Azure Monitor Logs.
 | ResultType | string | The result of the provisioning operation can be Success, Failure, or Skipped |
 | ServicePrincipal | string | Represents the service principal used for provisioning |
 | SourceIdentity | string | Details of source object being provisioned |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TargetIdentity | string | Details of target object being provisioned |
 | TargetSystem | string | Details of target system of the object being provisioned |
 | TenantId | string | The Log Analytics workspace ID |
@@ -90,9 +90,9 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AzureLogCoverage](../content/github-only-azurelogcoverage-05245bb5.md) |  |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
+| [Azure Log Coverage](../content/github-only-azure-log-coverage-8fd54311.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [Sentinel Workspace Recon Tools](../content/github-only-sentinel-workspace-recon-tools-a6023dc5.md) |  |
 
 ---
 

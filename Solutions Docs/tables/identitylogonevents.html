@@ -87,7 +87,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">AccountDisplayName</td>
@@ -212,7 +212,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">TargetAccountDisplayName</td>
@@ -275,7 +275,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (12)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (11)</h2>
 <h3 id="analytic-rules">Analytic Rules (1)</h3>
 <p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType == &quot;LogonSuccess&quot;</code><br><code>Protocol == &quot;Kerberos&quot;</code></p>
 <table>
@@ -344,7 +344,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (4)</h3>
+<h3 id="workbooks">Workbooks (3)</h3>
 <p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType in &quot;LogonFailed,LogonSuccess&quot;</code><br><code>LogonType in &quot;Credentials validation,Resource access&quot;</code></p>
 <table>
 <thead>
@@ -368,21 +368,17 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.html">MicrosoftSentinelDeploymentandMigrationTracker</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.html">Microsoft Sentinel Deployment and Migration Tracker</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-workspaceusage-97e7cfa7.html">WorkspaceUsage</a></td>
+  <td style="text-align:left"><a href="../content/github-only-workspace-usage-report-bc24c7df.html">Workspace Usage Report</a></td>
   <td style="text-align:left"><code>ActionType in &quot;LogonFailed,LogonSuccess,TicketRequested&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftdefenderforidentity-215ba93a.html">microsoftdefenderforidentity</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;LogonFailed,LogonSuccess&quot;</code><br><code>LogonType in &quot;Credentials validation,Resource access&quot;</code></td>
 </tr>
 </tbody>
 </table>
 <h3 id="defender-workbooks">Defender Workbooks (1)</h3>
-<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType in &quot;LogonFailed,LogonSuccess&quot;</code><br><code>LogonType in &quot;Credentials validation,Resource access&quot;</code></p>
+<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>LogonType in &quot;Credentials validation,Resource access&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -395,8 +391,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (5 criteria, 8 total references)</h2>
-<p>References by type: 0 connectors, 8 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (7 criteria, 9 total references)</h2>
+<p>References by type: 0 connectors, 9 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -416,14 +412,6 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>3</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ActionType in &quot;LogonFailed,LogonSuccess&quot;</code><br><code>LogonType in &quot;Credentials validation,Resource access&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Application == &quot;Active Directory&quot;</code><br><code>LogonType in &quot;Failed logon,Resource access&quot;</code><br><code>Protocol == &quot;Kerberos&quot;</code></td>
@@ -450,12 +438,36 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>ActionType in &quot;LogonFailed,LogonSuccess&quot;</code><br><code>LogonType in &quot;Credentials validation,Resource access&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActionType in &quot;LogonFailed,LogonSuccess,TicketRequested&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>LogonType in &quot;Credentials validation,Resource access&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>8</strong></td>
+  <td style="text-align:center"><strong>9</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>8</strong></td>
+  <td style="text-align:center"><strong>9</strong></td>
 </tr>
 </tbody>
 </table>
@@ -510,6 +522,14 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>TicketRequested</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 </tbody>
 </table>

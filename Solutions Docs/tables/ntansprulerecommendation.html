@@ -56,7 +56,7 @@
 </tr>
 </tbody>
 </table>
-<h2 id="schema">Schema (25 columns)</h2>
+<h2 id="schema">Schema (24 columns)</h2>
 <p><strong>Source:</strong> <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/ntansprulerecommendation">Azure Monitor documentation</a></p>
 <table id="schema-table">
 <thead>
@@ -75,7 +75,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">AdditionalProperties</td>
@@ -153,14 +153,9 @@
   <td style="text-align:left">Comma-separated public source IPs in CIDR format for inbound flows.</td>
 </tr>
 <tr>
-  <td style="text-align:left">SourceSubscriptionIds</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">Comma-separated source subscription IDs for inbound flows.</td>
-</tr>
-<tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">StartTime</td>

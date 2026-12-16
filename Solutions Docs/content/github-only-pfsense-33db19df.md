@@ -6,11 +6,34 @@
 
 ---
 
+Gain insights into pfsense logs from both filterlog and nginx.
+
 | Attribute | Value |
 |:----------|:------|
 | **Type** | Workbook |
 | **Solution** | GitHub Only |
+| **Content Version** | `1.0.0` |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/pfsense.json) |
+
+## Workbook Catalog Metadata
+
+| Attribute | Value |
+|:----------|:------|
+| **Catalog Key** | pfsense |
+| **Title** | pfsense |
+| **Provider** | Microsoft Sentinel community |
+| **Version** | 1.0.0 |
+| **Data Type Dependencies** | CommonSecurityLog |
+| **Logo** | pfsense_logo.svg |
+| **Preview Images** | pfsenseBlack.png, pfsenseWhite.png |
+
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
+|:------|:-------------|:---------------:|:-------------:|:---------:|
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | `DeviceAction in "block,pass"`<br>`DeviceEventClassID == "filterlog"`<br>`DeviceProduct == "pfsense"` | ✓ | ✓ | ✓ |
 
 ## Associated Connectors
 

@@ -34,7 +34,7 @@ Sign-ins and other authentication events on devices
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AccountDomain | string | Domain of the account. |
 | AccountName | string | User name of the account. |
 | AccountSid | string | Security identifier (SID) of the account. |
@@ -84,7 +84,7 @@ Sign-ins and other authentication events on devices
 | RemoteIPType | string | Type of IP address, for example Public, Private, Reserved, Loopback, Teredo, FourToSixMapping, and Broadcast. |
 | RemotePort | int | TCP port on the remote device that was being connected to. |
 | ReportId | long | Event identifier based on a repeating counter. To identify unique events, this column must be used in conjunction with the ComputerName and EventTime columns. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Date and time the event was recorded by the MDE agent on the endpoint. |
 | Type | string | The name of the table |
@@ -189,11 +189,11 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) | `IsLocalAdmin in "false,true"` |
-| [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) |  |
-| [MicrosoftDefenderForEndPoint](../content/github-only-microsoftdefenderforendpoint-ac005534.md) |  |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `IsLocalAdmin in "false,true"` |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) | `IsLocalAdmin in "false,true"` |
+| [Investigation Insights](../content/github-only-investigation-insights-d9dbec57.md) |  |
+| [Microsoft Defender For EndPoint](../content/github-only-microsoft-defender-for-endpoint-03b9463c.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) | `IsLocalAdmin in "false,true"` |
 
 ### Defender Workbooks (2)
 
@@ -217,14 +217,15 @@ This table is ingested by the following connectors:
 |:-------|:-------|:--------|:-------------------|
 | [ASimAuthenticationM365Defender](../asim/asimauthenticationm365defender.md) | Authentication | M365 Defender for EndPoint |  |
 
-## Selection Criteria Summary (9 criteria, 14 total references)
+## Selection Criteria Summary (10 criteria, 16 total references)
 
-References by type: 0 connectors, 14 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 16 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `LogonType == "Network"` | - | 5 | - | - | **5** |
 | `AccountName !endswith "$"`<br>`RemoteIPType == "Public"` | - | 2 | - | - | **2** |
+| `IsLocalAdmin in "false,true"` | - | 2 | - | - | **2** |
 | `LogonType != "Unlock"`<br>`RemoteIPType != "Loopback"` | - | 1 | - | - | **1** |
 | `DeviceName in "DeviceName1,DeviceName2"` | - | 1 | - | - | **1** |
 | `InitiatingProcessAccountName != "system"` | - | 1 | - | - | **1** |
@@ -232,7 +233,7 @@ References by type: 0 connectors, 14 content items, 0 ASIM parsers, 0 other pars
 | `RemoteIPType == "Public"` | - | 1 | - | - | **1** |
 | `RemoteIP !in "::1,-,0.0.0.0"`<br>`RemoteIP !startswith "127."` | - | 1 | - | - | **1** |
 | `IsLocalAdmin == "1"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **14** | **0** | **0** | **14** |
+| **Total** | **0** | **16** | **0** | **0** | **16** |
 
 ### AccountName
 
@@ -257,6 +258,8 @@ References by type: 0 connectors, 14 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `false` | - | 2 | - | - | **2** |
+| `true` | - | 2 | - | - | **2** |
 | `0` | - | 1 | - | - | **1** |
 | `1` | - | 1 | - | - | **1** |
 

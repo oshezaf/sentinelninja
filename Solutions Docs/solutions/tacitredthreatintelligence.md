@@ -64,7 +64,7 @@ This solution includes **3 content item(s)**:
 | Name | Severity | Tactics | Tables Used |
 |:-----|:---------|:--------|:------------|
 | [TacitRed - High Confidence Compromise](../content/tacitredthreatintelligence-tacitred-high-confidence-compromise-b2c3d4e5-f6a7-8901-bcde-f23456789012-9220bb1c.md) | High | CredentialAccess, InitialAccess, Reconnaissance | [`TacitRed_Findings_CL`](../tables/tacitred-findings-cl.md) |
-| [TacitRed - Repeat Compromise Detection](../content/tacitredthreatintelligence-tacitred-repeat-compromise-detection-a1b2c3d4-e5f6-7890-abcd-ef1234567890-01245705.md) | High | CredentialAccess, Persistence | [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>[`TacitRed_Findings_CL`](../tables/tacitred-findings-cl.md)<br>*Internal use:*<br>[`BehaviorAnalytics`](../tables/behavioranalytics.md) |
+| [TacitRed - Repeat Compromise Detection](../content/tacitredthreatintelligence-tacitred-repeat-compromise-detection-a1b2c3d4-e5f6-7890-abcd-ef1234567890-01245705.md) | High | CredentialAccess, Persistence | [`TacitRed_Findings_CL`](../tables/tacitred-findings-cl.md) |
 
 ### Workbooks
 

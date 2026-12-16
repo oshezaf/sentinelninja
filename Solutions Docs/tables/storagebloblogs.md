@@ -27,14 +27,14 @@ Reference for StorageBlobLogs table in Azure Monitor Logs.
 - [Parsers](#parsers-using-this-table)
 - [Resource Types](#resource-types)
 
-## Schema (59 columns)
+## Schema (55 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/storagebloblogs)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AccessTier | string | The access tier of the storage account. |
@@ -47,11 +47,9 @@ Reference for StorageBlobLogs table in Azure Monitor Logs.
 | ClientRequestId | string | The x-ms-client-request-id header value of the request. |
 | ConditionsUsed | string | A semicolon-separated list of key-value pairs that represent a condition. |
 | ContentLengthHeader | long | The value of the Content-Length header for the request sent to the storage service. |
-| CopyDestinationArmId | string | The ARM resource ID of the destination for a copy request. |
 | CorrelationId | string | The ID that is used to correlate logs across resources. |
 | DestinationUri | string | Records the destination URI for operations. |
 | DurationMs | real | The total time, expressed in milliseconds, to perform the requested operation. This includes the time to read the incoming request, and to send the response to the requester. |
-| EncryptionKeyTypeOfBlob | string | Type used to encrypt a blob during create/write operations. |
 | Etag | string | The ETag identifier for the returned object, in quotes. |
 | LastModifiedTime | datetime | The Last Modified Time (LMT) for the returned object. This field is empty for operations that can return multiple objects. |
 | Location | string | The location of storage account. |
@@ -72,7 +70,6 @@ Reference for StorageBlobLogs table in Azure Monitor Logs.
 | RequesterUpn | string | The User Principal Names of requestor. |
 | RequestHeaderSize | long | The size of the request header expressed in bytes. If a request is unsuccessful, this value might be empty. |
 | RequestMd5 | string | The value of either the Content-MD5 header or the x-ms-content-md5 header in the request. The MD5 hash value specified in this field represents the content in the request. |
-| RequestRegion | string | The source region of a request. |
 | ResponseBodySize | long | The size of the response packets written by the storage service, in bytes. If a request is unsuccessful, this value may be empty. |
 | ResponseHeaderSize | long | The size of the response header expressed in bytes. If a request is unsuccessful, this value might be empty. |
 | ResponseMd5 | string | The value of the MD5 hash calculated by the storage service. |
@@ -81,14 +78,13 @@ Reference for StorageBlobLogs table in Azure Monitor Logs.
 | ServerLatencyMs | real | The total time expressed in milliseconds to perform the requested operation. This value doesn't include network latency (the time to read the incoming request and send the response to the requester). |
 | ServiceType | string | The service associated with this request. |
 | SourceAccessTier | string | The source tier of the storage account. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | SourceUri | string | Records the source URI for operations. |
 | StatusCode | string | The HTTP status code for the request. If the request is interrupted, this value might be set to Unknown. |
 | StatusText | string | The status of the requested operation. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The Universal Time Coordinated (UTC) time when the request was received by storage. |
 | TlsVersion | string | The TLS version used in the connection of request. |
-| TrafficClassification | string | The designation for origin of the incoming traffic. |
 | Type | string | The name of the table |
 | Uri | string | Uniform resource identifier that is requested. |
 | UserAgentHeader | string | The User-Agent header value, in quotes. |
@@ -190,9 +186,9 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AzureLogCoverage](../content/github-only-azurelogcoverage-05245bb5.md) |  |
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) |  |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
+| [Azure Log Coverage](../content/github-only-azure-log-coverage-8fd54311.md) |  |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) |  |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) |  |
 
 ### Defender Workbooks (3)
 

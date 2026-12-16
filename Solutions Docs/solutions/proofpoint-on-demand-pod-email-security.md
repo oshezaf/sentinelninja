@@ -111,7 +111,7 @@ This solution includes **22 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [ProofpointPOD](../content/proofpoint-on-demand-pod-email-security-proofpointpod-14c159d7.md) | [`ProofpointPODMailLog_CL`](../tables/proofpointpodmaillog-cl.md)<br>[`ProofpointPODMessage_CL`](../tables/proofpointpodmessage-cl.md)<br>[`ProofpointPOD_maillog_CL`](../tables/proofpointpod-maillog-cl.md)<br>[`ProofpointPOD_message_CL`](../tables/proofpointpod-message-cl.md)<br>[`maillog_CL`](../tables/maillog-cl.md)<br>[`message_CL`](../tables/message-cl.md) |
+| [Proofpoint On-Demand Email Security](../content/proofpoint-on-demand-pod-email-security-proofpoint-on-demand-email-security-85c61440.md) | [`ProofpointPODMailLog_CL`](../tables/proofpointpodmaillog-cl.md)<br>[`ProofpointPODMessage_CL`](../tables/proofpointpodmessage-cl.md)<br>[`ProofpointPOD_maillog_CL`](../tables/proofpointpod-maillog-cl.md)<br>[`ProofpointPOD_message_CL`](../tables/proofpointpod-message-cl.md)<br>[`maillog_CL`](../tables/maillog-cl.md)<br>[`message_CL`](../tables/message-cl.md) |
 
 ### Parsers
 

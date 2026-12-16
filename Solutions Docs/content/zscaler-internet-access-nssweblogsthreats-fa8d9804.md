@@ -12,6 +12,10 @@
 | **Solution** | [Zscaler Internet Access](../solutions/zscaler-internet-access.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Zscaler%20Internet%20Access/Workbooks/NSSWebLogsThreats.json) |
 
+## Alternative Source Locations
+
+- [Workbooks/ZscalerThreats.json](https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/ZscalerThreats.json)
+
 ## Evidence State
 
 | Evidence | State |

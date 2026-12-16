@@ -29,7 +29,7 @@ This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`MG365ThreatData_CL`](../tables/mg365threatdata-cl.md) | ✗ | ✓ | ✗ |
+| [`MG365ThreatData_CL`](../tables/mg365threatdata-cl.md) | ? | ✓ | ? |
 
 ---
 

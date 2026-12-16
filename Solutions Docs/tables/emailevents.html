@@ -69,7 +69,7 @@
 <li><a href="#content-items-using-this-table">Content Items</a></li>
 <li><a href="#parsers-using-this-table">Parsers</a></li>
 </ul>
-<h2 id="schema">Schema (58 columns)</h2>
+<h2 id="schema">Schema (55 columns)</h2>
 <p><strong>Source:</strong> <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailevents">Azure Monitor documentation</a></p>
 <table id="schema-table">
 <thead>
@@ -88,7 +88,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">AdditionalFields</td>
@@ -236,21 +236,6 @@
   <td style="text-align:left">Organizational policy that triggered the action taken on the email.</td>
 </tr>
 <tr>
-  <td style="text-align:left">OriginalConfidenceLevel</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">List of confidence levels of any spam or phishing verdicts at the time of delivery.</td>
-</tr>
-<tr>
-  <td style="text-align:left">OriginalDetectionMethods</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">Methods used to detect malware, phishing, or other threats found in the email at the time of delivery.</td>
-</tr>
-<tr>
-  <td style="text-align:left">OriginalThreatTypes</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">Verdict from the email filtering stack on whether the email contains malware, phishing, or other threats at the time of delivery.</td>
-</tr>
-<tr>
   <td style="text-align:left">RecipientDomain</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">Domain of the recipient of the email.</td>
@@ -313,7 +298,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">Subject</td>
@@ -378,10 +363,11 @@
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailevents">EmailEvents Schema Reference (Azure Monitor)</a></li>
 <li><a href="https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-emailevents-table">EmailEvents Schema Reference (Defender XDR)</a></li>
 </ul>
-<h2 id="solutions">Solutions (14)</h2>
+<h2 id="solutions">Solutions (15)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/business-email-compromise-financial-fraud.html">Business Email Compromise - Financial Fraud</a></li>
+<li><a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a></li>
 <li><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></li>
 <li><a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a></li>
 <li><a href="../solutions/microsoft-business-applications.html">Microsoft Business Applications</a></li>
@@ -413,7 +399,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (382)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (383)</h2>
 <h3 id="analytic-rules">Analytic Rules (13)</h3>
 <p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong></p>
 <table>
@@ -583,7 +569,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="hunting-queries">Hunting Queries (347)</h3>
+<h3 id="hunting-queries">Hunting Queries (348)</h3>
 <p><strong>In solution <a href="../solutions/business-email-compromise-financial-fraud.html">Business Email Compromise - Financial Fraud</a>:</strong></p>
 <table>
 <thead>
@@ -599,6 +585,21 @@
 </tr>
 </tbody>
 </table>
+<p><strong>In solution <a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-email-carried-an-indicator,-and-who-clicked-defender-for-office--a952f95b-beae-444d-b308-1e7bcaafb1af-952f6d7e.html">DugganUSA - email carried an indicator, and who clicked (Defender for Office 365)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong></p>
 <table>
 <thead>
@@ -608,6 +609,14 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-attacked-more-than-x-times-average-de480ca4-4095-4fef-b3e7-2a3f17f24e78-ec4cee0f.html">Attacked more than x times average</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-authentication-failures-by-time-and-authentication-type-7fbf7687-5ded-4c39-9fe9-f4f6aa6fc422-a410ff8f.html">Authentication failures by time and authentication type</a></td>
+  <td style="text-align:left"></td>
+</tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-automated-remediation-delivery-to-action-latency-3027abf0-a965-42bd-babe-79f34bbd9e7a-300c89ab.html">Automated Remediation Delivery to Action Latency</a></td>
   <td style="text-align:left"><code>ActionType == &quot;Automated Remediation&quot;</code></td>
@@ -633,7 +642,15 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-campaign-with-suspicious-keywords-9b086a51-e396-4718-90d7-f7b3646e6581-cc3c8c2c.html">Campaign with suspicious keywords</a></td>
+  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-compauth-failure-trend-eb560458-d96f-4c68-acbb-14b3c706ebe7-1841f166.html">CompAuth Failure Trend</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-custom-detection-emails-with-qr-from-non-prevalent-senders-516046e8-a460-4f7b-86eb-421d3a9cdff1-81600dc7.html">Custom detection-Emails with QR from non-prevalent senders</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -645,12 +662,20 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-detections-by-detection-methods-1c51e10e-7f77-40bc-bd37-6aa55cdf94d6-21b75b24.html">Detections by detection methods</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-determine-successfully-delivered-phishing-emails-by-top-ip-addresses-cdac93ef-56c0-45bf-9e7f-9cbf0ad06567-4ea19d0e.html">Determine Successfully Delivered Phishing Emails by top IP Addresses</a></td>
   <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>ThreatTypes has &quot;Malware&quot;</code><br><code>ThreatTypes has &quot;Phish&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-determine-successfully-delivered-phishing-emails-to-inbox-junk-folder.-cdac93ef-56c0-45bf-9e7f-9cbf0ad06123-2bab1379.html">Determine Successfully Delivered Phishing Emails to Inbox/Junk folder.</a></td>
   <td style="text-align:left"><code>DeliveryLocation in &quot;Inbox/folder,Junk folder&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-display-name-spoof-and-impersonation-6a570927-8638-4a6f-ac09-72a7d51ffa3c-d274f21b.html">Display Name - Spoof and Impersonation</a></td>
+  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelAction != &quot;Block&quot;</code><br><code>SenderDisplayName contains &quot;Microsoft&quot;</code><br><code>UserLevelAction != &quot;Block&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-email-top-10-domains-sending-spam-6fe463ca-4cd3-4d97-a099-6b736f28a128-bdb32e31.html">Email Top 10 Domains sending Spam</a></td>
@@ -681,6 +706,30 @@
   <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-email-containing-malware-sent-by-an-internal-sender-07c85687-6dee-4266-9345-1e34de85d989-56ad4103.html">Email containing malware sent by an internal sender</a></td>
+  <td style="text-align:left"><code>EmailDirection in &quot;Intra-org,Outbound&quot;</code><br><code>SenderFromAddress !startswith &quot;microsoftexchange&quot;</code><br><code>SenderFromAddress !startswith &quot;postmaster@&quot;</code><br><code>ThreatTypes == &quot;Malware&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-email-malware-detection-report-23dbd58b-23ce-42ae-b4d1-0dfdd35871ea-8e5c7329.html">Email malware detection report</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-email-sender-ip-address-geo-location-information-0d5ae69d-bdb2-404d-8c8c-50ebe68b6a5b-ee4c8459.html">Email sender IP address Geo location information</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-emails-delivered-having-urls-from-qr-codes-594fe5a1-53b6-466b-86df-028366c3994e-8eabe795.html">Emails delivered having URLs from QR codes</a></td>
+  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-emails-with-qr-codes-and-suspicious-keywords-in-subject-706b711a-7622-40f1-9ebb-331d1a0ff697-e2945df9.html">Emails with QR codes and suspicious keywords in subject</a></td>
+  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-emails-with-qr-codes-from-non-prevalent-sender-f708c866-073a-4107-a60b-ba6f86e54caa-755a4381.html">Emails with QR codes from non-prevalent sender</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-files-share-contents-and-suspicious-sign-in-activity-11cc0e3f-9718-4ab5-be7b-d9c036ed6b0a-233ec5bb.html">Files share contents and suspicious sign-in activity</a></td>
   <td style="text-align:left"></td>
 </tr>
@@ -689,7 +738,27 @@
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-good-emails-from-senders-with-bad-patterns-e6259b03-622e-4e11-9c54-94987dad7c14-7456ce2d.html">Good emails from senders with bad patterns</a></td>
+  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-high-confidence-phish-released-9e8faa62-7222-48a5-a78f-ef2d22f866dc-1957e796.html">High Confidence Phish Released</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunt-for-email-bombing-attacks-dd4a480b-aa24-4b62-b1f3-f538d8abbdfb-5261bafb.html">Hunt for email bombing attacks</a></td>
+  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunt-for-email-conversation-take-over-attempts-fb46ca1b-0b46-4d9c-b3b3-2f8f807e9f72-2af16c6e.html">Hunt for email conversation take over attempts</a></td>
+  <td style="text-align:left"><code>DeliveryLocation != &quot;Quarantine&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelAction != &quot;Block&quot;</code><br><code>UserLevelAction != &quot;Block&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunting-for-sender-patterns-68aa199c-259b-4bb0-8e7a-8ed6f96c5525-4214a903.html">Hunting for sender patterns</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunting-for-user-signals-clusters-8c852f12-499f-499b-afc1-25c50aa9b462-97023f5f.html">Hunting for user signals-clusters</a></td>
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
 <tr>
@@ -713,16 +782,72 @@
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy !in &quot;Phishing simulation,SecOps Mailbox&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-inbound-emails-with-qr-code-urls-f6354c94-3a95-4235-8530-414f016a7bf6-b653a9db.html">Inbound emails with QR code URLs</a></td>
+  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-largest-malicious-email-campaigns-by-cluster-a92a3921-1a71-4a4d-8382-873b689ff7d8-e7aa84b7.html">Largest Malicious Email Campaigns by Cluster</a></td>
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy !in &quot;Phishing simulation,SecOps Mailbox&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-listing-email-remediation-actions-via-explorer-99713387-9d61-49eb-8edc-f51153d8bb01-83aba0f4.html">Listing Email Remediation Actions via Explorer</a></td>
+  <td style="text-align:left"><code>LatestDeliveryAction in &quot;Hard delete,Moved to deleted items,Moved to junk folder,Soft delete&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-local-time-to-utc-time-conversion-712ffdd8-ddce-4372-85dd-063029b418cf-7ff7492c.html">Local time to UTC time conversion</a></td>
+  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>LatestDeliveryLocation == &quot;Quarantine&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-threat-protection-detections-trend-over-time-eb0e4edb-f423-49f8-a02a-4ededdd30dd5-227c1309.html">MDO Threat Protection Detections trend over time</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission&quot;</code></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-ce48d397.html">MDO daily detection summary report</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-countofrecipientsemailaddressbysubject-430a9c0d-f3ce-46a3-a994-92b3ada0d1b2-813e0447.html">MDO_CountOfRecipientsEmailaddressbySubject</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-countofsendersemailaddressbysubject-b95994d1-1008-4c42-a74f-9f2967e39ed6-c65932d4.html">MDO_CountOfSendersEmailaddressbySubject</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-countofrecipientsemailaddressesbysubject-f840db5b-87c9-43c8-a8c3-5b6b83838cd4-bb7d95e8.html">MDO_Countofrecipientsemailaddressesbysubject</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-summaryofsenders-a96c1571-1f7d-48dc-8287-7df5a5f0d987-62a8cab2.html">MDO_SummaryOfSenders</a></td>
+  <td style="text-align:left"><code>DeliveryLocation in &quot;Inbox/folder,Junk folder,Quarantine&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mail-reply-to-new-domain-da7b973a-0045-4fd6-9161-269369336d24-1557177d.html">Mail reply to new domain</a></td>
+  <td style="text-align:left"><code>DeliveryLocation != &quot;Quarantine&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelAction != &quot;Block&quot;</code><br><code>UserLevelAction != &quot;Block&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mailflow-by-directionality-6b478186-da3b-4d71-beaa-aa5b42908499-591b76c4.html">Mailflow by directionality</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-email-campaigns-by-recipient-url-clicks-af3477a3-22f8-45a3-aa01-069d40ba4bd3-e78d2112.html">Malicious Email Campaigns by Recipient URL Clicks</a></td>
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy !in &quot;Phishing simulation,SecOps Mailbox&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-emails-with-qr-code-urls-13260191-fb10-4a36-9ca1-2bbc0aaf77d0-bb5decee.html">Malicious Emails with QR code Urls</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-email-senders-63c799bc-7567-4e4d-97be-e143fcfaa333-61f140c0.html">Malicious email senders</a></td>
+  <td style="text-align:left"><code>LatestDeliveryLocation == &quot;Inbox/folder&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-emails-detected-per-day-da932998-81dd-4be4-963c-f4890cb4192e-36e0d54a.html">Malicious emails detected per day</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-mails-by-sender-ips-a8ccbf35-4c6d-4a8f-8c42-04fd9b000a27-b1c02a72.html">Malicious mails by sender IPs</a></td>
+  <td style="text-align:left"><code>ThreatTypes has &quot;Malware&quot;</code><br><code>ThreatTypes has &quot;Phish&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malware-detection-ip-and-geo-position-b232adb3-059b-4351-9e4b-78a3c15175e5-89c0653d.html">Malware Detection IP and Geo Position</a></td>
@@ -763,6 +888,14 @@
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-new-external-sender-domains-carrying-threats-41614487-ccca-458e-81eb-dffbeba0b703-c952afbd.html">New External Sender Domains Carrying Threats</a></td>
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-personalized-campaigns-based-on-the-first-few-keywords-dc7e1eb5-16f5-4ad5-96a1-794970f4b310-f89f40bb.html">Personalized campaigns based on the first few keywords</a></td>
+  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-personalized-campaigns-based-on-the-last-few-keywords-54d3455d-27e0-4ceb-99f9-375abd620151-91a07d51.html">Personalized campaigns based on the last few keywords</a></td>
+  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-phish-detection-ip-and-geo-position-22dd5345-f620-41b2-b319-a1b3cfa9cb8e-8614738a.html">Phish Detection IP and Geo Position</a></td>
@@ -809,6 +942,10 @@
   <td style="text-align:left"><code>DetectionMethods has &quot;Phish&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-punycode-lookalikes-9582b09c-a5cd-4da0-8244-52cc952da158-13260aaa.html">Punycode lookalikes</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-qr-code-url-detections-trend-88035c0e-0e2d-4805-a249-34d54a88c3fe-2b93ffea.html">QR Code URL Detections Trend</a></td>
   <td style="text-align:left"><code>DetectionMethods has &quot;Url&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code></td>
 </tr>
@@ -823,6 +960,10 @@
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-quarantine-phish-reason-trend-79bed402-09bc-453b-ab92-8b1411e683fa-9b772a7d.html">Quarantine Phish Reason trend</a></td>
   <td style="text-align:left"><code>DeliveryLocation == &quot;Quarantine&quot;</code><br><code>DetectionMethods has &quot;Phish&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-quarantine-release-email-details-6f96f6d7-d972-421e-a59f-6b9a8de81324-190bb1b5.html">Quarantine Release Email Details</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-quarantine-release-percentage-60cf8dc6-b3f7-4bd9-b877-3ed9c9443750-f3d8d2ab.html">Quarantine Release Percentage</a></td>
@@ -845,12 +986,24 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-safe-attachments-detections-16eda414-1550-4cdc-8512-0769901d3f05-5b330159.html">Safe Attachments detections</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-safelinks-url-detections-492f1ea1-37c3-410a-a2f2-4e4eae2ff7f9-bb043a0c.html">SafeLinks URL detections</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-secops-mailbox-override-count-293d6bbe-97b6-458e-8670-929e9f1756d2-bb02a216.html">SecOps Mailbox Override Count</a></td>
   <td style="text-align:left"><code>OrgLevelAction == &quot;Allow&quot;</code><br><code>OrgLevelPolicy == &quot;SecOps Mailbox&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-secops-mailbox-overrides-by-threat-type-b5ac7138-d807-450e-9f67-dbdac948f651-abebfb90.html">SecOps Mailbox Overrides by Threat Type</a></td>
   <td style="text-align:left"><code>OrgLevelAction == &quot;Allow&quot;</code><br><code>OrgLevelPolicy == &quot;SecOps Mailbox&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-sender-recipient-contact-establishment-b2beec6a-2c1c-4319-a191-e70c2ee42857-9e7a5fbe.html">Sender recipient contact establishment</a></td>
+  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelAction != &quot;Block&quot;</code><br><code>SenderDisplayName contains &quot;Microsoft&quot;</code><br><code>UserLevelAction != &quot;Block&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-spam-detections-high-by-delivery-location-45c47684-6650-44b6-81c0-951522d0c435-82785140.html">Spam Detections (High) by delivery location</a></td>
@@ -905,6 +1058,18 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-spoof-and-impersonation-detections-by-sender-ip-b3180ac0-6d94-494a-8b8c-fcc84319ea6e-0ef4810c.html">Spoof and impersonation detections by sender IP</a></td>
+  <td style="text-align:left"><code>DetectionMethods contains &quot;impersonation&quot;</code><br><code>DetectionMethods contains &quot;spoof&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-spoof-and-impersonation-phish-detections-011c3d48-f6ca-405f-9763-66c7856ad2ba-144e44e2.html">Spoof and impersonation phish detections</a></td>
+  <td style="text-align:left"><code>DetectionMethods contains &quot;impersonation&quot;</code><br><code>DetectionMethods contains &quot;spoof&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-spoof-attempts-with-auth-failure-5971f2e7-1bb2-4170-aa7a-577ed8a45c72-0d3eee89.html">Spoof attempts with auth failure</a></td>
+  <td style="text-align:left"><code>DetectionMethods contains &quot;spoof&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-spoofing-attempts-from-specific-domains-cdac93ef-56c0-45bf-9e7f-9cbf0ad034234-76a0c095.html">Spoofing attempts from Specific Domains</a></td>
   <td style="text-align:left"><code>DetectionMethods has &quot;spoof&quot;</code></td>
 </tr>
@@ -913,8 +1078,32 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-domains-sending-malicious-emails-malware+phish+spam-af183f01-6d98-4fca-8ca4-63577b78a26e-6e78546a.html">Top 10 Domains sending Malicious Emails (Malware+Phish+Spam)</a></td>
+  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>SenderFromDomain !contains &quot;.yourdomain.com&quot;</code><br><code>ThreatTypes has_any &quot;Malware&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-external-senders-malware-530ef5e4-7ee4-4d70-a8e2-a06459605c02-7df27ceb.html">Top 10 External Senders (Malware)</a></td>
+  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>SenderFromAddress !contains &quot;.yourdomain.com&quot;</code><br><code>ThreatTypes has &quot;Malware&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-external-senders-phish-db9789ab-0636-4ea6-b779-1b72b4b64aac-01861b5b.html">Top 10 External Senders (Phish)</a></td>
+  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>SenderFromAddress !contains &quot;.yourdomain.com&quot;</code><br><code>ThreatTypes has &quot;Phish&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-external-senders-spam-86c7d21b-2081-419d-bc2e-7bc909d61eef-cc6c9e75.html">Top 10 External Senders (Spam)</a></td>
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>SenderFromAddress !contains &quot;.yourdomain.com&quot;</code><br><code>ThreatTypes has &quot;Spam&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-external-senders-spam-6f606826-b995-4a8d-8c2c-ee08e3d1194a-395cb836.html">Top 10 External Senders (Spam)</a></td>
+  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>SenderFromAddress !contains &quot;.yourdomain.com&quot;</code><br><code>ThreatTypes has &quot;Spam&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-targeted-users-malware+phish+spam-b8330f6e-fc47-40ce-b225-5d3b055c6446-7217646a.html">Top 10 Targeted Users (Malware+Phish+Spam)</a></td>
+  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>ThreatTypes has_any &quot;Malware&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-url-domains-attacking-organization-27ee28e7-423b-48c9-a410-cbc6c8e21d25-23e12672.html">Top 10 URL domains attacking organization</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-domains-sending-bulk-email-147131b3-8b57-4c50-b981-5a951ed82272-a450386e.html">Top 10 domains sending Bulk email</a></td>
@@ -922,7 +1111,19 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-sender-domains-admin-email-submissions-fn-da7eecca-ecb8-4b8e-a111-62d2b48e2e69-9ba81930.html">Top 10 sender domains - Admin email submissions (FN)</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-of-most-attacked-users-e3b7b5c1-0e50-4dfb-b73a-c226636eaf58-d90b786a.html">Top 10% of most attacked users</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-100-malicious-email-senders-12225f50-9d41-4b78-8269-cc127d98654c-68a99898.html">Top 100 malicious email senders</a></td>
+  <td style="text-align:left"><code>ThreatTypes has &quot;Malware&quot;</code><br><code>ThreatTypes has &quot;Phish&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-100-senders-cadf6e78-2a9a-4fb5-b788-30a592d699d3-c5aa90ea.html">Top 100 senders</a></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-attacked-users-by-malware-threat-classification-a52f16af-5632-420d-ae90-b1b8bd742af0-2b96c5bd.html">Top Attacked Users by Malware Threat Classification</a></td>
@@ -985,8 +1186,24 @@
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>ThreatTypes has &quot;Phish&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-external-malicious-senders-9d6c8c17-06b0-4044-b18e-35eb3dfc5cf2-77fcee60.html">Top external malicious senders</a></td>
+  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-outbound-recipient-domains-sending-inbound-emails-with-threats-38d6e2fb-a804-4170-8d32-d251ecd6bcd2-b8b1fe75.html">Top outbound recipient domains sending inbound emails with threats</a></td>
   <td style="text-align:left"><code>EmailDirection in &quot;Inbound,Outbound&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-policies-performing-admin-overrides-c73ae295-d120-4f79-aaed-de005f766ad2-01151692.html">Top policies performing admin overrides</a></td>
+  <td style="text-align:left"><code>OrgLevelAction == &quot;Allow&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-policies-performing-user-overrides-fe2cb53e-4eb3-4676-87c1-f80d2813f542-d2ceefd0.html">Top policies performing user overrides</a></td>
+  <td style="text-align:left"><code>UserLevelAction == &quot;Allow&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-targeted-users-a1664330-810a-473b-b354-acbaa751a294-26d74c53.html">Top targeted users</a></td>
+  <td style="text-align:left"><code>ThreatTypes has &quot;Malware&quot;</code><br><code>ThreatTypes has &quot;Phish&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-total-emails-with-admin-overrides-allow-8f8fd7c8-277a-48c3-ad67-c80b3037c5af-b3b2f80d.html">Total Emails with Admin Overrides (Allow)</a></td>
@@ -1006,7 +1223,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-total-number-of-detections-by-mdo-0717b136-a1ef-4af0-a911-e189d0064099-8ced6caf.html">Total number of detections by MDO</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-user-email-submissions-fn-top-inbound-p2-senders-12798858-1916-4b59-a85e-8a7a4f7b43cf-ab8f972e.html">User Email Submissions (FN) - Top Inbound P2 Senders</a></td>
@@ -1037,12 +1254,24 @@
   <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code><br><code>DetectionMethods has &quot;Spam&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-user-clicks-on-malicious-inbound-emails-891f4865-75e5-4d40-bc24-ebf97da3ca9a-a5ebfb84.html">User clicks on malicious inbound emails</a></td>
+  <td style="text-align:left"><code>ActionType == &quot;ClickAllowed&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code><br><code>ThreatTypes has_any &quot;Malware&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-zero-day-threats-95b0c7ed-2853-4343-80a9-ab076cf31e51-9681a016.html">Zero day threats</a></td>
+  <td style="text-align:left"><code>DetectionMethods has &quot;File Detonation&quot;</code><br><code>DetectionMethods has &quot;URL Detonation&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-zero-day-malware-detections-trend-a370ad6f-e7fa-4740-ab9e-cb5560e3599f-205be975.html">Zero-day Malware Detections Trend</a></td>
   <td style="text-align:left"><code>DetectionMethods has &quot;Malware&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-zero-day-phish-detections-trend-80f357a6-6bb4-4b2b-a88c-265fccafc794-6ffd9b22.html">Zero-day Phish Detections Trend</a></td>
   <td style="text-align:left"><code>DetectionMethods has &quot;Phish&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-referral-phish-emails-cdc4da1c-64a1-4941-be59-1f5cc85481ab-d35aa01d.html">referral-phish-emails</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -1069,15 +1298,7 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-attacked-more-than-x-times-average-de480ca4-4095-4fef-b3e7-2a3f17f24e78-ec4cee0f.html">Attacked more than x times average</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-attacked-more-than-x-times-average-de480ca4-4095-4fef-b3e7-2a3f17f24e78-9911d615.html">Attacked more than x times average</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-authentication-failures-by-time-and-authentication-type-7fbf7687-5ded-4c39-9fe9-f4f6aa6fc422-a410ff8f.html">Authentication failures by time and authentication type</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -1113,19 +1334,11 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-campaign-with-suspicious-keywords-9b086a51-e396-4718-90d7-f7b3646e6581-cc3c8c2c.html">Campaign with suspicious keywords</a></td>
-  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-campaign-with-suspicious-keywords-9b086a51-e396-4718-90d7-f7b3646e6581-52297bd3.html">Campaign with suspicious keywords</a></td>
   <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-compauth-failure-trend-9d5d0ba9-e1b3-4dbb-9beb-e0f4c7fb6524-191fcbde.html">CompAuth Failure Trend</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-custom-detection-emails-with-qr-from-non-prevalent-senders-516046e8-a460-4f7b-86eb-421d3a9cdff1-81600dc7.html">Custom detection-Emails with QR from non-prevalent senders</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -1141,16 +1354,8 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-detections-by-detection-methods-1c51e10e-7f77-40bc-bd37-6aa55cdf94d6-21b75b24.html">Detections by detection methods</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-detections-by-detection-methods-1c51e10e-7f77-40bc-bd37-6aa55cdf94d6-ae7a80cf.html">Detections by detection methods</a></td>
   <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-display-name-spoof-and-impersonation-6a570927-8638-4a6f-ac09-72a7d51ffa3c-d274f21b.html">Display Name - Spoof and Impersonation</a></td>
-  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelAction != &quot;Block&quot;</code><br><code>SenderDisplayName contains &quot;Microsoft&quot;</code><br><code>UserLevelAction != &quot;Block&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-display-name-spoof-and-impersonation-6a570927-8638-4a6f-ac09-72a7d51ffa3c-0d93c34a.html">Display Name - Spoof and Impersonation</a></td>
@@ -1185,23 +1390,11 @@
   <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-email-containing-malware-sent-by-an-internal-sender-07c85687-6dee-4266-9345-1e34de85d989-56ad4103.html">Email containing malware sent by an internal sender</a></td>
-  <td style="text-align:left"><code>EmailDirection in &quot;Intra-org,Outbound&quot;</code><br><code>SenderFromAddress !startswith &quot;microsoftexchange&quot;</code><br><code>SenderFromAddress !startswith &quot;postmaster@&quot;</code><br><code>ThreatTypes == &quot;Malware&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-email-containing-malware-sent-by-an-internal-sender-07c85687-6dee-4266-9345-1e34de85d989-81bd03ba.html">Email containing malware sent by an internal sender</a></td>
   <td style="text-align:left"><code>EmailDirection in &quot;Intra-org,Outbound&quot;</code><br><code>SenderFromAddress !startswith &quot;microsoftexchange&quot;</code><br><code>SenderFromAddress !startswith &quot;postmaster@&quot;</code><br><code>ThreatTypes == &quot;Malware&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-email-malware-detection-report-23dbd58b-23ce-42ae-b4d1-0dfdd35871ea-8e5c7329.html">Email malware detection report</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-email-malware-detection-report-23dbd58b-23ce-42ae-b4d1-0dfdd35871ea-e2a4511b.html">Email malware detection report</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-email-sender-ip-address-geo-location-information-0d5ae69d-bdb2-404d-8c8c-50ebe68b6a5b-ee4c8459.html">Email sender IP address Geo location information</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -1209,24 +1402,12 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-emails-delivered-having-urls-from-qr-codes-594fe5a1-53b6-466b-86df-028366c3994e-8eabe795.html">Emails delivered having URLs from QR codes</a></td>
-  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-emails-delivered-having-urls-from-qr-codes-594fe5a1-53b6-466b-86df-028366c3994e-73dbfee1.html">Emails delivered having URLs from QR codes</a></td>
-  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-emails-with-qr-codes-and-suspicious-keywords-in-subject-706b711a-7622-40f1-9ebb-331d1a0ff697-e2945df9.html">Emails with QR codes and suspicious keywords in subject</a></td>
   <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-emails-with-qr-codes-and-suspicious-keywords-in-subject-706b711a-7622-40f1-9ebb-331d1a0ff697-a4a81f71.html">Emails with QR codes and suspicious keywords in subject</a></td>
   <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-emails-with-qr-codes-from-non-prevalent-sender-f708c866-073a-4107-a60b-ba6f86e54caa-755a4381.html">Emails with QR codes from non-prevalent sender</a></td>
-  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-emails-with-qr-codes-from-non-prevalent-sender-f708c866-073a-4107-a60b-ba6f86e54caa-c490e415.html">Emails with QR codes from non-prevalent sender</a></td>
@@ -1245,44 +1426,24 @@
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-good-emails-from-senders-with-bad-patterns-e6259b03-622e-4e11-9c54-94987dad7c14-7456ce2d.html">Good emails from senders with bad patterns</a></td>
-  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-good-emails-from-senders-with-bad-patterns-e6259b03-622e-4e11-9c54-94987dad7c14-9962c0bd.html">Good emails from senders with bad patterns</a></td>
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-high-confidence-phish-released-9e8faa62-7222-48a5-a78f-ef2d22f866dc-1957e796.html">High Confidence Phish Released</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-high-confidence-phish-released-9e8faa62-7222-48a5-a78f-ef2d22f866dc-1ada080f.html">High Confidence Phish Released</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-hunt-for-email-bombing-attacks-24eb9c13-c188-4b3c-8e89-654e56ce4c56-4d5b0646.html">Hunt for email bombing attacks</a></td>
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunt-for-email-conversation-take-over-attempts-fb46ca1b-0b46-4d9c-b3b3-2f8f807e9f72-2af16c6e.html">Hunt for email conversation take over attempts</a></td>
-  <td style="text-align:left"><code>DeliveryLocation != &quot;Quarantine&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelAction != &quot;Block&quot;</code><br><code>UserLevelAction != &quot;Block&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-hunt-for-email-conversation-take-over-attempts-fb46ca1b-0b46-4d9c-b3b3-2f8f807e9f72-20a75c33.html">Hunt for email conversation take over attempts</a></td>
   <td style="text-align:left"><code>DeliveryLocation != &quot;Quarantine&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelAction != &quot;Block&quot;</code><br><code>UserLevelAction != &quot;Block&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunting-for-sender-patterns-68aa199c-259b-4bb0-8e7a-8ed6f96c5525-4214a903.html">Hunting for sender patterns</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-hunting-for-sender-patterns-68aa199c-259b-4bb0-8e7a-8ed6f96c5525-a7084d35.html">Hunting for sender patterns</a></td>
   <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunting-for-user-signals-clusters-8c852f12-499f-499b-afc1-25c50aa9b462-97023f5f.html">Hunting for user signals-clusters</a></td>
-  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-hunting-for-user-signals-clusters-8c852f12-499f-499b-afc1-25c50aa9b462-c62773ae.html">Hunting for user signals-clusters</a></td>
@@ -1313,10 +1474,6 @@
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy !in &quot;Phishing simulation,SecOps Mailbox&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-inbound-emails-with-qr-code-urls-f6354c94-3a95-4235-8530-414f016a7bf6-b653a9db.html">Inbound emails with QR code URLs</a></td>
-  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-inbound-emails-with-qr-code-urls-f6354c94-3a95-4235-8530-414f016a7bf6-5f2f3855.html">Inbound emails with QR code URLs</a></td>
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
@@ -1329,16 +1486,8 @@
   <td style="text-align:left"><code>Subject in &quot;COVID-19 nCov Special info WHO,HALTH ADVISORY:CORONA VIRUS,The Truth of COVID-19,This is your order?,WTF,What the fcuk,broken file,farewell letter,good bye&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-listing-email-remediation-actions-via-explorer-99713387-9d61-49eb-8edc-f51153d8bb01-83aba0f4.html">Listing Email Remediation Actions via Explorer</a></td>
-  <td style="text-align:left"><code>LatestDeliveryAction in &quot;Hard delete,Moved to deleted items,Moved to junk folder,Soft delete&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-listing-email-remediation-actions-via-explorer-99713387-9d61-49eb-8edc-f51153d8bb01-cce62a2a.html">Listing Email Remediation Actions via Explorer</a></td>
   <td style="text-align:left"><code>LatestDeliveryAction in &quot;Hard delete,Moved to deleted items,Moved to junk folder,Soft delete&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-local-time-to-utc-time-conversion-712ffdd8-ddce-4372-85dd-063029b418cf-7ff7492c.html">Local time to UTC time conversion</a></td>
-  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>LatestDeliveryLocation == &quot;Quarantine&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-local-time-to-utc-time-conversion-712ffdd8-ddce-4372-85dd-063029b418cf-0e938844.html">Local time to UTC time conversion</a></td>
@@ -1346,10 +1495,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-mdo-threat-protection-detections-trend-over-time-02698387-5bf0-4111-a6ca-0f592a238a8f-f1170f50.html">MDO Threat Protection Detections trend over time</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-ce48d397.html">MDO daily detection summary report</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -1357,15 +1502,7 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-countofrecipientsemailaddressbysubject-430a9c0d-f3ce-46a3-a994-92b3ada0d1b2-813e0447.html">MDO_CountOfRecipientsEmailaddressbySubject</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-mdo-countofrecipientsemailaddressbysubject-430a9c0d-f3ce-46a3-a994-92b3ada0d1b2-2ab4241b.html">MDO_CountOfRecipientsEmailaddressbySubject</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-countofsendersemailaddressbysubject-b95994d1-1008-4c42-a74f-9f2967e39ed6-c65932d4.html">MDO_CountOfSendersEmailaddressbySubject</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -1373,32 +1510,16 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-countofrecipientsemailaddressesbysubject-f840db5b-87c9-43c8-a8c3-5b6b83838cd4-bb7d95e8.html">MDO_Countofrecipientsemailaddressesbysubject</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-mdo-countofrecipientsemailaddressesbysubject-f840db5b-87c9-43c8-a8c3-5b6b83838cd4-4c10c2eb.html">MDO_Countofrecipientsemailaddressesbysubject</a></td>
   <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-summaryofsenders-a96c1571-1f7d-48dc-8287-7df5a5f0d987-62a8cab2.html">MDO_SummaryOfSenders</a></td>
-  <td style="text-align:left"><code>DeliveryLocation in &quot;Inbox/folder,Junk folder,Quarantine&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-mdo-summaryofsenders-a96c1571-1f7d-48dc-8287-7df5a5f0d987-4395222b.html">MDO_SummaryOfSenders</a></td>
   <td style="text-align:left"><code>DeliveryLocation in &quot;Inbox/folder,Junk folder,Quarantine&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mail-reply-to-new-domain-da7b973a-0045-4fd6-9161-269369336d24-1557177d.html">Mail reply to new domain</a></td>
-  <td style="text-align:left"><code>DeliveryLocation != &quot;Quarantine&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelAction != &quot;Block&quot;</code><br><code>UserLevelAction != &quot;Block&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-mail-reply-to-new-domain-da7b973a-0045-4fd6-9161-269369336d24-ce5ec272.html">Mail reply to new domain</a></td>
   <td style="text-align:left"><code>DeliveryLocation != &quot;Quarantine&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelAction != &quot;Block&quot;</code><br><code>UserLevelAction != &quot;Block&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mailflow-by-directionality-6b478186-da3b-4d71-beaa-aa5b42908499-591b76c4.html">Mailflow by directionality</a></td>
-  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-mailflow-by-directionality-6b478186-da3b-4d71-beaa-aa5b42908499-022417b4.html">Mailflow by directionality</a></td>
@@ -1409,32 +1530,16 @@
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy !in &quot;Phishing simulation,SecOps Mailbox&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-emails-with-qr-code-urls-13260191-fb10-4a36-9ca1-2bbc0aaf77d0-bb5decee.html">Malicious Emails with QR code Urls</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-malicious-emails-with-qr-code-urls-13260191-fb10-4a36-9ca1-2bbc0aaf77d0-7d618408.html">Malicious Emails with QR code Urls</a></td>
   <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-email-senders-63c799bc-7567-4e4d-97be-e143fcfaa333-61f140c0.html">Malicious email senders</a></td>
-  <td style="text-align:left"><code>LatestDeliveryLocation == &quot;Inbox/folder&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-malicious-email-senders-63c799bc-7567-4e4d-97be-e143fcfaa333-00a4f6f5.html">Malicious email senders</a></td>
   <td style="text-align:left"><code>LatestDeliveryLocation == &quot;Inbox/folder&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-emails-detected-per-day-da932998-81dd-4be4-963c-f4890cb4192e-36e0d54a.html">Malicious emails detected per day</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-malicious-emails-detected-per-day-da932998-81dd-4be4-963c-f4890cb4192e-3682bf70.html">Malicious emails detected per day</a></td>
   <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-mails-by-sender-ips-a8ccbf35-4c6d-4a8f-8c42-04fd9b000a27-b1c02a72.html">Malicious mails by sender IPs</a></td>
-  <td style="text-align:left"><code>ThreatTypes has &quot;Malware&quot;</code><br><code>ThreatTypes has &quot;Phish&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-malicious-mails-by-sender-ips-a8ccbf35-4c6d-4a8f-8c42-04fd9b000a27-3c3ab91e.html">Malicious mails by sender IPs</a></td>
@@ -1481,15 +1586,7 @@
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-personalized-campaigns-based-on-the-first-few-keywords-dc7e1eb5-16f5-4ad5-96a1-794970f4b310-f89f40bb.html">Personalized campaigns based on the first few keywords</a></td>
-  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-personalized-campaigns-based-on-the-first-few-keywords-dc7e1eb5-16f5-4ad5-96a1-794970f4b310-07b10791.html">Personalized campaigns based on the first few keywords</a></td>
-  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-personalized-campaigns-based-on-the-last-few-keywords-54d3455d-27e0-4ceb-99f9-375abd620151-91a07d51.html">Personalized campaigns based on the last few keywords</a></td>
   <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
 <tr>
@@ -1545,10 +1642,6 @@
   <td style="text-align:left"><code>DetectionMethods has &quot;Phish&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-punycode-lookalikes-9582b09c-a5cd-4da0-8244-52cc952da158-13260aaa.html">Punycode lookalikes</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-punycode-lookalikes-9582b09c-a5cd-4da0-8244-52cc952da158-fcc5de42.html">Punycode lookalikes</a></td>
   <td style="text-align:left"></td>
 </tr>
@@ -1569,12 +1662,8 @@
   <td style="text-align:left"><code>DeliveryLocation == &quot;Quarantine&quot;</code><br><code>DetectionMethods has &quot;Phish&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-quarantine-release-email-details-6f96f6d7-d972-421e-a59f-6b9a8de81324-190bb1b5.html">Quarantine Release Email Details</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-quarantine-release-email-details-6f96f6d7-d972-421e-a59f-6b9a8de81324-4e2cbc7d.html">Quarantine Release Email Details</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-quarantine-release-percentage-5fb333a4-39bb-474b-ab37-9efdca8e9182-3c13105d.html">Quarantine Release Percentage</a></td>
@@ -1597,15 +1686,7 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-safe-attachments-detections-16eda414-1550-4cdc-8512-0769901d3f05-5b330159.html">Safe Attachments detections</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-safe-attachments-detections-16eda414-1550-4cdc-8512-0769901d3f05-9ff76efc.html">Safe Attachments detections</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-safelinks-url-detections-492f1ea1-37c3-410a-a2f2-4e4eae2ff7f9-bb043a0c.html">SafeLinks URL detections</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -1619,10 +1700,6 @@
 <tr>
   <td style="text-align:left"><a href="../content/github-only-secops-mailbox-overrides-by-threat-type-d234d85d-1dd5-433b-a984-0fd764f25363-90ccb384.html">SecOps Mailbox Overrides by Threat Type</a></td>
   <td style="text-align:left"><code>OrgLevelAction == &quot;Allow&quot;</code><br><code>OrgLevelPolicy == &quot;SecOps Mailbox&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-sender-recipient-contact-establishment-b2beec6a-2c1c-4319-a191-e70c2ee42857-9e7a5fbe.html">Sender recipient contact establishment</a></td>
-  <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelAction != &quot;Block&quot;</code><br><code>SenderDisplayName contains &quot;Microsoft&quot;</code><br><code>UserLevelAction != &quot;Block&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-sender-recipient-contact-establishment-b2beec6a-2c1c-4319-a191-e70c2ee42857-61c47d38.html">Sender recipient contact establishment</a></td>
@@ -1681,24 +1758,12 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-spoof-and-impersonation-detections-by-sender-ip-b3180ac0-6d94-494a-8b8c-fcc84319ea6e-0ef4810c.html">Spoof and impersonation detections by sender IP</a></td>
-  <td style="text-align:left"><code>DetectionMethods contains &quot;impersonation&quot;</code><br><code>DetectionMethods contains &quot;spoof&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-spoof-and-impersonation-detections-by-sender-ip-b3180ac0-6d94-494a-8b8c-fcc84319ea6e-32c70867.html">Spoof and impersonation detections by sender IP</a></td>
-  <td style="text-align:left"><code>DetectionMethods contains &quot;impersonation&quot;</code><br><code>DetectionMethods contains &quot;spoof&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-spoof-and-impersonation-phish-detections-011c3d48-f6ca-405f-9763-66c7856ad2ba-144e44e2.html">Spoof and impersonation phish detections</a></td>
   <td style="text-align:left"><code>DetectionMethods contains &quot;impersonation&quot;</code><br><code>DetectionMethods contains &quot;spoof&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-spoof-and-impersonation-phish-detections-011c3d48-f6ca-405f-9763-66c7856ad2ba-deebe24b.html">Spoof and impersonation phish detections</a></td>
   <td style="text-align:left"><code>DetectionMethods contains &quot;impersonation&quot;</code><br><code>DetectionMethods contains &quot;spoof&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-spoof-attempts-with-auth-failure-5971f2e7-1bb2-4170-aa7a-577ed8a45c72-0d3eee89.html">Spoof attempts with auth failure</a></td>
-  <td style="text-align:left"><code>DetectionMethods contains &quot;spoof&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-spoof-attempts-with-auth-failure-5971f2e7-1bb2-4170-aa7a-577ed8a45c72-270aac52.html">Spoof attempts with auth failure</a></td>
@@ -1729,32 +1794,16 @@
   <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-domains-sending-malicious-emails-malware+phish+spam-af183f01-6d98-4fca-8ca4-63577b78a26e-6e78546a.html">Top 10 Domains sending Malicious Emails (Malware+Phish+Spam)</a></td>
-  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>SenderFromDomain !contains &quot;.yourdomain.com&quot;</code><br><code>ThreatTypes has_any &quot;Malware&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-domains-sending-malicious-emails-malware+phish+spam-af183f01-6d98-4fca-8ca4-63577b78a26e-eb6fcdee.html">Top 10 Domains sending Malicious Emails (Malware+Phish+Spam)</a></td>
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>SenderFromDomain !contains &quot;.yourdomain.com&quot;</code><br><code>ThreatTypes has_any &quot;Malware&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-external-senders-malware-530ef5e4-7ee4-4d70-a8e2-a06459605c02-7df27ceb.html">Top 10 External Senders (Malware)</a></td>
-  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>SenderFromAddress !contains &quot;.yourdomain.com&quot;</code><br><code>ThreatTypes has &quot;Malware&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-external-senders-malware-530ef5e4-7ee4-4d70-a8e2-a06459605c02-e1121ff9.html">Top 10 External Senders (Malware)</a></td>
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>SenderFromAddress !contains &quot;.yourdomain.com&quot;</code><br><code>ThreatTypes has &quot;Malware&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-external-senders-phish-db9789ab-0636-4ea6-b779-1b72b4b64aac-01861b5b.html">Top 10 External Senders (Phish)</a></td>
-  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>SenderFromAddress !contains &quot;.yourdomain.com&quot;</code><br><code>ThreatTypes has &quot;Phish&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-external-senders-phish-db9789ab-0636-4ea6-b779-1b72b4b64aac-a2f5f3c7.html">Top 10 External Senders (Phish)</a></td>
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>SenderFromAddress !contains &quot;.yourdomain.com&quot;</code><br><code>ThreatTypes has &quot;Phish&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-external-senders-spam-6f606826-b995-4a8d-8c2c-ee08e3d1194a-395cb836.html">Top 10 External Senders (Spam)</a></td>
-  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>SenderFromAddress !contains &quot;.yourdomain.com&quot;</code><br><code>ThreatTypes has &quot;Spam&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-external-senders-spam-debd82cc-2507-4c93-bd0a-a58926fc6d3a-5414ec98.html">Top 10 External Senders (Spam)</a></td>
@@ -1765,16 +1814,8 @@
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>SenderFromAddress !contains &quot;.yourdomain.com&quot;</code><br><code>ThreatTypes has &quot;Spam&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-targeted-users-malware+phish+spam-b8330f6e-fc47-40ce-b225-5d3b055c6446-7217646a.html">Top 10 Targeted Users (Malware+Phish+Spam)</a></td>
-  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>ThreatTypes has_any &quot;Malware&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-targeted-users-malware+phish+spam-b8330f6e-fc47-40ce-b225-5d3b055c6446-a2be0cf5.html">Top 10 Targeted Users (Malware+Phish+Spam)</a></td>
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>ThreatTypes has_any &quot;Malware&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-url-domains-attacking-organization-27ee28e7-423b-48c9-a410-cbc6c8e21d25-23e12672.html">Top 10 URL domains attacking organization</a></td>
-  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-url-domains-attacking-organization-27ee28e7-423b-48c9-a410-cbc6c8e21d25-2072b8a3.html">Top 10 URL domains attacking organization</a></td>
@@ -1786,10 +1827,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-sender-domains-admin-email-submissions-fn-138681b2-442b-46cb-b086-fbe9e407aa2c-3382c095.html">Top 10 sender domains - Admin email submissions (FN)</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-of-most-attacked-users-e3b7b5c1-0e50-4dfb-b73a-c226636eaf58-d90b786a.html">Top 10% of most attacked users</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -1797,16 +1834,8 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-100-malicious-email-senders-12225f50-9d41-4b78-8269-cc127d98654c-68a99898.html">Top 100 malicious email senders</a></td>
-  <td style="text-align:left"><code>ThreatTypes has &quot;Malware&quot;</code><br><code>ThreatTypes has &quot;Phish&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-top-100-malicious-email-senders-12225f50-9d41-4b78-8269-cc127d98654c-34835876.html">Top 100 malicious email senders</a></td>
   <td style="text-align:left"><code>ThreatTypes has &quot;Malware&quot;</code><br><code>ThreatTypes has &quot;Phish&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-100-senders-cadf6e78-2a9a-4fb5-b788-30a592d699d3-c5aa90ea.html">Top 100 senders</a></td>
-  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-top-100-senders-cadf6e78-2a9a-4fb5-b788-30a592d699d3-24e95921.html">Top 100 senders</a></td>
@@ -1873,10 +1902,6 @@
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>ThreatTypes has &quot;Phish&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-external-malicious-senders-9d6c8c17-06b0-4044-b18e-35eb3dfc5cf2-77fcee60.html">Top external malicious senders</a></td>
-  <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-top-external-malicious-senders-9d6c8c17-06b0-4044-b18e-35eb3dfc5cf2-47f3e60b.html">Top external malicious senders</a></td>
   <td style="text-align:left"><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
@@ -1885,24 +1910,12 @@
   <td style="text-align:left"><code>EmailDirection in &quot;Inbound,Outbound&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-policies-performing-admin-overrides-c73ae295-d120-4f79-aaed-de005f766ad2-01151692.html">Top policies performing admin overrides</a></td>
-  <td style="text-align:left"><code>OrgLevelAction == &quot;Allow&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-top-policies-performing-admin-overrides-c73ae295-d120-4f79-aaed-de005f766ad2-07fceb94.html">Top policies performing admin overrides</a></td>
   <td style="text-align:left"><code>OrgLevelAction == &quot;Allow&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-policies-performing-user-overrides-fe2cb53e-4eb3-4676-87c1-f80d2813f542-d2ceefd0.html">Top policies performing user overrides</a></td>
-  <td style="text-align:left"><code>UserLevelAction == &quot;Allow&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-top-policies-performing-user-overrides-fe2cb53e-4eb3-4676-87c1-f80d2813f542-34466751.html">Top policies performing user overrides</a></td>
   <td style="text-align:left"><code>UserLevelAction == &quot;Allow&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-targeted-users-a1664330-810a-473b-b354-acbaa751a294-26d74c53.html">Top targeted users</a></td>
-  <td style="text-align:left"><code>ThreatTypes has &quot;Malware&quot;</code><br><code>ThreatTypes has &quot;Phish&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-top-targeted-users-a1664330-810a-473b-b354-acbaa751a294-d63c88f7.html">Top targeted users</a></td>
@@ -1926,7 +1939,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-total-number-of-detections-by-mdo-e1903106-9b25-472e-b4b7-4bcc05328a48-65f69a82.html">Total number of detections by MDO</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-user-email-submissions-fn-top-inbound-p2-senders-4e8ea1c2-723d-4f72-bac6-82c464b6731e-3639f0c9.html">User Email Submissions (FN) - Top Inbound P2 Senders</a></td>
@@ -1957,16 +1970,8 @@
   <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code><br><code>DetectionMethods has &quot;Spam&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-user-clicks-on-malicious-inbound-emails-891f4865-75e5-4d40-bc24-ebf97da3ca9a-a5ebfb84.html">User clicks on malicious inbound emails</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;ClickAllowed&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code><br><code>ThreatTypes has_any &quot;Malware&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-user-clicks-on-malicious-inbound-emails-891f4865-75e5-4d40-bc24-ebf97da3ca9a-a7f025a9.html">User clicks on malicious inbound emails</a></td>
   <td style="text-align:left"><code>ActionType == &quot;ClickAllowed&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code><br><code>ThreatTypes has_any &quot;Malware&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-zero-day-threats-95b0c7ed-2853-4343-80a9-ab076cf31e51-9681a016.html">Zero day threats</a></td>
-  <td style="text-align:left"><code>DetectionMethods has &quot;File Detonation&quot;</code><br><code>DetectionMethods has &quot;URL Detonation&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-zero-day-threats-95b0c7ed-2853-4343-80a9-ab076cf31e51-3783f529.html">Zero day threats</a></td>
@@ -2001,10 +2006,6 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-referral-phish-emails-cdc4da1c-64a1-4941-be59-1f5cc85481ab-d35aa01d.html">referral-phish-emails</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-referral-phish-emails-cdc4da1c-64a1-4941-be59-1f5cc85481ab-e25e3cfa.html">referral-phish-emails</a></td>
   <td style="text-align:left"></td>
 </tr>
@@ -2028,7 +2029,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType in &quot;AdminSubmissionSubmitted,Spam ZAP,UserSubmission&quot;</code><br><code>OrgLevelAction in &quot;Allow,Block&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>OrgLevelPolicy !in &quot;Phishing simulation,SecOps Mailbox&quot;</code><br><code>UserLevelAction in &quot;Allow,Block&quot;</code></p>
+<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>OrgLevelAction in &quot;Allow,Block&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>OrgLevelPolicy !in &quot;Phishing simulation,SecOps Mailbox&quot;</code><br><code>UserLevelAction in &quot;Allow,Block&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -2111,19 +2112,19 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftdefenderforoffice365-a5892291.html">MicrosoftDefenderForOffice365</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-defender-for-office-365-aa35bdb1.html">Microsoft Defender For Office 365</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.html">MicrosoftSecurityLicenseUtilization</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-security-feature-&amp;-telemetry-utilization-6e7bf37f.html">Microsoft Security Feature &amp; Telemetry Utilization</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.html">MicrosoftSentinelDeploymentandMigrationTracker</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.html">Microsoft Sentinel Deployment and Migration Tracker</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-phishinganalysis-8b6323cf.html">PhishingAnalysis</a></td>
+  <td style="text-align:left"><a href="../content/github-only-phishing-analysis-655c2f62.html">Phishing Analysis</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -2142,7 +2143,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType in &quot;AdminSubmissionSubmitted,Spam ZAP,UserSubmission&quot;</code><br><code>OrgLevelAction in &quot;Allow,Block&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>OrgLevelPolicy !in &quot;Phishing simulation,SecOps Mailbox&quot;</code><br><code>UserLevelAction in &quot;Allow,Block&quot;</code></p>
+<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>OrgLevelAction in &quot;Allow,Block&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>OrgLevelPolicy !in &quot;Phishing simulation,SecOps Mailbox&quot;</code><br><code>UserLevelAction in &quot;Allow,Block&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -2170,7 +2171,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-detections-and-insights-isoc-55a394cc-f0af-55c1-8ff2-ec483e3e68a3-128f10ae.html">Microsoft Defender for Office 365 Detections and Insights - ISOC</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;AdminSubmissionSubmitted,Spam ZAP,UserSubmission&quot;</code><br><code>OrgLevelAction in &quot;Allow,Block&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>OrgLevelPolicy !in &quot;Phishing simulation,SecOps Mailbox&quot;</code><br><code>UserLevelAction in &quot;Allow,Block&quot;</code></td>
+  <td style="text-align:left"><code>OrgLevelAction in &quot;Allow,Block&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>OrgLevelPolicy !in &quot;Phishing simulation,SecOps Mailbox&quot;</code><br><code>UserLevelAction in &quot;Allow,Block&quot;</code></td>
 </tr>
 </tbody>
 </table>
@@ -2239,8 +2240,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (71 criteria, 273 total references)</h2>
-<p>References by type: 0 connectors, 273 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (68 criteria, 263 total references)</h2>
+<p>References by type: 0 connectors, 263 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -2366,14 +2367,6 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>DeliveryAction == &quot;Delivered&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
@@ -2446,14 +2439,6 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType == &quot;QuarantineReleaseMessage&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>DeliveryLocation == &quot;Quarantine&quot;</code><br><code>DetectionMethods has &quot;Phish&quot;</code><br><code>EmailDirection == &quot;Inbound&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
@@ -2518,7 +2503,7 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType in &quot;AdminSubmissionSubmitted,Spam ZAP,UserSubmission&quot;</code><br><code>OrgLevelAction in &quot;Allow,Block&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>OrgLevelPolicy !in &quot;Phishing simulation,SecOps Mailbox&quot;</code><br><code>UserLevelAction in &quot;Allow,Block&quot;</code></td>
+  <td style="text-align:left"><code>OrgLevelAction in &quot;Allow,Block&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>OrgLevelPolicy !in &quot;Phishing simulation,SecOps Mailbox&quot;</code><br><code>UserLevelAction in &quot;Allow,Block&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -2694,14 +2679,6 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType == &quot;AdminSubmissionSubmitted&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>ActionType == &quot;UserSubmission&quot;</code><br><code>EmailDirection == &quot;Intra-org&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
@@ -2824,10 +2801,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>273</strong></td>
+  <td style="text-align:center"><strong>263</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>273</strong></td>
+  <td style="text-align:center"><strong>263</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2847,58 +2824,10 @@
 <tr>
   <td style="text-align:left"><code>UserSubmission</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">17</td>
+  <td style="text-align:center">10</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>17</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>AdminSubmissionSubmitted</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>AdminSubmission</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Malware ZAP</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Phish ZAP</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>QuarantineReleaseMessage</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Spam ZAP</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>10</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Automated Remediation</code></td>

@@ -30,7 +30,7 @@ Reference for SynapseSqlPoolExecRequests table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Category | string | The category of the log. |
@@ -54,7 +54,7 @@ Reference for SynapseSqlPoolExecRequests table in Azure Monitor Logs.
 | RootQueryId | string | The rootQueryId of the execution requests. |
 | ScopeDepth | int | The scope depth of the execution requests. |
 | SessionId | string | The Session ID of the SQL pool instance. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | StartTime | datetime | The startTime (UTC) of the execution requests. |
 | StatementType | string | The statement type of the execution requests. |
 | Status | string | The status of the execution requests. |

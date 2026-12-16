@@ -82,7 +82,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (6)
+## Content Items Using This Table (5)
 
 ### Analytic Rules (3)
 
@@ -102,19 +102,13 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Netcraft Domain Detection - Result inventory](../content/netcraftintegrationgateway-netcraft-domain-detection-result-inventory-21a97101-ac38-43fc-874c-36d8e6b96169-e89df150.md) |  |
 
-### Workbooks (2)
+### Workbooks (1)
 
 **In solution [NetcraftIntegrationGateway](../solutions/netcraftintegrationgateway.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [NetcraftDomainDetectionOperations](../content/netcraftintegrationgateway-netcraftdomaindetectionoperations-e4a0b68e.md) |  |
-
-**GitHub Only:**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [NetcraftDomainDetectionOperations](../content/github-only-netcraftdomaindetectionoperations-eabe28c6.md) |  |
 
 ## Parsers Using This Table (2)
 

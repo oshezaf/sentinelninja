@@ -65,7 +65,7 @@ This solution includes **3 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [KeeperSecurityDashboard](../content/keeper-security-keepersecuritydashboard-f36797d1.md) | [`KeeperSecurityEventNewLogs_CL`](../tables/keepersecurityeventnewlogs-cl.md) |
+| [Keeper Security Dashboard](../content/keeper-security-keeper-security-dashboard-fdebf369.md) | [`KeeperSecurityEventNewLogs_CL`](../tables/keepersecurityeventnewlogs-cl.md) |
 
 ## Release Notes
 

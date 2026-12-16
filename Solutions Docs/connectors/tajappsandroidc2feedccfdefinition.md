@@ -1,6 +1,4 @@
-# ⚠️ TAJ APPS Android C2 Feed
-
-> ⚠️ **Unpublished:** This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.
+# TAJ APPS Android C2 Feed
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/TajAppsAndroidC2Feed.svg" alt="" width="75" height="75">
 

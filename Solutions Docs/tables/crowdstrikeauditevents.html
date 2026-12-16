@@ -60,7 +60,7 @@
 </tr>
 </tbody>
 </table>
-<h2 id="schema">Schema (201 columns)</h2>
+<h2 id="schema">Schema (199 columns)</h2>
 <p><strong>Source:</strong> <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/crowdstrikeauditevents">Azure Monitor documentation</a></p>
 <table id="schema-table">
 <thead>
@@ -79,7 +79,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">AccountId</td>
@@ -195,11 +195,6 @@
   <td style="text-align:left">ContextTimeStamp</td>
   <td style="text-align:left">datetime</td>
   <td style="text-align:left">Context timestamp of the IDP detection event (Unix epoch).</td>
-</tr>
-<tr>
-  <td style="text-align:left">CrowdStrikeDomain</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">CrowdStrike host/domain configured for this connection; hard-coded on every record so hosts can be differentiated.</td>
 </tr>
 <tr>
   <td style="text-align:left">CurrentPrivileges</td>
@@ -530,11 +525,6 @@
   <td style="text-align:left">MobileDetectionId</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">Unique identifier for the mobile detection.</td>
-</tr>
-<tr>
-  <td style="text-align:left">Name</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">Name of the detection (e.g., Attacker Methodology).</td>
 </tr>
 <tr>
   <td style="text-align:left">NetworkProfile</td>
@@ -924,7 +914,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">SourceVendors</td>

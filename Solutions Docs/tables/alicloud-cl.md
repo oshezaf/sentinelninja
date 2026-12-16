@@ -86,7 +86,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AliCloudWorkbook](../content/github-only-alicloudworkbook-2adacca8.md) |  |
+| [AlibabaCloud Workbook](../content/github-only-alibabacloud-workbook-c368b40e.md) |  |
 
 ## Parsers Using This Table (1)
 

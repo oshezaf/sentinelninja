@@ -88,7 +88,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">NetworkMessageId</td>
@@ -103,7 +103,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">TenantId</td>
@@ -153,9 +153,10 @@
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailurlinfo">EmailUrlInfo Schema Reference (Azure Monitor)</a></li>
 <li><a href="https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-emailurlinfo-table">EmailUrlInfo Schema Reference (Defender XDR)</a></li>
 </ul>
-<h2 id="solutions">Solutions (9)</h2>
+<h2 id="solutions">Solutions (10)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
+<li><a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a></li>
 <li><a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a></li>
 <li><a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a></li>
 <li><a href="../solutions/microsoft-defender-for-office-365.html">Microsoft Defender for Office 365</a></li>
@@ -183,7 +184,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (53)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (56)</h2>
 <h3 id="analytic-rules">Analytic Rules (9)</h3>
 <p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong></p>
 <table>
@@ -318,7 +319,26 @@
 </tr>
 </tbody>
 </table>
-<h3 id="hunting-queries">Hunting Queries (33)</h3>
+<h3 id="hunting-queries">Hunting Queries (35)</h3>
+<p><strong>In solution <a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-email-carried-an-indicator,-and-who-clicked-defender-for-office--a952f95b-beae-444d-b308-1e7bcaafb1af-952f6d7e.html">DugganUSA - email carried an indicator, and who clicked (Defender for Office 365)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-retro-hunt,-which-indicators-already-reached-you-last-30-days-682a9dc2-0ec5-4959-941a-ba34a19b9c25-635cefd5.html">DugganUSA - retro-hunt, which indicators already reached you (last 30 days)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong></p>
 <table>
 <thead>
@@ -329,15 +349,47 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-appspot-phishing-abuse-cdac93ef-56c0-45bf-9e7f-9cbf0ad06808-efbaa02a.html">Appspot Phishing Abuse</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-appspot-phishing-abuse-cdac93ef-56c0-45bf-9e7f-9cbf0ad06808-6602e025.html">Appspot Phishing Abuse</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-custom-detection-emails-with-qr-from-non-prevalent-senders-516046e8-a460-4f7b-86eb-421d3a9cdff1-81600dc7.html">Custom detection-Emails with QR from non-prevalent senders</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-emails-containing-links-to-ip-addresses-8e9a96dd-f85d-4f5e-a65f-dcc55d6d9935-e07d1933.html">Emails containing links to IP addresses</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunt-for-malicious-urls-using-external-ioc-source-57f95ba7-938d-4a76-b411-c01034c0d167-96846dc9.html">Hunt for malicious URLs using external IOC source</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-email-campaigns-by-recipient-url-clicks-af3477a3-22f8-45a3-aa01-069d40ba4bd3-e78d2112.html">Malicious Email Campaigns by Recipient URL Clicks</a></td>
   <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-emails-with-qr-code-urls-13260191-fb10-4a36-9ca1-2bbc0aaf77d0-bb5decee.html">Malicious Emails with QR code Urls</a></td>
+  <td style="text-align:left"><code>UrlLocation == &quot;QRCode&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-message-with-url-listed-on-openphish-delivered-into-inbox-a8c66aec-2000-45d8-8481-36aaa17f1033-65f2779d.html">Message with URL listed on OpenPhish delivered into Inbox</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-phishingemailurlredirector-1-08aff8c6-b983-43a3-be95-68a10c3d35e6-edcd3f18.html">PhishingEmailUrlRedirector (1)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-potential-oauth-phishing-email-delivered-into-inbox-08113d6f-3c95-45ba-94df-4fdd7f35d944-29c878e2.html">Potential OAuth phishing email delivered into Inbox</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-punycode-lookalikes-9582b09c-a5cd-4da0-8244-52cc952da158-13260aaa.html">Punycode lookalikes</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -346,6 +398,10 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-url-threat-protection-summary-a0d5391b-a44c-433c-8e08-7137f6e4a23c-5ead00e4.html">URL Threat Protection Summary</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-urls-by-location-ab006655-d723-4844-9d5d-91cb3b020555-d023be7f.html">URLs by location</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -375,19 +431,7 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-appspot-phishing-abuse-cdac93ef-56c0-45bf-9e7f-9cbf0ad06808-efbaa02a.html">Appspot Phishing Abuse</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-appspot-phishing-abuse-cdac93ef-56c0-45bf-9e7f-9cbf0ad06808-6602e025.html">Appspot Phishing Abuse</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-appspot-phishing-abuse-cdac93ef-56c0-45bf-9e7f-9cbf0ad06808-5d837c8d.html">Appspot Phishing Abuse</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-custom-detection-emails-with-qr-from-non-prevalent-senders-516046e8-a460-4f7b-86eb-421d3a9cdff1-81600dc7.html">Custom detection-Emails with QR from non-prevalent senders</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -399,15 +443,7 @@
   <td style="text-align:left"><code>Url contains &quot;@&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-emails-containing-links-to-ip-addresses-8e9a96dd-f85d-4f5e-a65f-dcc55d6d9935-e07d1933.html">Emails containing links to IP addresses</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-emails-containing-links-to-ip-addresses-8e9a96dd-f85d-4f5e-a65f-dcc55d6d9935-041624b1.html">Emails containing links to IP addresses</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunt-for-malicious-urls-using-external-ioc-source-57f95ba7-938d-4a76-b411-c01034c0d167-96846dc9.html">Hunt for malicious URLs using external IOC source</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -423,10 +459,6 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-emails-with-qr-code-urls-13260191-fb10-4a36-9ca1-2bbc0aaf77d0-bb5decee.html">Malicious Emails with QR code Urls</a></td>
-  <td style="text-align:left"><code>UrlLocation == &quot;QRCode&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-malicious-emails-with-qr-code-urls-13260191-fb10-4a36-9ca1-2bbc0aaf77d0-7d618408.html">Malicious Emails with QR code Urls</a></td>
   <td style="text-align:left"><code>UrlLocation == &quot;QRCode&quot;</code></td>
 </tr>
@@ -439,19 +471,11 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-phishingemailurlredirector-1-08aff8c6-b983-43a3-be95-68a10c3d35e6-edcd3f18.html">PhishingEmailUrlRedirector (1)</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-phishingemailurlredirector-1-08aff8c6-b983-43a3-be95-68a10c3d35e6-4dc99694.html">PhishingEmailUrlRedirector (1)</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-potential-oauth-phishing-email-delivered-into-inbox-7dca78d0-5354-4e20-80c0-4f770450feb6-024787e9.html">Potential OAuth phishing email delivered into Inbox</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-punycode-lookalikes-9582b09c-a5cd-4da0-8244-52cc952da158-13260aaa.html">Punycode lookalikes</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -475,16 +499,27 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-urls-by-location-ab006655-d723-4844-9d5d-91cb3b020555-d023be7f.html">URLs by location</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-urls-by-location-ab006655-d723-4844-9d5d-91cb3b020555-4d086c26.html">URLs by location</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (6)</h3>
+<h3 id="workbooks">Workbooks (7)</h3>
+<p><strong>In solution <a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusathreatintelligence-9990ae2d.html">DugganUSAThreatIntelligence</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/malanta-pre-attack-intelligence-&amp;-prevention.html">Malanta Pre-Attack Intelligence &amp; Prevention</a>:</strong></p>
 <table>
 <thead>
@@ -540,15 +575,15 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftdefenderforoffice365-a5892291.html">MicrosoftDefenderForOffice365</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-defender-for-office-365-aa35bdb1.html">Microsoft Defender For Office 365</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.html">MicrosoftSecurityLicenseUtilization</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-security-feature-&amp;-telemetry-utilization-6e7bf37f.html">Microsoft Security Feature &amp; Telemetry Utilization</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.html">MicrosoftSentinelDeploymentandMigrationTracker</a></td>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.html">Microsoft Sentinel Deployment and Migration Tracker</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>

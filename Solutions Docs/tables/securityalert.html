@@ -85,7 +85,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">AlertLink</td>
@@ -262,7 +262,7 @@
 </ul>
 <h2 id="additional-information">Additional Information</h2>
 <p>📖 <strong>Related Documentation:</strong> <a href="https://learn.microsoft.com/azure/sentinel/security-alert-schema">Security alert schema reference</a> - Describes the SecurityAlert table schema and field definitions</p>
-<h2 id="solutions">Solutions (56)</h2>
+<h2 id="solutions">Solutions (57)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a></li>
@@ -279,6 +279,7 @@
 <li><a href="../solutions/dora-compliance.html">DORA Compliance</a></li>
 <li><a href="../solutions/dpdp-compliance.html">DPDP Compliance</a></li>
 <li><a href="../solutions/dragos.html">Dragos</a></li>
+<li><a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a></li>
 <li><a href="../solutions/dynatrace.html">Dynatrace</a></li>
 <li><a href="../solutions/elliot-by-vision.html">Elliot by Vision</a></li>
 <li><a href="../solutions/extrahop.html">ExtraHop</a></li>
@@ -323,7 +324,7 @@
 <li><a href="../solutions/zscaler-private-access-zpa.html">Zscaler Private Access (ZPA)</a></li>
 </ul>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (222)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (220)</h2>
 <h3 id="analytic-rules">Analytic Rules (63)</h3>
 <p><strong>In solution <a href="../solutions/azuredevopsauditing.html">AzureDevOpsAuditing</a>:</strong> <code>ProviderName == &quot;IPC&quot;</code></p>
 <table>
@@ -1127,7 +1128,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (78)</h3>
+<h3 id="workbooks">Workbooks (76)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
 <table>
 <thead>
@@ -1274,6 +1275,21 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/dpdp-compliance-dpdpcompliance-18571e87.html">DPDPCompliance</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusathreatintelligence-9990ae2d.html">DugganUSAThreatIntelligence</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -1733,116 +1749,104 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-asc-complianceandprotection-70588a9c.html">ASC-ComplianceandProtection</a></td>
+  <td style="text-align:left"><a href="../content/github-only-asc-compliance-and-protection-5bbbcf96.html">ASC Compliance and Protection</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-advancedworkbookconcepts-3495e806.html">AdvancedWorkbookConcepts</a></td>
+  <td style="text-align:left"><a href="../content/github-only-advanced-workbook-concepts-92a4c50b.html">Advanced Workbook Concepts</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-akssecurity-918bcecd.html">AksSecurity</a></td>
-  <td style="text-align:left"><code>AlertType in &quot;K8S_ClusterAdminBinding,K8S_MaliciousContainerExec,K8S_PrivilegedContainer,K8S_SensitiveMount&quot;</code><br><code>AlertType startswith &quot;K8S_&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-analyticsefficiency-b881d5ae.html">AnalyticsEfficiency</a></td>
+  <td style="text-align:left"><a href="../content/github-only-analytics-efficiency-83fc3cb8.html">Analytics Efficiency</a></td>
   <td style="text-align:left"><code>ProductName == &quot;Azure Sentinel&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-anomalydata-27a3f7c6.html">AnomalyData</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-azurekeyvaultworkbook-81485e59.html">AzureKeyVaultWorkbook</a></td>
-  <td style="text-align:left"><code>AlertType startswith &quot;KV_&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-azuresentinelsecurityalerts-60128b78.html">AzureSentinelSecurityAlerts</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-dstimworkbook-062fa645.html">DSTIMWorkbook</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-dodzerotrustworkbook-844294c8.html">DoDZeroTrustWorkbook</a></td>
-  <td style="text-align:left"><code>AlertName contains &quot;unsanctioned&quot;</code><br><code>ProductName in &quot;Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-exchangecompromisehunting-4fe3c3f0.html">ExchangeCompromiseHunting</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-iot-alerts-e63618f3.html">IOT_Alerts</a></td>
+  <td style="text-align:left"><a href="../content/github-only-azure-defender-for-iot-alerts-c6b166a9.html">Azure Defender for IoT Alerts</a></td>
   <td style="text-align:left"><code>AlertSeverity in &quot;High,Low,Medium&quot;</code><br><code>ProductName == &quot;Azure Security Center for IoT&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-intsightsiocworkbook-88f7baed.html">IntsightsIOCWorkbook</a></td>
+  <td style="text-align:left"><a href="../content/github-only-azure-key-vault-security-eec4c183.html">Azure Key Vault Security</a></td>
+  <td style="text-align:left"><code>AlertType startswith &quot;KV_&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-azure-kubernetes-service-aks-security-2d24da9b.html">Azure Kubernetes Service (AKS) Security</a></td>
+  <td style="text-align:left"><code>AlertType in &quot;K8S_ClusterAdminBinding,K8S_MaliciousContainerExec,K8S_PrivilegedContainer,K8S_SensitiveMount&quot;</code><br><code>AlertType startswith &quot;K8S_&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-data-security-sensitive-data-impact-assessment-30fa7d6b.html">Data Security - Sensitive Data Impact Assessment</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-investigationinsights-8694eaf8.html">InvestigationInsights</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-mitreattack-27c36827.html">MITREAttack</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftcloudappsecurity-2887ca06.html">MicrosoftCloudAppSecurity</a></td>
-  <td style="text-align:left"><code>AlertType contains &quot;DISCOVERY&quot;</code><br><code>ProductName == &quot;Microsoft Cloud App Security&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.html">MicrosoftSecurityLicenseUtilization</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.html">MicrosoftSentinelDeploymentandMigrationTracker</a></td>
-  <td style="text-align:left"><code>DisplayName has &quot;Playbooks health&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-optimizationworkbook-7387c8bb.html">OptimizationWorkbook</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-phishinganalysis-8b6323cf.html">PhishingAnalysis</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-polyswarmstatus-e3dff4dd.html">PolySwarmStatus</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-sentinelworkspacerecontools-74b07e4a.html">SentinelWorkspaceReconTools</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-sentinel-central-2a36f7ae.html">Sentinel_Central</a></td>
-  <td style="text-align:left"><code>DisplayName has &quot;Incident&quot;</code><br><code>DisplayName has &quot;Investigation&quot;</code><br><code>DisplayName has &quot;Security operations efficiency&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-solarwindspostcompromisehunting-09062974.html">SolarWindsPostCompromiseHunting</a></td>
-  <td style="text-align:left"><code>ProviderName in &quot;Azure Security Center,MDATP&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-threatintelligence-250cda74.html">ThreatIntelligence</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-userentitybehavioranalytics-2c986bb5.html">UserEntityBehaviorAnalytics</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-visualizationdemo-12456b23.html">VisualizationDemo</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/github-only-zerotruststrategyworkbook-cd80dc2b.html">ZeroTrustStrategyWorkbook</a></td>
+  <td style="text-align:left"><a href="../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.html">DoD Zero Trust Strategy Workbook</a></td>
   <td style="text-align:left"><code>AlertName contains &quot;unsanctioned&quot;</code><br><code>ProductName in &quot;Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-microsoftdefenderforidentity-215ba93a.html">microsoftdefenderforidentity</a></td>
+  <td style="text-align:left"><a href="../content/github-only-exchange-compromise-hunting-5788af99.html">Exchange Compromise Hunting</a></td>
   <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-intsights-ioc-workbook-717ee099.html">IntSights IOC Workbook</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-investigation-insights-d9dbec57.html">Investigation Insights</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-mitre-att&amp;ck-workbook-48bd004b.html">MITRE ATT&amp;CK Workbook</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-cloud-app-security-discovery-logs-9470c760.html">Microsoft Cloud App Security - discovery logs</a></td>
+  <td style="text-align:left"><code>AlertType contains &quot;DISCOVERY&quot;</code><br><code>ProductName == &quot;Microsoft Cloud App Security&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-security-feature-&amp;-telemetry-utilization-6e7bf37f.html">Microsoft Security Feature &amp; Telemetry Utilization</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.html">Microsoft Sentinel Deployment and Migration Tracker</a></td>
+  <td style="text-align:left"><code>DisplayName has &quot;Playbooks health&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-microsoft-sentinel-optimization-workbook-4f8d9513.html">Microsoft Sentinel Optimization Workbook</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-phishing-analysis-655c2f62.html">Phishing Analysis</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-security-alerts-e74eb479.html">Security Alerts</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-sentinel-central-1e8e85ae.html">Sentinel Central</a></td>
+  <td style="text-align:left"><code>DisplayName has &quot;Incident&quot;</code><br><code>DisplayName has &quot;Investigation&quot;</code><br><code>DisplayName has &quot;Security operations efficiency&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-sentinel-workspace-recon-tools-a6023dc5.html">Sentinel Workspace Recon Tools</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-solarwinds-post-compromise-hunting-75a81db2.html">SolarWinds Post Compromise Hunting</a></td>
+  <td style="text-align:left"><code>ProviderName in &quot;Azure Security Center,MDATP&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-threat-intelligence-f4adda0b.html">Threat Intelligence</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-user-and-entity-behavior-analytics-9461c470.html">User And Entity Behavior Analytics</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-visualizations-demo-898ffe77.html">Visualizations Demo</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-only-zero-trust-strategy-workbook-ea5dac67.html">Zero Trust Strategy Workbook</a></td>
+  <td style="text-align:left"><code>AlertName contains &quot;unsanctioned&quot;</code><br><code>ProductName in &quot;Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management&quot;</code></td>
 </tr>
 </tbody>
 </table>
@@ -2093,8 +2097,8 @@
 <ul>
 <li><code>microsoft.securityinsights/securityinsights</code></li>
 </ul>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (49 criteria, 82 total references)</h2>
-<p>References by type: 0 connectors, 82 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (54 criteria, 92 total references)</h2>
+<p>References by type: 0 connectors, 92 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -2164,6 +2168,22 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>AlertType startswith &quot;KV_&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ProductName == &quot;Azure Sentinel&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>Entities has &quot;Type&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
@@ -2196,7 +2216,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>AlertType startswith &quot;KV_&quot;</code></td>
+  <td style="text-align:left"><code>AlertType in &quot;K8S_ClusterAdminBinding,K8S_MaliciousContainerExec,K8S_PrivilegedContainer,K8S_SensitiveMount&quot;</code><br><code>AlertType startswith &quot;K8S_&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2236,7 +2256,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ProductName == &quot;Azure Sentinel&quot;</code></td>
+  <td style="text-align:left"><code>DisplayName has &quot;Incident&quot;</code><br><code>DisplayName has &quot;Investigation&quot;</code><br><code>DisplayName has &quot;Security operations efficiency&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2245,6 +2265,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>AlertName contains &quot;mal&quot;</code><br><code>Entities contains &quot;Fail&quot;</code><br><code>Entities contains &quot;inbound&quot;</code><br><code>Entities contains &quot;outbound&quot;</code><br><code>ProductName in &quot;Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>AlertName contains &quot;unsanctioned&quot;</code><br><code>ProductName in &quot;Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2436,14 +2464,6 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>AlertType in &quot;K8S_ClusterAdminBinding,K8S_MaliciousContainerExec,K8S_PrivilegedContainer,K8S_SensitiveMount&quot;</code><br><code>AlertType startswith &quot;K8S_&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>AlertType startswith &quot;SQL.&quot;</code><br><code>AlertType startswith &quot;SQl.&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -2484,7 +2504,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>DisplayName has &quot;Incident&quot;</code><br><code>DisplayName has &quot;Investigation&quot;</code><br><code>DisplayName has &quot;Security operations efficiency&quot;</code></td>
+  <td style="text-align:left"><code>AlertName has &quot;VPN&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2492,7 +2512,31 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>AlertName has &quot;VPN&quot;</code></td>
+  <td style="text-align:left"><code>AlertSeverity in &quot;High,Low,Medium&quot;</code><br><code>ProductName == &quot;Azure Security Center for IoT&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>AlertType contains &quot;DISCOVERY&quot;</code><br><code>ProductName == &quot;Microsoft Cloud App Security&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DisplayName has &quot;Playbooks health&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ProviderName in &quot;Azure Security Center,MDATP&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2502,10 +2546,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>82</strong></td>
+  <td style="text-align:center"><strong>92</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>82</strong></td>
+  <td style="text-align:center"><strong>92</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2772,6 +2816,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>contains mal</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains unsanctioned</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -3060,13 +3112,29 @@
 <tr>
   <td style="text-align:left"><code>High</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has_any Medium</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Low</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Medium</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -3091,50 +3159,50 @@
 <tr>
   <td style="text-align:left"><code>startswith KV_</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>K8S_ClusterAdminBinding</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>K8S_ClusterAdminBinding</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>K8S_MaliciousContainerExec</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>K8S_PrivilegedContainer</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>K8S_SensitiveMount</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>startswith K8S_</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>startswith SQL.</code></td>
@@ -3160,6 +3228,14 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
+<tr>
+  <td style="text-align:left"><code>contains DISCOVERY</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
 </tbody>
 </table>
 <h3 id="displayname">DisplayName</h3>
@@ -3176,6 +3252,30 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><code>has Incident</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Investigation</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Security operations efficiency</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>has_any Potential malware uploaded to a storage blob container</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -3184,23 +3284,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>has Incident</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has Investigation</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has Security operations efficiency</code></td>
+  <td style="text-align:left"><code>has Playbooks health</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -3280,34 +3364,34 @@
 <tr>
   <td style="text-align:left"><code>Azure Active Directory Identity Protection</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">14</td>
+  <td style="text-align:center">16</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>14</strong></td>
+  <td style="text-align:center"><strong>16</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Microsoft 365 Insider Risk Management</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">13</td>
+  <td style="text-align:center">15</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>13</strong></td>
+  <td style="text-align:center"><strong>15</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Azure Security Center for IoT</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">8</td>
+  <td style="text-align:center">11</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>8</strong></td>
+  <td style="text-align:center"><strong>11</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Microsoft Cloud App Security</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">6</td>
+  <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
+  <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Microsoft Defender Advanced Threat Protection</code></td>
@@ -3342,15 +3426,15 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>!= Azure Sentinel</code></td>
+  <td style="text-align:left"><code>Azure Sentinel</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Azure Sentinel</code></td>
+  <td style="text-align:left"><code>!= Azure Sentinel</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -3399,10 +3483,10 @@
 <tr>
   <td style="text-align:left"><code>MDATP</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">6</td>
+  <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
+  <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>IPC</code></td>
@@ -3422,6 +3506,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>Office 365 Advanced Threat Protection</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Azure Security Center</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

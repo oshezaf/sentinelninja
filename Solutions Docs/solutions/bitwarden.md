@@ -16,10 +16,10 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://bitwarden.com](https://bitwarden.com) |
 | **Categories** | Security - Threat Protection,Security - Information Protection |
-| **Version** | 3.0.0 |
+| **Version** | 3.0.1 |
 | **Author** | Bitwarden - hello@bitwarden.com |
 | **First Published** | 2024-05-12 |
-| **Last Updated** | 2024-10-02 |
+| **Last Updated** | 2026-12-11 |
 | **Solution Folder** | [Bitwarden](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Bitwarden) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/8bit-solutions-llc.bitwarden-sentinel-integration) · Popularity: 🔵 Medium (62%) |
 
@@ -74,6 +74,7 @@ This solution includes **4 content item(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                 |
 |-------------|--------------------------------|----------------------------------------------------|
+| 3.0.1       | 11-12-2026                     | Deployment UI now shows the region picker, which fixes the "location" validation error on install. Added descriptions to the custom tables and columns. Updated the parser API version and the data connector parameter types. |
 | 3.0.0       | 07-06-2024                     | Initial Solution Release                           |
 
 ---

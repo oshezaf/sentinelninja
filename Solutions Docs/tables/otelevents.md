@@ -23,14 +23,14 @@ Reference for OTelEvents table in Azure Monitor Logs.
 - [Schema References](#schema-references)
 - [Resource Types](#resource-types)
 
-## Schema (41 columns)
+## Schema (40 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/otelevents)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Attributes | dynamic | A collection of key-value pairs representing properties of the event. |
@@ -50,7 +50,6 @@ Reference for OTelEvents table in Azure Monitor Logs.
 | ExceptionType | string | If this event is an exception, this is the type of the exception. |
 | ItemCount | int | The number of spans represented by this record. This value is greater than 1 when sampling is in effect. |
 | Measurements | dynamic | Application-defined measurements associated with this event. |
-| Name | string | Human-readable name of the event. |
 | OperationName | string | Service-defined name of the overall operation. |
 | ReferencedItemId | string | This is the item id for the the span that this event is associated with. |
 | ResourceAttributes | dynamic | Resource attributes emitted by an OpenTelemetry source. |
@@ -61,7 +60,7 @@ Reference for OTelEvents table in Azure Monitor Logs.
 | ServiceNamespace | string | A namespace for ServiceName. |
 | ServiceVersion | string | Version information associated with the service. |
 | SessionId | string | Service-defined session id. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | SpanId | string | The identifier of the span this event is about. |
 | SyntheticSource | string | Upstream source of this event if it is well-known to be synthetic (ex. web crawlers). |
 | TenantId | string | The Log Analytics workspace ID |

@@ -25,14 +25,14 @@ Reference for NTANetAnalytics table in Azure Monitor Logs.
 - [Content Items](#content-items-using-this-table)
 - [Parsers](#parsers-using-this-table)
 
-## Schema (98 columns)
+## Schema (93 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/ntanetanalytics)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AclGroup | string | Access control list group refers to the network security group associated with the network security group rule name (or) the network group associated with the security admin configuration which allowed or denied the connection. |
 | AclRule | string | Access control list rule refers to the network security group rule name or the security admin rule name which allowed or denied the connection. |
 | Action | string | Action taken for the record. For network flow records this would indicate whether the flow was allowed or denied. For example: Allow/Deny for Firewall logs. |
@@ -63,7 +63,7 @@ Reference for NTANetAnalytics table in Azure Monitor Logs.
 | DestRegion | string | Azure region of virtual network/ network interface/ virtual machine to which the destination IP in the flow belongs to. |
 | DestServiceId | string | Service ID associated with the destination IP in the flow. |
 | DestServiceName | string | Service Name associated with the destination IP in the flow. |
-| DestServiceTags | string | Service tag of DestPublicIps in format &lt;Space separated list of destination public ips grouped by service tag&gt; |
+| DestServiceTags | string | Service tag of DestPublicIps in format <Space separated list of destination public ips grouped by service tag>|<ServiceTag> |
 | DestSubnet | string | Subnet associated with the destination IP in the flow. |
 | DestSubscription | string | Subscription Id of virtual network/ network interface/ virtual machine to which the destination IP in the flow belongs to. |
 | DestTenantId | string | Tenant ID associated with the destination IP in the flow. |
@@ -71,9 +71,6 @@ Reference for NTANetAnalytics table in Azure Monitor Logs.
 | DestVm | string | Virtual machine associated with the destination IP in the flow. |
 | ExpressRouteCircuitPeeringType | string | The peering type of the associated express route circuit for the flow. |
 | FaSchemaVersion | string | Schema version for ingestion. |
-| FlowCapturedAtResourceId | string | Resource ID of the flow capturing device. |
-| FlowCapturedAtResourceIps | string | Resource IPs of the flow capturing device. This will have 2 values for IPv4 and IPv6 in dual stack case. |
-| FlowCapturedAtResourceType | string | Resource type of the flow capturing device. |
 | FlowDirection | string | Direction of the flow which can be inbound or outbound. |
 | FlowEncryption | string | The type of flow encryption. |
 | FlowEndTime | datetime | Last occurrence of the flow (which will get aggregated) in the flow log processing interval between "FlowIntervalStartTime_t" and "FlowIntervalEndTime_t". In terms of flow log v2, this field contains the time when the last flow with the same four-tuple started (marked as "B" in the raw flow record). |
@@ -94,11 +91,10 @@ Reference for NTANetAnalytics table in Azure Monitor Logs.
 | PacketsDestToSrc | long | Represents packets sent from the destination to the source of the flow. |
 | PacketsSrcToDest | long | Represents packets sent from the source to the destination of the flow. |
 | PrivateEndpointResourceId | string | Resource ID of the private endpoint resource. |
-| PrivateLinkId | string | Unique identifier of the Private Link associated with the flow, used to correlate traffic that traverses a Private Link connection. |
 | PrivateLinkResourceId | string | Resource ID of the private link service. |
 | PrivateLinkResourceName | string | Resource name of the private link service. |
 | RecordCount | long | Count of individual records that were aggregated into this record. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | SrcApplicationGateway | string | Application gateway associated with the source IP in the flow. |
 | SrcCloud | string | Cloud associated with the source IP in the flow. Possible values can be Public, Mooncake and Fairfax. |
 | SrcEnvironment | string | Environment associated with the source IP in the flow. Possible values can be Prod and NonProd. |
@@ -106,7 +102,6 @@ Reference for NTANetAnalytics table in Azure Monitor Logs.
 | SrcIp | string | Source IP address. |
 | SrcLoadBalancer | string | Load balancer associated with the source IP in the flow. |
 | SrcLocalNetworkGateway | string | Local network gateway associated with the source IP in the flow. |
-| SrcNatIp | string | NAT assigned source IP address. |
 | SrcNetworkGroups | string | In case source is tagged with a vnet, this is networkgroups that vnet belongs to. |
 | SrcNic | string | NIC associated with the source IP in the flow. |
 | SrcPorts | string | Pipe Separated Source Ports. |
@@ -114,7 +109,7 @@ Reference for NTANetAnalytics table in Azure Monitor Logs.
 | SrcRegion | string | Azure region of virtual network/ network interface/ virtual machine to which the source IP in the flow belongs to. |
 | SrcServiceId | string | Service ID associated with the source IP in the flow. |
 | SrcServiceName | string | Service Name associated with the source IP in the flow. |
-| SrcServiceTags | string | Service tag of SrcPublicIps in format &lt;Space separated list of source public ips grouped by service tag&gt; |
+| SrcServiceTags | string | Service tag of SrcPublicIps in format <Space separated list of source public ips grouped by service tag>|<ServiceTag> |
 | SrcSubnet | string | Subnet associated with the source IP in the flow. |
 | SrcSubscription | string | Subscription of the Azure virtual network/ network interface/ virtual machine to which the source IP in the flow belongs to. |
 | SrcTenantId | string | Tenant ID associated with the source IP in the flow. |
@@ -150,7 +145,7 @@ Official Microsoft Learn documentation for field/column information:
 
 | Workbook |
 |:-------------|
-| [AzureNetworkWatcher-VnetFL](../content/github-only-azurenetworkwatcher-vnetfl-08399aac.md) |
+| [Azure Network Watcher-VnetFL](../content/github-only-azure-network-watcher-vnetfl-aa2a5da9.md) |
 
 ## Parsers Using This Table (1)
 
@@ -160,14 +155,15 @@ Official Microsoft Learn documentation for field/column information:
 |:-------|:-------|:--------|
 | [ASimNetworkSessionNTANetAnalytics](../asim/asimnetworksessionntanetanalytics.md) | NetworkSession | Azure NTANetAnalytics |
 
-## Selection Criteria Summary (1 criteria, 1 total references)
+## Selection Criteria Summary (2 criteria, 2 total references)
 
-References by type: 0 connectors, 0 content items, 1 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 1 content items, 1 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `FlowDirection == "Inbound"`<br>`FlowType == "MaliciousFlow"`<br>`SubType == "FlowLog"` | - | 1 | - | - | **1** |
 | `CompletedFlows != "0"`<br>`SubType == "FlowLog"` | - | - | 1 | - | **1** |
-| **Total** | **0** | **0** | **1** | **0** | **1** |
+| **Total** | **0** | **1** | **1** | **0** | **2** |
 
 ### CompletedFlows
 
@@ -175,11 +171,23 @@ References by type: 0 connectors, 0 content items, 1 ASIM parsers, 0 other parse
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `!= 0` | - | - | 1 | - | **1** |
 
+### FlowDirection
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Inbound` | - | 1 | - | - | **1** |
+
+### FlowType
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `MaliciousFlow` | - | 1 | - | - | **1** |
+
 ### SubType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `FlowLog` | - | - | 1 | - | **1** |
+| `FlowLog` | - | 1 | 1 | - | **2** |
 
 ---
 

@@ -14,6 +14,14 @@ author: Jordan Ross
 | **Solution** | GitHub Only |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Playbooks/Comment-OriginAlertURL/azuredeploy.json) |
 
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
+|:------|:-------------|:---------------:|:-------------:|:---------:|
+| [`SecurityAlert`](../tables/securityalert.md) | `ProviderName in "Azure Advanced Threat Protection,MCAS,MDATP"` | ✓ | ✗ | ✓ |
+
 ## Associated Connectors
 
 The following connectors provide data for this content item:

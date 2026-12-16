@@ -8,7 +8,7 @@ Microsoft Sentinel Solutions are packaged content bundles that provide out-of-th
 
 ---
 
-**604 solutions** with 608 unique connectors and 486 providing content items. See [📊 Statistics](statistics.md) for detailed breakdowns.
+**605 solutions** with 609 unique connectors and 487 providing content items. See [📊 Statistics](statistics.md) for detailed breakdowns.
 
 ---
 
@@ -236,6 +236,7 @@ Browse solutions alphabetically:
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/DragonCopilot_logo.svg" alt="" width="40" height="40"> | [DragonCopilot](solutions/dragoncopilot.md) | 2026-07-30 | ⚪ Very Low (0%) | Microsoft |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Dragos.svg" alt="" width="40" height="40"> | [Dragos](solutions/dragos.md) | 2025-01-23 | 🟡 Low (17%) | Dragos Inc |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Druva_Logo.svg" alt="" width="40" height="40"> | [DruvaDataSecurityCloud](solutions/druvadatasecuritycloud.md) | 2024-12-24 | ⚪ Very Low (0%) | Druva Inc |
+| <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/DugganUSA.svg" alt="" width="40" height="40"> | [DugganUSA Threat Intelligence](solutions/dugganusa-threat-intelligence.md) ⚠️ | 2026-10-19 |  | DugganUSA LLC |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/DynamicsLogo.svg" alt="" width="40" height="40"> | [Dynamics 365](solutions/dynamics-365.md) | 2023-01-17 | 🟡 Low (20%) | Microsoft Corporation |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/dynatrace.svg" alt="" width="40" height="40"> | [Dynatrace](solutions/dynatrace.md) | 2022-10-18 | 🟡 Low (46%) | Dynatrace |
 
@@ -516,7 +517,7 @@ Browse solutions alphabetically:
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/pathlock_logo.svg" alt="" width="40" height="40"> | [Pathlock_TDnR](solutions/pathlock-tdnr.md) | 2022-02-17 | ⚪ Very Low (0%) | Pathlock Inc. |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Azure_Sentinel.svg" alt="" width="40" height="40"> | [PCI DSS Compliance](solutions/pci-dss-compliance.md) | 2022-06-29 | ⚪ Very Low (0%) | Microsoft Corporation |
 |  | [PDNS Block Data Connector](solutions/pdns-block-data-connector.md) ⚠️ | 2023-03-31 |  | Nominet PDNS Support |
-| <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Perimeter81_Logo.svg" alt="" width="40" height="40"> | [Perimeter 81](solutions/perimeter-81.md) ⚠️ | 2022-05-06 |  | Microsoft Corporation |
+| <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Perimeter81_Logo.svg" alt="" width="40" height="40"> | [Perimeter 81](solutions/perimeter-81.md) | 2022-05-06 | ⚪ Very Low (0%) | Microsoft Corporation |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Phosphorus.svg" alt="" width="40" height="40"> | [Phosphorus](solutions/phosphorus.md) | 2024-08-13 | ⚪ Very Low (0%) | Phosphorus Inc. |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/PingFederate/Data%20Connectors/Logo/PingIdentity.svg" alt="" width="40" height="40"> | [PingFederate](solutions/pingfederate.md) | 2022-06-01 | ⚪ Very Low (0%) | Microsoft Corporation |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Azure_Sentinel.svg" alt="" width="40" height="40"> | [PingOne](solutions/pingone.md) | 2025-04-20 | 🟡 Low (41%) | Microsoft Corporation |
@@ -637,7 +638,7 @@ Browse solutions alphabetically:
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/tacitred_logo.svg" alt="" width="40" height="40"> | [TacitRed-SentinelOne](solutions/tacitred-sentinelone.md) | 2025-12-01 | ⚪ Very Low (0%) | Data443 Risk Mitigation, Inc. |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/tacitred_logo.svg" alt="" width="40" height="40"> | [TacitRedThreatIntelligence](solutions/tacitredthreatintelligence.md) ⚠️ | 2025-01-01 |  | Data443 Risk Mitigation, Inc. |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Tailscale.svg" alt="" width="40" height="40"> | [Tailscale (CCF)](solutions/tailscale-ccf.md) ⚠️ | 2026-05-19 |  | Tailscale (CCF) |
-| <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/TajAppsAndroidC2Feed.svg" alt="" width="40" height="40"> | [TAJ APPS Android C2 Feed](solutions/taj-apps-android-c2-feed.md) ⚠️ | 2026-12-09 |  | TAJ APPS |
+| <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/TajAppsAndroidC2Feed.svg" alt="" width="40" height="40"> | [TAJ APPS Android C2 Feed](solutions/taj-apps-android-c2-feed.md) | 2026-12-09 | ⚪ Very Low (0%) | TAJ APPS |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Talon.svg" alt="" width="40" height="40"> | [Talon](solutions/talon.md) | 2023-01-25 | ⚪ Very Low (0%) | Talon Security |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Tanium.svg" alt="" width="40" height="40"> | [Tanium](solutions/tanium.md) | 2022-05-16 | ⚪ Very Low (0%) | Tanium Inc. |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/TeamCymruScout.svg" alt="" width="40" height="40"> | [Team Cymru Scout](solutions/team-cymru-scout.md) | 2024-07-16 | ⚪ Very Low (0%) | Team Cymru |

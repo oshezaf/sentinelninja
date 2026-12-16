@@ -31,7 +31,7 @@ Reference for SentinelHealth table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | Description | string | The operation description. |
 | ExtendedProperties | dynamic | Additional information based on the resource type. |
 | OperationName | string | The name of the operation that triggered the event. |
@@ -41,7 +41,7 @@ Reference for SentinelHealth table in Azure Monitor Logs.
 | SentinelResourceKind | string | The resource kind, for example: connector kind (such as Office365, AmazonWebServicesCloudTrail), alert rule kind (scheduld). |
 | SentinelResourceName | string | The Sentinel resource name. |
 | SentinelResourceType | string | The resource type, for example: DataConnector, AlertRule, etc. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | Status | string | Status of the operation, for example: Success, Failure, Warning, Informational, Partial Success. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The timestamp (UTC) of when the event was generated. |
@@ -65,7 +65,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (11)
+## Content Items Using This Table (10)
 
 ### Analytic Rules (1)
 
@@ -75,7 +75,7 @@ This table is used by the following solutions:
 |:-------------|
 | [SonicWall CSE - Event connector failing to fetch data](../content/sonicwall-cloud-secure-edge-sonicwall-cse-event-connector-failing-to-fetch-data-deb9b2cb-3ada-4276-bf1f-b2e3de3adb01-4e0abf45.md) |
 
-### Workbooks (9)
+### Workbooks (8)
 
 **In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
 
@@ -105,11 +105,10 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AutomationHealth](../content/github-only-automationhealth-5e9d0998.md) | `SentinelResourceType in "Automation rule,Playbook"` |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) | `SentinelResourceType has "Data connector"`<br>`SentinelResourceType has "analytics rule"` |
-| [OptimizationWorkbook](../content/github-only-optimizationworkbook-7387c8bb.md) | `SentinelResourceType in "Analytics Rule,Automation rule,Playbook"` |
-| [PolySwarmStatus](../content/github-only-polyswarmstatus-e3dff4dd.md) |  |
-| [SentinelHealth](../content/github-only-sentinelhealth-408e260c.md) | `Reason == "The analytics rule is disabled`<br>`was not executed."`<br>`SentinelResourceType in "Analytics rule,Data connector"` |
+| [Automation health](../content/github-only-automation-health-833b97f7.md) | `SentinelResourceType in "Automation rule,Playbook"` |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) | `SentinelResourceType has "Data connector"`<br>`SentinelResourceType has "analytics rule"` |
+| [Microsoft Sentinel Optimization Workbook](../content/github-only-microsoft-sentinel-optimization-workbook-4f8d9513.md) | `SentinelResourceType in "Analytics Rule,Automation rule,Playbook"` |
+| [Sentinel Health](../content/github-only-sentinel-health-20ea524f.md) | `Reason == "The analytics rule is disabled`<br>`was not executed."`<br>`SentinelResourceType in "Analytics rule,Data connector"` |
 
 ### Defender Workbooks (1)
 
@@ -119,16 +118,25 @@ This table is used by the following solutions:
 |:-------------|
 | [Automation health](../content/sentinelsoaressentials-automation-health-08ca7ffc-dcee-5754-9257-0f267d99ff02-7b24e03a.md) |
 
-## Selection Criteria Summary (3 criteria, 4 total references)
+## Selection Criteria Summary (6 criteria, 8 total references)
 
-References by type: 0 connectors, 4 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 8 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `SentinelResourceType in "Automation rule,Playbook"` | - | 2 | - | - | **2** |
+| `SentinelResourceType in "Automation rule,Playbook"` | - | 3 | - | - | **3** |
 | `SentinelResourceKind == "ApiPolling"`<br>`SentinelResourceName contains "CSEEventsPoller"`<br>`SentinelResourceType == "Data connector"` | - | 1 | - | - | **1** |
 | `SentinelResourceKind == "ApiPolling"`<br>`SentinelResourceName endswith "CSEEventsPoller"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **4** | **0** | **0** | **4** |
+| `SentinelResourceType has "Data connector"`<br>`SentinelResourceType has "analytics rule"` | - | 1 | - | - | **1** |
+| `SentinelResourceType in "Analytics Rule,Automation rule,Playbook"` | - | 1 | - | - | **1** |
+| `Reason == "The analytics rule is disabled`<br>`was not executed."`<br>`SentinelResourceType in "Analytics rule,Data connector"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **8** | **0** | **0** | **8** |
+
+### Reason
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `The analytics rule is disabled` | - | 1 | - | - | **1** |
 
 ### SentinelResourceKind
 
@@ -147,9 +155,13 @@ References by type: 0 connectors, 4 content items, 0 ASIM parsers, 0 other parse
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Automation rule` | - | 2 | - | - | **2** |
-| `Playbook` | - | 2 | - | - | **2** |
-| `Data connector` | - | 1 | - | - | **1** |
+| `Automation rule` | - | 4 | - | - | **4** |
+| `Playbook` | - | 4 | - | - | **4** |
+| `Data connector` | - | 2 | - | - | **2** |
+| `has Data connector` | - | 1 | - | - | **1** |
+| `has analytics rule` | - | 1 | - | - | **1** |
+| `Analytics Rule` | - | 1 | - | - | **1** |
+| `Analytics rule` | - | 1 | - | - | **1** |
 
 ---
 

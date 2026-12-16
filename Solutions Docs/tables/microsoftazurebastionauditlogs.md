@@ -31,7 +31,7 @@ Reference for MicrosoftAzureBastionAuditLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | ClientIpAddress | string | Browser IP Address that was used to log into the VirtualMachine from Bastion |
@@ -44,7 +44,7 @@ Reference for MicrosoftAzureBastionAuditLogs table in Azure Monitor Logs.
 | ResourceType | string | Resource Type that was accessed during the session. This could be a VM/VMSS/BSL/etc. |
 | SessionEndTime | string | Timestamp (UTC) of when the Bastion Session was ended |
 | SessionStartTime | datetime | Timestamp (UTC) of when the Bastion Session was started |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TargetResourceId | string | ResourceID of the VirtualMachine where the Bastion was connected to |
 | TargetVMIPAddress | string | IP Address of VirtualMachine where the Bastion was connected to |
 | TenantId | string | The Log Analytics workspace ID |
@@ -72,7 +72,7 @@ Official Microsoft Learn documentation for field/column information:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AzureLogCoverage](../content/github-only-azurelogcoverage-05245bb5.md) |  |
+| [Azure Log Coverage](../content/github-only-azure-log-coverage-8fd54311.md) |  |
 
 ## Resource Types
 

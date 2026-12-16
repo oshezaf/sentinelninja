@@ -19,9 +19,9 @@ CCF Push connectors use the Codeless Connector Framework in push mode, where the
 | Metric | Count |
 |:-------|------:|
 | Total Connectors | **63** |
-| Active | 56 |
+| Active | 57 |
 | Deprecated 🚫 | 0 |
-| Unpublished ⚠️ | 7 |
+| Unpublished ⚠️ | 6 |
 
 ## Connectors Using This Method
 
@@ -59,7 +59,7 @@ CCF Push connectors use the Codeless Connector Framework in push mode, where the
 | [OneTrust](../connectors/onetrustpush.md) | OneTrust | 1 | [OneTrust](../solutions/onetrust.md) |
 | [Orca Security Alerts (via Microsoft Entra ID)](../connectors/orcasecurityalertsccf.md) | Orca Security | 1 | [Orca Security Alerts](../solutions/orca-security-alerts.md) |
 | [Pathlock Inc.: Threat Detection and Response for SAP](../connectors/pathlock-tdnr.md) | Pathlock Inc. | 2 | [Pathlock_TDnR](../solutions/pathlock-tdnr.md) |
-| [Perimeter 81 Activity Logs (Push Connector via Codeless Connector Framework)](../connectors/perimeter81pushconnector.md) ⚠️ | Microsoft Corporation | 1 | [Perimeter 81](../solutions/perimeter-81.md) |
+| [Perimeter 81 Activity Logs (Push Connector via Codeless Connector Framework)](../connectors/perimeter81pushconnector.md) | Microsoft Corporation | 1 | [Perimeter 81](../solutions/perimeter-81.md) |
 | [Plugin 'Message Tracking' for Exchange Security Insights Online Collector (Azure Monitor)](../connectors/esi-collectormessagetrackingplugin.md) 🔶 | Microsoft | 1 | [Microsoft Exchange Security - Exchange Online](../solutions/microsoft-exchange-security-exchange-online.md) |
 | [Red Canary Threat Detection (via Codeless Connector Framework)](../connectors/redcanary-connectordefinition.md) ⚠️ 🔶 | Red Canary | 1 | [Red Canary](../solutions/red-canary.md) |
 | [Red Sift Events (CCP Push)](../connectors/redsiftpush.md) | Red Sift | 5 | [Red Sift](../solutions/red-sift.md) |

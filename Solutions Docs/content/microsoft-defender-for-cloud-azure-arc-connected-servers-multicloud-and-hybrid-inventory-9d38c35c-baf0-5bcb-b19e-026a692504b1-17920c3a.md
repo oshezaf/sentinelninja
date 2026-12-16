@@ -11,7 +11,7 @@
 | **Type** | Defender Workbook |
 | **Solution** | [Microsoft Defender for Cloud](../solutions/microsoft-defender-for-cloud.md) |
 | **ID** | `9d38c35c-baf0-5bcb-b19e-026a692504b1` |
-| **Instance ID** | `60497e9a-3379-57d8-952c-45e8b68e2887` |
+| **Instance ID** | `9d38c35c-baf0-5bcb-b19e-026a692504b1` |
 | **Content Version** | `3.2.2` |
 | **Schema Version** | `1.0.0` |
 | **Resource Type** | `Microsoft.Security/workbooks` |

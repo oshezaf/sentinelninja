@@ -8,9 +8,7 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -97,13 +95,13 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [FilewallM365Overview](../content/filewall-for-microsoft-365-filewallm365overview-90daf6a7.md) |  |
+| [Filewall for Microsoft 365 - Overview](../content/filewall-for-microsoft-365-filewall-for-microsoft-365-overview-9da1333c.md) |  |
 
 **GitHub Only:**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [FilewallM365Overview](../content/github-only-filewallm365overview-0b6e3b68.md) |  |
+| [Filewall for Microsoft 365 - Overview](../content/github-only-filewall-for-microsoft-365-overview-312a8461.md) |  |
 
 ## Parsers Using This Table (1)
 

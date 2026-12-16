@@ -32,7 +32,7 @@ Reference for McasShadowItReporting table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AadTenantId | string |  |
 | AppCategory | string |  |
 | AppId | string |  |
@@ -49,7 +49,7 @@ Reference for McasShadowItReporting table in Azure Monitor Logs.
 | MachineName | string |  |
 | RawUserName | string |  |
 | RichUserName | string |  |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | StreamName | string |  |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime |  |
@@ -95,8 +95,8 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [M365SecurityPosture](../content/github-only-m365securityposture-c0d92b62.md) |  |
-| [MicrosoftCloudAppSecurity](../content/github-only-microsoftcloudappsecurity-2887ca06.md) |  |
+| [Microsoft 365 Security Posture](../content/github-only-microsoft-365-security-posture-aa557b3e.md) |  |
+| [Microsoft Cloud App Security - discovery logs](../content/github-only-microsoft-cloud-app-security-discovery-logs-9470c760.md) |  |
 
 ### Defender Workbooks (1)
 

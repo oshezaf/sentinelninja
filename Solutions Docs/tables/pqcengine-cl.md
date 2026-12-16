@@ -8,9 +8,7 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✗ No |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -64,7 +62,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (8)
+## Content Items Using This Table (7)
 
 ### Analytic Rules (6)
 
@@ -79,19 +77,13 @@ This table is ingested by the following connectors:
 | [PQC downgrade on engine -- client offered hybrid but classical negotiated](../content/qcryptonpqcengine-pqc-downgrade-on-engine-client-offered-hybrid-but-classical-negotiated-9c3d4e5f-6a7b-4c8d-9e0f-1a2b3c4d5e6f-16c382be.md) |  |
 | [Vulnerable classical algorithm detected in TLS negotiation](../content/qcryptonpqcengine-vulnerable-classical-algorithm-detected-in-tls-negotiation-8b2c3d4e-5f6a-4b7c-8d9e-0f1a2b3c4d5e-7671d837.md) |  |
 
-### Workbooks (2)
+### Workbooks (1)
 
 **In solution [QCryptonPQCEngine](../solutions/qcryptonpqcengine.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [QCryptonPQCEnginePosture](../content/qcryptonpqcengine-qcryptonpqcengineposture-012c5a64.md) |  |
-
-**GitHub Only:**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [QCryptonPQCEnginePosture](../content/github-only-qcryptonpqcengineposture-13477d46.md) |  |
 
 ---
 

@@ -6,7 +6,7 @@ Content items are the security artifacts that provide value from the data collec
 
 ---
 
-**8,936 content items** across all Microsoft Sentinel solutions. See [📊 Statistics](../statistics.md) for detailed breakdowns by type and source.
+**8,886 content items** across all Microsoft Sentinel solutions. See [📊 Statistics](../statistics.md) for detailed breakdowns by type and source.
 
 ---
 
@@ -14,11 +14,11 @@ Content is organized by type. Click on a content type below to browse all items 
 
 | Content Type | Count | Description |
 |:-------------|------:|:------------|
-| [Analytic Rules](analytic-rules.md) | 2617 | Detection rules for identifying security threats. [Learn more](https://learn.microsoft.com/azure/sentinel/detect-threats-built-in) |
+| [Analytic Rules](analytic-rules.md) | 2622 | Detection rules for identifying security threats. [Learn more](https://learn.microsoft.com/azure/sentinel/detect-threats-built-in) |
 | [Defender Custom Detections](defender-custom-detections.md) | 917 | Defender XDR custom detection rules inventoried from XDR source payloads; authored status and source conversion evidence are shown per item. |
-| [Hunting Queries](hunting-queries.md) | 2769 | Proactive threat hunting queries. [Learn more](https://learn.microsoft.com/azure/sentinel/hunting) |
-| [Playbooks](playbooks.md) | 1028 | Automated response and remediation workflows. [Learn more](https://learn.microsoft.com/azure/sentinel/automate-responses-with-playbooks) |
-| [Workbooks](workbooks.md) | 656 | Interactive dashboards and reports. [Learn more](https://learn.microsoft.com/azure/sentinel/monitor-your-data) |
+| [Hunting Queries](hunting-queries.md) | 2777 | Proactive threat hunting queries. [Learn more](https://learn.microsoft.com/azure/sentinel/hunting) |
+| [Playbooks](playbooks.md) | 1029 | Automated response and remediation workflows. [Learn more](https://learn.microsoft.com/azure/sentinel/automate-responses-with-playbooks) |
+| [Workbooks](workbooks.md) | 592 | Interactive dashboards and reports. [Learn more](https://learn.microsoft.com/azure/sentinel/monitor-your-data) |
 | [Defender Workbooks](defender-workbooks.md) | 126 | Defender XDR workbooks with tenant-scoped identity, nested advanced-hunting queries, and package evidence. |
 | [Parsers](../parsers/parsers-index.md) | 730* | Data normalization and transformation functions. [Learn more](https://learn.microsoft.com/azure/sentinel/normalization) |
 | [Watchlists](watchlists.md) | 66 | Reference data lists for enrichment and filtering. [Learn more](https://learn.microsoft.com/azure/sentinel/watchlists) |

@@ -25,14 +25,6 @@
 
 This ASIM parser supports normalizing the native Email Event table (ASimEmailEventLogs) to the ASIM Email Event normalized schema. While the native table is ASIM compliant, the parser is needed to add capabilities, such as aliases, available only at query time.
 
-## Source Tables
-
-This parser reads from the following tables:
-
-| Table | Transformations | Ingestion API | Lake-Only |
-|:------|:---------------:|:-------------:|:---------:|
-| [`ASimEmailEventLogs`](../tables/asimemaileventlogs.md) | ✓ | ✓ | ✓ |
-
 ## Parameters
 
 | Name | Type | Default |

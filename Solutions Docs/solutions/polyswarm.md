@@ -97,7 +97,7 @@ This solution includes **23 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [PolySwarmStatus](../content/polyswarm-polyswarmstatus-3bcb742f.md) | [`PolySwarmSandbox_CL`](../tables/polyswarmsandbox-cl.md)<br>[`SentinelHealth`](../tables/sentinelhealth.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
+| [PolySwarm status](../content/polyswarm-polyswarm-status-08033598.md) | [`PolySwarmSandbox_CL`](../tables/polyswarmsandbox-cl.md)<br>[`SentinelHealth`](../tables/sentinelhealth.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
 
 ### Playbooks
 

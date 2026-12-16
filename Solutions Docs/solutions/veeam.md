@@ -222,8 +222,8 @@ This solution includes **164 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [VeeamDataPlatformMonitoring](../content/veeam-veeamdataplatformmonitoring-a61e8871.md) | [`Syslog`](../tables/syslog.md) |
-| [VeeamSecurityActivities](../content/veeam-veeamsecurityactivities-f559a349.md) | [`Syslog`](../tables/syslog.md)<br>[`VeeamAuthorizationEvents_CL`](../tables/veeamauthorizationevents-cl.md)<br>[`VeeamCovewareFindings_CL`](../tables/veeamcovewarefindings-cl.md)<br>[`VeeamMalwareEvents_CL`](../tables/veeammalwareevents-cl.md)<br>[`VeeamOneTriggeredAlarms_CL`](../tables/veeamonetriggeredalarms-cl.md)<br>[`VeeamSecurityComplianceAnalyzer_CL`](../tables/veeamsecuritycomplianceanalyzer-cl.md) |
+| [Veeam Data Platform Monitoring](../content/veeam-veeam-data-platform-monitoring-a80a9015.md) | [`Syslog`](../tables/syslog.md) |
+| [Veeam Security Activities](../content/veeam-veeam-security-activities-2de64b57.md) | [`Syslog`](../tables/syslog.md)<br>[`VeeamAuthorizationEvents_CL`](../tables/veeamauthorizationevents-cl.md)<br>[`VeeamCovewareFindings_CL`](../tables/veeamcovewarefindings-cl.md)<br>[`VeeamMalwareEvents_CL`](../tables/veeammalwareevents-cl.md)<br>[`VeeamOneTriggeredAlarms_CL`](../tables/veeamonetriggeredalarms-cl.md)<br>[`VeeamSecurityComplianceAnalyzer_CL`](../tables/veeamsecuritycomplianceanalyzer-cl.md) |
 
 ### Playbooks
 

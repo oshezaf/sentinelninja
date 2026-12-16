@@ -33,7 +33,7 @@ Queries for Active Directory objects, such as users, groups, devices, and domain
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AccountDisplayName | string | Name of the account user displayed in the address book |
 | AccountDomain | string | Domain of the account |
 | AccountName | string | User name of the account |
@@ -55,7 +55,7 @@ Queries for Active Directory objects, such as users, groups, devices, and domain
 | QueryTarget | string | Name of user, group, device, domain, or any other entity type being queried |
 | QueryType | string | Type of query, such as QueryGroup, QueryUser, or EnumerateUsers |
 | ReportId | string | Unique identifier for the event |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TargetAccountDisplayName | string | Display name of the account that the recorded action was applied to |
 | TargetAccountUpn | string | User principal name (UPN) of the account that the recorded action was applied to |
 | TargetDeviceName | string | Fully qualified domain name (FQDN) of the device that the recorded action was applied to |
@@ -86,7 +86,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (15)
+## Content Items Using This Table (14)
 
 ### Hunting Queries (10)
 
@@ -105,7 +105,7 @@ This table is ingested by the following connectors:
 | [c2-lookup-from-nonbrowser[Nobelium] (1)](../content/github-only-c2-lookup-from-nonbrowser[nobelium]-1-58899f81-6ad4-4f42-9003-5e315c43585e-46ad1ee8.md) | `ActionType == "DNS query"`<br>`QueryTarget has "appsync-api"`<br>`QueryTarget has "avsvmcloud.com"` |
 | [c2-lookup-response[Nobelium] (1)](../content/github-only-c2-lookup-response[nobelium]-1-10a55c6e-8cce-4c6a-891c-99ead1771446-c97085fc.md) | `ActionType == "DNS query"`<br>`QueryTarget has "appsync-api"`<br>`QueryTarget has "avsvmcloud.com"` |
 
-### Workbooks (4)
+### Workbooks (3)
 
 **In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
 
@@ -117,28 +117,28 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) |  |
-| [microsoftdefenderforidentity](../content/github-only-microsoftdefenderforidentity-215ba93a.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [Workspace Usage Report](../content/github-only-workspace-usage-report-bc24c7df.md) |  |
 
 ### Defender Workbooks (1)
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "LogonFailed,LogonSuccess"`
 
-| Content Item | Selection Criteria |
-|:-------------|:-------------------|
-| [Microsoft Defender For Identity](../content/microsoft-defender-xdr-microsoft-defender-for-identity-200c5dd2-9786-5619-8425-4508a238d76a-5d1e0dd6.md) |  |
+| Content Item |
+|:-------------|
+| [Microsoft Defender For Identity](../content/microsoft-defender-xdr-microsoft-defender-for-identity-200c5dd2-9786-5619-8425-4508a238d76a-5d1e0dd6.md) |
 
-## Selection Criteria Summary (3 criteria, 9 total references)
+## Selection Criteria Summary (4 criteria, 10 total references)
 
-References by type: 0 connectors, 9 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 10 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `ActionType == "LDAP query"` | - | 5 | - | - | **5** |
 | `ActionType == "DNS query"`<br>`QueryTarget has "appsync-api"`<br>`QueryTarget has "avsvmcloud.com"` | - | 2 | - | - | **2** |
 | `ActionType in "DNS query,DnsQueryResponse"` | - | 2 | - | - | **2** |
-| **Total** | **0** | **9** | **0** | **0** | **9** |
+| `ActionType in "LogonFailed,LogonSuccess"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **10** | **0** | **0** | **10** |
 
 ### ActionType
 
@@ -147,6 +147,8 @@ References by type: 0 connectors, 9 content items, 0 ASIM parsers, 0 other parse
 | `LDAP query` | - | 5 | - | - | **5** |
 | `DNS query` | - | 4 | - | - | **4** |
 | `DnsQueryResponse` | - | 2 | - | - | **2** |
+| `LogonFailed` | - | 1 | - | - | **1** |
+| `LogonSuccess` | - | 1 | - | - | **1** |
 
 ### QueryTarget
 

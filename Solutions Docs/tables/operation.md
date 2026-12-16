@@ -31,7 +31,7 @@ Reference for Operation table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Computer | string | Name of a physical or virtual machine having membership with Log Analytics agent. |
@@ -45,7 +45,7 @@ Reference for Operation table in Azure Monitor Logs.
 | OperationStatus | string | Operation status description. Ccommon values include Warning Succeeded Failed Error. |
 | Solution | string | Name of the managed solution that produced the record. Can also include other sources such as RestAPI. |
 | SourceComputerId | string | Unique GUID identifier for a computer. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TimeGenerated | datetime | Date and time that the record was created. |
 | Type | string | The name of the table |
 
@@ -69,7 +69,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (25)
+## Content Items Using This Table (23)
 
 ### Analytic Rules (1)
 
@@ -88,7 +88,7 @@ This table is used by the following solutions:
 | [Permutations on logon attempts by UserPrincipalNames indicating potential brute force](../content/standalone-content-permutations-on-logon-attempts-by-userprincipalnames-indicating-potential-brute-force-472e83d6-ccec-47b8-b1cd-75500f936981-b5d1e233.md) |  |
 | [User Granted Access and created resources](../content/standalone-content-user-granted-access-and-created-resources-b6baa3bb-a231-4e50-8ad1-4e28a958a0d3-539e3d9e.md) |  |
 
-### Workbooks (19)
+### Workbooks (17)
 
 **In solution [Azure SQL Database solution for sentinel](../solutions/azure-sql-database-solution-for-sentinel.md):**
 
@@ -132,17 +132,15 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AIGovernance](../content/github-only-aigovernance-b2429b32.md) |  |
-| [DataCollectionHealthMonitoring](../content/github-only-datacollectionhealthmonitoring-360bf8be.md) | `OperationStatus in "Error,Failed,Failure,Warning"` |
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) |  |
-| [ExchangeOnline](../content/github-only-exchangeonline-663577e1.md) |  |
-| [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) |  |
-| [MicrosoftSecurityLicenseUtilization](../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.md) |  |
-| [Office365](../content/github-only-office365-fa05d9ea.md) |  |
-| [SharePointAndOneDrive](../content/github-only-sharepointandonedrive-a82e2f82.md) |  |
-| [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) |  |
-| [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) | `OperationCategory in "Data Collection Status,Workspace Configuration"` |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
+| [AI Governance](../content/github-only-ai-governance-08f8560f.md) |  |
+| [Data collection health monitoring](../content/github-only-data-collection-health-monitoring-e5a2d0d4.md) | `OperationStatus in "Error,Failed,Failure,Warning"` |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) |  |
+| [Investigation Insights](../content/github-only-investigation-insights-d9dbec57.md) |  |
+| [Microsoft Security Feature & Telemetry Utilization](../content/github-only-microsoft-security-feature-&-telemetry-utilization-6e7bf37f.md) |  |
+| [SharePoint & OneDrive](../content/github-only-sharepoint-&-onedrive-194b1e45.md) |  |
+| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) |  |
+| [Workspace Usage Report](../content/github-only-workspace-usage-report-bc24c7df.md) | `OperationCategory in "Data Collection Status,Workspace Configuration"` |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) |  |
 
 ### Defender Workbooks (3)
 
@@ -153,6 +151,32 @@ This table is used by the following solutions:
 | [Exchange Online](../content/microsoft-365-exchange-online-3fc2088e-d456-51f5-a736-1eec5e9d9ec0-740677c8.md) |  |
 | [Office 365](../content/microsoft-365-office-365-12cdd514-b80a-5b86-84be-96d1770503e4-134cb1d2.md) |  |
 | [SharePoint & OneDrive](../content/microsoft-365-sharepoint-&-onedrive-db284054-834a-5f59-bebf-e4e0cde1758d-c38c1d9b.md) |  |
+
+## Selection Criteria Summary (2 criteria, 2 total references)
+
+References by type: 0 connectors, 2 content items, 0 ASIM parsers, 0 other parsers.
+
+| Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `OperationStatus in "Error,Failed,Failure,Warning"` | - | 1 | - | - | **1** |
+| `OperationCategory in "Data Collection Status,Workspace Configuration"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **2** | **0** | **0** | **2** |
+
+### OperationCategory
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Data Collection Status` | - | 1 | - | - | **1** |
+| `Workspace Configuration` | - | 1 | - | - | **1** |
+
+### OperationStatus
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Error` | - | 1 | - | - | **1** |
+| `Failed` | - | 1 | - | - | **1** |
+| `Failure` | - | 1 | - | - | **1** |
+| `Warning` | - | 1 | - | - | **1** |
 
 ---
 

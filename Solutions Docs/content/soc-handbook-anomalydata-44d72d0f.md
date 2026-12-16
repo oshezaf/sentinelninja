@@ -6,11 +6,30 @@
 
 ---
 
+A workbook providing details, related Incident, and related Hunting Workbook for a specific Anomaly.
+
 | Attribute | Value |
 |:----------|:------|
 | **Type** | Workbook |
 | **Solution** | [SOC Handbook](../solutions/soc-handbook.md) |
+| **Content Version** | `1.0.0` |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SOC%20Handbook/Workbooks/AnomalyData.json) |
+
+## Workbook Catalog Metadata
+
+| Attribute | Value |
+|:----------|:------|
+| **Catalog Key** | AnomalyDataWorkbook |
+| **Title** | AnomalyData |
+| **Provider** | Microsoft Sentinel Community |
+| **Version** | 1.0.0 |
+| **Data Type Dependencies** | Anomalies |
+| **Logo** | Azure_Sentinel.svg |
+| **Preview Images** | AnomalyDataWorkbookWhite.png, AnomalyDataWorkbookBlack.png |
+
+## Alternative Source Locations
+
+- [Workbooks/AnomalyData.json](https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/AnomalyData.json)
 
 ## Evidence State
 

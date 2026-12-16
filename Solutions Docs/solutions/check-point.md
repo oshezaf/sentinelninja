@@ -68,7 +68,7 @@ This solution includes **2 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [CheckPoint](../content/check-point-checkpoint-2a6f42ae.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [Check Point Software Technologies](../content/check-point-check-point-software-technologies-1848cd6a.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 
 ### Playbooks
 

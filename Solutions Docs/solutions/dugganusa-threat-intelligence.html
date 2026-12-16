@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ DugganUSA Threat Intelligence &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#solutions" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="dugganusa-threat-intelligence">⚠️ DugganUSA Threat Intelligence</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/DugganUSA.svg" alt="DugganUSA Threat Intelligence Logo" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">DugganUSA LLC</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Tier</strong></td>
+  <td style="text-align:left">Partner</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Support Link</strong></td>
+  <td style="text-align:left"><a href="https://www.dugganusa.com">https://www.dugganusa.com</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Categories</strong></td>
+  <td style="text-align:left">Security - Threat Intelligence</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">3.2.2</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Author</strong></td>
+  <td style="text-align:left">DugganUSA LLC - butterbot@dugganusa.com</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>First Published</strong></td>
+  <td style="text-align:left">2026-10-19</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Last Updated</strong></td>
+  <td style="text-align:left">2026-12-13</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution Folder</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/DugganUSA%20Threat%20Intelligence">DugganUSA Threat Intelligence</a></td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="https://www.dugganusa.com">DugganUSA</a> solution for Microsoft Sentinel adds a connector page, analytic rules, hunting queries and a workbook for the DugganUSA threat-intelligence feed, published as STIX 2.1 indicators over a TAXII 2.1 server. DugganUSA LLC licenses threat-intelligence data: IPv4 addresses, domains, URLs, file hashes (MD5, SHA-1, SHA-256) and X.509 certificate hashes, each with a confidence score you can filter on. Indicators from third-party sources we redistribute are labeled as such, never as our own observations, and corrections are published openly at <a href="https://analytics.dugganusa.com/updates">analytics.dugganusa.com/updates</a>.</p>
+<p>Indicators arrive through Microsoft Sentinel's built-in <strong>Threat Intelligence - TAXII</strong> data connector and land in the <strong>ThreatIntelIndicators</strong> table. The solution adds a <strong>DugganUSA Threat Intelligence (via TAXII)</strong> connector page that sets up that connection: a one-step deployment where you paste your API key and choose a polling frequency, or the values to enter by hand. It also installs five analytic rules, eight hunting queries and a workbook.</p>
+<p><strong>Before you install</strong></p>
+<p>You need a DugganUSA API key. Register at <a href="https://analytics.dugganusa.com/stix/register">analytics.dugganusa.com/stix/register</a>. A free tier exists: 24 feed pulls a day per TAXII collection, counted apart from its 10 daily queries, which suits hourly or daily polling. Paid tiers are listed at <a href="https://analytics.dugganusa.com/pricing">analytics.dugganusa.com/pricing</a>.</p>
+<p><strong>Connecting the feed</strong></p>
+<p>After installing, open <strong>Data connectors</strong>, find <strong>DugganUSA Threat Intelligence (via TAXII)</strong> and select <strong>Open connector page</strong>. Use <strong>Deploy to Azure</strong> there, or open <strong>Threat Intelligence - TAXII</strong> (install the <strong>Threat Intelligence</strong> solution from the Content hub if it is missing), select <strong>Add</strong>, and enter:</p>
+<table>
+<thead>
+<tr>
+  <th>Field</th>
+  <th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Friendly name</td>
+  <td><code>DugganUSA</code></td>
+</tr>
+<tr>
+  <td>API root URL</td>
+  <td><code>https://analytics.dugganusa.com/api/v1/taxii/</code></td>
+</tr>
+<tr>
+  <td>Collection ID</td>
+  <td><code>dugganusa-threat-intel</code></td>
+</tr>
+<tr>
+  <td>Username</td>
+  <td>any value, for example <code>sentinel</code></td>
+</tr>
+<tr>
+  <td>Password</td>
+  <td>your DugganUSA API key</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Prerequisites for the analytic rules and hunting queries</strong></p>
+<p>The analytic rules and hunting queries match indicators against network-session and DNS activity through the <a href="https://learn.microsoft.com/azure/sentinel/normalization">Advanced Security Information Model (ASIM)</a>. They return results only when the workspace receives telemetry covered by the ASIM NetworkSession or Dns parsers.</p>
+<p>Four of the hunting queries read Microsoft Defender XDR tables instead (DeviceNetworkEvents, DeviceFileEvents, DeviceProcessEvents, EmailEvents, EmailUrlInfo, UrlClickEvents). They return results when those tables reach the workspace through the Microsoft Defender XDR connector, and they run unchanged in advanced hunting in the Microsoft Defender portal when the workspace is onboarded there.</p>
+<p><strong>Underlying Microsoft Technologies used:</strong></p>
+<p>This solution takes a dependency on the following technologies, and some of these dependencies either may be in <a href="https://azure.microsoft.com/support/legal/preview-supplemental-terms/">Preview</a> state or might result in additional ingestion or operational costs:</p>
+<p>a. <a href="https://learn.microsoft.com/azure/sentinel/connect-threat-intelligence-taxii">Threat Intelligence - TAXII data connector</a></p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#data-connectors">Data Connectors</a></li>
+<li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#content-items">Content Items</a></li>
+<li><a href="#additional-documentation">Additional Documentation</a></li>
+</ul>
+<h2 id="data-connectors">Data Connectors</h2>
+<p>This solution provides <strong>1 data connector(s)</strong>:</p>
+<ul>
+<li><a href="../connectors/dugganusathreatintelligence.html">DugganUSA Threat Intelligence (via TAXII)</a></li>
+</ul>
+<h2 id="tables-used">Tables Used</h2>
+<p>This solution uses <strong>26 table(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/agwaccesslogs.html"><code>AGWAccessLogs</code></a></td>
+  <td>-</td>
+  <td>Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/appdependencies.html"><code>AppDependencies</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting</td>
+</tr>
+<tr>
+  <td><a href="../tables/apprequests.html"><code>AppRequests</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting</td>
+</tr>
+<tr>
+  <td><a href="../tables/appserviceconsolelogs.html"><code>AppServiceConsoleLogs</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting</td>
+</tr>
+<tr>
+  <td><a href="../tables/appservicehttplogs.html"><code>AppServiceHTTPLogs</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/apptraces.html"><code>AppTraces</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting</td>
+</tr>
+<tr>
+  <td><a href="../tables/azureactivity.html"><code>AzureActivity</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> 🔶</td>
+  <td>-</td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/containerappconsolelogs-cl.html"><code>ContainerAppConsoleLogs_CL</code></a> 🔶</td>
+  <td>-</td>
+  <td>Analytics, Hunting</td>
+</tr>
+<tr>
+  <td><a href="../tables/containerlogv2.html"><code>ContainerLogV2</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting</td>
+</tr>
+<tr>
+  <td><a href="../tables/devicefileevents.html"><code>DeviceFileEvents</code></a></td>
+  <td>-</td>
+  <td>Hunting</td>
+</tr>
+<tr>
+  <td><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a></td>
+  <td>-</td>
+  <td>Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting</td>
+</tr>
+<tr>
+  <td><a href="../tables/dnsevents.html"><code>DnsEvents</code></a></td>
+  <td>-</td>
+  <td>Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/dugganusaedgedecisions-cl.html"><code>DugganUSAEdgeDecisions_CL</code></a></td>
+  <td>-</td>
+  <td>Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/emailevents.html"><code>EmailEvents</code></a></td>
+  <td>-</td>
+  <td>Hunting</td>
+</tr>
+<tr>
+  <td><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a></td>
+  <td>-</td>
+  <td>Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/functionapplogs.html"><code>FunctionAppLogs</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting</td>
+</tr>
+<tr>
+  <td><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a></td>
+  <td>-</td>
+  <td>Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/securityevent.html"><code>SecurityEvent</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting</td>
+</tr>
+<tr>
+  <td><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/syslog.html"><code>Syslog</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting</td>
+</tr>
+<tr>
+  <td><a href="../tables/urlclickevents.html"><code>UrlClickEvents</code></a></td>
+  <td>-</td>
+  <td>Hunting, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/w3ciislog.html"><code>W3CIISLog</code></a></td>
+  <td>-</td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+</tbody>
+</table>
+<h3 id="internal-tables">Internal Tables</h3>
+<p>The following <strong>3 table(s)</strong> are used internally by this solution's content items:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
+  <td>-</td>
+  <td>Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
+  <td>-</td>
+  <td>Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+  <td><a href="../connectors/dugganusathreatintelligence.html">DugganUSA Threat Intelligence (via TAXII)</a></td>
+  <td>Analytics, Hunting, Workbooks</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
+</blockquote>
+<h2 id="content-items">Content Items</h2>
+<p>This solution includes <strong>14 content item(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Type</th>
+  <th style="text-align:left">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Hunting Queries</td>
+  <td style="text-align:left">8</td>
+</tr>
+<tr>
+  <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">5</td>
+</tr>
+<tr>
+  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="analytic-rules">Analytic Rules</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Severity</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-ip-indicator-matched-in-network-sessions-asim-c1372b99-168e-4c12-b120-d523bbd995ee-231b51b9.html">DugganUSA - IP indicator matched in network sessions (ASIM)</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-daily-digest-of-failed-sign-ins-from-dugganusa-ip-indicators-d48faa29-0c46-498d-a4d8-0270ae1af1c3-25323b80.html">DugganUSA - daily digest of failed sign-ins from DugganUSA IP indicators</a></td>
+  <td style="text-align:left">Informational</td>
+  <td style="text-align:left">CredentialAccess</td>
+  <td style="text-align:left"><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-domain-indicator-matched-in-dns-activity-asim-9a82ac5f-d039-4ece-ad02-be2b2376123f-0e34de4f.html">DugganUSA - domain indicator matched in DNS activity (ASIM)</a></td>
+  <td style="text-align:left">Medium</td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secret-written-to-your-logs-67dbf549-159a-45b8-bbec-ab719f890544-819a4759.html">DugganUSA - key-shaped secret written to your logs</a></td>
+  <td style="text-align:left">High</td>
+  <td style="text-align:left">CredentialAccess</td>
+  <td style="text-align:left"><a href="../tables/appdependencies.html"><code>AppDependencies</code></a><br><a href="../tables/apprequests.html"><code>AppRequests</code></a><br><a href="../tables/appserviceconsolelogs.html"><code>AppServiceConsoleLogs</code></a><br><a href="../tables/appservicehttplogs.html"><code>AppServiceHTTPLogs</code></a><br><a href="../tables/apptraces.html"><code>AppTraces</code></a><br><a href="../tables/azureactivity.html"><code>AzureActivity</code></a><br><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a><br><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a><br><a href="../tables/containerappconsolelogs-cl.html"><code>ContainerAppConsoleLogs_CL</code></a><br><a href="../tables/containerlogv2.html"><code>ContainerLogV2</code></a><br><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a><br><a href="../tables/functionapplogs.html"><code>FunctionAppLogs</code></a><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a><br><a href="../tables/syslog.html"><code>Syslog</code></a><br><a href="../tables/w3ciislog.html"><code>W3CIISLog</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-working-credential-used-from-a-dugganusa-ip-indicator-6e914b6e-74f2-4589-ab52-44c06b13eb51-77ea5e27.html">DugganUSA - working credential used from a DugganUSA IP indicator</a></td>
+  <td style="text-align:left">High</td>
+  <td style="text-align:left">InitialAccess, CredentialAccess</td>
+  <td style="text-align:left"><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="hunting-queries">Hunting Queries</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tactics</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-ip-indicator-seen-in-network-sessions-0ea80425-2d10-4c67-b546-f8b456a98184-cf8cdb2b.html">DugganUSA - IP indicator seen in network sessions</a></td>
+  <td style="text-align:left">CommandAndControl, InitialAccess</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-device-connected-to-an-ip-indicator-defender-for-endpoint-dc9dd59e-334f-4c42-a07d-fdc78297f4c4-8d3c31ac.html">DugganUSA - device connected to an IP indicator (Defender for Endpoint)</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-device-reached-a-domain-or-url-indicator-defender-for-endpoint-37912a95-3760-43ff-8f29-a0d781fb2218-f381752d.html">DugganUSA - device reached a domain or URL indicator (Defender for Endpoint)</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-domain-indicator-resolved-in-dns-55c04d14-991c-4a2c-a103-68dea284c8bd-866e4525.html">DugganUSA - domain indicator resolved in DNS</a></td>
+  <td style="text-align:left">CommandAndControl</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-email-carried-an-indicator,-and-who-clicked-defender-for-office--a952f95b-beae-444d-b308-1e7bcaafb1af-952f6d7e.html">DugganUSA - email carried an indicator, and who clicked (Defender for Office 365)</a></td>
+  <td style="text-align:left">InitialAccess</td>
+  <td style="text-align:left"><a href="../tables/emailevents.html"><code>EmailEvents</code></a><br><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a><br><a href="../tables/urlclickevents.html"><code>UrlClickEvents</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-file-or-process-matched-a-file-hash-indicator-defender-for-endpo-f9398de3-89c5-4fa6-9193-3bc04814d65a-70449c4f.html">DugganUSA - file or process matched a file-hash indicator (Defender for Endpoint)</a></td>
+  <td style="text-align:left">Execution</td>
+  <td style="text-align:left"><a href="../tables/devicefileevents.html"><code>DeviceFileEvents</code></a><br><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secrets-already-in-your-logs-30-day-sweep-9eb2060f-fcd7-4e1e-b779-07a69e7a458c-0dd6ba9f.html">DugganUSA - key-shaped secrets already in your logs (30-day sweep)</a></td>
+  <td style="text-align:left">CredentialAccess</td>
+  <td style="text-align:left"><a href="../tables/appdependencies.html"><code>AppDependencies</code></a><br><a href="../tables/apprequests.html"><code>AppRequests</code></a><br><a href="../tables/appserviceconsolelogs.html"><code>AppServiceConsoleLogs</code></a><br><a href="../tables/appservicehttplogs.html"><code>AppServiceHTTPLogs</code></a><br><a href="../tables/apptraces.html"><code>AppTraces</code></a><br><a href="../tables/azureactivity.html"><code>AzureActivity</code></a><br><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a><br><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a><br><a href="../tables/containerappconsolelogs-cl.html"><code>ContainerAppConsoleLogs_CL</code></a><br><a href="../tables/containerlogv2.html"><code>ContainerLogV2</code></a><br><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a><br><a href="../tables/functionapplogs.html"><code>FunctionAppLogs</code></a><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a><br><a href="../tables/syslog.html"><code>Syslog</code></a><br><a href="../tables/w3ciislog.html"><code>W3CIISLog</code></a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-retro-hunt,-which-indicators-already-reached-you-last-30-days-682a9dc2-0ec5-4959-941a-ba34a19b9c25-635cefd5.html">DugganUSA - retro-hunt, which indicators already reached you (last 30 days)</a></td>
+  <td style="text-align:left">InitialAccess, CommandAndControl</td>
+  <td style="text-align:left"><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a><br><a href="../tables/azureactivity.html"><code>AzureActivity</code></a><br><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a><br><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a><br><a href="../tables/dnsevents.html"><code>DnsEvents</code></a><br><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a><br><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a><br><a href="../tables/urlclickevents.html"><code>UrlClickEvents</code></a><br><em>Internal use:</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="workbooks">Workbooks</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusathreatintelligence-9990ae2d.html">DugganUSAThreatIntelligence</a></td>
+  <td style="text-align:left"><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a><br><a href="../tables/agwaccesslogs.html"><code>AGWAccessLogs</code></a><br><a href="../tables/appservicehttplogs.html"><code>AppServiceHTTPLogs</code></a><br><a href="../tables/azureactivity.html"><code>AzureActivity</code></a><br><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a><br><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a><br><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a><br><a href="../tables/dnsevents.html"><code>DnsEvents</code></a><br><a href="../tables/dugganusaedgedecisions-cl.html"><code>DugganUSAEdgeDecisions_CL</code></a><br><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a><br><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a><br><a href="../tables/urlclickevents.html"><code>UrlClickEvents</code></a><br><a href="../tables/w3ciislog.html"><code>W3CIISLog</code></a><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/DugganUSA%20Threat%20Intelligence/README.md">DugganUSA Threat Intelligence/README.md</a></em></p>
+</blockquote>
+<h1 id="dugganusa-threat-intelligence-for-microsoft-sentinel">DugganUSA Threat Intelligence for Microsoft Sentinel</h1>
+<p><a href="https://www.dugganusa.com">DugganUSA LLC</a> licenses threat-intelligence data, published as STIX 2.1
+indicators over a TAXII 2.1 server. The collection carries IPv4 addresses, domains, URLs, file
+hashes (MD5, SHA-1, SHA-256) and X.509 certificate hashes. Every indicator has a confidence score.
+Indicators from third-party sources we redistribute are labeled as such, never as our own
+observations, and corrections, including our own mistakes, are published at
+<a href="https://analytics.dugganusa.com/updates">analytics.dugganusa.com/updates</a>.</p>
+<h2 id="how-ingestion-works">How ingestion works</h2>
+<p>Indicators arrive through Microsoft Sentinel's built-in <strong>Threat Intelligence - TAXII</strong> connector,
+which polls the DugganUSA TAXII server and writes into the <code>ThreatIntelIndicators</code> table. The
+solution adds a <strong>DugganUSA Threat Intelligence (via TAXII)</strong> connector page that sets that
+connection up, five analytic rules, eight hunting queries and a workbook.</p>
+<h2 id="setup">Setup</h2>
+<ol>
+<li><p>Register for an API key at
+<a href="https://analytics.dugganusa.com/stix/register">analytics.dugganusa.com/stix/register</a>.
+The key is the password for the TAXII server.</p>
+</li>
+<li><p>In <strong>Data connectors</strong>, open <strong>DugganUSA Threat Intelligence (via TAXII)</strong> and select
+<strong>Open connector page</strong>. Select <strong>Deploy to Azure</strong>, pick the workspace's resource group, type
+the workspace name, paste the key and choose a polling frequency. The key is a secure
+parameter: the portal masks it and deployment history does not return it. Done.</p>
+</li>
+<li><p>Or by hand: install Microsoft's <strong>Threat Intelligence</strong> solution from the Content hub if the
+<strong>Threat Intelligence - TAXII</strong> connector is missing, open it, choose <strong>Add</strong>, and enter:</p>
+<p>| Field | Value |
+|---|---|
+| Friendly name | <code>DugganUSA</code> |
+| API root URL | <code>https://analytics.dugganusa.com/api/v1/taxii/</code> |
+| Collection ID | <code>dugganusa-threat-intel</code> |
+| Username | any value, for example <code>sentinel</code> |
+| Password | your DugganUSA API key |</p>
+</li>
+<li><p>Pick a polling frequency that fits your tier (below).</p>
+</li>
+</ol>
+<p>Indicators appear in the <strong>Threat intelligence</strong> page after the first poll. To confirm:</p>
+<pre><code class="language-kusto">ThreatIntelIndicators
+| where SourceSystem has &quot;DugganUSA&quot;
+| summarize Indicators = dcount(Id), Newest = max(TimeGenerated) by ObservableKey
+</code></pre>
+<h2 id="tiers-and-polling">Tiers and polling</h2>
+<p>Current tiers and limits are at <a href="https://analytics.dugganusa.com/pricing">analytics.dugganusa.com/pricing</a>.</p>
+<ul>
+<li><strong>Free:</strong> 24 feed pulls a day per TAXII collection, counted apart from the 10 daily queries.
+Hourly or daily polling both fit.</li>
+<li><strong>Paid tiers:</strong> Pro and Enterprise, also sold as the DugganUSA Threat Intelligence SaaS offer in
+Microsoft Marketplace.</li>
+</ul>
+<h2 id="what-ships">What ships</h2>
+<table>
+<thead>
+<tr>
+  <th>Item</th>
+  <th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>DugganUSA Threat Intelligence (via TAXII)</td>
+  <td>Connector page: one-step deployment of the TAXII connection (API key, polling frequency), or the values to enter by hand, plus connection status</td>
+</tr>
+</tbody>
+</table>
+<p><em>[Content truncated...]</em></p>
+<h2 id="release-notes">Release Notes</h2>
+<table>
+<thead>
+<tr>
+  <th><strong>Version</strong></th>
+  <th><strong>Date Modified (DD-MM-YYYY)</strong></th>
+  <th><strong>Change History</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>3.2.2</td>
+  <td>13-12-2026</td>
+  <td>Added the solution-level customer usage attribution tracking ID from Partner Center, updated the workbook to version 1.1.1, and regenerated the package with the V3.1 packaging tool, which requires solution version 3.2.2 or later.</td>
+</tr>
+<tr>
+  <td>3.1.1</td>
+  <td>09-12-2026</td>
+  <td>Initial DugganUSA Threat Intelligence solution release, published by DugganUSA LLC as a Partner-supported solution: a connector page for the built-in Threat Intelligence - TAXII connector (one-step deployment with your API key), five analytic rules (IP indicator in ASIM network sessions, domain indicator in ASIM DNS activity, a working Entra ID sign-in from an IP indicator, a daily digest of failed sign-ins from IP indicators, key-shaped secrets written to logs), eight hunting queries (ASIM, Microsoft Defender XDR, a 30-day retro-hunt and a 30-day secret sweep) and a workbook (indicators by type and confidence, a 30-day lookback against your own logs, and DugganUSA Edge Shield blocks when that table exists).</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
+
+</div>
+
+</body>
+</html>

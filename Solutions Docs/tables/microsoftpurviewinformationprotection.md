@@ -32,7 +32,7 @@ Reference for MicrosoftPurviewInformationProtection table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | ActionSource | string | The source of the label action. |
 | ActionSourceDetail | string | More details about the source of the label action. |
 | AppAccessContext | dynamic | The application context for the user or service principal that performed the action. |
@@ -101,7 +101,7 @@ Reference for MicrosoftPurviewInformationProtection table in Azure Monitor Logs.
 | SensitivityLabelPolicyId | string | The identifier for the sensitivity labeling policy that was matched based on the content of the document. |
 | Severity | string | The severity of the auto label policy match. |
 | SharePointMetaData | dynamic | SharePoint auto labeling metadata. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TargetLocation | string | The location of the document with respect to the user' device. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The date and time when the user performed the activity. |
@@ -184,8 +184,8 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [MicrosoftPurviewInformationProtection](../content/github-only-microsoftpurviewinformationprotection-87c9682e.md) | `Operation == "SensitivityLabelApplied"` |
-| [MicrosoftSecurityLicenseUtilization](../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.md) |  |
+| [Microsoft Purview](../content/github-only-microsoft-purview-72b642f0.md) | `Operation == "SensitivityLabelApplied"` |
+| [Microsoft Security Feature & Telemetry Utilization](../content/github-only-microsoft-security-feature-&-telemetry-utilization-6e7bf37f.md) |  |
 
 ### Defender Workbooks (6)
 
@@ -225,20 +225,27 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
 
-## Selection Criteria Summary (1 criteria, 4 total references)
+## Selection Criteria Summary (2 criteria, 5 total references)
 
-References by type: 0 connectors, 4 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 5 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `LabelName !in "General"` | - | 4 | - | - | **4** |
-| **Total** | **0** | **4** | **0** | **0** | **4** |
+| `Operation == "SensitivityLabelApplied"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **5** | **0** | **0** | **5** |
 
 ### LabelName
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `!= General` | - | 4 | - | - | **4** |
+
+### Operation
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `SensitivityLabelApplied` | - | 1 | - | - | **1** |
 
 ---
 

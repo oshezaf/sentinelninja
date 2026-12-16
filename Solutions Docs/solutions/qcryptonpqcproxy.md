@@ -76,7 +76,7 @@ This solution includes **8 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [QCryptonPQCProxyPosture](../content/qcryptonpqcproxy-qcryptonpqcproxyposture-4c4e32d4.md) | [`PQCProxy_CL`](../tables/pqcproxy-cl.md) |
+| [QCrypton PQC Proxy Posture](../content/qcryptonpqcproxy-qcrypton-pqc-proxy-posture-2d83aa55.md) | [`PQCProxy_CL`](../tables/pqcproxy-cl.md) |
 
 ### Playbooks
 

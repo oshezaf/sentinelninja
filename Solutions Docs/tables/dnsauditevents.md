@@ -24,14 +24,14 @@ Reference for DnsAuditEvents table in Azure Monitor Logs.
 - [Schema References](#schema-references)
 - [Resource Types](#resource-types)
 
-## Schema (100 columns)
+## Schema (99 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/dnsauditevents)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Action | string | If a query meets the criteria of a policy, the action is the response that the policy requires. |
@@ -81,7 +81,6 @@ Reference for DnsAuditEvents table in Azure Monitor Logs.
 | ListenAddresses | string | IP addresses on which the DNS server listens. |
 | LookupValue | string | Type of DNS lookup (e.g., recursive, iterative). |
 | MasterServer | string | The primary DNS server from which a secondary DNS server obtains zone data. |
-| Name | string | Specifies the domain name or hostname associated with a specific record. |
 | NameServer | string | Name server responsible for the DNS event. |
 | NewPropertyValues | string | The set of properties after they were updated for a specific policy or exception list in the DNS server or zone. |
 | NewValue | string | The updated value assigned to a specific property key within the DNS zone. |
@@ -114,7 +113,7 @@ Reference for DnsAuditEvents table in Azure Monitor Logs.
 | Setting | string | Specific DNS configuration setting modified by the event. |
 | SignatureInceptionOffset | int | Offset time for DNSSEC signature inception. Duration (e.g., seconds) or "Immediate" if no delay. |
 | Source | string | Source of the DNS event (e.g., server, client). |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | StandbyKey | string | the backup key that will be used if the current active key is compromised or needs to be replaced in the DNS zone signing process. |
 | StoreKeysInAD | string | Specifies whether the keys are stored in Active Directory Domain Services (AD DS). This setting applies only to Active Directory-integrated zones when the vendor of KeyStorageProvider is Microsoft. |
 | SubTreeAging | string | Mechanism that affects the aging (expiration) of DNS records within a specific subtree or branch of a DNS zone. |

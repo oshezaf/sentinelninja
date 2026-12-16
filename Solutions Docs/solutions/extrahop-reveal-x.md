@@ -76,7 +76,7 @@ This solution includes **1 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [ExtraHopDetectionSummary](../content/extrahop-reveal-x-extrahopdetectionsummary-e66497f1.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [ExtraHop](../content/extrahop-reveal-x-extrahop-e9b973bb.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 
 ## Release Notes
 

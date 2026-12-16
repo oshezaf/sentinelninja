@@ -44,8 +44,8 @@ This content item queries data from the following tables:
 | Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
 |:------|:-------------|:---------------:|:-------------:|:---------:|
 | [`IdentityDirectoryEvents`](../tables/identitydirectoryevents.md) |  | ✓ | ✗ | ✓ |
-| [`IdentityLogonEvents`](../tables/identitylogonevents.md) | `ActionType in "LogonFailed,LogonSuccess"`<br>`LogonType in "Credentials validation,Resource access"` | ✓ | ✗ | ✓ |
-| [`IdentityQueryEvents`](../tables/identityqueryevents.md) |  | ✓ | ✗ | ✓ |
+| [`IdentityLogonEvents`](../tables/identitylogonevents.md) | `LogonType in "Credentials validation,Resource access"` | ✓ | ✗ | ✓ |
+| [`IdentityQueryEvents`](../tables/identityqueryevents.md) | `ActionType in "LogonFailed,LogonSuccess"` | ✓ | ✗ | ✓ |
 | [`SecurityAlert`](../tables/securityalert.md) |  | ✓ | ✗ | ✓ |
 
 ---

@@ -18,19 +18,18 @@ Reference for CrowdStrikeIncidents table in Azure Monitor Logs.
 | **Azure Monitor Tables Reference** | [View Documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/crowdstrikeincidents) |
 | **Azure Monitor Logs Ingestion API** | [View Documentation](https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview) |
 
-## Schema (36 columns)
+## Schema (34 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/crowdstrikeincidents)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AssignedTo | string | ID of the user assigned to the incident. |
 | AssignedToName | string | Name of the user assigned to handle the incident. |
 | Cid | string | Customer ID in the CrowdStrike platform. |
 | Created | datetime | Timestamp when the incident was created. |
-| CrowdStrikeDomain | string | CrowdStrike host/domain configured for this connection; hard-coded on every record so hosts can be differentiated. |
 | Description | string | Detailed description of the incident. |
 | EmailState | string | Current state of email notifications for the incident. |
 | End | datetime | Timestamp when the incident was closed or resolved. |
@@ -47,9 +46,8 @@ Reference for CrowdStrikeIncidents table in Azure Monitor Logs.
 | LmraHostsCapped | bool | Indicates if the number of LMRA hosts was capped. |
 | LmTypes | int | Types of Lightweight Mode configurations. |
 | ModifiedTimestamp | datetime | Timestamp when the incident was last modified. |
-| Name | string | Name or title of the incident. |
 | Objectives | dynamic | List of attacker objectives identified in the incident. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | Start | datetime | Timestamp when the incident started. |
 | State | string | Current state of the incident. |
 | Status | int | Numerical status code of the incident. |

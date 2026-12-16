@@ -14,6 +14,14 @@ Author: Amit Sheps and Lior Tamir
 | **Solution** | GitHub Only |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Playbooks/AD4IoT-TritonDetectionAndResponse/azuredeploy.json) |
 
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
+|:------|:-------------|:---------------:|:-------------:|:---------:|
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | `Message contains "Malware"`<br>`Message contains "RDP"`<br>`Message contains "SSH"`<br>`Message contains "telnet"`<br>`SourceIP contains "@{items("` | ✓ | ✓ | ✓ |
+
 ## Associated Connectors
 
 The following connectors provide data for this content item:

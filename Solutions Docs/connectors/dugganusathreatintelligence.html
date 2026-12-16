@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ DugganUSA Threat Intelligence via TAXII &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#connectors" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="dugganusa-threat-intelligence">⚠️ DugganUSA Threat Intelligence (via TAXII)</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/DugganUSA.svg" alt="" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Connector ID</strong></td>
+  <td style="text-align:left"><code>DugganUSAThreatIntelligence</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">DugganUSA</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Used in Solutions</strong></td>
+  <td style="text-align:left"><a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Collection Method</strong></td>
+  <td style="text-align:left"><a href="../methods/unknown.html">Unknown</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Connector Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/DugganUSA%20Threat%20Intelligence/Data%20Connectors/DugganUSA_ThreatIntelligence_TAXII.json">DugganUSA_ThreatIntelligence_TAXII.json</a></td>
+</tr>
+</tbody>
+</table>
+<p>The DugganUSA Threat Intelligence connector brings DugganUSA STIX 2.1 indicators (IPv4 and IPv6 addresses, domains, URLs, file hashes and X.509 certificate hashes, each with a confidence score) into Microsoft Sentinel. Ingestion runs on Microsoft Sentinel's built-in <strong>Threat Intelligence - TAXII</strong> connector polling the DugganUSA TAXII 2.1 server, so indicators land in the <code>ThreatIntelIndicators</code> table and the Threat intelligence page. This page sets that connection up for you: paste your DugganUSA API key into a one-step deployment, or enter the values below in the TAXII connector by hand. Indicators from third-party sources we redistribute are labeled as such, never as our own observations.</p>
+<h2 id="tables-ingested">Tables Ingested</h2>
+<p>This connector ingests data into the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:left">Selection Criteria</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+  <td style="text-align:left"><code>SourceSystem has &quot;DugganUSA&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>Tip:</strong> Tables with Ingestion API support allow data ingestion via the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Data Collector API</a>, which also enables custom transformations during ingestion.</p>
+</blockquote>
+<h2 id="permissions">Permissions</h2>
+<p><strong>Resource Provider Permissions:</strong></p>
+<ul>
+<li><strong>Workspace</strong> (Workspace): read and write permissions on the workspace are required.</li>
+</ul>
+<p><strong>Custom Permissions:</strong></p>
+<ul>
+<li><strong>DugganUSA API key</strong>: A DugganUSA API key is the TAXII password. Register at <a href="https://analytics.dugganusa.com/stix/register">analytics.dugganusa.com/stix/register</a>. The free tier includes 24 feed pulls a day per TAXII collection, apart from its 10 daily queries, so hourly polling fits. Tiers: <a href="https://analytics.dugganusa.com/pricing">analytics.dugganusa.com/pricing</a>.</li>
+<li><strong>Microsoft Sentinel Contributor</strong>: Creating the TAXII connection needs the <strong>Microsoft Sentinel Contributor</strong> role on the workspace's resource group.</li>
+</ul>
+<h2 id="setup-instructions">Setup Instructions</h2>
+<blockquote>
+<p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
+</blockquote>
+<p><strong>1. Get a DugganUSA API key</strong></p>
+<p>Register at <a href="https://analytics.dugganusa.com/stix/register">analytics.dugganusa.com/stix/register</a>. Already have a key for the DugganUSA feed, API or MCP servers? It is the same key. Keep it out of chat, tickets and URLs: it is the TAXII password.</p>
+<p><strong>2. Connect DugganUSA (recommended: one-step deployment)</strong></p>
+<p>Select <strong>Deploy to Azure</strong>, choose the resource group of this workspace, type the workspace name, paste your API key and choose a polling frequency: <strong>OnceAnHour</strong> or <strong>OnceADay</strong>; both fit the free tier. The key is a secure parameter: the portal masks it and Azure does not return it in deployment history. The deployment creates the <strong>Threat Intelligence - TAXII</strong> connection for the DugganUSA collection (importing the last 7 days by default) and three DugganUSA hunting queries.</p>
+<p><a href="https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FAzure-Sentinel%2Fmaster%2FSolutions%2FDugganUSA%2520Threat%2520Intelligence%2FData%2520Connectors%2Fazuredeploy_DugganUSA_ThreatIntelligence_TAXII.json"><img src="https://aka.ms/deploytoazurebutton" alt="Deploy To Azure" /></a></p>
+<p>To rotate the key later, run the same deployment again with the new key: it updates the existing connection in place.</p>
+<p><strong>3. Or connect by hand in the Threat Intelligence - TAXII connector</strong></p>
+<p>Install the <strong>Threat Intelligence</strong> solution by Microsoft from the Content hub if it is not installed, open the <strong>Threat Intelligence - TAXII</strong> data connector, select <strong>Add</strong>, and enter these values. Microsoft Sentinel rejects spaces in the friendly name.</p>
+<ul>
+<li><strong>Friendly name</strong>: <code>DugganUSA</code></li>
+<li><strong>API root URL</strong>: <code>https://analytics.dugganusa.com/api/v1/taxii/</code></li>
+<li><strong>Collection ID</strong>: <code>dugganusa-threat-intel</code></li>
+<li><strong>Username (any value)</strong>: <code>sentinel</code></li>
+</ul>
+<p><strong>4. Confirm indicators arrived</strong></p>
+<p>After the first poll, this page shows <strong>Connected</strong> and the graph above starts to fill. Open the <strong>DugganUSA Threat Intelligence</strong> workbook for indicator counts, confidence and matches, then enable the two DugganUSA analytic rules (IP indicator in ASIM network sessions, domain indicator in ASIM DNS activity) from <strong>Analytics &gt; Rule templates</strong>. Indicators carry an expiry (<code>ValidUntil</code>): IPs and URLs 30 days, domains 60, file hashes 120, refreshed while they stay listed. Setup guide: <a href="https://docs.dugganusa.com/siem/sentinel/">docs.dugganusa.com/siem/sentinel/</a>.</p>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+
+</div>
+
+</body>
+</html>

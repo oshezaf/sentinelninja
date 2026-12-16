@@ -88,7 +88,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [SamsungKnoxAssetIntelligence](../content/github-only-samsungknoxassetintelligence-0d539170.md) |  |
+| [Samsung Knox Asset Intelligence](../content/github-only-samsung-knox-asset-intelligence-4eaeb632.md) |  |
 
 ---
 

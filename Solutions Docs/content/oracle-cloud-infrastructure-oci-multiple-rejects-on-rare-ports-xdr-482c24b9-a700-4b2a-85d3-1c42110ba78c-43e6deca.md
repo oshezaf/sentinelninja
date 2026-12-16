@@ -13,7 +13,7 @@ Detects multiple rejects on rare ports.
 | **Type** | Defender Custom Detection |
 | **Solution** | [Oracle Cloud Infrastructure](../solutions/oracle-cloud-infrastructure.md) |
 | **ID** | `xdr-482c24b9-a700-4b2a-85d3-1c42110ba78c` |
-| **Content Version** | `3.1.0` |
+| **Content Version** | `3.1.2` |
 | **Schema Version** | `1.0.0` |
 | **Resource Type** | `Microsoft.Security/detectionRules` |
 | **API Version** | `2026-06-01-preview` |
@@ -24,7 +24,7 @@ Detects multiple rejects on rare ports.
 | **Kind** | CustomDetection |
 | **Tactics** | Reconnaissance |
 | **Techniques** | T1595 |
-| **Required Connectors** | [OracleCloudInfrastructureLogsConnector](../connectors/oraclecloudinfrastructurelogsconnector.md) |
+| **Required Connectors** | [OracleCloudInfraConnector](../connectors/oraclecloudinfraconnector.md), [OracleCloudInfrastructureLogsConnector](../connectors/oraclecloudinfrastructurelogsconnector.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Oracle%20Cloud%20Infrastructure/XDR%20Detections/OCIMultipleRejects.yaml) |
 
 ## Content Provenance

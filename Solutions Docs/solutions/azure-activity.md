@@ -127,8 +127,8 @@ This solution includes **47 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
+| [Azure Service Health Workbook](../content/azure-activity-azure-service-health-workbook-4c2f27e4.md) | [`AzureActivity`](../tables/azureactivity.md) |
 | [AzureActivity](../content/azure-activity-azureactivity-dc7bc453.md) | [`AzureActivity`](../tables/azureactivity.md) |
-| [AzureServiceHealthWorkbook](../content/azure-activity-azureservicehealthworkbook-d3085bda.md) | [`AzureActivity`](../tables/azureactivity.md) |
 
 ### Defender Workbook
 

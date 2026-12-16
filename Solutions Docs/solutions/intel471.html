@@ -48,7 +48,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.0.2</td>
+  <td style="text-align:left">3.2.2</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
@@ -72,7 +72,7 @@
 </tr>
 </tbody>
 </table>
-<p>The Intel 471 solution for Microsoft Sentinel ingests malware indicators from Intel 471's Verity 471 or Titan API into the Log Analytics workspace, and provides a curated set of community hunting queries to proactively hunt for threats in Microsoft Sentinel.</p>
+<p>The Intel 471 solution for Microsoft Sentinel ingests malware indicators from Intel 471's Verity 471 or Titan API, and bulletproof hosting indicators from Verity 471, into the Log Analytics workspace, ingests compromised credentials or credential occurrences from Verity 471 Credential Intelligence into a dedicated custom table, and provides a curated set of community hunting queries to proactively hunt for threats in Microsoft Sentinel.</p>
 <h2 id="contents">Contents</h2>
 <ul>
 <li><a href="#data-connectors">Data Connectors</a></li>
@@ -111,7 +111,7 @@
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>26 content item(s)</strong>:</p>
+<p>This solution includes <strong>27 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -126,7 +126,7 @@
 </tr>
 <tr>
   <td style="text-align:left">Playbooks</td>
-  <td style="text-align:left">1</td>
+  <td style="text-align:left">2</td>
 </tr>
 </tbody>
 </table>
@@ -278,8 +278,13 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><a href="../content/intel471-intel-471-credential-intelligence-to-sentinel-af66dee4.html">Intel 471 Credential Intelligence to Sentinel</a></td>
+  <td style="text-align:left">This playbook ingests compromised credentials from Intel 471's Verity 471 Credential Intelligence AP...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/intel471-intel-471-malware-intelligence-to-sentinel-ba1ab213.html">Intel 471 Malware Intelligence to Sentinel</a></td>
-  <td style="text-align:left">This playbook ingests malware indicators from Intel 471's Titan or Verity API into Microsoft Sentine...</td>
+  <td style="text-align:left">This playbook ingests threat intelligence indicators from Intel 471's Titan or Verity API into Micro...</td>
   <td style="text-align:left">-</td>
 </tr>
 </tbody>
@@ -294,6 +299,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.2.2</td>
+  <td>30-11-2026</td>
+  <td>Added <strong>Playbook</strong> 'Intel 471 Credential Intelligence to Sentinel' (<strong>v1.0</strong>): ingests compromised credentials from Verity 471 into the <code>Intel471Credentials_CL</code> table. Grant the logic app the <code>Monitoring Metrics Publisher</code> role on the data collection rule; plaintext passwords are stored only if <code>StorePlaintextPasswords</code> is enabled. <br/> Updated <strong>Playbook</strong> 'Intel 471 Malware Intelligence to Sentinel' to <strong>v3.2</strong>: on Verity, bulletproof hosting indicators are now ingested alongside malware, YARA indicators are labelled <code>yara</code>, and cursor handling is more robust.</td>
+</tr>
 <tr>
   <td>3.0.2</td>
   <td>23-10-2026</td>

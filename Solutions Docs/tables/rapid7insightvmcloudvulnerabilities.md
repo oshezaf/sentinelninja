@@ -33,7 +33,7 @@ Reference for Rapid7InsightVMCloudVulnerabilities table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | Added | datetime | The date the vulnerability coverage was added (ISO 8601 YYYY-MM-DD) |
 | Categories | string | Comma-separated list of categories the vulnerability is classified under |
 | Cves | string | All CVEs assigned to this vulnerability |
@@ -72,11 +72,11 @@ Reference for Rapid7InsightVMCloudVulnerabilities table in Azure Monitor Logs.
 | PciSpecialNotes | string | Special notes or remarks about the vulnerability pertaining to PCI compliance |
 | PciStatus | string | The PCI compliance status |
 | Published | datetime | The date the vulnerability was first published (ISO 8601 YYYY-MM-DD) |
-| References | string | Condensed references to security standards: [&lt;source&gt;:&lt;id&gt;,...] |
+| References | string | Condensed references to security standards: [<source>:<id>,...] |
 | RiskScore | real | The risk score of the vulnerability (e.g., Rapid7 Real Risk , 0-1000) |
 | Severity | string | The severity of the vulnerability (none, informational, low, moderate, severe, critical) |
 | SeverityScore | real | The severity score of the vulnerability (0-10) |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The time the event was generated |
 | Type | string | The name of the table |

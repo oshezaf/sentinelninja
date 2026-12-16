@@ -38,7 +38,7 @@ This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`PulumiAuditLogs_CL`](../tables/pulumiauditlogs-cl.md) 🔶 | ✗ | ✓ | ✗ |
+| [`PulumiAuditLogs_CL`](../tables/pulumiauditlogs-cl.md) 🔶 | ? | ✓ | ? |
 
 ---
 

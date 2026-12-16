@@ -13,7 +13,7 @@ Detects when multiple instances were terminated.
 | **Type** | Defender Custom Detection |
 | **Solution** | [Oracle Cloud Infrastructure](../solutions/oracle-cloud-infrastructure.md) |
 | **ID** | `xdr-252e651d-d825-480c-bdeb-8b239354577d` |
-| **Content Version** | `3.1.0` |
+| **Content Version** | `3.1.2` |
 | **Schema Version** | `1.0.0` |
 | **Resource Type** | `Microsoft.Security/detectionRules` |
 | **API Version** | `2026-06-01-preview` |
@@ -24,7 +24,7 @@ Detects when multiple instances were terminated.
 | **Kind** | CustomDetection |
 | **Tactics** | Impact |
 | **Techniques** | T1529 |
-| **Required Connectors** | [OracleCloudInfrastructureLogsConnector](../connectors/oraclecloudinfrastructurelogsconnector.md) |
+| **Required Connectors** | [OracleCloudInfraConnector](../connectors/oraclecloudinfraconnector.md), [OracleCloudInfrastructureLogsConnector](../connectors/oraclecloudinfrastructurelogsconnector.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Oracle%20Cloud%20Infrastructure/XDR%20Detections/OCIMultipleInstancesTerminated.yaml) |
 
 ## Content Provenance

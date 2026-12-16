@@ -26,7 +26,7 @@ Official Microsoft Learn documentation for field/column information:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [UnifiSGNetflow](../content/github-only-unifisgnetflow-8a035168.md) |  |
+| [Unifi Security Gateway - NetFlow](../content/github-only-unifi-security-gateway-netflow-9edf62af.md) |  |
 
 ---
 

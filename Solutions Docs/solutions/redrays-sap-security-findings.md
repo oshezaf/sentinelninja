@@ -81,7 +81,7 @@ This solution includes **7 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [RedRaysSAPSecurityFindings](../content/redrays-sap-security-findings-redrayssapsecurityfindings-23093b9e.md) | [`RedRaysAbapFindings_CL`](../tables/redraysabapfindings-cl.md)<br>[`RedRaysCloudFindings_CL`](../tables/redrayscloudfindings-cl.md)<br>[`RedRaysExportHealth_CL`](../tables/redraysexporthealth-cl.md)<br>[`RedRaysPasswordFindings_CL`](../tables/redrayspasswordfindings-cl.md)<br>[`RedRaysProfileChecks_CL`](../tables/redraysprofilechecks-cl.md)<br>[`RedRaysScanRuns_CL`](../tables/redraysscanruns-cl.md)<br>[`RedRaysSoDFindings_CL`](../tables/redrayssodfindings-cl.md)<br>[`RedRaysVulnerabilities_CL`](../tables/redraysvulnerabilities-cl.md) |
+| [RedRays SAP Security Findings](../content/redrays-sap-security-findings-redrays-sap-security-findings-f65b55b7.md) | [`RedRaysAbapFindings_CL`](../tables/redraysabapfindings-cl.md)<br>[`RedRaysCloudFindings_CL`](../tables/redrayscloudfindings-cl.md)<br>[`RedRaysExportHealth_CL`](../tables/redraysexporthealth-cl.md)<br>[`RedRaysPasswordFindings_CL`](../tables/redrayspasswordfindings-cl.md)<br>[`RedRaysProfileChecks_CL`](../tables/redraysprofilechecks-cl.md)<br>[`RedRaysScanRuns_CL`](../tables/redraysscanruns-cl.md)<br>[`RedRaysSoDFindings_CL`](../tables/redrayssodfindings-cl.md)<br>[`RedRaysVulnerabilities_CL`](../tables/redraysvulnerabilities-cl.md) |
 
 ## Additional Documentation
 

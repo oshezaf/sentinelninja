@@ -37,7 +37,7 @@ This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`PQCVPNOverlay_CL`](../tables/pqcvpnoverlay-cl.md) | ✗ | ✓ | ✗ |
+| [`PQCVPNOverlay_CL`](../tables/pqcvpnoverlay-cl.md) | ? | ✓ | ? |
 
 ---
 

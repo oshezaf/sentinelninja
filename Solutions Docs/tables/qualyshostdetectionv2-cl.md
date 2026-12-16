@@ -90,7 +90,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [QualysVMv2](../content/github-only-qualysvmv2-2417a2a6.md) |  |
+| [Qualys Vulnerability Management](../content/github-only-qualys-vulnerability-management-5e21aa91.md) |  |
 
 ### Defender Workbooks (1)
 

@@ -11,7 +11,7 @@
 | **Type** | Defender Workbook |
 | **Solution** | [Oracle Cloud Infrastructure](../solutions/oracle-cloud-infrastructure.md) |
 | **ID** | `33728064-c3d2-5828-a047-55706b0c144d` |
-| **Instance ID** | `8b7084a9-2578-5ed0-aeef-e189e1d73a16` |
+| **Instance ID** | `33728064-c3d2-5828-a047-55706b0c144d` |
 | **Content Version** | `3.2.2` |
 | **Schema Version** | `1.0.0` |
 | **Resource Type** | `Microsoft.Security/workbooks` |

@@ -33,7 +33,7 @@ Reference for VMConnection table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AgentId | string | Unique agent GUID for the agent reporting data on the server. |
@@ -72,7 +72,7 @@ Reference for VMConnection table in Azure Monitor Logs.
 | ResponseTimeSum | long | Sum of all response times observed during the reporting time window in milliseconds. If no value the property is blank. |
 | Severity | int | Possible values are 0 - 5 where 5 is the most severe and 0 is not severe at all. Default value is 3. |
 | SourceIp | string | IP address of the source. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TimeGenerated | datetime | Date and time the record was created. |
 | TLPLevel | string | Traffic Light Protocol (TLP) Level. Possible values are White Green Amber Red. |
 | Type | string | The name of the table |
@@ -100,7 +100,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (27)
+## Content Items Using This Table (26)
 
 ### Analytic Rules (10)
 
@@ -208,7 +208,7 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [RareDNSLookupWithDataTransfer](../content/standalone-content-rarednslookupwithdatatransfer-06c52a66-fffe-4d3b-a05a-646ff65b7ec2-5a6c4b85.md) |  |
 
-### Workbooks (6)
+### Workbooks (5)
 
 **In solution [SOC Handbook](../solutions/soc-handbook.md):**
 
@@ -226,10 +226,9 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [ExchangeCompromiseHunting](../content/github-only-exchangecompromisehunting-4fe3c3f0.md) |  |
-| [SecurityStatus](../content/github-only-securitystatus-c79b09ad.md) |  |
-| [UserMap](../content/github-only-usermap-db59dcfa.md) |  |
-| [VirtualMachinesInsights](../content/github-only-virtualmachinesinsights-20d3646a.md) | `Computer in "ADE-Linux1,ADE-Linux2,DockerTest,FortiCEF,FortiWin,LoginTest,PaloAltoEF,Romeo-GoldenBox,TianderCEF,WIN01,mor-dns-test"`<br>`Direction == "inbound"` |
+| [Exchange Compromise Hunting](../content/github-only-exchange-compromise-hunting-5788af99.md) |  |
+| [User Map information](../content/github-only-user-map-information-34f6bdcc.md) |  |
+| [VM insights](../content/github-only-vm-insights-9e47b6bf.md) | `Computer in "ADE-Linux1,ADE-Linux2,DockerTest,FortiCEF,FortiWin,LoginTest,PaloAltoEF,Romeo-GoldenBox,TianderCEF,WIN01,mor-dns-test"`<br>`Direction == "inbound"` |
 
 ### Defender Workbooks (1)
 
@@ -256,6 +255,37 @@ This table collects data from the following Azure resource types:
 - `microsoft.azurestackhci/virtualmachines`
 - `microsoft.scvmm/virtualmachines`
 - `microsoft.compute/virtualmachinescalesets`
+
+## Selection Criteria Summary (1 criteria, 1 total references)
+
+References by type: 0 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
+
+| Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Computer in "ADE-Linux1,ADE-Linux2,DockerTest,FortiCEF,FortiWin,LoginTest,PaloAltoEF,Romeo-GoldenBox,TianderCEF,WIN01,mor-dns-test"`<br>`Direction == "inbound"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **1** | **0** | **0** | **1** |
+
+### Computer
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `ADE-Linux1` | - | 1 | - | - | **1** |
+| `ADE-Linux2` | - | 1 | - | - | **1** |
+| `DockerTest` | - | 1 | - | - | **1** |
+| `FortiCEF` | - | 1 | - | - | **1** |
+| `FortiWin` | - | 1 | - | - | **1** |
+| `LoginTest` | - | 1 | - | - | **1** |
+| `PaloAltoEF` | - | 1 | - | - | **1** |
+| `Romeo-GoldenBox` | - | 1 | - | - | **1** |
+| `TianderCEF` | - | 1 | - | - | **1** |
+| `WIN01` | - | 1 | - | - | **1** |
+| `mor-dns-test` | - | 1 | - | - | **1** |
+
+### Direction
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `inbound` | - | 1 | - | - | **1** |
 
 ---
 

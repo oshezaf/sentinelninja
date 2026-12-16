@@ -35,7 +35,7 @@ Reference for ThreatIntelIndicators table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AdditionalFields | dynamic | The type specifc fields that Sentinel adds. Contains the TLPLevel: white, green, amber, or red. |
@@ -52,7 +52,7 @@ Reference for ThreatIntelIndicators table in Azure Monitor Logs.
 | ObservableValue | string | The entire right-hand side of an equality comparison from the pattern. |
 | Pattern | string | The detection pattern for this indicator MAY be expressed as a STIX pattern. |
 | Revoked | bool | A value that specifies whether the indicator was revoked. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | Tags | string | Sentinel defined tags for the indicator. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | The time of indicator ingestion. |
@@ -67,7 +67,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [ThreatIntelIndicators Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/threatintelindicators)
 
-## Solutions (34)
+## Solutions (35)
 
 This table is used by the following solutions:
 
@@ -81,6 +81,7 @@ This table is used by the following solutions:
 - [DORA Compliance](../solutions/dora-compliance.md)
 - [Datalake2Sentinel](../solutions/datalake2sentinel.md)
 - [Datazag](../solutions/datazag.md)
+- [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md)
 - [Elliot by Vision](../solutions/elliot-by-vision.md)
 - [Feedly](../solutions/feedly.md)
 - [Global Secure Access](../solutions/global-secure-access.md)
@@ -106,7 +107,7 @@ This table is used by the following solutions:
 - [ThreatConnect](../solutions/threatconnect.md)
 - [VMRay](../solutions/vmray.md)
 
-## Connectors (21)
+## Connectors (22)
 
 This table is ingested by the following connectors:
 
@@ -117,6 +118,7 @@ This table is ingested by the following connectors:
 | [Cyble Vision IOC](../connectors/cyblevisionioc.md) | `SourceSystem == "CybleVisionIOC"` |
 | [Cyjax Threat Intelligence IOC Connector](../connectors/cyjaxiocapi.md) | `SourceSystem == "Cyjax-IOCs"` |
 | [Datalake2Sentinel](../connectors/datalake2sentinelconnector.md) |  |
+| [DugganUSA Threat Intelligence (via TAXII)](../connectors/dugganusathreatintelligence.md) | `SourceSystem has "DugganUSA"` |
 | [Feedly IoC](../connectors/feedlyccpdefinition.md) | `ObservableKey in "domain-name:value,ipv4-addr:value,url:value"`<br>`SourceSystem == "Feedly"` |
 | [GreyNoise Threat Intelligence](../connectors/greynoise2sentinelapi.md) | `SourceSystem == "GreyNoise"` |
 | [Infoblox Data Connector via REST API](../connectors/infobloxdataconnector.md) |  |
@@ -136,9 +138,9 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (249)
+## Content Items Using This Table (260)
 
-### Analytic Rules (112)
+### Analytic Rules (116)
 
 **In solution [Cyble Vision](../solutions/cyble-vision.md):** `SourceSystem == "CybleVisionIOC"`
 
@@ -155,6 +157,15 @@ This table is ingested by the following connectors:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [Datazag - impersonation domain resolved in DNS](../content/datazag-datazag-impersonation-domain-resolved-in-dns-8f3c1a4e-6b52-4d19-9c07-2a5e8d0f7b41-8e84ed00.md) |  |
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSA - IP indicator matched in network sessions (ASIM)](../content/dugganusa-threat-intelligence-dugganusa-ip-indicator-matched-in-network-sessions-asim-c1372b99-168e-4c12-b120-d523bbd995ee-231b51b9.md) |  |
+| [DugganUSA - daily digest of failed sign-ins from DugganUSA IP indicators](../content/dugganusa-threat-intelligence-dugganusa-daily-digest-of-failed-sign-ins-from-dugganusa-ip-indicators-d48faa29-0c46-498d-a4d8-0270ae1af1c3-25323b80.md) |  |
+| [DugganUSA - domain indicator matched in DNS activity (ASIM)](../content/dugganusa-threat-intelligence-dugganusa-domain-indicator-matched-in-dns-activity-asim-9a82ac5f-d039-4ece-ad02-be2b2376123f-0e34de4f.md) |  |
+| [DugganUSA - working credential used from a DugganUSA IP indicator](../content/dugganusa-threat-intelligence-dugganusa-working-credential-used-from-a-dugganusa-ip-indicator-6e914b6e-74f2-4589-ab52-44c06b13eb51-77ea5e27.md) |  |
 
 **In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
 
@@ -389,13 +400,25 @@ This table is ingested by the following connectors:
 | [TI Map URL entity to Cloud App Events](../content/threat-intelligence-new-ti-map-url-entity-to-cloud-app-events-xdr-526df43b-f514-477c-af7a-c8d3586457fb-943db8df.md) |  |
 | [TI Map URL entity to Web Session Events (ASIM Web Session schema)](../content/threat-intelligence-new-ti-map-url-entity-to-web-session-events-asim-web-session-schema-xdr-3b4a8c72-5a2e-4f1e-b61a-9d8b2a6d7a21-d88eebf3.md) |  |
 
-### Hunting Queries (42)
+### Hunting Queries (49)
 
 **In solution [Datazag](../solutions/datazag.md):**
 
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
 | [Datazag - retro-hunt historical DNS against impersonation indicators](../content/datazag-datazag-retro-hunt-historical-dns-against-impersonation-indicators-2d7b90c5-41ae-4f83-a6d2-9b1c5e3407fa-3796d418.md) |  |
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSA - IP indicator seen in network sessions](../content/dugganusa-threat-intelligence-dugganusa-ip-indicator-seen-in-network-sessions-0ea80425-2d10-4c67-b546-f8b456a98184-cf8cdb2b.md) |  |
+| [DugganUSA - device connected to an IP indicator (Defender for Endpoint)](../content/dugganusa-threat-intelligence-dugganusa-device-connected-to-an-ip-indicator-defender-for-endpoint-dc9dd59e-334f-4c42-a07d-fdc78297f4c4-8d3c31ac.md) |  |
+| [DugganUSA - device reached a domain or URL indicator (Defender for Endpoint)](../content/dugganusa-threat-intelligence-dugganusa-device-reached-a-domain-or-url-indicator-defender-for-endpoint-37912a95-3760-43ff-8f29-a0d781fb2218-f381752d.md) |  |
+| [DugganUSA - domain indicator resolved in DNS](../content/dugganusa-threat-intelligence-dugganusa-domain-indicator-resolved-in-dns-55c04d14-991c-4a2c-a103-68dea284c8bd-866e4525.md) |  |
+| [DugganUSA - email carried an indicator, and who clicked (Defender for Office 365)](../content/dugganusa-threat-intelligence-dugganusa-email-carried-an-indicator,-and-who-clicked-defender-for-office--a952f95b-beae-444d-b308-1e7bcaafb1af-952f6d7e.md) |  |
+| [DugganUSA - file or process matched a file-hash indicator (Defender for Endpoint)](../content/dugganusa-threat-intelligence-dugganusa-file-or-process-matched-a-file-hash-indicator-defender-for-endpo-f9398de3-89c5-4fa6-9193-3bc04814d65a-70449c4f.md) |  |
+| [DugganUSA - retro-hunt, which indicators already reached you (last 30 days)](../content/dugganusa-threat-intelligence-dugganusa-retro-hunt,-which-indicators-already-reached-you-last-30-days-682a9dc2-0ec5-4959-941a-ba34a19b9c25-635cefd5.md) |  |
 
 **In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
 
@@ -530,6 +553,12 @@ This table is ingested by the following connectors:
 |:-------------|
 | [DORACompliance](../content/dora-compliance-doracompliance-21bcc12f.md) |
 
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):** `SourceSystem has "DugganUSA"`
+
+| Workbook |
+|:-------------|
+| [DugganUSAThreatIntelligence](../content/dugganusa-threat-intelligence-dugganusathreatintelligence-9990ae2d.md) |
+
 **In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
 
 | Workbook | Selection Criteria |
@@ -629,11 +658,10 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [IntsightsIOCWorkbook](../content/github-only-intsightsiocworkbook-88f7baed.md) |  |
-| [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) |  |
-| [OptimizationWorkbook](../content/github-only-optimizationworkbook-7387c8bb.md) |  |
-| [PolySwarmStatus](../content/github-only-polyswarmstatus-e3dff4dd.md) |  |
-| [ThreatIntelligence](../content/github-only-threatintelligence-250cda74.md) |  |
+| [IntSights IOC Workbook](../content/github-only-intsights-ioc-workbook-717ee099.md) |  |
+| [Investigation Insights](../content/github-only-investigation-insights-d9dbec57.md) |  |
+| [Microsoft Sentinel Optimization Workbook](../content/github-only-microsoft-sentinel-optimization-workbook-4f8d9513.md) |  |
+| [Threat Intelligence](../content/github-only-threat-intelligence-f4adda0b.md) |  |
 
 ### Defender Workbooks (6)
 
@@ -693,9 +721,9 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/threatintelligence`
 
-## Selection Criteria Summary (28 criteria, 49 total references)
+## Selection Criteria Summary (29 criteria, 51 total references)
 
-References by type: 12 connectors, 35 content items, 0 ASIM parsers, 2 other parsers.
+References by type: 13 connectors, 36 content items, 0 ASIM parsers, 2 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -705,18 +733,19 @@ References by type: 12 connectors, 35 content items, 0 ASIM parsers, 2 other par
 | `ObservableKey == "url:value"` | - | 3 | - | - | **3** |
 | `ObservableKey in "domain-name:value,ipv4-addr:value"`<br>`SourceSystem == "Lumen"` | 2 | - | - | - | **2** |
 | `SourceSystem startswith "PRODAFT USTA"` | 1 | 1 | - | - | **2** |
+| `SourceSystem has "DugganUSA"` | 1 | 1 | - | - | **2** |
 | `ObservableKey == "domain-name:value"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
 | `ObservableKey contains "file:hashes"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
 | `ObservableKey == "ipv4-addr:value"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
 | `ObservableKey == "url:value"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
 | `ObservableKey contains "file:hashes."`<br>`ObservableKey contains "network-traffic"` | - | 2 | - | - | **2** |
 | `SourceSystem == "TAJ APPS Android C2 Feed"` | - | - | - | 2 | **2** |
-| `SourceSystem == "Cyjax-IOCs"` | 1 | - | - | - | **1** |
+| `LastUpdateMethod == "PolySwarm hunting"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
+| `SourceSystem !contains "VMRay"`<br>`SourceSystem contains "VMRay"` | 1 | - | - | - | **1** |
 | `SourceSystem == "CrowdStrike Falcon Adversary Intelligence"` | 1 | - | - | - | **1** |
 | `ObservableKey in "domain-name:value,ipv4-addr:value,url:value"`<br>`SourceSystem == "Feedly"` | 1 | - | - | - | **1** |
 | `LastUpdateMethod == "PolySwarm curated feed"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
-| `LastUpdateMethod == "PolySwarm hunting"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
-| `SourceSystem !contains "VMRay"`<br>`SourceSystem contains "VMRay"` | 1 | - | - | - | **1** |
+| `SourceSystem == "Cyjax-IOCs"` | 1 | - | - | - | **1** |
 | `SourceSystem == "GreyNoise"` | 1 | - | - | - | **1** |
 | `SourceSystem == "MISP"` | 1 | - | - | - | **1** |
 | `ObservableKey has "file:hashes"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
@@ -727,14 +756,14 @@ References by type: 12 connectors, 35 content items, 0 ASIM parsers, 2 other par
 | `ObservableKey contains "file:hashes"` | - | 1 | - | - | **1** |
 | `ObservableKey startswith "domain-name"`<br>`ObservableKey startswith "email"`<br>`ObservableKey startswith "file"`<br>`ObservableKey startswith "url"`<br>`SourceSystem == "GreyNoise"` | - | 1 | - | - | **1** |
 | `ObservableKey == "ipv4-addr:value"`<br>`SourceSystem startswith "HoneyLabs"` | - | 1 | - | - | **1** |
-| **Total** | **12** | **35** | **0** | **2** | **49** |
+| **Total** | **13** | **36** | **0** | **2** | **51** |
 
 ### LastUpdateMethod
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `PolySwarm curated feed` | 1 | - | - | - | **1** |
 | `PolySwarm hunting` | 1 | - | - | - | **1** |
+| `PolySwarm curated feed` | 1 | - | - | - | **1** |
 
 ### ObservableKey
 
@@ -766,12 +795,13 @@ References by type: 12 connectors, 35 content items, 0 ASIM parsers, 2 other par
 | `Lumen` | 2 | - | - | - | **2** |
 | `GreyNoise` | 1 | 1 | - | - | **2** |
 | `startswith PRODAFT USTA` | 1 | 1 | - | - | **2** |
+| `has DugganUSA` | 1 | 1 | - | - | **2** |
 | `TAJ APPS Android C2 Feed` | - | - | - | 2 | **2** |
-| `Cyjax-IOCs` | 1 | - | - | - | **1** |
-| `CrowdStrike Falcon Adversary Intelligence` | 1 | - | - | - | **1** |
-| `Feedly` | 1 | - | - | - | **1** |
 | `!contains VMRay` | 1 | - | - | - | **1** |
 | `contains VMRay` | 1 | - | - | - | **1** |
+| `CrowdStrike Falcon Adversary Intelligence` | 1 | - | - | - | **1** |
+| `Feedly` | 1 | - | - | - | **1** |
+| `Cyjax-IOCs` | 1 | - | - | - | **1** |
 | `MISP` | 1 | - | - | - | **1** |
 | `startswith HoneyLabs` | - | 1 | - | - | **1** |
 

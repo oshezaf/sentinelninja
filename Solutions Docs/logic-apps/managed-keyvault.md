@@ -7,7 +7,7 @@
 | Attribute | Value |
 |:----------|:------|
 | **Type** | Managed |
-| **Playbooks using** | 192 |
+| **Playbooks using** | 193 |
 | **Solutions** | 31 |
 | **Microsoft Learn** | [View Documentation](https://learn.microsoft.com/en-us/connectors/keyvault/) |
 
@@ -121,6 +121,7 @@
 | [Import Privara Unmask C2 to Threat Intelligence](../content/privara-unmask-import-privara-unmask-c2-to-threat-intelligence-124acd81.md) | [Privara Unmask](../solutions/privara-unmask.md) | 1 | 1 |
 | [Ingest Microsoft Defender XDR insights into Dynatrace](../content/dynatrace-ingest-microsoft-defender-xdr-insights-into-dynatrace-d6ce2895.md) | [Dynatrace](../solutions/dynatrace.md) | 1 | 1 |
 | [Ingest Microsoft Sentinel Security Alerts into Dynatrace](../content/dynatrace-ingest-microsoft-sentinel-security-alerts-into-dynatrace-c03a9bfe.md) | [Dynatrace](../solutions/dynatrace.md) | 1 | 1 |
+| [Intel 471 Credential Intelligence to Sentinel](../content/intel471-intel-471-credential-intelligence-to-sentinel-af66dee4.md) | [Intel471](../solutions/intel471.md) | 1 | 2 |
 | [Intel 471 Malware Intelligence to Sentinel](../content/intel471-intel-471-malware-intelligence-to-sentinel-ba1ab213.md) | [Intel471](../solutions/intel471.md) | 1 | 2 |
 | [MTI Threat Actor Lookup](../content/standalone-content-mti-threat-actor-lookup-b10467aa.md) | 📄 Standalone | 1 | 1 |
 | [NetApp Ransomware Resilience Authentication Playbook](../content/netapp-ransomware-resilience-netapp-ransomware-resilience-authentication-playbook-89467ad1.md) | [NetApp Ransomware Resilience](../solutions/netapp-ransomware-resilience.md) | 1 | 3 |

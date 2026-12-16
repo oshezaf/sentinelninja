@@ -16,7 +16,7 @@ Files that were processed by Microsoft Defender for Office 365 in SharePoint Onl
 | **Ingestion API Supported** | ✗ No |
 | **Lake-Only Ingestion** | ✓ Yes |
 | **Azure Monitor Tables Reference** | [View Documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/filemaliciouscontentinfo) |
-| **Defender XDR Advanced Hunting Schema** | [View Documentation](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-filemaliciouscontentinfo-table) |
+| **Defender XDR Advanced Hunting Schema** | [View Documentation](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-emailurlinfo-table) |
 
 ## Contents
 
@@ -32,7 +32,7 @@ Files that were processed by Microsoft Defender for Office 365 in SharePoint Onl
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | DetectionMethods | string | Verdict from the email filtering stack on whether the email contains malware, phishing, or other threats. |
 | DocumentID | string | Unique identifier of the file. |
 | FileCreationTime | datetime | Timestamp of the file creation. |
@@ -45,7 +45,7 @@ Files that were processed by Microsoft Defender for Office 365 in SharePoint Onl
 | LastModifyingAccountUpn | string | Account that last modified this file. |
 | ReportId | string | Unique identifier for the event. |
 | SHA256 | string | SHA-256 of the file that the recorded action was applied to. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | ThreatNames | string | Detection name for malware or other threats found. |
 | ThreatTypes | string | Verdict from the email filtering stack on whether the email contains malware, phishing, or other threats. |
@@ -58,7 +58,7 @@ Files that were processed by Microsoft Defender for Office 365 in SharePoint Onl
 Official Microsoft Learn documentation for field/column information:
 
 - [FileMaliciousContentInfo Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/filemaliciouscontentinfo)
-- [FileMaliciousContentInfo Schema Reference (Defender XDR)](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-filemaliciouscontentinfo-table)
+- [FileMaliciousContentInfo Schema Reference (Defender XDR)](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-emailurlinfo-table)
 
 ## Solutions (2)
 

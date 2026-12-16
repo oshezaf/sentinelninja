@@ -13,7 +13,7 @@ Detects instance metadata access.
 | **Type** | Defender Custom Detection |
 | **Solution** | [Oracle Cloud Infrastructure](../solutions/oracle-cloud-infrastructure.md) |
 | **ID** | `xdr-a55b4bbe-a014-4ae9-a50d-441ba5e98b65` |
-| **Content Version** | `3.1.0` |
+| **Content Version** | `3.1.2` |
 | **Schema Version** | `1.0.0` |
 | **Resource Type** | `Microsoft.Security/detectionRules` |
 | **API Version** | `2026-06-01-preview` |
@@ -24,7 +24,7 @@ Detects instance metadata access.
 | **Kind** | CustomDetection |
 | **Tactics** | Discovery |
 | **Techniques** | T1069 |
-| **Required Connectors** | [OracleCloudInfrastructureLogsConnector](../connectors/oraclecloudinfrastructurelogsconnector.md) |
+| **Required Connectors** | [OracleCloudInfraConnector](../connectors/oraclecloudinfraconnector.md), [OracleCloudInfrastructureLogsConnector](../connectors/oraclecloudinfrastructurelogsconnector.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Oracle%20Cloud%20Infrastructure/XDR%20Detections/OCIMetadataEndpointIpAccess.yaml) |
 
 ## Content Provenance

@@ -29,9 +29,9 @@ This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`WizAuditLogsV3_CL`](../tables/wizauditlogsv3-cl.md) | ✗ | ✓ | ✗ |
-| [`WizDetectionsV3_CL`](../tables/wizdetectionsv3-cl.md) | ✓ | ✓ | ✓ |
-| [`WizIssuesV3_CL`](../tables/wizissuesv3-cl.md) | ✓ | ✓ | ✓ |
+| [`WizAuditLogsV3_CL`](../tables/wizauditlogsv3-cl.md) | ? | ✓ | ? |
+| [`WizDetectionsV3_CL`](../tables/wizdetectionsv3-cl.md) | ? | ✓ | ? |
+| [`WizIssuesV3_CL`](../tables/wizissuesv3-cl.md) | ? | ✓ | ? |
 
 ---
 

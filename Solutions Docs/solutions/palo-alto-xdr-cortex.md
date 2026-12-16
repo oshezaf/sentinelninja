@@ -55,7 +55,7 @@ This solution includes **2 content item(s)** (0 in solution, 2 discovered 🔍):
 
 | Name | Description | Tables Used |
 |:-----|:------------|:------------|
-| [PaloAltoXDR](../content/palo-alto-xdr-cortex-paloaltoxdr-ca954375.md) ⚠️ | 1. Overview 1. Prerequisites 1. Deploy Palo Alot XDR playbook 1. Deployment Instructions 1. Post-Dep... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [PaloAltoXDR](../content/palo-alto-xdr-cortex-paloaltoxdr-ca954375.md) ⚠️ | 1. Overview 1. Prerequisites 1. Deploy Palo Alot XDR playbook 1. Deployment Instructions 1. Post-Dep... | - |
 
 > ⚠️ Items marked with ⚠️ are not listed in the Solution JSON file. They were discovered by scanning the solution folder and may be legacy items, under development, or excluded from the official solution package.
 

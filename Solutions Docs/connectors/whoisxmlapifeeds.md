@@ -36,7 +36,7 @@ This connector ingests data into the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`WhoisXMLNRD_CL`](../tables/whoisxmlnrd-cl.md) | ✗ | ✓ | ✗ |
+| [`WhoisXMLNRD_CL`](../tables/whoisxmlnrd-cl.md) | ? | ✓ | ? |
 | [`WhoisXMLThreatDomains_CL`](../tables/whoisxmlthreatdomains-cl.md) | ? | ✓ | ? |
 | [`WhoisXMLTyposquatting_CL`](../tables/whoisxmltyposquatting-cl.md) | ? | ✓ | ? |
 

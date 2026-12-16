@@ -77,7 +77,7 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [GitHubSecurityWorkbook](../content/github-only-githubsecurityworkbook-dfa4681c.md) |  |
+| [GitHub Security](../content/github-only-github-security-6782a0f8.md) |  |
 
 ## Parsers Using This Table (1)
 

@@ -66,7 +66,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [Mimecast_HumanRisk_Workbook](../content/mimecast-mimecast-humanrisk-workbook-79f3f8c5.md) |  |
+| [MimecastHumanRisk](../content/mimecast-mimecasthumanrisk-1d7281b5.md) |  |
 
 ## Parsers Using This Table (1)
 

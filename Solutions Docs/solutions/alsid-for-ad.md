@@ -76,8 +76,8 @@ This solution includes **15 content item(s)** (14 in solution, 1 discovered 🔍
 
 | Name | Tables Used |
 |:-----|:------------|
-| [AlsidIoA](../content/alsid-for-ad-alsidioa-d26d67ed.md) | [`Tenable_IE_CL`](../tables/tenable-ie-cl.md)<br>[`Tenable_ad_CL`](../tables/tenable-ad-cl.md) |
-| [AlsidIoE](../content/alsid-for-ad-alsidioe-984d410f.md) | [`Tenable_IE_CL`](../tables/tenable-ie-cl.md)<br>[`Tenable_ad_CL`](../tables/tenable-ad-cl.md) |
+| [Alsid for AD | Indicators of Attack](../content/alsid-for-ad-alsid-for-ad-indicators-of-attack-9da55eea.md) | [`Tenable_IE_CL`](../tables/tenable-ie-cl.md)<br>[`Tenable_ad_CL`](../tables/tenable-ad-cl.md) |
+| [Alsid for AD | Indicators of Exposure](../content/alsid-for-ad-alsid-for-ad-indicators-of-exposure-ca883e14.md) | [`Tenable_IE_CL`](../tables/tenable-ie-cl.md)<br>[`Tenable_ad_CL`](../tables/tenable-ad-cl.md) |
 
 ### Parsers
 

@@ -31,7 +31,7 @@ Reference for IntuneDevices table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AADTenantId | string | The AAD Tenant ID |
 | AndroidPatchLevel | string | The Android patch level of the device |
 | BatchId | string | The unique ID for the exported report |
@@ -66,7 +66,7 @@ Reference for IntuneDevices table in Azure Monitor Logs.
 | Result | string | The result of the operation |
 | SerialNumber | string | The serial number of the device |
 | SkuFamily | string | The stock-keeping unit family of the device |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | Stats | dynamic | Statistics about the export, including the number of records exported per export |
 | StorageFree | long | The free storage size of the device |
 | StorageTotal | long | The total storage size of the device |
@@ -117,9 +117,9 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) |  |
-| [User_Analytics_Workbook](../content/github-only-user-analytics-workbook-b95f3e5a.md) |  |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) |  |
+| [User Analytics](../content/github-only-user-analytics-431a02ba.md) |  |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) |  |
 
 ### Defender Workbooks (1)
 

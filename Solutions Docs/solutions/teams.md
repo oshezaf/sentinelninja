@@ -60,7 +60,7 @@ This solution includes **4 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [MicrosoftTeams](../content/teams-microsoftteams-d6922450.md) | [`OfficeActivity`](../tables/officeactivity.md)<br>[`SigninLogs`](../tables/signinlogs.md) |
+| [Microsoft Teams](../content/teams-microsoft-teams-90465d76.md) | [`OfficeActivity`](../tables/officeactivity.md)<br>[`SigninLogs`](../tables/signinlogs.md) |
 
 ### Defender Workbook
 

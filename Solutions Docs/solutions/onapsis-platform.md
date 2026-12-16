@@ -75,7 +75,7 @@ This solution includes **2 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [OnapsisAlarmsOverview](../content/onapsis-platform-onapsisalarmsoverview-d3ec56a6.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [Onapsis Alarms Overview](../content/onapsis-platform-onapsis-alarms-overview-61f1ca24.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 
 ### Parsers
 

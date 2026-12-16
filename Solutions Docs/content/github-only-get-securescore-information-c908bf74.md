@@ -14,6 +14,19 @@ Author: Matt Lowe, Benjamin Kovacevic
 | **Solution** | GitHub Only |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Playbooks/M365-Security-Posture/azuredeploy.json) |
 
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Transformations | Ingestion API | Lake-Only |
+|:------|:---------------:|:-------------:|:---------:|
+| [`M365SecureScoreControls_CL`](../tables/m365securescorecontrols-cl.md) | ? | ✓ | ? |
+| [`M365SecureScore_CL`](../tables/m365securescore-cl.md) | ? | ✓ | ? |
+| [`MDfEExposureScore_CL`](../tables/mdfeexposurescore-cl.md) | ? | ✓ | ? |
+| [`MDfERecommendations_CL`](../tables/mdferecommendations-cl.md) | ? | ✓ | ? |
+| [`MDfESecureScore_CL`](../tables/mdfesecurescore-cl.md) | ? | ✓ | ? |
+| [`MDfEVulnerabilitiesList_CL`](../tables/mdfevulnerabilitieslist-cl.md) | ? | ✓ | ? |
+
 ## Logic App Connectors
 
 This playbook uses **2** Logic App connectors / built-in actions:

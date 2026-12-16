@@ -36,7 +36,7 @@ Reference for ASimDnsActivityLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AdditionalEntities | dynamic | Additional entities associated with the event. |
@@ -125,7 +125,7 @@ Reference for ASimDnsActivityLogs table in Azure Monitor Logs.
 | NetworkProtocolVersion | string | The version of the network protocol. Typically used to differentiate between IPv4 and Ipv6. |
 | RuleName | string | The name or ID of the rule by associated with the inspection results. |
 | RuleNumber | int | The number of the rule associated with the inspection results. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | Src | string | A unique identifier of the source device. |
 | SrcDescription | string | The number of the rule associated with the inspection results. |
 | SrcDeviceType | string | The type of the source device. |
@@ -236,11 +236,11 @@ This table is ingested by the following connectors:
 |:-------------|
 | [DNS Essentials Workbook](../content/dns-essentials-dns-essentials-workbook-3723d634-8e30-59ff-af78-28d5c00ced0d-a073f454.md) |
 
-**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `Type in "microsoft.logic/workflows,microsoft.managedservices/registrationassignments,microsoft.network/routetables,microsoft.security/assessments/subassessments"`<br>`Type == "microsoft.insights/components"`<br>`Type contains "application"`<br>`Type contains "container"`<br>`Type contains "load"`<br>`Type contains "network"`<br>`Type contains "traffic"`<br>`Type contains "virtualNetworks"`
 
-| Content Item | Selection Criteria |
-|:-------------|:-------------------|
-| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
+| Content Item |
+|:-------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
 
 ## Parsers Using This Table (2)
 
@@ -262,16 +262,17 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/dnsnormalized`
 
-## Selection Criteria Summary (3 criteria, 3 total references)
+## Selection Criteria Summary (4 criteria, 4 total references)
 
-References by type: 2 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 2 connectors, 2 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `EventProduct == "DNS Server"`<br>`EventResult == "Failure"`<br>`EventResultDetails == "NXDOMAIN"`<br>`EventType == "Query"`<br>`EventVendor == "Microsoft"` | 1 | - | - | - | **1** |
 | `EventProduct in "AzureVNet,BIND,SAP Web Dispatcher"` | 1 | - | - | - | **1** |
 | `EventResultDetails == "NXDOMAIN"`<br>`EventSubType in "request,response"`<br>`Type in "DNS_Summarized_Logs_ipV1_CL,DNS_Summarized_Logs_ip_CL,DNS_Summarized_Logs_sourceInfoV1_CL,DNS_Summarized_Logs_sourceInfo_CL"` | - | 1 | - | - | **1** |
-| **Total** | **2** | **1** | **0** | **0** | **3** |
+| `Type in "microsoft.logic/workflows,microsoft.managedservices/registrationassignments,microsoft.network/routetables,microsoft.security/assessments/subassessments"`<br>`Type == "microsoft.insights/components"`<br>`Type contains "application"`<br>`Type contains "container"`<br>`Type contains "load"`<br>`Type contains "network"`<br>`Type contains "traffic"`<br>`Type contains "virtualNetworks"` | - | 1 | - | - | **1** |
+| **Total** | **2** | **2** | **0** | **0** | **4** |
 
 ### EventProduct / EventVendor
 
@@ -315,6 +316,17 @@ References by type: 2 connectors, 1 content items, 0 ASIM parsers, 0 other parse
 | `DNS_Summarized_Logs_ip_CL` | - | 1 | - | - | **1** |
 | `DNS_Summarized_Logs_sourceInfoV1_CL` | - | 1 | - | - | **1** |
 | `DNS_Summarized_Logs_sourceInfo_CL` | - | 1 | - | - | **1** |
+| `microsoft.logic/workflows` | - | 1 | - | - | **1** |
+| `microsoft.managedservices/registrationassignments` | - | 1 | - | - | **1** |
+| `microsoft.network/routetables` | - | 1 | - | - | **1** |
+| `microsoft.security/assessments/subassessments` | - | 1 | - | - | **1** |
+| `microsoft.insights/components` | - | 1 | - | - | **1** |
+| `contains application` | - | 1 | - | - | **1** |
+| `contains container` | - | 1 | - | - | **1** |
+| `contains load` | - | 1 | - | - | **1** |
+| `contains network` | - | 1 | - | - | **1** |
+| `contains traffic` | - | 1 | - | - | **1** |
+| `contains virtualNetworks` | - | 1 | - | - | **1** |
 
 ---
 

@@ -76,7 +76,7 @@ This solution includes **8 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [QCryptonPQCEnginePosture](../content/qcryptonpqcengine-qcryptonpqcengineposture-012c5a64.md) | [`PQCEngine_CL`](../tables/pqcengine-cl.md) |
+| [QCrypton PQC Engine Posture](../content/qcryptonpqcengine-qcrypton-pqc-engine-posture-f31c6b69.md) | [`PQCEngine_CL`](../tables/pqcengine-cl.md) |
 
 ### Playbooks
 

@@ -12,6 +12,14 @@
 | **Solution** | GitHub Only |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/QCryptonPQReadiness.json) |
 
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Transformations | Ingestion API | Lake-Only |
+|:------|:---------------:|:-------------:|:---------:|
+| [`PQReadiness_CL`](../tables/pqreadiness-cl.md) | ? | ✓ | ? |
+
 ## Associated Connectors
 
 The following connectors provide data for this content item:

@@ -19,6 +19,7 @@
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
 <hr />
+<p>This workbook shows the tables from Microsoft Sentinel which are backed up in ADX. It also provides a comparison between the entries in the Microsoft Sentinel tables and the ADX tables. Lastly some general information about the queries and ingestion on ADX is shown.</p>
 <table>
 <thead>
 <tr>
@@ -36,8 +37,69 @@
   <td style="text-align:left">GitHub Only</td>
 </tr>
 <tr>
+  <td style="text-align:left"><strong>Content Version</strong></td>
+  <td style="text-align:left"><code>1.0.0</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><strong>Source</strong></td>
   <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/ADXvsLA.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="workbook-catalog-metadata">Workbook Catalog Metadata</h2>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Catalog Key</strong></td>
+  <td style="text-align:left">ADXvsLA</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Title</strong></td>
+  <td style="text-align:left">ADXvsLA</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Provider</strong></td>
+  <td style="text-align:left">Microsoft Sentinel Community</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Version</strong></td>
+  <td style="text-align:left">1.0.0</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Logo</strong></td>
+  <td style="text-align:left">Azure_Sentinel.svg</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Preview Images</strong></td>
+  <td style="text-align:left">ADXvsLABlack.PNG, ADXvsLAWhite.PNG</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tables-used">Tables Used</h2>
+<p>This content item queries data from the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:left">Selection Criteria</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/adxtabledetails.html"><code>ADXTableDetails</code></a></td>
+  <td style="text-align:left"><code>TableName !contains &quot;raw&quot;</code><br><code>TableName contains &quot;raw&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
 </tr>
 </tbody>
 </table>

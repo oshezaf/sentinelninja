@@ -25,19 +25,16 @@ Reference for AGWAccessLogs table in Azure Monitor Logs.
 - [Content Items](#content-items-using-this-table)
 - [Resource Types](#resource-types)
 
-## Schema (51 columns)
+## Schema (48 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/agwaccesslogs)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
-| AdvancedRoutingConditionSetName | string | The advanced routing condition set associated with the given request log. |
-| AdvancedRoutingMapName | string | The advanced routing map associated with the given request log. |
-| AdvancedRoutingRulePriority | string | The priority of the advanced routing rule associated with the given request log. |
 | BackendPoolName | string | The backend pool associated with the given request log. |
 | BackendSettingName | string | The backend setting name associated with the given request log. |
 | BackendSslCipher | string | Cipher suite used for TLS communication with the backend server. |
@@ -65,7 +62,7 @@ Reference for AGWAccessLogs table in Azure Monitor Logs.
 | ServerResponseLatency | real | Latency of the response (in seconds) from the backend server. |
 | ServerRouted | string | The backend server that application gateway routes the request to. |
 | ServerStatus | int | HTTP status code of the backend server. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | SslCipher | string | Cipher suite being used for TLS communication (if TLS is enabled). |
 | SslClientCertificateFingerprint | string | Fingerprint of the SSL client certificate. |
 | SslClientCertificateIssuerName | string | Issuer name of the SSL client certificate. |
@@ -89,15 +86,16 @@ Official Microsoft Learn documentation for field/column information:
 
 - [AGWAccessLogs Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/agwaccesslogs)
 
-## Solutions (1)
+## Solutions (2)
 
 This table is used by the following solutions:
 
 - [Azure Web Application Firewall (WAF)](../solutions/azure-web-application-firewall-waf.md)
+- [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md)
 
 ---
 
-## Content Items Using This Table (2)
+## Content Items Using This Table (3)
 
 ### Analytic Rules (1)
 
@@ -114,6 +112,14 @@ This table is used by the following solutions:
 | Content Item | Selection Criteria |
 |:-------------|:-------------------|
 | [A potentially malicious web request was executed against a web server](../content/azure-web-application-firewall-waf-a-potentially-malicious-web-request-was-executed-against-a-web-se-xdr-46ac55ae-47b8-414a-8f94-89ccd1962178-28a7c86d.md) |  |
+
+### Workbooks (1)
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSAThreatIntelligence](../content/dugganusa-threat-intelligence-dugganusathreatintelligence-9990ae2d.md) |  |
 
 ## Resource Types
 

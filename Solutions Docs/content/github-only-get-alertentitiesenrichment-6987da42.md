@@ -14,6 +14,14 @@ author: Sebastien Molendijk - Microsoft
 | **Solution** | GitHub Only |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Playbooks/Get-AlertEntitiesEnrichment/Get-AlertEntitiesEnrichment.json) |
 
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Transformations | Ingestion API | Lake-Only |
+|:------|:---------------:|:-------------:|:---------:|
+| [`Users_CL`](../tables/users-cl.md) | ? | ✓ | ? |
+
 ## Logic App Connectors
 
 This playbook uses **3** Logic App connectors / built-in actions:

@@ -39,7 +39,7 @@ This content item queries data from the following tables:
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
 | [`SecurityAlert`](../tables/securityalert.md) | ✓ | ✗ | ✓ |
-| [`WhoisXMLNRD_CL`](../tables/whoisxmlnrd-cl.md) | ✗ | ✓ | ✗ |
+| [`WhoisXMLNRD_CL`](../tables/whoisxmlnrd-cl.md) | ? | ✓ | ? |
 
 ---
 

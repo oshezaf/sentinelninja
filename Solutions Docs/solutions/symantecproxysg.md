@@ -96,7 +96,7 @@ This solution includes **7 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [SymantecProxySG](../content/symantecproxysg-symantecproxysg-dd9ed98f.md) | [`Syslog`](../tables/syslog.md) |
+| [Symantec ProxySG](../content/symantecproxysg-symantec-proxysg-1ff88d72.md) | [`Syslog`](../tables/syslog.md) |
 
 ### Defender Workbook
 

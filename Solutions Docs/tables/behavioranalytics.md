@@ -31,7 +31,7 @@ Reference for BehaviorAnalytics table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | ActionType | string | The specific type of action that triggered the event. |
@@ -53,7 +53,7 @@ Reference for BehaviorAnalytics table in Azure Monitor Logs.
 | SourceIPAddress | string | The source IP address. |
 | SourceIPLocation | string | The source Geo location based on the IP address. |
 | SourceRecordId | string | The unique Id of the source raw event. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TargetName | string | The name of the target user in the action that generated the event. |
 | TargetPrincipalName | string | The name of the target user in the action that generated the event. |
 | TenantId | string | The Log Analytics workspace ID |
@@ -254,12 +254,12 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) |  |
-| [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) |  |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) | `ActivityInsights has "True"`<br>`ActivityType == "LogOn"` |
-| [User_Analytics_Workbook](../content/github-only-user-analytics-workbook-b95f3e5a.md) |  |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) |  |
+| [Investigation Insights](../content/github-only-investigation-insights-d9dbec57.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) | `ActivityInsights has "True"`<br>`ActivityType == "LogOn"` |
+| [User Analytics](../content/github-only-user-analytics-431a02ba.md) |  |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) |  |
 
 ### Defender Workbooks (6)
 
@@ -299,15 +299,15 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
 
-## Selection Criteria Summary (13 criteria, 37 total references)
+## Selection Criteria Summary (13 criteria, 38 total references)
 
-References by type: 0 connectors, 37 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 38 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `ActivityType in "FailedLogOn,LogOn"` | - | 11 | - | - | **11** |
 | `ActivityInsights has "True"` | - | 11 | - | - | **11** |
-| `ActivityInsights has "True"`<br>`ActivityType == "LogOn"` | - | 3 | - | - | **3** |
+| `ActivityInsights has "True"`<br>`ActivityType == "LogOn"` | - | 4 | - | - | **4** |
 | `EventSource == "Azure AD"` | - | 2 | - | - | **2** |
 | `ActivityType == "LogOn"` | - | 2 | - | - | **2** |
 | `ActivityType in "FailedLogOn,LogOn"`<br>`EventSource == "Azure AD"` | - | 1 | - | - | **1** |
@@ -318,13 +318,13 @@ References by type: 0 connectors, 37 content items, 0 ASIM parsers, 0 other pars
 | `EventSource == "Okta_CL"` | - | 1 | - | - | **1** |
 | `ActivityInsights contains "True"`<br>`ActivityType in "FailedLogOn,LogOn"` | - | 1 | - | - | **1** |
 | `ActivityType == "Administrative"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **37** | **0** | **0** | **37** |
+| **Total** | **0** | **38** | **0** | **0** | **38** |
 
 ### ActivityInsights
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has True` | - | 14 | - | - | **14** |
+| `has True` | - | 15 | - | - | **15** |
 | `contains ISP` | - | 1 | - | - | **1** |
 | `contains True` | - | 1 | - | - | **1** |
 
@@ -332,7 +332,7 @@ References by type: 0 connectors, 37 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `LogOn` | - | 18 | - | - | **18** |
+| `LogOn` | - | 19 | - | - | **19** |
 | `FailedLogOn` | - | 13 | - | - | **13** |
 | `signin.amazonaws.com` | - | 1 | - | - | **1** |
 | `contains IAM` | - | 1 | - | - | **1** |

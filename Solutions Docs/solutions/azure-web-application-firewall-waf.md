@@ -99,8 +99,8 @@ This solution includes **28 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
+| [Microsoft Web Application Firewall (WAF) - gateway access events](../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-gateway-access-events-9c1584c8.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
 | [WebApplicationFirewallFirewallEvents](../content/azure-web-application-firewall-waf-webapplicationfirewallfirewallevents-fffe3907.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
-| [WebApplicationFirewallGatewayAccessEvents](../content/azure-web-application-firewall-waf-webapplicationfirewallgatewayaccessevents-3b2791d0.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
 | [WebApplicationFirewallOverview](../content/azure-web-application-firewall-waf-webapplicationfirewalloverview-724b5122.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
 | [WebApplicationFirewallWAFTypeEvents](../content/azure-web-application-firewall-waf-webapplicationfirewallwaftypeevents-bc7c447b.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`Event`](../tables/event.md) |
 

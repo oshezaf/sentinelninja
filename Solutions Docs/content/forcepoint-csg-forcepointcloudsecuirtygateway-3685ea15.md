@@ -12,6 +12,10 @@
 | **Solution** | [Forcepoint CSG](../solutions/forcepoint-csg.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Forcepoint%20CSG/Workbooks/ForcepointCloudSecuirtyGateway.json) |
 
+## Alternative Source Locations
+
+- [Workbooks/ForcepointCloudSecuirtyGatewayworkbook.json](https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/ForcepointCloudSecuirtyGatewayworkbook.json)
+
 ## Evidence State
 
 | Evidence | State |

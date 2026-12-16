@@ -37,7 +37,7 @@ This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`UniqkeyEvents_CL`](../tables/uniqkeyevents-cl.md) | ✓ | ✓ | ✓ |
+| [`UniqkeyEvents_CL`](../tables/uniqkeyevents-cl.md) | ? | ✓ | ? |
 
 ---
 

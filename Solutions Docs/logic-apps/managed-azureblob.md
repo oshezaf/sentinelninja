@@ -7,7 +7,7 @@
 | Attribute | Value |
 |:----------|:------|
 | **Type** | Managed |
-| **Playbooks using** | 23 |
+| **Playbooks using** | 24 |
 | **Solutions** | 12 |
 | **Microsoft Learn** | [View Documentation](https://learn.microsoft.com/en-us/connectors/azureblob/) |
 
@@ -29,7 +29,8 @@
 | [Google Threat Intelligence - FileScan Blob Enrichment](../content/google-threat-intelligence-google-threat-intelligence-filescan-blob-enrichment-2a53cbaa.md) | [Google Threat Intelligence](../solutions/google-threat-intelligence.md) | 1 | 2 |
 | [Google Threat Intelligence - FileScan Enrichment](../content/google-threat-intelligence-google-threat-intelligence-filescan-enrichment-6160a876.md) | [Google Threat Intelligence](../solutions/google-threat-intelligence.md) | 1 | 2 |
 | [Google Threat Intelligence - Session Assistant](../content/google-threat-intelligence-google-threat-intelligence-session-assistant-c29e1597.md) | [Google Threat Intelligence](../solutions/google-threat-intelligence.md) | 2 | 1 |
-| [Intel 471 Malware Intelligence to Sentinel](../content/intel471-intel-471-malware-intelligence-to-sentinel-ba1ab213.md) | [Intel471](../solutions/intel471.md) | 1 | 5 |
+| [Intel 471 Credential Intelligence to Sentinel](../content/intel471-intel-471-credential-intelligence-to-sentinel-af66dee4.md) | [Intel471](../solutions/intel471.md) | 1 | 7 |
+| [Intel 471 Malware Intelligence to Sentinel](../content/intel471-intel-471-malware-intelligence-to-sentinel-ba1ab213.md) | [Intel471](../solutions/intel471.md) | 1 | 7 |
 | [Move-LogAnalytics-to-Storage](../content/github-only-move-loganalytics-to-storage-0edd3195.md) | 🔗 GitHub Only | 1 | 1 |
 | [PolySwarm - Sandbox Storage Blob Detonation - Incident Triggered](../content/polyswarm-polyswarm-sandbox-storage-blob-detonation-incident-triggered-9b61906e.md) | [PolySwarm](../solutions/polyswarm.md) | 1 | 1 |
 | [QualysVM-GetAssets-ByCVEID](../content/qualysvm-qualysvm-getassets-bycveid-c760c473.md) | [QualysVM](../solutions/qualysvm.md) | 1 | 2 |

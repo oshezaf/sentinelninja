@@ -16,14 +16,14 @@
 | **Support Tier** | Partner |
 | **Support Link** | [https://intel471.com/company/contact](https://intel471.com/company/contact) |
 | **Categories** | Security - Threat Protection |
-| **Version** | 3.0.2 |
+| **Version** | 3.2.2 |
 | **Author** | Intel 471 Inc. |
 | **First Published** | 2023-06-21 |
 | **Last Updated** | 2026-10-28 |
 | **Solution Folder** | [Intel471](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Intel471) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/intel471inc1641226539011.intel471_threat_intelligence) · Popularity: ⚪ Very Low (0%) |
 
-The Intel 471 solution for Microsoft Sentinel ingests malware indicators from Intel 471's Verity 471 or Titan API into the Log Analytics workspace, and provides a curated set of community hunting queries to proactively hunt for threats in Microsoft Sentinel.
+The Intel 471 solution for Microsoft Sentinel ingests malware indicators from Intel 471's Verity 471 or Titan API, and bulletproof hosting indicators from Verity 471, into the Log Analytics workspace, ingests compromised credentials or credential occurrences from Verity 471 Credential Intelligence into a dedicated custom table, and provides a curated set of community hunting queries to proactively hunt for threats in Microsoft Sentinel.
 
 ## Contents
 
@@ -50,12 +50,12 @@ This solution queries **4 table(s)** from its content items:
 
 ## Content Items
 
-This solution includes **26 content item(s)**:
+This solution includes **27 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Hunting Queries | 25 |
-| Playbooks | 1 |
+| Playbooks | 2 |
 
 ### Hunting Queries
 
@@ -91,12 +91,14 @@ This solution includes **26 content item(s)**:
 
 | Name | Description | Tables Used |
 |:-----|:------------|:------------|
-| [Intel 471 Malware Intelligence to Sentinel](../content/intel471-intel-471-malware-intelligence-to-sentinel-ba1ab213.md) | This playbook ingests malware indicators from Intel 471's Titan or Verity API into Microsoft Sentine... | - |
+| [Intel 471 Credential Intelligence to Sentinel](../content/intel471-intel-471-credential-intelligence-to-sentinel-af66dee4.md) | This playbook ingests compromised credentials from Intel 471's Verity 471 Credential Intelligence AP... | - |
+| [Intel 471 Malware Intelligence to Sentinel](../content/intel471-intel-471-malware-intelligence-to-sentinel-ba1ab213.md) | This playbook ingests threat intelligence indicators from Intel 471's Titan or Verity API into Micro... | - |
 
 ## Release Notes
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                          |
 |-------------|--------------------------------|---------------------------------------------|
+| 3.2.2       | 30-11-2026                     |  Added **Playbook** 'Intel 471 Credential Intelligence to Sentinel' (**v1.0**): ingests compromised credentials from Verity 471 into the `Intel471Credentials_CL` table. Grant the logic app the `Monitoring Metrics Publisher` role on the data collection rule; plaintext passwords are stored only if `StorePlaintextPasswords` is enabled. <br/> Updated **Playbook** 'Intel 471 Malware Intelligence to Sentinel' to **v3.2**: on Verity, bulletproof hosting indicators are now ingested alongside malware, YARA indicators are labelled `yara`, and cursor handling is more robust.|
 | 3.0.2       | 23-10-2026                     |  Corrected the marketplace **Offer ID** in the solution package so the Microsoft Sentinel content hub recognises updates to the published Intel 471 offer. Updated **Playbook** 'Intel 471 Malware Intelligence to Sentinel' to **v3.1**: it now reports solution version 3.0.2 in the User-Agent header sent to the Intel 471 API. No functional change to hunting queries or playbook logic.|
 | 3.0.1       | 28-08-2026                     |  Added 25 **Hunting Queries**. <br/> Updated **Playbook** 'Intel 471 Malware Intelligence to Sentinel' to **v3.0**: Key Vault secret names can now be supplied at deployment, and Blob storage now authenticates with the logic app's managed identity - grant it the `Storage Blob Data Contributor` role or every run fails.|
 | 3.0.0       | 02-12-2025                     |  Added the Verity 471 backend alongside Titan, and switched indicator ingestion to the Threat Intelligence Upload Indicators API.|

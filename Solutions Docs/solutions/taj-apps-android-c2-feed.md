@@ -1,6 +1,4 @@
-# ⚠️ TAJ APPS Android C2 Feed
-
-> ⚠️ **Unpublished:** This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.
+# TAJ APPS Android C2 Feed
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/TajAppsAndroidC2Feed.svg" alt="TAJ APPS Android C2 Feed Logo" width="75" height="75">
 
@@ -19,7 +17,9 @@
 | **Version** | 3.3.0 |
 | **Author** | TAJ APPS - support@tajapps.com |
 | **First Published** | 2026-12-09 |
+| **Last Updated** | 2026-12-16 |
 | **Solution Folder** | [TAJ APPS Android C2 Feed](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/TAJ%20APPS%20Android%20C2%20Feed) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/tajapps.azure-sentinel-solution-tajappsandroidc2feed) · Popularity: ⚪ Very Low (0%) |
 
 The **[Android Malware C2 Threat Intelligence Feed](https://tajapps.com/feed/)** by TAJ APPS delivers command-and-control (C2) servers of Android malware, recovered by detonating each sample in a sandbox on virtual devices that look like real phones, together with the sites that hand out the malware (delivery sites) and the SHA-256 of each APK (payloads), linked into campaigns with the countries and brands they target. Each C2 carries the malware family, a confidence score, first and last seen times, whether the C2 answered at discovery, the SHA-256 of the sample and how many samples share it. A C2 that was on none of the public lists TAJ APPS checks (abuse.ch ThreatFox, URLhaus and Feodo Tracker) when TAJ APPS found it is marked **first found by TAJ APPS**. The C2s TAJ APPS finds first, and the APK hashes, reach subscribers 7 days before TAJ APPS publishes them on abuse.ch ThreatFox and MalwareBazaar; delivery sites are shared at once. Shared infrastructure is filtered out and false positives are revoked within one hour. A historical collection of dead C2s is included free with every plan, for hunting only.
 

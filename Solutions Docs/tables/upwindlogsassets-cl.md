@@ -6,6 +6,12 @@
 
 ---
 
+| Attribute | Value |
+|:----------|:------|
+| **Supports Transformations** | ✗ No |
+| **Ingestion API Supported** | ✓ Yes |
+| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
+
 ## Schema (22 columns)
 
 **Source:** [KQL validation test schema](https://github.com/Azure/Azure-Sentinel/blob/master/.script/tests/KqlvalidationsTests/CustomTables/UpwindLogsAssets_CL.json)

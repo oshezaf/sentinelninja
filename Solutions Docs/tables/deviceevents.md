@@ -33,7 +33,7 @@ Multiple event types, including events triggered by security controls such as Mi
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AccountDomain | string | Domain of the account. |
 | AccountName | string | User name of the account. |
 | AccountSid | string | Security identifier (SID) of the account. |
@@ -99,7 +99,7 @@ Multiple event types, including events triggered by security controls such as Mi
 | ReportId | long | Event identifier based on a repeating counter. To identify unique events, this column must be used in conjunction with the ComputerName and EventTime columns. |
 | SHA1 | string | SHA-1 hash of the file that the recorded action was applied to. |
 | SHA256 | string | SHA-256 of the file that the recorded action was applied to. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Date and time the event was recorded by the MDE agent on the endpoint. |
 | Type | string | The name of the table |
@@ -242,7 +242,7 @@ This table is ingested by the following connectors:
 
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
-| [Anomalous Payload Delivered from ISO files](../content/microsoft-defender-xdr-anomalous-payload-delivered-from-iso-files-14694b88-a6e9-4cd1-9c4a-e382bdd82d8d-9bc45897.md) | `RemoteUrl !startswith "C:"`<br>`RemoteUrl endswith ".lnk"` |
+| [Anomalous Payload Delivered from ISO files](../content/microsoft-defender-xdr-anomalous-payload-delivered-from-iso-files-14694b88-a6e9-4cd1-9c4a-e382bdd82d8d-9bc45897.md) | `ActionType == "BrowserLaunchedToOpenUrl"`<br>`RemoteUrl !startswith "C:"`<br>`RemoteUrl endswith ".lnk"` |
 | [C2-NamedPipe](../content/microsoft-defender-xdr-c2-namedpipe-f78255b6-8f91-4cf3-a25c-e1144b7b5425-80263449.md) | `ActionType == "NamedPipeEvent"` |
 | [Deimos Component Execution](../content/microsoft-defender-xdr-deimos-component-execution-fe9edc77-1b6c-4f1e-a223-64b580b50187-8ca8263a.md) | `ActionType == "AmsiScriptContent"`<br>`AdditionalFields endswith "[mArS.deiMos]::inteRaCt()"`<br>`InitiatingProcessFileName == "powershell.exe"` |
 | [Files Copied to USB Drives](../content/microsoft-defender-xdr-files-copied-to-usb-drives-f350f0e7-0e52-434c-a113-197883219f00-69c4055e.md) |  |
@@ -296,7 +296,7 @@ This table is ingested by the following connectors:
 | [LocalAdminGroupChanges](../content/github-only-localadmingroupchanges-dd2c4f48-b732-4a75-b2c4-b44bacc66d00-632cb4a0.md) | `ActionType == "UserAccountAddedToLocalGroup"`<br>`ActionType contains "UserAccountCreated"`<br>`ActionType contains "UserAccountModified"` |
 | [Map external devices](../content/github-only-map-external-devices-10838671-0c35-4d5b-95f8-06d5b4d5bf61-c41b8511.md) | `ActionType == "PnpDeviceConnected"` |
 | [Map external devices (1)](../content/github-only-map-external-devices-1-a091241a-5df7-497f-b4fa-b36641e7373d-9afa448b.md) | `ActionType == "PnpDeviceConnected"` |
-| [Open email link](../content/github-only-open-email-link-67be3fdd-6942-45f8-8663-d825b61d1ab9-581f8253.md) |  |
+| [Open email link](../content/github-only-open-email-link-67be3fdd-6942-45f8-8663-d825b61d1ab9-581f8253.md) | `ActionType == "BrowserLaunchedToOpenUrl"` |
 | [PUA ThreatName per Computer](../content/github-only-pua-threatname-per-computer-1a954599-aa03-421d-a35f-dbe18859bdd5-f8b0f109.md) | `ActionType == "AntivirusDetection"` |
 | [Pivot from detections to related downloads](../content/github-only-pivot-from-detections-to-related-downloads-351f7035-836c-4f4b-80bb-188220ba9215-f029976d.md) |  |
 | [Possible File Copy to USB Drive](../content/github-only-possible-file-copy-to-usb-drive-34be41b9-eddf-43ca-b208-5b912937f496-537e220c.md) |  |
@@ -310,11 +310,11 @@ This table is ingested by the following connectors:
 | [User navigation to redirected URL](../content/github-only-user-navigation-to-redirected-url-daf19704-a996-4df7-9a0b-3efac47fea5a-b78fb1a5.md) | `ActionType == "BrowserLaunchedToOpenUrl"` |
 | [Web Content Filtering Events](../content/github-only-web-content-filtering-events-7f7a796d-1511-4930-b9da-5971db4352ec-21b59992.md) | `ActionType in "ExploitGuardNetworkProtectionAudited,ExploitGuardNetworkProtectionBlocked"`<br>`ActionType startswith "SmartScreenUrl"` |
 | [Windows filtering events (Firewall)](../content/github-only-windows-filtering-events-firewall-fb02b8f1-1eb9-43f9-b6e6-cca78a323f2b-a1e4e18e.md) | `ActionType in "FirewallInboundConnectionBlocked,FirewallInboundConnectionToAppBlocked,FirewallOutboundConnectionBlocked"` |
-| [anomalous-payload-delivered-from-iso-file](../content/github-only-anomalous-payload-delivered-from-iso-file-3539f855-611c-4787-b8a9-e3437f138805-3eb29c28.md) | `RemoteUrl !startswith "C:"`<br>`RemoteUrl endswith ".lnk"` |
+| [anomalous-payload-delivered-from-iso-file](../content/github-only-anomalous-payload-delivered-from-iso-file-3539f855-611c-4787-b8a9-e3437f138805-3eb29c28.md) | `ActionType == "BrowserLaunchedToOpenUrl"`<br>`RemoteUrl !startswith "C:"`<br>`RemoteUrl endswith ".lnk"` |
 | [c2-lookup-from-nonbrowser[Nobelium]](../content/github-only-c2-lookup-from-nonbrowser[nobelium]-f7dd2c5f-7bb3-4a0a-80a1-45c4d79e4c03-b27a688b.md) | `ActionType == "DnsQueryResponse"`<br>`AdditionalFields has ".avsvmcloud"` |
 | [c2-lookup-response[Nobelium]](../content/github-only-c2-lookup-response[nobelium]-4417c444-6ff7-47db-bde0-b6b9ef1b9080-700dd29f.md) | `ActionType == "DnsQueryResponse"`<br>`AdditionalFields has ".avsvmcloud"` |
 | [deimos-component-execution](../content/github-only-deimos-component-execution-0e86928c-cc9f-494c-a79e-04f647eb5ef8-b6e4ffdf.md) | `ActionType == "AmsiScriptContent"`<br>`AdditionalFields endswith "[mArS.deiMos]::inteRaCt()"`<br>`InitiatingProcessFileName == "powershell.exe"` |
-| [detect-impacket-atexec](../content/github-only-detect-impacket-atexec-75e3a1b2-bd6d-4e79-8c74-85a3bc0b0617-a33eaf14.md) |  |
+| [detect-impacket-atexec](../content/github-only-detect-impacket-atexec-75e3a1b2-bd6d-4e79-8c74-85a3bc0b0617-a33eaf14.md) | `ActionType in "NamedPipeEvent,RegistryKeyCreated"` |
 | [detect-impacket-psexec-module](../content/github-only-detect-impacket-psexec-module-6e6e6486-1bfc-4de0-bcbe-1ed88dfee2a1-ba6e359d.md) |  |
 | [detect-impacket-wmiexec](../content/github-only-detect-impacket-wmiexec-e5c65f1f-2bf8-4b42-af8b-1f6adfeda0cc-f0a94abb.md) |  |
 | [detect-impacket-wmiexec](../content/github-only-detect-impacket-wmiexec-e5c65f1f-2bf8-4b42-af8b-1f6adfeda0cc-32647bb7.md) |  |
@@ -358,15 +358,15 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AttackSurfaceReduction](../content/github-only-attacksurfacereduction-31c2d611.md) | `ActionType startswith "Asr"` |
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) | `ActionType startswith "Asr"` |
-| [ExchangeCompromiseHunting](../content/github-only-exchangecompromisehunting-4fe3c3f0.md) |  |
-| [MicrosoftDefenderForEndPoint](../content/github-only-microsoftdefenderforendpoint-ac005534.md) | `ActionType in "AntivirusDetection,PnpDeviceConnected"`<br>`ActionType endswith "Audited"`<br>`ActionType endswith "Blocked"`<br>`ActionType startswith "Asr"` |
-| [MicrosoftSecurityLicenseUtilization](../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.md) |  |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) | `ActionType contains "ExploitGuardNonMicrosoftSignedBlocked"` |
-| [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) | `ActionType == "KerberosServiceTicketRequested"` |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `ActionType startswith "Asr"` |
+| [Attack Surface Reduction Dashboard](../content/github-only-attack-surface-reduction-dashboard-2914c74e.md) | `ActionType startswith "Asr"` |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) | `ActionType startswith "Asr"` |
+| [Exchange Compromise Hunting](../content/github-only-exchange-compromise-hunting-5788af99.md) |  |
+| [Microsoft Defender For EndPoint](../content/github-only-microsoft-defender-for-endpoint-03b9463c.md) | `ActionType in "AntivirusDetection,PnpDeviceConnected"`<br>`ActionType endswith "Audited"`<br>`ActionType endswith "Blocked"`<br>`ActionType startswith "Asr"` |
+| [Microsoft Security Feature & Telemetry Utilization](../content/github-only-microsoft-security-feature-&-telemetry-utilization-6e7bf37f.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) | `ActionType contains "ExploitGuardNonMicrosoftSignedBlocked"` |
+| [Workspace Usage Report](../content/github-only-workspace-usage-report-bc24c7df.md) | `ActionType == "KerberosServiceTicketRequested"` |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) | `ActionType startswith "Asr"` |
 
 ### Defender Workbooks (4)
 
@@ -376,13 +376,13 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
 
-**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):** `ActionType in "FileCreated,UsbDriveMounted"`
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):** `ActionType in "Add member to role,Add user,FileCreated,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user,UsbDriveMounted"`
 
 | Content Item |
 |:-------------|
 | [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AntivirusDetection,PnpDeviceConnected"`<br>`ActionType endswith "Audited"`<br>`ActionType endswith "Blocked"`<br>`ActionType startswith "Asr"`
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AntivirusDetection,FileCreated,PnpDeviceConnected,UsbDriveMounted"`<br>`ActionType endswith "Audited"`<br>`ActionType endswith "Blocked"`<br>`ActionType startswith "Asr"`
 
 | Content Item |
 |:-------------|
@@ -394,28 +394,28 @@ This table is ingested by the following connectors:
 |:-------------|
 | [Attack Surface Reduction Dashboard](../content/soc-handbook-attack-surface-reduction-dashboard-0583c5eb-7654-52fd-a337-5b10b9b53e82-3276452f.md) |
 
-## Selection Criteria Summary (43 criteria, 69 total references)
+## Selection Criteria Summary (48 criteria, 77 total references)
 
-References by type: 0 connectors, 69 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 77 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `ActionType startswith "Asr"` | - | 6 | - | - | **6** |
 | `ActionType == "PowerShellCommand"` | - | 5 | - | - | **5** |
 | `ActionType == "NamedPipeEvent"` | - | 4 | - | - | **4** |
 | `ActionType == "UserAccountAddedToLocalGroup"`<br>`ActionType contains "UserAccountCreated"`<br>`ActionType contains "UserAccountModified"` | - | 3 | - | - | **3** |
 | `ActionType == "AmsiScriptContent"`<br>`AdditionalFields endswith "[mArS.deiMos]::inteRaCt()"`<br>`InitiatingProcessFileName == "powershell.exe"` | - | 3 | - | - | **3** |
 | `ActionType == "PowerShellCommand"`<br>`AdditionalFields == "{\"` | - | 3 | - | - | **3** |
-| `ActionType startswith "Asr"` | - | 3 | - | - | **3** |
-| `RemoteUrl !startswith "C:"`<br>`RemoteUrl endswith ".lnk"` | - | 2 | - | - | **2** |
+| `ActionType == "BrowserLaunchedToOpenUrl"`<br>`RemoteUrl !startswith "C:"`<br>`RemoteUrl endswith ".lnk"` | - | 2 | - | - | **2** |
 | `ActionType == "ScheduledTaskCreated"`<br>`InitiatingProcessAccountSid != "S-1-5-18"` | - | 2 | - | - | **2** |
 | `ActionType == "DnsQueryResponse"`<br>`AdditionalFields has ".avsvmcloud"` | - | 2 | - | - | **2** |
+| `ActionType == "BrowserLaunchedToOpenUrl"` | - | 2 | - | - | **2** |
 | `ActionType == "PnpDeviceConnected"` | - | 2 | - | - | **2** |
 | `ActionType == "UserAccountCreated"` | - | 2 | - | - | **2** |
 | `ActionType == "DeviceBootAttestationInfo"` | - | 2 | - | - | **2** |
 | `ActionType == "AntivirusDetection"` | - | 2 | - | - | **2** |
 | `ActionType == "AsrOfficeChildProcessBlocked"` | - | 2 | - | - | **2** |
 | `ActionType startswith "ControlledFolderAccess"` | - | 2 | - | - | **2** |
-| `ActionType in "FileCreated,UsbDriveMounted"` | - | 2 | - | - | **2** |
 | `ActionType in "AntivirusDetection,PnpDeviceConnected"`<br>`ActionType endswith "Audited"`<br>`ActionType endswith "Blocked"`<br>`ActionType startswith "Asr"` | - | 2 | - | - | **2** |
 | `ActionType contains "Office"` | - | 1 | - | - | **1** |
 | `ActionType in "CreateRemoteThreadApiCall,QueueUserApcRemoteApiCall,SetThreadContextRemoteApiCall"`<br>`InitiatingProcessCommandLine !contains "/dde"`<br>`InitiatingProcessCommandLine has_any ".doc"`<br>`InitiatingProcessCommandLine has_any ".docx"`<br>`InitiatingProcessFileName in "excel.exe,powerpnt.exe,winword.exe"` | - | 1 | - | - | **1** |
@@ -427,8 +427,8 @@ References by type: 0 connectors, 69 content items, 0 ASIM parsers, 0 other pars
 | `ActionType in "PnpDeviceAllowed,PnpDeviceBlocked"` | - | 1 | - | - | **1** |
 | `ActionType == "FileCreated"`<br>`ActionType contains "USB"` | - | 1 | - | - | **1** |
 | `ActionType contains "USB"` | - | 1 | - | - | **1** |
+| `ActionType in "NamedPipeEvent,RegistryKeyCreated"` | - | 1 | - | - | **1** |
 | `ActionType startswith "ScreenshotTaken"` | - | 1 | - | - | **1** |
-| `ActionType == "BrowserLaunchedToOpenUrl"` | - | 1 | - | - | **1** |
 | `AccountName != "administrator"`<br>`AccountName endswith "or"`<br>`AccountName startswith "ad"`<br>`ActionType == "UserAccountCreated"` | - | 1 | - | - | **1** |
 | `ActionType == "WmiBindEventFilterToConsumer"`<br>`AdditionalFields contains "ActiveScriptEventConsumer"` | - | 1 | - | - | **1** |
 | `ActionType in "AntivirusDetection,PnpDeviceConnected"` | - | 1 | - | - | **1** |
@@ -443,7 +443,12 @@ References by type: 0 connectors, 69 content items, 0 ASIM parsers, 0 other pars
 | `ActionType in "FirewallInboundConnectionBlocked,FirewallInboundConnectionToAppBlocked,FirewallOutboundConnectionBlocked"` | - | 1 | - | - | **1** |
 | `ActionType has_any "AsrRansomwareAudited,AsrRansomwareBlocked"` | - | 1 | - | - | **1** |
 | `ActionType in "ExploitGuardNetworkProtectionAudited,ExploitGuardNetworkProtectionBlocked"`<br>`ActionType startswith "SmartScreenUrl"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **69** | **0** | **0** | **69** |
+| `ActionType in "FileCreated,UsbDriveMounted"` | - | 1 | - | - | **1** |
+| `ActionType contains "ExploitGuardNonMicrosoftSignedBlocked"` | - | 1 | - | - | **1** |
+| `ActionType == "KerberosServiceTicketRequested"` | - | 1 | - | - | **1** |
+| `ActionType in "Add member to role,Add user,FileCreated,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user,UsbDriveMounted"` | - | 1 | - | - | **1** |
+| `ActionType in "AntivirusDetection,FileCreated,PnpDeviceConnected,UsbDriveMounted"`<br>`ActionType endswith "Audited"`<br>`ActionType endswith "Blocked"`<br>`ActionType startswith "Asr"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **77** | **0** | **0** | **77** |
 
 ### AccountName
 
@@ -457,19 +462,20 @@ References by type: 0 connectors, 69 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `startswith Asr` | - | 11 | - | - | **11** |
 | `PowerShellCommand` | - | 8 | - | - | **8** |
-| `startswith Asr` | - | 7 | - | - | **7** |
-| `PnpDeviceConnected` | - | 5 | - | - | **5** |
-| `AntivirusDetection` | - | 5 | - | - | **5** |
-| `endswith Audited` | - | 5 | - | - | **5** |
-| `NamedPipeEvent` | - | 4 | - | - | **4** |
-| `FileCreated` | - | 4 | - | - | **4** |
-| `endswith Blocked` | - | 4 | - | - | **4** |
+| `PnpDeviceConnected` | - | 6 | - | - | **6** |
+| `AntivirusDetection` | - | 6 | - | - | **6** |
+| `endswith Audited` | - | 6 | - | - | **6** |
+| `NamedPipeEvent` | - | 5 | - | - | **5** |
+| `FileCreated` | - | 5 | - | - | **5** |
+| `endswith Blocked` | - | 5 | - | - | **5** |
+| `UsbDriveMounted` | - | 4 | - | - | **4** |
+| `BrowserLaunchedToOpenUrl` | - | 4 | - | - | **4** |
 | `UserAccountAddedToLocalGroup` | - | 3 | - | - | **3** |
 | `contains UserAccountCreated` | - | 3 | - | - | **3** |
 | `contains UserAccountModified` | - | 3 | - | - | **3** |
 | `AmsiScriptContent` | - | 3 | - | - | **3** |
-| `UsbDriveMounted` | - | 3 | - | - | **3** |
 | `AsrOfficeChildProcessBlocked` | - | 3 | - | - | **3** |
 | `UserAccountCreated` | - | 3 | - | - | **3** |
 | `ScheduledTaskCreated` | - | 2 | - | - | **2** |
@@ -507,8 +513,8 @@ References by type: 0 connectors, 69 content items, 0 ASIM parsers, 0 other pars
 | `AntivirusScanCompleted` | - | 1 | - | - | **1** |
 | `PnpDeviceAllowed` | - | 1 | - | - | **1** |
 | `PnpDeviceBlocked` | - | 1 | - | - | **1** |
+| `RegistryKeyCreated` | - | 1 | - | - | **1** |
 | `startswith ScreenshotTaken` | - | 1 | - | - | **1** |
-| `BrowserLaunchedToOpenUrl` | - | 1 | - | - | **1** |
 | `WmiBindEventFilterToConsumer` | - | 1 | - | - | **1** |
 | `contains ControlledFolderAccess` | - | 1 | - | - | **1** |
 | `SmartScreenAppWarning` | - | 1 | - | - | **1** |
@@ -520,6 +526,16 @@ References by type: 0 connectors, 69 content items, 0 ASIM parsers, 0 other pars
 | `has_any AsrRansomwareBlocked` | - | 1 | - | - | **1** |
 | `ExploitGuardNetworkProtectionAudited` | - | 1 | - | - | **1** |
 | `startswith SmartScreenUrl` | - | 1 | - | - | **1** |
+| `contains ExploitGuardNonMicrosoftSignedBlocked` | - | 1 | - | - | **1** |
+| `KerberosServiceTicketRequested` | - | 1 | - | - | **1** |
+| `Add member to role` | - | 1 | - | - | **1** |
+| `Add user` | - | 1 | - | - | **1** |
+| `InteractiveLogon` | - | 1 | - | - | **1** |
+| `RemoteInteractiveLogon` | - | 1 | - | - | **1** |
+| `Reset user password` | - | 1 | - | - | **1** |
+| `ResourceAccess` | - | 1 | - | - | **1** |
+| `Sign-in` | - | 1 | - | - | **1** |
+| `Update user` | - | 1 | - | - | **1** |
 
 ### AdditionalFields
 

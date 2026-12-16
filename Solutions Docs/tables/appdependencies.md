@@ -21,16 +21,18 @@ Reference for AppDependencies table in Azure Monitor Logs.
 
 - [Schema](#schema)
 - [Schema References](#schema-references)
+- [Solutions](#solutions)
+- [Content Items](#content-items-using-this-table)
 - [Resource Types](#resource-types)
 
-## Schema (43 columns)
+## Schema (42 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/appdependencies)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AppRoleInstance | string | Role instance of the application. |
@@ -51,7 +53,6 @@ Reference for AppDependencies table in Azure Monitor Logs.
 | IKey | string | Instrumentation key of the Azure resource. |
 | ItemCount | int | Number of telemetry items represented by a single sample item. |
 | Measurements | dynamic | Application-defined measurements. |
-| Name | string | Dependency name, such as an URI query without parameters or a SQL server table name. |
 | OperationId | string | Application-defined operation ID. |
 | OperationName | string | Application-defined name of the overall operation. The OperationName values typically match the Name values for AppRequests. |
 | ParentId | string | ID of the parent operation. |
@@ -62,7 +63,7 @@ Reference for AppDependencies table in Azure Monitor Logs.
 | ResultCode | string | Result code returned to the application by the dependency call. |
 | SDKVersion | string | Version of the SDK used by the application to generate this telemetry item. |
 | SessionId | string | Application-defined session ID. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | Success | bool | Indicates whether the dependency call completed successfully. |
 | SyntheticSource | string | Synthetic source of the operation. |
 | Target | string | Target of a dependency call, such as a Web or a SQL server name. |
@@ -79,7 +80,31 @@ Official Microsoft Learn documentation for field/column information:
 
 - [AppDependencies Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/appdependencies)
 
+## Solutions (1)
+
+This table is used by the following solutions:
+
+- [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md)
+
 ---
+
+## Content Items Using This Table (2)
+
+### Analytic Rules (1)
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSA - key-shaped secret written to your logs](../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secret-written-to-your-logs-67dbf549-159a-45b8-bbec-ab719f890544-819a4759.md) |  |
+
+### Hunting Queries (1)
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSA - key-shaped secrets already in your logs (30-day sweep)](../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secrets-already-in-your-logs-30-day-sweep-9eb2060f-fcd7-4e1e-b779-07a69e7a458c-0dd6ba9f.md) |  |
 
 ## Resource Types
 

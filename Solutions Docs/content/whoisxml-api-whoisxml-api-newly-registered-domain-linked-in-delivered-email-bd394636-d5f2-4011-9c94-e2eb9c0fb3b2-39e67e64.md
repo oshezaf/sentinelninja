@@ -40,7 +40,7 @@ This content item queries data from the following tables:
 |:------|:---------------:|:-------------:|:---------:|
 | [`EmailEvents`](../tables/emailevents.md) | ✓ | ✗ | ✓ |
 | [`EmailUrlInfo`](../tables/emailurlinfo.md) | ✓ | ✗ | ✓ |
-| [`WhoisXMLNRD_CL`](../tables/whoisxmlnrd-cl.md) | ✗ | ✓ | ✗ |
+| [`WhoisXMLNRD_CL`](../tables/whoisxmlnrd-cl.md) | ? | ✓ | ? |
 
 ---
 

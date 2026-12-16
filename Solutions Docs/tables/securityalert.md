@@ -34,7 +34,7 @@ Reference for SecurityAlert table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AlertLink | string |  |
 | AlertName | string |  |
 | AlertSeverity | string |  |
@@ -80,7 +80,7 @@ Official Microsoft Learn documentation for field/column information:
 
 📖 **Related Documentation:** [Security alert schema reference](https://learn.microsoft.com/azure/sentinel/security-alert-schema) - Describes the SecurityAlert table schema and field definitions
 
-## Solutions (56)
+## Solutions (57)
 
 This table is used by the following solutions:
 
@@ -98,6 +98,7 @@ This table is used by the following solutions:
 - [DORA Compliance](../solutions/dora-compliance.md)
 - [DPDP Compliance](../solutions/dpdp-compliance.md)
 - [Dragos](../solutions/dragos.md)
+- [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md)
 - [Dynatrace](../solutions/dynatrace.md)
 - [Elliot by Vision](../solutions/elliot-by-vision.md)
 - [ExtraHop](../solutions/extrahop.md)
@@ -143,7 +144,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (222)
+## Content Items Using This Table (220)
 
 ### Analytic Rules (63)
 
@@ -435,7 +436,7 @@ This table is used by the following solutions:
 | [Storage Alerts Correlation with CommonSecurityLogs & AuditLogs](../content/github-only-storage-alerts-correlation-with-commonsecuritylogs-&-auditlogs-860a8df2-8d19-4c60-bf61-de1c02422797-30bd1fb3.md) | `AlertName has_any "Access from  a suspicious IP to a storage file share"` |
 | [Unfamiliar Signin Correlation with AzurePortal Signin Attempts and AuditLogs](../content/github-only-unfamiliar-signin-correlation-with-azureportal-signin-attempts-and-auditlogs-6962473c-bcb8-421d-a0db-826078cad280-15192c3c.md) | `AlertName == "Unfamiliar sign-in properties"` |
 
-### Workbooks (78)
+### Workbooks (76)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
 
@@ -502,6 +503,12 @@ This table is used by the following solutions:
 | Workbook |
 |:-------------|
 | [DPDPCompliance](../content/dpdp-compliance-dpdpcompliance-18571e87.md) |
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSAThreatIntelligence](../content/dugganusa-threat-intelligence-dugganusathreatintelligence-9990ae2d.md) |  |
 
 **In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
 
@@ -686,34 +693,31 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [ASC-ComplianceandProtection](../content/github-only-asc-complianceandprotection-70588a9c.md) |  |
-| [AdvancedWorkbookConcepts](../content/github-only-advancedworkbookconcepts-3495e806.md) |  |
-| [AksSecurity](../content/github-only-akssecurity-918bcecd.md) | `AlertType in "K8S_ClusterAdminBinding,K8S_MaliciousContainerExec,K8S_PrivilegedContainer,K8S_SensitiveMount"`<br>`AlertType startswith "K8S_"` |
-| [AnalyticsEfficiency](../content/github-only-analyticsefficiency-b881d5ae.md) | `ProductName == "Azure Sentinel"` |
-| [AnomalyData](../content/github-only-anomalydata-27a3f7c6.md) |  |
-| [AzureKeyVaultWorkbook](../content/github-only-azurekeyvaultworkbook-81485e59.md) | `AlertType startswith "KV_"` |
-| [AzureSentinelSecurityAlerts](../content/github-only-azuresentinelsecurityalerts-60128b78.md) |  |
-| [DSTIMWorkbook](../content/github-only-dstimworkbook-062fa645.md) |  |
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) | `AlertName contains "unsanctioned"`<br>`ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` |
-| [ExchangeCompromiseHunting](../content/github-only-exchangecompromisehunting-4fe3c3f0.md) |  |
-| [IOT_Alerts](../content/github-only-iot-alerts-e63618f3.md) | `AlertSeverity in "High,Low,Medium"`<br>`ProductName == "Azure Security Center for IoT"` |
-| [IntsightsIOCWorkbook](../content/github-only-intsightsiocworkbook-88f7baed.md) |  |
-| [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) |  |
-| [MITREAttack](../content/github-only-mitreattack-27c36827.md) |  |
-| [MicrosoftCloudAppSecurity](../content/github-only-microsoftcloudappsecurity-2887ca06.md) | `AlertType contains "DISCOVERY"`<br>`ProductName == "Microsoft Cloud App Security"` |
-| [MicrosoftSecurityLicenseUtilization](../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.md) |  |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) | `DisplayName has "Playbooks health"` |
-| [OptimizationWorkbook](../content/github-only-optimizationworkbook-7387c8bb.md) |  |
-| [PhishingAnalysis](../content/github-only-phishinganalysis-8b6323cf.md) |  |
-| [PolySwarmStatus](../content/github-only-polyswarmstatus-e3dff4dd.md) |  |
-| [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
-| [Sentinel_Central](../content/github-only-sentinel-central-2a36f7ae.md) | `DisplayName has "Incident"`<br>`DisplayName has "Investigation"`<br>`DisplayName has "Security operations efficiency"` |
-| [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) | `ProviderName in "Azure Security Center,MDATP"` |
-| [ThreatIntelligence](../content/github-only-threatintelligence-250cda74.md) |  |
-| [UserEntityBehaviorAnalytics](../content/github-only-userentitybehavioranalytics-2c986bb5.md) |  |
-| [VisualizationDemo](../content/github-only-visualizationdemo-12456b23.md) |  |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `AlertName contains "unsanctioned"`<br>`ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` |
-| [microsoftdefenderforidentity](../content/github-only-microsoftdefenderforidentity-215ba93a.md) |  |
+| [ASC Compliance and Protection](../content/github-only-asc-compliance-and-protection-5bbbcf96.md) |  |
+| [Advanced Workbook Concepts](../content/github-only-advanced-workbook-concepts-92a4c50b.md) |  |
+| [Analytics Efficiency](../content/github-only-analytics-efficiency-83fc3cb8.md) | `ProductName == "Azure Sentinel"` |
+| [Azure Defender for IoT Alerts](../content/github-only-azure-defender-for-iot-alerts-c6b166a9.md) | `AlertSeverity in "High,Low,Medium"`<br>`ProductName == "Azure Security Center for IoT"` |
+| [Azure Key Vault Security](../content/github-only-azure-key-vault-security-eec4c183.md) | `AlertType startswith "KV_"` |
+| [Azure Kubernetes Service (AKS) Security](../content/github-only-azure-kubernetes-service-aks-security-2d24da9b.md) | `AlertType in "K8S_ClusterAdminBinding,K8S_MaliciousContainerExec,K8S_PrivilegedContainer,K8S_SensitiveMount"`<br>`AlertType startswith "K8S_"` |
+| [Data Security - Sensitive Data Impact Assessment](../content/github-only-data-security-sensitive-data-impact-assessment-30fa7d6b.md) |  |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) | `AlertName contains "unsanctioned"`<br>`ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` |
+| [Exchange Compromise Hunting](../content/github-only-exchange-compromise-hunting-5788af99.md) |  |
+| [IntSights IOC Workbook](../content/github-only-intsights-ioc-workbook-717ee099.md) |  |
+| [Investigation Insights](../content/github-only-investigation-insights-d9dbec57.md) |  |
+| [MITRE ATT&CK Workbook](../content/github-only-mitre-att&ck-workbook-48bd004b.md) |  |
+| [Microsoft Cloud App Security - discovery logs](../content/github-only-microsoft-cloud-app-security-discovery-logs-9470c760.md) | `AlertType contains "DISCOVERY"`<br>`ProductName == "Microsoft Cloud App Security"` |
+| [Microsoft Security Feature & Telemetry Utilization](../content/github-only-microsoft-security-feature-&-telemetry-utilization-6e7bf37f.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) | `DisplayName has "Playbooks health"` |
+| [Microsoft Sentinel Optimization Workbook](../content/github-only-microsoft-sentinel-optimization-workbook-4f8d9513.md) |  |
+| [Phishing Analysis](../content/github-only-phishing-analysis-655c2f62.md) |  |
+| [Security Alerts](../content/github-only-security-alerts-e74eb479.md) |  |
+| [Sentinel Central](../content/github-only-sentinel-central-1e8e85ae.md) | `DisplayName has "Incident"`<br>`DisplayName has "Investigation"`<br>`DisplayName has "Security operations efficiency"` |
+| [Sentinel Workspace Recon Tools](../content/github-only-sentinel-workspace-recon-tools-a6023dc5.md) |  |
+| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) | `ProviderName in "Azure Security Center,MDATP"` |
+| [Threat Intelligence](../content/github-only-threat-intelligence-f4adda0b.md) |  |
+| [User And Entity Behavior Analytics](../content/github-only-user-and-entity-behavior-analytics-9461c470.md) |  |
+| [Visualizations Demo](../content/github-only-visualizations-demo-898ffe77.md) |  |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) | `AlertName contains "unsanctioned"`<br>`ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` |
 
 ### Defender Workbooks (17)
 
@@ -825,9 +829,9 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/securityinsights`
 
-## Selection Criteria Summary (49 criteria, 82 total references)
+## Selection Criteria Summary (54 criteria, 92 total references)
 
-References by type: 0 connectors, 82 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 92 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -838,17 +842,20 @@ References by type: 0 connectors, 82 content items, 0 ASIM parsers, 0 other pars
 | `ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` | - | 4 | - | - | **4** |
 | `AlertName startswith "Vision"` | - | 3 | - | - | **3** |
 | `ProductName == "Microsoft 365 Insider Risk Management"` | - | 3 | - | - | **3** |
+| `AlertType startswith "KV_"` | - | 3 | - | - | **3** |
+| `ProductName == "Azure Sentinel"` | - | 3 | - | - | **3** |
 | `Entities has "Type"` | - | 2 | - | - | **2** |
 | `ProductName !in "Azure Sentinel"` | - | 2 | - | - | **2** |
 | `AlertName in "Multiple failed user log on attempts to an app,Password Spray"`<br>`ProductName in "Azure Active Directory Identity Protection,Microsoft Cloud App Security"` | - | 2 | - | - | **2** |
 | `AlertSeverity == "High"`<br>`ProductName in "Azure Active Directory,Azure Active Directory Identity Protection,Microsoft 365 Defender,Microsoft Cloud App Security,Microsoft Defender ATP,Microsoft Defender Advanced Threat Protection"`<br>`Tactics in "CredentialAccess,InitialAccess"` | - | 2 | - | - | **2** |
-| `AlertType startswith "KV_"` | - | 2 | - | - | **2** |
+| `AlertType in "K8S_ClusterAdminBinding,K8S_MaliciousContainerExec,K8S_PrivilegedContainer,K8S_SensitiveMount"`<br>`AlertType startswith "K8S_"` | - | 2 | - | - | **2** |
 | `ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management,Microsoft Defender Advanced Threat Protection"` | - | 2 | - | - | **2** |
 | `AlertName has_any "Backup Failure"`<br>`AlertName has_any "Blocked"`<br>`AlertName has_any "Compliance Violation"`<br>`AlertName has_any "Credential Access"`<br>`AlertName has_any "Data Exfiltration"`<br>`AlertName has_any "Incident Reported"`<br>`AlertName has_any "Malware"`<br>`AlertName has_any "Policy Change"`<br>`AlertName has_any "Service Outage"`<br>`AlertName has_any "Suspicious Login"`<br>`AlertName has_any "TLPT"`<br>`AlertName has_any "Third-Party"`<br>`AlertName has_any "Threat Intelligence"`<br>`AlertName has_any "Unauthorized Access"`<br>`AlertName has_any "Vulnerability Exploitation"` | - | 2 | - | - | **2** |
 | `AlertName contains "PII"`<br>`AlertName contains "anomal"`<br>`AlertName contains "confidential"`<br>`AlertName contains "data"`<br>`AlertName contains "fusion"`<br>`AlertName contains "intellectual"`<br>`AlertName contains "leak"`<br>`AlertName contains "sensitive"`<br>`AlertName contains "spill"`<br>`AlertName contains "steal"`<br>`AlertName contains "theft"`<br>`ProductName == "Microsoft 365 Insider Risk Management"`<br>`Tactics contains "exfil"` | - | 2 | - | - | **2** |
 | `Entities has "SAP BTP"` | - | 2 | - | - | **2** |
-| `ProductName == "Azure Sentinel"` | - | 2 | - | - | **2** |
+| `DisplayName has "Incident"`<br>`DisplayName has "Investigation"`<br>`DisplayName has "Security operations efficiency"` | - | 2 | - | - | **2** |
 | `AlertName contains "mal"`<br>`Entities contains "Fail"`<br>`Entities contains "inbound"`<br>`Entities contains "outbound"`<br>`ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` | - | 2 | - | - | **2** |
+| `AlertName contains "unsanctioned"`<br>`ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` | - | 2 | - | - | **2** |
 | `AlertName == "Suspicion of Denial Of Service Attack"`<br>`ProviderName == "IoTSecurity"` | - | 1 | - | - | **1** |
 | `AlertName in "Excessive Login Attempts,Excessive Number of Sessions,Excessive SMB login attempts,Password Guessing Attempt Detected"`<br>`ProviderName == "IoTSecurity"` | - | 1 | - | - | **1** |
 | `AlertName has_any "Beckhoff Software Changed"`<br>`ProviderName == "IoTSecurity"` | - | 1 | - | - | **1** |
@@ -872,15 +879,17 @@ References by type: 0 connectors, 82 content items, 0 ASIM parsers, 0 other pars
 | `AlertName has_any "Access from  a suspicious IP to a storage file share"` | - | 1 | - | - | **1** |
 | `DisplayName has_any "Potential malware uploaded to a storage blob container"` | - | 1 | - | - | **1** |
 | `AlertName == "Unfamiliar sign-in properties"` | - | 1 | - | - | **1** |
-| `AlertType in "K8S_ClusterAdminBinding,K8S_MaliciousContainerExec,K8S_PrivilegedContainer,K8S_SensitiveMount"`<br>`AlertType startswith "K8S_"` | - | 1 | - | - | **1** |
 | `AlertType startswith "SQL."`<br>`AlertType startswith "SQl."` | - | 1 | - | - | **1** |
 | `AlertName contains "auth"`<br>`AlertName contains "cert"`<br>`AlertName contains "cred"`<br>`AlertName contains "password"`<br>`AlertName contains "secret"` | - | 1 | - | - | **1** |
 | `ProductName == "ExtraHop"` | - | 1 | - | - | **1** |
 | `AlertName !has "not blocked within"`<br>`AlertName !startswith "Malanta feed:"`<br>`AlertName startswith "Malanta"` | - | 1 | - | - | **1** |
 | `AlertType has "DISCOVERY"`<br>`ProductName == "Microsoft Cloud App Security"` | - | 1 | - | - | **1** |
-| `DisplayName has "Incident"`<br>`DisplayName has "Investigation"`<br>`DisplayName has "Security operations efficiency"` | - | 1 | - | - | **1** |
 | `AlertName has "VPN"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **82** | **0** | **0** | **82** |
+| `AlertSeverity in "High,Low,Medium"`<br>`ProductName == "Azure Security Center for IoT"` | - | 1 | - | - | **1** |
+| `AlertType contains "DISCOVERY"`<br>`ProductName == "Microsoft Cloud App Security"` | - | 1 | - | - | **1** |
+| `DisplayName has "Playbooks health"` | - | 1 | - | - | **1** |
+| `ProviderName in "Azure Security Center,MDATP"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **92** | **0** | **0** | **92** |
 
 ### AlertName
 
@@ -918,6 +927,7 @@ References by type: 0 connectors, 82 content items, 0 ASIM parsers, 0 other pars
 | `contains data` | - | 2 | - | - | **2** |
 | `contains fusion` | - | 2 | - | - | **2** |
 | `contains mal` | - | 2 | - | - | **2** |
+| `contains unsanctioned` | - | 2 | - | - | **2** |
 | `Suspicion of Denial Of Service Attack` | - | 1 | - | - | **1** |
 | `Excessive Login Attempts` | - | 1 | - | - | **1** |
 | `Excessive Number of Sessions` | - | 1 | - | - | **1** |
@@ -956,31 +966,35 @@ References by type: 0 connectors, 82 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `High` | - | 3 | - | - | **3** |
+| `High` | - | 4 | - | - | **4** |
 | `has_any Medium` | - | 1 | - | - | **1** |
+| `Low` | - | 1 | - | - | **1** |
+| `Medium` | - | 1 | - | - | **1** |
 
 ### AlertType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `startswith KV_` | - | 2 | - | - | **2** |
-| `K8S_ClusterAdminBinding` | - | 1 | - | - | **1** |
-| `K8S_MaliciousContainerExec` | - | 1 | - | - | **1** |
-| `K8S_PrivilegedContainer` | - | 1 | - | - | **1** |
-| `K8S_SensitiveMount` | - | 1 | - | - | **1** |
-| `startswith K8S_` | - | 1 | - | - | **1** |
+| `startswith KV_` | - | 3 | - | - | **3** |
+| `K8S_ClusterAdminBinding` | - | 2 | - | - | **2** |
+| `K8S_MaliciousContainerExec` | - | 2 | - | - | **2** |
+| `K8S_PrivilegedContainer` | - | 2 | - | - | **2** |
+| `K8S_SensitiveMount` | - | 2 | - | - | **2** |
+| `startswith K8S_` | - | 2 | - | - | **2** |
 | `startswith SQL.` | - | 1 | - | - | **1** |
 | `startswith SQl.` | - | 1 | - | - | **1** |
 | `has DISCOVERY` | - | 1 | - | - | **1** |
+| `contains DISCOVERY` | - | 1 | - | - | **1** |
 
 ### DisplayName
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `has Incident` | - | 2 | - | - | **2** |
+| `has Investigation` | - | 2 | - | - | **2** |
+| `has Security operations efficiency` | - | 2 | - | - | **2** |
 | `has_any Potential malware uploaded to a storage blob container` | - | 1 | - | - | **1** |
-| `has Incident` | - | 1 | - | - | **1** |
-| `has Investigation` | - | 1 | - | - | **1** |
-| `has Security operations efficiency` | - | 1 | - | - | **1** |
+| `has Playbooks health` | - | 1 | - | - | **1** |
 
 ### Entities
 
@@ -996,16 +1010,16 @@ References by type: 0 connectors, 82 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Azure Active Directory Identity Protection` | - | 14 | - | - | **14** |
-| `Microsoft 365 Insider Risk Management` | - | 13 | - | - | **13** |
-| `Azure Security Center for IoT` | - | 8 | - | - | **8** |
-| `Microsoft Cloud App Security` | - | 6 | - | - | **6** |
+| `Azure Active Directory Identity Protection` | - | 16 | - | - | **16** |
+| `Microsoft 365 Insider Risk Management` | - | 15 | - | - | **15** |
+| `Azure Security Center for IoT` | - | 11 | - | - | **11** |
+| `Microsoft Cloud App Security` | - | 7 | - | - | **7** |
 | `Microsoft Defender Advanced Threat Protection` | - | 6 | - | - | **6** |
 | `Azure Active Directory` | - | 3 | - | - | **3** |
 | `Microsoft 365 Defender` | - | 3 | - | - | **3** |
 | `Microsoft Defender ATP` | - | 3 | - | - | **3** |
+| `Azure Sentinel` | - | 3 | - | - | **3** |
 | `!= Azure Sentinel` | - | 2 | - | - | **2** |
-| `Azure Sentinel` | - | 2 | - | - | **2** |
 | `has Azure Active Directory Identity Protection` | - | 1 | - | - | **1** |
 | `ExtraHop` | - | 1 | - | - | **1** |
 
@@ -1014,10 +1028,11 @@ References by type: 0 connectors, 82 content items, 0 ASIM parsers, 0 other pars
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `IoTSecurity` | - | 15 | - | - | **15** |
-| `MDATP` | - | 6 | - | - | **6** |
+| `MDATP` | - | 7 | - | - | **7** |
 | `IPC` | - | 5 | - | - | **5** |
 | `OATP` | - | 1 | - | - | **1** |
 | `Office 365 Advanced Threat Protection` | - | 1 | - | - | **1** |
+| `Azure Security Center` | - | 1 | - | - | **1** |
 
 ### Tactics
 

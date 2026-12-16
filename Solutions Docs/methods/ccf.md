@@ -19,9 +19,9 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | Metric | Count |
 |:-------|------:|
 | Total Connectors | **274** |
-| Active | 232 |
+| Active | 233 |
 | Deprecated 🚫 | 5 |
-| Unpublished ⚠️ | 37 |
+| Unpublished ⚠️ | 36 |
 
 ## Connectors Using This Method
 
@@ -250,7 +250,7 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | [TacitRed Compromised Credentials](../connectors/tacitredthreatintel.md) ⚠️ 🔶 | TacitRed | 1 | [TacitRedThreatIntelligence](../solutions/tacitredthreatintelligence.md) |
 | [Tailscale Premium (CCF)](../connectors/tailscalepremiumccf.md) ⚠️ | Community | 9 | [Tailscale (CCF)](../solutions/tailscale-ccf.md) |
 | [Tailscale Standard (CCF)](../connectors/tailscaleccf.md) ⚠️ | Community | 7 | [Tailscale (CCF)](../solutions/tailscale-ccf.md) |
-| [TAJ APPS Android C2 Feed](../connectors/tajappsandroidc2feedccfdefinition.md) ⚠️ | TAJ APPS | 2 | [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
+| [TAJ APPS Android C2 Feed](../connectors/tajappsandroidc2feedccfdefinition.md) | TAJ APPS | 2 | [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md) |
 | [TheHive (via Codeless Connector Framework)](../connectors/thehiveconnector.md) | TheHive | 1 | [TheHive](../solutions/thehive.md) |
 | [Thinkst Canary](../connectors/thinkstcanary.md) | Thinkst Engineering | 1 | [ThinkstCanary](../solutions/thinkstcanary.md) |
 | [Transmit Security Data Connector (via Codeless Connector Framework)](../connectors/transmitsecurityconnectordefinition.md) | Transmit Security | 1 | [TransmitSecurity](../solutions/transmitsecurity.md) |

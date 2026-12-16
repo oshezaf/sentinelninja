@@ -32,7 +32,7 @@ Behaviors from Microsoft Defender for Cloud Apps (not available for GCC) and Use
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AccountObjectId | string | Unique identifier for the account in Azure AD. |
 | AccountUpn | string | User principal name (UPN) of the account. |
 | ActionType | string | Type of activity that triggered the event. Associated with specific MITRE ATT&CK techniques. |
@@ -46,7 +46,7 @@ Behaviors from Microsoft Defender for Cloud Apps (not available for GCC) and Use
 | DeviceId | string | Unique identifier for the device in the service. |
 | EndTime | datetime | Date and time of the last activity related to the behavior. |
 | ServiceSource | string | Product or service that provided the alert information. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | StartTime | datetime | Date and time of the first activity related to the behavior. |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Date and time when the record was generated. |

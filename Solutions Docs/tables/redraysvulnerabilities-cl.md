@@ -82,7 +82,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (3)
+## Content Items Using This Table (2)
 
 ### Analytic Rules (1)
 
@@ -92,19 +92,13 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [RedRays - Vulnerability Assessment](../content/redrays-sap-security-findings-redrays-vulnerability-assessment-2b92972c-29d5-58f8-9452-b0a723672183-5b026c91.md) |  |
 
-### Workbooks (2)
+### Workbooks (1)
 
 **In solution [RedRays SAP Security Findings](../solutions/redrays-sap-security-findings.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [RedRaysSAPSecurityFindings](../content/redrays-sap-security-findings-redrayssapsecurityfindings-23093b9e.md) |  |
-
-**GitHub Only:**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [RedRaysSAPSecurityFindings](../content/github-only-redrayssapsecurityfindings-04753d3b.md) |  |
 
 ---
 

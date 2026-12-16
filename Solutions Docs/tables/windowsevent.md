@@ -35,7 +35,7 @@ Reference for WindowsEvent table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Channel | string | The channel to which the event was logged. |
@@ -267,9 +267,9 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AMAmigrationTracker](../content/github-only-amamigrationtracker-7a7462f4.md) |  |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) | `EventID in "4738,4769"` |
+| [AMA migration tracker](../content/github-only-ama-migration-tracker-d81c8f00.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [Workspace Usage Report](../content/github-only-workspace-usage-report-bc24c7df.md) | `EventID in "4738,4769"` |
 
 ## Parsers Using This Table (13)
 
@@ -297,9 +297,9 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/securityinsights`
 
-## Selection Criteria Summary (33 criteria, 40 total references)
+## Selection Criteria Summary (34 criteria, 41 total references)
 
-References by type: 1 connectors, 27 content items, 12 ASIM parsers, 0 other parsers.
+References by type: 1 connectors, 28 content items, 12 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -325,6 +325,7 @@ References by type: 1 connectors, 27 content items, 12 ASIM parsers, 0 other par
 | `EventID in "4688,87"` | - | 1 | - | - | **1** |
 | `EventID in "1,4688"` | - | 1 | - | - | **1** |
 | `EventData has "UNKNOWN"`<br>`EventData has "lsass.exe"`<br>`EventID == "10"`<br>`Provider == "Microsoft-Windows-Sysmon"` | - | 1 | - | - | **1** |
+| `EventID in "4738,4769"` | - | 1 | - | - | **1** |
 | `Provider == "Microsoft-Windows-Eventlog"` | - | - | 1 | - | **1** |
 | `EventID == "22"`<br>`Provider == "Microsoft-Windows-Sysmon"` | - | - | 1 | - | **1** |
 | `EventID in "11,23,26"`<br>`Provider == "Microsoft-Windows-Sysmon"` | - | - | 1 | - | **1** |
@@ -336,7 +337,7 @@ References by type: 1 connectors, 27 content items, 12 ASIM parsers, 0 other par
 | `EventID == "4689"` | - | - | 1 | - | **1** |
 | `EventID in "12,13,14"`<br>`Provider == "Microsoft-Windows-Sysmon"` | - | - | 1 | - | **1** |
 | `EventID in "4657,4663"` | - | - | 1 | - | **1** |
-| **Total** | **1** | **27** | **12** | **0** | **40** |
+| **Total** | **1** | **28** | **12** | **0** | **41** |
 
 ### EventData
 
@@ -361,6 +362,8 @@ References by type: 1 connectors, 27 content items, 12 ASIM parsers, 0 other par
 | `4728` | - | 2 | - | - | **2** |
 | `4732` | - | 2 | - | - | **2** |
 | `4756` | - | 2 | - | - | **2** |
+| `4738` | - | 2 | - | - | **2** |
+| `4769` | - | 2 | - | - | **2** |
 | `19` | - | 1 | - | - | **1** |
 | `20` | - | 1 | - | - | **1** |
 | `21` | - | 1 | - | - | **1** |
@@ -372,8 +375,6 @@ References by type: 1 connectors, 27 content items, 12 ASIM parsers, 0 other par
 | `4727` | - | 1 | - | - | **1** |
 | `4731` | - | 1 | - | - | **1** |
 | `4754` | - | 1 | - | - | **1** |
-| `4738` | - | 1 | - | - | **1** |
-| `4769` | - | 1 | - | - | **1** |
 | `17` | - | 1 | - | - | **1** |
 | `18` | - | 1 | - | - | **1** |
 | `5145` | - | 1 | - | - | **1** |

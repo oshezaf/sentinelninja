@@ -32,7 +32,7 @@ Reference for Anomalies table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | ActivityInsights | dynamic | Insights about the activites corresponding to the generated anomaly as JSON. |
 | AnomalyDetails | dynamic | JSON object containing general information about the rule and algorithm that generated the anomaly as well as explanations for the anomaly. |
 | AnomalyReasons | dynamic | The detailed explanation of the generated anomaly as JSON. |
@@ -57,7 +57,7 @@ Reference for Anomalies table in Azure Monitor Logs.
 | SourceDevice | string | The source device for which the anomaly was generated. |
 | SourceIpAddress | string | The source ip address for which the anomaly was generated. |
 | SourceLocation | dynamic | Info about the source location for which the anomaly was generated as JSON. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | StartTime | datetime | The time (UTC) when the anomaly started. |
 | Tactics | string | List of MITRE ATT&CK tactics (strings) corresponding to the anomaly. |
 | Techniques | string | List MITRE ATT&CK techniques (strings) corresponding to the anomaly. |
@@ -92,7 +92,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (44)
+## Content Items Using This Table (42)
 
 ### Analytic Rules (13)
 
@@ -206,7 +206,7 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [User Accounts - Successful Sign in Spikes](../content/github-only-user-accounts-successful-sign-in-spikes-3c7fcea1-ec9f-4ea2-a555-156073b2d183-277cd450.md) |  |
 
-### Workbooks (11)
+### Workbooks (9)
 
 **In solution [PCI DSS Compliance](../solutions/pci-dss-compliance.md):**
 
@@ -225,14 +225,12 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AnomaliesVisualization](../content/github-only-anomaliesvisualization-9d418617.md) |  |
-| [AnomalyData](../content/github-only-anomalydata-27a3f7c6.md) |  |
-| [DSTIMWorkbook](../content/github-only-dstimworkbook-062fa645.md) |  |
-| [DataCollectionHealthMonitoring](../content/github-only-datacollectionhealthmonitoring-360bf8be.md) |  |
-| [FirewallLogOptimization](../content/github-only-firewalllogoptimization-99415fb7.md) |  |
-| [OptimizationWorkbook](../content/github-only-optimizationworkbook-7387c8bb.md) |  |
-| [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) |  |
-| [UserEntityBehaviorAnalytics](../content/github-only-userentitybehavioranalytics-2c986bb5.md) |  |
+| [Data Security - Sensitive Data Impact Assessment](../content/github-only-data-security-sensitive-data-impact-assessment-30fa7d6b.md) |  |
+| [Data collection health monitoring](../content/github-only-data-collection-health-monitoring-e5a2d0d4.md) |  |
+| [Firewall Log Optimization](../content/github-only-firewall-log-optimization-a253ac22.md) |  |
+| [Microsoft Sentinel Optimization Workbook](../content/github-only-microsoft-sentinel-optimization-workbook-4f8d9513.md) |  |
+| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) |  |
+| [User And Entity Behavior Analytics](../content/github-only-user-and-entity-behavior-analytics-9461c470.md) |  |
 
 ### Defender Workbooks (2)
 

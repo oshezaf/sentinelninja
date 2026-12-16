@@ -77,8 +77,8 @@ This solution includes **2 content item(s)** (1 in solution, 1 discovered 🔍):
 
 | Name | Tables Used |
 |:-----|:------------|
-| [ZimperiumMTDCCFWorkbooks](../content/zimperium-mobile-threat-defense-zimperiummtdccfworkbooks-2bb0d331.md) | [`ZimperiumThreatLogV2_CL`](../tables/zimperiumthreatlogv2-cl.md) |
-| [ZimperiumWorkbooks](../content/zimperium-mobile-threat-defense-zimperiumworkbooks-53cb70da.md) ⚠️ | [`ZimperiumThreatLog_CL`](../tables/zimperiumthreatlog-cl.md) |
+| [Zimperium Mobile Threat Defense (MTD)](../content/zimperium-mobile-threat-defense-zimperium-mobile-threat-defense-mtd-f3cf98c3.md) ⚠️ | [`ZimperiumThreatLog_CL`](../tables/zimperiumthreatlog-cl.md) |
+| [Zimperium Mobile Threat Defense CCF](../content/zimperium-mobile-threat-defense-zimperium-mobile-threat-defense-ccf-3c2ddd72.md) | [`ZimperiumThreatLogV2_CL`](../tables/zimperiumthreatlogv2-cl.md) |
 
 > ⚠️ Items marked with ⚠️ are not listed in the Solution JSON file. They were discovered by scanning the solution folder and may be legacy items, under development, or excluded from the official solution package.
 

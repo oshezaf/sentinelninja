@@ -200,7 +200,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [PrancerSentinelAnalytics](../content/github-only-prancersentinelanalytics-43012f16.md) |  |
+| [Prancer Microsoft Sentinel Analytics Workbook](../content/github-only-prancer-microsoft-sentinel-analytics-workbook-065b41c9.md) |  |
 
 ---
 

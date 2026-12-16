@@ -32,7 +32,7 @@ Reference for WireData table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | ApplicationProtocol | string | Type of network protocol used |
@@ -74,7 +74,7 @@ Reference for WireData table in Azure Monitor Logs.
 | SessionStartTime | datetime | Start time of session |
 | SessionState | string | Connected or disconnected |
 | Severity | int | Suspected malware severity |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TimeGenerated | datetime | Time of the record |
 | TLPLevel | string | Traffic Light Protocol (TLP) Level is one of the defined values White Green Amber Red. |
 | TotalBytes | long | Total number of bytes sent during session |
@@ -96,7 +96,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (6)
+## Content Items Using This Table (5)
 
 ### Hunting Queries (2)
 
@@ -112,7 +112,7 @@ This table is used by the following solutions:
 |:-------------|
 | [Detect beacon like pattern based on repetitive time intervals in Wire Data Traffic](../content/standalone-content-detect-beacon-like-pattern-based-on-repetitive-time-intervals-in-wire-data-traffic-33aa0e01-87e2-43ea-87f9-2f7e3ff1d532-1e25a0ce.md) |
 
-### Workbooks (4)
+### Workbooks (3)
 
 **In solution [SOC Handbook](../solutions/soc-handbook.md):**
 
@@ -124,9 +124,8 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [ExchangeCompromiseHunting](../content/github-only-exchangecompromisehunting-4fe3c3f0.md) |  |
-| [SecurityStatus](../content/github-only-securitystatus-c79b09ad.md) |  |
-| [UserMap](../content/github-only-usermap-db59dcfa.md) |  |
+| [Exchange Compromise Hunting](../content/github-only-exchange-compromise-hunting-5788af99.md) |  |
+| [User Map information](../content/github-only-user-map-information-34f6bdcc.md) |  |
 
 ## Resource Types
 

@@ -70,7 +70,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (6)
+## Content Items Using This Table (5)
 
 ### Analytic Rules (3)
 
@@ -90,19 +90,13 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Netcraft DDW Intelligence - Match inventory](../content/netcraftintegrationgateway-netcraft-ddw-intelligence-match-inventory-51b52e04-30b4-4ff1-b5ea-e875a5c5808b-6fd7b5ee.md) |  |
 
-### Workbooks (2)
+### Workbooks (1)
 
 **In solution [NetcraftIntegrationGateway](../solutions/netcraftintegrationgateway.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [NetcraftDdwIntelligenceOperations](../content/netcraftintegrationgateway-netcraftddwintelligenceoperations-a47033fe.md) |  |
-
-**GitHub Only:**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [NetcraftDdwIntelligenceOperations](../content/github-only-netcraftddwintelligenceoperations-eb4b6dcb.md) |  |
 
 ## Parsers Using This Table (2)
 

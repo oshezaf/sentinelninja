@@ -94,7 +94,7 @@ This solution includes **7 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [PulseConnectSecure](../content/pulse-connect-secure-pulseconnectsecure-56477077.md) | [`Syslog`](../tables/syslog.md) |
+| [Pulse Connect Secure](../content/pulse-connect-secure-pulse-connect-secure-b6bccdcc.md) | [`Syslog`](../tables/syslog.md) |
 
 ### Defender Workbook
 

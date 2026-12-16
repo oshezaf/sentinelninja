@@ -110,7 +110,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [OrcaAlerts](../content/github-only-orcaalerts-1d7fde1d.md) |  |
+| [Orca alerts overview](../content/github-only-orca-alerts-overview-e547e490.md) |  |
 
 ---
 

@@ -27,11 +27,11 @@ This connector ingests data into the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`RedSiftApiActivity_CL`](../tables/redsiftapiactivity-cl.md) | ✗ | ✓ | ✗ |
+| [`RedSiftApiActivity_CL`](../tables/redsiftapiactivity-cl.md) | ? | ✓ | ? |
 | [`RedSiftAuth_CL`](../tables/redsiftauth-cl.md) | ✗ | ✓ | ✗ |
 | [`RedSiftEmailForensics_CL`](../tables/redsiftemailforensics-cl.md) | ✗ | ✓ | ✗ |
-| [`RedSiftSavedViewAlert_CL`](../tables/redsiftsavedviewalert-cl.md) | ✗ | ✓ | ✗ |
-| [`RedSiftSourceFail_CL`](../tables/redsiftsourcefail-cl.md) | ✗ | ✓ | ✗ |
+| [`RedSiftSavedViewAlert_CL`](../tables/redsiftsavedviewalert-cl.md) | ? | ✓ | ? |
+| [`RedSiftSourceFail_CL`](../tables/redsiftsourcefail-cl.md) | ? | ✓ | ? |
 
 > 💡 **Tip:** Tables with Ingestion API support allow data ingestion via the [Azure Monitor Data Collector API](https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview), which also enables custom transformations during ingestion.
 

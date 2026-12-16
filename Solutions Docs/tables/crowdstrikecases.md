@@ -24,30 +24,28 @@ Reference for CrowdStrikeCases table in Azure Monitor Logs.
 - [Schema References](#schema-references)
 - [Parsers](#parsers-using-this-table)
 
-## Schema (26 columns)
+## Schema (24 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/crowdstrikecases)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AnalysisResults | dynamic | The results of analyzing the case evidence (alerts, cloud_assets, events, files, hosts, users). |
 | AssignedTo | dynamic | Details about the user who is currently assigned to the case. |
 | Cid | string | The unique customer account ID that the case belongs to. |
 | Consistency | dynamic | Background processing details associated with updates made to the case. |
 | CreatedBy | dynamic | Details about the user who created the case. |
 | CreatedTimestamp | datetime | The date and time the case was created. |
-| CrowdStrikeDomain | string | CrowdStrike host/domain configured for this connection; hard-coded on every record so hosts can be differentiated. |
 | Description | string | The user-provided description of the case. |
 | EndTimestamp | datetime | The date and time the case was ended. |
 | Evidence | dynamic | Evidence associated with the case (alerts, events). |
 | Id | string | The unique ID of the case. |
 | LastUpdatedBy | dynamic | Details about the user who last updated the case. |
-| Name | string | The user-defined case name. |
 | Severity | int | The current user-provided severity rating of the case (1-100). |
 | SeverityInfo | dynamic | Additional information about the severity of the case. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | StartTimestamp | datetime | The date and time the case was started. |
 | Status | string | The current status of the case (new, closed, in_progress, reopened). |
 | Tags | dynamic | A list of user-defined labels applied to the case. |

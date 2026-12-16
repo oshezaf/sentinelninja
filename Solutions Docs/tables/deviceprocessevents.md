@@ -34,7 +34,7 @@ Process creation and related events
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AccountDomain | string | Domain of the account. |
 | AccountName | string | User name of the account. |
 | AccountObjectId | string | Unique identifier for the account in Azure AD. |
@@ -103,7 +103,7 @@ Process creation and related events
 | ReportId | long | Event identifier based on a repeating counter. To identify unique events, this column must be used in conjunction with the ComputerName and EventTime columns.. |
 | SHA1 | string | SHA-1 hash of the file that the recorded action was applied to. |
 | SHA256 | string | SHA-256 of the file that the recorded action was applied to. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TenantId | string | The Log Analytics workspace ID |
 | TimeGenerated | datetime | Date and time the event was recorded by the MDE agent on the endpoint. |
 | Type | string | The name of the table |
@@ -115,13 +115,14 @@ Official Microsoft Learn documentation for field/column information:
 - [DeviceProcessEvents Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/deviceprocessevents)
 - [DeviceProcessEvents Schema Reference (Defender XDR)](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table)
 
-## Solutions (16)
+## Solutions (17)
 
 This table is used by the following solutions:
 
 - [Attacker Tools Threat Protection Essentials](../solutions/attacker-tools-threat-protection-essentials.md)
 - [Cyware](../solutions/cyware.md)
 - [Dev 0270 Detection and Hunting](../solutions/dev-0270-detection-and-hunting.md)
+- [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md)
 - [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md)
 - [FalconFriday](../solutions/falconfriday.md)
 - [HIPAA Compliance](../solutions/hipaa-compliance.md)
@@ -146,9 +147,9 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (405)
+## Content Items Using This Table (408)
 
-### Analytic Rules (53)
+### Analytic Rules (54)
 
 **In solution [Attacker Tools Threat Protection Essentials](../solutions/attacker-tools-threat-protection-essentials.md):**
 
@@ -165,6 +166,12 @@ This table is ingested by the following connectors:
 | [Dev-0270 Malicious Powershell usage](../content/dev-0270-detection-and-hunting-dev-0270-malicious-powershell-usage-422ca2bf-598b-4872-82bb-5f7e8fa731e7-02bc41bc.md) |  |
 | [Dev-0270 Registry IOC - September 2022](../content/dev-0270-detection-and-hunting-dev-0270-registry-ioc-september-2022-2566e99f-ad0f-472a-b9ac-d3899c9283e6-d97be37a.md) |  |
 | [Dev-0270 WMIC  Discovery](../content/dev-0270-detection-and-hunting-dev-0270-wmic-discovery-6b652b4f-9810-4eec-9027-7aa88ce4db23-8289b5fe.md) |  |
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSA - key-shaped secret written to your logs](../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secret-written-to-your-logs-67dbf549-159a-45b8-bbec-ab719f890544-819a4759.md) |  |
 
 **In solution [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md):**
 
@@ -208,7 +215,7 @@ This table is ingested by the following connectors:
 | [LSASS Credential Dumping with Procdump](../content/microsoft-defender-xdr-lsass-credential-dumping-with-procdump-c332b840-61e4-462e-a201-0e2d69bad45d-36f7eb44.md) | `ProcessCommandLine contains "-ma"`<br>`ProcessCommandLine has "-accepteula"`<br>`ProcessCommandLine has "lsass"`<br>`ProcessCommandLine has "lsass.exe"` |
 | [LaZagne Credential Theft](../content/microsoft-defender-xdr-lazagne-credential-theft-7d0d3050-8dac-4b83-bfae-902f7dc0c21c-2a344765.md) |  |
 | [Office Apps Launching Wscipt](../content/microsoft-defender-xdr-office-apps-launching-wscipt-174de33b-107b-4cd8-a85d-b4025a35453f-49a22465.md) | `InitiatingProcessFileName in "excel.exe,outlook.exe,winword.exe"`<br>`ProcessCommandLine has ".jse"` |
-| [Potential Build Process Compromise - MDE](../content/microsoft-defender-xdr-potential-build-process-compromise-mde-1bf6e165-5e32-420e-ab4f-0da8558a8be2-c676927e.md) | `ActionType in "FileCreated,FileModified"` |
+| [Potential Build Process Compromise - MDE](../content/microsoft-defender-xdr-potential-build-process-compromise-mde-1bf6e165-5e32-420e-ab4f-0da8558a8be2-c676927e.md) |  |
 | [Qakbot Campaign Self Deletion](../content/microsoft-defender-xdr-qakbot-campaign-self-deletion-47c02e21-3949-4e05-a28e-576cd75ff6f6-a7a7167c.md) | `InitiatingProcessCommandLine has "-n 6"`<br>`InitiatingProcessCommandLine has "127.0.0.1"`<br>`InitiatingProcessCommandLine has "calc.exe"`<br>`InitiatingProcessFileName == "cmd.exe"` |
 | [Qakbot Discovery Activies](../content/microsoft-defender-xdr-qakbot-discovery-activies-ba9db6b2-3d05-42ae-8aee-3a15bbe29f27-5676e3c6.md) | `InitiatingProcessCommandLine endswith "127.0.0.1"`<br>`InitiatingProcessCommandLine has "-a"`<br>`InitiatingProcessCommandLine has "-nao"`<br>`InitiatingProcessCommandLine has "-t"`<br>`InitiatingProcessCommandLine has "/all"`<br>`InitiatingProcessFileName in "explorer.exe,mobsync.exe"` |
 | [Rare Process as a Service](../content/microsoft-defender-xdr-rare-process-as-a-service-91a451e3-178f-41b2-9e5d-da97d75b9971-365d2f3a.md) |  |
@@ -285,13 +292,20 @@ This table is ingested by the following connectors:
 | [Zinc Actor IOCs files - October 2022](../content/zinc-open-source-zinc-actor-iocs-files-october-2022-xdr-9a7f6651-801b-491c-a548-8b454b356eaa-27ea97c7.md) |  |
 | [[Deprecated] - Zinc Actor IOCs domains hashes IPs and useragent - October 2022](../content/zinc-open-source-[deprecated]-zinc-actor-iocs-domains-hashes-ips-and-useragent-october-2022-xdr-95543d6d-f00d-4193-a63f-4edeefb7ec36-12104365.md) |  |
 
-### Hunting Queries (330)
+### Hunting Queries (332)
 
 **In solution [Cyware](../solutions/cyware.md):** `ProcessCommandLine has "powershell.exe"`
 
 | Hunting Query |
 |:-------------|
 | [Detecting Suspicious PowerShell Command Executions](../content/cyware-detecting-suspicious-powershell-command-executions-47559078-dc4c-4de3-96fe-270d4ca95446-741c48d3.md) |
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSA - file or process matched a file-hash indicator (Defender for Endpoint)](../content/dugganusa-threat-intelligence-dugganusa-file-or-process-matched-a-file-hash-indicator-defender-for-endpo-f9398de3-89c5-4fa6-9193-3bc04814d65a-70449c4f.md) |  |
+| [DugganUSA - key-shaped secrets already in your logs (30-day sweep)](../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secrets-already-in-your-logs-30-day-sweep-9eb2060f-fcd7-4e1e-b779-07a69e7a458c-0dd6ba9f.md) |  |
 
 **In solution [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md):**
 
@@ -323,7 +337,7 @@ This table is ingested by the following connectors:
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
 | [Account Creation](../content/microsoft-defender-xdr-account-creation-d0585c34-1b03-473c-938d-11fe73f7e053-4486ca7f.md) | `InitiatingProcessFileName == "net.exe"`<br>`ProcessCommandLine !contains "/add"`<br>`ProcessCommandLine !contains "/domain"` |
-| [Anomalous Payload Delivered from ISO files](../content/microsoft-defender-xdr-anomalous-payload-delivered-from-iso-files-14694b88-a6e9-4cd1-9c4a-e382bdd82d8d-9bc45897.md) | `ActionType == "BrowserLaunchedToOpenUrl"` |
+| [Anomalous Payload Delivered from ISO files](../content/microsoft-defender-xdr-anomalous-payload-delivered-from-iso-files-14694b88-a6e9-4cd1-9c4a-e382bdd82d8d-9bc45897.md) |  |
 | [Bitsadmin Activity](../content/microsoft-defender-xdr-bitsadmin-activity-bba7bbbe-5aa3-4c08-bd23-dd6cd8ccaf20-7a642ef6.md) | `ProcessCommandLine has "/Upload"`<br>`ProcessCommandLine has_any "/Transfer"` |
 | [Check for multiple signs of Ransomware Activity](../content/microsoft-defender-xdr-check-for-multiple-signs-of-ransomware-activity-4f669adc-2c00-4bc8-896b-e59f068dcb18-164f406c.md) | `ProcessCommandLine has "cl"`<br>`ProcessCommandLine has "config"`<br>`ProcessCommandLine has "delete"`<br>`ProcessCommandLine has "deletejournal"`<br>`ProcessCommandLine has "disabled"`<br>`ProcessCommandLine has "sc"`<br>`ProcessCommandLine has "shadowcopy delete"`<br>`ProcessCommandLine has "usn"`<br>`ProcessCommandLine has "wbadmin"`<br>`ProcessCommandLine has "wevtutil"`<br>`ProcessCommandLine has "wmic"` |
 | [Clear System Logs](../content/microsoft-defender-xdr-clear-system-logs-6284b962-ab0d-46d8-a47f-1eb1ac1be463-c8af8f2d.md) | `ProcessCommandLine has "deletejournal"`<br>`ProcessCommandLine has "usn"` |
@@ -332,6 +346,7 @@ This table is ingested by the following connectors:
 | [DLLHost.exe WMIC domain discovery](../content/microsoft-defender-xdr-dllhost.exe-wmic-domain-discovery-f086d58b-c44b-4fae-903b-f65ad042a4ee-83b2c14e.md) | `InitiatingProcessCommandLine == "dllhost.exe"`<br>`InitiatingProcessFileName == "dllhost.exe"`<br>`ProcessCommandLine has "wmic computersystem get domain"` |
 | [Deletion of data on multiple drives using cipher exe](../content/microsoft-defender-xdr-deletion-of-data-on-multiple-drives-using-cipher-exe-cb2fb8f9-89bd-485e-8422-da8cb6c7bc23-f8c40db4.md) | `ProcessCommandLine has "/w"` |
 | [Detect MaiSniper](../content/microsoft-defender-xdr-detect-maisniper-e17ddfc6-7478-443b-99ff-286f3d09b8aa-ab6dfb83.md) |  |
+| [Detect Malicious use of MSIExec](../content/microsoft-defender-xdr-detect-malicious-use-of-msiexec-7a5597de-7e99-470d-944f-acb163b9cb14-a76d8af7.md) | `ProcessCommandLine has "http"`<br>`ProcessCommandLine has "return"` |
 | [Detect Malicious use of Msiexec Mimikatz](../content/microsoft-defender-xdr-detect-malicious-use-of-msiexec-mimikatz-58e6170e-0512-4485-9638-463fdde85b0e-0de34535.md) | `InitiatingProcessFileName == "msiexec.exe"`<br>`ProcessCommandLine contains "privilege::"`<br>`ProcessCommandLine contains "token::"`<br>`ProcessCommandLine has "sekurlsa"` |
 | [Detect Suspicious Commands Initiated by Webserver Processes](../content/microsoft-defender-xdr-detect-suspicious-commands-initiated-by-webserver-processes-fa2f7d8a-6726-465a-aa72-6f6e3d4c99d7-f6d9e7c9.md) | `InitiatingProcessFileName in "beasvc.exe,httpd.exe,w3wp.exe"`<br>`InitiatingProcessFileName startswith "tomcat"`<br>`InitiatingProcessParentFileName in "beasvc.exe,httpd.exe,w3wp.exe"`<br>`InitiatingProcessParentFileName startswith "tomcat"`<br>`ProcessCommandLine contains "%temp%"`<br>`ProcessCommandLine has "certutil"`<br>`ProcessCommandLine has "ipconfig"`<br>`ProcessCommandLine has "ping"`<br>`ProcessCommandLine has "systeminfo"`<br>`ProcessCommandLine has "timeout"`<br>`ProcessCommandLine has "wget"`<br>`ProcessCommandLine has "whoami"` |
 | [Detect Suspicious Mshta Usage](../content/microsoft-defender-xdr-detect-suspicious-mshta-usage-81f02314-2ff5-45cb-a35d-0deb546a0104-6bc93255.md) | `InitiatingProcessCommandLine contains "<script>"`<br>`InitiatingProcessFileName == "mshta.exe"` |
@@ -339,9 +354,11 @@ This table is ingested by the following connectors:
 | [Doppelpaymer Stop Services](../content/microsoft-defender-xdr-doppelpaymer-stop-services-abf42310-51c7-4d7f-98d2-e5af09859aab-837c2062.md) | `InitiatingProcessFileName startswith "psexe"`<br>`ProcessCommandLine has "msexchange"`<br>`ProcessCommandLine has "sql"`<br>`ProcessCommandLine has "stop-service"` |
 | [DopplePaymer Procdump](../content/microsoft-defender-xdr-dopplepaymer-procdump-89b31213-4350-4730-8d27-26667ce53894-14013cca.md) | `ProcessCommandLine contains "-ma"`<br>`ProcessCommandLine has "-accepteula"`<br>`ProcessCommandLine has "lsass"` |
 | [Enumeration of Users & Groups for Lateral Movement](../content/microsoft-defender-xdr-enumeration-of-users-&-groups-for-lateral-movement-29683151-e15d-4c0c-845b-892be89bf080-776e21b6.md) | `ProcessCommandLine !contains "/add"`<br>`ProcessCommandLine !contains "\\"`<br>`ProcessCommandLine contains "/do"`<br>`ProcessCommandLine contains "/domain"`<br>`ProcessCommandLine contains "group"`<br>`ProcessCommandLine contains "user"` |
+| [Hunt for RMM tool execution following Teams messages](../content/microsoft-defender-xdr-hunt-for-rmm-tool-execution-following-teams-messages-a2ad014d-0a3a-45eb-ad58-b20532b86015-962a0f7b.md) |  |
 | [Imminent Ransomware](../content/microsoft-defender-xdr-imminent-ransomware-846bf25e-3d2d-4122-9b60-adfadd2fc616-8ac809d0.md) |  |
 | [Java Executing cmd to run Powershell](../content/microsoft-defender-xdr-java-executing-cmd-to-run-powershell-a18e8bcf-e05d-4e45-bc6e-2c5004729fbd-5f3d8e5c.md) | `InitiatingProcessFileName == "java.exe"` |
 | [Judgement Panda Exfil Activity](../content/microsoft-defender-xdr-judgement-panda-exfil-activity-d7b7dcad-d806-4a61-b8fc-0d7c9c45bdec-328fcbc7.md) |  |
+| [LSASS Credential Dumping with Procdump](../content/microsoft-defender-xdr-lsass-credential-dumping-with-procdump-0b985ed8-aacd-41ba-9b17-489be9224159-bfd6b1c4.md) | `ProcessCommandLine contains "-ma"`<br>`ProcessCommandLine has "-accepteula"`<br>`ProcessCommandLine has "lsass"`<br>`ProcessCommandLine has "lsass.exe"` |
 | [LaZagne Credential Theft](../content/microsoft-defender-xdr-lazagne-credential-theft-829cf5ba-39d5-4986-814e-d46f8437c27b-582ee4d3.md) |  |
 | [MITRE - Suspicious Events](../content/microsoft-defender-xdr-mitre-suspicious-events-8722489a-d6f1-4b66-98e9-e3dfda902019-d9aac0e5.md) |  |
 | [Malicious Use of MSBuild as LOLBin](../content/microsoft-defender-xdr-malicious-use-of-msbuild-as-lolbin-1850a459-b009-43d0-a575-8284b737eef8-536fff50.md) | `InitiatingProcessFileName == "wmiprvse.exe"`<br>`ProcessCommandLine has "programdata"` |
@@ -366,13 +383,14 @@ This table is ingested by the following connectors:
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
 | [Probable AdFind Recon Tool Usage](../content/microsoftdefenderforendpoint-probable-adfind-recon-tool-usage-c63ae777-d5e0-4113-8c9a-c2c9d3d09fcd-d6063f03.md) |  |
+| [SUNBURST suspicious SolarWinds child processes](../content/microsoftdefenderforendpoint-sunburst-suspicious-solarwinds-child-processes-4a3073ac-7383-48a9-90a8-eb6716183a54-27b732fb.md) | `InitiatingProcessFileName == "solarwinds.businesslayerhost.exe"` |
 
 **Standalone Content:**
 
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
 | [AI coding CLI launched with permission bypass by a package manager process](../content/standalone-content-ai-coding-cli-launched-with-permission-bypass-by-a-package-manager-process-367a59ec-219b-4614-9eea-f306e682ddff-5dfce821.md) | `ProcessCommandLine has_all "--approval-mode"`<br>`ProcessCommandLine has_any "claude"` |
-| [AI coding agent startup hook executing a script or download](../content/standalone-content-ai-coding-agent-startup-hook-executing-a-script-or-download-e247384b-24d8-42fe-b61a-83b3e92f6552-43d1e055.md) | `ActionType in "FileCreated,FileModified,FileRenamed"` |
+| [AI coding agent startup hook executing a script or download](../content/standalone-content-ai-coding-agent-startup-hook-executing-a-script-or-download-e247384b-24d8-42fe-b61a-83b3e92f6552-43d1e055.md) |  |
 | [ARTEX - agent framework running on a monitored host](../content/standalone-content-artex-agent-framework-running-on-a-monitored-host-b02767a0-95d2-51d9-b99b-c9f8c36fde1a-8a172278.md) |  |
 | [ASP.NET ViewState forgery - verification failures and IIS worker command execution (stolen machine keys)](../content/standalone-content-asp.net-viewstate-forgery-verification-failures-and-iis-worker-command-execution-stol-66f39391-9c17-4fa7-afc5-af1a522d756b-1e394427.md) |  |
 | [Agent Zero - on a host, with attack tools or a tunnel](../content/standalone-content-agent-zero-on-a-host,-with-attack-tools-or-a-tunnel-c1dc258c-8888-5f8e-bf6b-e770c81b4b60-7203f103.md) |  |
@@ -382,14 +400,13 @@ This table is ingested by the following connectors:
 | [CyberStrikeAI - implant persistence and file names](../content/standalone-content-cyberstrikeai-implant-persistence-and-file-names-c2199b61-7e0f-5de2-8902-eb8a8c73242c-f81db4c9.md) |  |
 | [Hermes Agent - set up for attack on a host](../content/standalone-content-hermes-agent-set-up-for-attack-on-a-host-26e95714-4b60-54cd-a21a-932c83053911-d95b8a19.md) |  |
 | [HexStrike - tool server on a host](../content/standalone-content-hexstrike-tool-server-on-a-host-25348092-6772-56bf-9dc3-663ab2800d0f-6a46b95e.md) |  |
-| [IIS module installed via registration, config change, a DLL written by w3wp.exe, or an unusual DLL load (T1505.004)](../content/standalone-content-iis-module-installed-via-registration,-config-change,-a-dll-written-by-w3wp.exe,-or-a-3a6a1215-b682-469d-b72a-82c3c135070a-ee801448.md) | `ActionType in "FileCreated,FileModified,FileRenamed"` |
+| [IIS module installed via registration, config change, a DLL written by w3wp.exe, or an unusual DLL load (T1505.004)](../content/standalone-content-iis-module-installed-via-registration,-config-change,-a-dll-written-by-w3wp.exe,-or-a-3a6a1215-b682-469d-b72a-82c3c135070a-ee801448.md) |  |
 | [List all the VScode Extensions which are installed on a user system](../content/standalone-content-list-all-the-vscode-extensions-which-are-installed-on-a-user-system-75830932-794e-4a18-b62f-cc2a010080b5-7d90993c.md) | `ProcessCommandLine contains "VSIxs"`<br>`ProcessCommandLine contains "vsce-sign.exe"` |
 | [MCP server process accesses credentials or downloads a payload](../content/standalone-content-mcp-server-process-accesses-credentials-or-downloads-a-payload-0345bcb4-fd7a-490a-8bf6-0e6f9133576d-9d66399f.md) |  |
 | [MDE_FindsPowerShellExecutionEvents](../content/standalone-content-mde-findspowershellexecutionevents-a8767489-6dd5-4173-a49e-7f0365dd6e16-361ac29b.md) | `ProcessCommandLine has "DownloadFile"`<br>`ProcessCommandLine has "Invoke-Shellcode"`<br>`ProcessCommandLine has "Invoke-WebRequest"`<br>`ProcessCommandLine has "Net.WebClient"`<br>`ProcessCommandLine has "http:"` |
-| [NemesIIS (CVE-2026-142748) exploitation - IIS worker runs marker, discovery, secret-search or download commands](../content/standalone-content-nemesiis-cve-2026-142748-exploitation-iis-worker-runs-marker,-discovery,-secret-searc-0e0df822-ad34-4d8d-b6a1-850462b4b217-c49afbdd.md) | `ActionType in "FileCreated,FileModified,FileRenamed"` |
+| [NemesIIS (CVE-2026-142748) exploitation - IIS worker runs marker, discovery, secret-search or download commands](../content/standalone-content-nemesiis-cve-2026-142748-exploitation-iis-worker-runs-marker,-discovery,-secret-searc-0e0df822-ad34-4d8d-b6a1-850462b4b217-c49afbdd.md) |  |
 | [PentAGI - server and worker containers on a host](../content/standalone-content-pentagi-server-and-worker-containers-on-a-host-ec414546-9949-5a2a-aaaf-46f5640df6db-af451232.md) |  |
 | [Process executes commands or compiles code shortly after contacting an LLM API](../content/standalone-content-process-executes-commands-or-compiles-code-shortly-after-contacting-an-llm-api-28cd621f-e382-4cab-902a-c9ca5544e2b9-14d10fea.md) |  |
-| [SUNBURST suspicious SolarWinds child processes](../content/microsoftdefenderforendpoint-sunburst-suspicious-solarwinds-child-processes-4a3073ac-7383-48a9-90a8-eb6716183a54-27b732fb.md) | `InitiatingProcessFileName == "solarwinds.businesslayerhost.exe"` |
 | [Strix - AI penetration testing agent on a host](../content/standalone-content-strix-ai-penetration-testing-agent-on-a-host-533042e3-ce3e-5e0f-ac10-88facbc7ac39-7fc6d07e.md) |  |
 | [Windows OpenSSH indirect command execution](../content/standalone-content-windows-openssh-indirect-command-execution-7938ebca-773c-449d-97ff-6dfb307544e6-a91fb3dd.md) | `ActionType == "ProcessCreated"`<br>`ProcessCommandLine has_any "cmd"` |
 
@@ -415,7 +432,7 @@ This table is ingested by the following connectors:
 | [CVE-2021-36934 usage detection](../content/github-only-cve-2021-36934-usage-detection-ab0afd3c-47fc-4a82-83ad-5c92528bdf08-7a7786df.md) | `AccountName != "system"`<br>`ProcessCommandLine contains "HKLM"` |
 | [Check for multiple signs of ransomware activity](../content/github-only-check-for-multiple-signs-of-ransomware-activity-3b0a6901-6149-4856-bc6e-149ca654bc8c-fd676ca9.md) | `ProcessCommandLine has "cl"`<br>`ProcessCommandLine has "config"`<br>`ProcessCommandLine has "delete"`<br>`ProcessCommandLine has "deletejournal"`<br>`ProcessCommandLine has "disabled"`<br>`ProcessCommandLine has "sc"`<br>`ProcessCommandLine has "shadowcopy delete"`<br>`ProcessCommandLine has "usn"`<br>`ProcessCommandLine has "wbadmin"`<br>`ProcessCommandLine has "wevtutil"`<br>`ProcessCommandLine has "wmic"` |
 | [Clearing of forensic evidence from event logs using wevtutil](../content/github-only-clearing-of-forensic-evidence-from-event-logs-using-wevtutil-4c086156-63ea-469c-bc85-c57e2ed4ac32-3c9fec5f.md) | `ProcessCommandLine has "CL"`<br>`ProcessCommandLine has "WEVTUTIL"` |
-| [ClickFix and FileFix execution correlated with RunMRU](../content/github-only-clickfix-and-filefix-execution-correlated-with-runmru-9a8236a5-f283-4482-ac97-1bd6fab5f4b2-642d4e75.md) | `ActionType == "RegistryValueSet"` |
+| [ClickFix and FileFix execution correlated with RunMRU](../content/github-only-clickfix-and-filefix-execution-correlated-with-runmru-9a8236a5-f283-4482-ac97-1bd6fab5f4b2-642d4e75.md) |  |
 | [Cloud Hopper](../content/github-only-cloud-hopper-8c54c0f3-fbd4-426b-8f58-363efbdc09fa-9b001260.md) | `ProcessCommandLine has ".vbs /shell"` |
 | [Crashing Applications](../content/github-only-crashing-applications-53b250f6-c684-4932-aca9-a06045a962d6-7eb5f0ac.md) |  |
 | [Create account](../content/github-only-create-account-ae177dc6-a3ba-474d-87a9-28ff7efb7b21-15687752.md) | `InitiatingProcessFileName == "net.exe"`<br>`ProcessCommandLine !contains "/add"`<br>`ProcessCommandLine !contains "/domain"` |
@@ -426,7 +443,6 @@ This table is ingested by the following connectors:
 | [DarkSide](../content/github-only-darkside-046d30fc-02b5-4b5f-a244-9c0da92baa5e-df54a8d8.md) |  |
 | [Deletion of data on multiple drives using cipher exe](../content/github-only-deletion-of-data-on-multiple-drives-using-cipher-exe-65d15781-c7bf-447e-8c33-a2a94e727bf4-28532750.md) | `ProcessCommandLine has "/w"` |
 | [Detect Encoded Powershell](../content/github-only-detect-encoded-powershell-f58a7f64-acd3-4cf6-ab6d-be76130cf251-22e3fe7a.md) |  |
-| [Detect Malicious use of MSIExec](../content/microsoft-defender-xdr-detect-malicious-use-of-msiexec-7a5597de-7e99-470d-944f-acb163b9cb14-a76d8af7.md) | `ProcessCommandLine has "http"`<br>`ProcessCommandLine has "return"` |
 | [Disable Controlled Folders](../content/github-only-disable-controlled-folders-176cd213-94d7-4984-9b3b-b787ed8a1c55-4366eb19.md) | `InitiatingProcessFileName == "cmd.exe"` |
 | [Disabling Services via Registry](../content/github-only-disabling-services-via-registry-3c6038db-c915-42f3-b20e-22ac7ebb1182-fba16639.md) |  |
 | [Discovering potentially tampered devices [Nobelium]](../content/github-only-discovering-potentially-tampered-devices-[nobelium]-ba850be4-2f02-40fb-834d-d0a9ac0672d3-378fbd79.md) |  |
@@ -443,14 +459,12 @@ This table is ingested by the following connectors:
 | [Excel launching anomalous processes](../content/github-only-excel-launching-anomalous-processes-f387a52b-a1c3-43dc-b4cf-e6cbf895a3da-643b9b5f.md) | `InitiatingProcessFileName in "excel.exe,regsvr32.exe"`<br>`InitiatingProcessParentFileName has "excel.exe"` |
 | [ExecuteBase64DecodedPayload](../content/github-only-executebase64decodedpayload-0c068643-049c-4c10-8771-ef3865627aa2-70736120.md) | `ProcessCommandLine contains ".b64decode("`<br>`ProcessCommandLine contains ".decode("`<br>`ProcessCommandLine contains ".decode64("`<br>`ProcessCommandLine contains "base64 --decode"` |
 | [HostExportingMailboxAndRemovingExport[Solarigate]](../content/github-only-hostexportingmailboxandremovingexport[solarigate]-1a6f998a-b9a4-4030-bd58-6606d66608f9-3cb8218b.md) | `ProcessCommandLine contains "New-MailboxExportRequest"`<br>`ProcessCommandLine contains "Remove-MailboxExportRequest"` |
-| [Hunt for RMM tool execution following Teams messages](../content/microsoft-defender-xdr-hunt-for-rmm-tool-execution-following-teams-messages-a2ad014d-0a3a-45eb-ad58-b20532b86015-962a0f7b.md) |  |
 | [Hunt for RMM tool execution following Teams messages](../content/github-only-hunt-for-rmm-tool-execution-following-teams-messages-a2ad014d-0a3a-45eb-ad58-b20532b86015-2774ed0b.md) |  |
 | [Hurricane Panda activity](../content/github-only-hurricane-panda-activity-c8a459ae-cb3e-46c0-82b1-670649dd3e7a-f24f7fba.md) | `ProcessCommandLine endswith "localgroup administrators admin /add"` |
 | [Identify unusual identity additions related to EUROPIUM](../content/github-only-identify-unusual-identity-additions-related-to-europium-5daf2787-98b1-4c38-8487-107076a97930-10a904d6.md) | `ProcessCommandLine has "HealthMailbox55x2yq"`<br>`ProcessCommandLine has_any "New-Mailbox"` |
 | [Imminent Ransomware](../content/github-only-imminent-ransomware-26534fba-d2bf-449a-af40-c287c2874668-d6835d69.md) |  |
 | [Inhibit recovery by disabling tools and functionality](../content/github-only-inhibit-recovery-by-disabling-tools-and-functionality-8490deec-067e-49d5-a617-a8f8b9ebd8bd-4f71e260.md) | `ProcessCommandLine has "REG_DWORD /d \"`<br>`ProcessCommandLine has_all "reg"` |
 | [Judgement Panda exfil activity](../content/github-only-judgement-panda-exfil-activity-ae8a5c5d-4cfb-4a59-9adb-eb6c6c219620-ec57df47.md) |  |
-| [LSASS Credential Dumping with Procdump](../content/microsoft-defender-xdr-lsass-credential-dumping-with-procdump-0b985ed8-aacd-41ba-9b17-489be9224159-bfd6b1c4.md) | `ProcessCommandLine contains "-ma"`<br>`ProcessCommandLine has "-accepteula"`<br>`ProcessCommandLine has "lsass"`<br>`ProcessCommandLine has "lsass.exe"` |
 | [LaZagne Credential Theft](../content/github-only-lazagne-credential-theft-f699a3e0-598e-4177-a110-c53c1bfeb897-f3af78fe.md) |  |
 | [LemonDuck-competition-killer](../content/github-only-lemonduck-competition-killer-9f6b9f77-0183-4d5b-89a3-761d308cbfad-ff475186.md) |  |
 | [LemonDuck-component-download-structure](../content/github-only-lemonduck-component-download-structure-036bf8d8-954c-467a-8573-76f0fce614ff-3cbc2e53.md) | `InitiatingProcessFileName == "cmd.exe"` |
@@ -560,7 +574,7 @@ This table is ingested by the following connectors:
 | [Webserver Executing Suspicious Applications](../content/github-only-webserver-executing-suspicious-applications-1a9dfc1d-6dd2-42e5-81ef-fb90f3d96239-bcc646c8.md) | `InitiatingProcessFileName in "httpd.exe,w3wp.exe"` |
 | [Zip-Doc - Word Launching MSHTA](../content/github-only-zip-doc-word-launching-mshta-e9924adb-3f5b-4ef2-8672-89ae381226f9-304a3d04.md) | `InitiatingProcessFileName == "WINWORD.EXE"` |
 | [alt-data-streams](../content/github-only-alt-data-streams-7d8692e0-e643-43cb-ac77-6efc5a6b7f4d-95ce681f.md) | `ProcessCommandLine startswith "-q -s"` |
-| [anomalous-payload-delivered-from-iso-file](../content/github-only-anomalous-payload-delivered-from-iso-file-3539f855-611c-4787-b8a9-e3437f138805-3eb29c28.md) | `ActionType == "BrowserLaunchedToOpenUrl"` |
+| [anomalous-payload-delivered-from-iso-file](../content/github-only-anomalous-payload-delivered-from-iso-file-3539f855-611c-4787-b8a9-e3437f138805-3eb29c28.md) |  |
 | [app-armor-stopped](../content/github-only-app-armor-stopped-a188fa21-dd3a-4cf9-910b-1384711f7dce-d7b5a08f.md) | `InitiatingProcessCommandLine has "/bin/bash /tmp/"`<br>`ProcessCommandLine has "service apparmor stop"` |
 | [apt sofacy](../content/github-only-apt-sofacy-36a6028d-f977-455f-be11-669e993a25d6-cc5ef74d.md) |  |
 | [apt sofacy zebrocy](../content/github-only-apt-sofacy-zebrocy-92f02b0b-cd8e-4d49-957c-5ad0ee86da65-f6430eae.md) | `ProcessCommandLine endswith "cmd.exe /c SYSTEMINFO & TASKLIST"` |
@@ -583,9 +597,9 @@ This table is ingested by the following connectors:
 | [detect-cyzfc-activity (3)](../content/github-only-detect-cyzfc-activity-3-5c9c8f5c-01cf-4670-9beb-ee90e0a4ec58-659ab825.md) | `ProcessCommandLine contains "https://www.jmj.com/personal/nauerthn_state_gov"` |
 | [detect-doublepulsar-execution](../content/github-only-detect-doublepulsar-execution-10a17179-d143-476d-80cd-c5a6cca66d59-94331698.md) | `ProcessCommandLine contains "payload"`<br>`ProcessCommandLine contains "targetip"`<br>`ProcessCommandLine contains "targetport"`<br>`ProcessCommandLine contains "verifybackdoor"` |
 | [detect-exploitation-of-cve-2018-8653](../content/github-only-detect-exploitation-of-cve-2018-8653-1f541cc3-2c46-4f2a-9b4b-e082f25ec369-55a4893d.md) | `InitiatingProcessCommandLine contains "WinHttpAutoProxySvc"`<br>`InitiatingProcessFileName == "svchost.exe"` |
-| [detect-impacket-atexec](../content/github-only-detect-impacket-atexec-75e3a1b2-bd6d-4e79-8c74-85a3bc0b0617-a33eaf14.md) | `ActionType in "NamedPipeEvent,RegistryKeyCreated"` |
+| [detect-impacket-atexec](../content/github-only-detect-impacket-atexec-75e3a1b2-bd6d-4e79-8c74-85a3bc0b0617-a33eaf14.md) |  |
 | [detect-impacket-dcomexec](../content/github-only-detect-impacket-dcomexec-3069ee4c-68a2-4512-9048-4751bc0fbac2-d07da8d4.md) |  |
-| [detect-impacket-psexec-module](../content/github-only-detect-impacket-psexec-module-6e6e6486-1bfc-4de0-bcbe-1ed88dfee2a1-ba6e359d.md) | `ActionType == "FileCreated"` |
+| [detect-impacket-psexec-module](../content/github-only-detect-impacket-psexec-module-6e6e6486-1bfc-4de0-bcbe-1ed88dfee2a1-ba6e359d.md) |  |
 | [detect-impacket-wmiexec](../content/github-only-detect-impacket-wmiexec-e5c65f1f-2bf8-4b42-af8b-1f6adfeda0cc-f0a94abb.md) |  |
 | [detect-impacket-wmiexec](../content/github-only-detect-impacket-wmiexec-e5c65f1f-2bf8-4b42-af8b-1f6adfeda0cc-32647bb7.md) |  |
 | [detect-impacket-wmiexec](../content/github-only-detect-impacket-wmiexec-e5c65f1f-2bf8-4b42-af8b-1f6adfeda0cc-afdcfc01.md) |  |
@@ -687,11 +701,11 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AIGovernance](../content/github-only-aigovernance-b2429b32.md) |  |
-| [MicrosoftDefenderForEndPoint](../content/github-only-microsoftdefenderforendpoint-ac005534.md) |  |
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) |  |
-| [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) |  |
+| [AI Governance](../content/github-only-ai-governance-08f8560f.md) |  |
+| [Microsoft Defender For EndPoint](../content/github-only-microsoft-defender-for-endpoint-03b9463c.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
+| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) |  |
+| [Workspace Usage Report](../content/github-only-workspace-usage-report-bc24c7df.md) |  |
 
 ### Defender Workbooks (3)
 
@@ -721,9 +735,9 @@ This table is ingested by the following connectors:
 |:-------|:-------|:--------|:-------------------|
 | [ASimProcessEventMicrosoft365D](../asim/asimprocesseventmicrosoft365d.md) | ProcessEvent | Microsoft 365 Defender for endpoint |  |
 
-## Selection Criteria Summary (203 criteria, 262 total references)
+## Selection Criteria Summary (198 criteria, 254 total references)
 
-References by type: 0 connectors, 262 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 254 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -741,13 +755,11 @@ References by type: 0 connectors, 262 content items, 0 ASIM parsers, 0 other par
 | `InitiatingProcessCommandLine endswith "127.0.0.1"`<br>`InitiatingProcessCommandLine has "-a"`<br>`InitiatingProcessCommandLine has "-nao"`<br>`InitiatingProcessCommandLine has "-t"`<br>`InitiatingProcessCommandLine has "/all"`<br>`InitiatingProcessFileName in "explorer.exe,mobsync.exe"` | - | 3 | - | - | **3** |
 | `InitiatingProcessFileName == "java.exe"` | - | 3 | - | - | **3** |
 | `ProcessCommandLine has "deletejournal"`<br>`ProcessCommandLine has "usn"` | - | 3 | - | - | **3** |
-| `ActionType in "FileCreated,FileModified,FileRenamed"` | - | 3 | - | - | **3** |
 | `InitiatingProcessFileName == "cmd.exe"` | - | 3 | - | - | **3** |
 | `InitiatingProcessFileName == "solarwinds.businesslayerhost.exe"` | - | 2 | - | - | **2** |
 | `InitiatingProcessCommandLine has_all "advfirewall"`<br>`InitiatingProcessFileName == "netsh.exe"` | - | 2 | - | - | **2** |
 | `ProcessCommandLine has "hklm"`<br>`ProcessCommandLine has "sam"`<br>`ProcessCommandLine has "save"` | - | 2 | - | - | **2** |
 | `ProcessCommandLine !contains "/add"`<br>`ProcessCommandLine !contains "\\"`<br>`ProcessCommandLine contains "/do"`<br>`ProcessCommandLine contains "/domain"`<br>`ProcessCommandLine contains "group"`<br>`ProcessCommandLine contains "user"` | - | 2 | - | - | **2** |
-| `ActionType == "BrowserLaunchedToOpenUrl"` | - | 2 | - | - | **2** |
 | `ProcessCommandLine has "http"`<br>`ProcessCommandLine has "return"` | - | 2 | - | - | **2** |
 | `InitiatingProcessFileName == "msiexec.exe"`<br>`ProcessCommandLine contains "privilege::"`<br>`ProcessCommandLine contains "token::"`<br>`ProcessCommandLine has "sekurlsa"` | - | 2 | - | - | **2** |
 | `ProcessCommandLine has "DownloadFile"`<br>`ProcessCommandLine has "IEX"`<br>`ProcessCommandLine has "Invoke-Shellcode"`<br>`ProcessCommandLine has "Invoke-WebRequest"`<br>`ProcessCommandLine has "Net.WebClient"`<br>`ProcessCommandLine has "Start-BitsTransfer"`<br>`ProcessCommandLine has "http"`<br>`ProcessCommandLine has "mpcmdrun.exe"` | - | 2 | - | - | **2** |
@@ -777,7 +789,6 @@ References by type: 0 connectors, 262 content items, 0 ASIM parsers, 0 other par
 | `InitiatingProcessCommandLine has_any "E9495B87-D950-4AB5-87A5-FF6D70BF3E90"`<br>`InitiatingProcessFileName == "dllhost.exe"`<br>`ProcessIntegrityLevel == "High"` | - | 1 | - | - | **1** |
 | `InitiatingProcessFileName == "wsreset.exe"`<br>`ProcessIntegrityLevel == "High"` | - | 1 | - | - | **1** |
 | `InitiatingProcessFileName == "changepk.exe"`<br>`InitiatingProcessParentFileName == "slui.exe"`<br>`ProcessIntegrityLevel == "High"` | - | 1 | - | - | **1** |
-| `ActionType in "FileCreated,FileModified"` | - | 1 | - | - | **1** |
 | `ProcessCommandLine has_any "/bin/sh"` | - | 1 | - | - | **1** |
 | `InitiatingProcessFileName == "auditpol.exe"` | - | 1 | - | - | **1** |
 | `ProcessCommandLine has "powershell.exe"` | - | 1 | - | - | **1** |
@@ -820,11 +831,8 @@ References by type: 0 connectors, 262 content items, 0 ASIM parsers, 0 other par
 | `ProcessCommandLine has "DownloadFile"`<br>`ProcessCommandLine has "Invoke-Shellcode"`<br>`ProcessCommandLine has "Invoke-WebRequest"`<br>`ProcessCommandLine has "Net.WebClient"`<br>`ProcessCommandLine has "http:"` | - | 1 | - | - | **1** |
 | `ProcessCommandLine matchesregex "(.*)>(.*)"` | - | 1 | - | - | **1** |
 | `ProcessCommandLine contains "TVqQAAMAAAAEAAA"` | - | 1 | - | - | **1** |
-| `ActionType == "RegistryValueSet"` | - | 1 | - | - | **1** |
 | `ProcessCommandLine contains "payload"`<br>`ProcessCommandLine contains "targetip"`<br>`ProcessCommandLine contains "targetport"`<br>`ProcessCommandLine contains "verifybackdoor"` | - | 1 | - | - | **1** |
 | `InitiatingProcessCommandLine contains "WinHttpAutoProxySvc"`<br>`InitiatingProcessFileName == "svchost.exe"` | - | 1 | - | - | **1** |
-| `ActionType in "NamedPipeEvent,RegistryKeyCreated"` | - | 1 | - | - | **1** |
-| `ActionType == "FileCreated"` | - | 1 | - | - | **1** |
 | `ProcessCommandLine contains "%temp%"` | - | 1 | - | - | **1** |
 | `InitiatingProcessFileName in "excel.exe,outlook.exe,powerpnt.exe,winword.exe"` | - | 1 | - | - | **1** |
 | `InitiatingProcessFileName in "excel.exe,outlook.exe,winword.exe"` | - | 1 | - | - | **1** |
@@ -930,7 +938,8 @@ References by type: 0 connectors, 262 content items, 0 ASIM parsers, 0 other par
 | `InitiatingProcessCommandLine has "/bin/bash /tmp/"`<br>`ProcessCommandLine has "service apparmor stop"` | - | 1 | - | - | **1** |
 | `InitiatingProcessCommandLine has "php-cgi.exe"`<br>`ProcessCommandLine has_all "curl -fsSL"` | - | 1 | - | - | **1** |
 | `InitiatingProcessFileName in "cmd.exe,powershell.exe"`<br>`InitiatingProcessParentFileName startswith "tomcat"`<br>`ProcessCommandLine has_any "cmd.exe"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **262** | **0** | **0** | **262** |
+| `ProcessTokenElevation == "TokenElevationTypeFull"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **254** | **0** | **0** | **254** |
 
 ### AccountName
 
@@ -942,16 +951,9 @@ References by type: 0 connectors, 262 content items, 0 ASIM parsers, 0 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `FileCreated` | - | 5 | - | - | **5** |
-| `FileModified` | - | 4 | - | - | **4** |
-| `FileRenamed` | - | 3 | - | - | **3** |
-| `BrowserLaunchedToOpenUrl` | - | 2 | - | - | **2** |
 | `!= ListeningConnectionCreated` | - | 1 | - | - | **1** |
 | `LogonSuccess` | - | 1 | - | - | **1** |
 | `InboundConnectionAccepted` | - | 1 | - | - | **1** |
-| `RegistryValueSet` | - | 1 | - | - | **1** |
-| `NamedPipeEvent` | - | 1 | - | - | **1** |
-| `RegistryKeyCreated` | - | 1 | - | - | **1** |
 | `ProcessCreated` | - | 1 | - | - | **1** |
 
 ### FolderPath
@@ -1282,6 +1284,12 @@ References by type: 0 connectors, 262 content items, 0 ASIM parsers, 0 other par
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `High` | - | 3 | - | - | **3** |
+
+### ProcessTokenElevation
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `TokenElevationTypeFull` | - | 1 | - | - | **1** |
 
 ### ProcessVersionInfoCompanyName
 

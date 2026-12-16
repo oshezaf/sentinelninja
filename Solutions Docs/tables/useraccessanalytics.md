@@ -30,7 +30,7 @@ Reference for UserAccessAnalytics table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AADTenantId | string | Unique identifier of the Azure Tenant |
@@ -43,7 +43,7 @@ Reference for UserAccessAnalytics table in Azure Monitor Logs.
 | SourceEntityId | string | Unique identifier of entity which has access to the target entity |
 | SourceEntityName | string | Display name of entity which has access to the target entity |
 | SourceEntityType | string | Type of entity which has access to the target entity |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | TargetEntityId | string | Unique identifier of the entity which the source entity can access |
 | TargetEntityName | string | Display name of the entity which the source entity can access |
 | TargetEntityType | string | Type of the entity which the source entity can access |
@@ -67,7 +67,7 @@ Official Microsoft Learn documentation for field/column information:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
+| [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
 
 ---
 

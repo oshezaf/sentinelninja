@@ -80,7 +80,7 @@ This solution includes **12 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [NetskopeWebTx_Workbook](../content/netskopewebtx-netskopewebtx-workbook-95a52b5a.md) | [`NetskopeWebTransactions_CL`](../tables/netskopewebtransactions-cl.md) |
+| [Netskope Web Transactions](../content/netskopewebtx-netskope-web-transactions-e48635d3.md) | [`NetskopeWebTransactions_CL`](../tables/netskopewebtransactions-cl.md) |
 
 ### Parsers
 

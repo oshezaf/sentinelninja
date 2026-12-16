@@ -34,7 +34,7 @@ Reference for W3CIISLog table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | AzureDeploymentID | string | Azure deployment ID of the cloud service the log belongs to. Only populated when events are collected using Azure Diagnostics agent when data is pulled from Azure storage. |
@@ -57,7 +57,7 @@ Reference for W3CIISLog table in Azure Monitor Logs.
 | IsActive | string | Only populated for IIS logs collected from Azure Cloud Services (through Azure Diagnostics Extension). |
 | LastReportedDateTime | string | Only populated for IIS logs collected from Azure Cloud Services (through Azure Diagnostics Extension). |
 | MaliciousIP | string | Only populated for IIS logs collected from Azure Cloud Services (through Azure Diagnostics Extension). |
-| ManagementGroupName | string | Name of the management group for Operations Manager agents. For other agents this is AOI-&lt;workspace ID&gt;. |
+| ManagementGroupName | string | Name of the management group for Operations Manager agents. For other agents this is AOI-<workspace ID>. |
 | RemoteIPCountry | string | Country/region of the IP address of the client. |
 | RemoteIPLatitude | real | Latitude of the client IP address. |
 | RemoteIPLongitude | real | Longitude of the client IP address. |
@@ -69,7 +69,7 @@ Reference for W3CIISLog table in Azure Monitor Logs.
 | scWin32Status | string | Windows status code. |
 | Severity | int | Only populated for IIS logs collected from Azure Cloud Services through Azure Diagnostics Extension. |
 | sIP | string | IP address of the server on which the log file entry was generated. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | sPort | int | Server port number that is configured for the service. |
 | sSiteName | string | Name of the IIS site. |
 | StorageAccount | string | Only populated for IIS logs collected from Azure Cloud Services through Azure Diagnostics Extension. |
@@ -84,12 +84,13 @@ Official Microsoft Learn documentation for field/column information:
 
 - [W3CIISLog Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/w3ciislog)
 
-## Solutions (9)
+## Solutions (10)
 
 This table is used by the following solutions:
 
 - [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md)
 - [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md)
+- [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md)
 - [Microsoft Exchange Security - Exchange On-Premises](../solutions/microsoft-exchange-security-exchange-on-premises.md)
 - [Network Threat Protection Essentials](../solutions/network-threat-protection-essentials.md)
 - [SOC Handbook](../solutions/soc-handbook.md)
@@ -109,9 +110,9 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (47)
+## Content Items Using This Table (48)
 
-### Analytic Rules (15)
+### Analytic Rules (16)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
 
@@ -119,6 +120,12 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Log4j vulnerability exploit aka Log4Shell IP IOC](../content/apache-log4j-vulnerability-detection-log4j-vulnerability-exploit-aka-log4shell-ip-ioc-6e575295-a7e6-464c-8192-3e1d8fd6a990-c6cdb809.md) |  |
 | [User agent search for log4j exploitation attempt](../content/apache-log4j-vulnerability-detection-user-agent-search-for-log4j-exploitation-attempt-29283b22-a1c0-4d16-b0a9-3460b655a46a-d67cde36.md) |  |
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSA - key-shaped secret written to your logs](../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secret-written-to-your-logs-67dbf549-159a-45b8-bbec-ab719f890544-819a4759.md) |  |
 
 **In solution [Network Threat Protection Essentials](../solutions/network-threat-protection-essentials.md):**
 
@@ -186,7 +193,13 @@ This table is ingested by the following connectors:
 | [Malicious web application requests linked with Microsoft Defender for Endpoint (formerly Microsoft Defender ATP) alerts](../content/web-shells-threat-protection-malicious-web-application-requests-linked-with-microsoft-defender-for-e-xdr-fbfbf530-506b-49a4-81ad-4030885a195c-c6567603.md) |  |
 | [SUPERNOVA webshell](../content/web-shells-threat-protection-supernova-webshell-xdr-2acc91c3-17c2-4388-938e-4eac2d5894e8-b80c827a.md) | `csMethod == "GET"`<br>`csUriQuery contains "args"`<br>`csUriQuery contains "clazz"`<br>`csUriQuery contains "codes"`<br>`csUriQuery contains "method"`<br>`csUriStem contains "logoimagehandler.ashx"` |
 
-### Hunting Queries (16)
+### Hunting Queries (17)
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Hunting Query | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSA - key-shaped secrets already in your logs (30-day sweep)](../content/dugganusa-threat-intelligence-dugganusa-key-shaped-secrets-already-in-your-logs-30-day-sweep-9eb2060f-fcd7-4e1e-b779-07a69e7a458c-0dd6ba9f.md) |  |
 
 **In solution [Network Threat Protection Essentials](../solutions/network-threat-protection-essentials.md):**
 
@@ -224,7 +237,7 @@ This table is ingested by the following connectors:
 | [Exchange Servers and Associated Security Alerts](../content/github-only-exchange-servers-and-associated-security-alerts-84026aa0-7020-45d0-9f85-d526e43de2ab-6ad26286.md) |  |
 | [Suspected ProxyToken Exploitation](../content/github-only-suspected-proxytoken-exploitation-141a3be6-be08-4519-9698-2fc908f6761c-6b9da17e.md) | `cIP !startswith "127."`<br>`cIP !startswith "::"`<br>`cIP !startswith "fe80"`<br>`csCookie has "SecurityToken"`<br>`csMethod == "POST"`<br>`csUriQuery has "msExchEcpCanary"`<br>`csUriStem has "/ecp"` |
 
-### Workbooks (9)
+### Workbooks (8)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
 
@@ -237,6 +250,12 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-d91b4b8c.md) |  |
+
+**In solution [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [DugganUSAThreatIntelligence](../content/dugganusa-threat-intelligence-dugganusathreatintelligence-9990ae2d.md) |  |
 
 **In solution [Microsoft Exchange Security - Exchange On-Premises](../solutions/microsoft-exchange-security-exchange-on-premises.md):**
 
@@ -254,11 +273,9 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [ExchangeCompromiseHunting](../content/github-only-exchangecompromisehunting-4fe3c3f0.md) | `cIP !startswith "10."`<br>`cIP !startswith "127."`<br>`cIP !startswith "172."`<br>`cIP !startswith "::"`<br>`cIP !startswith "fe80"`<br>`csUriQuery startswith "t="`<br>`csUriStem == "/ews/exchange.asmx"` |
-| [IISServersMonitoringSecurity](../content/github-only-iisserversmonitoringsecurity-7e647cbc.md) | `csMethod !in "GET,POST,HEAD,OPTIONS"` |
-| [Log4jPostCompromiseHunting](../content/github-only-log4jpostcompromisehunting-7193cd47.md) |  |
-| [SecurityStatus](../content/github-only-securitystatus-c79b09ad.md) |  |
-| [UserMap](../content/github-only-usermap-db59dcfa.md) |  |
+| [Exchange Compromise Hunting](../content/github-only-exchange-compromise-hunting-5788af99.md) | `cIP !startswith "10."`<br>`cIP !startswith "127."`<br>`cIP !startswith "172."`<br>`cIP !startswith "::"`<br>`cIP !startswith "fe80"`<br>`csUriQuery startswith "t="`<br>`csUriStem == "/ews/exchange.asmx"` |
+| [IIS Servers - Monitoring & Security](../content/github-only-iis-servers-monitoring-&-security-5ae9a084.md) | `csMethod !in "GET,POST,HEAD,OPTIONS"` |
+| [User Map information](../content/github-only-user-map-information-34f6bdcc.md) |  |
 
 ### Defender Workbooks (1)
 
@@ -286,9 +303,9 @@ This table collects data from the following Azure resource types:
 - `microsoft.scvmm/virtualmachines`
 - `microsoft.compute/virtualmachinescalesets`
 
-## Selection Criteria Summary (14 criteria, 19 total references)
+## Selection Criteria Summary (16 criteria, 21 total references)
 
-References by type: 0 connectors, 19 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 21 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -306,17 +323,21 @@ References by type: 0 connectors, 19 content items, 0 ASIM parsers, 0 other pars
 | `cIP !startswith "127."`<br>`cIP !startswith "::"`<br>`cIP !startswith "fe80"`<br>`csUserAgent !in "-,MSRPC"` | - | 1 | - | - | **1** |
 | `cIP !startswith "127."`<br>`cIP !startswith "::"`<br>`cIP !startswith "fe80"`<br>`csUriStem contains "/owa/"` | - | 1 | - | - | **1** |
 | `cIP !startswith "127."`<br>`cIP !startswith "::"`<br>`cIP !startswith "fe80"`<br>`csCookie has "SecurityToken"`<br>`csMethod == "POST"`<br>`csUriQuery has "msExchEcpCanary"`<br>`csUriStem has "/ecp"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **19** | **0** | **0** | **19** |
+| `cIP !startswith "10."`<br>`cIP !startswith "127."`<br>`cIP !startswith "172."`<br>`cIP !startswith "::"`<br>`cIP !startswith "fe80"`<br>`csUriQuery startswith "t="`<br>`csUriStem == "/ews/exchange.asmx"` | - | 1 | - | - | **1** |
+| `csMethod !in "GET,POST,HEAD,OPTIONS"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **21** | **0** | **0** | **21** |
 
 ### cIP
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!startswith 127.` | - | 8 | - | - | **8** |
-| `!startswith ::` | - | 8 | - | - | **8** |
-| `!startswith fe80` | - | 8 | - | - | **8** |
+| `!startswith 127.` | - | 9 | - | - | **9** |
+| `!startswith ::` | - | 9 | - | - | **9** |
+| `!startswith fe80` | - | 9 | - | - | **9** |
 | `!= ::1` | - | 3 | - | - | **3** |
 | `!startswith 192.168.` | - | 3 | - | - | **3** |
+| `!startswith 10.` | - | 1 | - | - | **1** |
+| `!startswith 172.` | - | 1 | - | - | **1** |
 
 ### csCookie
 
@@ -330,6 +351,10 @@ References by type: 0 connectors, 19 content items, 0 ASIM parsers, 0 other pars
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `GET` | - | 3 | - | - | **3** |
 | `POST` | - | 1 | - | - | **1** |
+| `!= GET` | - | 1 | - | - | **1** |
+| `!= POST` | - | 1 | - | - | **1** |
+| `!= HEAD` | - | 1 | - | - | **1** |
+| `!= OPTIONS` | - | 1 | - | - | **1** |
 
 ### csReferer
 
@@ -345,10 +370,10 @@ References by type: 0 connectors, 19 content items, 0 ASIM parsers, 0 other pars
 | `contains clazz` | - | 2 | - | - | **2** |
 | `contains codes` | - | 2 | - | - | **2** |
 | `contains method` | - | 2 | - | - | **2** |
+| `startswith t=` | - | 2 | - | - | **2** |
 | `!has Protocol` | - | 1 | - | - | **1** |
 | `contains :` | - | 1 | - | - | **1** |
 | `contains @` | - | 1 | - | - | **1** |
-| `startswith t=` | - | 1 | - | - | **1** |
 | `has whoami` | - | 1 | - | - | **1** |
 | `has msExchEcpCanary` | - | 1 | - | - | **1** |
 
@@ -357,8 +382,8 @@ References by type: 0 connectors, 19 content items, 0 ASIM parsers, 0 other pars
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `contains logoimagehandler.ashx` | - | 2 | - | - | **2** |
+| `/ews/exchange.asmx` | - | 2 | - | - | **2** |
 | `has whoami` | - | 1 | - | - | **1** |
-| `/ews/exchange.asmx` | - | 1 | - | - | **1** |
 | `contains /owa/` | - | 1 | - | - | **1** |
 | `has /ecp` | - | 1 | - | - | **1** |
 

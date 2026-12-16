@@ -78,7 +78,7 @@ This solution includes **1 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [ForcepointCASB](../content/forcepoint-casb-forcepointcasb-d5d7df21.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [Forcepoint Cloud Access Security Broker (CASB)](../content/forcepoint-casb-forcepoint-cloud-access-security-broker-casb-61602736.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 
 ## Release Notes
 

@@ -25,14 +25,14 @@ Reference for ConfigurationData table in Azure Monitor Logs.
 - [Content Items](#content-items-using-this-table)
 - [Resource Types](#resource-types)
 
-## Schema (41 columns)
+## Schema (40 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/configurationdata)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Acls | string | The Access-Control List specifies which users or system processes are granted access to objects |
@@ -48,7 +48,6 @@ Reference for ConfigurationData table in Azure Monitor Logs.
 | Hive | string | Registry hive for the reporting registry key |
 | Location | string |  |
 | ManagementGroupName | string |  |
-| Name | string |  |
 | Publisher | string | Software publisher name |
 | RegistryKey | string | Registy key name |
 | Size | long | Size of the file |
@@ -56,7 +55,7 @@ Reference for ConfigurationData table in Azure Monitor Logs.
 | SoftwareName | string | Name of the software |
 | SoftwareType | string | Type of the software: Application Package Update |
 | SourceComputerId | string |  |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | SvcAccount | string | User account that is associated with the service executable explicitly to provide a security context for the service |
 | SvcController | string | Service property that was changed |
 | SvcDescription | string | Parent process for the daemon |

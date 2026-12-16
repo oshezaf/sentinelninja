@@ -14,6 +14,14 @@ author: Prateek Taneja, Benjamin Kovacevic
 | **Solution** | GitHub Only |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Playbooks/Sync-Sentinel-Incident-Comments-To-M365Defender/azuredeploy.json) |
 
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
+|:------|:-------------|:---------------:|:-------------:|:---------:|
+| [`SecurityIncident`](../tables/securityincident.md) | `ProviderName == "Microsoft 365 Defender"` | ✓ | ✗ | ✓ |
+
 ## Logic App Connectors
 
 This playbook uses **3** Logic App connectors / built-in actions:

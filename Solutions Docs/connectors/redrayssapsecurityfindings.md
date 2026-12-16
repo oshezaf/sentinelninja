@@ -31,7 +31,7 @@ This connector ingests data into the following tables:
 |:------|:---------------:|:-------------:|:---------:|
 | [`RedRaysAbapFindings_CL`](../tables/redraysabapfindings-cl.md) | ? | ✓ | ? |
 | [`RedRaysCloudFindings_CL`](../tables/redrayscloudfindings-cl.md) | ? | ✓ | ? |
-| [`RedRaysExportHealth_CL`](../tables/redraysexporthealth-cl.md) | ✗ | ✓ | ✗ |
+| [`RedRaysExportHealth_CL`](../tables/redraysexporthealth-cl.md) | ? | ✓ | ? |
 | [`RedRaysPasswordFindings_CL`](../tables/redrayspasswordfindings-cl.md) | ? | ✓ | ? |
 | [`RedRaysProfileChecks_CL`](../tables/redraysprofilechecks-cl.md) | ? | ✓ | ? |
 | [`RedRaysScanRuns_CL`](../tables/redraysscanruns-cl.md) | ? | ✓ | ? |

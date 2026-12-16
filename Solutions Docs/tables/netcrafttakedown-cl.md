@@ -8,9 +8,7 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✓ Yes |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✓ Yes ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -76,7 +74,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (7)
+## Content Items Using This Table (6)
 
 ### Analytic Rules (4)
 
@@ -97,19 +95,13 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Netcraft Takedown - Latest record inventory](../content/netcraftintegrationgateway-netcraft-takedown-latest-record-inventory-d945aaaf-39a1-46b2-8046-4f982eaa9839-55b3e3d8.md) |  |
 
-### Workbooks (2)
+### Workbooks (1)
 
 **In solution [NetcraftIntegrationGateway](../solutions/netcraftintegrationgateway.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [NetcraftTakedownOperations](../content/netcraftintegrationgateway-netcrafttakedownoperations-0b55219f.md) |  |
-
-**GitHub Only:**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [NetcraftTakedownOperations](../content/github-only-netcrafttakedownoperations-b679fbad.md) |  |
 
 ## Parsers Using This Table (2)
 

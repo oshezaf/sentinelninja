@@ -62,7 +62,7 @@ This solution includes **1 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [WithSecureTopComputersByInfections](../content/withsecureelementsviafunction-withsecuretopcomputersbyinfections-63577228.md) | [`WsSecurityEvents_CL`](../tables/wssecurityevents-cl.md) |
+| [WithSecure - Top computers by infections](../content/withsecureelementsviafunction-withsecure-top-computers-by-infections-3303826d.md) | [`WsSecurityEvents_CL`](../tables/wssecurityevents-cl.md) |
 
 ## Release Notes
 

@@ -68,7 +68,7 @@ This solution includes **1 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [ForcepointDLP](../content/forcepoint-dlp-forcepointdlp-aa61cdb9.md) | [`ForcepointDLPEvents_CL`](../tables/forcepointdlpevents-cl.md) |
+| [Forcepoint Data Loss Prevention (DLP)](../content/forcepoint-dlp-forcepoint-data-loss-prevention-dlp-f20093e4.md) | [`ForcepointDLPEvents_CL`](../tables/forcepointdlpevents-cl.md) |
 
 ---
 

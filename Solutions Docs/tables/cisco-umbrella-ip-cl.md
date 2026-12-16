@@ -65,7 +65,7 @@ This table is ingested by the following connectors:
 
 ### Analytic Rules (20)
 
-**GitHub Only:**
+**In solution [CiscoUmbrella](../solutions/ciscoumbrella.md):**
 
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
@@ -79,6 +79,11 @@ This table is ingested by the following connectors:
 | [Cisco Cloud Security - Request to blocklisted file type](../content/ciscoumbrella-cisco-cloud-security-request-to-blocklisted-file-type-de58ee9e-b229-4252-8537-41a4c2f4045e-4fbd74eb.md) |  |
 | [Cisco Cloud Security - URI contains IP address](../content/ciscoumbrella-cisco-cloud-security-uri-contains-ip-address-ee1818ec-5f65-4991-b711-bcf2ab7e36c3-8213dfcd.md) |  |
 | [Cisco Cloud Security - Windows PowerShell User-Agent Detected](../content/ciscoumbrella-cisco-cloud-security-windows-powershell-user-agent-detected-b12b3dab-d973-45af-b07e-e29bb34d8db9-9add09cc.md) |  |
+
+**GitHub Only:**
+
+| Analytic Rule | Selection Criteria |
+|:-------------|:-------------------|
 | [Cisco Umbrella - Connection to Unpopular Website Detected](../content/github-only-cisco-umbrella-connection-to-unpopular-website-detected-75297f62-10a8-4fc1-9b2a-12f25c6f05a7-f1ef1f4f.md) |  |
 | [Cisco Umbrella - Connection to non-corporate private network](../content/github-only-cisco-umbrella-connection-to-non-corporate-private-network-c9b6d281-b96b-4763-b728-9a04b9fe1246-d0eaf302.md) |  |
 | [Cisco Umbrella - Crypto Miner User-Agent Detected](../content/github-only-cisco-umbrella-crypto-miner-user-agent-detected-b619d1f1-7f39-4c7e-bf9e-afbb46457997-0f9ddd1e.md) |  |

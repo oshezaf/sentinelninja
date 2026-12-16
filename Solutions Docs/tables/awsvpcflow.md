@@ -34,7 +34,7 @@ Reference for AWSVPCFlow table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AccountId | string | The AWS account ID of the owner of the source network interface for which traffic is recorded. If the network interface is created by an AWS service, for example when creating a VPC endpoint or Network Load Balancer, the record may display unknown for this field. |
 | Action | string | The action that is associated with the traffic. |
 | AzId | string | The ID of the Availability Zone. |
@@ -63,7 +63,7 @@ Reference for AWSVPCFlow table in Azure Monitor Logs.
 | PktSrcAwsService | string | The name of the subset of IP address ranges for the PktSrcAddr field, if the source IP address is for an AWS service. |
 | Protocol | int | The IANA protocol number of the traffic. |
 | Region | string | The Region that contains the network interface for which traffic is recorded. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | SrcAddr | string | The source address for incoming traffic. |
 | SrcPort | int | The source port of the traffic. |
 | Start | datetime | The remote ip of the request. |
@@ -139,9 +139,9 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AWSS3](../content/github-only-awss3-8722dc32.md) | `Action in "-,ACCEPT,REJECT"` |
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) |  |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
+| [AWS S3 Workbook](../content/github-only-aws-s3-workbook-b26ba947.md) | `Action in "-,ACCEPT,REJECT"` |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) |  |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) |  |
 
 ### Defender Workbooks (4)
 
@@ -177,20 +177,23 @@ This table is ingested by the following connectors:
 |:-------|:-------|:--------|:-------------------|
 | [ASimNetworkSessionAWSVPC](../asim/asimnetworksessionawsvpc.md) | NetworkSession | AWS VPC |  |
 
-## Selection Criteria Summary (1 criteria, 1 total references)
+## Selection Criteria Summary (2 criteria, 2 total references)
 
-References by type: 1 connectors, 0 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 1 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `Action == "REJECT"` | 1 | - | - | - | **1** |
-| **Total** | **1** | **0** | **0** | **0** | **1** |
+| `Action in "-,ACCEPT,REJECT"` | - | 1 | - | - | **1** |
+| **Total** | **1** | **1** | **0** | **0** | **2** |
 
 ### Action
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `REJECT` | 1 | - | - | - | **1** |
+| `REJECT` | 1 | 1 | - | - | **2** |
+| `-` | - | 1 | - | - | **1** |
+| `ACCEPT` | - | 1 | - | - | **1** |
 
 ---
 

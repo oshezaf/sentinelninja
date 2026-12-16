@@ -24,14 +24,14 @@ Reference for CrowdStrikeHosts table in Azure Monitor Logs.
 - [Schema References](#schema-references)
 - [Parsers](#parsers-using-this-table)
 
-## Schema (97 columns)
+## Schema (96 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/crowdstrikehosts)
 
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AgentLoadFlags | string | Flags indicating the load status of the CrowdStrike agent. |
 | AgentLocalTime | string | Local time of the system where the agent is installed. |
 | AgentVersion | string | Version of the installed CrowdStrike agent. |
@@ -49,7 +49,6 @@ Reference for CrowdStrikeHosts table in Azure Monitor Logs.
 | ConnectionMacAddress | string | MAC address of the network interface used for CrowdStrike connection. |
 | CpuSignature | string | Unique identifier for the CPU architecture and features. |
 | CpuVendor | string | Manufacturer of the CPU. |
-| CrowdStrikeDomain | string | CrowdStrike host/domain configured for this connection; hard-coded on every record so hosts can be differentiated. |
 | DefaultGatewayIp | string | IP address of the default network gateway. |
 | DeploymentType | string | Type of CrowdStrike agent deployment on the host. |
 | DetectionSuppressionStatus | string | Status of detection suppression rules applied to the host. |
@@ -119,7 +118,7 @@ Reference for CrowdStrikeHosts table in Azure Monitor Logs.
 | ServiceProvider | string | Cloud service provider hosting the system. |
 | ServiceProviderAccountId | string | Account identifier from the cloud service provider. |
 | SiteName | string | Name of the site where the host is located. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | Status | string | Current operational status of the host. |
 | SystemManufacturer | string | Manufacturer of the system hardware. |
 | SystemProductName | string | Product name or model of the system. |

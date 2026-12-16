@@ -30,7 +30,7 @@ Reference for DSMAzureBlobStorageLogs table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | AccountName | string | The name of the storage account. |
 | AggregationCount | long | Number of events that were aggregated into a single entry. |
 | AggregationLastEventTime | datetime | The time (UTC) when the last request was received by storage. |
@@ -47,7 +47,7 @@ Reference for DSMAzureBlobStorageLogs table in Azure Monitor Logs.
 | RequesterUpn | string | The user principal names (UPN) of requestor. |
 | ResourceGroup | string | The Resource Group name of the storage account that was accessed. |
 | ResourceSubscriptionId | string | The subscription ID (GUID) of the storage account being accessed. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | StatusCode | string | The HTTP status code for the request. If the request is interrupted, this value might be set to Unknown. |
 | SumResponseBodySize | long | The sum of packets in responses written by the storage service, in bytes. If request(s) are unsuccessful, this value may be empty. |
 | TenantId | string | The Log Analytics workspace ID |
@@ -72,7 +72,7 @@ Official Microsoft Learn documentation for field/column information:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [DSTIMWorkbook](../content/github-only-dstimworkbook-062fa645.md) |  |
+| [Data Security - Sensitive Data Impact Assessment](../content/github-only-data-security-sensitive-data-impact-assessment-30fa7d6b.md) |  |
 
 ---
 

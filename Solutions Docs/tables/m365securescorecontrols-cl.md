@@ -44,7 +44,7 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [M365SecurityPosture](../content/github-only-m365securityposture-c0d92b62.md) |  |
+| [Microsoft 365 Security Posture](../content/github-only-microsoft-365-security-posture-aa557b3e.md) |  |
 
 ### Defender Workbooks (1)
 

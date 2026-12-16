@@ -66,7 +66,7 @@
 <li><a href="#parsers-using-this-table">Parsers</a></li>
 <li><a href="#resource-types">Resource Types</a></li>
 </ul>
-<h2 id="schema">Schema (59 columns)</h2>
+<h2 id="schema">Schema (55 columns)</h2>
 <p><strong>Source:</strong> <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/storagebloblogs">Azure Monitor documentation</a></p>
 <table id="schema-table">
 <thead>
@@ -85,7 +85,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">_ResourceId</td>
@@ -148,11 +148,6 @@
   <td style="text-align:left">The value of the Content-Length header for the request sent to the storage service.</td>
 </tr>
 <tr>
-  <td style="text-align:left">CopyDestinationArmId</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The ARM resource ID of the destination for a copy request.</td>
-</tr>
-<tr>
   <td style="text-align:left">CorrelationId</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">The ID that is used to correlate logs across resources.</td>
@@ -166,11 +161,6 @@
   <td style="text-align:left">DurationMs</td>
   <td style="text-align:left">real</td>
   <td style="text-align:left">The total time, expressed in milliseconds, to perform the requested operation. This includes the time to read the incoming request, and to send the response to the requester.</td>
-</tr>
-<tr>
-  <td style="text-align:left">EncryptionKeyTypeOfBlob</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">Type used to encrypt a blob during create/write operations.</td>
 </tr>
 <tr>
   <td style="text-align:left">Etag</td>
@@ -273,11 +263,6 @@
   <td style="text-align:left">The value of either the Content-MD5 header or the x-ms-content-md5 header in the request. The MD5 hash value specified in this field represents the content in the request.</td>
 </tr>
 <tr>
-  <td style="text-align:left">RequestRegion</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The source region of a request.</td>
-</tr>
-<tr>
   <td style="text-align:left">ResponseBodySize</td>
   <td style="text-align:left">long</td>
   <td style="text-align:left">The size of the response packets written by the storage service, in bytes. If a request is unsuccessful, this value may be empty.</td>
@@ -320,7 +305,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">SourceUri</td>
@@ -351,11 +336,6 @@
   <td style="text-align:left">TlsVersion</td>
   <td style="text-align:left">string</td>
   <td style="text-align:left">The TLS version used in the connection of request.</td>
-</tr>
-<tr>
-  <td style="text-align:left">TrafficClassification</td>
-  <td style="text-align:left">string</td>
-  <td style="text-align:left">The designation for origin of the incoming traffic.</td>
 </tr>
 <tr>
   <td style="text-align:left">Type</td>
@@ -568,15 +548,15 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-azurelogcoverage-05245bb5.html">AzureLogCoverage</a></td>
+  <td style="text-align:left"><a href="../content/github-only-azure-log-coverage-8fd54311.html">Azure Log Coverage</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-dodzerotrustworkbook-844294c8.html">DoDZeroTrustWorkbook</a></td>
+  <td style="text-align:left"><a href="../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.html">DoD Zero Trust Strategy Workbook</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/github-only-zerotruststrategyworkbook-cd80dc2b.html">ZeroTrustStrategyWorkbook</a></td>
+  <td style="text-align:left"><a href="../content/github-only-zero-trust-strategy-workbook-ea5dac67.html">Zero Trust Strategy Workbook</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>

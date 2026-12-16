@@ -108,7 +108,7 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [TalonInsights](../content/github-only-taloninsights-c91cfb4a.md) |  |
+| [Talon Insights](../content/github-only-talon-insights-aa1b227d.md) |  |
 
 ---
 

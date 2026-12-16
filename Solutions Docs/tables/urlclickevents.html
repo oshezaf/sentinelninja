@@ -87,7 +87,7 @@
 <tr>
   <td style="text-align:left">_IsBillable</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable is <code>false</code> ingestion isn't billed to your Azure account</td>
+  <td style="text-align:left">Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account</td>
 </tr>
 <tr>
   <td style="text-align:left">AccountUpn</td>
@@ -142,7 +142,7 @@
 <tr>
   <td style="text-align:left">SourceSystem</td>
   <td style="text-align:left">string</td>
-  <td style="text-align:left">The type of agent the event was collected by. For example, <code>OpsManager</code> for Windows agent, either direct connect or Operations Manager, <code>Linux</code> for all Linux agents, or <code>Azure</code> for Azure Diagnostics</td>
+  <td style="text-align:left">The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics</td>
 </tr>
 <tr>
   <td style="text-align:left">TenantId</td>
@@ -187,9 +187,10 @@
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/urlclickevents">UrlClickEvents Schema Reference (Azure Monitor)</a></li>
 <li><a href="https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-urlclickevents-table">UrlClickEvents Schema Reference (Defender XDR)</a></li>
 </ul>
-<h2 id="solutions">Solutions (7)</h2>
+<h2 id="solutions">Solutions (8)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
+<li><a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a></li>
 <li><a href="../solutions/microsoft-business-applications.html">Microsoft Business Applications</a></li>
 <li><a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a></li>
 <li><a href="../solutions/microsoft-defender-for-office-365.html">Microsoft Defender for Office 365</a></li>
@@ -215,7 +216,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (68)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (71)</h2>
 <h3 id="analytic-rules">Analytic Rules (5)</h3>
 <p><strong>In solution <a href="../solutions/microsoft-business-applications.html">Microsoft Business Applications</a>:</strong></p>
 <table>
@@ -323,7 +324,26 @@
 </tr>
 </tbody>
 </table>
-<h3 id="hunting-queries">Hunting Queries (58)</h3>
+<h3 id="hunting-queries">Hunting Queries (60)</h3>
+<p><strong>In solution <a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Hunting Query</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-email-carried-an-indicator,-and-who-clicked-defender-for-office--a952f95b-beae-444d-b308-1e7bcaafb1af-952f6d7e.html">DugganUSA - email carried an indicator, and who clicked (Defender for Office 365)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusa-retro-hunt,-which-indicators-already-reached-you-last-30-days-682a9dc2-0ec5-4959-941a-ba34a19b9c25-635cefd5.html">DugganUSA - retro-hunt, which indicators already reached you (last 30 days)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong></p>
 <table>
 <thead>
@@ -334,11 +354,35 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-blocked-clicks-trend-ac738108-451b-4341-ba38-021a00665415-f9fdc910.html">Blocked Clicks Trend</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-blocked-url-clicks-by-workload-22811654-25ac-43d6-ba63-699ec29dd6af-804a4494.html">Blocked URL Clicks by Workload</a></td>
   <td style="text-align:left"><code>Workload in &quot;Copilot,Email,Office,Teams&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-end-user-malicious-clicks-d24e9c4a-b72a-4a85-89cd-83760ae61155-9c8f1743.html">End user malicious clicks</a></td>
+  <td style="text-align:left"><code>ThreatTypes contains &quot;Phish&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-urlclickedinemail-2c6e7f75-d83c-4344-afdc-83335fe550e6-75ab3207.html">MDO_URLClickedinEmail</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-clicks-allowed-click-through-ba4f7e56-a2f8-4a30-b848-200fdc7fc3a2-d64cdc32.html">Malicious Clicks allowed (click-through)</a></td>
+  <td style="text-align:left"><code>IsClickedThrough == &quot;1&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-email-campaigns-by-recipient-url-clicks-af3477a3-22f8-45a3-aa01-069d40ba4bd3-e78d2112.html">Malicious Email Campaigns by Recipient URL Clicks</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-url-clicks-by-workload-c2b4ef3a-216d-4506-8b35-6a1b0f2a3bf7-d5719131.html">Malicious URL Clicks by workload</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-possible-device-code-phishing-attempts-ad76e484-f159-4d23-99ee-e734f0b8b60b-1166f1fb.html">Possible device code phishing attempts</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -358,6 +402,22 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-users-clicking-on-malicious-urls-malware-5a84e13a-bb17-4124-9564-d74cdb84c124-a53e7a94.html">Top 10 Users clicking on Malicious URLs (Malware)</a></td>
+  <td style="text-align:left"><code>ThreatTypes has &quot;Malware&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-users-clicking-on-malicious-urls-malware+phish+spam-7d7a3d3f-22db-4cdf-ba67-c57215777a3c-614dd301.html">Top 10 Users clicking on Malicious URLs (Malware+Phish+Spam)</a></td>
+  <td style="text-align:left"><code>ThreatTypes has_any &quot;Malware&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-users-clicking-on-malicious-urls-phish-a937905e-ee5c-406c-ab86-8e2581240112-e5164406.html">Top 10 Users clicking on Malicious URLs (Phish)</a></td>
+  <td style="text-align:left"><code>ThreatTypes has &quot;Phish&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-users-clicking-on-malicious-urls-spam-3a2fdf32-ebe7-4f65-a1c3-fc7faf23ae90-97cba5f5.html">Top 10 Users clicking on Malicious URLs (Spam)</a></td>
+  <td style="text-align:left"><code>ThreatTypes has &quot;Spam&quot;</code></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-users-clicking-on-malicious-urls-in-teams-b3b507e9-9f92-4751-8463-fc77394fed91-9d43f369.html">Top 10 Users clicking on malicious URLs in Teams</a></td>
   <td style="text-align:left"><code>ThreatTypes in &quot;Malware,Phish&quot;</code></td>
 </tr>
@@ -374,12 +434,40 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-url-click-attempts-by-threat-type-3eef362d-3aee-4950-9208-4afa6f7afbe9-0804ea5b.html">URL Click attempts by threat type</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-url-click-through-by-workload-07e1f2f5-3662-4e8b-8f52-5273d220976b-6c706bb4.html">URL Click-Through by Workload</a></td>
   <td style="text-align:left"><code>IsClickedThrough != &quot;0&quot;</code></td>
 </tr>
 <tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-url-clicks-by-action-4620ece3-dceb-4151-8621-5a56351c97cd-71c178c3.html">URL Clicks by Action</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-url-threat-protection-summary-a0d5391b-a44c-433c-8e08-7137f6e4a23c-5ead00e4.html">URL Threat Protection Summary</a></td>
   <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-url-click-count-by-click-action-3f007cdc-86bf-4657-9015-05101a3e54f5-9ff7257a.html">URL click count by click action</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-url-clicks-actions-by-url-bc46e331-3cb0-483d-9c90-989d2a59457f-bd855644.html">URL clicks actions by URL</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-user-clicked-through-events-f075d4c4-cf76-4e5d-9c2d-9ed524286316-66cc46a9.html">User clicked through events</a></td>
+  <td style="text-align:left"><code>ThreatTypes has &quot;Phish&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-user-clicks-on-malicious-inbound-emails-891f4865-75e5-4d40-bc24-ebf97da3ca9a-a5ebfb84.html">User clicks on malicious inbound emails</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-user-clicks-on-phishing-urls-in-emails-d823da0e-1334-4a66-8ff4-2c2c40d26295-36e1eb38.html">User clicks on phishing URLs in emails</a></td>
+  <td style="text-align:left"><code>ThreatTypes has &quot;Phish&quot;</code></td>
 </tr>
 </tbody>
 </table>
@@ -393,10 +481,6 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-blocked-clicks-trend-ac738108-451b-4341-ba38-021a00665415-f9fdc910.html">Blocked Clicks Trend</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-blocked-clicks-trend-ac738108-451b-4341-ba38-021a00665415-573356d8.html">Blocked Clicks Trend</a></td>
   <td style="text-align:left"></td>
 </tr>
@@ -405,24 +489,12 @@
   <td style="text-align:left"><code>Workload in &quot;Copilot,Email,Office,Teams&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-end-user-malicious-clicks-d24e9c4a-b72a-4a85-89cd-83760ae61155-9c8f1743.html">End user malicious clicks</a></td>
-  <td style="text-align:left"><code>ThreatTypes contains &quot;Phish&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-end-user-malicious-clicks-d24e9c4a-b72a-4a85-89cd-83760ae61155-918ddf10.html">End user malicious clicks</a></td>
   <td style="text-align:left"><code>ThreatTypes contains &quot;Phish&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-mdo-urlclickedinemail-2c6e7f75-d83c-4344-afdc-83335fe550e6-75ab3207.html">MDO_URLClickedinEmail</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-mdo-urlclickedinemail-2c6e7f75-d83c-4344-afdc-83335fe550e6-a83ff208.html">MDO_URLClickedinEmail</a></td>
   <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-clicks-allowed-click-through-ba4f7e56-a2f8-4a30-b848-200fdc7fc3a2-d64cdc32.html">Malicious Clicks allowed (click-through)</a></td>
-  <td style="text-align:left"><code>IsClickedThrough == &quot;1&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-malicious-clicks-allowed-click-through-ba4f7e56-a2f8-4a30-b848-200fdc7fc3a2-5f966755.html">Malicious Clicks allowed (click-through)</a></td>
@@ -433,15 +505,7 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-malicious-url-clicks-by-workload-c2b4ef3a-216d-4506-8b35-6a1b0f2a3bf7-d5719131.html">Malicious URL Clicks by workload</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-malicious-url-clicks-by-workload-c2b4ef3a-216d-4506-8b35-6a1b0f2a3bf7-4350a288.html">Malicious URL Clicks by workload</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-possible-device-code-phishing-attempts-ad76e484-f159-4d23-99ee-e734f0b8b60b-1166f1fb.html">Possible device code phishing attempts</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -465,32 +529,16 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-users-clicking-on-malicious-urls-malware-5a84e13a-bb17-4124-9564-d74cdb84c124-a53e7a94.html">Top 10 Users clicking on Malicious URLs (Malware)</a></td>
-  <td style="text-align:left"><code>ThreatTypes has &quot;Malware&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-users-clicking-on-malicious-urls-malware-5a84e13a-bb17-4124-9564-d74cdb84c124-7f05f661.html">Top 10 Users clicking on Malicious URLs (Malware)</a></td>
   <td style="text-align:left"><code>ThreatTypes has &quot;Malware&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-users-clicking-on-malicious-urls-malware+phish+spam-7d7a3d3f-22db-4cdf-ba67-c57215777a3c-614dd301.html">Top 10 Users clicking on Malicious URLs (Malware+Phish+Spam)</a></td>
-  <td style="text-align:left"><code>ThreatTypes has_any &quot;Malware&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-users-clicking-on-malicious-urls-malware+phish+spam-7d7a3d3f-22db-4cdf-ba67-c57215777a3c-3f763ab6.html">Top 10 Users clicking on Malicious URLs (Malware+Phish+Spam)</a></td>
   <td style="text-align:left"><code>ThreatTypes has_any &quot;Malware&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-users-clicking-on-malicious-urls-phish-a937905e-ee5c-406c-ab86-8e2581240112-e5164406.html">Top 10 Users clicking on Malicious URLs (Phish)</a></td>
-  <td style="text-align:left"><code>ThreatTypes has &quot;Phish&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-users-clicking-on-malicious-urls-phish-a937905e-ee5c-406c-ab86-8e2581240112-456d1f03.html">Top 10 Users clicking on Malicious URLs (Phish)</a></td>
   <td style="text-align:left"><code>ThreatTypes has &quot;Phish&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-top-10-users-clicking-on-malicious-urls-spam-3a2fdf32-ebe7-4f65-a1c3-fc7faf23ae90-97cba5f5.html">Top 10 Users clicking on Malicious URLs (Spam)</a></td>
-  <td style="text-align:left"><code>ThreatTypes has &quot;Spam&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-top-10-users-clicking-on-malicious-urls-spam-3a2fdf32-ebe7-4f65-a1c3-fc7faf23ae90-86ab4240.html">Top 10 Users clicking on Malicious URLs (Spam)</a></td>
@@ -513,20 +561,12 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-url-click-attempts-by-threat-type-3eef362d-3aee-4950-9208-4afa6f7afbe9-0804ea5b.html">URL Click attempts by threat type</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-url-click-attempts-by-threat-type-3eef362d-3aee-4950-9208-4afa6f7afbe9-90a9331f.html">URL Click attempts by threat type</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-url-click-through-by-workload-f9cc3c34-3424-42c6-878b-9f67808b086f-6820490a.html">URL Click-Through by Workload</a></td>
   <td style="text-align:left"><code>IsClickedThrough != &quot;0&quot;</code></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-url-clicks-by-action-4620ece3-dceb-4151-8621-5a56351c97cd-71c178c3.html">URL Clicks by Action</a></td>
-  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-url-clicks-by-action-4620ece3-dceb-4151-8621-5a56351c97cd-787f39e3.html">URL Clicks by Action</a></td>
@@ -537,15 +577,7 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-url-click-count-by-click-action-3f007cdc-86bf-4657-9015-05101a3e54f5-9ff7257a.html">URL click count by click action</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-url-click-count-by-click-action-3f007cdc-86bf-4657-9015-05101a3e54f5-5416c190.html">URL click count by click action</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-url-clicks-actions-by-url-bc46e331-3cb0-483d-9c90-989d2a59457f-bd855644.html">URL clicks actions by URL</a></td>
   <td style="text-align:left"></td>
 </tr>
 <tr>
@@ -553,24 +585,12 @@
   <td style="text-align:left"></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-user-clicked-through-events-f075d4c4-cf76-4e5d-9c2d-9ed524286316-66cc46a9.html">User clicked through events</a></td>
-  <td style="text-align:left"><code>ThreatTypes has &quot;Phish&quot;</code></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-user-clicked-through-events-f075d4c4-cf76-4e5d-9c2d-9ed524286316-0fc4752e.html">User clicked through events</a></td>
   <td style="text-align:left"><code>ThreatTypes has &quot;Phish&quot;</code></td>
 </tr>
 <tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-user-clicks-on-malicious-inbound-emails-891f4865-75e5-4d40-bc24-ebf97da3ca9a-a5ebfb84.html">User clicks on malicious inbound emails</a></td>
-  <td style="text-align:left"></td>
-</tr>
-<tr>
   <td style="text-align:left"><a href="../content/github-only-user-clicks-on-malicious-inbound-emails-891f4865-75e5-4d40-bc24-ebf97da3ca9a-a7f025a9.html">User clicks on malicious inbound emails</a></td>
   <td style="text-align:left"></td>
-</tr>
-<tr>
-  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-user-clicks-on-phishing-urls-in-emails-d823da0e-1334-4a66-8ff4-2c2c40d26295-36e1eb38.html">User clicks on phishing URLs in emails</a></td>
-  <td style="text-align:left"><code>ThreatTypes has &quot;Phish&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-user-clicks-on-phishing-urls-in-emails-d823da0e-1334-4a66-8ff4-2c2c40d26295-5289df9d.html">User clicks on phishing URLs in emails</a></td>
@@ -578,7 +598,22 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (1)</h3>
+<h3 id="workbooks">Workbooks (2)</h3>
+<p><strong>In solution <a href="../solutions/dugganusa-threat-intelligence.html">DugganUSA Threat Intelligence</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dugganusa-threat-intelligence-dugganusathreatintelligence-9990ae2d.html">DugganUSAThreatIntelligence</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong></p>
 <table>
 <thead>

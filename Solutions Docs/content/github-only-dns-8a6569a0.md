@@ -1,0 +1,47 @@
+# DNS
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Content Index](../content/content-index.md)
+
+---
+
+Gain extensive insight into your organization's DNS by analyzing, collecting and correlating all DNS events.
+This workbook exposes a variety of information about suspicious queries, malicious IP addresses and domain operations.
+
+| Attribute | Value |
+|:----------|:------|
+| **Type** | Workbook |
+| **Solution** | GitHub Only |
+| **Content Version** | `1.3.0` |
+| **Required Connectors** | [DNS](../connectors/dns.md) |
+| **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/Dns.json) |
+
+## Workbook Catalog Metadata
+
+| Attribute | Value |
+|:----------|:------|
+| **Catalog Key** | DnsWorkbook |
+| **Title** | DNS |
+| **Provider** | Microsoft |
+| **Version** | 1.3.0 |
+| **Data Type Dependencies** | DnsInventory, DnsEvents |
+| **Data Connector Dependencies** | DNS |
+| **Logo** | dns_logo.svg |
+| **Preview Images** | DnsWhite.png, DnsBlack.png |
+
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
+|:------|:-------------|:---------------:|:-------------:|:---------:|
+| [`DnsEvents`](../tables/dnsevents.md) |  | ✓ | ✗ | ✓ |
+| [`DnsInventory`](../tables/dnsinventory.md) |  | ✓ | ✗ | ✓ |
+
+---
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Workbooks](workbooks.md)
+

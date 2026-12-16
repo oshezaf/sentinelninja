@@ -75,7 +75,7 @@ This solution includes **2 content item(s)** (1 in solution, 1 discovered 🔍):
 
 | Name | Tables Used |
 |:-----|:------------|
-| [NetskopeEvents](../content/netskope-netskopeevents-8c0bf08d.md) | [`Netskope_Alerts_CL`](../tables/netskope-alerts-cl.md)<br>[`Netskope_Events_CL`](../tables/netskope-events-cl.md)<br>[`Netskope_WebTX_CL`](../tables/netskope-webtx-cl.md) |
+| [Netskope](../content/netskope-netskope-1856d462.md) | [`Netskope_Alerts_CL`](../tables/netskope-alerts-cl.md)<br>[`Netskope_Events_CL`](../tables/netskope-events-cl.md)<br>[`Netskope_WebTX_CL`](../tables/netskope-webtx-cl.md) |
 
 ### Parsers
 

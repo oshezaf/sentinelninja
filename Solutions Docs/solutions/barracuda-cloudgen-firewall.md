@@ -78,7 +78,7 @@ This solution includes **2 content item(s)** (1 in solution, 1 discovered 🔍):
 
 | Name | Tables Used |
 |:-----|:------------|
-| [Barracuda](../content/barracuda-cloudgen-firewall-barracuda-9d8c6fb5.md) ⚠️ | [`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`Perf`](../tables/perf.md)<br>[`Syslog`](../tables/syslog.md) |
+| [Barracuda CloudGen FW](../content/barracuda-cloudgen-firewall-barracuda-cloudgen-fw-fae649a3.md) ⚠️ | [`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`Perf`](../tables/perf.md)<br>[`Syslog`](../tables/syslog.md) |
 
 ### Parsers
 

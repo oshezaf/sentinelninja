@@ -72,7 +72,7 @@ This solution includes **5 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [NetskopeAlertEvents_Workbook](../content/netskopealertevents-netskopealertevents-workbook-9d0c49b9.md) | [`NetskopeAlertEvents_CL`](../tables/netskopealertevents-cl.md) |
+| [Netskope Alerts & Events](../content/netskopealertevents-netskope-alerts-&-events-6483dab1.md) | [`NetskopeAlertEvents_CL`](../tables/netskopealertevents-cl.md) |
 
 ### Parsers
 

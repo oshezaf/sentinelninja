@@ -94,8 +94,8 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [ProofPointThreatDashboard](../content/github-only-proofpointthreatdashboard-cb711596.md) |  |
-| [ProofpointTAP](../content/github-only-proofpointtap-f64c9a5d.md) |  |
+| [ProofPoint Threat Dashboard](../content/github-only-proofpoint-threat-dashboard-f8ab8b46.md) |  |
+| [Proofpoint TAP](../content/github-only-proofpoint-tap-64ed4450.md) |  |
 
 ## Parsers Using This Table (1)
 

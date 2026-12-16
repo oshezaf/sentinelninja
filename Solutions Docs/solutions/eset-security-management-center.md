@@ -71,7 +71,7 @@ This solution includes **3 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [esetSMCWorkbook](../content/eset-security-management-center-esetsmcworkbook-7ed61bc1.md) | [`eset_CL`](../tables/eset-cl.md) |
+| [Eset Security Management Center Overview](../content/eset-security-management-center-eset-security-management-center-overview-7f2c5d94.md) | [`eset_CL`](../tables/eset-cl.md) |
 
 ---
 

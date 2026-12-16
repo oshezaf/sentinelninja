@@ -33,7 +33,7 @@ Reference for Heartbeat table in Azure Monitor Logs.
 | Column Name | Type | Description |
 |:------------|:-----|:------------|
 | _BilledSize | real | The record size in bytes |
-| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable is `false` ingestion isn't billed to your Azure account |
+| _IsBillable | string | Specifies whether ingesting the data is billable. When _IsBillable isfalseingestion isn't billed to your Azure account |
 | _ResourceId | string | A unique identifier for the resource that the record is associated with |
 | _SubscriptionId | string | A unique identifier for the subscription that the record is associated with |
 | Category | string | Value is Direct Agent SCOM Agent or SCOM Management Server. |
@@ -57,7 +57,7 @@ Reference for Heartbeat table in Azure Monitor Logs.
 | ResourceType | string | Type of the Azure resource running the agent. Examples include virtualmachines or managedclusters. |
 | SCAgentChannel | string | Specfies how agent is connected to workspace. Possible values are Direct or SCManagementServer. |
 | Solutions | string | List of solutions deployed on the agent at the moment when Heartbeat was issued. |
-| SourceSystem | string | The type of agent the event was collected by. For example, `OpsManager` for Windows agent, either direct connect or Operations Manager, `Linux` for all Linux agents, or `Azure` for Azure Diagnostics |
+| SourceSystem | string | The type of agent the event was collected by. For example,OpsManagerfor Windows agent, either direct connect or Operations Manager,Linuxfor all Linux agents, orAzurefor Azure Diagnostics |
 | SubscriptionId | string | Subscription ID of the Azure resource running the agent |
 | TimeGenerated | datetime | Date and time the record was created. |
 | Type | string | The name of the table |
@@ -97,7 +97,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (30)
+## Content Items Using This Table (28)
 
 ### Analytic Rules (3)
 
@@ -122,7 +122,7 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [M2131_AssetStoppedLogging](../content/maturitymodelforeventlogmanagementm2131-m2131-assetstoppedlogging-xdr-4be5b645-1d08-49e4-b58d-07294ff19223-74b359e3.md) |  |
 
-### Workbooks (20)
+### Workbooks (18)
 
 **In solution [DORA Compliance](../solutions/dora-compliance.md):**
 
@@ -189,15 +189,13 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [AMAmigrationTracker](../content/github-only-amamigrationtracker-7a7462f4.md) |  |
-| [AzureLogCoverage](../content/github-only-azurelogcoverage-05245bb5.md) |  |
-| [DataCollectionHealthMonitoring](../content/github-only-datacollectionhealthmonitoring-360bf8be.md) |  |
-| [Data_Latency_Workbook](../content/github-only-data-latency-workbook-6c04e6e6.md) |  |
-| [ForcepointNGFWAdvanced](../content/github-only-forcepointngfwadvanced-901d419d.md) |  |
-| [IISServersMonitoringSecurity](../content/github-only-iisserversmonitoringsecurity-7e647cbc.md) |  |
-| [MicrosoftSecurityLicenseUtilization](../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.md) |  |
-| [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
-| [WindowsFirewall](../content/github-only-windowsfirewall-e0440cb8.md) | `Solutions contains "windowsFirewall"` |
+| [AMA migration tracker](../content/github-only-ama-migration-tracker-d81c8f00.md) |  |
+| [Azure Log Coverage](../content/github-only-azure-log-coverage-8fd54311.md) |  |
+| [Data Latency Workbook](../content/github-only-data-latency-workbook-16415617.md) |  |
+| [Data collection health monitoring](../content/github-only-data-collection-health-monitoring-e5a2d0d4.md) |  |
+| [IIS Servers - Monitoring & Security](../content/github-only-iis-servers-monitoring-&-security-5ae9a084.md) |  |
+| [Microsoft Security Feature & Telemetry Utilization](../content/github-only-microsoft-security-feature-&-telemetry-utilization-6e7bf37f.md) |  |
+| [Sentinel Workspace Recon Tools](../content/github-only-sentinel-workspace-recon-tools-a6023dc5.md) |  |
 
 ### Defender Workbooks (6)
 

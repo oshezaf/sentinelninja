@@ -1,6 +1,6 @@
 # Analytic Rules - D
 
-**145 analytic rules** starting with 'D'.
+**150 analytic rules** starting with 'D'.
 
 **Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
@@ -153,6 +153,11 @@
 | [Dragos Notifications](dragos-dragos-notifications-9a74fe72-4c21-4ac5-80d9-37434e809721-264e8545.md) | Medium | 📦 [Dragos](../solutions/dragos.md) |
 | [Drop attempts stateful anomaly on database](azure-sql-database-solution-for-sentinel-drop-attempts-stateful-anomaly-on-database-237c3855-138c-4588-a68f-b870abd3bfc9-7ce4340f.md) | Medium | 📦 [Azure SQL Database solution for sentinel](../solutions/azure-sql-database-solution-for-sentinel.md) |
 | [DSRM Account Abuse](standalone-content-dsrm-account-abuse-979c42dd-533e-4ede-b18b-31a84ba8b3d6-7eba24fb.md) | High | 📄 Standalone Content |
+| [DugganUSA - daily digest of failed sign-ins from DugganUSA IP indicators](dugganusa-threat-intelligence-dugganusa-daily-digest-of-failed-sign-ins-from-dugganusa-ip-indicators-d48faa29-0c46-498d-a4d8-0270ae1af1c3-25323b80.md) | Informational | 📦 [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
+| [DugganUSA - domain indicator matched in DNS activity (ASIM)](dugganusa-threat-intelligence-dugganusa-domain-indicator-matched-in-dns-activity-asim-9a82ac5f-d039-4ece-ad02-be2b2376123f-0e34de4f.md) | Medium | 📦 [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
+| [DugganUSA - IP indicator matched in network sessions (ASIM)](dugganusa-threat-intelligence-dugganusa-ip-indicator-matched-in-network-sessions-asim-c1372b99-168e-4c12-b120-d523bbd995ee-231b51b9.md) | Medium | 📦 [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
+| [DugganUSA - key-shaped secret written to your logs](dugganusa-threat-intelligence-dugganusa-key-shaped-secret-written-to-your-logs-67dbf549-159a-45b8-bbec-ab719f890544-819a4759.md) | High | 📦 [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
+| [DugganUSA - working credential used from a DugganUSA IP indicator](dugganusa-threat-intelligence-dugganusa-working-credential-used-from-a-dugganusa-ip-indicator-6e914b6e-74f2-4589-ab52-44c06b13eb51-77ea5e27.md) | High | 📦 [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
 | [Dumping LSASS Process Into a File](endpoint-threat-protection-essentials-dumping-lsass-process-into-a-file-a7b9df32-1367-402d-b385-882daf6e3020-8e3af60d.md) | High | 📦 [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md) |
 | [Dynatrace - Problem detection](dynatrace-dynatrace-problem-detection-415978ff-074e-4203-824a-b06153d77bf7-a4be516e.md) | Informational | 📦 [Dynatrace](../solutions/dynatrace.md) |
 | [Dynatrace Application Security - Attack detection](dynatrace-dynatrace-application-security-attack-detection-1b0b2065-8bac-5a00-83c4-1b58f69ac212-bb12d178.md) | High | 📦 [Dynatrace](../solutions/dynatrace.md) |

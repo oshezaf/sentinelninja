@@ -23,7 +23,7 @@ This content item queries data from the following tables:
 
 | Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
 |:------|:-------------|:---------------:|:-------------:|:---------:|
-| [`DeviceTvmSecureConfigurationAssessment`](../tables/devicetvmsecureconfigurationassessment.md) |  | ✓ | ✗ | ✓ |
+| [`DeviceTvmSecureConfigurationAssessment`](../tables/devicetvmsecureconfigurationassessment.md) | `OSPlatform has "Linux"`<br>`OSPlatform has "macOS"`<br>`OSPlatform startswith "Windows"` | ✓ | ✗ | ✓ |
 
 ---
 

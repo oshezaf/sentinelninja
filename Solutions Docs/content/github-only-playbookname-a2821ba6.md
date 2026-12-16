@@ -14,6 +14,14 @@ author: Dennis Pike
 | **Solution** | GitHub Only |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Playbooks/Get-MDEFileActivityWithin30Mins/azuredeploy.json) |
 
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Transformations | Ingestion API | Lake-Only |
+|:------|:---------------:|:-------------:|:---------:|
+| [`IncidentFileActions_CL`](../tables/incidentfileactions-cl.md) | ? | ✓ | ? |
+
 ## Logic App Connectors
 
 This playbook uses **4** Logic App connectors / built-in actions:

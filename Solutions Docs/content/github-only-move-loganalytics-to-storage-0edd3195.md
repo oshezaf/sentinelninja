@@ -14,6 +14,14 @@
 | **Solution** | GitHub Only |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Playbooks/%5BDeprecated%5DMove-LogAnalytics-to-Storage/%5BDeprecated%5Dazuredeploy.json) |
 
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Transformations | Ingestion API | Lake-Only |
+|:------|:---------------:|:-------------:|:---------:|
+| [`Usage`](../tables/usage.md) | ✗ | ✗ | ✗ |
+
 ## Logic App Connectors
 
 This playbook uses **2** Logic App connectors / built-in actions:

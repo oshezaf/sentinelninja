@@ -70,7 +70,7 @@ This solution includes **32 content item(s)** (31 in solution, 1 discovered 🔍
 | Name | Tables Used |
 |:-----|:------------|
 | [AutomationHealth](../content/sentinelsoaressentials-automationhealth-09dce6f5.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`SentinelHealth`](../tables/sentinelhealth.md)<br>*Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
-| [IncidentOverview](../content/sentinelsoaressentials-incidentoverview-c5ea1b65.md) ⚠️ | - |
+| [Incident overview](../content/sentinelsoaressentials-incident-overview-9e66ea46.md) ⚠️ | - |
 | [IncidentTasksWorkbook](../content/sentinelsoaressentials-incidenttasksworkbook-37a89581.md) | *Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
 | [SecurityOperationsEfficiency](../content/sentinelsoaressentials-securityoperationsefficiency-4e91f3d3.md) | *Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
 

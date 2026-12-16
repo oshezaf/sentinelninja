@@ -108,7 +108,7 @@ This solution includes **27 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [LinuxMachines](../content/syslog-linuxmachines-b765d65a.md) | [`Syslog`](../tables/syslog.md) |
+| [Linux machines](../content/syslog-linux-machines-dbc62aa1.md) | [`Syslog`](../tables/syslog.md) |
 | [SyslogConnectorsOverviewWorkbook](../content/syslog-syslogconnectorsoverviewworkbook-1e6251c7.md) | - |
 
 ### Defender Workbook

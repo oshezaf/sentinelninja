@@ -91,7 +91,7 @@ This index organizes ASIM parsers by the product or data source they normalize. 
 | [Microsoft Windows Events](#microsoft-windows-events) | 2 | 1 | 2 |
 | [Microsoft Windows Events Sysmon](#microsoft-windows-events-sysmon) | 4 | 2 | 2 |
 | [MS DNS Events](#ms-dns-events) | 2 | 1 | 2 |
-| [Native](#native) | 14 | 14 | 14 |
+| [Native](#native) | 14 | 14 | 13 |
 | [Netskope Security Cloud](#netskope-security-cloud) | 1 | 1 | 1 |
 | [Okta](#okta) | 3 | 1 | 3 |
 | [OpenSSH](#openssh) | 1 | 1 | 1 |
@@ -1164,7 +1164,7 @@ This index organizes ASIM parsers by the product or data source they normalize. 
 
 **Schemas:** AgentEvent, AlertEvent, AssetEntity, AuditEvent, Authentication, DhcpEvent, Dns, EmailEvent, FileEvent, NetworkSession, ProcessEvent, RegistryEvent, UserManagement, WebSession
 
-**Tables:** [ASimAgentEventLogs](../tables/asimagenteventlogs.md), [ASimAlertEventLogs](../tables/asimalerteventlogs.md), [ASimAssetEntityLogs](../tables/asimassetentitylogs.md), [ASimAuditEventLogs](../tables/asimauditeventlogs.md), [ASimAuthenticationEventLogs](../tables/asimauthenticationeventlogs.md), [ASimDhcpEventLogs](../tables/asimdhcpeventlogs.md), [ASimDnsActivityLogs](../tables/asimdnsactivitylogs.md), [ASimEmailEventLogs](../tables/asimemaileventlogs.md), [ASimFileEventLogs](../tables/asimfileeventlogs.md), [ASimNetworkSessionLogs](../tables/asimnetworksessionlogs.md), [ASimProcessEventLogs](../tables/asimprocesseventlogs.md), [ASimRegistryEventLogs](../tables/asimregistryeventlogs.md), [ASimUserManagementActivityLogs](../tables/asimusermanagementactivitylogs.md), [ASimWebSessionLogs](../tables/asimwebsessionlogs.md)
+**Tables:** [ASimAgentEventLogs](../tables/asimagenteventlogs.md), [ASimAlertEventLogs](../tables/asimalerteventlogs.md), [ASimAssetEntityLogs](../tables/asimassetentitylogs.md), [ASimAuditEventLogs](../tables/asimauditeventlogs.md), [ASimAuthenticationEventLogs](../tables/asimauthenticationeventlogs.md), [ASimDhcpEventLogs](../tables/asimdhcpeventlogs.md), [ASimDnsActivityLogs](../tables/asimdnsactivitylogs.md), [ASimFileEventLogs](../tables/asimfileeventlogs.md), [ASimNetworkSessionLogs](../tables/asimnetworksessionlogs.md), [ASimProcessEventLogs](../tables/asimprocesseventlogs.md), [ASimRegistryEventLogs](../tables/asimregistryeventlogs.md), [ASimUserManagementActivityLogs](../tables/asimusermanagementactivitylogs.md), [ASimWebSessionLogs](../tables/asimwebsessionlogs.md)
 
 ### Parsers
 
@@ -1177,7 +1177,7 @@ This index organizes ASIM parsers by the product or data source they normalize. 
 | ASim: [ASimAuthenticationNative](asimauthenticationnative.md)<br>vim: [vimAuthenticationNative](vimauthenticationnative.md) | Authentication | [ASimAuthenticationEventLogs](../tables/asimauthenticationeventlogs.md) | 0.1.0 |
 | ASim: [ASimDhcpEventNative](asimdhcpeventnative.md)<br>vim: [vimDhcpEventNative](vimdhcpeventnative.md) | DhcpEvent | [ASimDhcpEventLogs](../tables/asimdhcpeventlogs.md) | 0.1.1 |
 | ASim: [ASimDnsNative](asimdnsnative.md)<br>vim: [vimDnsNative](vimdnsnative.md) | Dns | [ASimDnsActivityLogs](../tables/asimdnsactivitylogs.md) | 0.8.0 |
-| ASim: [ASimEmailEventNative](asimemaileventnative.md)<br>vim: [vimEmailEventNative](vimemaileventnative.md) | EmailEvent | [ASimEmailEventLogs](../tables/asimemaileventlogs.md) | 0.1.0 |
+| ASim: [ASimEmailEventNative](asimemaileventnative.md)<br>vim: [vimEmailEventNative](vimemaileventnative.md) | EmailEvent |  | 0.1.0 |
 | ASim: [ASimFileEventNative](asimfileeventnative.md)<br>vim: [vimFileEventNative](vimfileeventnative.md) | FileEvent | [ASimFileEventLogs](../tables/asimfileeventlogs.md) | 0.1.1 |
 | ASim: [ASimNetworkSessionNative](asimnetworksessionnative.md)<br>vim: [vimNetworkSessionNative](vimnetworksessionnative.md) | NetworkSession | [ASimNetworkSessionLogs](../tables/asimnetworksessionlogs.md) | 0.3.0 |
 | ASim: [ASimProcessEventNative](asimprocesseventnative.md)<br>vim: [vimProcessEventNative](vimprocesseventnative.md) | ProcessEvent | [ASimProcessEventLogs](../tables/asimprocesseventlogs.md) | 0.1.1 |

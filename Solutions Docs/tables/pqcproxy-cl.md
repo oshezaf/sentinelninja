@@ -8,9 +8,7 @@
 
 | Attribute | Value |
 |:----------|:------|
-| **Supports Transformations** | ✗ No |
 | **Ingestion API Supported** | ✓ Yes |
-| **Lake-Only Ingestion** | ✗ No ([source](https://learn.microsoft.com/azure/sentinel/data-connectors-reference)) |
 
 ## Contents
 
@@ -65,7 +63,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (8)
+## Content Items Using This Table (7)
 
 ### Analytic Rules (6)
 
@@ -80,19 +78,13 @@ This table is ingested by the following connectors:
 | [TLS handshake failure spike on PQC Proxy](../content/qcryptonpqcproxy-tls-handshake-failure-spike-on-pqc-proxy-a1b0d0b5-3731-4e41-ad1e-b8fd9db4a764-7d0abb68.md) |  |
 | [Upstream backend connection failures on PQC Proxy](../content/qcryptonpqcproxy-upstream-backend-connection-failures-on-pqc-proxy-c0e503d8-766c-4201-bf3b-c9101278707e-6d113f23.md) |  |
 
-### Workbooks (2)
+### Workbooks (1)
 
 **In solution [QCryptonPQCProxy](../solutions/qcryptonpqcproxy.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [QCryptonPQCProxyPosture](../content/qcryptonpqcproxy-qcryptonpqcproxyposture-4c4e32d4.md) |  |
-
-**GitHub Only:**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [QCryptonPQCProxyPosture](../content/github-only-qcryptonpqcproxyposture-47eacd20.md) |  |
 
 ---
 
