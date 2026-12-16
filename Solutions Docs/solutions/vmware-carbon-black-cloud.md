@@ -59,8 +59,8 @@ This solution uses **10 table(s)**:
 | [`ASimProcessEventLogs`](../tables/asimprocesseventlogs.md) | [VMware Carbon Black Cloud via AWS S3 (via Codeless Connector Framework)](../connectors/carbonblackawss3.md) | - |
 | [`ASimRegistryEventLogs`](../tables/asimregistryeventlogs.md) | [VMware Carbon Black Cloud via AWS S3 (via Codeless Connector Framework)](../connectors/carbonblackawss3.md) | - |
 | [`CarbonBlackAuditLogs_CL`](../tables/carbonblackauditlogs-cl.md) 🔶 | [[DEPRECATED] VMware Carbon Black Cloud (using Azure Function)](../connectors/vmwarecarbonblack.md) | - |
-| [`CarbonBlackEvents_CL`](../tables/carbonblackevents-cl.md) 🔶 | [[DEPRECATED] VMware Carbon Black Cloud (using Azure Function)](../connectors/vmwarecarbonblack.md) | Analytics, Workbooks |
-| [`CarbonBlackNotifications_CL`](../tables/carbonblacknotifications-cl.md) 🔶 | [[DEPRECATED] VMware Carbon Black Cloud (using Azure Function)](../connectors/vmwarecarbonblack.md) | Analytics |
+| [`CarbonBlackEvents_CL`](../tables/carbonblackevents-cl.md) 🔶 | [[DEPRECATED] VMware Carbon Black Cloud (using Azure Function)](../connectors/vmwarecarbonblack.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
+| [`CarbonBlackNotifications_CL`](../tables/carbonblacknotifications-cl.md) 🔶 | [[DEPRECATED] VMware Carbon Black Cloud (using Azure Function)](../connectors/vmwarecarbonblack.md) | Analytics, Custom Detection |
 | [`CarbonBlack_Alerts_CL`](../tables/carbonblack-alerts-cl.md) | [VMware Carbon Black Cloud via AWS S3 (via Codeless Connector Framework)](../connectors/carbonblackawss3.md) | - |
 | [`CarbonBlack_Watchlist_CL`](../tables/carbonblack-watchlist-cl.md) | [VMware Carbon Black Cloud via AWS S3 (via Codeless Connector Framework)](../connectors/carbonblackawss3.md) | - |
 
@@ -69,13 +69,15 @@ This solution uses **10 table(s)**:
 
 ## Content Items
 
-This solution includes **6 content item(s)**:
+This solution includes **9 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Playbooks | 3 |
 | Analytic Rules | 2 |
+| Custom Detection | 2 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Analytic Rules
 
@@ -84,11 +86,24 @@ This solution includes **6 content item(s)**:
 | [Critical Threat Detected](../content/vmware-carbon-black-cloud-critical-threat-detected-2ca4e7fc-c61a-49e5-9736-5da8035c47e0-a9660dac.md) | Medium | LateralMovement | [`CarbonBlackNotifications_CL`](../tables/carbonblacknotifications-cl.md) |
 | [Known Malware Detected](../content/vmware-carbon-black-cloud-known-malware-detected-9f86885f-f31f-4e66-a39d-352771ee789e-b24b2c6a.md) | Medium | Execution | [`CarbonBlackEvents_CL`](../tables/carbonblackevents-cl.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Critical Threat Detected](../content/vmware-carbon-black-cloud-critical-threat-detected-xdr-2ca4e7fc-c61a-49e5-9736-5da8035c47e0-683de78a.md) | 'This creates an incident in the event a critical threat was identified on a Carbon Black managed en... | [`CarbonBlackNotifications_CL`](../tables/carbonblacknotifications-cl.md) *(read)* |
+| [Known Malware Detected](../content/vmware-carbon-black-cloud-known-malware-detected-xdr-9f86885f-f31f-4e66-a39d-352771ee789e-cfb0fe21.md) | 'This creates an incident when a known Malware is detected on a endpoint managed by a Carbon Black.' | [`CarbonBlackEvents_CL`](../tables/carbonblackevents-cl.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [VMwareCarbonBlack](../content/vmware-carbon-black-cloud-vmwarecarbonblack-d982f4a4.md) | [`CarbonBlackEvents_CL`](../tables/carbonblackevents-cl.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [VMware Carbon Black Cloud](../content/vmware-carbon-black-cloud-vmware-carbon-black-cloud-112f3fe8-8c6e-529c-bada-5c783235ff14-c181e17c.md) | - | [`CarbonBlackEvents_CL`](../tables/carbonblackevents-cl.md) *(read)* |
 
 ### Playbooks
 

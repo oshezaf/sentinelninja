@@ -21,6 +21,17 @@ Triggers when a new subdomain is detected for a monitored keyword/domain.
 | **Required Connectors** | [CybleVisionAlerts](../connectors/cyblevisionalerts.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cyble%20Vision/Analytic%20Rules/Alerts_subdomains_rule.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

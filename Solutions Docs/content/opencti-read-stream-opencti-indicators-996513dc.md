@@ -14,6 +14,17 @@ This playbook fetches indicators from OpenCTI and send to Sentinel. Supported ty
 | **Solution** | [OpenCTI](../solutions/opencti.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/OpenCTI/Playbooks/OpenCTIPlaybooks/OpenCTI-GetIndicatorsStream/azuredeploy.json) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Logic App Connectors
 
 This playbook uses **1** Logic App connector / built-in action:

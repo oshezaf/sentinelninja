@@ -59,21 +59,23 @@ This solution uses **2 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`GCPDNS`](../tables/gcpdns.md) | [Google Cloud Platform DNS (via Codeless Connector Framework)](../connectors/gcpdnslogsccpdefinition.md) | Analytics, Hunting, Workbooks |
-| [`GCP_DNS_CL`](../tables/gcp-dns-cl.md) 🔶 | [[DEPRECATED] Google Cloud Platform DNS](../connectors/gcpdnsdataconnector.md) | Analytics, Hunting, Workbooks |
+| [`GCPDNS`](../tables/gcpdns.md) | [Google Cloud Platform DNS (via Codeless Connector Framework)](../connectors/gcpdnslogsccpdefinition.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`GCP_DNS_CL`](../tables/gcp-dns-cl.md) 🔶 | [[DEPRECATED] Google Cloud Platform DNS](../connectors/gcpdnsdataconnector.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **23 content item(s)**:
+This solution includes **35 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 11 |
+| Custom Detection | 11 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -91,6 +93,22 @@ This solution includes **23 content item(s)**:
 | [Google DNS - Possible data exfiltration](../content/googlecloudplatformdns-google-dns-possible-data-exfiltration-705bed63-668f-4508-9d2d-26faf4010700-4755c5a5.md) | High | Exfiltration | [`GCPDNS`](../tables/gcpdns.md)<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) |
 | [Google DNS - Request to dynamic DNS service](../content/googlecloudplatformdns-google-dns-request-to-dynamic-dns-service-09fc03e0-daec-4b22-8afa-4bba30d7e909-53e7965a.md) | Medium | CommandAndControl | [`GCPDNS`](../tables/gcpdns.md)<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) |
 | [Google DNS - UNC2452 (Nobelium) APT Group activity](../content/googlecloudplatformdns-google-dns-unc2452-nobelium-apt-group-activity-22a613ea-c338-4f91-bbd3-3be97b00ebf9-74349df9.md) | High | CommandAndControl | [`GCPDNS`](../tables/gcpdns.md)<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Google DNS - CVE-2020-1350 (SIGRED) exploitation pattern](../content/googlecloudplatformdns-google-dns-cve-2020-1350-sigred-exploitation-pattern-xdr-1267d53d-f5fd-418b-b8da-34453a5994c2-835fedf6.md) | 'Detects exploitation pattern of CVE-2020-1350 (SIGRED) vulnerability.' | [`GCPDNS`](../tables/gcpdns.md) *(read)*<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) *(read)* |
+| [Google DNS - CVE-2021-34527 (PrintNightmare) external exploit](../content/googlecloudplatformdns-google-dns-cve-2021-34527-printnightmare-external-exploit-xdr-e632e73a-06c4-47f6-8bed-b2498aa6e30f-272fe73c.md) | 'Detects CVE-2021-34527 (PrintNightmare) external exploit' | [`GCPDNS`](../tables/gcpdns.md) *(read)*<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) *(read)* |
+| [Google DNS - CVE-2021-40444 exploitation](../content/googlecloudplatformdns-google-dns-cve-2021-40444-exploitation-xdr-6758c671-e9ee-495d-b6b0-92ffd08a8c3b-6b4fe1c3.md) | 'Detects CVE-2021-40444 exploitation.' | [`GCPDNS`](../tables/gcpdns.md) *(read)*<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) *(read)* |
+| [Google DNS - Exchange online autodiscover abuse](../content/googlecloudplatformdns-google-dns-exchange-online-autodiscover-abuse-xdr-424c2aca-5367-4247-917a-5d0f7035e40e-7ff025a6.md) | 'Detects possible Exchange online autodiscover abuse.' | [`GCPDNS`](../tables/gcpdns.md) *(read)*<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) *(read)* |
+| [Google DNS - IP check activity](../content/googlecloudplatformdns-google-dns-ip-check-activity-xdr-35221a58-cacb-4174-9bb4-ee777784fbce-c528bd28.md) | 'Detects requests to ip lookup resources.' | [`GCPDNS`](../tables/gcpdns.md) *(read)*<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) *(read)* |
+| [Google DNS - Malicous Python packages](../content/googlecloudplatformdns-google-dns-malicous-python-packages-xdr-75491db8-eaf7-40bb-a46a-279872cc82f5-daebd780.md) | 'Detects requests to resources with malicious Python packages.' | [`GCPDNS`](../tables/gcpdns.md) *(read)*<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) *(read)* |
+| [Google DNS - Multiple errors for source](../content/googlecloudplatformdns-google-dns-multiple-errors-for-source-xdr-7e81a935-5e91-45a5-92fd-3b58c180513b-1c48b302.md) | 'Detects multiple errors for the same source IP address.' | [`GCPDNS`](../tables/gcpdns.md) *(read)*<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) *(read)* |
+| [Google DNS - Multiple errors to same domain](../content/googlecloudplatformdns-google-dns-multiple-errors-to-same-domain-xdr-da04a5d6-e2be-4cba-8cdb-a3f2efa87e9e-3fb34a80.md) | 'Detects multiple errors to same domain.' | [`GCPDNS`](../tables/gcpdns.md) *(read)*<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) *(read)* |
+| [Google DNS - Possible data exfiltration](../content/googlecloudplatformdns-google-dns-possible-data-exfiltration-xdr-705bed63-668f-4508-9d2d-26faf4010700-917c6cce.md) | 'Detects possible data exfiltration.' | [`GCPDNS`](../tables/gcpdns.md) *(read)*<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) *(read)* |
+| [Google DNS - Request to dynamic DNS service](../content/googlecloudplatformdns-google-dns-request-to-dynamic-dns-service-xdr-09fc03e0-daec-4b22-8afa-4bba30d7e909-fa8349c6.md) | 'Detects requests to ip lookup resources.' | [`GCPDNS`](../tables/gcpdns.md) *(read)*<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) *(read)* |
+| [Google DNS - UNC2452 (Nobelium) APT Group activity](../content/googlecloudplatformdns-google-dns-unc2452-nobelium-apt-group-activity-xdr-22a613ea-c338-4f91-bbd3-3be97b00ebf9-7609821c.md) | 'Detects UNC2452 (Nobelium) APT Group activity.' | [`GCPDNS`](../tables/gcpdns.md) *(read)*<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) *(read)* |
 
 ### Hunting Queries
 
@@ -112,6 +130,12 @@ This solution includes **23 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [GCPDNS](../content/googlecloudplatformdns-gcpdns-15de76e5.md) | [`GCPDNS`](../tables/gcpdns.md)<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Google Cloud Platform DNS](../content/googlecloudplatformdns-google-cloud-platform-dns-cab39a28-2249-54de-966d-e5cc4cfcf94c-9f6238bc.md) | - | [`GCPDNS`](../tables/gcpdns.md) *(read)*<br>[`GCP_DNS_CL`](../tables/gcp-dns-cl.md) *(read)* |
 
 ### Parsers
 

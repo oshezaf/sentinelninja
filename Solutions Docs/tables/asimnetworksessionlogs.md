@@ -197,13 +197,14 @@ Official Microsoft Learn documentation for field/column information:
 
 - [ASimNetworkSessionLogs Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/asimnetworksessionlogs)
 
-## Solutions (8)
+## Solutions (9)
 
 This table is used by the following solutions:
 
 - [Cisco Meraki Events via REST API](../solutions/cisco-meraki-events-via-rest-api.md)
 - [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md)
 - [Lumen Defender Threat Feed](../solutions/lumen-defender-threat-feed.md)
+- [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [SAP LogServ](../solutions/sap-logserv.md)
 - [Standalone Content](../solutions/standalone-content.md)
 - [SynqlyIntegrationConnector](../solutions/synqlyintegrationconnector.md)
@@ -225,7 +226,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (3)
+## Content Items Using This Table (4)
 
 ### Hunting Queries (1)
 
@@ -249,6 +250,14 @@ This table is ingested by the following connectors:
 |:-------------|
 | [WindowsFirewallViaAMA](../content/github-only-windowsfirewallviaama-c6e9060b.md) |
 
+### Defender Workbooks (1)
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `Type in "microsoft.logic/workflows,microsoft.managedservices/registrationassignments,microsoft.network/routetables,microsoft.security/assessments/subassessments"`<br>`Type == "microsoft.insights/components"`<br>`Type contains "application"`<br>`Type contains "container"`<br>`Type contains "load"`<br>`Type contains "network"`<br>`Type contains "traffic"`<br>`Type contains "virtualNetworks"`
+
+| Content Item |
+|:-------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
+
 ## Parsers Using This Table (2)
 
 ### ASIM Parsers (1) — Selection Criteria: `EventType in "EndpointNetworkSession,L2NetworkSession"`
@@ -269,16 +278,17 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/networksessionnormalized`
 
-## Selection Criteria Summary (3 criteria, 3 total references)
+## Selection Criteria Summary (4 criteria, 4 total references)
 
-References by type: 1 connectors, 1 content items, 1 ASIM parsers, 0 other parsers.
+References by type: 1 connectors, 2 content items, 1 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `EventProduct == "Windows Firewall"` | 1 | - | - | - | **1** |
 | `DstIpAddr !in "8.8.8.8,1.1.1.1"` | - | 1 | - | - | **1** |
+| `Type in "microsoft.logic/workflows,microsoft.managedservices/registrationassignments,microsoft.network/routetables,microsoft.security/assessments/subassessments"`<br>`Type == "microsoft.insights/components"`<br>`Type contains "application"`<br>`Type contains "container"`<br>`Type contains "load"`<br>`Type contains "network"`<br>`Type contains "traffic"`<br>`Type contains "virtualNetworks"` | - | 1 | - | - | **1** |
 | `EventType in "EndpointNetworkSession,L2NetworkSession"` | - | - | 1 | - | **1** |
-| **Total** | **1** | **1** | **1** | **0** | **3** |
+| **Total** | **1** | **2** | **1** | **0** | **4** |
 
 ### EventProduct / EventVendor
 
@@ -299,6 +309,22 @@ References by type: 1 connectors, 1 content items, 1 ASIM parsers, 0 other parse
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `EndpointNetworkSession` | - | - | 1 | - | **1** |
 | `L2NetworkSession` | - | - | 1 | - | **1** |
+
+### Type
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `microsoft.logic/workflows` | - | 1 | - | - | **1** |
+| `microsoft.managedservices/registrationassignments` | - | 1 | - | - | **1** |
+| `microsoft.network/routetables` | - | 1 | - | - | **1** |
+| `microsoft.security/assessments/subassessments` | - | 1 | - | - | **1** |
+| `microsoft.insights/components` | - | 1 | - | - | **1** |
+| `contains application` | - | 1 | - | - | **1** |
+| `contains container` | - | 1 | - | - | **1** |
+| `contains load` | - | 1 | - | - | **1** |
+| `contains network` | - | 1 | - | - | **1** |
+| `contains traffic` | - | 1 | - | - | **1** |
+| `contains virtualNetworks` | - | 1 | - | - | **1** |
 
 ---
 

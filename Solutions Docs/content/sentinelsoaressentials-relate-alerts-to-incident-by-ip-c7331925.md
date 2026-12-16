@@ -14,6 +14,17 @@ This playbook looks for other alerts with the same IP as the triggered incident.
 | **Solution** | [SentinelSOARessentials](../solutions/sentinelsoaressentials.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SentinelSOARessentials/Playbooks/relateAlertsToIncident-basedOnIP/azuredeploy.json) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

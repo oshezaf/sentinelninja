@@ -70,7 +70,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [BehaviorAnalytics Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/behavioranalytics)
 
-## Solutions (15)
+## Solutions (16)
 
 This table is used by the following solutions:
 
@@ -84,6 +84,7 @@ This table is used by the following solutions:
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [Microsoft Entra ID](../solutions/microsoft-entra-id.md)
 - [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md)
+- [NISTSP80053](../solutions/nistsp80053.md)
 - [SOC Handbook](../solutions/soc-handbook.md)
 - [Standalone Content](../solutions/standalone-content.md)
 - [UEBA Essentials](../solutions/ueba-essentials.md)
@@ -92,7 +93,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (59)
+## Content Items Using This Table (66)
 
 ### Analytic Rules (8)
 
@@ -193,7 +194,7 @@ This table is used by the following solutions:
 | [Dormant User Update MFA and Logs In - UEBA](../content/github-only-dormant-user-update-mfa-and-logs-in-ueba-6adc74fb-37f9-4187-ba7c-84269b09a485-ad8c1897.md) |  |
 | [Privileged Account Password Changes](../content/github-only-privileged-account-password-changes-d9cccaf9-d15e-4731-a62a-06d76e9c5e67-592fbe65.md) |  |
 
-### Workbooks (14)
+### Workbooks (15)
 
 **In solution [AzureSecurityBenchmark](../solutions/azuresecuritybenchmark.md):**
 
@@ -231,6 +232,12 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [MaturityModelForEventLogManagement_M2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagement-m2131-12ca6fed.md) |  |
 
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053](../content/nistsp80053-nistsp80053-1f654213.md) |  |
+
 **In solution [SOC Handbook](../solutions/soc-handbook.md):**
 
 | Workbook | Selection Criteria |
@@ -254,14 +261,52 @@ This table is used by the following solutions:
 | [User_Analytics_Workbook](../content/github-only-user-analytics-workbook-b95f3e5a.md) |  |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
 
-## Selection Criteria Summary (13 criteria, 35 total references)
+### Defender Workbooks (6)
 
-References by type: 0 connectors, 35 content items, 0 ASIM parsers, 0 other parsers.
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
+
+**In solution [DPDP Compliance](../solutions/dpdp-compliance.md):** `ActivityInsights has "True"`
+
+| Content Item |
+|:-------------|
+| [Digital Personal Data Protection (DPDP) Compliance (Preview)](../content/dpdp-compliance-digital-personal-data-protection-dpdp-compliance-preview-0cdcebee-a4a4-5aa2-b643-48c9265b188c-80160709.md) |
+
+**In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):** `ActivityInsights has "True"`
+
+| Content Item |
+|:-------------|
+| [GDPR Compliance And Data Security (Preview)](../content/gdpr-compliance-&-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.md) |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |  |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
+
+## Selection Criteria Summary (13 criteria, 37 total references)
+
+References by type: 0 connectors, 37 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `ActivityType in "FailedLogOn,LogOn"` | - | 11 | - | - | **11** |
-| `ActivityInsights has "True"` | - | 9 | - | - | **9** |
+| `ActivityInsights has "True"` | - | 11 | - | - | **11** |
 | `ActivityInsights has "True"`<br>`ActivityType == "LogOn"` | - | 3 | - | - | **3** |
 | `EventSource == "Azure AD"` | - | 2 | - | - | **2** |
 | `ActivityType == "LogOn"` | - | 2 | - | - | **2** |
@@ -273,13 +318,13 @@ References by type: 0 connectors, 35 content items, 0 ASIM parsers, 0 other pars
 | `EventSource == "Okta_CL"` | - | 1 | - | - | **1** |
 | `ActivityInsights contains "True"`<br>`ActivityType in "FailedLogOn,LogOn"` | - | 1 | - | - | **1** |
 | `ActivityType == "Administrative"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **35** | **0** | **0** | **35** |
+| **Total** | **0** | **37** | **0** | **0** | **37** |
 
 ### ActivityInsights
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has True` | - | 12 | - | - | **12** |
+| `has True` | - | 14 | - | - | **14** |
 | `contains ISP` | - | 1 | - | - | **1** |
 | `contains True` | - | 1 | - | - | **1** |
 

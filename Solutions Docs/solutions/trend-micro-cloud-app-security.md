@@ -59,21 +59,23 @@ This solution uses **2 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`TrendMicroCASV2_CL`](../tables/trendmicrocasv2-cl.md) | [Trend Micro Cloud App Security (via Codeless Connector Framework)](../connectors/trendmicrocasconnector.md) | - |
-| [`TrendMicroCAS_CL`](../tables/trendmicrocas-cl.md) 🔶 | [Trend Micro Cloud App Security](../connectors/trendmicrocas.md) | - |
+| [`TrendMicroCASV2_CL`](../tables/trendmicrocasv2-cl.md) | [Trend Micro Cloud App Security (via Codeless Connector Framework)](../connectors/trendmicrocasconnector.md) | Custom Detection |
+| [`TrendMicroCAS_CL`](../tables/trendmicrocas-cl.md) 🔶 | [Trend Micro Cloud App Security](../connectors/trendmicrocas.md) | Custom Detection |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **22 content item(s)**:
+This solution includes **33 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -90,6 +92,21 @@ This solution includes **22 content item(s)**:
 | [Trend Micro CAS - Threat detected and not blocked](../content/trend-micro-cloud-app-security-trend-micro-cas-threat-detected-and-not-blocked-c8e2ad52-bd5f-4f74-a2f7-6c3ab8ba687a-436c2e90.md) | High | DefenseEvasion | - |
 | [Trend Micro CAS - Unexpected file on file share](../content/trend-micro-cloud-app-security-trend-micro-cas-unexpected-file-on-file-share-de54f817-f338-46bf-989b-4e016ea6b71b-1f79585f.md) | Medium | InitialAccess | - |
 | [Trend Micro CAS - Unexpected file via mail](../content/trend-micro-cloud-app-security-trend-micro-cas-unexpected-file-via-mail-201fd2d1-9131-4b29-bace-ce5d19f3e4ee-d71c6070.md) | Medium | InitialAccess | - |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Trend Micro CAS - DLP violation](../content/trend-micro-cloud-app-security-trend-micro-cas-dlp-violation-xdr-1ddeb8ad-cad9-4db4-b074-f9da003ca3ed-5254b53c.md) | 'Detects when DLP policy violation occurs.' | [`TrendMicroCASV2_CL`](../tables/trendmicrocasv2-cl.md) *(read)*<br>[`TrendMicroCAS_CL`](../tables/trendmicrocas-cl.md) *(read)* |
+| [Trend Micro CAS - Infected user](../content/trend-micro-cloud-app-security-trend-micro-cas-infected-user-xdr-3649dfb8-a5ca-47dd-8965-cd2f633ca533-10b913f5.md) | 'Detects when malware was detected for user account.' | [`TrendMicroCASV2_CL`](../tables/trendmicrocasv2-cl.md) *(read)*<br>[`TrendMicroCAS_CL`](../tables/trendmicrocas-cl.md) *(read)* |
+| [Trend Micro CAS - Multiple infected users](../content/trend-micro-cloud-app-security-trend-micro-cas-multiple-infected-users-xdr-65c2a6fe-ff7b-46b0-9278-61265f77f3bc-e6546c7a.md) | 'Detects when same malware was detected for multiple user account.' | [`TrendMicroCASV2_CL`](../tables/trendmicrocasv2-cl.md) *(read)*<br>[`TrendMicroCAS_CL`](../tables/trendmicrocas-cl.md) *(read)* |
+| [Trend Micro CAS - Possible phishing mail](../content/trend-micro-cloud-app-security-trend-micro-cas-possible-phishing-mail-xdr-9e7b3811-d743-479c-a296-635410562429-59a54a71.md) | 'Detects possible phishing mail.' | [`TrendMicroCASV2_CL`](../tables/trendmicrocasv2-cl.md) *(read)*<br>[`TrendMicroCAS_CL`](../tables/trendmicrocas-cl.md) *(read)* |
+| [Trend Micro CAS - Ransomware infection](../content/trend-micro-cloud-app-security-trend-micro-cas-ransomware-infection-xdr-0bec3f9a-dbe9-4b4c-9ff6-498d64bbef90-4b0c0f4e.md) | 'Triggeres when ransomware was detected.' | [`TrendMicroCASV2_CL`](../tables/trendmicrocasv2-cl.md) *(read)*<br>[`TrendMicroCAS_CL`](../tables/trendmicrocas-cl.md) *(read)* |
+| [Trend Micro CAS - Ransomware outbreak](../content/trend-micro-cloud-app-security-trend-micro-cas-ransomware-outbreak-xdr-38e043ce-a1fd-497b-8d4f-ce5ca2db90cd-97b00abf.md) | 'Triggeres when ransomware was detected on several accounts.' | [`TrendMicroCASV2_CL`](../tables/trendmicrocasv2-cl.md) *(read)*<br>[`TrendMicroCAS_CL`](../tables/trendmicrocas-cl.md) *(read)* |
+| [Trend Micro CAS - Suspicious filename](../content/trend-micro-cloud-app-security-trend-micro-cas-suspicious-filename-xdr-52c4640a-1e2b-4155-b69e-e1869c9a57c9-ccbca6d0.md) | 'Detects unexpected filename.' | [`TrendMicroCASV2_CL`](../tables/trendmicrocasv2-cl.md) *(read)*<br>[`TrendMicroCAS_CL`](../tables/trendmicrocas-cl.md) *(read)* |
+| [Trend Micro CAS - Threat detected and not blocked](../content/trend-micro-cloud-app-security-trend-micro-cas-threat-detected-and-not-blocked-xdr-c8e2ad52-bd5f-4f74-a2f7-6c3ab8ba687a-a32d8537.md) | 'Detects when threat was not blocked by CAS solution.' | [`TrendMicroCASV2_CL`](../tables/trendmicrocasv2-cl.md) *(read)*<br>[`TrendMicroCAS_CL`](../tables/trendmicrocas-cl.md) *(read)* |
+| [Trend Micro CAS - Unexpected file on file share](../content/trend-micro-cloud-app-security-trend-micro-cas-unexpected-file-on-file-share-xdr-de54f817-f338-46bf-989b-4e016ea6b71b-a5a75bba.md) | 'Detects unexpected files on file share.' | [`TrendMicroCASV2_CL`](../tables/trendmicrocasv2-cl.md) *(read)*<br>[`TrendMicroCAS_CL`](../tables/trendmicrocas-cl.md) *(read)* |
+| [Trend Micro CAS - Unexpected file via mail](../content/trend-micro-cloud-app-security-trend-micro-cas-unexpected-file-via-mail-xdr-201fd2d1-9131-4b29-bace-ce5d19f3e4ee-4cd02e45.md) | 'Detects when unexpected file received via mail.' | [`TrendMicroCASV2_CL`](../tables/trendmicrocasv2-cl.md) *(read)*<br>[`TrendMicroCAS_CL`](../tables/trendmicrocas-cl.md) *(read)* |
 
 ### Hunting Queries
 
@@ -111,6 +128,12 @@ This solution includes **22 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [TrendMicroCAS](../content/trend-micro-cloud-app-security-trendmicrocas-43101d68.md) | - |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [TrendMicroCAS](../content/trend-micro-cloud-app-security-trendmicrocas-eff1b646-522e-55ff-b064-75b58f08b3ce-9fc3f06f.md) | - | - |
 
 ### Parsers
 

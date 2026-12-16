@@ -18,6 +18,17 @@ Active Malanta indicators first observed by Malanta in the last 24 hours and 7 d
 | **Required Connectors** | [ThreatIntelligenceTaxii](../connectors/threatintelligencetaxii.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Malanta%20Pre-Attack%20Intelligence%20%26%20Prevention/Hunting%20Queries/MalantaNewInfrastructure.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

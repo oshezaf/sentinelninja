@@ -107,12 +107,12 @@
 <tr>
   <td><a href="../tables/oci-logsv2-cl.html"><code>OCI_LogsV2_CL</code></a> 🔶</td>
   <td><a href="../connectors/oraclecloudinfraconnector.html">Oracle Cloud Infrastructure (via Codeless Connector Framework)</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/oci-logs-cl.html"><code>OCI_Logs_CL</code></a> 🔶</td>
   <td><a href="../connectors/oraclecloudinfrastructurelogsconnector.html">[DEPRECATED] Oracle Cloud Infrastructure</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
@@ -120,7 +120,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>22 content item(s)</strong>:</p>
+<p>This solution includes <strong>33 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -134,11 +134,19 @@
   <td style="text-align:left">10</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">10</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -220,6 +228,68 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/oracle-cloud-infrastructure-oci-discovery-activity-xdr-61f995d7-8038-4ff0-ad2b-eccfd18fcc8c-30a4cc83.html">OCI - Discovery activity</a></td>
+  <td style="text-align:left">'Detects possible discovery activity.'</td>
+  <td style="text-align:left"><a href="../tables/oci-logsv2-cl.html"><code>OCI_LogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/oci-logs-cl.html"><code>OCI_Logs_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracle-cloud-infrastructure-oci-event-rule-deleted-xdr-31b15699-0b55-4246-851e-93f9cefb6f5c-10c96591.html">OCI - Event rule deleted</a></td>
+  <td style="text-align:left">'Detects when event rule was deleted.'</td>
+  <td style="text-align:left"><a href="../tables/oci-logsv2-cl.html"><code>OCI_LogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/oci-logs-cl.html"><code>OCI_Logs_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracle-cloud-infrastructure-oci-inbound-ssh-connection-xdr-eb6e07a1-2895-4c55-9c27-ac84294f0e46-035cd99e.html">OCI - Inbound SSH connection</a></td>
+  <td style="text-align:left">'Detects inbound SSH connection.'</td>
+  <td style="text-align:left"><a href="../tables/oci-logsv2-cl.html"><code>OCI_LogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/oci-logs-cl.html"><code>OCI_Logs_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracle-cloud-infrastructure-oci-insecure-metadata-endpoint-xdr-9c4b1b9c-6462-41ce-8f2e-ce8c104331fc-cf237501.html">OCI - Insecure metadata endpoint</a></td>
+  <td style="text-align:left">'Detects insecure metadata endpoint.'</td>
+  <td style="text-align:left"><a href="../tables/oci-logsv2-cl.html"><code>OCI_LogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/oci-logs-cl.html"><code>OCI_Logs_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracle-cloud-infrastructure-oci-instance-metadata-access-xdr-a55b4bbe-a014-4ae9-a50d-441ba5e98b65-a2263443.html">OCI - Instance metadata access</a></td>
+  <td style="text-align:left">'Detects instance metadata access.'</td>
+  <td style="text-align:left"><a href="../tables/oci-logsv2-cl.html"><code>OCI_LogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/oci-logs-cl.html"><code>OCI_Logs_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracle-cloud-infrastructure-oci-multiple-instances-launched-xdr-a79cf2b9-a511-4282-ba5d-812e14b07831-18c444dd.html">OCI - Multiple instances launched</a></td>
+  <td style="text-align:left">'Detects when multiple instances were launched.'</td>
+  <td style="text-align:left"><a href="../tables/oci-logsv2-cl.html"><code>OCI_LogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/oci-logs-cl.html"><code>OCI_Logs_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracle-cloud-infrastructure-oci-multiple-instances-terminated-xdr-252e651d-d825-480c-bdeb-8b239354577d-cd04496b.html">OCI - Multiple instances terminated</a></td>
+  <td style="text-align:left">'Detects when multiple instances were terminated.'</td>
+  <td style="text-align:left"><a href="../tables/oci-logsv2-cl.html"><code>OCI_LogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/oci-logs-cl.html"><code>OCI_Logs_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracle-cloud-infrastructure-oci-multiple-rejects-on-rare-ports-xdr-482c24b9-a700-4b2a-85d3-1c42110ba78c-43e6deca.html">OCI - Multiple rejects on rare ports</a></td>
+  <td style="text-align:left">'Detects multiple rejects on rare ports.'</td>
+  <td style="text-align:left"><a href="../tables/oci-logsv2-cl.html"><code>OCI_LogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/oci-logs-cl.html"><code>OCI_Logs_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracle-cloud-infrastructure-oci-ssh-scanner-xdr-e087d4fb-af0b-4e08-a067-b9ba9e5f8840-5d17a651.html">OCI - SSH scanner</a></td>
+  <td style="text-align:left">'Detects possible SSH scanning activity.'</td>
+  <td style="text-align:left"><a href="../tables/oci-logsv2-cl.html"><code>OCI_LogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/oci-logs-cl.html"><code>OCI_Logs_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracle-cloud-infrastructure-oci-unexpected-user-agent-xdr-a0b9a7ca-3e6d-4996-ae35-759df1d67a54-6468a06c.html">OCI - Unexpected user agent</a></td>
+  <td style="text-align:left">'Detects unexpected user agent strings.'</td>
+  <td style="text-align:left"><a href="../tables/oci-logsv2-cl.html"><code>OCI_LogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/oci-logs-cl.html"><code>OCI_Logs_CL</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -294,6 +364,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/oracle-cloud-infrastructure-oraclecloudinfrastructureoci-601b3646.html">OracleCloudInfrastructureOCI</a></td>
   <td style="text-align:left"><a href="../tables/oci-logsv2-cl.html"><code>OCI_LogsV2_CL</code></a><br><a href="../tables/oci-logs-cl.html"><code>OCI_Logs_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/oracle-cloud-infrastructure-oracle-cloud-infrastructure-33728064-c3d2-5828-a047-55706b0c144d-1ae649eb.html">Oracle Cloud Infrastructure</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/oci-logsv2-cl.html"><code>OCI_LogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/oci-logs-cl.html"><code>OCI_Logs_CL</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

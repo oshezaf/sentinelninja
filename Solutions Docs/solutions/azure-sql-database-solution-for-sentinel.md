@@ -53,7 +53,7 @@ This solution uses **3 table(s)**:
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
 | [`AzureActivity`](../tables/azureactivity.md) | - | Workbooks |
-| [`AzureDiagnostics`](../tables/azurediagnostics.md) 🔶 | [Azure SQL Databases](../connectors/azuresql.md) | Analytics, Hunting, Workbooks |
+| [`AzureDiagnostics`](../tables/azurediagnostics.md) 🔶 | [Azure SQL Databases](../connectors/azuresql.md) | Analytics, Custom Detection, Hunting, Workbooks |
 | [`Operation`](../tables/operation.md) | - | Workbooks |
 
 ### Internal Tables
@@ -70,11 +70,12 @@ The following **2 table(s)** are used internally by this solution's content item
 
 ## Content Items
 
-This solution includes **19 content item(s)**:
+This solution includes **29 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 8 |
 | Workbooks | 1 |
 
@@ -92,6 +93,21 @@ This solution includes **19 content item(s)**:
 | [Outgoing connection attempts stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-outgoing-connection-attempts-stateful-anomaly-on-database-c105513d-e398-4a02-bd91-54b9b2d6fa7d-be32ef2f.md) | Medium | CommandAndControl | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
 | [Response rows stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-response-rows-stateful-anomaly-on-database-9851c360-5fd5-4bae-a117-b66d8476bf5e-50984d5e.md) | Medium | Collection | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
 | [Syntax errors stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-syntax-errors-stateful-anomaly-on-database-c815008d-f4d1-4645-b13b-8b4bc188d5de-75deac2f.md) | Medium | InitialAccess | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Affected rows stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-affected-rows-stateful-anomaly-on-database-xdr-2a632013-379d-4993-956f-615063d31e10-fa503721.md) | 'Goal: To detect anomalous data change/deletion. This query detects SQL queries that changed/deleted... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Credential errors stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-credential-errors-stateful-anomaly-on-database-xdr-daa32afa-b5b6-427d-93e9-e32f3f359dd7-4ceabae5.md) | 'This query batches of distinct SQL queries that failed with error codes that might indicate malicio... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Drop attempts stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-drop-attempts-stateful-anomaly-on-database-xdr-237c3855-138c-4588-a68f-b870abd3bfc9-a7f18b0f.md) | 'This query detects batches of distinct SQL queries that execute (or attempt to) commands that could... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Execution attempts stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-execution-attempts-stateful-anomaly-on-database-xdr-3367fd5e-44b3-4746-a9a5-dc15c8202490-5bc3e825.md) | 'This query detects batches of distinct SQL queries that execute (or attempt to) commands that could... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Firewall errors stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-firewall-errors-stateful-anomaly-on-database-xdr-20f87813-3de0-4a9f-a8c0-6aaa3187be08-d6fa2b27.md) | 'This query batches of distinct SQL queries that failed with error codes that might indicate malicio... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Firewall rule manipulation attempts stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-firewall-rule-manipulation-attempts-stateful-anomaly-on-dat-xdr-05030ca6-ef66-42ca-b672-2e84d4aaf5d7-ce4878e3.md) | 'This query detects batches of distinct SQL queries that execute (or attempt to) commands that could... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [OLE object manipulation attempts stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-ole-object-manipulation-attempts-stateful-anomaly-on-databa-xdr-dabd7284-004b-4237-b5ee-a22acab19eb2-b2a46c2f.md) | 'This query detects batches of distinct SQL queries that execute (or attempt to) commands that could... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Outgoing connection attempts stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-outgoing-connection-attempts-stateful-anomaly-on-database-xdr-c105513d-e398-4a02-bd91-54b9b2d6fa7d-400a4272.md) | 'This query detects batches of distinct SQL queries that execute (or attempt to) commands that could... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Response rows stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-response-rows-stateful-anomaly-on-database-xdr-9851c360-5fd5-4bae-a117-b66d8476bf5e-908929a0.md) | 'Goal: To detect anomalous data exfiltration. This query detects SQL queries that accessed a large n... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Syntax errors stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-syntax-errors-stateful-anomaly-on-database-xdr-c815008d-f4d1-4645-b13b-8b4bc188d5de-3ec9d848.md) | 'This query batches of distinct SQL queries that failed with error codes that might indicate malicio... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
 
 ### Hunting Queries
 

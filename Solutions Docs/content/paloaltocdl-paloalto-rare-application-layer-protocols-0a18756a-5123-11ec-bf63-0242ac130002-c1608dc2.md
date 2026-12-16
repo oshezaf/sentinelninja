@@ -19,6 +19,17 @@ Query shows Rare application layer protocols
 | **Required Connectors** | [CefAma](../connectors/cefama.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PaloAltoCDL/Hunting%20Queries/PaloAltoCDLRareApplicationLayerProtocol.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

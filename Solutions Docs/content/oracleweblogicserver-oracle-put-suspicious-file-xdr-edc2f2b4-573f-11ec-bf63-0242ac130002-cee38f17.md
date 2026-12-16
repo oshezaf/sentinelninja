@@ -1,0 +1,61 @@
+# Oracle - Put suspicious file
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Content Index](../content/content-index.md)
+
+---
+
+Detects PUT or POST of suspicious file
+
+| Attribute | Value |
+|:----------|:------|
+| **Type** | Defender Custom Detection |
+| **Solution** | [OracleWebLogicServer](../solutions/oracleweblogicserver.md) |
+| **ID** | `xdr-edc2f2b4-573f-11ec-bf63-0242ac130002` |
+| **Content Version** | `3.1.0` |
+| **Schema Version** | `1.0.0` |
+| **Resource Type** | `Microsoft.Security/detectionRules` |
+| **API Version** | `2026-06-01-preview` |
+| **Deployment Scope** | tenant |
+| **Query Surface** | advanced_hunting |
+| **Severity** | medium |
+| **Status** | disabled |
+| **Kind** | CustomDetection |
+| **Tactics** | InitialAccess, Exfiltration |
+| **Techniques** | T1190, T1133, T1048 |
+| **Required Connectors** | [CustomLogsAma](../connectors/customlogsama.md), [OracleWebLogicServer](../connectors/oracleweblogicserver.md) |
+| **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/OracleWebLogicServer/XDR%20Detections/OracleWebLogicPutSuspiciousFiles.yaml) |
+
+## Content Provenance
+
+| Evidence | Value |
+|:---------|:------|
+| **Provenance** | converted |
+| **Source Content** | `Analytic Rules/OracleWebLogicPutSuspiciousFiles.yaml` (AnalyticsRule) — ID `edc2f2b4-573f-11ec-bf63-0242ac130002` |
+
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `payload_and_registration` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Transformations | Ingestion API | Lake-Only |
+|:------|:---------------:|:-------------:|:---------:|
+| [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) | ✓ | ✓ | ✓ |
+
+---
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Defender Custom Detections](defender-custom-detections.md) · [Back to OracleWebLogicServer](../solutions/oracleweblogicserver.md)
+

@@ -53,21 +53,23 @@ This solution uses **2 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md) 🔶 | [Oracle Cloud Infrastructure (via Codeless Connector Framework)](../connectors/oraclecloudinfraconnector.md) | Analytics, Hunting, Workbooks |
-| [`OCI_Logs_CL`](../tables/oci-logs-cl.md) 🔶 | [[DEPRECATED] Oracle Cloud Infrastructure](../connectors/oraclecloudinfrastructurelogsconnector.md) | Analytics, Hunting, Workbooks |
+| [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md) 🔶 | [Oracle Cloud Infrastructure (via Codeless Connector Framework)](../connectors/oraclecloudinfraconnector.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`OCI_Logs_CL`](../tables/oci-logs-cl.md) 🔶 | [[DEPRECATED] Oracle Cloud Infrastructure](../connectors/oraclecloudinfrastructurelogsconnector.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **22 content item(s)**:
+This solution includes **33 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -84,6 +86,21 @@ This solution includes **22 content item(s)**:
 | [OCI - Multiple rejects on rare ports](../content/oracle-cloud-infrastructure-oci-multiple-rejects-on-rare-ports-482c24b9-a700-4b2a-85d3-1c42110ba78c-1acf665f.md) | Medium | Reconnaissance | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md)<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) |
 | [OCI - SSH scanner](../content/oracle-cloud-infrastructure-oci-ssh-scanner-e087d4fb-af0b-4e08-a067-b9ba9e5f8840-a4b0a62f.md) | High | Reconnaissance | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md)<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) |
 | [OCI - Unexpected user agent](../content/oracle-cloud-infrastructure-oci-unexpected-user-agent-a0b9a7ca-3e6d-4996-ae35-759df1d67a54-ec9d7de9.md) | Medium | InitialAccess | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md)<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [OCI - Discovery activity](../content/oracle-cloud-infrastructure-oci-discovery-activity-xdr-61f995d7-8038-4ff0-ad2b-eccfd18fcc8c-30a4cc83.md) | 'Detects possible discovery activity.' | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md) *(read)*<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) *(read)* |
+| [OCI - Event rule deleted](../content/oracle-cloud-infrastructure-oci-event-rule-deleted-xdr-31b15699-0b55-4246-851e-93f9cefb6f5c-10c96591.md) | 'Detects when event rule was deleted.' | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md) *(read)*<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) *(read)* |
+| [OCI - Inbound SSH connection](../content/oracle-cloud-infrastructure-oci-inbound-ssh-connection-xdr-eb6e07a1-2895-4c55-9c27-ac84294f0e46-035cd99e.md) | 'Detects inbound SSH connection.' | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md) *(read)*<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) *(read)* |
+| [OCI - Insecure metadata endpoint](../content/oracle-cloud-infrastructure-oci-insecure-metadata-endpoint-xdr-9c4b1b9c-6462-41ce-8f2e-ce8c104331fc-cf237501.md) | 'Detects insecure metadata endpoint.' | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md) *(read)*<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) *(read)* |
+| [OCI - Instance metadata access](../content/oracle-cloud-infrastructure-oci-instance-metadata-access-xdr-a55b4bbe-a014-4ae9-a50d-441ba5e98b65-a2263443.md) | 'Detects instance metadata access.' | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md) *(read)*<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) *(read)* |
+| [OCI - Multiple instances launched](../content/oracle-cloud-infrastructure-oci-multiple-instances-launched-xdr-a79cf2b9-a511-4282-ba5d-812e14b07831-18c444dd.md) | 'Detects when multiple instances were launched.' | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md) *(read)*<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) *(read)* |
+| [OCI - Multiple instances terminated](../content/oracle-cloud-infrastructure-oci-multiple-instances-terminated-xdr-252e651d-d825-480c-bdeb-8b239354577d-cd04496b.md) | 'Detects when multiple instances were terminated.' | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md) *(read)*<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) *(read)* |
+| [OCI - Multiple rejects on rare ports](../content/oracle-cloud-infrastructure-oci-multiple-rejects-on-rare-ports-xdr-482c24b9-a700-4b2a-85d3-1c42110ba78c-43e6deca.md) | 'Detects multiple rejects on rare ports.' | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md) *(read)*<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) *(read)* |
+| [OCI - SSH scanner](../content/oracle-cloud-infrastructure-oci-ssh-scanner-xdr-e087d4fb-af0b-4e08-a067-b9ba9e5f8840-5d17a651.md) | 'Detects possible SSH scanning activity.' | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md) *(read)*<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) *(read)* |
+| [OCI - Unexpected user agent](../content/oracle-cloud-infrastructure-oci-unexpected-user-agent-xdr-a0b9a7ca-3e6d-4996-ae35-759df1d67a54-6468a06c.md) | 'Detects unexpected user agent strings.' | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md) *(read)*<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) *(read)* |
 
 ### Hunting Queries
 
@@ -105,6 +122,12 @@ This solution includes **22 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [OracleCloudInfrastructureOCI](../content/oracle-cloud-infrastructure-oraclecloudinfrastructureoci-601b3646.md) | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md)<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Oracle Cloud Infrastructure](../content/oracle-cloud-infrastructure-oracle-cloud-infrastructure-33728064-c3d2-5828-a047-55706b0c144d-1ae649eb.md) | - | [`OCI_LogsV2_CL`](../tables/oci-logsv2-cl.md) *(read)*<br>[`OCI_Logs_CL`](../tables/oci-logs-cl.md) *(read)* |
 
 ### Parsers
 

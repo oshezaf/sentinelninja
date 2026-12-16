@@ -116,7 +116,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (31)
+## Content Items Using This Table (33)
 
 ### Analytic Rules (3)
 
@@ -194,6 +194,20 @@ This table is ingested by the following connectors:
 | [MicrosoftDefenderForEndPoint](../content/github-only-microsoftdefenderforendpoint-ac005534.md) |  |
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `IsLocalAdmin in "false,true"` |
+
+### Defender Workbooks (2)
+
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
+
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Defender For EndPoint](../content/microsoft-defender-xdr-microsoft-defender-for-endpoint-05a7425a-fcda-5e24-823d-f8c9dd7a6215-c59c2033.md) |  |
 
 ## Parsers Using This Table (1)
 

@@ -78,7 +78,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (8)
+## Content Items Using This Table (15)
 
 ### Analytic Rules (7)
 
@@ -94,6 +94,20 @@ This table is ingested by the following connectors:
 | [Power Platform - Connector added to a sensitive environment](../content/microsoft-business-applications-power-platform-connector-added-to-a-sensitive-environment-886a5655-3d12-42f1-8927-4095789c575e-025af1bc.md) | `EventOriginalType == "PutConnection"` |
 | [Power Platform - DLP policy updated or removed](../content/microsoft-business-applications-power-platform-dlp-policy-updated-or-removed-1b2e6172-85c5-417a-90c3-7cc80cb787f5-a317faa0.md) |  |
 
+### Defender Custom Detections (7)
+
+**In solution [Microsoft Business Applications](../solutions/microsoft-business-applications.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Dataverse - Guest user exfiltration following Power Platform defense impairment](../content/microsoft-business-applications-dataverse-guest-user-exfiltration-following-power-platform-defense-i-xdr-39efbf4b-b347-4cc7-895e-99a868bf29ea-b5e627a7.md) |  |
+| [Power Apps - App activity from unauthorized geo](../content/microsoft-business-applications-power-apps-app-activity-from-unauthorized-geo-xdr-7ec1e61d-f3b7-4f40-bb1a-357a63913c23-bf7d2bd0.md) |  |
+| [Power Apps - Bulk sharing of Power Apps to newly created guest users](../content/microsoft-business-applications-power-apps-bulk-sharing-of-power-apps-to-newly-created-guest-users-xdr-943acfa0-9285-4eb0-a9c0-42e36177ef19-21919154.md) | `EventOriginalType == "PowerAppPermissionEdited"` |
+| [Power Apps - Multiple apps deleted](../content/microsoft-business-applications-power-apps-multiple-apps-deleted-xdr-ed88638d-8627-4c20-ba08-67c13807a9b1-d255a76c.md) |  |
+| [Power Apps - Multiple users access a malicious link after launching new app](../content/microsoft-business-applications-power-apps-multiple-users-access-a-malicious-link-after-launching-ne-xdr-4bd7e93a-0646-4e02-8dcb-aa16d16618f4-1f007a86.md) |  |
+| [Power Platform - Connector added to a sensitive environment](../content/microsoft-business-applications-power-platform-connector-added-to-a-sensitive-environment-xdr-886a5655-3d12-42f1-8927-4095789c575e-bae8ba4a.md) | `EventOriginalType == "PutConnection"` |
+| [Power Platform - DLP policy updated or removed](../content/microsoft-business-applications-power-platform-dlp-policy-updated-or-removed-xdr-1b2e6172-85c5-417a-90c3-7cc80cb787f5-c9c8311e.md) |  |
+
 ### Hunting Queries (1)
 
 **In solution [Microsoft Business Applications](../solutions/microsoft-business-applications.md):** `EventOriginalType == "PowerAppPermissionEdited"`<br>`SourceSystem == "Azure AD"`
@@ -102,23 +116,23 @@ This table is ingested by the following connectors:
 |:-------------|
 | [Power Apps - Anomalous bulk sharing of Power App to newly created guest users](../content/microsoft-business-applications-power-apps-anomalous-bulk-sharing-of-power-app-to-newly-created-guest-us-169428be-5ed0-4230-9103-c83df89c789a-0624080a.md) |
 
-## Selection Criteria Summary (3 criteria, 3 total references)
+## Selection Criteria Summary (3 criteria, 5 total references)
 
-References by type: 0 connectors, 3 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 5 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `EventOriginalType == "PowerAppPermissionEdited"` | - | 1 | - | - | **1** |
-| `EventOriginalType == "PutConnection"` | - | 1 | - | - | **1** |
+| `EventOriginalType == "PowerAppPermissionEdited"` | - | 2 | - | - | **2** |
+| `EventOriginalType == "PutConnection"` | - | 2 | - | - | **2** |
 | `EventOriginalType == "PowerAppPermissionEdited"`<br>`SourceSystem == "Azure AD"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **3** | **0** | **0** | **3** |
+| **Total** | **0** | **5** | **0** | **0** | **5** |
 
 ### EventOriginalType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `PowerAppPermissionEdited` | - | 2 | - | - | **2** |
-| `PutConnection` | - | 1 | - | - | **1** |
+| `PowerAppPermissionEdited` | - | 3 | - | - | **3** |
+| `PutConnection` | - | 2 | - | - | **2** |
 
 ### SourceSystem
 

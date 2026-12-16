@@ -233,7 +233,7 @@
 <li><a href="../solutions/azure-web-application-firewall-waf.html">Azure Web Application Firewall (WAF)</a></li>
 </ul>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (6)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (12)</h2>
 <h3 id="analytic-rules">Analytic Rules (6)</h3>
 <p><strong>In solution <a href="../solutions/azure-web-application-firewall-waf.html">Azure Web Application Firewall (WAF)</a>:</strong></p>
 <table>
@@ -270,13 +270,49 @@
 </tr>
 </tbody>
 </table>
+<h3 id="defender-custom-detections">Defender Custom Detections (6)</h3>
+<p><strong>In solution <a href="../solutions/azure-web-application-firewall-waf.html">Azure Web Application Firewall (WAF)</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-a-potentially-malicious-web-request-was-executed-against-a-web-se-xdr-46ac55ae-47b8-414a-8f94-89ccd1962178-28a7c86d.html">A potentially malicious web request was executed against a web server</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-app-gw-waf-code-injection-xdr-912a18fc-6165-446b-8740-81ae6c3f75ee-0de5846a.html">App GW WAF - Code Injection</a></td>
+  <td style="text-align:left"><code>Action in &quot;Blocked,Matched&quot;</code><br><code>Message has &quot;File Inclusion&quot;</code><br><code>Message has &quot;Injection&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-app-gw-waf-path-traversal-attack-xdr-b6c3a8a6-d22c-4882-9c57-abc01690938b-dafbf528.html">App GW WAF - Path Traversal Attack</a></td>
+  <td style="text-align:left"><code>Action in &quot;Blocked,Matched&quot;</code><br><code>Message has &quot;Path Traversal Attack&quot;</code><br><code>RuleId == &quot;949110&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-app-gateway-waf-sqli-detection-xdr-bdb2cd63-99f2-472e-b1b9-acba473b6744-8c9ebf12.html">App Gateway WAF - SQLi Detection</a></td>
+  <td style="text-align:left"><code>Action in &quot;Blocked,Matched&quot;</code><br><code>Message has &quot;SQL Injection&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-app-gateway-waf-scanner-detection-xdr-9b8dd8fd-f192-42eb-84f6-541920400a7a-937854f7.html">App Gateway WAF - Scanner Detection</a></td>
+  <td style="text-align:left"><code>Action in &quot;Blocked,Matched&quot;</code><br><code>Message contains &quot;Found User-Agent associated with security scanner&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-app-gateway-waf-xss-detection-xdr-1c7ff502-2ad4-4970-9d29-9210c6753138-4b956bcd.html">App Gateway WAF - XSS Detection</a></td>
+  <td style="text-align:left"><code>Action in &quot;Blocked,Matched&quot;</code><br><code>Message has &quot;XSS&quot;</code></td>
+</tr>
+</tbody>
+</table>
 <h2 id="resource-types">Resource Types</h2>
 <p>This table collects data from the following Azure resource types:</p>
 <ul>
 <li><code>microsoft.network/applicationgateways</code></li>
 </ul>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (5 criteria, 5 total references)</h2>
-<p>References by type: 0 connectors, 5 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (5 criteria, 10 total references)</h2>
+<p>References by type: 0 connectors, 10 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -292,50 +328,50 @@
 <tr>
   <td style="text-align:left"><code>Action in &quot;Blocked,Matched&quot;</code><br><code>Message has &quot;File Inclusion&quot;</code><br><code>Message has &quot;Injection&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Action in &quot;Blocked,Matched&quot;</code><br><code>Message has &quot;Path Traversal Attack&quot;</code><br><code>RuleId == &quot;949110&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Action in &quot;Blocked,Matched&quot;</code><br><code>Message contains &quot;Found User-Agent associated with security scanner&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Action in &quot;Blocked,Matched&quot;</code><br><code>Message has &quot;SQL Injection&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Action in &quot;Blocked,Matched&quot;</code><br><code>Message has &quot;XSS&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>10</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>10</strong></td>
 </tr>
 </tbody>
 </table>
@@ -355,18 +391,18 @@
 <tr>
   <td style="text-align:left"><code>Blocked</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">10</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>10</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Matched</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">10</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>10</strong></td>
 </tr>
 </tbody>
 </table>
@@ -386,50 +422,50 @@
 <tr>
   <td style="text-align:left"><code>has File Inclusion</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has Injection</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has Path Traversal Attack</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains Found User-Agent associated with security scanner</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has SQL Injection</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has XSS</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>
@@ -449,10 +485,10 @@
 <tr>
   <td style="text-align:left"><code>949110</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>

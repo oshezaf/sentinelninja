@@ -79,7 +79,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (20)
+## Content Items Using This Table (30)
 
 ### Analytic Rules (9)
 
@@ -96,6 +96,22 @@ This table is ingested by the following connectors:
 | [SlackAudit - User email linked to account changed.](../content/slackaudit-slackaudit-user-email-linked-to-account-changed.-9d85feb3-7f54-4181-b143-68abb1a86823-d563d143.md) |  |
 | [SlackAudit - User login after deactivated.](../content/slackaudit-slackaudit-user-login-after-deactivated.-e6e99dcb-4dff-48d2-8012-206ca166b36b-e5724d2b.md) |  |
 | [SlackAudit - User role changed to admin or owner](../content/slackaudit-slackaudit-user-role-changed-to-admin-or-owner-be6c5fc9-2ac3-43e6-8fb0-cb139e04e43e-2ec5dec7.md) |  |
+
+### Defender Custom Detections (9)
+
+**In solution [SlackAudit](../solutions/slackaudit.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [SlackAudit - Empty User Agent](../content/slackaudit-slackaudit-empty-user-agent-xdr-04528635-a5f1-438b-ab74-21ca7bc3aa32-8752d6ad.md) |  |
+| [SlackAudit - Multiple archived files uploaded in short period of time](../content/slackaudit-slackaudit-multiple-archived-files-uploaded-in-short-period-of-time-xdr-3db0cb83-5fa4-4310-a8a0-d8d66183f0bd-33088e9e.md) |  |
+| [SlackAudit - Multiple failed logins for user](../content/slackaudit-slackaudit-multiple-failed-logins-for-user-xdr-93a91c37-032c-4380-847c-957c001957ad-1dae1ac3.md) |  |
+| [SlackAudit - Public link created for file which can contain sensitive information.](../content/slackaudit-slackaudit-public-link-created-for-file-which-can-contain-sensitive-information.-xdr-279316e8-8965-47d2-9788-b94dc352c853-4f186035.md) |  |
+| [SlackAudit - Suspicious file downloaded.](../content/slackaudit-slackaudit-suspicious-file-downloaded.-xdr-132b98a5-07e9-401a-9b6f-453e52a53979-15a40b73.md) |  |
+| [SlackAudit - Unknown User Agent](../content/slackaudit-slackaudit-unknown-user-agent-xdr-3b11f06e-4afd-4ae6-8477-c61136619ac8-5fbd219b.md) |  |
+| [SlackAudit - User email linked to account changed.](../content/slackaudit-slackaudit-user-email-linked-to-account-changed.-xdr-9d85feb3-7f54-4181-b143-68abb1a86823-a1435208.md) |  |
+| [SlackAudit - User login after deactivated.](../content/slackaudit-slackaudit-user-login-after-deactivated.-xdr-e6e99dcb-4dff-48d2-8012-206ca166b36b-921ac586.md) |  |
+| [SlackAudit - User role changed to admin or owner](../content/slackaudit-slackaudit-user-role-changed-to-admin-or-owner-xdr-be6c5fc9-2ac3-43e6-8fb0-cb139e04e43e-e0d64715.md) |  |
 
 ### Hunting Queries (10)
 
@@ -121,6 +137,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [SlackAudit](../content/slackaudit-slackaudit-1483bfeb.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [SlackAudit](../solutions/slackaudit.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [SlackAudit](../content/slackaudit-slackaudit-1f30fdae-d5fe-5c30-b13d-897d762e0a06-d2886b09.md) |  |
 
 ## Parsers Using This Table (1)
 

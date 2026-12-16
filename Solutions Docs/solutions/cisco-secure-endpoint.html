@@ -108,17 +108,17 @@
 <tr>
   <td><a href="../tables/ciscosecureendpointauditlogsv2-cl.html"><code>CiscoSecureEndpointAuditLogsV2_CL</code></a></td>
   <td><a href="../connectors/ciscosecureendpointlogsccpdefinition.html">Cisco Secure Endpoint (via Codeless Connector Framework)</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/ciscosecureendpointeventsv2-cl.html"><code>CiscoSecureEndpointEventsV2_CL</code></a></td>
   <td><a href="../connectors/ciscosecureendpointlogsccpdefinition.html">Cisco Secure Endpoint (via Codeless Connector Framework)</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/ciscosecureendpoint-cl.html"><code>CiscoSecureEndpoint_CL</code></a> 🔶</td>
   <td><a href="../connectors/ciscosecureendpoint.html">[DEPRECATED] Cisco Secure Endpoint (AMP)</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
@@ -126,7 +126,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>23 content item(s)</strong>:</p>
+<p>This solution includes <strong>35 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -140,11 +140,19 @@
   <td style="text-align:left">11</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">11</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -232,6 +240,73 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/cisco-secure-endpoint-cisco-se-connection-to-known-c2-server-xdr-0f788a93-dc88-4f80-89ef-bef7cd0fef05-92d1d4b7.html">Cisco SE - Connection to known C2 server</a></td>
+  <td style="text-align:left">'This rule is triggered when connection to known C2 is detected from host.'</td>
+  <td style="text-align:left"><a href="../tables/ciscosecureendpointauditlogsv2-cl.html"><code>CiscoSecureEndpointAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpointeventsv2-cl.html"><code>CiscoSecureEndpointEventsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpoint-cl.html"><code>CiscoSecureEndpoint_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cisco-secure-endpoint-cisco-se-dropper-activity-on-host-xdr-b6df3e11-de70-4779-ac9a-276c454a9025-0821593c.html">Cisco SE - Dropper activity on host</a></td>
+  <td style="text-align:left">'Detects possible dropper activity on host.'</td>
+  <td style="text-align:left"><a href="../tables/ciscosecureendpointauditlogsv2-cl.html"><code>CiscoSecureEndpointAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpointeventsv2-cl.html"><code>CiscoSecureEndpointEventsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpoint-cl.html"><code>CiscoSecureEndpoint_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cisco-secure-endpoint-cisco-se-generic-ioc-xdr-bccdbc39-31d3-4e2b-9df2-e4c9eecba825-cbf4c8a4.html">Cisco SE - Generic IOC</a></td>
+  <td style="text-align:left">'This rule is triggered when generic IOC is observed on host.'</td>
+  <td style="text-align:left"><a href="../tables/ciscosecureendpointauditlogsv2-cl.html"><code>CiscoSecureEndpointAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpointeventsv2-cl.html"><code>CiscoSecureEndpointEventsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpoint-cl.html"><code>CiscoSecureEndpoint_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cisco-secure-endpoint-cisco-se-malware-execusion-on-host-xdr-aea4468e-6322-48b6-bd83-f9d300cce855-845d3a8a.html">Cisco SE - Malware execusion on host</a></td>
+  <td style="text-align:left">'Detects malware execution on host.'</td>
+  <td style="text-align:left"><a href="../tables/ciscosecureendpointauditlogsv2-cl.html"><code>CiscoSecureEndpointAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpointeventsv2-cl.html"><code>CiscoSecureEndpointEventsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpoint-cl.html"><code>CiscoSecureEndpoint_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cisco-secure-endpoint-cisco-se-malware-outbreak-xdr-225053c7-085b-4fca-a18f-c367f9228bf3-397c6ab8.html">Cisco SE - Malware outbreak</a></td>
+  <td style="text-align:left">'Detects possible malware outbreak.'</td>
+  <td style="text-align:left"><a href="../tables/ciscosecureendpointauditlogsv2-cl.html"><code>CiscoSecureEndpointAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpointeventsv2-cl.html"><code>CiscoSecureEndpointEventsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpoint-cl.html"><code>CiscoSecureEndpoint_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cisco-secure-endpoint-cisco-se-multiple-malware-on-host-xdr-b13489d7-feb1-4ad3-9a4c-09f6d64448fd-1b8917e2.html">Cisco SE - Multiple malware on host</a></td>
+  <td style="text-align:left">'This rule triggers when multiple malware where detected on host.'</td>
+  <td style="text-align:left"><a href="../tables/ciscosecureendpointauditlogsv2-cl.html"><code>CiscoSecureEndpointAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpointeventsv2-cl.html"><code>CiscoSecureEndpointEventsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpoint-cl.html"><code>CiscoSecureEndpoint_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cisco-secure-endpoint-cisco-se-policy-update-failure-xdr-64fece0a-44db-4bab-844d-fd503dc0aaba-00dde159.html">Cisco SE - Policy update failure</a></td>
+  <td style="text-align:left">'Detects policy updates failures.'</td>
+  <td style="text-align:left"><a href="../tables/ciscosecureendpointauditlogsv2-cl.html"><code>CiscoSecureEndpointAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpointeventsv2-cl.html"><code>CiscoSecureEndpointEventsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpoint-cl.html"><code>CiscoSecureEndpoint_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cisco-secure-endpoint-cisco-se-possible-webshell-xdr-d2c97cc9-1ccc-494d-bad4-564700451a2b-7f096e63.html">Cisco SE - Possible webshell</a></td>
+  <td style="text-align:left">'Detects possible webshell on host.'</td>
+  <td style="text-align:left"><a href="../tables/ciscosecureendpointauditlogsv2-cl.html"><code>CiscoSecureEndpointAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpointeventsv2-cl.html"><code>CiscoSecureEndpointEventsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpoint-cl.html"><code>CiscoSecureEndpoint_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cisco-secure-endpoint-cisco-se-ransomware-activity-xdr-c9629114-0f49-4b50-9f1b-345287b2eebf-edd41449.html">Cisco SE - Ransomware Activity</a></td>
+  <td style="text-align:left">'This rule is triggered when possible ransomware activity is detected on host.'</td>
+  <td style="text-align:left"><a href="../tables/ciscosecureendpointauditlogsv2-cl.html"><code>CiscoSecureEndpointAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpointeventsv2-cl.html"><code>CiscoSecureEndpointEventsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpoint-cl.html"><code>CiscoSecureEndpoint_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cisco-secure-endpoint-cisco-se-unexpected-binary-file-xdr-eabb9c20-7b0b-4a77-81e8-b06944f351c6-7e0f1b45.html">Cisco SE - Unexpected binary file</a></td>
+  <td style="text-align:left">'Detects binary files in uncommon locations.'</td>
+  <td style="text-align:left"><a href="../tables/ciscosecureendpointauditlogsv2-cl.html"><code>CiscoSecureEndpointAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpointeventsv2-cl.html"><code>CiscoSecureEndpointEventsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpoint-cl.html"><code>CiscoSecureEndpoint_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cisco-secure-endpoint-cisco-se-high-events-last-hour-xdr-4683ebce-07ad-4089-89e3-39d8fe83c011-06883bb0.html">Cisco SE High Events Last Hour</a></td>
+  <td style="text-align:left">'Find events from Cisco Secure Endpoint that are of High severity in the last hour.'</td>
+  <td style="text-align:left"><a href="../tables/ciscosecureendpoint-cl.html"><code>CiscoSecureEndpoint_CL</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -306,6 +381,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/cisco-secure-endpoint-cisco-secure-endpoint-overview-653ce4d3.html">Cisco Secure Endpoint Overview</a></td>
   <td style="text-align:left"><a href="../tables/ciscosecureendpointauditlogsv2-cl.html"><code>CiscoSecureEndpointAuditLogsV2_CL</code></a><br><a href="../tables/ciscosecureendpointeventsv2-cl.html"><code>CiscoSecureEndpointEventsV2_CL</code></a><br><a href="../tables/ciscosecureendpoint-cl.html"><code>CiscoSecureEndpoint_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/cisco-secure-endpoint-cisco-secure-endpoint-a0621e11-d2fc-5da2-bb06-1668c7374511-bd722d4a.html">Cisco Secure Endpoint</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/ciscosecureendpointauditlogsv2-cl.html"><code>CiscoSecureEndpointAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpointeventsv2-cl.html"><code>CiscoSecureEndpointEventsV2_CL</code></a> <em>(read)</em><br><a href="../tables/ciscosecureendpoint-cl.html"><code>CiscoSecureEndpoint_CL</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

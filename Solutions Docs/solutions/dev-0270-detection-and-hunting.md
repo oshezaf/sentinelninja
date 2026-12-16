@@ -41,16 +41,17 @@ This solution queries **2 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`DeviceProcessEvents`](../tables/deviceprocessevents.md) | Analytics |
-| [`SecurityEvent`](../tables/securityevent.md) | Analytics |
+| [`DeviceProcessEvents`](../tables/deviceprocessevents.md) | Analytics, Custom Detection |
+| [`SecurityEvent`](../tables/securityevent.md) | Analytics, Custom Detection |
 
 ## Content Items
 
-This solution includes **4 content item(s)**:
+This solution includes **8 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 4 |
+| Custom Detection | 4 |
 
 ### Analytic Rules
 
@@ -60,6 +61,15 @@ This solution includes **4 content item(s)**:
 | [Dev-0270 Malicious Powershell usage](../content/dev-0270-detection-and-hunting-dev-0270-malicious-powershell-usage-422ca2bf-598b-4872-82bb-5f7e8fa731e7-02bc41bc.md) | High | Exfiltration, DefenseEvasion | [`DeviceProcessEvents`](../tables/deviceprocessevents.md)<br>[`SecurityEvent`](../tables/securityevent.md) |
 | [Dev-0270 Registry IOC - September 2022](../content/dev-0270-detection-and-hunting-dev-0270-registry-ioc-september-2022-2566e99f-ad0f-472a-b9ac-d3899c9283e6-d97be37a.md) | High | Impact | [`DeviceProcessEvents`](../tables/deviceprocessevents.md)<br>[`SecurityEvent`](../tables/securityevent.md) |
 | [Dev-0270 WMIC  Discovery](../content/dev-0270-detection-and-hunting-dev-0270-wmic-discovery-6b652b4f-9810-4eec-9027-7aa88ce4db23-8289b5fe.md) | High | Discovery | [`DeviceProcessEvents`](../tables/deviceprocessevents.md)<br>[`SecurityEvent`](../tables/securityevent.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [DEV-0270 New User Creation](../content/dev-0270-detection-and-hunting-dev-0270-new-user-creation-xdr-7965f0be-c039-4d18-8ee8-9a6add8aecf3-658437c0.md) | 'The following query tries to detect creation of a new user using a known DEV-0270 username/password... | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Dev-0270 Malicious Powershell usage](../content/dev-0270-detection-and-hunting-dev-0270-malicious-powershell-usage-xdr-422ca2bf-598b-4872-82bb-5f7e8fa731e7-165e8881.md) | 'DEV-0270 heavily uses powershell to achieve their objective at various stages of their attack. To l... | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Dev-0270 Registry IOC - September 2022](../content/dev-0270-detection-and-hunting-dev-0270-registry-ioc-september-2022-xdr-2566e99f-ad0f-472a-b9ac-d3899c9283e6-30bdaebb.md) | 'The query below identifies modification of registry by Dev-0270 actor to disable security feature a... | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Dev-0270 WMIC  Discovery](../content/dev-0270-detection-and-hunting-dev-0270-wmic-discovery-xdr-6b652b4f-9810-4eec-9027-7aa88ce4db23-4fad5c0b.md) | 'The query below identifies dllhost.exe using WMIC to discover additional hosts and associated domai... | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)* |
 
 ## Release Notes
 

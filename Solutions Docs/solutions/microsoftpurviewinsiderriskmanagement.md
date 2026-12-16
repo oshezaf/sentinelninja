@@ -57,50 +57,52 @@ This solution provides **1 data connector(s)**:
 
 ## Tables Used
 
-This solution uses **15 table(s)**:
+This solution uses **13 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md) | - | Workbooks |
-| [`AADUserRiskEvents`](../tables/aaduserriskevents.md) | - | Workbooks |
-| [`AuditLogs`](../tables/auditlogs.md) | - | Workbooks |
-| [`AzureActivity`](../tables/azureactivity.md) | - | Hunting, Workbooks |
-| [`CloudAppEvents`](../tables/cloudappevents.md) | - | Workbooks |
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | - | Workbooks |
-| [`EmailEvents`](../tables/emailevents.md) | - | Workbooks |
-| [`InformationProtectionLogs_CL`](../tables/informationprotectionlogs-cl.md) 🔶 | - | Analytics, Hunting |
-| [`OfficeActivity`](../tables/officeactivity.md) | - | Workbooks |
-| [`Operation`](../tables/operation.md) | - | Workbooks |
-| [`SecurityEvent`](../tables/securityevent.md) | - | Workbooks |
-| [`SentinelBehaviorInfo`](../tables/sentinelbehaviorinfo.md) | - | Workbooks |
-| [`SigninLogs`](../tables/signinlogs.md) | - | Analytics, Hunting, Workbooks |
-| [`Syslog`](../tables/syslog.md) | - | Workbooks |
-| [`Update`](../tables/update.md) | - | Workbooks |
+| [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md) | - | Defender Workbook, Workbooks |
+| [`AADUserRiskEvents`](../tables/aaduserriskevents.md) | - | Defender Workbook, Workbooks |
+| [`AuditLogs`](../tables/auditlogs.md) | - | Defender Workbook, Workbooks |
+| [`AzureActivity`](../tables/azureactivity.md) | - | Defender Workbook, Hunting, Workbooks |
+| [`CloudAppEvents`](../tables/cloudappevents.md) | - | Defender Workbook, Workbooks |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | - | Defender Workbook, Workbooks |
+| [`EmailEvents`](../tables/emailevents.md) | - | Defender Workbook, Workbooks |
+| [`InformationProtectionLogs_CL`](../tables/informationprotectionlogs-cl.md) 🔶 | - | Analytics, Custom Detection, Hunting |
+| [`OfficeActivity`](../tables/officeactivity.md) | - | Defender Workbook, Workbooks |
+| [`SecurityEvent`](../tables/securityevent.md) | - | Defender Workbook, Workbooks |
+| [`SentinelBehaviorInfo`](../tables/sentinelbehaviorinfo.md) | - | Defender Workbook, Workbooks |
+| [`SigninLogs`](../tables/signinlogs.md) | - | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`Syslog`](../tables/syslog.md) | - | Defender Workbook, Workbooks |
 
 ### Internal Tables
 
-The following **5 table(s)** are used internally by this solution's content items:
+The following **7 table(s)** are used internally by this solution's content items:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
+| [`AlertEvidence`](../tables/alertevidence.md) | - | Custom Detection |
+| [`AlertInfo`](../tables/alertinfo.md) | - | Custom Detection |
 | [`BehaviorAnalytics`](../tables/behavioranalytics.md) | - | Hunting |
-| [`IdentityInfo`](../tables/identityinfo.md) | - | Workbooks |
-| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics, Hunting, Workbooks |
-| [`SecurityIncident`](../tables/securityincident.md) | - | Analytics, Workbooks |
-| [`SentinelAudit`](../tables/sentinelaudit.md) | - | Workbooks |
+| [`IdentityInfo`](../tables/identityinfo.md) | - | Defender Workbook, Workbooks |
+| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics, Defender Workbook, Hunting, Workbooks |
+| [`SecurityIncident`](../tables/securityincident.md) | - | Analytics, Defender Workbook, Workbooks |
+| [`SentinelAudit`](../tables/sentinelaudit.md) | - | Defender Workbook, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **12 content item(s)**:
+This solution includes **18 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 5 |
+| Custom Detection | 5 |
 | Hunting Queries | 5 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Playbooks | 1 |
 
 ### Analytic Rules
@@ -112,6 +114,16 @@ This solution includes **12 content item(s)**:
 | [Insider Risk_Microsoft Purview Insider Risk Management Alert Observed](../content/microsoftpurviewinsiderriskmanagement-insider-risk-microsoft-purview-insider-risk-management-alert-obser-69660e65-0e5c-4700-8b99-5caf59786606-3217bb57.md) | High | Execution | *Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) |
 | [Insider Risk_Risky User Access By Application](../content/microsoftpurviewinsiderriskmanagement-insider-risk-risky-user-access-by-application-15386bba-dc70-463f-a09f-d392e7731c63-dfb68560.md) | Medium | Execution | [`SigninLogs`](../tables/signinlogs.md) |
 | [Insider Risk_Sensitive Data Access Outside Organizational Geo-location](../content/microsoftpurviewinsiderriskmanagement-insider-risk-sensitive-data-access-outside-organizational-geo-loca-b81ed294-28cf-48c3-bac8-ac60dcef293b-93531af5.md) | High | Exfiltration | [`InformationProtectionLogs_CL`](../tables/informationprotectionlogs-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Insider Risk_High User Security Alert Correlations](../content/microsoftpurviewinsiderriskmanagement-insider-risk-high-user-security-alert-correlations-xdr-a4fb4255-f55b-4c24-b396-976ee075d406-ea1a4506.md) | 'This alert joins SecurityAlerts from Microsoft Products with SecurityIncidents from Microsoft Senti... | *Internal use:*<br>[`AlertEvidence`](../tables/alertevidence.md) *(read)*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)* |
+| [Insider Risk_High User Security Incidents Correlation](../content/microsoftpurviewinsiderriskmanagement-insider-risk-high-user-security-incidents-correlation-xdr-28a75d10-9b75-4192-9863-e452c3ad24db-2c337399.md) | 'This alert joins SecurityAlerts to SecurityIncidents to associate Security Alerts and Incidents wit... | *Internal use:*<br>[`AlertEvidence`](../tables/alertevidence.md) *(read)*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)* |
+| [Insider Risk_Microsoft Purview Insider Risk Management Alert Observed](../content/microsoftpurviewinsiderriskmanagement-insider-risk-microsoft-purview-insider-risk-management-alert-o-xdr-69660e65-0e5c-4700-8b99-5caf59786606-4fb6b188.md) | 'This alert is triggered when a Microsoft Purview Insider Risk Management alert is recieved in Micro... | *Internal use:*<br>[`AlertEvidence`](../tables/alertevidence.md) *(read)*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)* |
+| [Insider Risk_Risky User Access By Application](../content/microsoftpurviewinsiderriskmanagement-insider-risk-risky-user-access-by-application-xdr-15386bba-dc70-463f-a09f-d392e7731c63-c8abd162.md) | 'This alert evaluates Microsoft Entra ID Sign in risk via Machine Learning correlations in the baske... | [`SigninLogs`](../tables/signinlogs.md) *(read)* |
+| [Insider Risk_Sensitive Data Access Outside Organizational Geo-location](../content/microsoftpurviewinsiderriskmanagement-insider-risk-sensitive-data-access-outside-organizational-geo--xdr-b81ed294-28cf-48c3-bac8-ac60dcef293b-43070d76.md) | 'This alert joins Azure Information Protection Logs (InformationProtectionLogs_CL) with Microsoft En... | [`InformationProtectionLogs_CL`](../tables/informationprotectionlogs-cl.md) *(read)* |
 
 ### Hunting Queries
 
@@ -127,7 +139,13 @@ This solution includes **12 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [InsiderRiskManagement](../content/microsoftpurviewinsiderriskmanagement-insiderriskmanagement-37830b82.md) | [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md)<br>[`AADUserRiskEvents`](../tables/aaduserriskevents.md)<br>[`AuditLogs`](../tables/auditlogs.md)<br>[`AzureActivity`](../tables/azureactivity.md)<br>[`CloudAppEvents`](../tables/cloudappevents.md)<br>[`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`EmailEvents`](../tables/emailevents.md)<br>[`OfficeActivity`](../tables/officeactivity.md)<br>[`Operation`](../tables/operation.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`SentinelBehaviorInfo`](../tables/sentinelbehaviorinfo.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>[`Syslog`](../tables/syslog.md)<br>[`Update`](../tables/update.md)<br>*Internal use:*<br>[`IdentityInfo`](../tables/identityinfo.md)<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md)<br>[`SentinelAudit`](../tables/sentinelaudit.md) |
+| [InsiderRiskManagement](../content/microsoftpurviewinsiderriskmanagement-insiderriskmanagement-37830b82.md) | [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md)<br>[`AADUserRiskEvents`](../tables/aaduserriskevents.md)<br>[`AuditLogs`](../tables/auditlogs.md)<br>[`AzureActivity`](../tables/azureactivity.md)<br>[`CloudAppEvents`](../tables/cloudappevents.md)<br>[`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`EmailEvents`](../tables/emailevents.md)<br>[`OfficeActivity`](../tables/officeactivity.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`SentinelBehaviorInfo`](../tables/sentinelbehaviorinfo.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>[`Syslog`](../tables/syslog.md)<br>*Internal use:*<br>[`IdentityInfo`](../tables/identityinfo.md)<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md)<br>[`SentinelAudit`](../tables/sentinelaudit.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Insider Risk Management](../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.md) | - | [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md) *(read)*<br>[`AADUserRiskEvents`](../tables/aaduserriskevents.md) *(read)*<br>[`AuditLogs`](../tables/auditlogs.md) *(read)*<br>[`AzureActivity`](../tables/azureactivity.md) *(read)*<br>[`CloudAppEvents`](../tables/cloudappevents.md) *(read)*<br>[`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)*<br>[`EmailEvents`](../tables/emailevents.md) *(read)*<br>[`OfficeActivity`](../tables/officeactivity.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`SentinelBehaviorInfo`](../tables/sentinelbehaviorinfo.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)*<br>[`Syslog`](../tables/syslog.md) *(read)*<br>*Internal use:*<br>[`IdentityInfo`](../tables/identityinfo.md) *(read)*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)*<br>[`SecurityIncident`](../tables/securityincident.md) *(read)*<br>[`SentinelAudit`](../tables/sentinelaudit.md) *(read)* |
 
 ### Playbooks
 

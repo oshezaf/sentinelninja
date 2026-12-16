@@ -98,7 +98,7 @@
 <tr>
   <td><a href="../tables/azureactivity.html"><code>AzureActivity</code></a></td>
   <td><a href="../connectors/azureactivity.html">Azure Activity</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
@@ -116,12 +116,12 @@
 <tr>
   <td><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a></td>
   <td>-</td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>31 content item(s)</strong>:</p>
+<p>This solution includes <strong>47 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -139,7 +139,15 @@
   <td style="text-align:left">14</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">14</td>
+</tr>
+<tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">2</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">2</td>
 </tr>
 </tbody>
@@ -238,6 +246,88 @@
   <td style="text-align:left">Medium</td>
   <td style="text-align:left">Impact</td>
   <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-azure-machine-learning-write-operations-xdr-68c89998-8052-4c80-a1f6-9d81060b6d57-b2e75dea.html">Azure Machine Learning Write Operations</a></td>
+  <td style="text-align:left">'Shows the most prevalent users who perform write operations on Azure Machine Learning resources. Li...</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-creation-of-expensive-computes-in-azure-xdr-9736e5f1-7b6e-4bfb-a708-e53ff1d182c3-6e11a2bb.html">Creation of expensive computes in Azure</a></td>
+  <td style="text-align:left">'Identifies the creation of large size or expensive VMs (with GPUs or with a large number of virtual...</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-mass-cloud-resource-deletions-time-series-anomaly-xdr-ed43bdb7-eaab-4ea4-be52-6951fcfa7e3b-6ae2a83a.html">Mass Cloud resource deletions Time Series Anomaly</a></td>
+  <td style="text-align:left">'This query generates the baseline pattern of cloud resource deletions by an individual and generate...</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-microsoft-entra-id-hybrid-health-ad-fs-new-server-xdr-88f453ff-7b9e-45bb-8c12-4058ca5e44ee-9833ae07.html">Microsoft Entra ID Hybrid Health AD FS New Server</a></td>
+  <td style="text-align:left">'This detection uses AzureActivity logs (Administrative category) to identify the creation or update...</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-microsoft-entra-id-hybrid-health-ad-fs-service-delete-xdr-86a036b2-3686-42eb-b417-909fc0867771-32f55bab.html">Microsoft Entra ID Hybrid Health AD FS Service Delete</a></td>
+  <td style="text-align:left">'This detection uses AzureActivity logs (Administrative category) to identify the deletion of an Mic...</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-microsoft-entra-id-hybrid-health-ad-fs-suspicious-application-xdr-d9938c3b-16f9-444d-bc22-ea9a9110e0fd-8178f91c.html">Microsoft Entra ID Hybrid Health AD FS Suspicious Application</a></td>
+  <td style="text-align:left">'This detection uses AzureActivity logs (Administrative category) to identify a suspicious applicati...</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-nrt-creation-of-expensive-computes-in-azure-xdr-56fe0db0-6779-46fa-b3c5-006082a53064-e2e2ee1c.html">NRT Creation of expensive computes in Azure</a></td>
+  <td style="text-align:left">'Identifies the creation of large size or expensive VMs (with GPUs or with a large number of virtual...</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-nrt-microsoft-entra-id-hybrid-health-ad-fs-new-server-xdr-ec491363-5fe7-4eff-b68e-f42dcb76fcf6-2285d21e.html">NRT Microsoft Entra ID Hybrid Health AD FS New Server</a></td>
+  <td style="text-align:left">'This detection uses AzureActivity logs (Administrative category) to identify the creation or update...</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-new-cloudshell-user-xdr-6d7214d9-4a28-44df-aafb-0910b9e6ae3e-22160888.html">New CloudShell User</a></td>
+  <td style="text-align:left">'Identifies when a user creates an Azure CloudShell for the first time. Monitor this activity to ens...</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-rare-subscription-level-operations-in-azure-xdr-23de46ea-c425-4a77-b456-511ae4855d69-a329c9de.html">Rare subscription-level operations in Azure</a></td>
+  <td style="text-align:left">'This query looks for a few sensitive subscription-level events based on Azure Activity Logs. For ex...</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-subscription-moved-to-another-tenant-xdr-48c026d8-7f36-4a95-9568-6f1420d66e37-0460dbed.html">Subscription moved to another tenant</a></td>
+  <td style="text-align:left">'This detection uses AzureActivity logs (Security category) to identify when a subscription is moved...</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-suspicious-resource-deployment-xdr-9fb57e58-3ed8-4b89-afcf-c8e786508b1c-c45c1c44.html">Suspicious Resource deployment</a></td>
+  <td style="text-align:left">'Identifies when a rare Resource and ResourceGroup deployment occurs by a previously unseen caller.'</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-suspicious-granting-of-permissions-to-an-account-xdr-b2c15736-b9eb-4dae-8b02-3016b6a45a32-ff6c141e.html">Suspicious granting of permissions to an account</a></td>
+  <td style="text-align:left">'Identifies IPs from which users grant access to other users on Azure resources and alerts when a pr...</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-suspicious-number-of-resource-creation-or-deployment-activities-xdr-361dd1e3-1c11-491e-82a3-bb2e44ac36ba-895fa2c2.html">Suspicious number of resource creation or deployment activities</a></td>
+  <td style="text-align:left">'Indicates when an anomalous number of VM creations or deployment activities occur in Azure via the ...</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>
@@ -344,6 +434,28 @@
 <tr>
   <td style="text-align:left"><a href="../content/azure-activity-azureservicehealthworkbook-d3085bda.html">AzureServiceHealthWorkbook</a></td>
   <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-azureactivity-8aefdd4e-a1c4-5766-a1a9-1cbbf154cc87-13a3896a.html">AzureActivity</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-activity-azureservicehealthworkbook-725220bb-fbff-5e1b-bc3c-498018de3624-168e2531.html">AzureServiceHealthWorkbook</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

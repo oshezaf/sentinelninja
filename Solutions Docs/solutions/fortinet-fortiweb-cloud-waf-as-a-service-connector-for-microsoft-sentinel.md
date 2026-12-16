@@ -52,18 +52,20 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Fortinet FortiWeb Web Application Firewall via AMA](../connectors/fortinetfortiwebama.md), [[Deprecated] Fortinet FortiWeb Web Application Firewall via Legacy Agent](../connectors/fortinetfortiweb.md) | Analytics, Hunting, Workbooks |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Fortinet FortiWeb Web Application Firewall via AMA](../connectors/fortinetfortiwebama.md), [[Deprecated] Fortinet FortiWeb Web Application Firewall via Legacy Agent](../connectors/fortinetfortiweb.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **7 content item(s)**:
+This solution includes **9 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Hunting Queries | 2 |
 | Playbooks | 2 |
 | Analytic Rules | 1 |
+| Custom Detection | 1 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -71,6 +73,12 @@ This solution includes **7 content item(s)**:
 | Name | Severity | Tactics | Tables Used |
 |:-----|:---------|:--------|:------------|
 | [Fortiweb - WAF Allowed threat](../content/fortinet-fortiweb-cloud-waf-as-a-service-connector-for-microsoft-sentinel-fortiweb-waf-allowed-threat-86e9409f-b9ea-4e9a-8b72-5132ba43bcae-93ed74f7.md) | High | InitialAccess | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Fortiweb - WAF Allowed threat](../content/fortinet-fortiweb-cloud-waf-as-a-service-connector-for-microsoft-sentinel-fortiweb-waf-allowed-threa-xdr-86e9409f-b9ea-4e9a-8b72-5132ba43bcae-a57de14d.md) | 'Detects WAF "Allowed" action on threat events.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Hunting Queries
 
@@ -84,6 +92,12 @@ This solution includes **7 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [Fortiweb-workbook](../content/fortinet-fortiweb-cloud-waf-as-a-service-connector-for-microsoft-sentinel-fortiweb-workbook-9b70e162.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Fortiweb-workbook](../content/fortinet-fortiweb-cloud-waf-as-a-service-connector-for-microsoft-sentinel-fortiweb-workbook-70ede40a-8fbd-53ea-8349-45e1979819d0-91086a85.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Playbooks
 

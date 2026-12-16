@@ -102,7 +102,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (5)
+## Content Items Using This Table (6)
 
 ### Analytic Rules (2)
 
@@ -117,6 +117,14 @@ This table is ingested by the following connectors:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [Password spray attack against ADFSSignInLogs](../content/microsoft-entra-id-password-spray-attack-against-adfssigninlogs-5533fe80-905e-49d5-889a-df27d2c3976d-bc003e0d.md) |  |
+
+### Defender Custom Detections (1)
+
+**In solution [Microsoft Entra ID](../solutions/microsoft-entra-id.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Password spray attack against ADFSSignInLogs](../content/microsoft-entra-id-password-spray-attack-against-adfssigninlogs-xdr-5533fe80-905e-49d5-889a-df27d2c3976d-b397d703.md) |  |
 
 ### Workbooks (3)
 

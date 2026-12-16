@@ -84,7 +84,7 @@
 <p><strong>This solution does not include data connectors.</strong></p>
 <p>This solution may contain other components such as analytics rules, workbooks, hunting queries, or playbooks.</p>
 <h2 id="tables-used">Tables Used</h2>
-<p>This solution queries <strong>26 table(s)</strong> from its content items:</p>
+<p>This solution queries <strong>27 table(s)</strong> from its content items:</p>
 <table>
 <thead>
 <tr>
@@ -106,12 +106,16 @@
   <td>Workbooks</td>
 </tr>
 <tr>
+  <td><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a></td>
+  <td>Defender Workbook</td>
+</tr>
+<tr>
   <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
   <td>Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/deviceevents.html"><code>DeviceEvents</code></a></td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/devicelogonevents.html"><code>DeviceLogonEvents</code></a></td>
@@ -167,7 +171,7 @@
 </tr>
 <tr>
   <td><a href="../tables/threatintelligenceindicator.html"><code>ThreatIntelligenceIndicator</code></a></td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/update.html"><code>Update</code></a></td>
@@ -179,7 +183,7 @@
 </tr>
 <tr>
   <td><a href="../tables/usage.html"><code>Usage</code></a></td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/vmconnection.html"><code>VMConnection</code></a></td>
@@ -200,7 +204,7 @@
 </tbody>
 </table>
 <h3 id="internal-tables">Internal Tables</h3>
-<p>The following <strong>5 table(s)</strong> are used internally by this solution's content items:</p>
+<p>The following <strong>6 table(s)</strong> are used internally by this solution's content items:</p>
 <table>
 <thead>
 <tr>
@@ -210,8 +214,12 @@
 </thead>
 <tbody>
 <tr>
+  <td><a href="../tables/alertinfo.html"><code>AlertInfo</code></a></td>
+  <td>Defender Workbook</td>
+</tr>
+<tr>
   <td><a href="../tables/anomalies.html"><code>Anomalies</code></a></td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/behavioranalytics.html"><code>BehaviorAnalytics</code></a></td>
@@ -232,7 +240,7 @@
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>13 content item(s)</strong>:</p>
+<p>This solution includes <strong>20 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -244,6 +252,10 @@
 <tr>
   <td style="text-align:left">Workbooks</td>
   <td style="text-align:left">13</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
+  <td style="text-align:left">7</td>
 </tr>
 </tbody>
 </table>
@@ -307,6 +319,53 @@
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-sentinelcentral-27b23efc.html">SentinelCentral</a></td>
   <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/soc-handbook-anomaliesvisulization-3fd46ee4-5c63-5663-8854-640a0ccd17ed-1994ad69.html">AnomaliesVisulization</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em><br><a href="../tables/anomalies.html"><code>Anomalies</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/soc-handbook-attack-surface-reduction-dashboard-0583c5eb-7654-52fd-a337-5b10b9b53e82-3276452f.html">Attack Surface Reduction Dashboard</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/deviceevents.html"><code>DeviceEvents</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/soc-handbook-intsights-ioc-workbook-d0cabaee-17fa-5286-ac03-1b2c87bcd9af-ccd05c2a.html">IntSights IOC Workbook</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/threatintelligenceindicator.html"><code>ThreatIntelligenceIndicator</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/soc-handbook-mitre-att&amp;ck-workbook-2c6448ee-ca09-5df8-a77f-daf66b0d7e80-e6488a6c.html">MITRE ATT&amp;CK Workbook</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/usage.html"><code>Usage</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/soc-handbook-microsoft-sentinel-cost-dafd4964-dd34-5c98-880a-5181d81f39b5-faae680a.html">Microsoft Sentinel Cost</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em><br><a href="../tables/usage.html"><code>Usage</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/soc-handbook-security-alerts-3605f837-318a-54b7-b465-bafd7374a7b0-c28b03f0.html">Security Alerts</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/soc-handbook-security-operations-efficiency-527ca25c-ae98-5e60-aae1-71920771966e-7ad520ec.html">Security Operations Efficiency</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

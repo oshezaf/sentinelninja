@@ -79,19 +79,21 @@ This solution uses **16 table(s)**:
 | [`VectraStream_CL`](../tables/vectrastream-cl.md) 🔶 | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`ZPA_CL`](../tables/zpa-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`meraki_CL`](../tables/meraki-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
-| [`vcenter_CL`](../tables/vcenter-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency), [[Deprecated] VMware vCenter](../connectors/vmwarevcenter.md) | Analytics, Workbooks |
+| [`vcenter_CL`](../tables/vcenter-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency), [[Deprecated] VMware vCenter](../connectors/vmwarevcenter.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **4 content item(s)**:
+This solution includes **7 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 2 |
+| Custom Detection | 2 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -101,11 +103,24 @@ This solution includes **4 content item(s)**:
 | [VMware vCenter - Root login](../content/vmware-vcenter-vmware-vcenter-root-login-03e8a895-b5ba-49a0-aed3-f9a997d92fbe-e2c012c8.md) | High | InitialAccess, PrivilegeEscalation | [`vcenter_CL`](../tables/vcenter-cl.md) |
 | [vCenter - Root impersonation](../content/vmware-vcenter-vcenter-root-impersonation-f1fcb22c-b459-42f2-a7ee-7276b5f1309c-9fa02551.md) | Medium | PrivilegeEscalation | [`vcenter_CL`](../tables/vcenter-cl.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [VMware vCenter - Root login](../content/vmware-vcenter-vmware-vcenter-root-login-xdr-03e8a895-b5ba-49a0-aed3-f9a997d92fbe-ff406122.md) | 'Detects when root user login from uncommon IP address.' | [`vcenter_CL`](../tables/vcenter-cl.md) *(read)* |
+| [vCenter - Root impersonation](../content/vmware-vcenter-vcenter-root-impersonation-xdr-f1fcb22c-b459-42f2-a7ee-7276b5f1309c-5d945766.md) | 'Detects when root impersonation occurs.' | [`vcenter_CL`](../tables/vcenter-cl.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [vCenter](../content/vmware-vcenter-vcenter-167665a0.md) | [`vcenter_CL`](../tables/vcenter-cl.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [vCenter](../content/vmware-vcenter-vcenter-ded80e1b-bd5d-56d9-9528-9cfcf77675f2-03a807b0.md) | - | [`vcenter_CL`](../tables/vcenter-cl.md) *(read)* |
 
 ### Parsers
 

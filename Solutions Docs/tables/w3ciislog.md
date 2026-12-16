@@ -109,7 +109,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (40)
+## Content Items Using This Table (47)
 
 ### Analytic Rules (15)
 
@@ -157,6 +157,34 @@ This table is ingested by the following connectors:
 | [High count of failed logons by a user](../content/standalone-content-high-count-of-failed-logons-by-a-user-884c4957-70ea-4f57-80b9-1bca3890315b-2a0ac893.md) | `csUserName != "-"`<br>`scStatus in "401,403"` |
 | [Malformed user agent](../content/standalone-content-malformed-user-agent-a357535e-f722-4afe-b375-cff362b2b376-cf52b023.md) |  |
 | [Silk Typhoon Suspicious Exchange Request](../content/standalone-content-silk-typhoon-suspicious-exchange-request-23005e87-2d3a-482b-b03d-edbebd1ae151-e396d92c.md) | `csUriQuery startswith "t="` |
+
+### Defender Custom Detections (6)
+
+**In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Log4j vulnerability exploit aka Log4Shell IP IOC](../content/apache-log4j-vulnerability-detection-log4j-vulnerability-exploit-aka-log4shell-ip-ioc-xdr-6e575295-a7e6-464c-8192-3e1d8fd6a990-b5d666e2.md) |  |
+| [User agent search for log4j exploitation attempt](../content/apache-log4j-vulnerability-detection-user-agent-search-for-log4j-exploitation-attempt-xdr-29283b22-a1c0-4d16-b0a9-3460b655a46a-a9a3f5ff.md) |  |
+
+**In solution [Network Threat Protection Essentials](../solutions/network-threat-protection-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [New UserAgent observed in last 24 hours](../content/network-threat-protection-essentials-new-useragent-observed-in-last-24-hours-xdr-b725d62c-eb77-42ff-96f6-bdc6745fc6e0-414d0d97.md) |  |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):** `cIP !startswith "127."`<br>`cIP !startswith "::"`<br>`cIP !startswith "fe80"`
+
+| Content Item |
+|:-------------|
+| [TI Map IP Entity to W3CIISLog](../content/threat-intelligence-new-ti-map-ip-entity-to-w3ciislog-xdr-888c4736-e604-48eb-b2c7-3462356d9510-02861d8e.md) |
+
+**In solution [Web Shells Threat Protection](../solutions/web-shells-threat-protection.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Malicious web application requests linked with Microsoft Defender for Endpoint (formerly Microsoft Defender ATP) alerts](../content/web-shells-threat-protection-malicious-web-application-requests-linked-with-microsoft-defender-for-e-xdr-fbfbf530-506b-49a4-81ad-4030885a195c-c6567603.md) |  |
+| [SUPERNOVA webshell](../content/web-shells-threat-protection-supernova-webshell-xdr-2acc91c3-17c2-4388-938e-4eac2d5894e8-b80c827a.md) | `csMethod == "GET"`<br>`csUriQuery contains "args"`<br>`csUriQuery contains "clazz"`<br>`csUriQuery contains "codes"`<br>`csUriQuery contains "method"`<br>`csUriStem contains "logoimagehandler.ashx"` |
 
 ### Hunting Queries (16)
 
@@ -232,6 +260,14 @@ This table is ingested by the following connectors:
 | [SecurityStatus](../content/github-only-securitystatus-c79b09ad.md) |  |
 | [UserMap](../content/github-only-usermap-db59dcfa.md) |  |
 
+### Defender Workbooks (1)
+
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
+
 ## Parsers Using This Table (1)
 
 ### ASIM Parsers (1)
@@ -250,15 +286,15 @@ This table collects data from the following Azure resource types:
 - `microsoft.scvmm/virtualmachines`
 - `microsoft.compute/virtualmachinescalesets`
 
-## Selection Criteria Summary (14 criteria, 17 total references)
+## Selection Criteria Summary (14 criteria, 19 total references)
 
-References by type: 0 connectors, 17 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 19 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `cIP !startswith "127."`<br>`cIP !startswith "::"`<br>`cIP !startswith "fe80"` | - | 3 | - | - | **3** |
+| `cIP !startswith "127."`<br>`cIP !startswith "::"`<br>`cIP !startswith "fe80"` | - | 4 | - | - | **4** |
+| `csMethod == "GET"`<br>`csUriQuery contains "args"`<br>`csUriQuery contains "clazz"`<br>`csUriQuery contains "codes"`<br>`csUriQuery contains "method"`<br>`csUriStem contains "logoimagehandler.ashx"` | - | 2 | - | - | **2** |
 | `csUserName != "-"`<br>`scStatus in "401,403"` | - | 2 | - | - | **2** |
-| `csMethod == "GET"`<br>`csUriQuery contains "args"`<br>`csUriQuery contains "clazz"`<br>`csUriQuery contains "codes"`<br>`csUriQuery contains "method"`<br>`csUriStem contains "logoimagehandler.ashx"` | - | 1 | - | - | **1** |
 | `cIP != "::1"`<br>`cIP !startswith "192.168."`<br>`csUserAgent !in "-,MSRPC"` | - | 1 | - | - | **1** |
 | `csUriQuery !has "Protocol"`<br>`csUriQuery contains ":"`<br>`csUriQuery contains "@"` | - | 1 | - | - | **1** |
 | `csUriQuery startswith "t="` | - | 1 | - | - | **1** |
@@ -270,15 +306,15 @@ References by type: 0 connectors, 17 content items, 0 ASIM parsers, 0 other pars
 | `cIP !startswith "127."`<br>`cIP !startswith "::"`<br>`cIP !startswith "fe80"`<br>`csUserAgent !in "-,MSRPC"` | - | 1 | - | - | **1** |
 | `cIP !startswith "127."`<br>`cIP !startswith "::"`<br>`cIP !startswith "fe80"`<br>`csUriStem contains "/owa/"` | - | 1 | - | - | **1** |
 | `cIP !startswith "127."`<br>`cIP !startswith "::"`<br>`cIP !startswith "fe80"`<br>`csCookie has "SecurityToken"`<br>`csMethod == "POST"`<br>`csUriQuery has "msExchEcpCanary"`<br>`csUriStem has "/ecp"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **17** | **0** | **0** | **17** |
+| **Total** | **0** | **19** | **0** | **0** | **19** |
 
 ### cIP
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!startswith 127.` | - | 7 | - | - | **7** |
-| `!startswith ::` | - | 7 | - | - | **7** |
-| `!startswith fe80` | - | 7 | - | - | **7** |
+| `!startswith 127.` | - | 8 | - | - | **8** |
+| `!startswith ::` | - | 8 | - | - | **8** |
+| `!startswith fe80` | - | 8 | - | - | **8** |
 | `!= ::1` | - | 3 | - | - | **3** |
 | `!startswith 192.168.` | - | 3 | - | - | **3** |
 
@@ -292,7 +328,7 @@ References by type: 0 connectors, 17 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `GET` | - | 2 | - | - | **2** |
+| `GET` | - | 3 | - | - | **3** |
 | `POST` | - | 1 | - | - | **1** |
 
 ### csReferer
@@ -305,10 +341,10 @@ References by type: 0 connectors, 17 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `contains args` | - | 1 | - | - | **1** |
-| `contains clazz` | - | 1 | - | - | **1** |
-| `contains codes` | - | 1 | - | - | **1** |
-| `contains method` | - | 1 | - | - | **1** |
+| `contains args` | - | 2 | - | - | **2** |
+| `contains clazz` | - | 2 | - | - | **2** |
+| `contains codes` | - | 2 | - | - | **2** |
+| `contains method` | - | 2 | - | - | **2** |
 | `!has Protocol` | - | 1 | - | - | **1** |
 | `contains :` | - | 1 | - | - | **1** |
 | `contains @` | - | 1 | - | - | **1** |
@@ -320,7 +356,7 @@ References by type: 0 connectors, 17 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `contains logoimagehandler.ashx` | - | 1 | - | - | **1** |
+| `contains logoimagehandler.ashx` | - | 2 | - | - | **2** |
 | `has whoami` | - | 1 | - | - | **1** |
 | `/ews/exchange.asmx` | - | 1 | - | - | **1** |
 | `contains /owa/` | - | 1 | - | - | **1** |

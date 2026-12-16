@@ -229,7 +229,7 @@
 <li><a href="../solutions/azuresecuritybenchmark.html">AzureSecurityBenchmark</a></li>
 </ul>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (37)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (55)</h2>
 <h3 id="analytic-rules">Analytic Rules (19)</h3>
 <p><strong>In solution <a href="../solutions/azuredevopsauditing.html">AzureDevOpsAuditing</a>:</strong></p>
 <table>
@@ -315,6 +315,90 @@
 <tr>
   <td style="text-align:left"><a href="../content/azuredevopsauditing-new-pa,-pca,-or-pcas-added-to-azure-devops-35ce9aff-1708-45b8-a295-5e9a307f5f17-639b0632.html">New PA, PCA, or PCAS added to Azure DevOps</a></td>
   <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-custom-detections">Defender Custom Detections (18)</h3>
+<p><strong>In solution <a href="../solutions/azuredevopsauditing.html">AzureDevOpsAuditing</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-administrator-group-monitoring-xdr-89e6adbd-612c-4fbe-bc3d-32f81baf3b6c-4cae6074.html">Azure DevOps Administrator Group Monitoring</a></td>
+  <td style="text-align:left"><code>Area == &quot;Group&quot;</code><br><code>Details endswith &quot;\\Project Administrators&quot;</code><br><code>Details has &quot;Administrators&quot;</code><br><code>Details has &quot;was added as a member of group&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-agent-pool-created-then-deleted-xdr-acfdee3f-b794-404a-aeba-ef6a1fa08ad1-2f3e1995.html">Azure DevOps Agent Pool Created Then Deleted</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-audit-detection-for-known-malicious-tooling-xdr-bc71cf84-c02c-4c0a-a64c-306d84f9ff89-0bd94887.html">Azure DevOps Audit Detection for known malicious tooling</a></td>
+  <td style="text-align:left"><code>UserAgent has_any &quot;ADOKit&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-audit-stream-disabled-xdr-4e8238bd-ff4f-4126-a9f6-09b3b6801b3d-d0d6d67d.html">Azure DevOps Audit Stream Disabled</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-build-variable-modified-by-new-user-xdr-3b9a44d7-c651-45ed-816c-eae583a6f2f1-d800f2e3.html">Azure DevOps Build Variable Modified by New User</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-new-extension-added-xdr-bf07ca9c-e408-443a-8939-6860a45a929e-27f1d7e0.html">Azure DevOps New Extension Added</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-pat-used-with-browser-xdr-5f0d80db-3415-4265-9d52-8466b7372e3a-e85ec16c.html">Azure DevOps PAT used with Browser</a></td>
+  <td style="text-align:left"><code>AuthenticationMechanism startswith &quot;PAT&quot;</code><br><code>UserAgent has_any &quot;Gecko&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-personal-access-token-pat-misuse-xdr-ac891683-53c3-4f86-86b4-c361708e2b2b-c618aa26.html">Azure DevOps Personal Access Token (PAT) misuse</a></td>
+  <td style="text-align:left"><code>AuthenticationMechanism startswith &quot;PAT&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-pipeline-created-and-deleted-on-the-same-day-xdr-17f23fbe-bb73-4324-8ecf-a18545a5dc26-c0aef878.html">Azure DevOps Pipeline Created and Deleted on the Same Day</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-pipeline-modified-by-a-new-user-xdr-155e9134-d5ad-4a6f-88f3-99c220040b66-1f0a82ae.html">Azure DevOps Pipeline modified by a new user</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-pull-request-policy-bypassing-historic-allow-list-xdr-4d8de9e6-263e-4845-8618-cd23a4f58b70-f37987ff.html">Azure DevOps Pull Request Policy Bypassing - Historic allow list</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-retention-reduced-xdr-71d374e0-1cf8-4e50-aecd-ab6c519795c2-9963e258.html">Azure DevOps Retention Reduced</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-service-connection-abuse-xdr-d564ff12-8f53-41b8-8649-44f76b37b99f-55bda165.html">Azure DevOps Service Connection Abuse</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-service-connection-addition-abuse-historic-allow-list-xdr-5efb0cfd-063d-417a-803b-562eae5b0301-b137121c.html">Azure DevOps Service Connection Addition/Abuse - Historic allow list</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-variable-secret-not-secured-xdr-4ca74dc0-8352-4ac5-893c-73571cc78331-7b719211.html">Azure DevOps Variable Secret Not Secured</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-external-upstream-source-added-to-azure-devops-feed-xdr-adc32a33-1cd6-46f5-8801-e3ed8337885f-c1999fe8.html">External Upstream Source Added to Azure DevOps Feed</a></td>
+  <td style="text-align:left"><code>Details has &quot;UpstreamSources, added&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-new-agent-added-to-pool-by-new-user-or-added-to-a-new-os-type-xdr-4ce177b3-56b1-4f0e-b83e-27eed4cb0b16-33f247d8.html">New Agent Added to Pool by New User or Added to a New OS Type</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-new-pa,-pca,-or-pcas-added-to-azure-devops-xdr-35ce9aff-1708-45b8-a295-5e9a307f5f17-e270fcf7.html">New PA, PCA, or PCAS added to Azure DevOps</a></td>
+  <td style="text-align:left"><code>Details has_any &quot;Project Administrators&quot;</code></td>
 </tr>
 </tbody>
 </table>
@@ -429,6 +513,210 @@
   <td style="text-align:left"><a href="../parsers/adoauditlogs.html">ADOAuditLogs</a></td>
   <td style="text-align:left"><a href="../solutions/azuredevopsauditing.html">AzureDevOpsAuditing</a></td>
   <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (6 criteria, 6 total references)</h2>
+<p>References by type: 0 connectors, 6 content items, 0 ASIM parsers, 0 other parsers.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Selection Criteria</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>UserAgent has_any &quot;ADOKit&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>AuthenticationMechanism startswith &quot;PAT&quot;</code><br><code>UserAgent has_any &quot;Gecko&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Area == &quot;Group&quot;</code><br><code>Details endswith &quot;\\Project Administrators&quot;</code><br><code>Details has &quot;Administrators&quot;</code><br><code>Details has &quot;was added as a member of group&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>AuthenticationMechanism startswith &quot;PAT&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Details has &quot;UpstreamSources, added&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Details has_any &quot;Project Administrators&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Total</strong></td>
+  <td style="text-align:center"><strong>0</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
+  <td style="text-align:center"><strong>0</strong></td>
+  <td style="text-align:center"><strong>0</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="area">Area</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>Group</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="authenticationmechanism">AuthenticationMechanism</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>startswith PAT</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="details">Details</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>endswith \\Project Administrators</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Administrators</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has was added as a member of group</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has UpstreamSources, added</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any Project Administrators</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="useragent">UserAgent</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>has_any ADOKit</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any Gecko</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 </tbody>
 </table>

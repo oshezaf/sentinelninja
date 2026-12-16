@@ -67,27 +67,29 @@ This solution queries **4 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`AWSCloudTrail`](../tables/awscloudtrail.md) | Analytics |
-| [`AWSGuardDuty`](../tables/awsguardduty.md) | Analytics |
-| [`GCPAuditLogs`](../tables/gcpauditlogs.md) | Analytics |
-| [`SigninLogs`](../tables/signinlogs.md) | Analytics |
+| [`AWSCloudTrail`](../tables/awscloudtrail.md) | Analytics, Custom Detection |
+| [`AWSGuardDuty`](../tables/awsguardduty.md) | Analytics, Custom Detection |
+| [`GCPAuditLogs`](../tables/gcpauditlogs.md) | Analytics, Custom Detection |
+| [`SigninLogs`](../tables/signinlogs.md) | Analytics, Custom Detection |
 
 ### Internal Tables
 
-The following **2 table(s)** are used internally by this solution's content items:
+The following **3 table(s)** are used internally by this solution's content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`IdentityInfo`](../tables/identityinfo.md) | Analytics |
-| [`SecurityAlert`](../tables/securityalert.md) | Analytics |
+| [`AlertInfo`](../tables/alertinfo.md) | Custom Detection |
+| [`IdentityInfo`](../tables/identityinfo.md) | Analytics, Custom Detection |
+| [`SecurityAlert`](../tables/securityalert.md) | Analytics, Custom Detection |
 
 ## Content Items
 
-This solution includes **9 content item(s)**:
+This solution includes **18 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 9 |
+| Custom Detection | 9 |
 
 ### Analytic Rules
 
@@ -102,6 +104,20 @@ This solution includes **9 content item(s)**:
 | [Suspicious AWS console logins by credential access alerts](../content/multi-cloud-attack-coverage-essentials-resource-abuse-suspicious-aws-console-logins-by-credential-access-b51fe620-62ad-4ed2-9d40-5c97c0a8231f-dbe5a529.md) | Medium | InitialAccess, CredentialAccess | [`AWSCloudTrail`](../tables/awscloudtrail.md)<br>*Internal use:*<br>[`IdentityInfo`](../tables/identityinfo.md)<br>[`SecurityAlert`](../tables/securityalert.md) |
 | [Unauthorized user access across AWS and Azure](../content/multi-cloud-attack-coverage-essentials-resource-abuse-unauthorized-user-access-across-aws-and-azure-60f31001-018a-42bf-8045-a92e1f361b7b-6d3ff85e.md) | Medium | CredentialAccess, Exfiltration, Discovery | [`AWSGuardDuty`](../tables/awsguardduty.md)<br>[`SigninLogs`](../tables/signinlogs.md) |
 | [User impersonation by Identity Protection alerts](../content/multi-cloud-attack-coverage-essentials-resource-abuse-user-impersonation-by-identity-protection-alerts-11c3d541-5fa5-49df-8218-d1c98584473b-06b1ea41.md) | Medium | PrivilegeEscalation | [`AWSCloudTrail`](../tables/awscloudtrail.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Cross-Cloud Password Spray detection](../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-password-spray-detection-xdr-1f40ed57-f54b-462f-906a-ac3a89cc90d4-9f8438e2.md) | 'This detection focuses on identifying potential cross-cloud brute force / Password Spray attempts i... | [`AWSCloudTrail`](../tables/awscloudtrail.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)* |
+| [Cross-Cloud Suspicious Compute resource creation in GCP](../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-suspicious-compute-resource-creati-xdr-5c847e47-0a07-4c01-ab99-5817ad6cb11e-4b6cd784.md) | 'This detection identifies potential suspicious activity across multi-cloud environments by combinin... | [`AWSGuardDuty`](../tables/awsguardduty.md) *(read)*<br>[`GCPAuditLogs`](../tables/gcpauditlogs.md) *(read)* |
+| [Cross-Cloud Suspicious user activity observed in GCP Environment](../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-suspicious-user-activity-observed--xdr-58e306fe-1c49-4b8f-9b0e-15f25e8f0cd7-2db7ae55.md) | 'This detection query aims to correlate potentially suspicious user activities logged in Google Clou... | [`GCPAuditLogs`](../tables/gcpauditlogs.md) *(read)*<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)* |
+| [Cross-Cloud Unauthorized Credential Access Detection From AWS RDS Login](../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-unauthorized-credential-access-det-xdr-122fbc6a-57ab-4aa7-b9a9-51ac4970cac1-4005f77f.md) | 'This detection correlates AWS GuardDuty Credential Access alerts related to Amazon Relational Datab... | [`AWSGuardDuty`](../tables/awsguardduty.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)* |
+| [High-Risk Cross-Cloud User Impersonation](../content/multi-cloud-attack-coverage-essentials-resource-abuse-high-risk-cross-cloud-user-impersonation-xdr-f4a28082-2808-4783-9736-33c1ae117475-285e0256.md) | 'This detection focuses on identifying high-risk cross-cloud activities and sign-in anomalies that m... | [`AWSCloudTrail`](../tables/awscloudtrail.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)* |
+| [Successful AWS Console Login from IP Address Observed Conducting Password Spray](../content/multi-cloud-attack-coverage-essentials-resource-abuse-successful-aws-console-login-from-ip-address-o-xdr-188db479-d50a-4a9c-a041-644bae347d1f-99ebcf3c.md) | 'This query aims to detect instances of successful AWS console login events followed by multiple fai... | [`AWSCloudTrail`](../tables/awscloudtrail.md) *(read)*<br>*Internal use:*<br>[`IdentityInfo`](../tables/identityinfo.md) *(read)*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)* |
+| [Suspicious AWS console logins by credential access alerts](../content/multi-cloud-attack-coverage-essentials-resource-abuse-suspicious-aws-console-logins-by-credential-ac-xdr-b51fe620-62ad-4ed2-9d40-5c97c0a8231f-30595d8f.md) | 'This query aims to detect instances of successful AWS console logins that align with high-severity ... | [`AWSCloudTrail`](../tables/awscloudtrail.md) *(read)*<br>*Internal use:*<br>[`IdentityInfo`](../tables/identityinfo.md) *(read)*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)* |
+| [Unauthorized user access across AWS and Azure](../content/multi-cloud-attack-coverage-essentials-resource-abuse-unauthorized-user-access-across-aws-and-azure-xdr-60f31001-018a-42bf-8045-a92e1f361b7b-343efaa3.md) | 'This detection compiles and correlates unauthorized user access alerts originating from AWS GuardDu... | [`AWSGuardDuty`](../tables/awsguardduty.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)* |
+| [User impersonation by Identity Protection alerts](../content/multi-cloud-attack-coverage-essentials-resource-abuse-user-impersonation-by-identity-protection-aler-xdr-11c3d541-5fa5-49df-8218-d1c98584473b-f894383e.md) | 'This detection focuses on identifying user-related events involving IAM roles, groups, user access,... | [`AWSCloudTrail`](../tables/awscloudtrail.md) *(read)*<br>*Internal use:*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)* |
 
 ## Release Notes
 

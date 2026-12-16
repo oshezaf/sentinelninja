@@ -51,19 +51,21 @@ This solution uses **4 table(s)**:
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
 | [`ASimDnsActivityLogs`](../tables/asimdnsactivitylogs.md) | [Windows DNS Events via AMA](../connectors/asimdnsactivitylogs.md) | - |
-| [`DnsEvents`](../tables/dnsevents.md) | [DNS](../connectors/dns.md) | Analytics, Hunting, Workbooks |
+| [`DnsEvents`](../tables/dnsevents.md) | [DNS](../connectors/dns.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 | [`DnsInventory`](../tables/dnsinventory.md) | [DNS](../connectors/dns.md) | Workbooks |
 | [`SigninLogs`](../tables/signinlogs.md) | - | Hunting |
 
 ## Content Items
 
-This solution includes **15 content item(s)**:
+This solution includes **21 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Hunting Queries | 9 |
 | Analytic Rules | 5 |
+| Custom Detection | 5 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Analytic Rules
 
@@ -74,6 +76,16 @@ This solution includes **15 content item(s)**:
 | [NRT DNS events related to mining pools](../content/windows-server-dns-nrt-dns-events-related-to-mining-pools-d5b32cd4-2328-43da-ab47-cd289c1f5efc-8dd1a5ad.md) | Low | Impact | [`DnsEvents`](../tables/dnsevents.md) |
 | [Potential DGA detected](../content/windows-server-dns-potential-dga-detected-a0907abe-6925-4d90-af2b-c7e89dc201a6-678f161d.md) | Medium | CommandAndControl | [`DnsEvents`](../tables/dnsevents.md) |
 | [Rare client observed with high reverse DNS lookup count](../content/windows-server-dns-rare-client-observed-with-high-reverse-dns-lookup-count-15ae38a2-2e29-48f7-883f-863fb25a5a06-e3f85e2d.md) | Medium | Discovery | [`DnsEvents`](../tables/dnsevents.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [DNS events related to ToR proxies](../content/windows-server-dns-dns-events-related-to-tor-proxies-xdr-a83ef0f4-dace-4767-bce3-ebd32599d2a0-f7a6757e.md) | 'Identifies IP addresses performing DNS lookups associated with common ToR proxies.' | [`DnsEvents`](../tables/dnsevents.md) *(read)* |
+| [DNS events related to mining pools](../content/windows-server-dns-dns-events-related-to-mining-pools-xdr-0d76e9cf-788d-4a69-ac7d-f234826b5bed-c34d87cf.md) | 'Identifies IP addresses that may be performing DNS lookups associated with common currency mining p... | [`DnsEvents`](../tables/dnsevents.md) *(read)* |
+| [NRT DNS events related to mining pools](../content/windows-server-dns-nrt-dns-events-related-to-mining-pools-xdr-d5b32cd4-2328-43da-ab47-cd289c1f5efc-f595e351.md) | 'Identifies IP addresses that may be performing DNS lookups associated with common currency mining p... | [`DnsEvents`](../tables/dnsevents.md) *(read)* |
+| [Potential DGA detected](../content/windows-server-dns-potential-dga-detected-xdr-a0907abe-6925-4d90-af2b-c7e89dc201a6-d413db75.md) | 'Identifies clients with a high NXDomain count, which could be indicative of a DGA (cycling through ... | [`DnsEvents`](../tables/dnsevents.md) *(read)* |
+| [Rare client observed with high reverse DNS lookup count](../content/windows-server-dns-rare-client-observed-with-high-reverse-dns-lookup-count-xdr-15ae38a2-2e29-48f7-883f-863fb25a5a06-bff7ce40.md) | 'Identifies clients with a high reverse DNS counts that could be carrying out reconnaissance or disc... | [`DnsEvents`](../tables/dnsevents.md) *(read)* |
 
 ### Hunting Queries
 
@@ -94,6 +106,12 @@ This solution includes **15 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [Dns](../content/windows-server-dns-dns-ed7f9abb.md) | [`DnsEvents`](../tables/dnsevents.md)<br>[`DnsInventory`](../tables/dnsinventory.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [DNS](../content/windows-server-dns-dns-dd5ee099-c7dd-5aef-b112-602fa30b486b-015f5fe7.md) | - | [`DnsEvents`](../tables/dnsevents.md) *(read)* |
 
 ## Release Notes
 

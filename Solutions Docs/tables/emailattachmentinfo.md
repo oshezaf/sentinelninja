@@ -62,11 +62,10 @@ Official Microsoft Learn documentation for field/column information:
 - [EmailAttachmentInfo Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailattachmentinfo)
 - [EmailAttachmentInfo Schema Reference (Defender XDR)](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-emailattachmentinfo-table)
 
-## Solutions (5)
+## Solutions (4)
 
 This table is used by the following solutions:
 
-- [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md)
 - [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md)
 - [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md)
@@ -82,7 +81,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (24)
+## Content Items Using This Table (25)
 
 ### Analytic Rules (1)
 
@@ -121,13 +120,7 @@ This table is ingested by the following connectors:
 | [insider-threat-detection-queries (18)](../content/github-only-insider-threat-detection-queries-18-8ba93e9e-ea27-4b2f-9bb4-b458bc3e42e8-e207dd3f.md) |  |
 | [jar-attachments](../content/github-only-jar-attachments-3a45afa5-e955-4bff-8876-a42934f3533f-48b6c703.md) |  |
 
-### Workbooks (6)
-
-**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [MaturityModelForEventLogManagement_M2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagement-m2131-12ca6fed.md) |  |
+### Workbooks (5)
 
 **In solution [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md):**
 
@@ -148,6 +141,20 @@ This table is ingested by the following connectors:
 | [MicrosoftDefenderForOffice365](../content/github-only-microsoftdefenderforoffice365-a5892291.md) |  |
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
 | [PhishingAnalysis](../content/github-only-phishinganalysis-8b6323cf.md) |  |
+
+### Defender Workbooks (2)
+
+**In solution [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Defender For Office 365](../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-3b0f3eee-3047-526b-aae0-e259182d264d-6c3510c0.md) |  |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
 
 ## Selection Criteria Summary (1 criteria, 1 total references)
 

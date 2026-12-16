@@ -198,7 +198,7 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/event">Event Schema Reference (Azure Monitor)</a></li>
 </ul>
-<h2 id="solutions">Solutions (22)</h2>
+<h2 id="solutions">Solutions (21)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/alc-webctrl.html">ALC-WebCTRL</a></li>
@@ -210,16 +210,15 @@
 <li><a href="../solutions/dora-compliance.html">DORA Compliance</a></li>
 <li><a href="../solutions/elliot-by-vision.html">Elliot by Vision</a></li>
 <li><a href="../solutions/endpoint-threat-protection-essentials.html">Endpoint Threat Protection Essentials</a></li>
-<li><a href="../solutions/hybrid-attack-cloud-&amp;-identity.html">Hybrid Attack - Cloud &amp; Identity</a></li>
 <li><a href="../solutions/intel471.html">Intel471</a></li>
 <li><a href="../solutions/legacy-ioc-based-threat-protection.html">Legacy IOC based Threat Protection</a></li>
+<li><a href="../solutions/malware-protection-essentials.html">Malware Protection Essentials</a></li>
+<li><a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a></li>
 <li><a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a></li>
 <li><a href="../solutions/microsoft-exchange-security-exchange-on-premises.html">Microsoft Exchange Security - Exchange On-Premises</a></li>
 <li><a href="../solutions/microsoft-exchange-security-exchange-online.html">Microsoft Exchange Security - Exchange Online</a></li>
 <li><a href="../solutions/pci-dss-compliance.html">PCI DSS Compliance</a></li>
-<li><a href="../solutions/squadra-technologies-secrmm.html">Squadra Technologies SecRmm</a></li>
 <li><a href="../solutions/standalone-content.html">Standalone Content</a></li>
-<li><a href="../solutions/veeam.html">Veeam</a></li>
 <li><a href="../solutions/windows-forwarded-events.html">Windows Forwarded Events</a></li>
 <li><a href="../solutions/windows-security-events.html">Windows Security Events</a></li>
 <li><a href="../solutions/zinc-open-source.html">Zinc Open Source</a></li>
@@ -253,7 +252,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (72)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (99)</h2>
 <h3 id="analytic-rules">Analytic Rules (30)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong> <code>EventID == &quot;3&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></p>
 <table>
@@ -455,6 +454,196 @@
 </tr>
 </tbody>
 </table>
+<h3 id="defender-custom-detections">Defender Custom Detections (26)</h3>
+<p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/apache-log4j-vulnerability-detection-log4j-vulnerability-exploit-aka-log4shell-ip-ioc-xdr-6e575295-a7e6-464c-8192-3e1d8fd6a990-b5d666e2.html">Log4j vulnerability exploit aka Log4Shell IP IOC</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/attacker-tools-threat-protection-essentials.html">Attacker Tools Threat Protection Essentials</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/attacker-tools-threat-protection-essentials-credential-dumping-tools-file-artifacts-xdr-32ffb19e-8ed8-40ed-87a0-1adb4746b7c4-83a03b8b.html">Credential Dumping Tools - File Artifacts</a></td>
+  <td style="text-align:left"><code>EventID == &quot;11&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/attacker-tools-threat-protection-essentials-credential-dumping-tools-service-installation-xdr-4ebbb5c2-8802-11ec-a8a3-0242ac120002-b3f3ffc1.html">Credential Dumping Tools - Service Installation</a></td>
+  <td style="text-align:left"><code>EventID == &quot;7045&quot;</code><br><code>Source == &quot;Service Control Manager&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/endpoint-threat-protection-essentials.html">Endpoint Threat Protection Essentials</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-detecting-macro-invoking-shellbrowserwindow-com-objects-xdr-e7470b35-0128-4508-bfc9-e01cfb3c2eb7-991801f3.html">Detecting Macro Invoking ShellBrowserWindow COM Objects</a></td>
+  <td style="text-align:left"><code>EventID == &quot;1&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-dumping-lsass-process-into-a-file-xdr-a7b9df32-1367-402d-b385-882daf6e3020-3b81dbea.html">Dumping LSASS Process Into a File</a></td>
+  <td style="text-align:left"><code>EventID == &quot;10&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-lateral-movement-via-dcom-xdr-50cbf34a-4cdd-45d7-b3f5-8b53a1d0d14f-fb30766e.html">Lateral Movement via DCOM</a></td>
+  <td style="text-align:left"><code>EventID == &quot;1&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-registry-persistence-via-appcert-dll-modification-xdr-c61ad0ac-ad68-4ebb-b41a-74296d3e0044-a44bac68.html">Registry Persistence via AppCert DLL Modification</a></td>
+  <td style="text-align:left"><code>EventID == &quot;13&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-registry-persistence-via-appinit-dlls-modification-xdr-9367dff0-941d-44e2-8875-cb48570c7add-09808bf8.html">Registry Persistence via AppInit DLLs Modification</a></td>
+  <td style="text-align:left"><code>EventID == &quot;13&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-wdigest-downgrade-attack-xdr-f6502545-ae3a-4232-a8b0-79d87e5c98d7-bcb35af1.html">WDigest downgrade attack</a></td>
+  <td style="text-align:left"><code>EventID == &quot;13&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-windows-binaries-lolbins-renamed-xdr-cbf6ad48-fa5c-4bf7-b205-28dbadb91255-8e6b8143.html">Windows Binaries Lolbins Renamed</a></td>
+  <td style="text-align:left"><code>EventID == &quot;1&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/malware-protection-essentials.html">Malware Protection Essentials</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/malware-protection-essentials-detect-malicious-usage-of-recovery-tools-to-delete-backup-files-xdr-259de2c1-c546-4c6d-a17c-df639722f4d7-9a9616bc.html">Detect Malicious Usage of Recovery Tools to Delete Backup Files</a></td>
+  <td style="text-align:left"><code>EventID == &quot;1&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malware-protection-essentials-detect-print-processors-registry-driver-key-creation-modification-xdr-7edde3d4-9859-4a00-b93c-b19ddda55320-00bb75ea.html">Detect Print Processors Registry Driver Key Creation/Modification</a></td>
+  <td style="text-align:left"><code>EventID in &quot;12,13,14&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malware-protection-essentials-detect-registry-run-key-creation-modification-xdr-dd041e4e-1ee2-41ec-ba4e-82a71d628260-3543a204.html">Detect Registry Run Key Creation/Modification</a></td>
+  <td style="text-align:left"><code>EventID in &quot;12,13,14&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malware-protection-essentials-detect-windows-allow-firewall-rule-addition-modification-xdr-056593d4-ca3b-47a7-be9d-d1d0884a1d36-5ea647f4.html">Detect Windows Allow Firewall Rule Addition/Modification</a></td>
+  <td style="text-align:left"><code>EventID in &quot;12,13,14&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malware-protection-essentials-detect-windows-update-disabled-from-registry-xdr-f1443a87-78d5-40c3-b051-f468f0f2def0-aa04a929.html">Detect Windows Update Disabled from Registry</a></td>
+  <td style="text-align:left"><code>EventID in &quot;12,13,14&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/malware-protection-essentials-process-creation-with-suspicious-commandline-arguments-xdr-fdbcc0eb-44fb-467e-a51d-a91df0780a81-1bdd0931.html">Process Creation with Suspicious CommandLine Arguments</a></td>
+  <td style="text-align:left"><code>EventID == &quot;1&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/maturitymodelforeventlogmanagementm2131-m2131-eventlogmanagementposturechanged-el0-xdr-1f8fcca5-47ed-409d-a8fa-d49ef821feaf-4e96f536.html">M2131_EventLogManagementPostureChanged_EL0</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/maturitymodelforeventlogmanagementm2131-m2131-eventlogmanagementposturechanged-el1-xdr-036ce0a8-a1ff-4731-a078-02b3207fa4f3-e5167e65.html">M2131_EventLogManagementPostureChanged_EL1</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/maturitymodelforeventlogmanagementm2131-m2131-eventlogmanagementposturechanged-el2-xdr-e1bb07c4-066b-4069-9b8e-f5275c592b6d-aa39d9cd.html">M2131_EventLogManagementPostureChanged_EL2</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/maturitymodelforeventlogmanagementm2131-m2131-eventlogmanagementposturechanged-el3-xdr-672bfd77-4542-4ef1-acf9-e006dcd70c51-c6b69e52.html">M2131_EventLogManagementPostureChanged_EL3</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/windows-forwarded-events.html">Windows Forwarded Events</a>:</strong> <code>EventID == &quot;0&quot;</code><br><code>EventLog == &quot;Application&quot;</code><br><code>RenderedDescription has_any &quot;Downloaded&quot;</code><br><code>Source == &quot;MOVEit DMZ Audit&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/windows-forwarded-events-progress-moveit-file-transfer-above-threshold-xdr-9bd18b63-f1ca-4375-95db-39fda00bfe20-ef2b446e.html">Progress MOVEIt File transfer above threshold</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/windows-forwarded-events-progress-moveit-file-transfer-folder-count-above-threshold-xdr-26a993ca-0a96-45a0-8405-05a210fb98f8-746396ed.html">Progress MOVEIt File transfer folder count above threshold</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/windows-security-events.html">Windows Security Events</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/windows-security-events-ad-fs-remote-http-network-connection-xdr-d57c33a9-76b9-40e0-9dfa-ff0404546410-7b7cb9c8.html">AD FS Remote HTTP Network Connection</a></td>
+  <td style="text-align:left"><code>EventID in &quot;18,3&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/windows-security-events-adfs-database-named-pipe-connection-xdr-dcdf9bfc-c239-4764-a9f9-3612e6dff49c-cefac777.html">ADFS Database Named Pipe Connection</a></td>
+  <td style="text-align:left"><code>EventID == &quot;18&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/zinc-open-source.html">Zinc Open Source</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/zinc-open-source-zinc-actor-iocs-files-october-2022-xdr-9a7f6651-801b-491c-a548-8b454b356eaa-27ea97c7.html">Zinc Actor IOCs files - October 2022</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/zinc-open-source-%5Bdeprecated%5D-zinc-actor-iocs-domains-hashes-ips-and-useragent-october-2022-xdr-95543d6d-f00d-4193-a63f-4edeefb7ec36-12104365.html">[Deprecated] - Zinc Actor IOCs domains hashes IPs and useragent - October 2022</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries (20)</h3>
 <p><strong>In solution <a href="../solutions/endpoint-threat-protection-essentials.html">Endpoint Threat Protection Essentials</a>:</strong></p>
 <table>
@@ -597,7 +786,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (22)</h3>
+<h3 id="workbooks">Workbooks (19)</h3>
 <p><strong>In solution <a href="../solutions/azure-web-application-firewall-waf.html">Azure Web Application Firewall (WAF)</a>:</strong></p>
 <table>
 <thead>
@@ -673,21 +862,6 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/hybrid-attack-cloud-&amp;-identity.html">Hybrid Attack - Cloud &amp; Identity</a>:</strong></p>
-<table>
-<thead>
-<tr>
-  <th style="text-align:left">Workbook</th>
-  <th style="text-align:left">Selection Criteria</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:left"><a href="../content/hybrid-attack-cloud-&amp;-identity-hybridattack-cloud&amp;identity-847f4a4f.html">HybridAttack-Cloud&amp;Identity</a></td>
-  <td style="text-align:left"></td>
-</tr>
-</tbody>
-</table>
 <p><strong>In solution <a href="../solutions/microsoft-exchange-security-exchange-on-premises.html">Microsoft Exchange Security - Exchange On-Premises</a>:</strong> <code>EventID in &quot;1,6&quot;</code><br><code>EventLog == &quot;MSExchange Management&quot;</code></p>
 <table>
 <thead>
@@ -728,36 +902,6 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/pci-dss-compliance-pcidsscompliance-b201eb3d.html">PCIDSSCompliance</a></td>
-  <td style="text-align:left"></td>
-</tr>
-</tbody>
-</table>
-<p><strong>In solution <a href="../solutions/squadra-technologies-secrmm.html">Squadra Technologies SecRmm</a>:</strong></p>
-<table>
-<thead>
-<tr>
-  <th style="text-align:left">Workbook</th>
-  <th style="text-align:left">Selection Criteria</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:left"><a href="../content/squadra-technologies-secrmm-azuresentinelworkbookforremovablestoragesecurityevents-c1ab5ac4.html">AzureSentinelWorkbookForRemovableStorageSecurityEvents</a></td>
-  <td style="text-align:left"></td>
-</tr>
-</tbody>
-</table>
-<p><strong>In solution <a href="../solutions/veeam.html">Veeam</a>:</strong></p>
-<table>
-<thead>
-<tr>
-  <th style="text-align:left">Workbook</th>
-  <th style="text-align:left">Selection Criteria</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:left"><a href="../content/veeam-veeamsecurityactivities-f559a349.html">VeeamSecurityActivities</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -805,6 +949,63 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-webapplicationfirewallwaftypeevents-96b07e7c.html">WebApplicationFirewallWAFTypeEvents</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbooks">Defender Workbooks (4)</h3>
+<p><strong>In solution <a href="../solutions/azure-web-application-firewall-waf.html">Azure Web Application Firewall (WAF)</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-azure-waf-a374c3f4-babb-5520-8832-366fe8bd6071-3ef66539.html">Microsoft Web Application Firewall (WAF) - Azure WAF</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong> <code>RenderedDescription contains &quot;Hello&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.html">CybersecurityMaturityModelCertification(CMMC)2.0</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/dora-compliance.html">DORA Compliance</a>:</strong> <code>EventID in &quot;1001,1069,1205&quot;</code><br><code>EventLevelName == &quot;Error&quot;</code><br><code>RenderedDescription has_any &quot;failover&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dora-compliance-dora-compliance-workbook-preview-ee40cbe9-c36a-5a73-80a2-5dadefae5d03-93d521be.html">DORA Compliance Workbook (Preview)</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/pci-dss-compliance.html">PCI DSS Compliance</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/pci-dss-compliance-pci-dss-compliance-741b5044-a5e9-5460-b64c-697e2d9be3b0-bdc175fa.html">PCI DSS Compliance</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -923,8 +1124,8 @@
 <li><code>microsoft.compute/virtualmachinescalesets</code></li>
 <li><code>microsoft.azurestackhci/clusters</code></li>
 </ul>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (33 criteria, 61 total references)</h2>
-<p>References by type: 4 connectors, 44 content items, 6 ASIM parsers, 7 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (33 criteria, 82 total references)</h2>
+<p>References by type: 4 connectors, 65 content items, 6 ASIM parsers, 7 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -938,6 +1139,14 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><code>EventID == &quot;1&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">9</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>9</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">8</td>
@@ -946,12 +1155,12 @@
   <td style="text-align:center"><strong>9</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>EventID == &quot;1&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
+  <td style="text-align:left"><code>EventID == &quot;13&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">6</td>
+  <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
+  <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>EventID in &quot;1,6&quot;</code><br><code>EventLog == &quot;MSExchange Management&quot;</code></td>
@@ -962,7 +1171,23 @@
   <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>EventID == &quot;13&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
+  <td style="text-align:left"><code>EventID == &quot;1&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>EventID in &quot;12,13,14&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>EventID == &quot;7045&quot;</code><br><code>Source == &quot;Service Control Manager&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
@@ -970,20 +1195,12 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>EventID == &quot;1&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
+  <td style="text-align:left"><code>EventID == &quot;0&quot;</code><br><code>EventLog == &quot;Application&quot;</code><br><code>RenderedDescription has_any &quot;Downloaded&quot;</code><br><code>Source == &quot;MOVEit DMZ Audit&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>EventID == &quot;7045&quot;</code><br><code>Source == &quot;Service Control Manager&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>EventID == &quot;3&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
@@ -994,7 +1211,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>EventID == &quot;0&quot;</code><br><code>EventLog == &quot;Application&quot;</code><br><code>RenderedDescription has_any &quot;Downloaded&quot;</code><br><code>Source == &quot;MOVEit DMZ Audit&quot;</code></td>
+  <td style="text-align:left"><code>EventID == &quot;11&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1002,15 +1219,47 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>EventLevel in &quot;1,2,3&quot;</code><br><code>Source == &quot;ALCWebCTRL&quot;</code></td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:left"><code>EventID == &quot;10&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>EventLog in &quot;Application,MSExchange Management,System&quot;</code></td>
+  <td style="text-align:left"><code>EventID == &quot;18&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>EventID in &quot;18,3&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>RenderedDescription contains &quot;Hello&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>EventID in &quot;1001,1069,1205&quot;</code><br><code>EventLevelName == &quot;Error&quot;</code><br><code>RenderedDescription has_any &quot;failover&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>EventLog == &quot;Application&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -1026,7 +1275,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>EventLog == &quot;Application&quot;</code></td>
+  <td style="text-align:left"><code>EventLevel in &quot;1,2,3&quot;</code><br><code>Source == &quot;ALCWebCTRL&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -1034,33 +1283,9 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>EventID == &quot;11&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
-  <td style="text-align:center">-</td>
+  <td style="text-align:left"><code>EventLog in &quot;Application,MSExchange Management,System&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>EventID == &quot;10&quot;</code><br><code>EventLog == &quot;Microsoft-Windows-Sysmon/Operational&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>EventID == &quot;18&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>EventID in &quot;18,3&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>
@@ -1114,22 +1339,6 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>RenderedDescription contains &quot;Hello&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>EventID in &quot;1001,1069,1205&quot;</code><br><code>EventLevelName == &quot;Error&quot;</code><br><code>RenderedDescription has_any &quot;failover&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>EventID == &quot;22&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -1147,14 +1356,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>EventID == &quot;5&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>EventID in &quot;12,13,14&quot;</code><br><code>Source == &quot;Microsoft-Windows-Sysmon&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -1204,10 +1405,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>4</strong></td>
-  <td style="text-align:center"><strong>44</strong></td>
+  <td style="text-align:center"><strong>65</strong></td>
   <td style="text-align:center"><strong>6</strong></td>
   <td style="text-align:center"><strong>7</strong></td>
-  <td style="text-align:center"><strong>61</strong></td>
+  <td style="text-align:center"><strong>82</strong></td>
 </tr>
 </tbody>
 </table>
@@ -1227,10 +1428,18 @@
 <tr>
   <td style="text-align:left"><code>1</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">16</td>
+  <td style="text-align:center">21</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">5</td>
-  <td style="text-align:center"><strong>22</strong></td>
+  <td style="text-align:center"><strong>27</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>13</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">11</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center"><strong>16</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>6</code></td>
@@ -1241,7 +1450,15 @@
   <td style="text-align:center"><strong>10</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>13</code></td>
+  <td style="text-align:left"><code>12</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center"><strong>9</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>14</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">1</td>
@@ -1251,21 +1468,29 @@
 <tr>
   <td style="text-align:left"><code>3</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center"><strong>8</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>18</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center"><strong>8</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>11</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>11</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center"><strong>6</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>18</code></td>
+  <td style="text-align:left"><code>10</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1273,11 +1498,11 @@
   <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>10</code></td>
+  <td style="text-align:left"><code>7045</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
@@ -1297,23 +1522,7 @@
   <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>12</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center"><strong>5</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>14</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center"><strong>5</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>7045</code></td>
+  <td style="text-align:left"><code>0</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
@@ -1417,7 +1626,23 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>0</code></td>
+  <td style="text-align:left"><code>1001</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>1069</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>1205</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1426,30 +1651,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>33205</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>1001</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>1069</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>1205</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1535,15 +1736,15 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><code>error</code></td>
+  <td style="text-align:left"><code>Error</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Error</code></td>
+  <td style="text-align:left"><code>error</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1568,10 +1769,18 @@
 <tr>
   <td style="text-align:left"><code>Microsoft-Windows-Sysmon/Operational</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">12</td>
+  <td style="text-align:center">20</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>12</strong></td>
+  <td style="text-align:center"><strong>20</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Application</code></td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>8</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>MSExchange Management</code></td>
@@ -1580,14 +1789,6 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center"><strong>8</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Application</code></td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>System</code></td>
@@ -1653,6 +1854,22 @@
 <tbody>
 <tr>
   <td style="text-align:left"><code>has_any Downloaded</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains Hello</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any failover</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1723,22 +1940,6 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
-<tr>
-  <td style="text-align:left"><code>contains Hello</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any failover</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
 </tbody>
 </table>
 <h3 id="source">Source</h3>
@@ -1757,26 +1958,26 @@
 <tr>
   <td style="text-align:left"><code>Microsoft-Windows-Sysmon</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">16</td>
+  <td style="text-align:center">24</td>
   <td style="text-align:center">6</td>
   <td style="text-align:center">5</td>
-  <td style="text-align:center"><strong>27</strong></td>
+  <td style="text-align:center"><strong>35</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Service Control Manager</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>MOVEit DMZ Audit</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>ALCWebCTRL</code></td>

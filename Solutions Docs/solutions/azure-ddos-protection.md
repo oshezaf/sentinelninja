@@ -54,19 +54,21 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`AzureDiagnostics`](../tables/azurediagnostics.md) 🔶 | [Azure DDoS Protection](../connectors/ddos.md) | Analytics, Workbooks |
+| [`AzureDiagnostics`](../tables/azurediagnostics.md) 🔶 | [Azure DDoS Protection](../connectors/ddos.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **3 content item(s)**:
+This solution includes **6 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 2 |
+| Custom Detection | 2 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Analytic Rules
 
@@ -75,11 +77,24 @@ This solution includes **3 content item(s)**:
 | [DDoS Attack IP Addresses - PPS Threshold](../content/azure-ddos-protection-ddos-attack-ip-addresses-pps-threshold-6e76fd9d-8104-41eb-bad3-26054a3ad5f0-19898f82.md) | Medium | Impact | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
 | [DDoS Attack IP Addresses - Percent Threshold](../content/azure-ddos-protection-ddos-attack-ip-addresses-percent-threshold-402a42ad-f31c-48d1-8f80-0200846b7f25-45798bda.md) | Medium | Impact | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [DDoS Attack IP Addresses - PPS Threshold](../content/azure-ddos-protection-ddos-attack-ip-addresses-pps-threshold-xdr-6e76fd9d-8104-41eb-bad3-26054a3ad5f0-8d7c967a.md) | Identifies IP addresses that generates maximal traffic rate over 10k PPS during DDoS attack mitigati... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [DDoS Attack IP Addresses - Percent Threshold](../content/azure-ddos-protection-ddos-attack-ip-addresses-percent-threshold-xdr-402a42ad-f31c-48d1-8f80-0200846b7f25-903a9f03.md) | Identifies IP addresses that generate over 5% of traffic during DDoS attack mitigation | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [AzDDoSStandardWorkbook](../content/azure-ddos-protection-azddosstandardworkbook-5256dfab.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Azure DDoS Protection Workbook](../content/azure-ddos-protection-azure-ddos-protection-workbook-84ac055c-4250-51b1-b4f6-1bb654d1add0-f8d186a9.md) | - | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
 
 ## Release Notes
 

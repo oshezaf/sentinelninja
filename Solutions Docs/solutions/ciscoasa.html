@@ -110,7 +110,7 @@
 <tr>
   <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
   <td><a href="../connectors/ciscoasa.html">Cisco ASA via Legacy Agent</a>, <a href="../connectors/ciscoasaama.html">Cisco ASA/FTD via AMA</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/heartbeat.html"><code>Heartbeat</code></a></td>
@@ -120,7 +120,7 @@
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>7 content item(s)</strong>:</p>
+<p>This solution includes <strong>11 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -134,11 +134,19 @@
   <td style="text-align:left">3</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">3</td>
+</tr>
+<tr>
   <td style="text-align:left">Playbooks</td>
   <td style="text-align:left">3</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 </tbody>
@@ -174,6 +182,33 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoasa-cisco-asa-possible-data-exfiltration-detection-xdr-f3a8c2d0-7b41-4e9a-9f6a-2d8a1c4e5b72-7e2c35b2.html">Cisco ASA - Possible Data Exfiltration Detection</a></td>
+  <td style="text-align:left">'Detects potential data exfiltration when an internal source IP sends a large amount of outbound dat...</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoasa-cisco-asa-average-attack-detection-rate-increase-xdr-79f29feb-6a9d-4cdf-baaa-2daf480a5da1-68d3c9dd.html">Cisco ASA - average attack detection rate increase</a></td>
+  <td style="text-align:left">'This will help you determine if Cisco ASA devices are under heavier attack than normal over the las...</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoasa-cisco-asa-threat-detection-message-fired-xdr-795edf2d-cf3e-45b5-8452-fe6c9e6a582e-7efc47b5.html">Cisco ASA - threat detection message fired</a></td>
+  <td style="text-align:left">'Identifies when the Cisco ASA Threat Detection engine fired an alert based on malicious activity oc...</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="workbooks">Workbooks</h3>
 <table>
 <thead>
@@ -186,6 +221,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/ciscoasa-cisco-87e00b58.html">Cisco</a></td>
   <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoasa-cisco-44794b98-8ce7-5313-a5ea-700519b85b5e-c82e59cf.html">Cisco</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

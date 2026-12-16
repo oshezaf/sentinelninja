@@ -80,7 +80,7 @@ Official Microsoft Learn documentation for field/column information:
 
 📖 **Related Documentation:** [Security alert schema reference](https://learn.microsoft.com/azure/sentinel/security-alert-schema) - Describes the SecurityAlert table schema and field definitions
 
-## Solutions (55)
+## Solutions (56)
 
 This table is used by the following solutions:
 
@@ -139,10 +139,11 @@ This table is used by the following solutions:
 - [WhoisXML API](../solutions/whoisxml-api.md)
 - [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md)
 - [Zinc Open Source](../solutions/zinc-open-source.md)
+- [Zscaler Private Access (ZPA)](../solutions/zscaler-private-access-zpa.md)
 
 ---
 
-## Content Items Using This Table (189)
+## Content Items Using This Table (222)
 
 ### Analytic Rules (63)
 
@@ -309,6 +310,63 @@ This table is used by the following solutions:
 |:-------------|
 | [Suspicious VM Instance Creation Activity Detected](../content/github-only-suspicious-vm-instance-creation-activity-detected-1cc0ba27-c5ca-411a-a779-fbc89e26be83-597f094d.md) |
 
+### Defender Custom Detections (15)
+
+**In solution [AzureDevOpsAuditing](../solutions/azuredevopsauditing.md):** `ProviderName == "IPC"`
+
+| Content Item |
+|:-------------|
+| [Azure DevOps Pipeline modified by a new user](../content/azuredevopsauditing-azure-devops-pipeline-modified-by-a-new-user-xdr-155e9134-d5ad-4a6f-88f3-99c220040b66-1f0a82ae.md) |
+
+**In solution [Microsoft Business Applications](../solutions/microsoft-business-applications.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Dataverse - Guest user exfiltration following Power Platform defense impairment](../content/microsoft-business-applications-dataverse-guest-user-exfiltration-following-power-platform-defense-i-xdr-39efbf4b-b347-4cc7-895e-99a868bf29ea-b5e627a7.md) |  |
+| [Dataverse - Suspicious use of TDS endpoint](../content/microsoft-business-applications-dataverse-suspicious-use-of-tds-endpoint-xdr-d875af10-6bb9-4d6a-a6e4-78439a98bf4b-c11b6df3.md) | `Entities has "Type"` |
+| [Dataverse - Terminated employee exfiltration over email](../content/microsoft-business-applications-dataverse-terminated-employee-exfiltration-over-email-xdr-de039242-47e0-43fa-84d7-b6be24305349-8a90f37b.md) |  |
+| [Power Apps - Multiple users access a malicious link after launching new app](../content/microsoft-business-applications-power-apps-multiple-users-access-a-malicious-link-after-launching-ne-xdr-4bd7e93a-0646-4e02-8dcb-aa16d16618f4-1f007a86.md) |  |
+
+**In solution [Microsoft Defender for Cloud](../solutions/microsoft-defender-for-cloud.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Detect CoreBackUp Deletion Activity from related Security Alerts](../content/microsoft-defender-for-cloud-detect-corebackup-deletion-activity-from-related-security-alerts-xdr-011c84d8-85f0-4370-b864-24c13455aa94-a71c10c3.md) |  |
+
+**In solution [Microsoft Entra ID Protection](../solutions/microsoft-entra-id-protection.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Correlate Unfamiliar sign-in properties & atypical travel alerts](../content/microsoft-entra-id-protection-correlate-unfamiliar-sign-in-properties-&-atypical-travel-alerts-xdr-a3df4a32-4805-4c6d-8699-f3c888af2f67-da6fe0c1.md) |  |
+
+**In solution [MicrosoftDefenderForEndpoint](../solutions/microsoftdefenderforendpoint.md):** `ProviderName == "MDATP"`
+
+| Content Item |
+|:-------------|
+| [Aqua Blizzard AV hits - Feb 2022](../content/microsoftdefenderforendpoint-aqua-blizzard-av-hits-feb-2022-xdr-18dbdc22-b69f-4109-9e39-723d9465f45f-dcca69b1.md) |
+
+**In solution [Multi Cloud Attack Coverage Essentials - Resource Abuse](../solutions/multi-cloud-attack-coverage-essentials-resource-abuse.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Cross-Cloud Suspicious user activity observed in GCP Environment](../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-suspicious-user-activity-observed--xdr-58e306fe-1c49-4b8f-9b0e-15f25e8f0cd7-2db7ae55.md) | `ProductName !in "Azure Sentinel"` |
+| [Successful AWS Console Login from IP Address Observed Conducting Password Spray](../content/multi-cloud-attack-coverage-essentials-resource-abuse-successful-aws-console-login-from-ip-address-o-xdr-188db479-d50a-4a9c-a041-644bae347d1f-99ebcf3c.md) | `AlertName in "Multiple failed user log on attempts to an app,Password Spray"`<br>`ProductName in "Azure Active Directory Identity Protection,Microsoft Cloud App Security"` |
+| [Suspicious AWS console logins by credential access alerts](../content/multi-cloud-attack-coverage-essentials-resource-abuse-suspicious-aws-console-logins-by-credential-ac-xdr-b51fe620-62ad-4ed2-9d40-5c97c0a8231f-30595d8f.md) | `AlertSeverity == "High"`<br>`ProductName in "Azure Active Directory,Azure Active Directory Identity Protection,Microsoft 365 Defender,Microsoft Cloud App Security,Microsoft Defender ATP,Microsoft Defender Advanced Threat Protection"`<br>`Tactics in "CredentialAccess,InitialAccess"` |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [TI Map Domain entity to SecurityAlert](../content/threat-intelligence-new-ti-map-domain-entity-to-securityalert-xdr-df88b403-1cb9-49ea-a43d-b6613051cf7f-947cbe4e.md) |  |
+| [TI Map Email entity to SecurityAlert](../content/threat-intelligence-new-ti-map-email-entity-to-securityalert-xdr-4b451ade-ed28-48e2-8fe7-60ae83ab2fa5-4fa28206.md) |  |
+| [TI Map URL Entity to SecurityAlert Data](../content/threat-intelligence-new-ti-map-url-entity-to-securityalert-data-xdr-3b6bdb38-93c5-452f-ab3a-97a3d1320d16-34bc687e.md) |  |
+
+**In solution [Zinc Open Source](../solutions/zinc-open-source.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [AV detections related to Zinc actors](../content/zinc-open-source-av-detections-related-to-zinc-actors-xdr-3705158d-e008-49c9-92dd-e538e1549090-18a7e63d.md) |  |
+
 ### Hunting Queries (31)
 
 **In solution [AzureDevOpsAuditing](../solutions/azuredevopsauditing.md):** `ProviderName == "IPC"`
@@ -377,7 +435,7 @@ This table is used by the following solutions:
 | [Storage Alerts Correlation with CommonSecurityLogs & AuditLogs](../content/github-only-storage-alerts-correlation-with-commonsecuritylogs-&-auditlogs-860a8df2-8d19-4c60-bf61-de1c02422797-30bd1fb3.md) | `AlertName has_any "Access from  a suspicious IP to a storage file share"` |
 | [Unfamiliar Signin Correlation with AzurePortal Signin Attempts and AuditLogs](../content/github-only-unfamiliar-signin-correlation-with-azureportal-signin-attempts-and-auditlogs-6962473c-bcb8-421d-a0db-826078cad280-15192c3c.md) | `AlertName == "Unfamiliar sign-in properties"` |
 
-### Workbooks (77)
+### Workbooks (78)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
 
@@ -618,6 +676,12 @@ This table is used by the following solutions:
 |:-------------|
 | [ZeroTrustTIC3](../content/zerotrust-tic3.0-zerotrusttic3-75b06a8b.md) |
 
+**In solution [Zscaler Private Access (ZPA)](../solutions/zscaler-private-access-zpa.md):** `AlertName has "VPN"`
+
+| Workbook |
+|:-------------|
+| [ZscalerZPA](../content/zscaler-private-access-zpa-zscalerzpa-0c8a39a9.md) |
+
 **GitHub Only:**
 
 | Workbook | Selection Criteria |
@@ -651,6 +715,100 @@ This table is used by the following solutions:
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `AlertName contains "unsanctioned"`<br>`ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` |
 | [microsoftdefenderforidentity](../content/github-only-microsoftdefenderforidentity-215ba93a.md) |  |
 
+### Defender Workbooks (17)
+
+**In solution [Azure Key Vault](../solutions/azure-key-vault.md):** `AlertType startswith "KV_"`
+
+| Content Item |
+|:-------------|
+| [Azure Key Vault Security](../content/azure-key-vault-azure-key-vault-security-ee5fd11b-dc37-50a1-a63d-5a9428fc20f0-31d125e6.md) |
+
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):** `ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management,Microsoft Defender Advanced Threat Protection"`
+
+| Content Item |
+|:-------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |
+
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):** `ProductName == "Microsoft 365 Insider Risk Management"`
+
+| Content Item |
+|:-------------|
+| [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |
+
+**In solution [DORA Compliance](../solutions/dora-compliance.md):** `AlertName has_any "Backup Failure"`<br>`AlertName has_any "Blocked"`<br>`AlertName has_any "Compliance Violation"`<br>`AlertName has_any "Credential Access"`<br>`AlertName has_any "Data Exfiltration"`<br>`AlertName has_any "Incident Reported"`<br>`AlertName has_any "Malware"`<br>`AlertName has_any "Policy Change"`<br>`AlertName has_any "Service Outage"`<br>`AlertName has_any "Suspicious Login"`<br>`AlertName has_any "TLPT"`<br>`AlertName has_any "Third-Party"`<br>`AlertName has_any "Threat Intelligence"`<br>`AlertName has_any "Unauthorized Access"`<br>`AlertName has_any "Vulnerability Exploitation"`
+
+| Content Item |
+|:-------------|
+| [DORA Compliance Workbook (Preview)](../content/dora-compliance-dora-compliance-workbook-preview-ee40cbe9-c36a-5a73-80a2-5dadefae5d03-93d521be.md) |
+
+**In solution [DPDP Compliance](../solutions/dpdp-compliance.md):** `AlertName contains "PII"`<br>`AlertName contains "confidential"`<br>`AlertName contains "intellectual"`<br>`AlertName contains "leak"`<br>`AlertName contains "sensitive"`<br>`AlertName contains "spill"`<br>`AlertName contains "steal"`<br>`AlertName contains "theft"`<br>`Tactics contains "exfil"`
+
+| Content Item |
+|:-------------|
+| [Digital Personal Data Protection (DPDP) Compliance (Preview)](../content/dpdp-compliance-digital-personal-data-protection-dpdp-compliance-preview-0cdcebee-a4a4-5aa2-b643-48c9265b188c-80160709.md) |
+
+**In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):** `AlertName contains "PII"`<br>`AlertName contains "confidential"`<br>`AlertName contains "intellectual"`<br>`AlertName contains "leak"`<br>`AlertName contains "sensitive"`<br>`AlertName contains "spill"`<br>`AlertName contains "steal"`<br>`AlertName contains "theft"`<br>`Tactics contains "exfil"`
+
+| Content Item |
+|:-------------|
+| [GDPR Compliance And Data Security (Preview)](../content/gdpr-compliance-&-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.md) |
+
+**In solution [HIPAA Compliance](../solutions/hipaa-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [HIPAA Compliance Workbook (Preview)](../content/hipaa-compliance-hipaa-compliance-workbook-preview-30cac020-0a57-5d5b-abeb-282bc1b66a9d-2108bec2.md) |  |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
+
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Defender For Identity](../content/microsoft-defender-xdr-microsoft-defender-for-identity-200c5dd2-9786-5619-8425-4508a238d76a-5d1e0dd6.md) |  |
+| [Microsoft Defender for Office 365 Detections and Insights](../content/microsoft-defender-xdr-microsoft-defender-for-office-365-detections-and-insights-e39952df-ba60-50cf-80f6-76f7a2ebf57c-6e21dedc.md) |  |
+
+**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):** `AlertName contains "PII"`<br>`AlertName contains "anomal"`<br>`AlertName contains "confidential"`<br>`AlertName contains "data"`<br>`AlertName contains "fusion"`<br>`AlertName contains "intellectual"`<br>`AlertName contains "leak"`<br>`AlertName contains "sensitive"`<br>`AlertName contains "spill"`<br>`AlertName contains "steal"`<br>`AlertName contains "theft"`<br>`ProductName == "Microsoft 365 Insider Risk Management"`<br>`Tactics contains "exfil"`
+
+| Content Item |
+|:-------------|
+| [Insider Risk Management](../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.md) |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):** `ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"`
+
+| Content Item |
+|:-------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |
+
+**In solution [SAP BTP](../solutions/sap-btp.md):** `Entities has "SAP BTP"`
+
+| Content Item |
+|:-------------|
+| [SAP BTP Activity](../content/sap-btp-sap-btp-activity-6e116eaa-1c1a-5502-abcb-c2373057e781-5ad4570a.md) |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Threat Intelligence](../content/threat-intelligence-new-threat-intelligence-95ed1b54-3b77-50d2-931c-ec25a70092ba-effb3eca.md) |  |
+
+**In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Dynamic Threat Modeling Response](../content/threatanalysis&response-dynamic-threat-modeling-response-10651302-bb47-53a9-a6d8-ad6134d83582-5ac6388b.md) | `ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` |
+| [Threat Analysis Response](../content/threatanalysis&response-threat-analysis-response-33d649f2-9fa6-5c1a-8766-3d91d8c67b66-e5d6a01f.md) |  |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):** `AlertName contains "mal"`<br>`Entities contains "Fail"`<br>`Entities contains "inbound"`<br>`Entities contains "outbound"`<br>`ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"`
+
+| Content Item |
+|:-------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |
+
 ## Parsers Using This Table (3)
 
 ### Other Parsers (3)
@@ -667,20 +825,30 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/securityinsights`
 
-## Selection Criteria Summary (48 criteria, 64 total references)
+## Selection Criteria Summary (49 criteria, 82 total references)
 
-References by type: 0 connectors, 64 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 82 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `ProviderName == "MDATP"` | - | 5 | - | - | **5** |
-| `ProviderName == "IPC"` | - | 4 | - | - | **4** |
+| `ProviderName == "MDATP"` | - | 6 | - | - | **6** |
+| `ProviderName == "IPC"` | - | 5 | - | - | **5** |
 | `ProviderName == "IoTSecurity"` | - | 4 | - | - | **4** |
+| `AlertName contains "PII"`<br>`AlertName contains "confidential"`<br>`AlertName contains "intellectual"`<br>`AlertName contains "leak"`<br>`AlertName contains "sensitive"`<br>`AlertName contains "spill"`<br>`AlertName contains "steal"`<br>`AlertName contains "theft"`<br>`Tactics contains "exfil"` | - | 4 | - | - | **4** |
+| `ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` | - | 4 | - | - | **4** |
 | `AlertName startswith "Vision"` | - | 3 | - | - | **3** |
-| `ProductName == "Microsoft 365 Insider Risk Management"` | - | 2 | - | - | **2** |
-| `AlertName contains "PII"`<br>`AlertName contains "confidential"`<br>`AlertName contains "intellectual"`<br>`AlertName contains "leak"`<br>`AlertName contains "sensitive"`<br>`AlertName contains "spill"`<br>`AlertName contains "steal"`<br>`AlertName contains "theft"`<br>`Tactics contains "exfil"` | - | 2 | - | - | **2** |
-| `ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` | - | 2 | - | - | **2** |
+| `ProductName == "Microsoft 365 Insider Risk Management"` | - | 3 | - | - | **3** |
+| `Entities has "Type"` | - | 2 | - | - | **2** |
+| `ProductName !in "Azure Sentinel"` | - | 2 | - | - | **2** |
+| `AlertName in "Multiple failed user log on attempts to an app,Password Spray"`<br>`ProductName in "Azure Active Directory Identity Protection,Microsoft Cloud App Security"` | - | 2 | - | - | **2** |
+| `AlertSeverity == "High"`<br>`ProductName in "Azure Active Directory,Azure Active Directory Identity Protection,Microsoft 365 Defender,Microsoft Cloud App Security,Microsoft Defender ATP,Microsoft Defender Advanced Threat Protection"`<br>`Tactics in "CredentialAccess,InitialAccess"` | - | 2 | - | - | **2** |
+| `AlertType startswith "KV_"` | - | 2 | - | - | **2** |
+| `ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management,Microsoft Defender Advanced Threat Protection"` | - | 2 | - | - | **2** |
+| `AlertName has_any "Backup Failure"`<br>`AlertName has_any "Blocked"`<br>`AlertName has_any "Compliance Violation"`<br>`AlertName has_any "Credential Access"`<br>`AlertName has_any "Data Exfiltration"`<br>`AlertName has_any "Incident Reported"`<br>`AlertName has_any "Malware"`<br>`AlertName has_any "Policy Change"`<br>`AlertName has_any "Service Outage"`<br>`AlertName has_any "Suspicious Login"`<br>`AlertName has_any "TLPT"`<br>`AlertName has_any "Third-Party"`<br>`AlertName has_any "Threat Intelligence"`<br>`AlertName has_any "Unauthorized Access"`<br>`AlertName has_any "Vulnerability Exploitation"` | - | 2 | - | - | **2** |
+| `AlertName contains "PII"`<br>`AlertName contains "anomal"`<br>`AlertName contains "confidential"`<br>`AlertName contains "data"`<br>`AlertName contains "fusion"`<br>`AlertName contains "intellectual"`<br>`AlertName contains "leak"`<br>`AlertName contains "sensitive"`<br>`AlertName contains "spill"`<br>`AlertName contains "steal"`<br>`AlertName contains "theft"`<br>`ProductName == "Microsoft 365 Insider Risk Management"`<br>`Tactics contains "exfil"` | - | 2 | - | - | **2** |
+| `Entities has "SAP BTP"` | - | 2 | - | - | **2** |
 | `ProductName == "Azure Sentinel"` | - | 2 | - | - | **2** |
+| `AlertName contains "mal"`<br>`Entities contains "Fail"`<br>`Entities contains "inbound"`<br>`Entities contains "outbound"`<br>`ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` | - | 2 | - | - | **2** |
 | `AlertName == "Suspicion of Denial Of Service Attack"`<br>`ProviderName == "IoTSecurity"` | - | 1 | - | - | **1** |
 | `AlertName in "Excessive Login Attempts,Excessive Number of Sessions,Excessive SMB login attempts,Password Guessing Attempt Detected"`<br>`ProviderName == "IoTSecurity"` | - | 1 | - | - | **1** |
 | `AlertName has_any "Beckhoff Software Changed"`<br>`ProviderName == "IoTSecurity"` | - | 1 | - | - | **1** |
@@ -693,10 +861,6 @@ References by type: 0 connectors, 64 content items, 0 ASIM parsers, 0 other pars
 | `AlertName == "Device Failed to Receive a Dynamic IP Address"`<br>`ProviderName == "IoTSecurity"` | - | 1 | - | - | **1** |
 | `AlertName == "Unauthorized SSH Access"`<br>`ProviderName == "IoTSecurity"` | - | 1 | - | - | **1** |
 | `AlertName !has "not blocked within"`<br>`AlertName startswith "Malanta"` | - | 1 | - | - | **1** |
-| `Entities has "Type"` | - | 1 | - | - | **1** |
-| `ProductName !in "Azure Sentinel"` | - | 1 | - | - | **1** |
-| `AlertName in "Multiple failed user log on attempts to an app,Password Spray"`<br>`ProductName in "Azure Active Directory Identity Protection,Microsoft Cloud App Security"` | - | 1 | - | - | **1** |
-| `AlertSeverity == "High"`<br>`ProductName in "Azure Active Directory,Azure Active Directory Identity Protection,Microsoft 365 Defender,Microsoft Cloud App Security,Microsoft Defender ATP,Microsoft Defender Advanced Threat Protection"`<br>`Tactics in "CredentialAccess,InitialAccess"` | - | 1 | - | - | **1** |
 | `AlertSeverity == "High"`<br>`ProductName has "Azure Active Directory Identity Protection"` | - | 1 | - | - | **1** |
 | `AlertName == "Impossible travel activity"` | - | 1 | - | - | **1** |
 | `ProviderName in "OATP,Office 365 Advanced Threat Protection"` | - | 1 | - | - | **1** |
@@ -708,36 +872,52 @@ References by type: 0 connectors, 64 content items, 0 ASIM parsers, 0 other pars
 | `AlertName has_any "Access from  a suspicious IP to a storage file share"` | - | 1 | - | - | **1** |
 | `DisplayName has_any "Potential malware uploaded to a storage blob container"` | - | 1 | - | - | **1** |
 | `AlertName == "Unfamiliar sign-in properties"` | - | 1 | - | - | **1** |
-| `AlertType startswith "KV_"` | - | 1 | - | - | **1** |
 | `AlertType in "K8S_ClusterAdminBinding,K8S_MaliciousContainerExec,K8S_PrivilegedContainer,K8S_SensitiveMount"`<br>`AlertType startswith "K8S_"` | - | 1 | - | - | **1** |
 | `AlertType startswith "SQL."`<br>`AlertType startswith "SQl."` | - | 1 | - | - | **1** |
 | `AlertName contains "auth"`<br>`AlertName contains "cert"`<br>`AlertName contains "cred"`<br>`AlertName contains "password"`<br>`AlertName contains "secret"` | - | 1 | - | - | **1** |
-| `ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management,Microsoft Defender Advanced Threat Protection"` | - | 1 | - | - | **1** |
-| `AlertName has_any "Backup Failure"`<br>`AlertName has_any "Blocked"`<br>`AlertName has_any "Compliance Violation"`<br>`AlertName has_any "Credential Access"`<br>`AlertName has_any "Data Exfiltration"`<br>`AlertName has_any "Incident Reported"`<br>`AlertName has_any "Malware"`<br>`AlertName has_any "Policy Change"`<br>`AlertName has_any "Service Outage"`<br>`AlertName has_any "Suspicious Login"`<br>`AlertName has_any "TLPT"`<br>`AlertName has_any "Third-Party"`<br>`AlertName has_any "Threat Intelligence"`<br>`AlertName has_any "Unauthorized Access"`<br>`AlertName has_any "Vulnerability Exploitation"` | - | 1 | - | - | **1** |
 | `ProductName == "ExtraHop"` | - | 1 | - | - | **1** |
 | `AlertName !has "not blocked within"`<br>`AlertName !startswith "Malanta feed:"`<br>`AlertName startswith "Malanta"` | - | 1 | - | - | **1** |
 | `AlertType has "DISCOVERY"`<br>`ProductName == "Microsoft Cloud App Security"` | - | 1 | - | - | **1** |
-| `AlertName contains "PII"`<br>`AlertName contains "anomal"`<br>`AlertName contains "confidential"`<br>`AlertName contains "data"`<br>`AlertName contains "fusion"`<br>`AlertName contains "intellectual"`<br>`AlertName contains "leak"`<br>`AlertName contains "sensitive"`<br>`AlertName contains "spill"`<br>`AlertName contains "steal"`<br>`AlertName contains "theft"`<br>`ProductName == "Microsoft 365 Insider Risk Management"`<br>`Tactics contains "exfil"` | - | 1 | - | - | **1** |
-| `Entities has "SAP BTP"` | - | 1 | - | - | **1** |
 | `DisplayName has "Incident"`<br>`DisplayName has "Investigation"`<br>`DisplayName has "Security operations efficiency"` | - | 1 | - | - | **1** |
-| `AlertName contains "mal"`<br>`Entities contains "Fail"`<br>`Entities contains "inbound"`<br>`Entities contains "outbound"`<br>`ProductName in "Azure Active Directory Identity Protection,Azure Security Center for IoT,Microsoft 365 Insider Risk Management"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **64** | **0** | **0** | **64** |
+| `AlertName has "VPN"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **82** | **0** | **0** | **82** |
 
 ### AlertName
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `contains PII` | - | 6 | - | - | **6** |
+| `contains confidential` | - | 6 | - | - | **6** |
+| `contains intellectual` | - | 6 | - | - | **6** |
+| `contains leak` | - | 6 | - | - | **6** |
+| `contains sensitive` | - | 6 | - | - | **6** |
+| `contains spill` | - | 6 | - | - | **6** |
+| `contains steal` | - | 6 | - | - | **6** |
+| `contains theft` | - | 6 | - | - | **6** |
 | `startswith Vision` | - | 3 | - | - | **3** |
-| `contains PII` | - | 3 | - | - | **3** |
-| `contains confidential` | - | 3 | - | - | **3** |
-| `contains intellectual` | - | 3 | - | - | **3** |
-| `contains leak` | - | 3 | - | - | **3** |
-| `contains sensitive` | - | 3 | - | - | **3** |
-| `contains spill` | - | 3 | - | - | **3** |
-| `contains steal` | - | 3 | - | - | **3** |
-| `contains theft` | - | 3 | - | - | **3** |
 | `!has not blocked within` | - | 2 | - | - | **2** |
 | `startswith Malanta` | - | 2 | - | - | **2** |
+| `Multiple failed user log on attempts to an app` | - | 2 | - | - | **2** |
+| `Password Spray` | - | 2 | - | - | **2** |
+| `has_any Backup Failure` | - | 2 | - | - | **2** |
+| `has_any Blocked` | - | 2 | - | - | **2** |
+| `has_any Compliance Violation` | - | 2 | - | - | **2** |
+| `has_any Credential Access` | - | 2 | - | - | **2** |
+| `has_any Data Exfiltration` | - | 2 | - | - | **2** |
+| `has_any Incident Reported` | - | 2 | - | - | **2** |
+| `has_any Malware` | - | 2 | - | - | **2** |
+| `has_any Policy Change` | - | 2 | - | - | **2** |
+| `has_any Service Outage` | - | 2 | - | - | **2** |
+| `has_any Suspicious Login` | - | 2 | - | - | **2** |
+| `has_any TLPT` | - | 2 | - | - | **2** |
+| `has_any Third-Party` | - | 2 | - | - | **2** |
+| `has_any Threat Intelligence` | - | 2 | - | - | **2** |
+| `has_any Unauthorized Access` | - | 2 | - | - | **2** |
+| `has_any Vulnerability Exploitation` | - | 2 | - | - | **2** |
+| `contains anomal` | - | 2 | - | - | **2** |
+| `contains data` | - | 2 | - | - | **2** |
+| `contains fusion` | - | 2 | - | - | **2** |
+| `contains mal` | - | 2 | - | - | **2** |
 | `Suspicion of Denial Of Service Attack` | - | 1 | - | - | **1** |
 | `Excessive Login Attempts` | - | 1 | - | - | **1** |
 | `Excessive Number of Sessions` | - | 1 | - | - | **1** |
@@ -758,8 +938,6 @@ References by type: 0 connectors, 64 content items, 0 ASIM parsers, 0 other pars
 | `New LLDP Device Configuration` | - | 1 | - | - | **1** |
 | `Device Failed to Receive a Dynamic IP Address` | - | 1 | - | - | **1** |
 | `Unauthorized SSH Access` | - | 1 | - | - | **1** |
-| `Multiple failed user log on attempts to an app` | - | 1 | - | - | **1** |
-| `Password Spray` | - | 1 | - | - | **1** |
 | `Impossible travel activity` | - | 1 | - | - | **1** |
 | `Sign-in from an infected device` | - | 1 | - | - | **1** |
 | `has_any Atypical travel` | - | 1 | - | - | **1** |
@@ -771,39 +949,21 @@ References by type: 0 connectors, 64 content items, 0 ASIM parsers, 0 other pars
 | `contains cred` | - | 1 | - | - | **1** |
 | `contains password` | - | 1 | - | - | **1** |
 | `contains secret` | - | 1 | - | - | **1** |
-| `has_any Backup Failure` | - | 1 | - | - | **1** |
-| `has_any Blocked` | - | 1 | - | - | **1** |
-| `has_any Compliance Violation` | - | 1 | - | - | **1** |
-| `has_any Credential Access` | - | 1 | - | - | **1** |
-| `has_any Data Exfiltration` | - | 1 | - | - | **1** |
-| `has_any Incident Reported` | - | 1 | - | - | **1** |
-| `has_any Malware` | - | 1 | - | - | **1** |
-| `has_any Policy Change` | - | 1 | - | - | **1** |
-| `has_any Service Outage` | - | 1 | - | - | **1** |
-| `has_any Suspicious Login` | - | 1 | - | - | **1** |
-| `has_any TLPT` | - | 1 | - | - | **1** |
-| `has_any Third-Party` | - | 1 | - | - | **1** |
-| `has_any Threat Intelligence` | - | 1 | - | - | **1** |
-| `has_any Unauthorized Access` | - | 1 | - | - | **1** |
-| `has_any Vulnerability Exploitation` | - | 1 | - | - | **1** |
 | `!startswith Malanta feed:` | - | 1 | - | - | **1** |
-| `contains anomal` | - | 1 | - | - | **1** |
-| `contains data` | - | 1 | - | - | **1** |
-| `contains fusion` | - | 1 | - | - | **1** |
-| `contains mal` | - | 1 | - | - | **1** |
+| `has VPN` | - | 1 | - | - | **1** |
 
 ### AlertSeverity
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `High` | - | 2 | - | - | **2** |
+| `High` | - | 3 | - | - | **3** |
 | `has_any Medium` | - | 1 | - | - | **1** |
 
 ### AlertType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `startswith KV_` | - | 1 | - | - | **1** |
+| `startswith KV_` | - | 2 | - | - | **2** |
 | `K8S_ClusterAdminBinding` | - | 1 | - | - | **1** |
 | `K8S_MaliciousContainerExec` | - | 1 | - | - | **1** |
 | `K8S_PrivilegedContainer` | - | 1 | - | - | **1** |
@@ -826,26 +986,26 @@ References by type: 0 connectors, 64 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has Type` | - | 1 | - | - | **1** |
-| `has SAP BTP` | - | 1 | - | - | **1** |
-| `contains Fail` | - | 1 | - | - | **1** |
-| `contains inbound` | - | 1 | - | - | **1** |
-| `contains outbound` | - | 1 | - | - | **1** |
+| `has Type` | - | 2 | - | - | **2** |
+| `has SAP BTP` | - | 2 | - | - | **2** |
+| `contains Fail` | - | 2 | - | - | **2** |
+| `contains inbound` | - | 2 | - | - | **2** |
+| `contains outbound` | - | 2 | - | - | **2** |
 
 ### ProductName
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Azure Active Directory Identity Protection` | - | 8 | - | - | **8** |
-| `Microsoft 365 Insider Risk Management` | - | 7 | - | - | **7** |
-| `Microsoft Cloud App Security` | - | 4 | - | - | **4** |
-| `Microsoft Defender Advanced Threat Protection` | - | 4 | - | - | **4** |
-| `Azure Security Center for IoT` | - | 4 | - | - | **4** |
-| `Azure Active Directory` | - | 2 | - | - | **2** |
-| `Microsoft 365 Defender` | - | 2 | - | - | **2** |
-| `Microsoft Defender ATP` | - | 2 | - | - | **2** |
+| `Azure Active Directory Identity Protection` | - | 14 | - | - | **14** |
+| `Microsoft 365 Insider Risk Management` | - | 13 | - | - | **13** |
+| `Azure Security Center for IoT` | - | 8 | - | - | **8** |
+| `Microsoft Cloud App Security` | - | 6 | - | - | **6** |
+| `Microsoft Defender Advanced Threat Protection` | - | 6 | - | - | **6** |
+| `Azure Active Directory` | - | 3 | - | - | **3** |
+| `Microsoft 365 Defender` | - | 3 | - | - | **3** |
+| `Microsoft Defender ATP` | - | 3 | - | - | **3** |
+| `!= Azure Sentinel` | - | 2 | - | - | **2** |
 | `Azure Sentinel` | - | 2 | - | - | **2** |
-| `!= Azure Sentinel` | - | 1 | - | - | **1** |
 | `has Azure Active Directory Identity Protection` | - | 1 | - | - | **1** |
 | `ExtraHop` | - | 1 | - | - | **1** |
 
@@ -854,8 +1014,8 @@ References by type: 0 connectors, 64 content items, 0 ASIM parsers, 0 other pars
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `IoTSecurity` | - | 15 | - | - | **15** |
-| `MDATP` | - | 5 | - | - | **5** |
-| `IPC` | - | 4 | - | - | **4** |
+| `MDATP` | - | 6 | - | - | **6** |
+| `IPC` | - | 5 | - | - | **5** |
 | `OATP` | - | 1 | - | - | **1** |
 | `Office 365 Advanced Threat Protection` | - | 1 | - | - | **1** |
 
@@ -863,9 +1023,9 @@ References by type: 0 connectors, 64 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `contains exfil` | - | 3 | - | - | **3** |
-| `CredentialAccess` | - | 1 | - | - | **1** |
-| `InitialAccess` | - | 1 | - | - | **1** |
+| `contains exfil` | - | 6 | - | - | **6** |
+| `CredentialAccess` | - | 2 | - | - | **2** |
+| `InitialAccess` | - | 2 | - | - | **2** |
 
 ---
 

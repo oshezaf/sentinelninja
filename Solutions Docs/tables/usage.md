@@ -60,12 +60,11 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Usage Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/usage)
 
-## Solutions (10)
+## Solutions (9)
 
 This table is used by the following solutions:
 
 - [BigID](../solutions/bigid.md)
-- [Corelight](../solutions/corelight.md)
 - [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md)
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [NISTSP80053](../solutions/nistsp80053.md)
@@ -77,7 +76,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (36)
+## Content Items Using This Table (42)
 
 ### Analytic Rules (1)
 
@@ -86,6 +85,14 @@ This table is used by the following solutions:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [M2131_RecommendedDatatableUnhealthy](../content/maturitymodelforeventlogmanagementm2131-m2131-recommendeddatatableunhealthy-c61b167a-59ae-42af-bc98-36c78c5acb5c-492ca648.md) |  |
+
+### Defender Custom Detections (1)
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [M2131_RecommendedDatatableUnhealthy](../content/maturitymodelforeventlogmanagementm2131-m2131-recommendeddatatableunhealthy-xdr-c61b167a-59ae-42af-bc98-36c78c5acb5c-5c3b258e.md) |  |
 
 ### Hunting Queries (4)
 
@@ -98,7 +105,7 @@ This table is used by the following solutions:
 | [M2131_RecommendedDatatableNotLogged_EL2](../content/maturitymodelforeventlogmanagementm2131-m2131-recommendeddatatablenotlogged-el2-76326a24-1223-4066-88a3-3826e3768932-869d983c.md) |  |
 | [M2131_RecommendedDatatableNotLogged_EL3](../content/maturitymodelforeventlogmanagementm2131-m2131-recommendeddatatablenotlogged-el3-8b415f2d-44c1-4edb-8ca6-ddf7d2d28b20-0cceb968.md) |  |
 
-### Workbooks (29)
+### Workbooks (28)
 
 **In solution [BigID](../solutions/bigid.md):**
 
@@ -106,17 +113,11 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [BigIDDSPMOverview](../content/bigid-bigiddspmoverview-bc448c44.md) |  |
 
-**In solution [Corelight](../solutions/corelight.md):**
+**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [Corelight_Operations](../content/corelight-corelight-operations-90113242.md) |  |
-
-**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):** `DataType in "ThreatIntelIndicators,ThreatIntelObjects"`
-
-| Workbook |
-|:-------------|
-| [MalantaThreatIntelligence](../content/malanta-pre-attack-intelligence-&-prevention-malantathreatintelligence-d42afbf5.md) |
+| [MalantaThreatIntelligence](../content/malanta-pre-attack-intelligence-&-prevention-malantathreatintelligence-d42afbf5.md) |  |
 
 **In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
@@ -179,21 +180,56 @@ This table is used by the following solutions:
 | [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"`<br>`DataType !endswith "_RST"`<br>`DataType !endswith "_SRCH"`<br>`IsBillable == "true"` |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
 
-## Selection Criteria Summary (1 criteria, 1 total references)
+### Defender Workbooks (6)
 
-References by type: 0 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `DataType !contains "RST"`<br>`DataType !contains "SRCH"`
+
+| Content Item |
+|:-------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |  |
+
+**In solution [SOC Handbook](../solutions/soc-handbook.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MITRE ATT&CK Workbook](../content/soc-handbook-mitre-att&ck-workbook-2c6448ee-ca09-5df8-a77f-daf66b0d7e80-e6488a6c.md) |  |
+| [Microsoft Sentinel Cost](../content/soc-handbook-microsoft-sentinel-cost-dafd4964-dd34-5c98-880a-5181d81f39b5-faae680a.md) | `DataType == "Heartbeat"` |
+
+**In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Threat Analysis Response](../content/threatanalysis&response-threat-analysis-response-33d649f2-9fa6-5c1a-8766-3d91d8c67b66-e5d6a01f.md) |  |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
+
+## Selection Criteria Summary (2 criteria, 2 total references)
+
+References by type: 0 connectors, 2 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `DataType in "ThreatIntelIndicators,ThreatIntelObjects"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **1** | **0** | **0** | **1** |
+| `DataType !contains "RST"`<br>`DataType !contains "SRCH"` | - | 1 | - | - | **1** |
+| `DataType == "Heartbeat"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **2** | **0** | **0** | **2** |
 
 ### DataType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `ThreatIntelIndicators` | - | 1 | - | - | **1** |
-| `ThreatIntelObjects` | - | 1 | - | - | **1** |
+| `!contains RST` | - | 1 | - | - | **1** |
+| `!contains SRCH` | - | 1 | - | - | **1** |
+| `Heartbeat` | - | 1 | - | - | **1** |
 
 ---
 

@@ -87,7 +87,7 @@
 <li><a href="../connectors/azureactivedirectory.html">Microsoft Entra ID</a></li>
 </ul>
 <h2 id="tables-used">Tables Used</h2>
-<p>This solution uses <strong>13 table(s)</strong>:</p>
+<p>This solution uses <strong>14 table(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -105,7 +105,7 @@
 <tr>
   <td><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a></td>
   <td><a href="../connectors/azureactivedirectory.html">Microsoft Entra ID</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/aadprovisioninglogs.html"><code>AADProvisioningLogs</code></a></td>
@@ -125,12 +125,12 @@
 <tr>
   <td><a href="../tables/aadserviceprincipalriskevents.html"><code>AADServicePrincipalRiskEvents</code></a></td>
   <td><a href="../connectors/azureactivedirectory.html">Microsoft Entra ID</a></td>
-  <td>Workbooks</td>
+  <td>-</td>
 </tr>
 <tr>
   <td><a href="../tables/aadserviceprincipalsigninlogs.html"><code>AADServicePrincipalSignInLogs</code></a></td>
   <td><a href="../connectors/azureactivedirectory.html">Microsoft Entra ID</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/aaduserriskevents.html"><code>AADUserRiskEvents</code></a></td>
@@ -140,17 +140,22 @@
 <tr>
   <td><a href="../tables/adfssigninlogs.html"><code>ADFSSignInLogs</code></a></td>
   <td><a href="../connectors/azureactivedirectory.html">Microsoft Entra ID</a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/auditlogs.html"><code>AuditLogs</code></a></td>
   <td><a href="../connectors/azureactivedirectory.html">Microsoft Entra ID</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/behaviorinfo.html"><code>BehaviorInfo</code></a></td>
+  <td>-</td>
+  <td>Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/deviceinfo.html"><code>DeviceInfo</code></a></td>
   <td>-</td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/networkaccesstraffic.html"><code>NetworkAccessTraffic</code></a></td>
@@ -160,7 +165,7 @@
 <tr>
   <td><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
   <td><a href="../connectors/azureactivedirectory.html">Microsoft Entra ID</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
 </tr>
 </tbody>
 </table>
@@ -178,7 +183,7 @@
 <tr>
   <td><a href="../tables/anomalies.html"><code>Anomalies</code></a></td>
   <td>-</td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/behavioranalytics.html"><code>BehaviorAnalytics</code></a></td>
@@ -188,12 +193,12 @@
 <tr>
   <td><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a></td>
   <td>-</td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>89 content item(s)</strong>:</p>
+<p>This solution includes <strong>165 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -207,12 +212,20 @@
   <td style="text-align:left">74</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">74</td>
+</tr>
+<tr>
   <td style="text-align:left">Playbooks</td>
   <td style="text-align:left">11</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
   <td style="text-align:left">3</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
+  <td style="text-align:left">2</td>
 </tr>
 <tr>
   <td style="text-align:left">Watchlists</td>
@@ -677,6 +690,388 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-account-created-and-deleted-in-short-timeframe-xdr-bb616d82-108f-47d3-9dec-9652ea0d3bf6-a9d3e9eb.html">Account Created and Deleted in Short Timeframe</a></td>
+  <td style="text-align:left">'Search for user principal name (UPN) events. Look for accounts created and then deleted within 7 da...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-account-created-or-deleted-by-non-approved-user-xdr-6d63efa6-7c25-4bd4-a486-aa6bf50fde8a-03c1df01.html">Account created or deleted by non-approved user</a></td>
+  <td style="text-align:left">'Identifies accounts that were created or deleted by a defined list of non-approved user principal n...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-admin-promotion-after-role-management-application-permission-grant-xdr-f80d951a-eddc-4171-b9d0-d616bb83efdc-56ac41bf.html">Admin promotion after Role Management Application Permission Grant</a></td>
+  <td style="text-align:left">'This rule looks for a service principal being granted the Microsoft Graph RoleManagement.ReadWrite....</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-anomalous-sign-in-location-by-user-account-and-authenticating-application-xdr-7cb8f77d-c52f-4e46-b82f-3cf2e106224a-97e113e6.html">Anomalous sign-in location by user account and authenticating application</a></td>
+  <td style="text-align:left">'This query over Microsoft Entra ID sign-in considers all user sign-ins for each Microsoft Entra ID ...</td>
+  <td style="text-align:left"><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a> <em>(read)</em><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/anomalies.html"><code>Anomalies</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-attempt-to-bypass-conditional-access-rule-in-microsoft-entra-id-xdr-3af9285d-bb98-4a35-ad29-5ea39ba0c628-c2f62324.html">Attempt to bypass conditional access rule in Microsoft Entra ID</a></td>
+  <td style="text-align:left">'Identifies an attempt to Bypass conditional access rule(s) in Microsoft Entra ID. The ConditionalAc...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-attempts-to-sign-in-to-disabled-accounts-xdr-75ea5c39-93e5-489b-b1e1-68fa6c9d2d04-f34d4cc2.html">Attempts to sign in to disabled accounts</a></td>
+  <td style="text-align:left">'Identifies failed attempts to sign in to disabled accounts across multiple Azure Applications. Defa...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-authentication-methods-changed-for-privileged-account-xdr-694c91ee-d606-4ba9-928e-405a2dd0ff0f-1c21c897.html">Authentication Methods Changed for Privileged Account</a></td>
+  <td style="text-align:left">'Identifies authentication methods being changed for a privileged account. This could be an indicati...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-azure-portal-sign-in-from-another-azure-tenant-xdr-87210ca1-49a4-4a7d-bb4a-4988752f978c-f7d807e7.html">Azure Portal sign in from another Azure Tenant</a></td>
+  <td style="text-align:left">'This query looks for successful sign in attempts to the Azure Portal where the user who is signing ...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-azure-rbac-elevate-access-xdr-132fdff4-c044-4855-a390-c1b71e0f833b-7d8443e3.html">Azure RBAC (Elevate Access)</a></td>
+  <td style="text-align:left">'Detects when a Global Administrator elevates access to all subscriptions and management groups in a...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-brute-force-attack-against-github-account-xdr-97ad74c4-fdd9-4a3f-b6bf-5e28f4f71e06-131fe58b.html">Brute Force Attack against GitHub Account</a></td>
+  <td style="text-align:left">'Attackers who are trying to guess your users' passwords or use brute-force methods to get in. If yo...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/anomalies.html"><code>Anomalies</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-brute-force-attack-against-azure-portal-xdr-28b42356-45af-40a6-a0b4-a554cdfd5d8a-4b8bb0ba.html">Brute force attack against Azure Portal</a></td>
+  <td style="text-align:left">Detects Azure Portal brute force attacks by monitoring for multiple authentication failures and a su...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-brute-force-attack-against-an-entra-authenticated-windows-device-xdr-3fbc20a4-04c4-464e-8fcb-6667f53e4987-36a027a3.html">Brute force attack against an Entra-authenticated Windows device</a></td>
+  <td style="text-align:left">'Identifies evidence of brute force activity against Windows devices authenticated via Entra ID (inc...</td>
+  <td style="text-align:left"><a href="../tables/signinlogs.html"><code>SigninLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-bulk-changes-to-privileged-account-permissions-xdr-218f60de-c269-457a-b882-9966632b9dc6-6deabf97.html">Bulk Changes to Privileged Account Permissions</a></td>
+  <td style="text-align:left">'Identifies when changes to multiple users permissions are changed at once. Investigate immediately ...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-conditional-access-device-platforms-condition-has-changed-th-xdr-e3368079-a2c0-4f1c-9fb7-287e907393ef-a676254b.html">Conditional Access - A Conditional Access Device platforms condition has changed (the Device platforms condition can be </a></td>
+  <td style="text-align:left">A Conditional Access Device platforms condition has changed (the Device platforms condition can be s...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-conditional-access-app-exclusion-has-changed-xdr-0990a481-3bc8-4682-838c-313918dd858c-b2d68bc5.html">Conditional Access - A Conditional Access app exclusion has changed</a></td>
+  <td style="text-align:left">A Conditional Access app exclusion has changed in Entra ID.</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-conditional-access-policy-was-deleted-xdr-2e96fa64-ac4d-4c92-b79e-e9c54b5d8230-5cace6d2.html">Conditional Access - A Conditional Access policy was deleted</a></td>
+  <td style="text-align:left">A Conditional Access policy was deleted from Entra ID.</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-conditional-access-policy-was-disabled-xdr-40702da1-ae8a-4e46-ac1f-9327ca6ef588-8a459a41.html">Conditional Access - A Conditional Access policy was disabled</a></td>
+  <td style="text-align:left">A Conditional Access policy was disabled in Entra ID.</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-conditional-access-policy-was-put-into-report-only-mode-xdr-5588de32-73b1-40b9-bddc-4d9e74051859-99e99515.html">Conditional Access - A Conditional Access policy was put into report-only mode</a></td>
+  <td style="text-align:left">A Conditional Access policy was put into report-only mode in Entra ID.</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-conditional-access-policy-was-updated-xdr-ccca6b88-a7b6-41c9-9be2-fc3daeb65b26-ea86ea98.html">Conditional Access - A Conditional Access policy was updated</a></td>
+  <td style="text-align:left">A Conditional Access policy was updated in Entra ID.</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-conditional-access-user-group-role-exclusion-has-changed-xdr-2ce7f00d-3b3c-41b9-ae9a-b79c19d2394e-cf5337e7.html">Conditional Access - A Conditional Access user/group/role exclusion has changed</a></td>
+  <td style="text-align:left">A Conditional Access user/group/role exclusion has changed in Azure AD.</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-new-conditional-access-policy-was-created-xdr-0459a1b5-909d-4783-9e27-24536b05a47f-2654447b.html">Conditional Access - A new Conditional Access policy was created</a></td>
+  <td style="text-align:left">A new Conditional Access policy was created in Entra ID.</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-dynamic-group-exclusion-changes-xdr-c385944b-17b9-4b2b-921e-0e8d0341a675-75181c64.html">Conditional Access - Dynamic Group Exclusion Changes</a></td>
+  <td style="text-align:left">// Detects changes to Dynamic Membership Rules for specified groups (often used in CA exclusions)</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-credential-added-after-admin-consented-to-application-xdr-707494a5-8e44-486b-90f8-155d1797a8eb-7297445d.html">Credential added after admin consented to Application</a></td>
+  <td style="text-align:left">'This query will identify instances where Service Principal credentials were added to an application...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-cross-tenant-access-settings-organization-added-xdr-757e6a79-6d23-4ae6-9845-4dac170656b5-08070775.html">Cross-tenant Access Settings Organization Added</a></td>
+  <td style="text-align:left">'Organizations are added in the Cross-tenant Access Settings to control communication inbound or out...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-cross-tenant-access-settings-organization-deleted-xdr-eb8a9c1c-f532-4630-817c-1ecd8a60ed80-bdfe3463.html">Cross-tenant Access Settings Organization Deleted</a></td>
+  <td style="text-align:left">'Organizations are added in the Cross-tenant Access Settings to control communication inbound or out...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-cross-tenant-access-settings-organization-inbound-collaboration-settings-changed-xdr-c895c5b9-0fc6-40ce-9830-e8818862f2d5-5d088886.html">Cross-tenant Access Settings Organization Inbound Collaboration Settings Changed</a></td>
+  <td style="text-align:left">'Organizations are added in the Cross-tenant Access Settings to control communication inbound or out...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-cross-tenant-access-settings-organization-inbound-direct-settings-changed-xdr-276d5190-38de-4eb2-9933-b3b72f4a5737-6c3296b5.html">Cross-tenant Access Settings Organization Inbound Direct Settings Changed</a></td>
+  <td style="text-align:left">'Organizations are added in the Cross-tenant Access Settings to control communication inbound or out...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-cross-tenant-access-settings-organization-outbound-collaboration-settings-changed-xdr-229f71ba-d83b-42a5-b83b-11a641049ed1-57eae916.html">Cross-tenant Access Settings Organization Outbound Collaboration Settings Changed</a></td>
+  <td style="text-align:left">'Organizations are added in the Cross-tenant Access Settings to control communication inbound or out...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-cross-tenant-access-settings-organization-outbound-direct-settings-changed-xdr-0101e08d-99cd-4a97-a9e0-27649c4369ad-a86cafd7.html">Cross-tenant Access Settings Organization Outbound Direct Settings Changed</a></td>
+  <td style="text-align:left">'Organizations are added in the Cross-tenant Access Settings to control communication inbound or out...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-distributed-password-cracking-attempts-in-microsoft-entra-id-xdr-bfb1c90f-8006-4325-98be-c7fffbc254d6-559f813d.html">Distributed Password cracking attempts in Microsoft Entra ID</a></td>
+  <td style="text-align:left">'Identifies distributed password cracking attempts from the Microsoft Entra ID SigninLogs. The query...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-end-user-consent-to-app-with-mailbox-and-offline-access-delegated-scopes-xdr-43df1e4c-61f8-4ab8-bc86-65eca7ecab9a-6608db3c.html">End-user consent to app with mailbox and offline access delegated scopes</a></td>
+  <td style="text-align:left">Identifies an illicit consent grant where a non-admin user consents to an application requesting hig...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-external-guest-invitation-followed-by-microsoft-entra-id-powershell-signin-xdr-acc4c247-aaf7-494b-b5da-17f18863878a-eaaa3e5c.html">External guest invitation followed by Microsoft Entra ID PowerShell signin</a></td>
+  <td style="text-align:left">'By default guests have capability to invite more external guest users, guests also can do suspiciou...</td>
+  <td style="text-align:left"><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a> <em>(read)</em><br><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-failed-login-attempts-to-azure-portal-xdr-223db5c1-1bf8-47d8-8806-bed401b356a4-4a153894.html">Failed login attempts to Azure Portal</a></td>
+  <td style="text-align:left">'Identifies failed login attempts in the Microsoft Entra ID SigninLogs to the Azure Portal. Many fai...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-first-access-credential-added-to-application-or-service-principal-where-no-creden-xdr-2cfc3c6e-f424-4b88-9cc9-c89f482d016a-3f2988ac.html">First access credential added to Application or Service Principal where no credential was present</a></td>
+  <td style="text-align:left">'This will alert when an admin or app owner account adds a new credential to an Application or Servi...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-github-signin-burst-from-multiple-locations-xdr-d3980830-dd9d-40a5-911f-76b44dfdce16-b8c325e2.html">GitHub Signin Burst from Multiple Locations</a></td>
+  <td style="text-align:left">'This detection triggers when there is a Signin burst from multiple locations in GitHub (Entra ID SS...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-guest-accounts-added-in-entra-id-groups-other-than-the-ones-specified-xdr-6ab1f7b2-61b8-442f-bc81-96afe7ad8c53-8ad1beca.html">Guest accounts added in Entra ID Groups other than the ones specified</a></td>
+  <td style="text-align:left">'Guest Accounts are added in the Organization Tenants to perform various tasks i.e projects executio...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-mfa-rejected-by-user-xdr-d99cf5c3-d660-436c-895b-8a8f8448da23-f016b2d4.html">MFA Rejected by User</a></td>
+  <td style="text-align:left">'Identifies occurances where a user has rejected an MFA prompt. This could be an indicator that a th...</td>
+  <td style="text-align:left"><a href="../tables/behaviorinfo.html"><code>BehaviorInfo</code></a> <em>(read)</em><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-mfa-spamming-followed-by-successful-login-xdr-a8cc6d5c-4e7e-4b48-b4ac-d8a116c62a8b-bda45e5e.html">MFA Spamming followed by Successful login</a></td>
+  <td style="text-align:left">'Identifies MFA Spamming followed by Successful logins and by a successful authentication within a g...</td>
+  <td style="text-align:left"><a href="../tables/signinlogs.html"><code>SigninLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-mail.read-permissions-granted-to-application-xdr-2560515c-07d1-434e-87fb-ebe3af267760-50f1d7aa.html">Mail.Read Permissions Granted to Application</a></td>
+  <td style="text-align:left">'This query look for applications that have been granted (Delegated or App/Role) permissions to Read...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-microsoft-entra-id-powershell-accessing-non-entra-id-resources-xdr-50574fac-f8d1-4395-81c7-78a463ff0c52-3c3ed7f7.html">Microsoft Entra ID PowerShell accessing non-Entra ID resources</a></td>
+  <td style="text-align:left">'This will alert when a user or application signs in using Microsoft Entra ID PowerShell to access n...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-microsoft-entra-id-role-management-permission-grant-xdr-1ff56009-db01-4615-8211-d4fda21da02d-f98a96e6.html">Microsoft Entra ID Role Management Permission Grant</a></td>
+  <td style="text-align:left">'Identifies when the Microsoft Graph RoleManagement.ReadWrite.Directory (Delegated or Application) p...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-modified-domain-federation-trust-settings-xdr-95dc4ae3-e0f2-48bd-b996-cdd22b90f9af-b619f2df.html">Modified domain federation trust settings</a></td>
+  <td style="text-align:left">This will alert when a user or application modifies the federation settings on the domain or Update ...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-multiple-admin-membership-removals-from-newly-created-admin.-xdr-cda5928c-2c1e-4575-9dfa-07568bc27a4f-6864daed.html">Multiple admin membership removals from newly created admin.</a></td>
+  <td style="text-align:left">'This query detects when newly created Global admin removes multiple existing global admins which ca...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-nrt-authentication-methods-changed-for-vip-users-xdr-29e99017-e28d-47be-8b9a-c8c711f8a903-e92fa408.html">NRT Authentication Methods Changed for VIP Users</a></td>
+  <td style="text-align:left">'Identifies authentication methods being changed for a list of VIP users watchlist. This could be an...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-nrt-first-access-credential-added-to-application-or-service-principal-where-no-cr-xdr-b6988c32-4f3b-4a45-8313-b46b33061a74-ea5431af.html">NRT First access credential added to Application or Service Principal where no credential was present</a></td>
+  <td style="text-align:left">'This will alert when an admin or app owner account adds a new credential to an Application or Servi...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-nrt-modified-domain-federation-trust-settings-xdr-8540c842-5bbc-4a24-9fb2-a836c0e55a51-f72973d4.html">NRT Modified domain federation trust settings</a></td>
+  <td style="text-align:left">This will alert when a user or application modifies the federation settings on the domain or Update ...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-nrt-new-access-credential-added-to-application-or-service-principal-xdr-e42e889a-caaf-4dbb-aec6-371b37d64298-d0d96e0d.html">NRT New access credential added to Application or Service Principal</a></td>
+  <td style="text-align:left">This will alert when an admin or app owner account adds a new credential to an Application or Servic...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-nrt-pim-elevation-request-rejected-xdr-5db427b2-f406-4274-b413-e9fcb29412f8-52998d0d.html">NRT PIM Elevation Request Rejected</a></td>
+  <td style="text-align:left">'Identifies when a user is rejected for a privileged role elevation via PIM. Monitor rejections for ...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-nrt-privileged-role-assigned-outside-pim-xdr-14f6da04-2f96-44ee-9210-9ccc1be6401e-e67b6506.html">NRT Privileged Role Assigned Outside PIM</a></td>
+  <td style="text-align:left">'Identifies a privileged role being assigned to a user outside of PIM Ref : https://docs.microsoft.c...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-nrt-user-added-to-microsoft-entra-id-privileged-groups-xdr-70fc7201-f28e-4ba7-b9ea-c04b96701f13-0b3301ab.html">NRT User added to Microsoft Entra ID Privileged Groups</a></td>
+  <td style="text-align:left">'This will alert when a user is added to any of the Privileged Groups. For further information on Au...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-new-user-assigned-to-privileged-role-xdr-050b9b3d-53d0-4364-a3da-1b678b8211ec-6b9210f0.html">New User Assigned to Privileged Role</a></td>
+  <td style="text-align:left">Identifies when a privileged role is assigned to a new user. Any account eligible for a role is now ...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-new-access-credential-added-to-application-or-service-principal-xdr-79566f41-df67-4e10-a703-c38a6213afd8-b5b19619.html">New access credential added to Application or Service Principal</a></td>
+  <td style="text-align:left">'This will alert when an admin or app owner account adds a new credential to an Application or Servi...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-new-onmicrosoft-domain-added-to-tenant-xdr-4f42b94f-b210-42d1-a023-7fa1c51d969f-8b0bcf75.html">New onmicrosoft domain added to tenant</a></td>
+  <td style="text-align:left">'This detection looks for new onmicrosoft domains being added to a tenant. An attacker who compromis...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-pim-elevation-request-rejected-xdr-7d7e20f8-3384-4b71-811c-f5e950e8306c-5d2f250c.html">PIM Elevation Request Rejected</a></td>
+  <td style="text-align:left">'Identifies when a user is rejected for a privileged role elevation via PIM. Monitor rejections for ...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-password-spray-attack-against-adfssigninlogs-xdr-5533fe80-905e-49d5-889a-df27d2c3976d-b397d703.html">Password spray attack against ADFSSignInLogs</a></td>
+  <td style="text-align:left">'Identifies evidence of password spray activity against Connect Health for AD FS sign-in events by l...</td>
+  <td style="text-align:left"><a href="../tables/adfssigninlogs.html"><code>ADFSSignInLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-password-spray-attack-against-microsoft-entra-id-seamless-sso-xdr-fb7ca1c9-e14c-40a3-856e-28f3c14ea1ba-9d943006.html">Password spray attack against Microsoft Entra ID Seamless SSO</a></td>
+  <td style="text-align:left">'This query detects when there is a spike in Microsoft Entra ID Seamless SSO errors. They may not be...</td>
+  <td style="text-align:left"><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a> <em>(read)</em><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-password-spray-attack-against-microsoft-entra-id-application-xdr-48607a29-a26a-4abf-8078-a06dbdd174a4-76c923c8.html">Password spray attack against Microsoft Entra ID application</a></td>
+  <td style="text-align:left">'Identifies evidence of password spray activity against Microsoft Entra ID applications by looking f...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-possible-signin-from-azure-backdoor-xdr-fa00014c-c5f4-4715-8f5b-ba567e19e41e-99803778.html">Possible SignIn from Azure Backdoor</a></td>
+  <td style="text-align:left">'Identifies when a user adds an unverified domain as an authentication method, followed by a sign-in...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-privileged-accounts-sign-in-failure-spikes-xdr-34c5aff9-a8c2-4601-9654-c7e46342d03b-bfcad647.html">Privileged Accounts - Sign in Failure Spikes</a></td>
+  <td style="text-align:left">' Identifies spike in failed sign-ins from Privileged accounts. Privileged accounts list can be base...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/anomalies.html"><code>Anomalies</code></a> <em>(read)</em><br><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-privileged-role-assigned-outside-pim-xdr-269435e3-1db8-4423-9dfc-9bf59997da1c-b171611d.html">Privileged Role Assigned Outside PIM</a></td>
+  <td style="text-align:left">'Identifies a privileged role being assigned to a user outside of PIM Ref : https://docs.microsoft.c...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-rare-application-consent-xdr-83ba3057-9ea3-4759-bf6a-933f2e5bc7ee-f5aa4c87.html">Rare application consent</a></td>
+  <td style="text-align:left">'This will alert when the &quot;Consent to application&quot; operation occurs by a user that has not done this...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-sign-ins-from-ips-that-attempt-sign-ins-to-disabled-accounts-xdr-500c103a-0319-4d56-8e99-3cec8d860757-b5a40700.html">Sign-ins from IPs that attempt sign-ins to disabled accounts</a></td>
+  <td style="text-align:left">'Identifies IPs with failed attempts to sign in to one or more disabled accounts using the IP throug...</td>
+  <td style="text-align:left"><a href="../tables/behaviorinfo.html"><code>BehaviorInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-successful-logon-from-ip-and-failure-from-a-different-ip-xdr-02ef8d7e-fc3a-4d86-a457-650fa571d8d2-1048ba46.html">Successful logon from IP and failure from a different IP</a></td>
+  <td style="text-align:left">'Identifies when a user account successfully logs onto an Azure App from one IP and within 10 mins f...</td>
+  <td style="text-align:left"><a href="../tables/behaviorinfo.html"><code>BehaviorInfo</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-suspicious-entra-id-joined-device-update-xdr-3a3c6835-0086-40ca-b033-a93bf26d878f-4b468cb7.html">Suspicious Entra ID Joined Device Update</a></td>
+  <td style="text-align:left">'This query looks for suspicious updates to an Microsoft Entra ID joined device where the device nam...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-suspicious-service-principal-creation-activity-xdr-6852d9da-8015-4b95-8ecf-d9572ee0395d-9c5bf0c0.html">Suspicious Service Principal creation activity</a></td>
+  <td style="text-align:left">'This alert will detect creation of an SPN, permissions granted, credentials created, activity and d...</td>
+  <td style="text-align:left"><a href="../tables/aadserviceprincipalsigninlogs.html"><code>AADServicePrincipalSignInLogs</code></a> <em>(read)</em><br><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-suspicious-sign-in-followed-by-mfa-modification-xdr-aec77100-25c5-4254-a20a-8027ed92c46c-e11bf560.html">Suspicious Sign In Followed by MFA Modification</a></td>
+  <td style="text-align:left">'This query looks uses Microsoft Sentinel's UEBA features to look for suspicious logons followed by ...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em><br><a href="../tables/behaviorinfo.html"><code>BehaviorInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-suspicious-application-consent-for-offline-access-xdr-3533f74c-9207-4047-96e2-0eb9383be587-36546dd2.html">Suspicious application consent for offline access</a></td>
+  <td style="text-align:left">'This will alert when a user consents to provide a previously-unknown Azure application with offline...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-suspicious-application-consent-similar-to-o365-attack-toolkit-xdr-f948a32f-226c-4116-bddd-d95e91d97eb9-d2c3c56a.html">Suspicious application consent similar to O365 Attack Toolkit</a></td>
+  <td style="text-align:left">'This will alert when a user consents to provide a previously-unknown Azure application with the sam...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-suspicious-application-consent-similar-to-pwnauth-xdr-39198934-62a0-4781-8416-a81265c03fd6-c4d68933.html">Suspicious application consent similar to PwnAuth</a></td>
+  <td style="text-align:left">This will alert when a user consents to provide a previously-unknown Azure application with the same...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-user-accounts-sign-in-failure-due-to-ca-spikes-xdr-3a9d5ede-2b9d-43a2-acc4-d272321ff77c-bf4a0641.html">User Accounts - Sign in Failure due to CA Spikes</a></td>
+  <td style="text-align:left">' Identifies spike in failed sign-ins from user accounts due to conditional access policied. Spike i...</td>
+  <td style="text-align:left"><a href="../tables/behaviorinfo.html"><code>BehaviorInfo</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/anomalies.html"><code>Anomalies</code></a> <em>(read)</em><br><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-user-assigned-new-privileged-role-xdr-746ddb63-f51b-4563-b449-a8b13cf302ec-c267b9d7.html">User Assigned New Privileged Role</a></td>
+  <td style="text-align:left">'Identifies when a new eligible or active privileged role is assigned to a user. Does not alert on P...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-user-added-to-microsoft-entra-id-privileged-groups-xdr-4d94d4a9-dc96-410a-8dea-4d4d4584188b-51234c54.html">User added to Microsoft Entra ID Privileged Groups</a></td>
+  <td style="text-align:left">'This will alert when a user is added to any of the Privileged Groups. For further information on Au...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-%5Bdeprecated%5D-explicit-mfa-deny-xdr-a22740ec-fc1e-4c91-8de6-c29c6450ad00-673cf95c.html">[Deprecated] Explicit MFA Deny</a></td>
+  <td style="text-align:left">'User explicitly denies MFA push, indicating that login was not expected and the account's password ...</td>
+  <td style="text-align:left"><a href="../tables/deviceinfo.html"><code>DeviceInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-full-access-as-app-granted-to-application-xdr-54e22fed-0ec6-4fb2-8312-2a3809a93f63-2c40a351.html">full_access_as_app Granted To Application</a></td>
+  <td style="text-align:left">'This detection looks for the full_access_as_app permission being granted to an OAuth application wi...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="workbooks">Workbooks</h3>
 <table>
 <thead>
@@ -696,7 +1091,29 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-entra-id-conditionalaccesssism-90abe712.html">ConditionalAccessSISM</a></td>
-  <td style="text-align:left"><a href="../tables/aadriskyserviceprincipals.html"><code>AADRiskyServicePrincipals</code></a><br><a href="../tables/aadserviceprincipalriskevents.html"><code>AADServicePrincipalRiskEvents</code></a><br><a href="../tables/aadserviceprincipalsigninlogs.html"><code>AADServicePrincipalSignInLogs</code></a><br><a href="../tables/auditlogs.html"><code>AuditLogs</code></a><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
+  <td style="text-align:left"><a href="../tables/aadriskyserviceprincipals.html"><code>AADRiskyServicePrincipals</code></a><br><a href="../tables/aadserviceprincipalsigninlogs.html"><code>AADServicePrincipalSignInLogs</code></a><br><a href="../tables/auditlogs.html"><code>AuditLogs</code></a><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-microsoft-entra-id-audit-logs-e10c840c-9ead-500e-959a-db267f2edfa4-600524ea.html">Microsoft Entra ID Audit logs</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-microsoft-entra-id-sign-in-logs-e3225544-e3af-594a-a57d-538115cb8ec8-82140f54.html">Microsoft Entra ID Sign-in logs</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a> <em>(read)</em><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

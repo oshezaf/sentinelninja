@@ -12,6 +12,17 @@
 | **Solution** | [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Hybrid%20Attack%20-%20Cloud%20%26%20Identity/Workbooks/HybridAttack-Cloud%26Identity.json) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:
@@ -32,8 +43,8 @@ This content item queries data from the following tables:
 | [`CommonSecurityLog`](../tables/commonsecuritylog.md) | `DeviceEventClassID == "0100044547"`<br>`DeviceProduct != "Cortex XDR"`<br>`DeviceProduct !has "ASM"`<br>`DeviceVendor == "Fortinet"` | ✓ | ✓ | ✓ |
 | [`DeviceInfo`](../tables/deviceinfo.md) |  | ✓ | ✗ | ✓ |
 | [`DeviceNetworkInfo`](../tables/devicenetworkinfo.md) |  | ✓ | ✗ | ✓ |
-| [`Event`](../tables/event.md) |  | ✓ | ✓ | ✗ |
 | [`IdentityInfo`](../tables/identityinfo.md) |  | ✓ | ✗ | ✓ |
+| [`SecurityEvent`](../tables/securityevent.md) | `EventID == "4769"` | ✓ | ✓ | ✓ |
 | [`SigninLogs`](../tables/signinlogs.md) |  | ✓ | ✗ | ✓ |
 | [`StorageBlobLogs`](../tables/storagebloblogs.md) | `StatusCode in "200,206"` | ✓ | ✗ | ✓ |
 | [`ThreatIntelIndicators`](../tables/threatintelindicators.md) | `ObservableKey == "ipv4-addr:value"` | ✓ | ✓ | ✗ |

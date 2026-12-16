@@ -18,6 +18,17 @@ A new incident was created in the Cortex XDR portal with a severity "High". Clic
 | **Required Connectors** | [CortexXDRDataConnector](../connectors/cortexxdrdataconnector.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Palo%20Alto%20Cortex%20XDR/Analytic%20Rules/PaloAltoCortexXDR_High.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

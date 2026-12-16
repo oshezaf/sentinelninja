@@ -73,7 +73,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (8)
+## Content Items Using This Table (16)
 
 ### Analytic Rules (7)
 
@@ -89,6 +89,20 @@ This table is ingested by the following connectors:
 | [Several deny actions registered](../content/azure-firewall-several-deny-actions-registered-f8dad4e9-3f19-4d70-ab7f-8f19ccd43a3e-e192f460.md) |  |
 | [Web Application attack detected](../content/azure-firewall-web-application-attack-detected-8159a8d2-13a5-49af-847b-e062c45ab92b-0ae6b75d.md) |  |
 
+### Defender Custom Detections (7)
+
+**In solution [Azure Firewall](../solutions/azure-firewall.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Abnormal Deny Rate for Source IP](../content/azure-firewall-abnormal-deny-rate-for-source-ip-xdr-d36bb1e3-5abc-4037-ad9a-24ba3469819e-8be57d1a.md) |  |
+| [DDoS attack detected](../content/azure-firewall-ddos-attack-detected-xdr-c3ffdbe6-2e62-4984-9e80-933ed90b2f6a-c2f64e86.md) |  |
+| [Elevation of Privilege attempt detected](../content/azure-firewall-elevation-of-privilege-attempt-detected-xdr-7a0f78b3-9a55-4ad0-a56d-b6616fdbff6a-c0950709.md) |  |
+| [High severity malicious activity detected](../content/azure-firewall-high-severity-malicious-activity-detected-xdr-504257c1-81e2-4609-8d40-b395e62f11c7-fada82f9.md) |  |
+| [Medium severity malicious activity detected](../content/azure-firewall-medium-severity-malicious-activity-detected-xdr-dfbe3963-42fb-4ebe-a00c-1cc44e2aa9f0-55dd30f8.md) |  |
+| [Several deny actions registered](../content/azure-firewall-several-deny-actions-registered-xdr-f8dad4e9-3f19-4d70-ab7f-8f19ccd43a3e-ab8fe09b.md) |  |
+| [Web Application attack detected](../content/azure-firewall-web-application-attack-detected-xdr-8159a8d2-13a5-49af-847b-e062c45ab92b-3833fc7e.md) |  |
+
 ### Workbooks (1)
 
 **In solution [Azure Firewall](../solutions/azure-firewall.md):**
@@ -96,6 +110,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [AzureFirewallWorkbook-StructuredLogs](../content/azure-firewall-azurefirewallworkbook-structuredlogs-e125f99e.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Azure Firewall](../solutions/azure-firewall.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Azure Firewall Structured Logs](../content/azure-firewall-azure-firewall-structured-logs-c52afa7e-b977-51b7-ae2f-6f1e83df7f41-e557c0f9.md) |  |
 
 ## Resource Types
 

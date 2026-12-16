@@ -127,12 +127,12 @@
 <tr>
   <td><a href="../tables/syslog.html"><code>Syslog</code></a></td>
   <td><a href="../connectors/syslogama.html">Syslog via AMA</a> (dependency), <a href="../connectors/syslog.html">Syslog via Legacy Agent</a> (dependency), <a href="../connectors/vmwareesxi.html">[Deprecated] VMware ESXi</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>26 content item(s)</strong>:</p>
+<p>This solution includes <strong>41 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -146,11 +146,19 @@
   <td style="text-align:left">14</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">14</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -256,6 +264,88 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-dormant-vm-started-xdr-4cdcd5d8-89df-4076-a917-bc50abb9f2ab-4d6c9f36.html">VMware ESXi - Dormant VM started</a></td>
+  <td style="text-align:left">'Detects when dormant VM was started.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-low-patch-disk-space-xdr-48d992ba-d404-4159-a8c6-46f51d1325c7-464661b4.html">VMware ESXi - Low patch disk space</a></td>
+  <td style="text-align:left">'This rule is triggered when low patch disk store space is detected.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-low-temp-directory-space-xdr-2ee727f7-b7c2-4034-b6c9-d245d5a29343-a4815b96.html">VMware ESXi - Low temp directory space</a></td>
+  <td style="text-align:left">'This rule is triggered when temp directory space is detected.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-multiple-failed-shell-login-via-ssh-xdr-22d177d5-588c-4f1a-a332-2695f52079bb-f8b53044.html">VMware ESXi - Multiple Failed Shell Login via SSH</a></td>
+  <td style="text-align:left">Identifies a failed ESXi Shell login via SSH in a short TimeFrame. This could be suspicious activity...</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-multiple-vms-stopped-xdr-5fe1af14-cd40-48ff-b581-3a12a1f90785-1a15bb38.html">VMware ESXi - Multiple VMs stopped</a></td>
+  <td style="text-align:left">'Detects when multiple VMs were stopped by user.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-multiple-new-vms-started-xdr-bdea247f-7d17-498c-ac0e-c7e764cbdbbe-9883930d.html">VMware ESXi - Multiple new VMs started</a></td>
+  <td style="text-align:left">'Detects when multiple new VMs were started.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-new-vm-started-xdr-0f4a80de-344f-47c0-bc19-cb120c59b6f0-17e4ef21.html">VMware ESXi - New VM started</a></td>
+  <td style="text-align:left">'Detects when new VM was started.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-root-impersonation-xdr-23a3cf72-9497-408e-8144-87958a60d31a-31853188.html">VMware ESXi - Root impersonation</a></td>
+  <td style="text-align:left">'Detects when root impersonation occurs.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-root-login-xdr-deb448a8-6a9d-4f8c-8a95-679a0a2cd62c-7c86fec3.html">VMware ESXi - Root login</a></td>
+  <td style="text-align:left">'Detects when root user login from uncommon IP address.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-root-password-changed-xdr-17b0ea43-5aeb-4dc4-ac3a-be84acb8d5b7-9d93de44.html">VMware ESXi - Root password changed</a></td>
+  <td style="text-align:left">'Detects when root user password is changed.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-ssh-enable-on-esxi-host-xdr-4f5b5d79-ff4e-4edd-ae3e-9e1187f0b924-6dc3527f.html">VMware ESXi - SSH Enable on ESXi Host</a></td>
+  <td style="text-align:left">'Detects when vim-cmd is used to enable SSH on an ESXi host'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-shared-or-stolen-root-account-xdr-9c496d6c-42a3-4896-9b6c-00254386928f-231a0c47.html">VMware ESXi - Shared or stolen root account</a></td>
+  <td style="text-align:left">'Detects when shared or stolen root account.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-unexpected-disk-image-xdr-395c5560-ddc2-45b2-aafe-2e3f64528d3d-799b4b07.html">VMware ESXi - Unexpected disk image</a></td>
+  <td style="text-align:left">'Detects unexpected disk image for VM.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-vm-stopped-xdr-43889f30-7bce-4d8a-93bb-29c9615ca8dd-172d8e63.html">VMware ESXi - VM stopped</a></td>
+  <td style="text-align:left">'Detects when VM was stopped.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -330,6 +420,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/vmwareesxi-vmwareesxi-a632a286.html">VMWareESXi</a></td>
   <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/vmwareesxi-vmware-esxi-98b5cf63-b549-5223-822e-9981b56934a0-8f455c47.html">VMware ESXi</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

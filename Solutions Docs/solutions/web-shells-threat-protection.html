@@ -135,20 +135,20 @@
 </tr>
 <tr>
   <td><a href="../tables/devicefileevents.html"><code>DeviceFileEvents</code></a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 <tr>
   <td><a href="../tables/securityevent.html"><code>SecurityEvent</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/w3ciislog.html"><code>W3CIISLog</code></a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 </tbody>
 </table>
 <h3 id="internal-tables">Internal Tables</h3>
-<p>The following <strong>1 table(s)</strong> are used internally by this solution's content items:</p>
+<p>The following <strong>3 table(s)</strong> are used internally by this solution's content items:</p>
 <table>
 <thead>
 <tr>
@@ -158,13 +158,21 @@
 </thead>
 <tbody>
 <tr>
+  <td><a href="../tables/alertevidence.html"><code>AlertEvidence</code></a></td>
+  <td>Custom Detection</td>
+</tr>
+<tr>
+  <td><a href="../tables/alertinfo.html"><code>AlertInfo</code></a></td>
+  <td>Custom Detection</td>
+</tr>
+<tr>
   <td><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
   <td>Analytics</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>9 content item(s)</strong>:</p>
+<p>This solution includes <strong>12 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -179,6 +187,10 @@
 </tr>
 <tr>
   <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">3</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom Detection</td>
   <td style="text-align:left">3</td>
 </tr>
 </tbody>
@@ -211,6 +223,33 @@
   <td style="text-align:left">High</td>
   <td style="text-align:left">Persistence, CommandAndControl</td>
   <td style="text-align:left"><a href="../tables/w3ciislog.html"><code>W3CIISLog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/web-shells-threat-protection-identify-sysaid-server-web-shell-creation-xdr-50eb4cbd-188f-44f4-b964-bab84dcdec10-f418b9f3.html">Identify SysAid Server web shell creation</a></td>
+  <td style="text-align:left">'This query looks for potential webshell creation by the threat actor Mercury after the successful e...</td>
+  <td style="text-align:left"><a href="../tables/devicefileevents.html"><code>DeviceFileEvents</code></a> <em>(read)</em><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/web-shells-threat-protection-malicious-web-application-requests-linked-with-microsoft-defender-for-e-xdr-fbfbf530-506b-49a4-81ad-4030885a195c-c6567603.html">Malicious web application requests linked with Microsoft Defender for Endpoint (formerly Microsoft Defender ATP) alerts</a></td>
+  <td style="text-align:left">'Takes Microsoft Defender for Endpoint (formerly Microsoft Defender ATP) alerts where web scripts ar...</td>
+  <td style="text-align:left"><a href="../tables/w3ciislog.html"><code>W3CIISLog</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/alertevidence.html"><code>AlertEvidence</code></a> <em>(read)</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/web-shells-threat-protection-supernova-webshell-xdr-2acc91c3-17c2-4388-938e-4eac2d5894e8-b80c827a.html">SUPERNOVA webshell</a></td>
+  <td style="text-align:left">'Identifies SUPERNOVA webshell based on W3CIISLog data. References: - https://unit42.paloaltonetwork...</td>
+  <td style="text-align:left"><a href="../tables/w3ciislog.html"><code>W3CIISLog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

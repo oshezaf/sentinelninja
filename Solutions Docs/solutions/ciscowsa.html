@@ -127,12 +127,12 @@
 <tr>
   <td><a href="../tables/syslog.html"><code>Syslog</code></a></td>
   <td><a href="../connectors/syslogama.html">Syslog via AMA</a> (dependency), <a href="../connectors/syslog.html">Syslog via Legacy Agent</a> (dependency), <a href="../connectors/ciscowsa.html">[Deprecated] Cisco Web Security Appliance</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>23 content item(s)</strong>:</p>
+<p>This solution includes <strong>35 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -146,11 +146,19 @@
   <td style="text-align:left">11</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">11</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -238,6 +246,73 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscowsa-cisco-wsa-access-to-unwanted-site-xdr-38029e86-030c-46c4-8a91-a2be7c74d74c-efbdea7b.html">Cisco WSA - Access to unwanted site</a></td>
+  <td style="text-align:left">'Detects when users attempting to access sites from high risk category.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscowsa-cisco-wsa-internet-access-from-public-ip-xdr-4250b050-e1c6-4926-af04-9484bbd7e94f-fd17392c.html">Cisco WSA - Internet access from public IP</a></td>
+  <td style="text-align:left">'Detects internet access from public IP.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscowsa-cisco-wsa-multiple-attempts-to-download-unwanted-file-xdr-46b6c6fc-2c1a-4270-be10-9d444d83f027-44b4b787.html">Cisco WSA - Multiple attempts to download unwanted file</a></td>
+  <td style="text-align:left">'Detects when multiple attempts to download unwanted file occur.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscowsa-cisco-wsa-multiple-errors-to-url-xdr-1db49647-435c-41ad-bf8c-7130ba75429d-f972cb5d.html">Cisco WSA - Multiple errors to URL</a></td>
+  <td style="text-align:left">'Detects multiple connection errors to URL.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscowsa-cisco-wsa-multiple-errors-to-resource-from-risky-category-xdr-ebf9db0c-ba7b-4249-b9ec-50a05fa7c7c9-447cef1f.html">Cisco WSA - Multiple errors to resource from risky category</a></td>
+  <td style="text-align:left">'Detects multiple connection errors to resource from risky category.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscowsa-cisco-wsa-multiple-infected-files-xdr-93186e3d-5dc2-4a00-a993-fa1448db8734-b58c1949.html">Cisco WSA - Multiple infected files</a></td>
+  <td style="text-align:left">'Detects multiple infected files on same source.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscowsa-cisco-wsa-suspected-protocol-abuse-xdr-6f756792-4888-48a5-97cf-40d9430dc932-90947aed.html">Cisco WSA - Suspected protocol abuse</a></td>
+  <td style="text-align:left">'Detects possible protocol abuse.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscowsa-cisco-wsa-unexpected-url-xdr-010644fd-2830-4451-9e0e-606cc192f2e7-9c4f8a2a.html">Cisco WSA - Unexpected URL</a></td>
+  <td style="text-align:left">'Detects unexpected URL.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscowsa-cisco-wsa-unexpected-file-type-xdr-8e9d1f70-d529-4598-9d3e-5dd5164d1d02-225d4c2d.html">Cisco WSA - Unexpected file type</a></td>
+  <td style="text-align:left">'Detects unexpected file type.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscowsa-cisco-wsa-unexpected-uploads-xdr-32c460ad-2d40-43e9-8ead-5cdd1d7a3163-4dcdd435.html">Cisco WSA - Unexpected uploads</a></td>
+  <td style="text-align:left">'Detects unexpected file uploads.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscowsa-cisco-wsa-unscannable-file-or-scan-error-xdr-9b61a945-ebcb-4245-b6e4-51f3addb5248-79d2abb7.html">Cisco WSA - Unscannable file or scan error</a></td>
+  <td style="text-align:left">'Detects unscanned downloaded file.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -312,6 +387,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/ciscowsa-ciscowsa-ad840075.html">CiscoWSA</a></td>
   <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscowsa-ciscowsa-3f0df5f7-4465-5265-b473-3cf4b89322c4-73064a18.html">CiscoWSA</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

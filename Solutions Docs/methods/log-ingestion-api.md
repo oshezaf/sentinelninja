@@ -19,20 +19,20 @@ The Log Ingestion API is the modern, recommended method for sending custom data 
 
 | Metric | Count |
 |:-------|------:|
-| Total Connectors | **123** |
+| Total Connectors | **124** |
 | Active | 110 |
 | Deprecated 🚫 | 1 |
-| Unpublished ⚠️ | 12 |
+| Unpublished ⚠️ | 13 |
 
 ### By Collection Method
 
 | Collection Method | Count |
 |:-----------------|------:|
-| [CCF Push](../methods/ccf-push.md) | 62 |
+| [CCF Push](../methods/ccf-push.md) | 63 |
 | [Azure Function](../methods/azure-function.md) | 49 |
 | [CCF](../methods/ccf.md) | 11 |
 | [REST Pull API](../methods/rest-pull-api.md) | 1 |
-| **Total** | **123** |
+| **Total** | **124** |
 
 ## Connectors Using This API
 
@@ -120,6 +120,7 @@ The Log Ingestion API is the modern, recommended method for sending custom data 
 | [Oracle Cloud Infrastructure (via Codeless Connector Framework)](../connectors/oraclecloudinfraconnector.md) 🔶 | [CCF](../methods/ccf.md) | Microsoft | 1 | [Oracle Cloud Infrastructure](../solutions/oracle-cloud-infrastructure.md) |
 | [Orca Security Alerts (via Microsoft Entra ID)](../connectors/orcasecurityalertsccf.md) | [CCF Push](../methods/ccf-push.md) | Orca Security | 1 | [Orca Security Alerts](../solutions/orca-security-alerts.md) |
 | [Pathlock Inc.: Threat Detection and Response for SAP](../connectors/pathlock-tdnr.md) | [CCF Push](../methods/ccf-push.md) | Pathlock Inc. | 2 | [Pathlock_TDnR](../solutions/pathlock-tdnr.md) |
+| [Perimeter 81 Activity Logs (Push Connector via Codeless Connector Framework)](../connectors/perimeter81pushconnector.md) ⚠️ | [CCF Push](../methods/ccf-push.md) | Microsoft Corporation | 1 | [Perimeter 81](../solutions/perimeter-81.md) |
 | [Plugin 'Message Tracking' for Exchange Security Insights Online Collector (Azure Monitor)](../connectors/esi-collectormessagetrackingplugin.md) 🔶 | [CCF Push](../methods/ccf-push.md) | Microsoft | 1 | [Microsoft Exchange Security - Exchange Online](../solutions/microsoft-exchange-security-exchange-online.md) |
 | [Red Canary Threat Detection (via Codeless Connector Framework)](../connectors/redcanary-connectordefinition.md) ⚠️ 🔶 | [CCF Push](../methods/ccf-push.md) | Red Canary | 1 | [Red Canary](../solutions/red-canary.md) |
 | [Red Sift Events (CCP Push)](../connectors/redsiftpush.md) | [CCF Push](../methods/ccf-push.md) | Red Sift | 5 | [Red Sift](../solutions/red-sift.md) |

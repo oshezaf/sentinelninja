@@ -80,10 +80,10 @@ This solution queries **6 table(s)** from its content items:
 | Table | Used By Content |
 |-------|----------------|
 | [`AWSCloudTrail`](../tables/awscloudtrail.md) | Analytics |
-| [`AuditLogs`](../tables/auditlogs.md) | Analytics, Hunting |
+| [`AuditLogs`](../tables/auditlogs.md) | Analytics, Custom Detection, Hunting |
 | [`AwsBucketAPILogs_CL`](../tables/awsbucketapilogs-cl.md) | Hunting |
 | [`EmailEvents`](../tables/emailevents.md) | Hunting |
-| [`OfficeActivity`](../tables/officeactivity.md) | Analytics, Hunting |
+| [`OfficeActivity`](../tables/officeactivity.md) | Analytics, Custom Detection, Hunting |
 | [`SigninLogs`](../tables/signinlogs.md) | Hunting |
 
 ### Internal Tables
@@ -93,16 +93,17 @@ The following **2 table(s)** are used internally by this solution's content item
 | Table | Used By Content |
 |-------|----------------|
 | [`BehaviorAnalytics`](../tables/behavioranalytics.md) | Hunting |
-| [`IdentityInfo`](../tables/identityinfo.md) | Analytics, Hunting |
+| [`IdentityInfo`](../tables/identityinfo.md) | Analytics, Custom Detection, Hunting |
 
 ## Content Items
 
-This solution includes **20 content item(s)**:
+This solution includes **25 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Hunting Queries | 13 |
 | Analytic Rules | 7 |
+| Custom Detection | 5 |
 
 ### Analytic Rules
 
@@ -115,6 +116,16 @@ This solution includes **20 content item(s)**:
 | [Suspicious access of BEC related documents](../content/business-email-compromise-financial-fraud-suspicious-access-of-bec-related-documents-cd8d946d-10a4-40a9-bac1-6d0a6c847d65-1afb8e2e.md) | Medium | Collection | - |
 | [Suspicious access of BEC related documents in AWS S3 buckets](../content/business-email-compromise-financial-fraud-suspicious-access-of-bec-related-documents-in-aws-s3-buckets-f3e2d35f-1202-4215-995c-4654ef07d1d8-5612c5c0.md) | Medium | Collection | [`AWSCloudTrail`](../tables/awscloudtrail.md) |
 | [User Added to Admin Role](../content/business-email-compromise-financial-fraud-user-added-to-admin-role-2a09f8cb-deb7-4c40-b08b-9137667f1c0b-3a4fbb41.md) | Low | PrivilegeEscalation | [`AuditLogs`](../tables/auditlogs.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Account Elevated to New Role](../content/business-email-compromise-financial-fraud-account-elevated-to-new-role-xdr-c1c66f0b-5531-4a3e-a619-9d2f770ef730-076585f0.md) | 'Detects an account that is elevated to a new role where that account has not had that role in the l... | [`AuditLogs`](../tables/auditlogs.md) *(read)* |
+| [Authentication Method Changed for Privileged Account](../content/business-email-compromise-financial-fraud-authentication-method-changed-for-privileged-account-xdr-feb0a2fb-ae75-4343-8cbc-ed545f1da289-cc093a8c.md) | 'Identifies authentication methods being changed for a privileged account. This could be an indicati... | [`AuditLogs`](../tables/auditlogs.md) *(read)*<br>*Internal use:*<br>[`IdentityInfo`](../tables/identityinfo.md) *(read)* |
+| [Malicious BEC Inbox Rule](../content/business-email-compromise-financial-fraud-malicious-bec-inbox-rule-xdr-8ac77493-3cae-4840-8634-15fb23f8fb68-542f1ae6.md) | 'Often times after the initial compromise in a BEC attack the attackers create inbox rules to delete... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Privileged Account Permissions Changed](../content/business-email-compromise-financial-fraud-privileged-account-permissions-changed-xdr-0433c8a3-9aa6-4577-beef-2ea23be41137-6203dd8f.md) | 'Detects changes to permissions assigned to admin users. Threat actors may try and increase permissi... | [`AuditLogs`](../tables/auditlogs.md) *(read)*<br>*Internal use:*<br>[`IdentityInfo`](../tables/identityinfo.md) *(read)* |
+| [User Added to Admin Role](../content/business-email-compromise-financial-fraud-user-added-to-admin-role-xdr-2a09f8cb-deb7-4c40-b08b-9137667f1c0b-09a73c8c.md) | 'Detects a user being added to a new privileged role. Monitor these additions to ensure the users ar... | [`AuditLogs`](../tables/auditlogs.md) *(read)* |
 
 ### Hunting Queries
 

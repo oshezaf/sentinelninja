@@ -46,8 +46,8 @@ This solution uses **2 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`AzureDiagnostics`](../tables/azurediagnostics.md) 🔶 | [Azure Key Vault](../connectors/azurekeyvault.md) | Analytics, Workbooks |
-| [`KeyVaults`](../tables/keyvaults.md) | - | Workbooks |
+| [`AzureDiagnostics`](../tables/azurediagnostics.md) 🔶 | [Azure Key Vault](../connectors/azurekeyvault.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
+| [`KeyVaults`](../tables/keyvaults.md) | - | Defender Workbook, Workbooks |
 
 ### Internal Tables
 
@@ -55,20 +55,22 @@ The following **2 table(s)** are used internally by this solution's content item
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`SecurityAlert`](../tables/securityalert.md) | - | Workbooks |
-| [`SecurityIncident`](../tables/securityincident.md) | - | Workbooks |
+| [`SecurityAlert`](../tables/securityalert.md) | - | Defender Workbook, Workbooks |
+| [`SecurityIncident`](../tables/securityincident.md) | - | Defender Workbook, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **5 content item(s)**:
+This solution includes **10 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 4 |
+| Custom Detection | 4 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Analytic Rules
 
@@ -79,11 +81,26 @@ This solution includes **5 content item(s)**:
 | [NRT Sensitive Azure Key Vault operations](../content/azure-key-vault-nrt-sensitive-azure-key-vault-operations-884ead54-cb3f-4676-a1eb-b26532d6cbfd-6787446f.md) | Low | Impact | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
 | [Sensitive Azure Key Vault operations](../content/azure-key-vault-sensitive-azure-key-vault-operations-d6491be0-ab2d-439d-95d6-ad8ea39277c5-6dc5e1cc.md) | Low | Impact | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Azure Key Vault access TimeSeries anomaly](../content/azure-key-vault-azure-key-vault-access-timeseries-anomaly-xdr-0914adab-90b5-47a3-a79f-7cdcac843aa7-23bd8f0a.md) | 'Identifies a sudden increase in count of Azure Key Vault secret or vault access operations by Calle... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Mass secret retrieval from Azure Key Vault](../content/azure-key-vault-mass-secret-retrieval-from-azure-key-vault-xdr-24f8c234-d1ff-40ec-8b73-96b17a3a9c1c-811a8cd7.md) | 'Identifies mass secret retrieval from Azure Key Vault observed by a single user. Mass secret retriv... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [NRT Sensitive Azure Key Vault operations](../content/azure-key-vault-nrt-sensitive-azure-key-vault-operations-xdr-884ead54-cb3f-4676-a1eb-b26532d6cbfd-d2a5d8d6.md) | 'Identifies when sensitive Azure Key Vault operations are used. This includes: VaultDelete, KeyDelet... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Sensitive Azure Key Vault operations](../content/azure-key-vault-sensitive-azure-key-vault-operations-xdr-d6491be0-ab2d-439d-95d6-ad8ea39277c5-c2f6529e.md) | 'Identifies when sensitive Azure Key Vault operations are used. This includes: VaultDelete, KeyDelet... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [AzureKeyVaultWorkbook](../content/azure-key-vault-azurekeyvaultworkbook-72b1692d.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`KeyVaults`](../tables/keyvaults.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Azure Key Vault Security](../content/azure-key-vault-azure-key-vault-security-ee5fd11b-dc37-50a1-a63d-5a9428fc20f0-31d125e6.md) | - | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)*<br>[`KeyVaults`](../tables/keyvaults.md) *(read)*<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)*<br>[`SecurityIncident`](../tables/securityincident.md) *(read)* |
 
 ## Release Notes
 

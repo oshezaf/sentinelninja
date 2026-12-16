@@ -166,7 +166,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (2)
+## Content Items Using This Table (4)
 
 ### Analytic Rules (1)
 
@@ -176,6 +176,14 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Known Malware Detected](../content/vmware-carbon-black-cloud-known-malware-detected-9f86885f-f31f-4e66-a39d-352771ee789e-b24b2c6a.md) |  |
 
+### Defender Custom Detections (1)
+
+**In solution [VMware Carbon Black Cloud](../solutions/vmware-carbon-black-cloud.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Known Malware Detected](../content/vmware-carbon-black-cloud-known-malware-detected-xdr-9f86885f-f31f-4e66-a39d-352771ee789e-cfb0fe21.md) |  |
+
 ### Workbooks (1)
 
 **In solution [VMware Carbon Black Cloud](../solutions/vmware-carbon-black-cloud.md):**
@@ -183,6 +191,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [VMwareCarbonBlack](../content/vmware-carbon-black-cloud-vmwarecarbonblack-d982f4a4.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [VMware Carbon Black Cloud](../solutions/vmware-carbon-black-cloud.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [VMware Carbon Black Cloud](../content/vmware-carbon-black-cloud-vmware-carbon-black-cloud-112f3fe8-8c6e-529c-bada-5c783235ff14-c181e17c.md) |  |
 
 ## Parsers Using This Table (3)
 

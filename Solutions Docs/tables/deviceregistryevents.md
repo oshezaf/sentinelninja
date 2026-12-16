@@ -112,7 +112,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (30)
+## Content Items Using This Table (33)
 
 ### Analytic Rules (3)
 
@@ -156,7 +156,7 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Accessibility Features](../content/github-only-accessibility-features-a5649d8b-e54b-4e2b-925a-106bf838d69c-dbe14580.md) |  |
 | [Baseline Comparison](../content/github-only-baseline-comparison-4d17ae75-87e8-4272-9aec-16448b1430bc-6e7e6931.md) |  |
-| [ClickFix and FileFix execution correlated with RunMRU](../content/github-only-clickfix-and-filefix-execution-correlated-with-runmru-9a8236a5-f283-4482-ac97-1bd6fab5f4b2-642d4e75.md) | `ActionType == "RegistryValueSet"` |
+| [ClickFix and FileFix execution correlated with RunMRU](../content/github-only-clickfix-and-filefix-execution-correlated-with-runmru-9a8236a5-f283-4482-ac97-1bd6fab5f4b2-642d4e75.md) |  |
 | [KNOTWEED-COM Registry Key Modified to Point to Color Profile Folder](../content/github-only-knotweed-com-registry-key-modified-to-point-to-color-profile-folder-9c1331df-9bb3-4b52-b7d7-5a6e9e6d97b4-d37a60f6.md) | `ActionType == "RegistryValueSet"`<br>`RegistryKey startswith "HKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\CLSID"`<br>`RegistryValueData has "System32\\spool\\drivers\\color"` |
 | [MosaicLoader](../content/github-only-mosaicloader-625dce50-2fec-4f49-be92-ad4cab98b313-31f04ab2.md) | `ActionType == "RegistryValueSet"` |
 | [OceanLotus registry activity](../content/github-only-oceanlotus-registry-activity-3e571521-6f73-423f-9280-aff6170c9d81-1a08b9f1.md) | `ActionType == "RegistryValueSet"` |
@@ -186,11 +186,11 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [MicrosoftDefenderForEndPoint](../content/microsoft-defender-xdr-microsoftdefenderforendpoint-1735d964.md) |  |
 
-**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):** `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"`
 
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [ZeroTrustTIC3](../content/zerotrust-tic3.0-zerotrusttic3-75b06a8b.md) |  |
+| Workbook |
+|:-------------|
+| [ZeroTrustTIC3](../content/zerotrust-tic3.0-zerotrusttic3-75b06a8b.md) |
 
 **GitHub Only:**
 
@@ -200,6 +200,26 @@ This table is ingested by the following connectors:
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
 | [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) | `ActionType in "RegistryKeyCreated,RegistryKeyDeleted,RegistryValueDeleted,RegistryValueSet"` |
 
+### Defender Workbooks (3)
+
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |  |
+
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Defender For EndPoint](../content/microsoft-defender-xdr-microsoft-defender-for-endpoint-05a7425a-fcda-5e24-823d-f8c9dd7a6215-c59c2033.md) |  |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):** `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"`
+
+| Content Item |
+|:-------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |
+
 ## Parsers Using This Table (1)
 
 ### ASIM Parsers (1) — Selection Criteria: `ActionType in "RegistryKeyDeleted,RegistryKeyRenamed,RegistryValueDeleted,RegistryValueSet"`
@@ -208,14 +228,15 @@ This table is ingested by the following connectors:
 |:-------|:-------|:--------|
 | [ASimRegistryEventMicrosoft365D](../asim/asimregistryeventmicrosoft365d.md) | RegistryEvent | Microsoft 365 Defender for Endpoint |
 
-## Selection Criteria Summary (12 criteria, 20 total references)
+## Selection Criteria Summary (13 criteria, 21 total references)
 
-References by type: 1 connectors, 18 content items, 1 ASIM parsers, 0 other parsers.
+References by type: 1 connectors, 19 content items, 1 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `ActionType == "RegistryValueSet"` | 1 | 6 | - | - | **7** |
+| `ActionType == "RegistryValueSet"` | 1 | 5 | - | - | **6** |
 | `ActionType has_any "RegistryKeyCreated,RegistryValueSet"` | - | 3 | - | - | **3** |
+| `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` | - | 2 | - | - | **2** |
 | `ActionType == "RegistryValueSet"`<br>`RegistryKey has "ShellFolder"`<br>`RegistryValueName == "Attributes"` | - | 1 | - | - | **1** |
 | `RegistryKey has "sethc"`<br>`RegistryKey has "utilman"` | - | 1 | - | - | **1** |
 | `RegistryKey contains "wdigest"`<br>`RegistryValueData == "1"`<br>`RegistryValueName == "UseLogonCredential"` | - | 1 | - | - | **1** |
@@ -226,15 +247,23 @@ References by type: 1 connectors, 18 content items, 1 ASIM parsers, 0 other pars
 | `ActionType == "RegistryValueSet"`<br>`RegistryKey startswith "HKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\CLSID"`<br>`RegistryValueData has "System32\\spool\\drivers\\color"` | - | 1 | - | - | **1** |
 | `RegistryValueData in "Datalyst ou,Flyintellect Inc."` | - | 1 | - | - | **1** |
 | `ActionType in "RegistryKeyDeleted,RegistryKeyRenamed,RegistryValueDeleted,RegistryValueSet"` | - | - | 1 | - | **1** |
-| **Total** | **1** | **18** | **1** | **0** | **20** |
+| **Total** | **1** | **19** | **1** | **0** | **21** |
 
 ### ActionType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `RegistryValueSet` | 1 | 10 | 1 | - | **12** |
+| `RegistryValueSet` | 1 | 9 | 1 | - | **11** |
 | `has_any RegistryKeyCreated` | - | 3 | - | - | **3** |
 | `has_any RegistryValueSet` | - | 3 | - | - | **3** |
+| `Add member to role` | - | 2 | - | - | **2** |
+| `Add user` | - | 2 | - | - | **2** |
+| `InteractiveLogon` | - | 2 | - | - | **2** |
+| `RemoteInteractiveLogon` | - | 2 | - | - | **2** |
+| `Reset user password` | - | 2 | - | - | **2** |
+| `ResourceAccess` | - | 2 | - | - | **2** |
+| `Sign-in` | - | 2 | - | - | **2** |
+| `Update user` | - | 2 | - | - | **2** |
 | `RegistryKeyDeleted` | - | - | 1 | - | **1** |
 | `RegistryKeyRenamed` | - | - | 1 | - | **1** |
 | `RegistryValueDeleted` | - | - | 1 | - | **1** |

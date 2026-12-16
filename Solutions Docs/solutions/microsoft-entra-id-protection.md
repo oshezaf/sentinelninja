@@ -41,23 +41,30 @@ The following **2 table(s)** are used internally by this solution's content item
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`IdentityInfo`](../tables/identityinfo.md) | - | Analytics |
-| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics |
+| [`IdentityInfo`](../tables/identityinfo.md) | - | Analytics, Custom Detection |
+| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics, Custom Detection |
 
 ## Content Items
 
-This solution includes **6 content item(s)**:
+This solution includes **7 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Playbooks | 5 |
 | Analytic Rules | 1 |
+| Custom Detection | 1 |
 
 ### Analytic Rules
 
 | Name | Severity | Tactics | Tables Used |
 |:-----|:---------|:--------|:------------|
 | [Correlate Unfamiliar sign-in properties & atypical travel alerts](../content/microsoft-entra-id-protection-correlate-unfamiliar-sign-in-properties-&-atypical-travel-alerts-a3df4a32-4805-4c6d-8699-f3c888af2f67-965fe5ef.md) | High | InitialAccess | *Internal use:*<br>[`IdentityInfo`](../tables/identityinfo.md)<br>[`SecurityAlert`](../tables/securityalert.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Correlate Unfamiliar sign-in properties & atypical travel alerts](../content/microsoft-entra-id-protection-correlate-unfamiliar-sign-in-properties-&-atypical-travel-alerts-xdr-a3df4a32-4805-4c6d-8699-f3c888af2f67-da6fe0c1.md) | 'The combination of an Unfamiliar sign-in properties alert and an Atypical travel alert about the sa... | *Internal use:*<br>[`IdentityInfo`](../tables/identityinfo.md) *(read)*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)* |
 
 ### Playbooks
 

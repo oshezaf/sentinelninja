@@ -77,7 +77,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (9)
+## Content Items Using This Table (14)
 
 ### Analytic Rules (4)
 
@@ -94,6 +94,22 @@ This table is ingested by the following connectors:
 | [Cross-Cloud Suspicious Compute resource creation in GCP](../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-suspicious-compute-resource-creation-i-5c847e47-0a07-4c01-ab99-5817ad6cb11e-be6ace2e.md) |  |
 | [Cross-Cloud Unauthorized Credential Access Detection From AWS RDS Login](../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-unauthorized-credential-access-detecti-122fbc6a-57ab-4aa7-b9a9-51ac4970cac1-bb7f7aa6.md) |  |
 | [Unauthorized user access across AWS and Azure](../content/multi-cloud-attack-coverage-essentials-resource-abuse-unauthorized-user-access-across-aws-and-azure-60f31001-018a-42bf-8045-a92e1f361b7b-6d3ff85e.md) |  |
+
+### Defender Custom Detections (4)
+
+**In solution [Amazon Web Services](../solutions/amazon-web-services.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [AWSGuardDuty - GuardDuty Alert](../content/amazon-web-services-awsguardduty-guardduty-alert-xdr-bf0cde21-0c41-48f6-a40c-6b5bd71fa106-2e5a4dfc.md) |  |
+
+**In solution [Multi Cloud Attack Coverage Essentials - Resource Abuse](../solutions/multi-cloud-attack-coverage-essentials-resource-abuse.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Cross-Cloud Suspicious Compute resource creation in GCP](../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-suspicious-compute-resource-creati-xdr-5c847e47-0a07-4c01-ab99-5817ad6cb11e-4b6cd784.md) |  |
+| [Cross-Cloud Unauthorized Credential Access Detection From AWS RDS Login](../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-unauthorized-credential-access-det-xdr-122fbc6a-57ab-4aa7-b9a9-51ac4970cac1-4005f77f.md) |  |
+| [Unauthorized user access across AWS and Azure](../content/multi-cloud-attack-coverage-essentials-resource-abuse-unauthorized-user-access-across-aws-and-azure-xdr-60f31001-018a-42bf-8045-a92e1f361b7b-343efaa3.md) |  |
 
 ### Hunting Queries (3)
 
@@ -118,6 +134,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [AWSS3](../content/github-only-awss3-8722dc32.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
 
 ## Parsers Using This Table (2)
 

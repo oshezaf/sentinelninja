@@ -47,16 +47,18 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`PurviewDataSensitivityLogs`](../tables/purviewdatasensitivitylogs.md) | [Microsoft Purview](../connectors/microsoftazurepurview.md) | Analytics, Workbooks |
+| [`PurviewDataSensitivityLogs`](../tables/purviewdatasensitivitylogs.md) | [Microsoft Purview](../connectors/microsoftazurepurview.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **3 content item(s)**:
+This solution includes **6 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 2 |
+| Custom Detection | 2 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Analytic Rules
 
@@ -65,11 +67,24 @@ This solution includes **3 content item(s)**:
 | [Sensitive Data Discovered in the Last 24 Hours](../content/microsoft-purview-sensitive-data-discovered-in-the-last-24-hours-7ae7e8b0-07e9-43cb-b783-b04082f09060-60c3db5f.md) | Informational | Discovery | [`PurviewDataSensitivityLogs`](../tables/purviewdatasensitivitylogs.md) |
 | [Sensitive Data Discovered in the Last 24 Hours - Customized](../content/microsoft-purview-sensitive-data-discovered-in-the-last-24-hours-customized-79f296d9-e6e4-45dc-9ca7-1770955435fa-d7061393.md) | Informational | Discovery | [`PurviewDataSensitivityLogs`](../tables/purviewdatasensitivitylogs.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Sensitive Data Discovered in the Last 24 Hours](../content/microsoft-purview-sensitive-data-discovered-in-the-last-24-hours-xdr-7ae7e8b0-07e9-43cb-b783-b04082f09060-87b28d22.md) | 'Identifies all classifications that have been detected on assets during a scan by Microsoft Purview... | [`PurviewDataSensitivityLogs`](../tables/purviewdatasensitivitylogs.md) *(read)* |
+| [Sensitive Data Discovered in the Last 24 Hours - Customized](../content/microsoft-purview-sensitive-data-discovered-in-the-last-24-hours-customized-xdr-79f296d9-e6e4-45dc-9ca7-1770955435fa-8895772b.md) | 'Customized query used to identify specific classifications and parameters that have been discovered... | [`PurviewDataSensitivityLogs`](../tables/purviewdatasensitivitylogs.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [MicrosoftPurview](../content/microsoft-purview-microsoftpurview-c44ab5ce.md) | [`PurviewDataSensitivityLogs`](../tables/purviewdatasensitivitylogs.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [MicrosoftPurview](../content/microsoft-purview-microsoftpurview-3c79ca4e-763f-5f11-9834-f7dcbd3e963a-1b91b0b6.md) | - | [`PurviewDataSensitivityLogs`](../tables/purviewdatasensitivitylogs.md) *(read)* |
 
 ## Release Notes
 

@@ -196,7 +196,7 @@
 <tr>
   <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
   <td><a href="../connectors/cef.html">Common Event Format (CEF)</a> (dependency), <a href="../connectors/cefama.html">Common Event Format (CEF) via AMA</a> (dependency), <a href="../connectors/crowdstrikefalconendpointprotectionama.html">[Deprecated] CrowdStrike Falcon Endpoint Protection via AMA</a>, <a href="../connectors/crowdstrikefalconendpointprotection.html">[Deprecated] CrowdStrike Falcon Endpoint Protection via Legacy Agent</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/crowdstrikealertsv2-cl.html"><code>CrowdStrikeAlertsV2_CL</code></a></td>
@@ -299,7 +299,7 @@
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>11 content item(s)</strong> (10 in solution, 1 discovered 🔍):</p>
+<p>This solution includes <strong>14 content item(s)</strong> (13 in solution, 1 discovered 🔍):</p>
 <table>
 <thead>
 <tr>
@@ -329,7 +329,19 @@
   <td style="text-align:right">-</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:right">2</td>
+  <td style="text-align:right">2</td>
+  <td style="text-align:right">-</td>
+</tr>
+<tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:right">1</td>
+  <td style="text-align:right">1</td>
+  <td style="text-align:right">-</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:right">1</td>
   <td style="text-align:right">1</td>
   <td style="text-align:right">-</td>
@@ -361,6 +373,28 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/crowdstrike-falcon-endpoint-protection-common-event-format-cef-via-ama-critical-severity-detection-xdr-f7d298b2-726c-42a5-bbac-0d7f9950f527-82695ce8.html">Common Event Format (CEF) via AMA - Critical Severity Detection</a></td>
+  <td style="text-align:left">'Creates an incident when a CrowdStrike Falcon sensor detection is triggered with Critical severity....</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/crowdstrike-falcon-endpoint-protection-common-event-format-cef-via-ama-critical-or-high-severity-det-xdr-4465ebde-b381-45f7-ad08-7d818070a11c-a4e6c3eb.html">Common Event Format (CEF) via AMA - Critical or High Severity Detections by User</a></td>
+  <td style="text-align:left">'Creates an incident when a large number of Critical or High severity CrowdStrike Falcon sensor dete...</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="workbooks">Workbooks</h3>
 <table>
 <thead>
@@ -373,6 +407,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/crowdstrike-falcon-endpoint-protection-crowdstrikefalconendpointprotection-b9a8efc3.html">CrowdStrikeFalconEndpointProtection</a></td>
   <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/crowdstrike-falcon-endpoint-protection-crowdstrike-falcon-endpoint-protection-9168784b-c82d-5d09-af3a-0a37f5588b99-d595fb7a.html">CrowdStrike Falcon Endpoint Protection</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

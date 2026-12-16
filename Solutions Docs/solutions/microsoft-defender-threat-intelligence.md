@@ -41,31 +41,39 @@ This solution queries **1 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) | Workbooks |
+| [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) | Defender Workbook, Workbooks |
 
 ### Internal Tables
 
-The following **2 table(s)** are used internally by this solution's content items:
+The following **3 table(s)** are used internally by this solution's content items:
 
 | Table | Used By Content |
 |-------|----------------|
+| [`AlertInfo`](../tables/alertinfo.md) | Defender Workbook |
 | [`SecurityAlert`](../tables/securityalert.md) | Workbooks |
 | [`SecurityIncident`](../tables/securityincident.md) | Workbooks |
 
 ## Content Items
 
-This solution includes **8 content item(s)**:
+This solution includes **9 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Playbooks | 7 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [MicrosoftThreatIntelligence](../content/microsoft-defender-threat-intelligence-microsoftthreatintelligence-e224017f.md) | [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Threat Intelligence](../content/microsoft-defender-threat-intelligence-threat-intelligence-cdcb223e-111c-5b0a-9cd6-897300a99102-8d235327.md) | - | [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) *(read)*<br>*Internal use:*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)* |
 
 ### Playbooks
 

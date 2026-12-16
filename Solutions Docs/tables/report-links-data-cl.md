@@ -17,7 +17,6 @@
 - [Schema References](#schema-references)
 - [Solutions](#solutions)
 - [Connectors](#connectors)
-- [Content Items](#content-items-using-this-table)
 
 ## Schema (8 columns)
 
@@ -55,16 +54,6 @@ This table is ingested by the following connectors:
 | [Cofense Triage Threat Indicators Ingestion](../connectors/cofensetriage.md) |  |
 
 ---
-
-## Content Items Using This Table (1)
-
-### Workbooks (1)
-
-**In solution [CofenseTriage](../solutions/cofensetriage.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [CofenseTriageThreatIndicators](../content/cofensetriage-cofensetriagethreatindicators-b9ec5acc.md) |  |
 
 ---
 

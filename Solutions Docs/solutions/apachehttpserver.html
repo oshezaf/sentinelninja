@@ -129,7 +129,7 @@
 <tr>
   <td><a href="../tables/apachehttpserver-cl.html"><code>ApacheHTTPServer_CL</code></a></td>
   <td><a href="../connectors/customlogsviaama.html">Custom logs via AMA</a> (dependency), <a href="../connectors/apachehttpserver.html">[Deprecated] Apache HTTP Server</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/jbossevent-cl.html"><code>JBossEvent_CL</code></a></td>
@@ -212,7 +212,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>22 content item(s)</strong>:</p>
+<p>This solution includes <strong>33 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -226,11 +226,19 @@
   <td style="text-align:left">10</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">10</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -312,6 +320,68 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/apachehttpserver-apache-apache-2.4.49-flaw-cve-2021-41773-xdr-767f9dc4-3b01-11ec-8d3d-0242ac130003-48bedf66.html">Apache - Apache 2.4.49 flaw CVE-2021-41773</a></td>
+  <td style="text-align:left">'Detects using Apache 2.4.49 flaw CVE-2021-41773'</td>
+  <td style="text-align:left"><a href="../tables/apachehttpserver-cl.html"><code>ApacheHTTPServer_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/apachehttpserver-apache-command-in-uri-xdr-54da6a42-3b00-11ec-8d3d-0242ac130003-c4b3bdaa.html">Apache - Command in URI</a></td>
+  <td style="text-align:left">'Detects command in URI'</td>
+  <td style="text-align:left"><a href="../tables/apachehttpserver-cl.html"><code>ApacheHTTPServer_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/apachehttpserver-apache-known-malicious-user-agent-xdr-e9edfe1c-3afd-11ec-8d3d-0242ac130003-2ae03655.html">Apache - Known malicious user agent</a></td>
+  <td style="text-align:left">'Detects known malicious user agents'</td>
+  <td style="text-align:left"><a href="../tables/apachehttpserver-cl.html"><code>ApacheHTTPServer_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/apachehttpserver-apache-multiple-client-errors-from-single-ip-xdr-15f5a956-3af9-11ec-8d3d-0242ac130003-1f793d14.html">Apache - Multiple client errors from single IP</a></td>
+  <td style="text-align:left">'Detects multiple client errors from one source in short timeframe'</td>
+  <td style="text-align:left"><a href="../tables/apachehttpserver-cl.html"><code>ApacheHTTPServer_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/apachehttpserver-apache-multiple-server-errors-from-single-ip-xdr-1bf246a2-3af9-11ec-8d3d-0242ac130003-972702ca.html">Apache - Multiple server errors from single IP</a></td>
+  <td style="text-align:left">'Detects multiple server errors from one source in short timeframe'</td>
+  <td style="text-align:left"><a href="../tables/apachehttpserver-cl.html"><code>ApacheHTTPServer_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/apachehttpserver-apache-private-ip-in-url-xdr-db5f16f0-3afe-11ec-8d3d-0242ac130003-a65d69d9.html">Apache - Private IP in URL</a></td>
+  <td style="text-align:left">'Detects requests to unusual URL'</td>
+  <td style="text-align:left"><a href="../tables/apachehttpserver-cl.html"><code>ApacheHTTPServer_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/apachehttpserver-apache-put-suspicious-file-xdr-c5d69e46-3b00-11ec-8d3d-0242ac130003-f1ec33ec.html">Apache - Put suspicious file</a></td>
+  <td style="text-align:left">'Detects PUT or POST of suspicious file'</td>
+  <td style="text-align:left"><a href="../tables/apachehttpserver-cl.html"><code>ApacheHTTPServer_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/apachehttpserver-apache-request-from-private-ip-xdr-a0077556-3aff-11ec-8d3d-0242ac130003-ce492583.html">Apache - Request from private IP</a></td>
+  <td style="text-align:left">'Detects requests from private IP'</td>
+  <td style="text-align:left"><a href="../tables/apachehttpserver-cl.html"><code>ApacheHTTPServer_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/apachehttpserver-apache-request-to-sensitive-files-xdr-d1c52578-3afc-11ec-8d3d-0242ac130003-8eb5da6c.html">Apache - Request to sensitive files</a></td>
+  <td style="text-align:left">'Detects request to sensitive files.'</td>
+  <td style="text-align:left"><a href="../tables/apachehttpserver-cl.html"><code>ApacheHTTPServer_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/apachehttpserver-apache-requests-to-rare-files-xdr-14d7e15e-3afb-11ec-8d3d-0242ac130003-13a25042.html">Apache - Requests to rare files</a></td>
+  <td style="text-align:left">'Shows requests to rare files'</td>
+  <td style="text-align:left"><a href="../tables/apachehttpserver-cl.html"><code>ApacheHTTPServer_CL</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -386,6 +456,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/apachehttpserver-apachehttpserver-112ebf76.html">ApacheHTTPServer</a></td>
   <td style="text-align:left"><a href="../tables/apachehttpserver-cl.html"><code>ApacheHTTPServer_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/apachehttpserver-apache-http-server-1162bc88-5ce6-521a-a76a-c8d1bfce91ee-b170437a.html">Apache HTTP Server</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/apachehttpserver-cl.html"><code>ApacheHTTPServer_CL</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

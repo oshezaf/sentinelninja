@@ -193,12 +193,14 @@ Official Microsoft Learn documentation for field/column information:
 
 📖 **Related Documentation:** [ASIM normalized DNS schema](https://learn.microsoft.com/azure/sentinel/dns-ama-fields#asim-normalized-dns-schema) - describes the mapping of Windows DNS server fields into the normalized field names as they appear in the [DNS normalization schema](https://learn.microsoft.com/azure/sentinel/normalization-schema-dns#schema-details)
 
-## Solutions (5)
+## Solutions (7)
 
 This table is used by the following solutions:
 
 - [CrowdStrike Falcon Endpoint Protection](../solutions/crowdstrike-falcon-endpoint-protection.md)
+- [DNS Essentials](../solutions/dns-essentials.md)
 - [Lumen Defender Threat Feed](../solutions/lumen-defender-threat-feed.md)
+- [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [SAP LogServ](../solutions/sap-logserv.md)
 - [SynqlyIntegrationConnector](../solutions/synqlyintegrationconnector.md)
 - [Windows Server DNS](../solutions/windows-server-dns.md)
@@ -216,7 +218,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (1)
+## Content Items Using This Table (3)
 
 ### Workbooks (1)
 
@@ -225,6 +227,20 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [Lumen-Threat-Feed-Overview](../content/lumen-defender-threat-feed-lumen-threat-feed-overview-139c887c.md) |  |
+
+### Defender Workbooks (2)
+
+**In solution [DNS Essentials](../solutions/dns-essentials.md):** `EventResultDetails == "NXDOMAIN"`<br>`EventSubType in "request,response"`<br>`Type in "DNS_Summarized_Logs_ipV1_CL,DNS_Summarized_Logs_ip_CL,DNS_Summarized_Logs_sourceInfoV1_CL,DNS_Summarized_Logs_sourceInfo_CL"`
+
+| Content Item |
+|:-------------|
+| [DNS Essentials Workbook](../content/dns-essentials-dns-essentials-workbook-3723d634-8e30-59ff-af78-28d5c00ced0d-a073f454.md) |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
 
 ## Parsers Using This Table (2)
 
@@ -246,24 +262,25 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/dnsnormalized`
 
-## Selection Criteria Summary (2 criteria, 2 total references)
+## Selection Criteria Summary (3 criteria, 3 total references)
 
-References by type: 2 connectors, 0 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 2 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `EventProduct in "AzureVNet,BIND,SAP Web Dispatcher"` | 1 | - | - | - | **1** |
 | `EventProduct == "DNS Server"`<br>`EventResult == "Failure"`<br>`EventResultDetails == "NXDOMAIN"`<br>`EventType == "Query"`<br>`EventVendor == "Microsoft"` | 1 | - | - | - | **1** |
-| **Total** | **2** | **0** | **0** | **0** | **2** |
+| `EventProduct in "AzureVNet,BIND,SAP Web Dispatcher"` | 1 | - | - | - | **1** |
+| `EventResultDetails == "NXDOMAIN"`<br>`EventSubType in "request,response"`<br>`Type in "DNS_Summarized_Logs_ipV1_CL,DNS_Summarized_Logs_ip_CL,DNS_Summarized_Logs_sourceInfoV1_CL,DNS_Summarized_Logs_sourceInfo_CL"` | - | 1 | - | - | **1** |
+| **Total** | **2** | **1** | **0** | **0** | **3** |
 
 ### EventProduct / EventVendor
 
 | EventProduct | EventVendor | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:---------|:---------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `DNS Server` | `Microsoft` | 1 | - | - | - | **1** |
 | `AzureVNet` |  | 1 | - | - | - | **1** |
 | `BIND` |  | 1 | - | - | - | **1** |
 | `SAP Web Dispatcher` |  | 1 | - | - | - | **1** |
-| `DNS Server` | `Microsoft` | 1 | - | - | - | **1** |
 
 ### EventResult
 
@@ -275,13 +292,29 @@ References by type: 2 connectors, 0 content items, 0 ASIM parsers, 0 other parse
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `NXDOMAIN` | 1 | - | - | - | **1** |
+| `NXDOMAIN` | 1 | 1 | - | - | **2** |
+
+### EventSubType
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `request` | - | 1 | - | - | **1** |
+| `response` | - | 1 | - | - | **1** |
 
 ### EventType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `Query` | 1 | - | - | - | **1** |
+
+### Type
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `DNS_Summarized_Logs_ipV1_CL` | - | 1 | - | - | **1** |
+| `DNS_Summarized_Logs_ip_CL` | - | 1 | - | - | **1** |
+| `DNS_Summarized_Logs_sourceInfoV1_CL` | - | 1 | - | - | **1** |
+| `DNS_Summarized_Logs_sourceInfo_CL` | - | 1 | - | - | **1** |
 
 ---
 

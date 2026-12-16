@@ -43,21 +43,37 @@ This solution provides **1 data connector(s)**:
 
 ## Tables Used
 
-This solution uses **3 table(s)**:
+This solution uses **10 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`EmailAttachmentInfo`](../tables/emailattachmentinfo.md) | - | Workbooks |
-| [`EmailEvents`](../tables/emailevents.md) | - | Workbooks |
-| [`EmailUrlInfo`](../tables/emailurlinfo.md) | - | Workbooks |
+| [`CloudAppEvents`](../tables/cloudappevents.md) | - | Defender Workbook |
+| [`EmailAttachmentInfo`](../tables/emailattachmentinfo.md) | - | Defender Workbook, Workbooks |
+| [`EmailEvents`](../tables/emailevents.md) | - | Defender Workbook, Workbooks |
+| [`EmailPostDeliveryEvents`](../tables/emailpostdeliveryevents.md) | - | Defender Workbook |
+| [`EmailUrlInfo`](../tables/emailurlinfo.md) | - | Defender Workbook, Workbooks |
+| [`FileMaliciousContentInfo`](../tables/filemaliciouscontentinfo.md) | - | Defender Workbook |
+| [`MessageEvents`](../tables/messageevents.md) | - | Defender Workbook |
+| [`MessagePostDeliveryEvents`](../tables/messagepostdeliveryevents.md) | - | Defender Workbook |
+| [`MessageUrlInfo`](../tables/messageurlinfo.md) | - | Defender Workbook |
+| [`UrlClickEvents`](../tables/urlclickevents.md) | - | Defender Workbook |
+
+### Internal Tables
+
+The following **1 table(s)** are used internally by this solution's content items:
+
+| Table | Used By Connectors | Used By Content |
+|-------|-------------------|----------------|
+| [`AlertEvidence`](../tables/alertevidence.md) | - | Defender Workbook |
 
 ## Content Items
 
-This solution includes **6 content item(s)**:
+This solution includes **8 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Playbooks | 5 |
+| Defender Workbook | 2 |
 | Workbooks | 1 |
 
 ### Workbooks
@@ -65,6 +81,13 @@ This solution includes **6 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [MicrosoftDefenderForOffice365](../content/microsoft-defender-for-office-365-microsoftdefenderforoffice365-cc793056.md) | [`EmailAttachmentInfo`](../tables/emailattachmentinfo.md)<br>[`EmailEvents`](../tables/emailevents.md)<br>[`EmailUrlInfo`](../tables/emailurlinfo.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Microsoft Defender For Office 365](../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-3b0f3eee-3047-526b-aae0-e259182d264d-6c3510c0.md) | - | [`EmailAttachmentInfo`](../tables/emailattachmentinfo.md) *(read)*<br>[`EmailEvents`](../tables/emailevents.md) *(read)*<br>[`EmailUrlInfo`](../tables/emailurlinfo.md) *(read)* |
+| [Microsoft Defender for Office 365 Detections and Insights - ISOC](../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-detections-and-insights-isoc-55a394cc-f0af-55c1-8ff2-ec483e3e68a3-128f10ae.md) | - | [`CloudAppEvents`](../tables/cloudappevents.md) *(read)*<br>[`EmailEvents`](../tables/emailevents.md) *(read)*<br>[`EmailPostDeliveryEvents`](../tables/emailpostdeliveryevents.md) *(read)*<br>[`EmailUrlInfo`](../tables/emailurlinfo.md) *(read)*<br>[`FileMaliciousContentInfo`](../tables/filemaliciouscontentinfo.md) *(read)*<br>[`MessageEvents`](../tables/messageevents.md) *(read)*<br>[`MessagePostDeliveryEvents`](../tables/messagepostdeliveryevents.md) *(read)*<br>[`MessageUrlInfo`](../tables/messageurlinfo.md) *(read)*<br>[`UrlClickEvents`](../tables/urlclickevents.md) *(read)*<br>*Internal use:*<br>[`AlertEvidence`](../tables/alertevidence.md) *(read)* |
 
 ### Playbooks
 

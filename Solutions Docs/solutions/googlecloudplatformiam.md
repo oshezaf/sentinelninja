@@ -61,22 +61,24 @@ This solution uses **2 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`GCPIAM`](../tables/gcpiam.md) | [Google Cloud Platform IAM (via Codeless Connector Framework)](../connectors/gcpiamccpdefinition.md) | Analytics, Hunting |
-| [`GCP_IAM_CL`](../tables/gcp-iam-cl.md) 🔶 | [[DEPRECATED] Google Cloud Platform IAM](../connectors/gcpiamdataconnector.md) | Analytics, Hunting, Workbooks |
+| [`GCPIAM`](../tables/gcpiam.md) | [Google Cloud Platform IAM (via Codeless Connector Framework)](../connectors/gcpiamccpdefinition.md) | Analytics, Custom Detection, Hunting |
+| [`GCP_IAM_CL`](../tables/gcp-iam-cl.md) 🔶 | [[DEPRECATED] Google Cloud Platform IAM](../connectors/gcpiamdataconnector.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **25 content item(s)**:
+This solution includes **36 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 10 |
 | Playbooks | 3 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -93,6 +95,21 @@ This solution includes **25 content item(s)**:
 | [GCP IAM - Publicly exposed storage bucket](../content/googlecloudplatformiam-gcp-iam-publicly-exposed-storage-bucket-4a433846-4b05-4a27-99d7-92093feded79-7f5ffaae.md) | Medium | Discovery | [`GCPIAM`](../tables/gcpiam.md)<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) |
 | [GCP IAM - Service Account Enumeration](../content/googlecloudplatformiam-gcp-iam-service-account-enumeration-50e0437e-912d-4cd0-ac19-fef0aebdd3d7-5d27b7f1.md) | Low | Discovery | [`GCPIAM`](../tables/gcpiam.md)<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) |
 | [GCP IAM - Service Account Keys Enumeration](../content/googlecloudplatformiam-gcp-iam-service-account-keys-enumeration-7ad3cfed-18c0-44af-9e9d-9fb5472a2321-1e046e4f.md) | Low | Discovery | [`GCPIAM`](../tables/gcpiam.md)<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [GCP IAM - Disable Data Access Logging](../content/googlecloudplatformiam-gcp-iam-disable-data-access-logging-xdr-2530a631-9605-404d-ae58-58ef1f91b17c-f6759c23.md) | 'Detects when Data Access Logging is disabled.' | [`GCPIAM`](../tables/gcpiam.md) *(read)*<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) *(read)* |
+| [GCP IAM - Empty user agent](../content/googlecloudplatformiam-gcp-iam-empty-user-agent-xdr-9e0d8632-d33d-4075-979e-c972674f77b3-831cef44.md) | 'Detects requests where user agent is empty.' | [`GCPIAM`](../tables/gcpiam.md) *(read)*<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) *(read)* |
+| [GCP IAM - High privileged role added to service account](../content/googlecloudplatformiam-gcp-iam-high-privileged-role-added-to-service-account-xdr-86112c4b-2535-4178-aa0e-ed9e32e3f054-88fa3b11.md) | 'Detects when high privileged role was added to service account.' | [`GCPIAM`](../tables/gcpiam.md) *(read)*<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) *(read)* |
+| [GCP IAM - New Authentication Token for Service Account](../content/googlecloudplatformiam-gcp-iam-new-authentication-token-for-service-account-xdr-80e4db30-5636-4fbd-8816-24c3ded8d243-1cc7422e.md) | 'Detects when new authentication token is created for service account.' | [`GCPIAM`](../tables/gcpiam.md) *(read)*<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) *(read)* |
+| [GCP IAM - New Service Account](../content/googlecloudplatformiam-gcp-iam-new-service-account-xdr-a768aa52-453e-4e3e-80c2-62928d2e2f56-dce70a2a.md) | 'Detects new service account creation.' | [`GCPIAM`](../tables/gcpiam.md) *(read)*<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) *(read)* |
+| [GCP IAM - New Service Account Key](../content/googlecloudplatformiam-gcp-iam-new-service-account-key-xdr-fc135860-8773-4ead-b5be-9789af1ff8ff-48346734.md) | 'Detects new service account key creation.' | [`GCPIAM`](../tables/gcpiam.md) *(read)*<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) *(read)* |
+| [GCP IAM - Privileges Enumeration](../content/googlecloudplatformiam-gcp-iam-privileges-enumeration-xdr-52d88912-fa8b-4db2-b247-ee9225e41e8f-8078e6ce.md) | 'Detects possible privileges enumeration.' | [`GCPIAM`](../tables/gcpiam.md) *(read)*<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) *(read)* |
+| [GCP IAM - Publicly exposed storage bucket](../content/googlecloudplatformiam-gcp-iam-publicly-exposed-storage-bucket-xdr-4a433846-4b05-4a27-99d7-92093feded79-34620c55.md) | 'Detects possible misconfiguration for bucket policy making it publicly available.' | [`GCPIAM`](../tables/gcpiam.md) *(read)*<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) *(read)* |
+| [GCP IAM - Service Account Enumeration](../content/googlecloudplatformiam-gcp-iam-service-account-enumeration-xdr-50e0437e-912d-4cd0-ac19-fef0aebdd3d7-d54b47f0.md) | 'Detects possible service account enumeration.' | [`GCPIAM`](../tables/gcpiam.md) *(read)*<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) *(read)* |
+| [GCP IAM - Service Account Keys Enumeration](../content/googlecloudplatformiam-gcp-iam-service-account-keys-enumeration-xdr-7ad3cfed-18c0-44af-9e9d-9fb5472a2321-aa710826.md) | 'Detects possible service account keys enumeration.' | [`GCPIAM`](../tables/gcpiam.md) *(read)*<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) *(read)* |
 
 ### Hunting Queries
 
@@ -114,6 +131,12 @@ This solution includes **25 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [GCP_IAM](../content/googlecloudplatformiam-gcp-iam-59739972.md) | [`GCP_IAM_CL`](../tables/gcp-iam-cl.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Google Cloud Platform IAM](../content/googlecloudplatformiam-google-cloud-platform-iam-3ddd2ee2-4dbc-5c01-b838-8898bad6e495-05c82953.md) | - | [`GCP_IAM_CL`](../tables/gcp-iam-cl.md) *(read)* |
 
 ### Playbooks
 

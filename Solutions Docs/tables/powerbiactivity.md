@@ -95,7 +95,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (1)
+## Content Items Using This Table (2)
 
 ### Workbooks (1)
 
@@ -104,6 +104,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [MicrosoftPowerBIActivityWorkbook](../content/microsoft-powerbi-microsoftpowerbiactivityworkbook-657a784e.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Microsoft PowerBI](../solutions/microsoft-powerbi.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft PowerBI Activity Workbook](../content/microsoft-powerbi-microsoft-powerbi-activity-workbook-8268339f-f7d7-53d7-b056-aa13772410b1-64ce868c.md) |  |
 
 ---
 

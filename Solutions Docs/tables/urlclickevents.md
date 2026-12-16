@@ -60,12 +60,13 @@ Official Microsoft Learn documentation for field/column information:
 - [UrlClickEvents Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/urlclickevents)
 - [UrlClickEvents Schema Reference (Defender XDR)](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-urlclickevents-table)
 
-## Solutions (6)
+## Solutions (7)
 
 This table is used by the following solutions:
 
 - [Microsoft Business Applications](../solutions/microsoft-business-applications.md)
 - [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md)
+- [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md)
 - [TAJ APPS Android C2 Feed](../solutions/taj-apps-android-c2-feed.md)
 - [Threat Intelligence](../solutions/threat-intelligence.md)
 - [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md)
@@ -81,7 +82,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (64)
+## Content Items Using This Table (68)
 
 ### Analytic Rules (5)
 
@@ -114,6 +115,20 @@ This table is ingested by the following connectors:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [WhoisXML API - User clicked link to newly registered domain](../content/whoisxml-api-whoisxml-api-user-clicked-link-to-newly-registered-domain-b2f6c507-a28a-40d2-a6de-f5482ce484a3-43d556c1.md) |  |
+
+### Defender Custom Detections (2)
+
+**In solution [Microsoft Business Applications](../solutions/microsoft-business-applications.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Power Apps - Multiple users access a malicious link after launching new app](../content/microsoft-business-applications-power-apps-multiple-users-access-a-malicious-link-after-launching-ne-xdr-4bd7e93a-0646-4e02-8dcb-aa16d16618f4-1f007a86.md) |  |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [TI Map URL Entity to UrlClickEvents](../content/threat-intelligence-new-ti-map-url-entity-to-urlclickevents-xdr-ad4fa1f2-2189-459c-9458-f77d2039d2f5-bf4dbe06.md) |  |
 
 ### Hunting Queries (58)
 
@@ -192,6 +207,20 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [MicrosoftDefenderForOffice365detectionsandinsights](../content/microsoft-defender-xdr-microsoftdefenderforoffice365detectionsandinsights-c34bc8fb.md) |  |
+
+### Defender Workbooks (2)
+
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Defender for Office 365 Detections and Insights](../content/microsoft-defender-xdr-microsoft-defender-for-office-365-detections-and-insights-e39952df-ba60-50cf-80f6-76f7a2ebf57c-6e21dedc.md) |  |
+
+**In solution [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Defender for Office 365 Detections and Insights - ISOC](../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-detections-and-insights-isoc-55a394cc-f0af-55c1-8ff2-ec483e3e68a3-128f10ae.md) |  |
 
 ## Selection Criteria Summary (10 criteria, 26 total references)
 

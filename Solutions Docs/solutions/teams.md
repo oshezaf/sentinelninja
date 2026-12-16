@@ -43,23 +43,30 @@ This solution queries **2 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`OfficeActivity`](../tables/officeactivity.md) | Workbooks |
-| [`SigninLogs`](../tables/signinlogs.md) | Workbooks |
+| [`OfficeActivity`](../tables/officeactivity.md) | Defender Workbook, Workbooks |
+| [`SigninLogs`](../tables/signinlogs.md) | Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **3 content item(s)**:
+This solution includes **4 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Playbooks | 2 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [MicrosoftTeams](../content/teams-microsoftteams-d6922450.md) | [`OfficeActivity`](../tables/officeactivity.md)<br>[`SigninLogs`](../tables/signinlogs.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Microsoft Teams](../content/teams-microsoft-teams-847ddd82-4cda-55f4-949f-7b7dd3069496-774e116a.md) | - | [`OfficeActivity`](../tables/officeactivity.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)* |
 
 ### Playbooks
 

@@ -1,4 +1,8 @@
-# Perimeter 81 Activity Logs
+# ⚠️ 🔍 Perimeter 81 Activity Logs
+
+> ⚠️ **Unpublished:** This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.
+
+> 🔍 **Discovered:** This item was discovered by scanning the solution folder but is not listed in the Solution JSON file.
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Perimeter81_Logo.svg" alt="" width="75" height="75">
 

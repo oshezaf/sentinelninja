@@ -43,16 +43,18 @@ This solution queries **1 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`SecurityEvent`](../tables/securityevent.md) | Analytics, Workbooks |
+| [`SecurityEvent`](../tables/securityevent.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **2 content item(s)**:
+This solution includes **4 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 1 |
+| Custom Detection | 1 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Analytic Rules
 
@@ -60,11 +62,23 @@ This solution includes **2 content item(s)**:
 |:-----|:---------|:--------|:------------|
 | [EatonForeseer - Unauthorized Logins](../content/eatonforeseer-eatonforeseer-unauthorized-logins-5a7fccb8-3ed0-44f2-8477-540af3ef4d92-5a9d46ba.md) | High | InitialAccess | [`SecurityEvent`](../tables/securityevent.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [EatonForeseer - Unauthorized Logins](../content/eatonforeseer-eatonforeseer-unauthorized-logins-xdr-5a7fccb8-3ed0-44f2-8477-540af3ef4d92-ec381961.md) | 'Detects Unauthorized Logins into Eaton Foreseer' | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [EatonForeseerHealthAndAccess](../content/eatonforeseer-eatonforeseerhealthandaccess-aeaee6f8.md) | [`SecurityEvent`](../tables/securityevent.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [EatonForeseerHealthAndAccess](../content/eatonforeseer-eatonforeseerhealthandaccess-1634cf9e-79b7-524c-bbed-3a2620e0b449-344557f7.md) | - | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
 
 ## Release Notes
 

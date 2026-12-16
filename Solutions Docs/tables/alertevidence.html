@@ -322,19 +322,26 @@
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/alertevidence">AlertEvidence Schema Reference (Azure Monitor)</a></li>
 <li><a href="https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-alertevidence-table">AlertEvidence Schema Reference (Defender XDR)</a></li>
 </ul>
-<h2 id="solutions">Solutions (7)</h2>
+<h2 id="solutions">Solutions (14)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
+<li><a href="../solutions/azure-kubernetes-service.html">Azure kubernetes Service</a></li>
 <li><a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a></li>
 <li><a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a></li>
 <li><a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a></li>
+<li><a href="../solutions/microsoft-defender-for-cloud.html">Microsoft Defender for Cloud</a></li>
+<li><a href="../solutions/microsoft-defender-for-cloud-apps.html">Microsoft Defender for Cloud Apps</a></li>
+<li><a href="../solutions/microsoft-defender-for-office-365.html">Microsoft Defender for Office 365</a></li>
+<li><a href="../solutions/microsoftpurviewinsiderriskmanagement.html">MicrosoftPurviewInsiderRiskManagement</a></li>
 <li><a href="../solutions/nistsp80053.html">NISTSP80053</a></li>
 <li><a href="../solutions/standalone-content.html">Standalone Content</a></li>
+<li><a href="../solutions/threatanalysis&amp;response.html">ThreatAnalysis&amp;Response</a></li>
 <li><a href="../solutions/vectra-xdr.html">Vectra XDR</a></li>
+<li><a href="../solutions/web-shells-threat-protection.html">Web Shells Threat Protection</a></li>
 <li><a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a></li>
 </ul>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (27)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (42)</h2>
 <h3 id="analytic-rules">Analytic Rules (2)</h3>
 <p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType == &quot;BrowserLaunchedToOpenUrl&quot;</code><br><code>EntityType in &quot;MailMessage,Url&quot;</code><br><code>ServiceSource == &quot;Microsoft Defender for Office 365&quot;</code></p>
 <table>
@@ -359,6 +366,60 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/vectra-xdr-defender-alert-evidence-8138863e-e55f-4f02-ac94-72796e203d27-c82db71e.html">Defender Alert Evidence</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-custom-detections">Defender Custom Detections (5)</h3>
+<p><strong>In solution <a href="../solutions/microsoft-defender-for-cloud-apps.html">Microsoft Defender for Cloud Apps</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-for-cloud-apps-linked-malicious-storage-artifacts-xdr-b9e3b9f8-a406-4151-9891-e5ff1ddd8c1d-e45f5a72.html">Linked Malicious Storage Artifacts</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoftpurviewinsiderriskmanagement.html">MicrosoftPurviewInsiderRiskManagement</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoftpurviewinsiderriskmanagement-insider-risk-high-user-security-alert-correlations-xdr-a4fb4255-f55b-4c24-b396-976ee075d406-ea1a4506.html">Insider Risk_High User Security Alert Correlations</a></td>
+  <td style="text-align:left"><code>ServiceSource in &quot;Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management&quot;</code><br><code>ServiceSource !in &quot;Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoftpurviewinsiderriskmanagement-insider-risk-high-user-security-incidents-correlation-xdr-28a75d10-9b75-4192-9863-e452c3ad24db-2c337399.html">Insider Risk_High User Security Incidents Correlation</a></td>
+  <td style="text-align:left"><code>ServiceSource in &quot;Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management&quot;</code><br><code>ServiceSource !in &quot;Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management&quot;</code><br><code>Severity == &quot;High&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoftpurviewinsiderriskmanagement-insider-risk-microsoft-purview-insider-risk-management-alert-o-xdr-69660e65-0e5c-4700-8b99-5caf59786606-4fb6b188.html">Insider Risk_Microsoft Purview Insider Risk Management Alert Observed</a></td>
+  <td style="text-align:left"><code>ServiceSource in &quot;Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management&quot;</code><br><code>ServiceSource !in &quot;Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/web-shells-threat-protection.html">Web Shells Threat Protection</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/web-shells-threat-protection-malicious-web-application-requests-linked-with-microsoft-defender-for-e-xdr-fbfbf530-506b-49a4-81ad-4030885a195c-c6567603.html">Malicious web application requests linked with Microsoft Defender for Endpoint (formerly Microsoft Defender ATP) alerts</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -410,11 +471,11 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-10902042.html">Hunt for alerts correlated with Teams messages</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;ChatCreated&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-5cff556f.html">Hunt for alerts correlated with Teams messages</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;ChatCreated&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-identify-microsoft-defender-antivirus-detection-related-to-europium-d02275d6-45ba-4ddc-be90-8fa260aebe55-44e9cbeb.html">Identify Microsoft Defender Antivirus detection related to EUROPIUM</a></td>
@@ -422,11 +483,11 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-c0081e9e.html">Identify acting user for reported phish</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;MoveToDeletedItems,MovedToDeletedItems&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-a6696a99.html">Identify acting user for reported phish</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;MoveToDeletedItems,MovedToDeletedItems&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-impersonateduserfootprint-aeb65be9-7a40-409e-a227-56ebbcf33de4-ee8b7da4.html">ImpersonatedUserFootprint</a></td>
@@ -466,7 +527,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (7)</h3>
+<h3 id="workbooks">Workbooks (8)</h3>
 <p><strong>In solution <a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a>:</strong></p>
 <table>
 <thead>
@@ -525,6 +586,21 @@
 </tr>
 </tbody>
 </table>
+<p><strong>In solution <a href="../solutions/threatanalysis&amp;response.html">ThreatAnalysis&amp;Response</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/threatanalysis&amp;response-dynamicthreatmodeling&amp;response-54123c47.html">DynamicThreatModeling&amp;Response</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a>:</strong></p>
 <table>
 <thead>
@@ -559,6 +635,138 @@
 </tr>
 </tbody>
 </table>
+<h3 id="defender-workbooks">Defender Workbooks (9)</h3>
+<p><strong>In solution <a href="../solutions/azure-kubernetes-service.html">Azure kubernetes Service</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-kubernetes-service-azure-kubernetes-service-aks-security-4aff05e1-468f-510c-b59c-bf92d239534b-998377bb.html">Azure Kubernetes Service (AKS) Security</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/continuousdiagnostics&amp;mitigation-continuousdiagnostics&amp;mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.html">ContinuousDiagnostics&amp;Mitigation</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.html">MaturityModelForEventLogManagementM2131</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType == &quot;Automated Remediation&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-microsoft-defender-for-office-365-detections-and-insights-e39952df-ba60-50cf-80f6-76f7a2ebf57c-6e21dedc.html">Microsoft Defender for Office 365 Detections and Insights</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoft-defender-for-cloud.html">Microsoft Defender for Cloud</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-for-cloud-log4j-vulnerability-investigation-75227e84-ede4-5ec9-8fef-019b27905590-79b0a718.html">Log4j Vulnerability Investigation</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoft-defender-for-office-365.html">Microsoft Defender for Office 365</a>:</strong> <code>ActionType == &quot;Automated Remediation&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-detections-and-insights-isoc-55a394cc-f0af-55c1-8ff2-ec483e3e68a3-128f10ae.html">Microsoft Defender for Office 365 Detections and Insights - ISOC</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/nistsp80053.html">NISTSP80053</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.html">NISTSP80053workbook</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/threatanalysis&amp;response.html">ThreatAnalysis&amp;Response</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/threatanalysis&amp;response-dynamic-threat-modeling-response-10651302-bb47-53a9-a6d8-ad6134d83582-5ac6388b.html">Dynamic Threat Modeling Response</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.html">ZeroTrust(TIC3.0)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <h2 id="parsers-using-this-table">Parsers Using This Table (1)</h2>
 <h3 id="asim-parsers">ASIM Parsers (1)</h3>
 <table>
@@ -579,8 +787,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (7 criteria, 11 total references)</h2>
-<p>References by type: 0 connectors, 11 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (7 criteria, 12 total references)</h2>
+<p>References by type: 0 connectors, 12 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -596,21 +804,13 @@
 <tr>
   <td style="text-align:left"><code>ActionType == &quot;Automated Remediation&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType == &quot;ChatCreated&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ActionType in &quot;MoveToDeletedItems,MovedToDeletedItems&quot;</code></td>
+  <td style="text-align:left"><code>ServiceSource in &quot;Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management&quot;</code><br><code>ServiceSource !in &quot;Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -627,6 +827,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>EntityType in &quot;Device,User&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ServiceSource in &quot;Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management&quot;</code><br><code>ServiceSource !in &quot;Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management&quot;</code><br><code>Severity == &quot;High&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -652,10 +860,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>11</strong></td>
+  <td style="text-align:center"><strong>12</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>11</strong></td>
+  <td style="text-align:center"><strong>12</strong></td>
 </tr>
 </tbody>
 </table>
@@ -675,37 +883,13 @@
 <tr>
   <td style="text-align:left"><code>Automated Remediation</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>BrowserLaunchedToOpenUrl</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ChatCreated</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>MoveToDeletedItems</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>MovedToDeletedItems</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -783,7 +967,62 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><code>Microsoft 365 Insider Risk Management</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Microsoft Purview Insider Risk Management</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!= Microsoft 365 Insider Risk Management</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!= Microsoft Purview Insider Risk Management</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>Microsoft Defender for Office 365</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="severity">Severity</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>High</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

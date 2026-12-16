@@ -509,7 +509,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (4)
+## Content Items Using This Table (8)
 
 ### Analytic Rules (3)
 
@@ -521,6 +521,16 @@ This table is ingested by the following connectors:
 | [Potential Password Spray Attack](../content/salesforce-service-cloud-potential-password-spray-attack-64d16e62-1a17-4a35-9ea7-2b9fe6f07118-5b230e48.md) |  |
 | [User Sign in from different countries](../content/salesforce-service-cloud-user-sign-in-from-different-countries-3094e036-e5ae-4d6e-8626-b0f86ebc71f2-a92654f0.md) |  |
 
+### Defender Custom Detections (3)
+
+**In solution [Salesforce Service Cloud](../solutions/salesforce-service-cloud.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Brute force attack against user credentials](../content/salesforce-service-cloud-brute-force-attack-against-user-credentials-xdr-5a6ce089-e756-40fb-b022-c8e8864a973a-f4651a7e.md) |  |
+| [Salesforce - Potential Password Spray Attack](../content/salesforce-service-cloud-salesforce-potential-password-spray-attack-xdr-64d16e62-1a17-4a35-9ea7-2b9fe6f07118-0c3f3199.md) |  |
+| [User Sign in from different countries](../content/salesforce-service-cloud-user-sign-in-from-different-countries-xdr-3094e036-e5ae-4d6e-8626-b0f86ebc71f2-6c5038a9.md) |  |
+
 ### Workbooks (1)
 
 **In solution [Salesforce Service Cloud](../solutions/salesforce-service-cloud.md):**
@@ -528,6 +538,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [SalesforceServiceCloud](../content/salesforce-service-cloud-salesforceservicecloud-a9451acb.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Salesforce Service Cloud](../solutions/salesforce-service-cloud.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Salesforce Service Cloud](../content/salesforce-service-cloud-salesforce-service-cloud-79a1dc73-d60d-52f5-b3b3-13089bdb0b4d-06d47293.md) |  |
 
 ## Parsers Using This Table (1)
 

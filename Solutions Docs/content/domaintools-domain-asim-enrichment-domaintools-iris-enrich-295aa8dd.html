@@ -19,7 +19,7 @@
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
 <hr />
-<p>Given a domain or set of domains associated with an alert return all Iris Enrich data for those domains and adds the enrichment data to the custom table.</p>
+<p>Given a domain or set of domains associated with an alert, return all Iris Enrich data for those domains and save the enrichment data to the DomainToolsDomainEnrichment_CL custom table through the DomainTools Function App.</p>
 <table>
 <thead>
 <tr>
@@ -42,6 +42,34 @@
 </tr>
 </tbody>
 </table>
+<h2 id="evidence-state">Evidence State</h2>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Evidence</th>
+  <th style="text-align:left">State</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Repository</strong></td>
+  <td style="text-align:left"><code>found</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Manifest Selection</strong></td>
+  <td style="text-align:left"><code>selected</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Package Serialization</strong></td>
+  <td style="text-align:left"><code>unknown</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Catalog</strong></td>
+  <td style="text-align:left"><code>not_checked</code></td>
+</tr>
+</tbody>
+</table>
+<p>No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.</p>
 <h2 id="logic-app-connectors">Logic App Connectors</h2>
 <p>This playbook uses <strong>2</strong> Logic App connectors / built-in actions:</p>
 <table>
@@ -148,18 +176,22 @@
 <a name="postdeployment">
 
 <h3 id="post-deployment-instructions">Post-Deployment instructions</h3>
-<p>Once deployment is complete, you can change the playbook parameters to get the desired results as explained below.</p>
+<p>The playbook saves the Iris Enrich results through the DomainTools Function App, which writes them to the <code>DomainToolsDomainEnrichment_CL</code> table with the Azure Monitor Logs Ingestion API and its managed identity. No workspace ID or workspace key is needed in the playbook.</p>
 <ul>
-<li>Open the Logic App in the edit mode. click on parameters
-<img src="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/DomainTools/Playbooks/DomainTools-ASIM-DNS-Playbook/images/parameters.png" alt="pivots" /></li>
-<li>You need to provide a &quot;Workspace ID&quot; and &quot;Workspace Key&quot;, You can obtain the &quot;Workspace ID&quot; in the overview of your &quot;Log Analytics Workspace&quot; and &quot;Workspace key&quot; from the &quot;Agents&gt; Log Analytics agent instructions&quot; section. You can use either a &quot;Primary key&quot; or a &quot;Secondary key&quot;.</li>
-<li>Save the Logic App.</li>
+<li>Deploy (or redeploy) the DomainTools Function App with the <strong>SentinelWorkspaceResourceID</strong> parameter set to your Microsoft Sentinel workspace. This creates the table, a data collection rule, and the role the Function App needs to write to it. See the Function App readme.</li>
+<li>If you set &quot;Workspace ID&quot; and &quot;Workspace Key&quot; parameters in an earlier version of this playbook, you can remove them. The Function App ignores them.</li>
+<li>Give the playbook's managed identity the <strong>Microsoft Sentinel Responder</strong> role on the Microsoft Sentinel workspace (Logic App → Identity → Azure role assignments), so it can read the alert's entities.</li>
+<li>Allow Microsoft Sentinel to run playbooks from the playbook's resource group: Microsoft Sentinel → Settings → Settings → <strong>Playbook permissions</strong> → Configure permissions → select the resource group → Apply. Without it, automation rules can't trigger the playbook.</li>
 <li>As a best practice, we have used the Sentinel connection in Logic Apps that use &quot;ManagedSecurityIdentity&quot; permissions. Please refer to <a href="https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/what-s-new-managed-identity-for-azure-sentinel-logic-apps/ba-p/2068204">this document</a> and provide permissions to the Logic App accordingly.</li>
 </ul>
 <h4 id="b-configurations-in-sentinel">b. Configurations in Sentinel:</h4>
 <ul>
 <li>In Azure Sentinel, analytical rules should be configured to trigger an alert with newly found Domain indicators.</li>
 <li>Configure the automation rules to trigger the playbook.</li>
+</ul>
+<h4 id="c-enable-the-playbook">c. Enable the playbook:</h4>
+<ul>
+<li>The playbook is deployed <strong>disabled</strong>. Enable it (Logic App → Overview → <strong>Enable</strong>) after the steps above are done and the credentials and permissions are in place, then run a test alert and check the run history and the <code>DomainToolsDomainEnrichment_CL</code> table.</li>
 </ul>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>

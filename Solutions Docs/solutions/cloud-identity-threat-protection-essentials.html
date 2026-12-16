@@ -126,11 +126,11 @@
 <tbody>
 <tr>
   <td><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/auditlogs.html"><code>AuditLogs</code></a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 <tr>
   <td><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
@@ -163,7 +163,7 @@
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>10 content item(s)</strong>:</p>
+<p>This solution includes <strong>12 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -178,6 +178,10 @@
 </tr>
 <tr>
   <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">2</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom Detection</td>
   <td style="text-align:left">2</td>
 </tr>
 </tbody>
@@ -204,6 +208,28 @@
   <td style="text-align:left">Medium</td>
   <td style="text-align:left">Persistence</td>
   <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/cloud-identity-threat-protection-essentials-multi-factor-authentication-disabled-for-a-user-xdr-65c78944-930b-4cae-bd79-c3664ae30ba7-e681ca96.html">Multi-Factor Authentication Disabled for a User</a></td>
+  <td style="text-align:left">'Multi-Factor Authentication (MFA) helps prevent credential compromise. This alert identifies when a...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em><br><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cloud-identity-threat-protection-essentials-new-external-user-granted-admin-role-xdr-d7424fd9-abb3-4ded-a723-eebe023aaa0b-5e776cea.html">New External User Granted Admin Role</a></td>
+  <td style="text-align:left">'This query will detect instances where a newly invited external user is granted an administrative r...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

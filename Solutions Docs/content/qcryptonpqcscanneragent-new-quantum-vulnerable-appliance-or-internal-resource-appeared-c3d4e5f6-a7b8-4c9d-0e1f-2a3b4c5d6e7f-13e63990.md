@@ -21,6 +21,17 @@ A network appliance or internal Azure endpoint with quantum-vulnerable posture a
 | **Required Connectors** | [QCryptonPQCScannerAgentCCPDefinition](../connectors/qcryptonpqcscanneragentccpdefinition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/QCryptonPQCScannerAgent/Analytic%20Rules/NewApplianceVulnerableResource.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

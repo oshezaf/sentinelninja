@@ -65,17 +65,19 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md) (dependency), [Common Event Format (CEF) via AMA](../connectors/cefama.md) (dependency), [[Deprecated] Palo Alto Networks Cortex Data Lake (CDL) via AMA](../connectors/paloaltocdlama.md), [[Deprecated] Palo Alto Networks Cortex Data Lake (CDL) via Legacy Agent](../connectors/paloaltocdl.md) | Analytics, Hunting, Workbooks |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md) (dependency), [Common Event Format (CEF) via AMA](../connectors/cefama.md) (dependency), [[Deprecated] Palo Alto Networks Cortex Data Lake (CDL) via AMA](../connectors/paloaltocdlama.md), [[Deprecated] Palo Alto Networks Cortex Data Lake (CDL) via Legacy Agent](../connectors/paloaltocdl.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **22 content item(s)**:
+This solution includes **33 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -92,6 +94,21 @@ This solution includes **22 content item(s)**:
 | [PaloAlto - Possible port scan](../content/paloaltocdl-paloalto-possible-port-scan-3575a9c0-51c9-11ec-bf63-0242ac130002-2090332d.md) | High | Reconnaissance | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 | [PaloAlto - Put and post method request in high risk file type](../content/paloaltocdl-paloalto-put-and-post-method-request-in-high-risk-file-type-f12e9d10-51ca-11ec-bf63-0242ac130002-6fe08e13.md) | High | InitialAccess | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 | [PaloAlto - User privileges was changed](../content/paloaltocdl-paloalto-user-privileges-was-changed-38f9e010-51ca-11ec-bf63-0242ac130002-ec13ffe8.md) | Medium | InitialAccess | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [PaloAlto - Dropping or denying session with traffic](../content/paloaltocdl-paloalto-dropping-or-denying-session-with-traffic-xdr-ba663b74-51f4-11ec-bf63-0242ac130002-8c9f8d2b.md) | 'Detects dropping or denying session with traffic.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [PaloAlto - File type changed](../content/paloaltocdl-paloalto-file-type-changed-xdr-9150ad68-51c8-11ec-bf63-0242ac130002-79e4194e.md) | 'Detects when file type changed.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [PaloAlto - Forbidden countries](../content/paloaltocdl-paloalto-forbidden-countries-xdr-9fcc7734-4d1b-11ec-81d3-0242ac130003-03d37511.md) | 'Detects suspicious connections from forbidden countries.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [PaloAlto - Inbound connection to high risk ports](../content/paloaltocdl-paloalto-inbound-connection-to-high-risk-ports-xdr-b2dd2dac-51c9-11ec-bf63-0242ac130002-7ec0ecfe.md) | 'Detects inbound connection to high risk ports.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [PaloAlto - MAC address conflict](../content/paloaltocdl-paloalto-mac-address-conflict-xdr-976d2eee-51cb-11ec-bf63-0242ac130002-5d08ce59.md) | 'Detects several users with the same MAC address.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [PaloAlto - Possible attack without response](../content/paloaltocdl-paloalto-possible-attack-without-response-xdr-b6d54840-51d3-11ec-bf63-0242ac130002-d9cfb240.md) | 'Detects possible attack without response.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [PaloAlto - Possible flooding](../content/paloaltocdl-paloalto-possible-flooding-xdr-feb185cc-51f4-11ec-bf63-0242ac130002-fba6902f.md) | 'Detects possible flooding.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [PaloAlto - Possible port scan](../content/paloaltocdl-paloalto-possible-port-scan-xdr-3575a9c0-51c9-11ec-bf63-0242ac130002-6eb63667.md) | 'Detects possible port scan.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [PaloAlto - Put and post method request in high risk file type](../content/paloaltocdl-paloalto-put-and-post-method-request-in-high-risk-file-type-xdr-f12e9d10-51ca-11ec-bf63-0242ac130002-0aaa6a94.md) | 'Detects put and post method request in high risk file type.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [PaloAlto - User privileges was changed](../content/paloaltocdl-paloalto-user-privileges-was-changed-xdr-38f9e010-51ca-11ec-bf63-0242ac130002-9bc7d0ce.md) | 'Detects changing of user privileges.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Hunting Queries
 
@@ -113,6 +130,12 @@ This solution includes **22 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [PaloAltoCDL](../content/paloaltocdl-paloaltocdl-00280c2a.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Palo Alto Networks Cortex Data Lake](../content/paloaltocdl-palo-alto-networks-cortex-data-lake-773946da-4934-5692-a92c-77d1e11edd2a-90cf064c.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Parsers
 

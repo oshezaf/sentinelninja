@@ -803,7 +803,7 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/officeactivity">OfficeActivity Schema Reference (Azure Monitor)</a></li>
 </ul>
-<h2 id="solutions">Solutions (26)</h2>
+<h2 id="solutions">Solutions (27)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a></li>
@@ -829,6 +829,7 @@
 <li><a href="../solutions/teams.html">Teams</a></li>
 <li><a href="../solutions/threat-intelligence.html">Threat Intelligence</a></li>
 <li><a href="../solutions/threat-intelligence-new.html">Threat Intelligence (NEW)</a></li>
+<li><a href="../solutions/threatanalysis&amp;response.html">ThreatAnalysis&amp;Response</a></li>
 <li><a href="../solutions/threatconnect.html">ThreatConnect</a></li>
 <li><a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a></li>
 <li><a href="../solutions/zinc-open-source.html">Zinc Open Source</a></li>
@@ -849,7 +850,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (107)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (150)</h2>
 <h3 id="analytic-rules">Analytic Rules (42)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
 <table>
@@ -1158,6 +1159,199 @@
 </tr>
 </tbody>
 </table>
+<h3 id="defender-custom-detections">Defender Custom Detections (27)</h3>
+<p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/apache-log4j-vulnerability-detection-log4j-vulnerability-exploit-aka-log4shell-ip-ioc-xdr-6e575295-a7e6-464c-8192-3e1d8fd6a990-b5d666e2.html">Log4j vulnerability exploit aka Log4Shell IP IOC</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/apache-log4j-vulnerability-detection-user-agent-search-for-log4j-exploitation-attempt-xdr-29283b22-a1c0-4d16-b0a9-3460b655a46a-a9a3f5ff.html">User agent search for log4j exploitation attempt</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/business-email-compromise-financial-fraud.html">Business Email Compromise - Financial Fraud</a>:</strong> <code>Operation == &quot;New-InboxRule&quot;</code><br><code>Parameters has &quot;DeleteMessage&quot;</code><br><code>Parameters has &quot;Deleted Items&quot;</code><br><code>Parameters has &quot;Junk Email&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/business-email-compromise-financial-fraud-malicious-bec-inbox-rule-xdr-8ac77493-3cae-4840-8634-15fb23f8fb68-542f1ae6.html">Malicious BEC Inbox Rule</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoft-365.html">Microsoft 365</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-accessed-files-shared-by-temporary-external-user-xdr-bff058b2-500e-4ae5-bb49-a5b1423cbd5b-60a69b87.html">Accessed files shared by temporary external user</a></td>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;MicrosoftTeams&quot;</code><br><code>Operation in &quot;FileAccessed,FileUploaded&quot;</code><br><code>Operation in &quot;MemberAdded,MemberRemoved&quot;</code><br><code>RecordType == &quot;SharePointFileOperation&quot;</code><br><code>SourceRelativeUrl has &quot;Microsoft Teams Chat Files&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-exchange-auditlog-disabled-xdr-194dd92e-d6e7-4249-85a5-273350a7f5ce-5c217363.html">Exchange AuditLog Disabled</a></td>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation == &quot;Set-AdminAuditLogConfig&quot;</code><br><code>UserType in &quot;Admin,DcAdmin&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-exchange-workflow-mailitemsaccessed-operation-anomaly-xdr-b4ceb583-4c44-4555-8ecf-39f572e827ba-ab5a0b90.html">Exchange workflow MailItemsAccessed operation anomaly</a></td>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation == &quot;MailItemsAccessed&quot;</code><br><code>ResultStatus == &quot;Succeeded&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-external-user-added-and-removed-in-short-timeframe-xdr-bff093b2-500e-4ae5-bb49-a5b1423cbd5b-00d198af.html">External user added and removed in short timeframe</a></td>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;MicrosoftTeams&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-mail-redirect-via-exo-transport-rule-xdr-500415fb-bba7-4227-a08a-9857fb61b6a7-f09fcdd1.html">Mail redirect via ExO transport rule</a></td>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-malicious-inbox-rule-xdr-7b907bf7-77d4-41d0-a208-5643ff75bf9a-0504f4e3.html">Malicious Inbox Rule</a></td>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation == &quot;New-InboxRule&quot;</code><br><code>Parameters has &quot;DeleteMessage&quot;</code><br><code>Parameters has &quot;Deleted Items&quot;</code><br><code>Parameters has &quot;Junk Email&quot;</code><br><code>ResultStatus in &quot;Succeeded,True&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-multiple-teams-deleted-by-a-single-user-xdr-173f8699-6af5-484a-8b06-8c47ba89b380-09706141.html">Multiple Teams deleted by a single user</a></td>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;MicrosoftTeams&quot;</code><br><code>Operation == &quot;TeamDeleted&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-multiple-users-email-forwarded-to-same-destination-xdr-871ba14c-88ef-48aa-ad38-810f26760ca3-5b006369.html">Multiple users email forwarded to same destination</a></td>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation in &quot;New-InboxRule,Set-InboxRule,Set-Mailbox&quot;</code><br><code>Parameters has_any &quot;ForwardTo&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-new-executable-via-office-fileuploaded-operation-xdr-d722831e-88f5-4e25-b106-4ef6e29f8c13-9f9855b1.html">New executable via Office FileUploaded Operation</a></td>
+  <td style="text-align:left"><code>Operation contains &quot;download&quot;</code><br><code>Operation contains &quot;upload&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-office-policy-tampering-xdr-fbd72eb8-087e-466b-bd54-1ca6ea08c6d3-bdb6a5bb.html">Office Policy Tampering</a></td>
+  <td style="text-align:left"><code>ClientIP has &quot;.&quot;</code><br><code>ClientIP has &quot;[&quot;</code><br><code>RecordType == &quot;ExchangeAdmin&quot;</code><br><code>UserType in &quot;Admin,DcAdmin&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-office365-sharepoint-file-transfer-folders-above-threshold-xdr-8a547285-801c-4290-aa2e-5e7e20ca157d-877b37b9.html">Office365 Sharepoint File transfer Folders above threshold</a></td>
+  <td style="text-align:left"><code>EventSource == &quot;SharePoint&quot;</code><br><code>OfficeWorkload has_any &quot;OneDrive,SharePoint&quot;</code><br><code>Operation has_any &quot;FileDownloaded&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-office365-sharepoint-file-transfer-above-threshold-xdr-8b4f03e7-3460-4401-824d-e65a8dd464f0-136b931a.html">Office365 Sharepoint File transfer above threshold</a></td>
+  <td style="text-align:left"><code>EventSource == &quot;SharePoint&quot;</code><br><code>OfficeWorkload has_any &quot;OneDrive,SharePoint&quot;</code><br><code>Operation has_any &quot;FileDownloaded&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-rare-and-potentially-high-risk-office-operations-xdr-957cb240-f45d-4491-9ba5-93430a3c08be-2c2a5ded.html">Rare and potentially high-risk Office operations</a></td>
+  <td style="text-align:left"><code>Operation in &quot;Add-MailboxFolderPermission,Add-MailboxPermission,New-InboxRule,New-ManagementRoleAssignment,Set-InboxRule,Set-Mailbox,Set-TransportRule&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-sharepointfileoperation-via-devices-with-previously-unseen-user-agents-xdr-5dd76a87-9f87-4576-bab3-268b0e2b338b-16fd927c.html">SharePointFileOperation via devices with previously unseen user agents</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-sharepointfileoperation-via-previously-unseen-ips-xdr-4b11568b-3f5f-4ba1-80c8-7f1dc8390eb7-380a86d4.html">SharePointFileOperation via previously unseen IPs</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoft-business-applications.html">Microsoft Business Applications</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-dataverse-executable-uploaded-to-sharepoint-document-management-site-xdr-ba5e608f-7879-4927-8b0d-a9948b4fe6f3-fdeb1c4c.html">Dataverse - Executable uploaded to SharePoint document management site</a></td>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;SharePoint&quot;</code><br><code>Operation == &quot;FileUploaded&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-dataverse-malware-found-in-sharepoint-document-management-site-xdr-2e3878bb-d519-43aa-9992-ea069df099e4-4b5c0032.html">Dataverse - Malware found in SharePoint document management site</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-dataverse-mass-download-from-sharepoint-document-management-xdr-95e02f1b-5886-4043-8f0e-a42e6e23330f-96993c75.html">Dataverse - Mass download from SharePoint document management</a></td>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;SharePoint&quot;</code><br><code>Operation == &quot;FileDownloaded&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-dataverse-new-user-agent-type-that-was-not-used-with-office-365-xdr-094b3c0a-1f63-42f7-9535-c8c7b7198328-9758614e.html">Dataverse - New user agent type that was not used with Office 365</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/network-threat-protection-essentials.html">Network Threat Protection Essentials</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/network-threat-protection-essentials-new-useragent-observed-in-last-24-hours-xdr-b725d62c-eb77-42ff-96f6-bdc6745fc6e0-414d0d97.html">New UserAgent observed in last 24 hours</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/securitythreatessentialsolution.html">SecurityThreatEssentialSolution</a>:</strong> <code>OfficeWorkload == &quot;Exchange&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/securitythreatessentialsolution-threat-essentials-mail-redirect-via-exo-transport-rule-xdr-d7c575b2-84f5-48cb-92c5-70d7e8246284-63c8cec8.html">Threat Essentials - Mail redirect via ExO transport rule</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/threat-intelligence-new.html">Threat Intelligence (NEW)</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/threat-intelligence-new-ti-map-email-entity-to-officeactivity-xdr-795d43a3-6edc-4c99-971f-00d05841e5ac-0adf4c22.html">TI Map Email entity to OfficeActivity</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/threat-intelligence-new-ti-map-ip-entity-to-officeactivity-xdr-f50280e5-5eb1-4e95-99fd-9d584a987bdd-10eb7ada.html">TI Map IP entity to OfficeActivity</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/zinc-open-source.html">Zinc Open Source</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/zinc-open-source-%5Bdeprecated%5D-zinc-actor-iocs-domains-hashes-ips-and-useragent-october-2022-xdr-95543d6d-f00d-4193-a63f-4edeefb7ec36-12104365.html">[Deprecated] - Zinc Actor IOCs domains hashes IPs and useragent - October 2022</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries (31)</h3>
 <p><strong>In solution <a href="../solutions/business-email-compromise-financial-fraud.html">Business Email Compromise - Financial Fraud</a>:</strong></p>
 <table>
@@ -1358,7 +1552,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="workbooks">Workbooks (34)</h3>
+<h3 id="workbooks">Workbooks (35)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
 <table>
 <thead>
@@ -1575,6 +1769,21 @@
 </tr>
 </tbody>
 </table>
+<p><strong>In solution <a href="../solutions/threatanalysis&amp;response.html">ThreatAnalysis&amp;Response</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/threatanalysis&amp;response-dynamicthreatmodeling&amp;response-54123c47.html">DynamicThreatModeling&amp;Response</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <p><strong>In solution <a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a>:</strong> <code>RecordType == &quot;MicrosoftTeams&quot;</code></p>
 <table>
 <thead>
@@ -1614,6 +1823,192 @@
 | <a href="../content/github-only-sharepointandonedrive-a82e2f82.html">SharePointAndOneDrive</a> | <code>OfficeWorkload in &quot;OneDrive,SharePoint&quot;</code> |
 | <a href="../content/github-only-solarwindspostcompromisehunting-09062974.html">SolarWindsPostCompromiseHunting</a> | <code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation == &quot;MailItemsAccessed&quot;</code><br><code>ResultStatus == &quot;Succeeded&quot;</code> |
 | <a href="../content/github-only-zerotruststrategyworkbook-cd80dc2b.html">ZeroTrustStrategyWorkbook</a> |  |</p>
+<h3 id="defender-workbooks">Defender Workbooks (15)</h3>
+<p><strong>In solution <a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/continuousdiagnostics&amp;mitigation-continuousdiagnostics&amp;mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.html">ContinuousDiagnostics&amp;Mitigation</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong> <code>RecordType == &quot;MicrosoftTeams&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.html">CybersecurityMaturityModelCertification(CMMC)2.0</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/dpdp-compliance.html">DPDP Compliance</a>:</strong> <code>ClientInfoString == &quot;Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client&quot;</code><br><code>ExternalAccess == &quot;True&quot;</code><br><code>Logon_Type != &quot;Owner&quot;</code><br><code>OfficeObjectId has &quot;.exe.&quot;</code><br><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>OfficeWorkload in &quot;AzureActiveDirectory,MicrosoftTeams&quot;</code><br><code>OfficeWorkload has_any &quot;Exchange,OneDrive&quot;</code><br><code>OfficeWorkload has_any &quot;OneDrive,SharePoint&quot;</code><br><code>Parameters contains &quot;ForwardTo&quot;</code><br><code>Parameters has &quot;Deleted Items&quot;</code><br><code>Parameters has &quot;Junk Email&quot;</code><br><code>RecordType in &quot;ExchangeAdmin,SharePointFileOperation&quot;</code><br><code>SourceRelativeUrl has &quot;Microsoft Teams Chat Files&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dpdp-compliance-digital-personal-data-protection-dpdp-compliance-preview-0cdcebee-a4a4-5aa2-b643-48c9265b188c-80160709.html">Digital Personal Data Protection (DPDP) Compliance (Preview)</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/gdpr-compliance-&amp;-data-security.html">GDPR Compliance &amp; Data Security</a>:</strong> <code>ClientInfoString == &quot;Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client&quot;</code><br><code>ExternalAccess == &quot;True&quot;</code><br><code>Logon_Type != &quot;Owner&quot;</code><br><code>OfficeObjectId has &quot;.exe.&quot;</code><br><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>OfficeWorkload in &quot;AzureActiveDirectory,MicrosoftTeams&quot;</code><br><code>OfficeWorkload has_any &quot;Exchange,OneDrive&quot;</code><br><code>OfficeWorkload has_any &quot;OneDrive,SharePoint&quot;</code><br><code>Parameters contains &quot;ForwardTo&quot;</code><br><code>Parameters has &quot;Deleted Items&quot;</code><br><code>Parameters has &quot;Junk Email&quot;</code><br><code>RecordType in &quot;ExchangeAdmin,SharePointFileOperation&quot;</code><br><code>SourceRelativeUrl has &quot;Microsoft Teams Chat Files&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/gdpr-compliance-&amp;-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.html">GDPR Compliance And Data Security (Preview)</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/global-secure-access.html">Global Secure Access</a>:</strong> <code>OfficeWorkload in &quot;Exchange,OneDrive,SPO/OneDrive,SharePoint,Teams&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/global-secure-access-enriched-microsoft-365-logs-workbook-9644d19f-1564-5c13-aa58-e18154a34367-d4d4eb8e.html">Enriched Microsoft 365 logs Workbook</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a>:</strong> <code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>RecordType == &quot;ExchangeAdmin&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.html">MaturityModelForEventLogManagementM2131</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoft-365.html">Microsoft 365</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-exchange-online-3fc2088e-d456-51f5-a736-1eec5e9d9ec0-740677c8.html">Exchange Online</a></td>
+  <td style="text-align:left"><code>ExternalAccess == &quot;True&quot;</code><br><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation in &quot;Add-MailboxPermission,MailboxLogin,Remove-MailboxPermission,Set-Mailbox,UpdateFolderPermissions&quot;</code><br><code>Operation contains &quot;HardDelete&quot;</code><br><code>UserType == &quot;Admin&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-office-365-12cdd514-b80a-5b86-84be-96d1770503e4-134cb1d2.html">Office 365</a></td>
+  <td style="text-align:left"><code>ExternalAccess == &quot;True&quot;</code><br><code>OfficeWorkload in &quot;Exchange,OneDrive,SharePoint&quot;</code><br><code>Operation in &quot;FileDownloaded,FileUploaded,MailboxLogin&quot;</code><br><code>Operation contains &quot;File&quot;</code><br><code>Operation contains &quot;Folder&quot;</code><br><code>Operation contains &quot;add&quot;</code><br><code>Operation contains &quot;create&quot;</code><br><code>Operation contains &quot;delete&quot;</code><br><code>Operation contains &quot;group&quot;</code><br><code>Operation contains &quot;update&quot;</code><br><code>Operation contains &quot;user&quot;</code><br><code>UserType == &quot;Admin&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-sharepoint-&amp;-onedrive-db284054-834a-5f59-bebf-e4e0cde1758d-c38c1d9b.html">SharePoint &amp; OneDrive</a></td>
+  <td style="text-align:left"><code>OfficeWorkload in &quot;OneDrive,SharePoint&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoftpurviewinsiderriskmanagement.html">MicrosoftPurviewInsiderRiskManagement</a>:</strong> <code>ClientIP has &quot;-&quot;</code><br><code>ClientIP has &quot;.&quot;</code><br><code>ClientIP has &quot;:&quot;</code><br><code>ClientIP has &quot;[&quot;</code><br><code>ClientInfoString == &quot;Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client&quot;</code><br><code>Logon_Type != &quot;Owner&quot;</code><br><code>OfficeObjectId has &quot;.exe.&quot;</code><br><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>OfficeWorkload in &quot;AzureActiveDirectory,MicrosoftTeams&quot;</code><br><code>OfficeWorkload has_any &quot;Exchange,OneDrive&quot;</code><br><code>Operation in &quot;MailboxLogin,MemberAdded&quot;</code><br><code>Operation in &quot;BotAddedToTeam,FileAccessed,FileDownloaded,FileUploaded,MemberRoleChanged,New-InboxRule,Set-AdminAuditLogConfig,TeamDeleted&quot;</code><br><code>Operation contains &quot;file&quot;</code><br><code>Parameters contains &quot;ForwardTo&quot;</code><br><code>Parameters contains &quot;ForwardingSmtpAddress&quot;</code><br><code>Parameters has &quot;Deleted Items&quot;</code><br><code>Parameters has &quot;Junk Email&quot;</code><br><code>RecordType in &quot;ExchangeAdmin,SharePointFileOperation&quot;</code><br><code>SourceRelativeUrl has &quot;Microsoft Teams Chat Files&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.html">Insider Risk Management</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/nistsp80053.html">NISTSP80053</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.html">NISTSP80053workbook</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/sox-it-compliance.html">SOX IT Compliance</a>:</strong> <code>Operation in &quot;AddFolderPermissions,AddedToGroup,GroupAdded,MemberAdded,MemberRemoved,MemberRoleChanged,ModifyFolderPermissions,PermissionLevelAdded,Remove-ConditionalAccessPolicy,Set-ConditionalAccessPolicy,SharingSet&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/sox-it-compliance-soxitcompliance-92992aac-b0c0-5748-9d46-9439c3d9a2b7-2062b30a.html">SOXITCompliance</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/teams.html">Teams</a>:</strong> <code>CommunicationType == &quot;Team&quot;</code><br><code>OfficeWorkload == &quot;MicrosoftTeams&quot;</code><br><code>Operation in &quot;AppInstalled,BotAddedToTeam,FileUploaded,MemberAdded,MemberRemoved,MemberRoleChanged,TeamDeleted,TeamsAdminAction&quot;</code><br><code>Operation contains &quot;Added&quot;</code><br><code>Operation contains &quot;Created&quot;</code><br><code>Operation contains &quot;Deleted&quot;</code><br><code>Operation contains &quot;Removed&quot;</code><br><code>RecordType == &quot;SharePointFileOperation&quot;</code><br><code>SourceRelativeUrl has &quot;Microsoft Teams Chat Files&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/teams-microsoft-teams-847ddd82-4cda-55f4-949f-7b7dd3069496-774e116a.html">Microsoft Teams</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/threatanalysis&amp;response.html">ThreatAnalysis&amp;Response</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/threatanalysis&amp;response-dynamic-threat-modeling-response-10651302-bb47-53a9-a6d8-ad6134d83582-5ac6388b.html">Dynamic Threat Modeling Response</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a>:</strong> <code>RecordType == &quot;MicrosoftTeams&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.html">ZeroTrust(TIC3.0)</a></td>
+</tr>
+</tbody>
+</table>
 <h2 id="parsers-using-this-table">Parsers Using This Table (2)</h2>
 <h3 id="asim-parsers-1-selection-criteria-recordtype-quotexchangeadminquot">ASIM Parsers (1) — Selection Criteria: <code>RecordType == &quot;ExchangeAdmin&quot;</code></h3>
 <table>
@@ -1647,8 +2042,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (50 criteria, 65 total references)</h2>
-<p>References by type: 1 connectors, 62 content items, 1 ASIM parsers, 1 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (50 criteria, 94 total references)</h2>
+<p>References by type: 1 connectors, 91 content items, 1 ASIM parsers, 1 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -1663,6 +2058,30 @@
 <tbody>
 <tr>
   <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>EventSource == &quot;SharePoint&quot;</code><br><code>OfficeWorkload has_any &quot;OneDrive,SharePoint&quot;</code><br><code>Operation has_any &quot;FileDownloaded&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>RecordType == &quot;MicrosoftTeams&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ClientInfoString == &quot;Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client&quot;</code><br><code>ExternalAccess == &quot;True&quot;</code><br><code>Logon_Type != &quot;Owner&quot;</code><br><code>OfficeObjectId has &quot;.exe.&quot;</code><br><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>OfficeWorkload in &quot;AzureActiveDirectory,MicrosoftTeams&quot;</code><br><code>OfficeWorkload has_any &quot;Exchange,OneDrive&quot;</code><br><code>OfficeWorkload has_any &quot;OneDrive,SharePoint&quot;</code><br><code>Parameters contains &quot;ForwardTo&quot;</code><br><code>Parameters has &quot;Deleted Items&quot;</code><br><code>Parameters has &quot;Junk Email&quot;</code><br><code>RecordType in &quot;ExchangeAdmin,SharePointFileOperation&quot;</code><br><code>SourceRelativeUrl has &quot;Microsoft Teams Chat Files&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
@@ -1680,37 +2099,101 @@
 <tr>
   <td style="text-align:left"><code>OfficeWorkload == &quot;MicrosoftTeams&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>OfficeWorkload == &quot;MicrosoftTeams&quot;</code><br><code>Operation == &quot;TeamDeleted&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation in &quot;New-InboxRule,Set-InboxRule,Set-Mailbox&quot;</code><br><code>Parameters has_any &quot;ForwardTo&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Operation in &quot;Add-MailboxFolderPermission,Add-MailboxPermission,New-InboxRule,New-ManagementRoleAssignment,Set-InboxRule,Set-Mailbox,Set-TransportRule&quot;</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Operation == &quot;New-InboxRule&quot;</code><br><code>Parameters has &quot;DeleteMessage&quot;</code><br><code>Parameters has &quot;Deleted Items&quot;</code><br><code>Parameters has &quot;Junk Email&quot;</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>EventSource == &quot;SharePoint&quot;</code><br><code>OfficeWorkload has_any &quot;OneDrive,SharePoint&quot;</code><br><code>Operation has_any &quot;FileDownloaded&quot;</code></td>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation == &quot;Set-AdminAuditLogConfig&quot;</code><br><code>UserType in &quot;Admin,DcAdmin&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;MicrosoftTeams&quot;</code><br><code>Operation in &quot;FileAccessed,FileUploaded&quot;</code><br><code>Operation in &quot;MemberAdded,MemberRemoved&quot;</code><br><code>RecordType == &quot;SharePointFileOperation&quot;</code><br><code>SourceRelativeUrl has &quot;Microsoft Teams Chat Files&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation == &quot;MailItemsAccessed&quot;</code><br><code>ResultStatus == &quot;Succeeded&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation == &quot;New-InboxRule&quot;</code><br><code>Parameters has &quot;DeleteMessage&quot;</code><br><code>Parameters has &quot;Deleted Items&quot;</code><br><code>Parameters has &quot;Junk Email&quot;</code><br><code>ResultStatus in &quot;Succeeded,True&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ClientIP has &quot;.&quot;</code><br><code>ClientIP has &quot;[&quot;</code><br><code>RecordType == &quot;ExchangeAdmin&quot;</code><br><code>UserType in &quot;Admin,DcAdmin&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Operation contains &quot;download&quot;</code><br><code>Operation contains &quot;upload&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;SharePoint&quot;</code><br><code>Operation == &quot;FileUploaded&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;SharePoint&quot;</code><br><code>Operation == &quot;FileDownloaded&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1734,7 +2217,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>RecordType == &quot;MicrosoftTeams&quot;</code></td>
+  <td style="text-align:left"><code>OfficeWorkload in &quot;Exchange,OneDrive,SPO/OneDrive,SharePoint,Teams&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1742,7 +2225,55 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ClientInfoString == &quot;Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client&quot;</code><br><code>ExternalAccess == &quot;True&quot;</code><br><code>Logon_Type != &quot;Owner&quot;</code><br><code>OfficeObjectId has &quot;.exe.&quot;</code><br><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>OfficeWorkload in &quot;AzureActiveDirectory,MicrosoftTeams&quot;</code><br><code>OfficeWorkload has_any &quot;Exchange,OneDrive&quot;</code><br><code>OfficeWorkload has_any &quot;OneDrive,SharePoint&quot;</code><br><code>Parameters contains &quot;ForwardTo&quot;</code><br><code>Parameters has &quot;Deleted Items&quot;</code><br><code>Parameters has &quot;Junk Email&quot;</code><br><code>RecordType in &quot;ExchangeAdmin,SharePointFileOperation&quot;</code><br><code>SourceRelativeUrl has &quot;Microsoft Teams Chat Files&quot;</code></td>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>RecordType == &quot;ExchangeAdmin&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ExternalAccess == &quot;True&quot;</code><br><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation in &quot;Add-MailboxPermission,MailboxLogin,Remove-MailboxPermission,Set-Mailbox,UpdateFolderPermissions&quot;</code><br><code>Operation contains &quot;HardDelete&quot;</code><br><code>UserType == &quot;Admin&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ExternalAccess == &quot;True&quot;</code><br><code>OfficeWorkload in &quot;Exchange,OneDrive,SharePoint&quot;</code><br><code>Operation in &quot;FileDownloaded,FileUploaded,MailboxLogin&quot;</code><br><code>Operation contains &quot;File&quot;</code><br><code>Operation contains &quot;Folder&quot;</code><br><code>Operation contains &quot;add&quot;</code><br><code>Operation contains &quot;create&quot;</code><br><code>Operation contains &quot;delete&quot;</code><br><code>Operation contains &quot;group&quot;</code><br><code>Operation contains &quot;update&quot;</code><br><code>Operation contains &quot;user&quot;</code><br><code>UserType == &quot;Admin&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OfficeWorkload in &quot;OneDrive,SharePoint&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ClientIP has &quot;-&quot;</code><br><code>ClientIP has &quot;.&quot;</code><br><code>ClientIP has &quot;:&quot;</code><br><code>ClientIP has &quot;[&quot;</code><br><code>ClientInfoString == &quot;Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client&quot;</code><br><code>Logon_Type != &quot;Owner&quot;</code><br><code>OfficeObjectId has &quot;.exe.&quot;</code><br><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>OfficeWorkload in &quot;AzureActiveDirectory,MicrosoftTeams&quot;</code><br><code>OfficeWorkload has_any &quot;Exchange,OneDrive&quot;</code><br><code>Operation in &quot;MailboxLogin,MemberAdded&quot;</code><br><code>Operation in &quot;BotAddedToTeam,FileAccessed,FileDownloaded,FileUploaded,MemberRoleChanged,New-InboxRule,Set-AdminAuditLogConfig,TeamDeleted&quot;</code><br><code>Operation contains &quot;file&quot;</code><br><code>Parameters contains &quot;ForwardTo&quot;</code><br><code>Parameters contains &quot;ForwardingSmtpAddress&quot;</code><br><code>Parameters has &quot;Deleted Items&quot;</code><br><code>Parameters has &quot;Junk Email&quot;</code><br><code>RecordType in &quot;ExchangeAdmin,SharePointFileOperation&quot;</code><br><code>SourceRelativeUrl has &quot;Microsoft Teams Chat Files&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Operation in &quot;AddFolderPermissions,AddedToGroup,GroupAdded,MemberAdded,MemberRemoved,MemberRoleChanged,ModifyFolderPermissions,PermissionLevelAdded,Remove-ConditionalAccessPolicy,Set-ConditionalAccessPolicy,SharingSet&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>CommunicationType == &quot;Team&quot;</code><br><code>OfficeWorkload == &quot;MicrosoftTeams&quot;</code><br><code>Operation in &quot;AppInstalled,BotAddedToTeam,FileUploaded,MemberAdded,MemberRemoved,MemberRoleChanged,TeamDeleted,TeamsAdminAction&quot;</code><br><code>Operation contains &quot;Added&quot;</code><br><code>Operation contains &quot;Created&quot;</code><br><code>Operation contains &quot;Deleted&quot;</code><br><code>Operation contains &quot;Removed&quot;</code><br><code>RecordType == &quot;SharePointFileOperation&quot;</code><br><code>SourceRelativeUrl has &quot;Microsoft Teams Chat Files&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1758,79 +2289,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Operation == &quot;New-InboxRule&quot;</code><br><code>Parameters has &quot;DeleteMessage&quot;</code><br><code>Parameters has &quot;Deleted Items&quot;</code><br><code>Parameters has &quot;Junk Email&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation == &quot;Set-AdminAuditLogConfig&quot;</code><br><code>UserType in &quot;Admin,DcAdmin&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OfficeWorkload == &quot;MicrosoftTeams&quot;</code><br><code>Operation in &quot;FileAccessed,FileUploaded&quot;</code><br><code>Operation in &quot;MemberAdded,MemberRemoved&quot;</code><br><code>RecordType == &quot;SharePointFileOperation&quot;</code><br><code>SourceRelativeUrl has &quot;Microsoft Teams Chat Files&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation == &quot;MailItemsAccessed&quot;</code><br><code>ResultStatus == &quot;Succeeded&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation == &quot;New-InboxRule&quot;</code><br><code>Parameters has &quot;DeleteMessage&quot;</code><br><code>Parameters has &quot;Deleted Items&quot;</code><br><code>Parameters has &quot;Junk Email&quot;</code><br><code>ResultStatus in &quot;Succeeded,True&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ClientIP has &quot;.&quot;</code><br><code>ClientIP has &quot;[&quot;</code><br><code>RecordType == &quot;ExchangeAdmin&quot;</code><br><code>UserType in &quot;Admin,DcAdmin&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Operation contains &quot;download&quot;</code><br><code>Operation contains &quot;upload&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OfficeWorkload == &quot;SharePoint&quot;</code><br><code>Operation == &quot;FileUploaded&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>OfficeWorkload == &quot;SharePoint&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OfficeWorkload == &quot;SharePoint&quot;</code><br><code>Operation == &quot;FileDownloaded&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1990,71 +2449,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>OfficeWorkload in &quot;Exchange,OneDrive,SPO/OneDrive,SharePoint,Teams&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>RecordType == &quot;ExchangeAdmin&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ExternalAccess == &quot;True&quot;</code><br><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>Operation in &quot;Add-MailboxPermission,MailboxLogin,Remove-MailboxPermission,Set-Mailbox,UpdateFolderPermissions&quot;</code><br><code>Operation contains &quot;HardDelete&quot;</code><br><code>UserType == &quot;Admin&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ExternalAccess == &quot;True&quot;</code><br><code>OfficeWorkload in &quot;Exchange,OneDrive,SharePoint&quot;</code><br><code>Operation in &quot;FileDownloaded,FileUploaded,MailboxLogin&quot;</code><br><code>Operation contains &quot;File&quot;</code><br><code>Operation contains &quot;Folder&quot;</code><br><code>Operation contains &quot;add&quot;</code><br><code>Operation contains &quot;create&quot;</code><br><code>Operation contains &quot;delete&quot;</code><br><code>Operation contains &quot;group&quot;</code><br><code>Operation contains &quot;update&quot;</code><br><code>Operation contains &quot;user&quot;</code><br><code>UserType == &quot;Admin&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OfficeWorkload in &quot;OneDrive,SharePoint&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ClientIP has &quot;-&quot;</code><br><code>ClientIP has &quot;.&quot;</code><br><code>ClientIP has &quot;:&quot;</code><br><code>ClientIP has &quot;[&quot;</code><br><code>ClientInfoString == &quot;Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client&quot;</code><br><code>Logon_Type != &quot;Owner&quot;</code><br><code>OfficeObjectId has &quot;.exe.&quot;</code><br><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>OfficeWorkload in &quot;AzureActiveDirectory,MicrosoftTeams&quot;</code><br><code>OfficeWorkload has_any &quot;Exchange,OneDrive&quot;</code><br><code>Operation in &quot;MailboxLogin,MemberAdded&quot;</code><br><code>Operation in &quot;BotAddedToTeam,FileAccessed,FileDownloaded,FileUploaded,MemberRoleChanged,New-InboxRule,Set-AdminAuditLogConfig,TeamDeleted&quot;</code><br><code>Operation contains &quot;file&quot;</code><br><code>Parameters contains &quot;ForwardTo&quot;</code><br><code>Parameters contains &quot;ForwardingSmtpAddress&quot;</code><br><code>Parameters has &quot;Deleted Items&quot;</code><br><code>Parameters has &quot;Junk Email&quot;</code><br><code>RecordType in &quot;ExchangeAdmin,SharePointFileOperation&quot;</code><br><code>SourceRelativeUrl has &quot;Microsoft Teams Chat Files&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>Operation in &quot;New-InboxRule,Set-Mailbox&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Operation in &quot;AddFolderPermissions,AddedToGroup,GroupAdded,MemberAdded,MemberRemoved,MemberRoleChanged,ModifyFolderPermissions,PermissionLevelAdded,Remove-ConditionalAccessPolicy,Set-ConditionalAccessPolicy,SharingSet&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>CommunicationType == &quot;Team&quot;</code><br><code>OfficeWorkload == &quot;MicrosoftTeams&quot;</code><br><code>Operation in &quot;AppInstalled,BotAddedToTeam,FileUploaded,MemberAdded,MemberRemoved,MemberRoleChanged,TeamDeleted,TeamsAdminAction&quot;</code><br><code>Operation contains &quot;Added&quot;</code><br><code>Operation contains &quot;Created&quot;</code><br><code>Operation contains &quot;Deleted&quot;</code><br><code>Operation contains &quot;Removed&quot;</code><br><code>RecordType == &quot;SharePointFileOperation&quot;</code><br><code>SourceRelativeUrl has &quot;Microsoft Teams Chat Files&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2064,10 +2459,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>1</strong></td>
-  <td style="text-align:center"><strong>62</strong></td>
+  <td style="text-align:center"><strong>91</strong></td>
   <td style="text-align:center"><strong>1</strong></td>
   <td style="text-align:center"><strong>1</strong></td>
-  <td style="text-align:center"><strong>65</strong></td>
+  <td style="text-align:center"><strong>94</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2087,34 +2482,34 @@
 <tr>
   <td style="text-align:left"><code>has .</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has [</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has -</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has :</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2134,10 +2529,10 @@
 <tr>
   <td style="text-align:left"><code>Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>7</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2155,6 +2550,14 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><code>Team</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>GroupChat</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -2164,14 +2567,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>OneonOne</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Team</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2196,10 +2591,10 @@
 <tr>
   <td style="text-align:left"><code>SharePoint</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2219,10 +2614,10 @@
 <tr>
   <td style="text-align:left"><code>True</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">8</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>8</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2242,10 +2637,10 @@
 <tr>
   <td style="text-align:left"><code>!= Owner</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>7</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2265,10 +2660,10 @@
 <tr>
   <td style="text-align:left"><code>has .exe.</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>7</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2288,21 +2683,45 @@
 <tr>
   <td style="text-align:left"><code>Exchange</code></td>
   <td style="text-align:center">1</td>
+  <td style="text-align:center">34</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>35</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>MicrosoftTeams</code></td>
+  <td style="text-align:center">1</td>
   <td style="text-align:center">21</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>22</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>MicrosoftTeams</code></td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:left"><code>has_any OneDrive</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">14</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>15</strong></td>
+  <td style="text-align:center"><strong>14</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>SharePoint</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">11</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>12</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any SharePoint</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">8</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>8</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OneDrive</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
@@ -2310,7 +2729,7 @@
   <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>has_any OneDrive</code></td>
+  <td style="text-align:left"><code>AzureActiveDirectory</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
@@ -2318,52 +2737,28 @@
   <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>OneDrive</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any SharePoint</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>AzureActiveDirectory</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>has_any Exchange</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>SPO/OneDrive</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Teams</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2383,13 +2778,45 @@
 <tr>
   <td style="text-align:left"><code>FileUploaded</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">14</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>14</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>New-InboxRule</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">13</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>13</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>MemberAdded</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">12</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>12</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>FileDownloaded</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">10</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>10</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Set-Mailbox</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">9</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>9</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>New-InboxRule</code></td>
+  <td style="text-align:left"><code>MemberRemoved</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">8</td>
   <td style="text-align:center">-</td>
@@ -2397,7 +2824,7 @@
   <td style="text-align:center"><strong>8</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>MemberAdded</code></td>
+  <td style="text-align:left"><code>MemberRoleChanged</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">8</td>
   <td style="text-align:center">-</td>
@@ -2405,7 +2832,15 @@
   <td style="text-align:center"><strong>8</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>FileDownloaded</code></td>
+  <td style="text-align:left"><code>MailboxLogin</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">8</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>8</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>TeamDeleted</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
@@ -2413,7 +2848,7 @@
   <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Set-Mailbox</code></td>
+  <td style="text-align:left"><code>FileAccessed</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
@@ -2421,340 +2856,300 @@
   <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>MemberRemoved</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>MemberRoleChanged</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>MailboxLogin</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>FileAccessed</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>TeamDeleted</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>Set-InboxRule</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Add-MailboxPermission</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>BotAddedToTeam</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Set-AdminAuditLogConfig</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Set-AdminAuditLogConfig</code></td>
+  <td style="text-align:left"><code>has_any FileDownloaded</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>MailItemsAccessed</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Add-MailboxFolderPermission</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>New-ManagementRoleAssignment</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Set-TransportRule</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any FileDownloaded</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>AppInstalled</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>TeamsAdminAction</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains download</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>contains download</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>contains upload</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Remove-MailboxPermission</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>UpdateFolderPermissions</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains HardDelete</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains File</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains Folder</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains add</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains create</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains delete</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains group</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains update</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains user</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains file</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>AddFolderPermissions</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>AddedToGroup</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>GroupAdded</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>ModifyFolderPermissions</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>PermissionLevelAdded</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Remove-ConditionalAccessPolicy</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Set-ConditionalAccessPolicy</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>SharingSet</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains Added</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains Created</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains Deleted</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains Removed</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2774,21 +3169,29 @@
 <tr>
   <td style="text-align:left"><code>has Deleted Items</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">6</td>
+  <td style="text-align:center">11</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
+  <td style="text-align:center"><strong>11</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has Junk Email</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">6</td>
+  <td style="text-align:center">11</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
+  <td style="text-align:center"><strong>11</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains ForwardTo</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">8</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>8</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has DeleteMessage</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
@@ -2796,28 +3199,20 @@
   <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>has DeleteMessage</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>has_any ForwardTo</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains ForwardingSmtpAddress</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>contains RedirectTo</code></td>
@@ -2845,26 +3240,26 @@
 <tr>
   <td style="text-align:left"><code>SharePointFileOperation</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">11</td>
+  <td style="text-align:center">16</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>11</strong></td>
+  <td style="text-align:center"><strong>16</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>ExchangeAdmin</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">8</td>
+  <td style="text-align:center">13</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">1</td>
-  <td style="text-align:center"><strong>10</strong></td>
+  <td style="text-align:center"><strong>15</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>MicrosoftTeams</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2884,18 +3279,18 @@
 <tr>
   <td style="text-align:left"><code>Succeeded</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>True</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2915,10 +3310,10 @@
 <tr>
   <td style="text-align:left"><code>has Microsoft Teams Chat Files</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">7</td>
+  <td style="text-align:center">12</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>7</strong></td>
+  <td style="text-align:center"><strong>12</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2961,18 +3356,18 @@
 <tr>
   <td style="text-align:left"><code>Admin</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">9</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>9</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>DcAdmin</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 </tbody>
 </table>

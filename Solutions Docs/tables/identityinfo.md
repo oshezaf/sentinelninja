@@ -123,7 +123,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (78)
+## Content Items Using This Table (95)
 
 ### Analytic Rules (19)
 
@@ -190,6 +190,44 @@ This table is used by the following solutions:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [Suspicious VM Instance Creation Activity Detected](../content/github-only-suspicious-vm-instance-creation-activity-detected-1cc0ba27-c5ca-411a-a779-fbc89e26be83-597f094d.md) |  |
+
+### Defender Custom Detections (11)
+
+**In solution [Azure Activity](../solutions/azure-activity.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Suspicious granting of permissions to an account](../content/azure-activity-suspicious-granting-of-permissions-to-an-account-xdr-b2c15736-b9eb-4dae-8b02-3016b6a45a32-ff6c141e.md) |  |
+
+**In solution [Business Email Compromise - Financial Fraud](../solutions/business-email-compromise-financial-fraud.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Authentication Method Changed for Privileged Account](../content/business-email-compromise-financial-fraud-authentication-method-changed-for-privileged-account-xdr-feb0a2fb-ae75-4343-8cbc-ed545f1da289-cc093a8c.md) |  |
+| [Privileged Account Permissions Changed](../content/business-email-compromise-financial-fraud-privileged-account-permissions-changed-xdr-0433c8a3-9aa6-4577-beef-2ea23be41137-6203dd8f.md) |  |
+
+**In solution [Microsoft Entra ID](../solutions/microsoft-entra-id.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Authentication Methods Changed for Privileged Account](../content/microsoft-entra-id-authentication-methods-changed-for-privileged-account-xdr-694c91ee-d606-4ba9-928e-405a2dd0ff0f-1c21c897.md) |  |
+| [MFA Rejected by User](../content/microsoft-entra-id-mfa-rejected-by-user-xdr-d99cf5c3-d660-436c-895b-8a8f8448da23-f016b2d4.md) |  |
+| [Privileged Accounts - Sign in Failure Spikes](../content/microsoft-entra-id-privileged-accounts-sign-in-failure-spikes-xdr-34c5aff9-a8c2-4601-9654-c7e46342d03b-bfcad647.md) |  |
+| [Successful logon from IP and failure from a different IP](../content/microsoft-entra-id-successful-logon-from-ip-and-failure-from-a-different-ip-xdr-02ef8d7e-fc3a-4d86-a457-650fa571d8d2-1048ba46.md) |  |
+| [User Accounts - Sign in Failure due to CA Spikes](../content/microsoft-entra-id-user-accounts-sign-in-failure-due-to-ca-spikes-xdr-3a9d5ede-2b9d-43a2-acc4-d272321ff77c-bf4a0641.md) |  |
+
+**In solution [Microsoft Entra ID Protection](../solutions/microsoft-entra-id-protection.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Correlate Unfamiliar sign-in properties & atypical travel alerts](../content/microsoft-entra-id-protection-correlate-unfamiliar-sign-in-properties-&-atypical-travel-alerts-xdr-a3df4a32-4805-4c6d-8699-f3c888af2f67-da6fe0c1.md) |  |
+
+**In solution [Multi Cloud Attack Coverage Essentials - Resource Abuse](../solutions/multi-cloud-attack-coverage-essentials-resource-abuse.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Successful AWS Console Login from IP Address Observed Conducting Password Spray](../content/multi-cloud-attack-coverage-essentials-resource-abuse-successful-aws-console-login-from-ip-address-o-xdr-188db479-d50a-4a9c-a041-644bae347d1f-99ebcf3c.md) |  |
+| [Suspicious AWS console logins by credential access alerts](../content/multi-cloud-attack-coverage-essentials-resource-abuse-suspicious-aws-console-logins-by-credential-ac-xdr-b51fe620-62ad-4ed2-9d40-5c97c0a8231f-30595d8f.md) |  |
 
 ### Hunting Queries (44)
 
@@ -344,37 +382,75 @@ This table is used by the following solutions:
 | [User_Analytics_Workbook](../content/github-only-user-analytics-workbook-b95f3e5a.md) |  |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
 
-## Selection Criteria Summary (3 criteria, 4 total references)
+### Defender Workbooks (6)
 
-References by type: 0 connectors, 4 content items, 0 ASIM parsers, 0 other parsers.
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
+
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):** `State == "Failed"`
+
+| Content Item |
+|:-------------|
+| [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `AssignedRoles contains "Admin"`<br>`AssignedRoles contains "admin"`<br>`AssignedRoles contains "contributor"`<br>`AssignedRoles contains "owner"`
+
+| Content Item |
+|:-------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
+
+**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):** `BlastRadius == "High"`
+
+| Content Item |
+|:-------------|
+| [Insider Risk Management](../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.md) |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |  |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
+
+## Selection Criteria Summary (3 criteria, 7 total references)
+
+References by type: 0 connectors, 7 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `BlastRadius == "High"` | - | 2 | - | - | **2** |
-| `State == "Failed"` | - | 1 | - | - | **1** |
-| `AssignedRoles contains "Admin"`<br>`AssignedRoles contains "admin"`<br>`AssignedRoles contains "contributor"`<br>`AssignedRoles contains "owner"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **4** | **0** | **0** | **4** |
+| `BlastRadius == "High"` | - | 3 | - | - | **3** |
+| `State == "Failed"` | - | 2 | - | - | **2** |
+| `AssignedRoles contains "Admin"`<br>`AssignedRoles contains "admin"`<br>`AssignedRoles contains "contributor"`<br>`AssignedRoles contains "owner"` | - | 2 | - | - | **2** |
+| **Total** | **0** | **7** | **0** | **0** | **7** |
 
 ### AssignedRoles
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `contains Admin` | - | 1 | - | - | **1** |
-| `contains admin` | - | 1 | - | - | **1** |
-| `contains contributor` | - | 1 | - | - | **1** |
-| `contains owner` | - | 1 | - | - | **1** |
+| `contains Admin` | - | 2 | - | - | **2** |
+| `contains admin` | - | 2 | - | - | **2** |
+| `contains contributor` | - | 2 | - | - | **2** |
+| `contains owner` | - | 2 | - | - | **2** |
 
 ### BlastRadius
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `High` | - | 2 | - | - | **2** |
+| `High` | - | 3 | - | - | **3** |
 
 ### State
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Failed` | - | 1 | - | - | **1** |
+| `Failed` | - | 2 | - | - | **2** |
 
 ---
 

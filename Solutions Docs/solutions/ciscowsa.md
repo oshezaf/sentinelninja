@@ -64,17 +64,19 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Cisco Web Security Appliance](../connectors/ciscowsa.md) | Analytics, Hunting, Workbooks |
+| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Cisco Web Security Appliance](../connectors/ciscowsa.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **23 content item(s)**:
+This solution includes **35 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 11 |
+| Custom Detection | 11 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -92,6 +94,22 @@ This solution includes **23 content item(s)**:
 | [Cisco WSA - Unexpected file type](../content/ciscowsa-cisco-wsa-unexpected-file-type-8e9d1f70-d529-4598-9d3e-5dd5164d1d02-7ddbfd79.md) | Medium | InitialAccess | [`Syslog`](../tables/syslog.md) |
 | [Cisco WSA - Unexpected uploads](../content/ciscowsa-cisco-wsa-unexpected-uploads-32c460ad-2d40-43e9-8ead-5cdd1d7a3163-56bd9766.md) | High | Exfiltration | [`Syslog`](../tables/syslog.md) |
 | [Cisco WSA - Unscannable file or scan error](../content/ciscowsa-cisco-wsa-unscannable-file-or-scan-error-9b61a945-ebcb-4245-b6e4-51f3addb5248-11903546.md) | Medium | InitialAccess | [`Syslog`](../tables/syslog.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Cisco WSA - Access to unwanted site](../content/ciscowsa-cisco-wsa-access-to-unwanted-site-xdr-38029e86-030c-46c4-8a91-a2be7c74d74c-efbdea7b.md) | 'Detects when users attempting to access sites from high risk category.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Cisco WSA - Internet access from public IP](../content/ciscowsa-cisco-wsa-internet-access-from-public-ip-xdr-4250b050-e1c6-4926-af04-9484bbd7e94f-fd17392c.md) | 'Detects internet access from public IP.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Cisco WSA - Multiple attempts to download unwanted file](../content/ciscowsa-cisco-wsa-multiple-attempts-to-download-unwanted-file-xdr-46b6c6fc-2c1a-4270-be10-9d444d83f027-44b4b787.md) | 'Detects when multiple attempts to download unwanted file occur.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Cisco WSA - Multiple errors to URL](../content/ciscowsa-cisco-wsa-multiple-errors-to-url-xdr-1db49647-435c-41ad-bf8c-7130ba75429d-f972cb5d.md) | 'Detects multiple connection errors to URL.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Cisco WSA - Multiple errors to resource from risky category](../content/ciscowsa-cisco-wsa-multiple-errors-to-resource-from-risky-category-xdr-ebf9db0c-ba7b-4249-b9ec-50a05fa7c7c9-447cef1f.md) | 'Detects multiple connection errors to resource from risky category.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Cisco WSA - Multiple infected files](../content/ciscowsa-cisco-wsa-multiple-infected-files-xdr-93186e3d-5dc2-4a00-a993-fa1448db8734-b58c1949.md) | 'Detects multiple infected files on same source.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Cisco WSA - Suspected protocol abuse](../content/ciscowsa-cisco-wsa-suspected-protocol-abuse-xdr-6f756792-4888-48a5-97cf-40d9430dc932-90947aed.md) | 'Detects possible protocol abuse.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Cisco WSA - Unexpected URL](../content/ciscowsa-cisco-wsa-unexpected-url-xdr-010644fd-2830-4451-9e0e-606cc192f2e7-9c4f8a2a.md) | 'Detects unexpected URL.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Cisco WSA - Unexpected file type](../content/ciscowsa-cisco-wsa-unexpected-file-type-xdr-8e9d1f70-d529-4598-9d3e-5dd5164d1d02-225d4c2d.md) | 'Detects unexpected file type.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Cisco WSA - Unexpected uploads](../content/ciscowsa-cisco-wsa-unexpected-uploads-xdr-32c460ad-2d40-43e9-8ead-5cdd1d7a3163-4dcdd435.md) | 'Detects unexpected file uploads.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Cisco WSA - Unscannable file or scan error](../content/ciscowsa-cisco-wsa-unscannable-file-or-scan-error-xdr-9b61a945-ebcb-4245-b6e4-51f3addb5248-79d2abb7.md) | 'Detects unscanned downloaded file.' | [`Syslog`](../tables/syslog.md) *(read)* |
 
 ### Hunting Queries
 
@@ -113,6 +131,12 @@ This solution includes **23 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [CiscoWSA](../content/ciscowsa-ciscowsa-ad840075.md) | [`Syslog`](../tables/syslog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [CiscoWSA](../content/ciscowsa-ciscowsa-3f0df5f7-4465-5265-b473-3cf4b89322c4-73064a18.md) | - | [`Syslog`](../tables/syslog.md) *(read)* |
 
 ### Parsers
 

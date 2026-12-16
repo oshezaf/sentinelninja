@@ -65,18 +65,20 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md) (dependency), [Common Event Format (CEF) via AMA](../connectors/cefama.md) (dependency), [[Deprecated] Palo Alto Networks (Firewall) via AMA](../connectors/paloaltonetworksama.md), [[Deprecated] Palo Alto Networks (Firewall) via Legacy Agent](../connectors/paloaltonetworks.md) | Analytics, Hunting, Workbooks |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md) (dependency), [Common Event Format (CEF) via AMA](../connectors/cefama.md) (dependency), [[Deprecated] Palo Alto Networks (Firewall) via AMA](../connectors/paloaltonetworksama.md), [[Deprecated] Palo Alto Networks (Firewall) via Legacy Agent](../connectors/paloaltonetworks.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **16 content item(s)**:
+This solution includes **23 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Playbooks | 7 |
 | Analytic Rules | 5 |
+| Custom Detection | 5 |
 | Hunting Queries | 2 |
 | Workbooks | 2 |
+| Defender Workbook | 2 |
 
 ### Analytic Rules
 
@@ -87,6 +89,16 @@ This solution includes **16 content item(s)**:
 | [Palo Alto - possible nmap scan on with top 100 option](../content/paloalto-pan-os-palo-alto-possible-nmap-scan-on-with-top-100-option-4d61bb9a-7f6d-45b1-ac0e-517e2a92f6fd-008533ce.md) | Medium | Reconnaissance | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 | [Palo Alto - potential beaconing detected](../content/paloalto-pan-os-palo-alto-potential-beaconing-detected-f0be259a-34ac-4946-aa15-ca2b115d5feb-7815de87.md) | Low | CommandAndControl | [`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`fluentbit_CL`](../tables/fluentbit-cl.md) |
 | [Palo Alto Threat signatures from Unusual IP addresses](../content/paloalto-pan-os-palo-alto-threat-signatures-from-unusual-ip-addresses-89a86f70-615f-4a79-9621-6f68c50f365f-44162468.md) | Medium | Discovery, Exfiltration, CommandAndControl | [`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`fluentbit_CL`](../tables/fluentbit-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Microsoft COVID-19 file hash indicator matches](../content/paloalto-pan-os-microsoft-covid-19-file-hash-indicator-matches-xdr-2be4ef67-a93f-4d8a-981a-88158cb73abd-d2dabba5.md) | Identifies a match in CommonSecurityLog Event data from any FileHash published in the Microsoft COVI... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Palo Alto - possible internal to external port scanning](../content/paloalto-pan-os-palo-alto-possible-internal-to-external-port-scanning-xdr-5b72f527-e3f6-4a00-9908-8e4fee14da9f-e01b978e.md) | 'Identifies a list of internal Source IPs (10.x.x.x Hosts) that have triggered 10 or more non-gracef... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Palo Alto - possible nmap scan on with top 100 option](../content/paloalto-pan-os-palo-alto-possible-nmap-scan-on-with-top-100-option-xdr-4d61bb9a-7f6d-45b1-ac0e-517e2a92f6fd-d1a3654b.md) | 'Detect possible execution of Nmap top 100 option. This detection will detect scanning of 90% of Top... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Palo Alto - potential beaconing detected](../content/paloalto-pan-os-palo-alto-potential-beaconing-detected-xdr-f0be259a-34ac-4946-aa15-ca2b115d5feb-f816ee0f.md) | Identifies beaconing patterns from Palo Alto Network traffic logs based on recurrent timedelta patte... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Palo Alto Threat signatures from Unusual IP addresses](../content/paloalto-pan-os-palo-alto-threat-signatures-from-unusual-ip-addresses-xdr-89a86f70-615f-4a79-9621-6f68c50f365f-a665a3ea.md) | 'Identifies Palo Alto Threat signatures from unusual IP addresses which are not historically seen. T... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Hunting Queries
 
@@ -101,6 +113,13 @@ This solution includes **16 content item(s)**:
 |:-----|:------------|
 | [PaloAltoNetworkThreat](../content/paloalto-pan-os-paloaltonetworkthreat-4d4c5438.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 | [PaloAltoOverview](../content/paloalto-pan-os-paloaltooverview-9f519554.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Palo Alto Network Threat](../content/paloalto-pan-os-palo-alto-network-threat-2347398d-dbfd-5cbb-bcec-3f89ff9246bb-15d0c863.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Palo Alto overview](../content/paloalto-pan-os-palo-alto-overview-c3eaca0b-63ec-598f-9c2d-e999a82095ed-5d259cd9.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Playbooks
 

@@ -14,6 +14,17 @@ Once a new Microsoft Sentinel incident is created, this playbook gets triggered 
 | **Solution** | [Rapid7InsightVM](../solutions/rapid7insightvm.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Rapid7InsightVM/Playbooks/Playbooks/Rapid7InsightVM-EnrichIncidentWithAssetInfo/azuredeploy.json) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Logic App Connectors
 
 This playbook uses **2** Logic App connectors / built-in actions:

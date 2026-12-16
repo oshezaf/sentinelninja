@@ -55,7 +55,7 @@ This solution uses **2 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`MimecastDLP_CL`](../tables/mimecastdlp-cl.md) 🔶 | [Mimecast Secure Email Gateway](../connectors/mimecastsiemapi.md) | Analytics |
+| [`MimecastDLP_CL`](../tables/mimecastdlp-cl.md) 🔶 | [Mimecast Secure Email Gateway](../connectors/mimecastsiemapi.md) | Analytics, Workbooks |
 | [`MimecastSIEM_CL`](../tables/mimecastsiem-cl.md) 🔶 | [Mimecast Secure Email Gateway](../connectors/mimecastsiemapi.md) | Analytics, Workbooks |
 
 
@@ -88,7 +88,7 @@ This solution includes **10 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [MimecastSEGworkbook](../content/mimecastseg-mimecastsegworkbook-d46e4786.md) | [`MimecastSIEM_CL`](../tables/mimecastsiem-cl.md) |
+| [MimecastSEGworkbook](../content/mimecastseg-mimecastsegworkbook-d46e4786.md) | [`MimecastDLP_CL`](../tables/mimecastdlp-cl.md)<br>[`MimecastSIEM_CL`](../tables/mimecastsiem-cl.md) |
 
 ## Release Notes
 

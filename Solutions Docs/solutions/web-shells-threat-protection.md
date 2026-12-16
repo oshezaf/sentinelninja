@@ -65,26 +65,29 @@ This solution queries **4 table(s)** from its content items:
 | Table | Used By Content |
 |-------|----------------|
 | [`AzureDiagnostics`](../tables/azurediagnostics.md) | Hunting |
-| [`DeviceFileEvents`](../tables/devicefileevents.md) | Analytics, Hunting |
-| [`SecurityEvent`](../tables/securityevent.md) | Analytics |
-| [`W3CIISLog`](../tables/w3ciislog.md) | Analytics, Hunting |
+| [`DeviceFileEvents`](../tables/devicefileevents.md) | Analytics, Custom Detection, Hunting |
+| [`SecurityEvent`](../tables/securityevent.md) | Analytics, Custom Detection |
+| [`W3CIISLog`](../tables/w3ciislog.md) | Analytics, Custom Detection, Hunting |
 
 ### Internal Tables
 
-The following **1 table(s)** are used internally by this solution's content items:
+The following **3 table(s)** are used internally by this solution's content items:
 
 | Table | Used By Content |
 |-------|----------------|
+| [`AlertEvidence`](../tables/alertevidence.md) | Custom Detection |
+| [`AlertInfo`](../tables/alertinfo.md) | Custom Detection |
 | [`SecurityAlert`](../tables/securityalert.md) | Analytics |
 
 ## Content Items
 
-This solution includes **9 content item(s)**:
+This solution includes **12 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Hunting Queries | 6 |
 | Analytic Rules | 3 |
+| Custom Detection | 3 |
 
 ### Analytic Rules
 
@@ -93,6 +96,14 @@ This solution includes **9 content item(s)**:
 | [Identify SysAid Server web shell creation](../content/web-shells-threat-protection-identify-sysaid-server-web-shell-creation-50eb4cbd-188f-44f4-b964-bab84dcdec10-5faaa2d1.md) | High | InitialAccess | [`DeviceFileEvents`](../tables/devicefileevents.md)<br>[`SecurityEvent`](../tables/securityevent.md) |
 | [Malicious web application requests linked with Microsoft Defender for Endpoint (formerly Microsoft Defender ATP) alerts](../content/web-shells-threat-protection-malicious-web-application-requests-linked-with-microsoft-defender-for-endpo-fbfbf530-506b-49a4-81ad-4030885a195c-8a9494a2.md) | Medium | Persistence | [`W3CIISLog`](../tables/w3ciislog.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) |
 | [SUPERNOVA webshell](../content/web-shells-threat-protection-supernova-webshell-2acc91c3-17c2-4388-938e-4eac2d5894e8-79d870d5.md) | High | Persistence, CommandAndControl | [`W3CIISLog`](../tables/w3ciislog.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Identify SysAid Server web shell creation](../content/web-shells-threat-protection-identify-sysaid-server-web-shell-creation-xdr-50eb4cbd-188f-44f4-b964-bab84dcdec10-f418b9f3.md) | 'This query looks for potential webshell creation by the threat actor Mercury after the successful e... | [`DeviceFileEvents`](../tables/devicefileevents.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Malicious web application requests linked with Microsoft Defender for Endpoint (formerly Microsoft Defender ATP) alerts](../content/web-shells-threat-protection-malicious-web-application-requests-linked-with-microsoft-defender-for-e-xdr-fbfbf530-506b-49a4-81ad-4030885a195c-c6567603.md) | 'Takes Microsoft Defender for Endpoint (formerly Microsoft Defender ATP) alerts where web scripts ar... | [`W3CIISLog`](../tables/w3ciislog.md) *(read)*<br>*Internal use:*<br>[`AlertEvidence`](../tables/alertevidence.md) *(read)*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)* |
+| [SUPERNOVA webshell](../content/web-shells-threat-protection-supernova-webshell-xdr-2acc91c3-17c2-4388-938e-4eac2d5894e8-b80c827a.md) | 'Identifies SUPERNOVA webshell based on W3CIISLog data. References: - https://unit42.paloaltonetwork... | [`W3CIISLog`](../tables/w3ciislog.md) *(read)* |
 
 ### Hunting Queries
 

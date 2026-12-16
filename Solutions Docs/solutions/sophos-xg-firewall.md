@@ -64,16 +64,18 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Sophos XG Firewall](../connectors/sophosxgfirewall.md) | Analytics, Workbooks |
+| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Sophos XG Firewall](../connectors/sophosxgfirewall.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **4 content item(s)**:
+This solution includes **7 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 2 |
+| Custom Detection | 2 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -83,11 +85,24 @@ This solution includes **4 content item(s)**:
 | [Excessive Amount of Denied Connections from a Single Source](../content/sophos-xg-firewall-excessive-amount-of-denied-connections-from-a-single-source-3d645a88-2724-41a7-adea-db74c439cf79-2b4e4307.md) | Medium | Impact | [`Syslog`](../tables/syslog.md) |
 | [Port Scan Detected](../content/sophos-xg-firewall-port-scan-detected-427e4c9e-8cf4-4094-a684-a2d060dbca38-b0e76aa0.md) | Medium | Discovery | [`Syslog`](../tables/syslog.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Excessive Amount of Denied Connections from a Single Source](../content/sophos-xg-firewall-excessive-amount-of-denied-connections-from-a-single-source-xdr-3d645a88-2724-41a7-adea-db74c439cf79-10809469.md) | 'This creates an incident in the event that a single source IP address generates a excessive amount ... | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Port Scan Detected](../content/sophos-xg-firewall-port-scan-detected-xdr-427e4c9e-8cf4-4094-a684-a2d060dbca38-4f9ea5b3.md) | 'This alert creates an incident when a source IP addresses attempt to communicate with a large amoun... | [`Syslog`](../tables/syslog.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [SophosXGFirewall](../content/sophos-xg-firewall-sophosxgfirewall-c77fae3a.md) | [`Syslog`](../tables/syslog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Sophos XG Firewall](../content/sophos-xg-firewall-sophos-xg-firewall-8bf8ddf8-307c-5612-aa62-201e9b606459-80cf2853.md) | - | [`Syslog`](../tables/syslog.md) *(read)* |
 
 ### Parsers
 

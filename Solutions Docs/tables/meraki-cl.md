@@ -63,7 +63,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (1)
+## Content Items Using This Table (2)
 
 ### Workbooks (1)
 
@@ -72,6 +72,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [CiscoMerakiWorkbook](../content/ciscomeraki-ciscomerakiworkbook-efe4feca.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [CiscoMeraki](../solutions/ciscomeraki.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [CiscoMerakiWorkbook](../content/ciscomeraki-ciscomerakiworkbook-5004579a-7beb-5ea0-8879-be54e89c62f6-796dcc4c.md) |  |
 
 ## Parsers Using This Table (4)
 

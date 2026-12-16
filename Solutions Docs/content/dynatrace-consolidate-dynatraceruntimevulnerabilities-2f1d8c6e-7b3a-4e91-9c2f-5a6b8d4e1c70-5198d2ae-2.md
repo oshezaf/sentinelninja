@@ -14,6 +14,18 @@ Collapses raw Dynatrace runtime vulnerability events into one current-state row 
 | **Solution** | [Dynatrace](../solutions/dynatrace.md) |
 | **ID** | `2f1d8c6e-7b3a-4e91-9c2f-5a6b8d4e1c70` |
 | **Required Connectors** | [DTRunVulnV3CCPDefinition](../connectors/dtrunvulnv3ccpdefinition.md) |
+| **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Dynatrace/Summary%20Rules/Consolidate_DynatraceRuntimeVulnerabilities.yaml) |
+
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
 
 ## Tables Used
 

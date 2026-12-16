@@ -202,7 +202,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (8)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (15)</h2>
 <h3 id="analytic-rules">Analytic Rules (7)</h3>
 <p><strong>In solution <a href="../solutions/microsoft-business-applications.html">Microsoft Business Applications</a>:</strong></p>
 <table>
@@ -243,6 +243,46 @@
 </tr>
 </tbody>
 </table>
+<h3 id="defender-custom-detections">Defender Custom Detections (7)</h3>
+<p><strong>In solution <a href="../solutions/microsoft-business-applications.html">Microsoft Business Applications</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-dataverse-guest-user-exfiltration-following-power-platform-defense-i-xdr-39efbf4b-b347-4cc7-895e-99a868bf29ea-b5e627a7.html">Dataverse - Guest user exfiltration following Power Platform defense impairment</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-power-apps-app-activity-from-unauthorized-geo-xdr-7ec1e61d-f3b7-4f40-bb1a-357a63913c23-bf7d2bd0.html">Power Apps - App activity from unauthorized geo</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-power-apps-bulk-sharing-of-power-apps-to-newly-created-guest-users-xdr-943acfa0-9285-4eb0-a9c0-42e36177ef19-21919154.html">Power Apps - Bulk sharing of Power Apps to newly created guest users</a></td>
+  <td style="text-align:left"><code>EventOriginalType == &quot;PowerAppPermissionEdited&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-power-apps-multiple-apps-deleted-xdr-ed88638d-8627-4c20-ba08-67c13807a9b1-d255a76c.html">Power Apps - Multiple apps deleted</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-power-apps-multiple-users-access-a-malicious-link-after-launching-ne-xdr-4bd7e93a-0646-4e02-8dcb-aa16d16618f4-1f007a86.html">Power Apps - Multiple users access a malicious link after launching new app</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-power-platform-connector-added-to-a-sensitive-environment-xdr-886a5655-3d12-42f1-8927-4095789c575e-bae8ba4a.html">Power Platform - Connector added to a sensitive environment</a></td>
+  <td style="text-align:left"><code>EventOriginalType == &quot;PutConnection&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-power-platform-dlp-policy-updated-or-removed-xdr-1b2e6172-85c5-417a-90c3-7cc80cb787f5-c9c8311e.html">Power Platform - DLP policy updated or removed</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries (1)</h3>
 <p><strong>In solution <a href="../solutions/microsoft-business-applications.html">Microsoft Business Applications</a>:</strong> <code>EventOriginalType == &quot;PowerAppPermissionEdited&quot;</code><br><code>SourceSystem == &quot;Azure AD&quot;</code></p>
 <table>
@@ -257,8 +297,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (3 criteria, 3 total references)</h2>
-<p>References by type: 0 connectors, 3 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (3 criteria, 5 total references)</h2>
+<p>References by type: 0 connectors, 5 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -274,18 +314,18 @@
 <tr>
   <td style="text-align:left"><code>EventOriginalType == &quot;PowerAppPermissionEdited&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>EventOriginalType == &quot;PutConnection&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>EventOriginalType == &quot;PowerAppPermissionEdited&quot;</code><br><code>SourceSystem == &quot;Azure AD&quot;</code></td>
@@ -298,10 +338,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 </tbody>
 </table>
@@ -321,18 +361,18 @@
 <tr>
   <td style="text-align:left"><code>PowerAppPermissionEdited</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>PutConnection</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>

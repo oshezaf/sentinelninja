@@ -64,16 +64,18 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Symantec ProxySG](../connectors/symantecproxysg.md) | Analytics, Workbooks |
+| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Symantec ProxySG](../connectors/symantecproxysg.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **4 content item(s)**:
+This solution includes **7 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 2 |
+| Custom Detection | 2 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -83,11 +85,24 @@ This solution includes **4 content item(s)**:
 | [Excessive Denied Proxy Traffic](../content/symantecproxysg-excessive-denied-proxy-traffic-7a58b253-0ef2-4248-b4e5-c350f15a8346-3c74e5a4.md) | Low | DefenseEvasion, CommandAndControl | [`Syslog`](../tables/syslog.md) |
 | [User Accessed Suspicious URL Categories](../content/symantecproxysg-user-accessed-suspicious-url-categories-fb0f4a93-d8ad-4b54-9931-85bdb7550f90-b9a254cd.md) | Medium | InitialAccess, CommandAndControl | [`Syslog`](../tables/syslog.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Excessive Denied Proxy Traffic](../content/symantecproxysg-excessive-denied-proxy-traffic-xdr-7a58b253-0ef2-4248-b4e5-c350f15a8346-093e0960.md) | 'This alert creates an incident when a client generates an excessive amounts of denied proxy traffic... | [`Syslog`](../tables/syslog.md) *(read)* |
+| [User Accessed Suspicious URL Categories](../content/symantecproxysg-user-accessed-suspicious-url-categories-xdr-fb0f4a93-d8ad-4b54-9931-85bdb7550f90-4396e314.md) | 'Creates an incident in the event the requested URL accessed by the user has been identified as Susp... | [`Syslog`](../tables/syslog.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [SymantecProxySG](../content/symantecproxysg-symantecproxysg-dd9ed98f.md) | [`Syslog`](../tables/syslog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Symantec ProxySG](../content/symantecproxysg-symantec-proxysg-0e0046b1-1422-53be-9088-f166cea640c0-7fe10488.md) | - | [`Syslog`](../tables/syslog.md) *(read)* |
 
 ### Parsers
 

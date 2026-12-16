@@ -153,7 +153,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (20)
+## Content Items Using This Table (30)
 
 ### Analytic Rules (10)
 
@@ -171,6 +171,23 @@ This table is ingested by the following connectors:
 | [GCP IAM - Publicly exposed storage bucket](../content/googlecloudplatformiam-gcp-iam-publicly-exposed-storage-bucket-4a433846-4b05-4a27-99d7-92093feded79-7f5ffaae.md) |  |
 | [GCP IAM - Service Account Enumeration](../content/googlecloudplatformiam-gcp-iam-service-account-enumeration-50e0437e-912d-4cd0-ac19-fef0aebdd3d7-5d27b7f1.md) |  |
 | [GCP IAM - Service Account Keys Enumeration](../content/googlecloudplatformiam-gcp-iam-service-account-keys-enumeration-7ad3cfed-18c0-44af-9e9d-9fb5472a2321-1e046e4f.md) |  |
+
+### Defender Custom Detections (10)
+
+**In solution [GoogleCloudPlatformIAM](../solutions/googlecloudplatformiam.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [GCP IAM - Disable Data Access Logging](../content/googlecloudplatformiam-gcp-iam-disable-data-access-logging-xdr-2530a631-9605-404d-ae58-58ef1f91b17c-f6759c23.md) |  |
+| [GCP IAM - Empty user agent](../content/googlecloudplatformiam-gcp-iam-empty-user-agent-xdr-9e0d8632-d33d-4075-979e-c972674f77b3-831cef44.md) |  |
+| [GCP IAM - High privileged role added to service account](../content/googlecloudplatformiam-gcp-iam-high-privileged-role-added-to-service-account-xdr-86112c4b-2535-4178-aa0e-ed9e32e3f054-88fa3b11.md) |  |
+| [GCP IAM - New Authentication Token for Service Account](../content/googlecloudplatformiam-gcp-iam-new-authentication-token-for-service-account-xdr-80e4db30-5636-4fbd-8816-24c3ded8d243-1cc7422e.md) |  |
+| [GCP IAM - New Service Account](../content/googlecloudplatformiam-gcp-iam-new-service-account-xdr-a768aa52-453e-4e3e-80c2-62928d2e2f56-dce70a2a.md) |  |
+| [GCP IAM - New Service Account Key](../content/googlecloudplatformiam-gcp-iam-new-service-account-key-xdr-fc135860-8773-4ead-b5be-9789af1ff8ff-48346734.md) |  |
+| [GCP IAM - Privileges Enumeration](../content/googlecloudplatformiam-gcp-iam-privileges-enumeration-xdr-52d88912-fa8b-4db2-b247-ee9225e41e8f-8078e6ce.md) |  |
+| [GCP IAM - Publicly exposed storage bucket](../content/googlecloudplatformiam-gcp-iam-publicly-exposed-storage-bucket-xdr-4a433846-4b05-4a27-99d7-92093feded79-34620c55.md) |  |
+| [GCP IAM - Service Account Enumeration](../content/googlecloudplatformiam-gcp-iam-service-account-enumeration-xdr-50e0437e-912d-4cd0-ac19-fef0aebdd3d7-d54b47f0.md) |  |
+| [GCP IAM - Service Account Keys Enumeration](../content/googlecloudplatformiam-gcp-iam-service-account-keys-enumeration-xdr-7ad3cfed-18c0-44af-9e9d-9fb5472a2321-aa710826.md) |  |
 
 ### Hunting Queries (10)
 

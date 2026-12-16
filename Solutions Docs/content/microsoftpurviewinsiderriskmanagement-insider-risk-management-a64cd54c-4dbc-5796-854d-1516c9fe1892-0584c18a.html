@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Insider Risk Management &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="insider-risk-management">Insider Risk Management</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Defender Workbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/microsoftpurviewinsiderriskmanagement.html">MicrosoftPurviewInsiderRiskManagement</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>ID</strong></td>
+  <td style="text-align:left"><code>a64cd54c-4dbc-5796-854d-1516c9fe1892</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Instance ID</strong></td>
+  <td style="text-align:left"><code>2cc0bda9-9869-52b7-8128-960db66f2e16</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Content Version</strong></td>
+  <td style="text-align:left"><code>3.2.2</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Schema Version</strong></td>
+  <td style="text-align:left"><code>1.0.0</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Resource Type</strong></td>
+  <td style="text-align:left"><code>Microsoft.Security/workbooks</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>API Version</strong></td>
+  <td style="text-align:left"><code>2026-06-01-preview</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Deployment Scope</strong></td>
+  <td style="text-align:left">tenant</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Query Surface</strong></td>
+  <td style="text-align:left">advanced_hunting</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/MicrosoftPurviewInsiderRiskManagement/XDR%20Workbooks/InsiderRiskManagement.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="content-provenance">Content Provenance</h2>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Evidence</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Provenance</strong></td>
+  <td style="text-align:left">native</td>
+</tr>
+</tbody>
+</table>
+<h2 id="evidence-state">Evidence State</h2>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Evidence</th>
+  <th style="text-align:left">State</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Repository</strong></td>
+  <td style="text-align:left"><code>found</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Manifest Selection</strong></td>
+  <td style="text-align:left"><code>selected</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Package Serialization</strong></td>
+  <td style="text-align:left"><code>payload_and_registration</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Catalog</strong></td>
+  <td style="text-align:left"><code>not_checked</code></td>
+</tr>
+</tbody>
+</table>
+<p>No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.</p>
+<h2 id="tables-used">Tables Used</h2>
+<p>This content item queries data from the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:left">Selection Criteria</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/aadnoninteractiveusersigninlogs.html"><code>AADNonInteractiveUserSignInLogs</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/aaduserriskevents.html"><code>AADUserRiskEvents</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a></td>
+  <td style="text-align:left"><code>ActivityStatus in &quot;Accepted,Succeeded&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>OperationName in &quot;Add member to role,Add user,Consent to application,Create Deployment,Create or Update Virtual Machine,Create role assignment,List Storage Account Keys,Reset user password,Update user&quot;</code><br><code>OperationName in &quot;Set domain authentication,Set federation settings on domain,Sign-in activity&quot;</code><br><code>OperationName != &quot;Consent to application&quot;</code><br><code>OperationName contains &quot;Create&quot;</code><br><code>OperationName contains &quot;Delete&quot;</code><br><code>OperationName contains &quot;Update&quot;</code><br><code>OperationName contains &quot;delet&quot;</code><br><code>OperationName contains &quot;delete&quot;</code><br><code>OperationName contains &quot;remove&quot;</code><br><code>OperationName has &quot;Create&quot;</code><br><code>OperationName has_any &quot;Create,Update&quot;</code><br><code>OperationName has_any &quot;Ip,Security Rule&quot;</code></td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/cloudappevents.html"><code>CloudAppEvents</code></a></td>
+  <td style="text-align:left"><code>ActionType in &quot;Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user&quot;</code><br><code>ActivityType == &quot;LogOn&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/emailevents.html"><code>EmailEvents</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a></td>
+  <td style="text-align:left"><code>BlastRadius == &quot;High&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a></td>
+  <td style="text-align:left"><code>ClientIP has &quot;-&quot;</code><br><code>ClientIP has &quot;.&quot;</code><br><code>ClientIP has &quot;:&quot;</code><br><code>ClientIP has &quot;[&quot;</code><br><code>ClientInfoString == &quot;Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client&quot;</code><br><code>Logon_Type != &quot;Owner&quot;</code><br><code>OfficeObjectId has &quot;.exe.&quot;</code><br><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>OfficeWorkload in &quot;AzureActiveDirectory,MicrosoftTeams&quot;</code><br><code>OfficeWorkload has_any &quot;Exchange,OneDrive&quot;</code><br><code>Operation in &quot;MailboxLogin,MemberAdded&quot;</code><br><code>Operation in &quot;BotAddedToTeam,FileAccessed,FileDownloaded,FileUploaded,MemberRoleChanged,New-InboxRule,Set-AdminAuditLogConfig,TeamDeleted&quot;</code><br><code>Operation contains &quot;file&quot;</code><br><code>Parameters contains &quot;ForwardTo&quot;</code><br><code>Parameters contains &quot;ForwardingSmtpAddress&quot;</code><br><code>Parameters has &quot;Deleted Items&quot;</code><br><code>Parameters has &quot;Junk Email&quot;</code><br><code>RecordType in &quot;ExchangeAdmin,SharePointFileOperation&quot;</code><br><code>SourceRelativeUrl has &quot;Microsoft Teams Chat Files&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
+  <td style="text-align:left"><code>AlertName contains &quot;PII&quot;</code><br><code>AlertName contains &quot;anomal&quot;</code><br><code>AlertName contains &quot;confidential&quot;</code><br><code>AlertName contains &quot;data&quot;</code><br><code>AlertName contains &quot;fusion&quot;</code><br><code>AlertName contains &quot;intellectual&quot;</code><br><code>AlertName contains &quot;leak&quot;</code><br><code>AlertName contains &quot;sensitive&quot;</code><br><code>AlertName contains &quot;spill&quot;</code><br><code>AlertName contains &quot;steal&quot;</code><br><code>AlertName contains &quot;theft&quot;</code><br><code>ProductName == &quot;Microsoft 365 Insider Risk Management&quot;</code><br><code>Tactics contains &quot;exfil&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a></td>
+  <td style="text-align:left"><code>ErrorCode == &quot;50126&quot;</code><br><code>EventID in &quot;4723,4724&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/sentinelaudit.html"><code>SentinelAudit</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/sentinelbehaviorinfo.html"><code>SentinelBehaviorInfo</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
+  <td style="text-align:left"><code>AppDisplayName contains &quot;Portal&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a></td>
+  <td style="text-align:left"><code>Facility in &quot;auth,authpriv&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="defender-workbooks.html">Back to Defender Workbooks</a> · <a href="../solutions/microsoftpurviewinsiderriskmanagement.html">Back to MicrosoftPurviewInsiderRiskManagement</a></p>
+
+</div>
+
+</body>
+</html>

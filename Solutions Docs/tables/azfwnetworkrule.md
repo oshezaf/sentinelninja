@@ -76,7 +76,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (13)
+## Content Items Using This Table (20)
 
 ### Analytic Rules (7)
 
@@ -102,6 +102,24 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Mercury - Domain, Hash and IP IOCs - August 2022](../content/standalone-content-mercury-domain,-hash-and-ip-iocs-august-2022-ae10c588-7ff7-486c-9920-ab8b0bdb6ede-8b4a9fab.md) |  |
 
+### Defender Custom Detections (6)
+
+**In solution [Azure Firewall](../solutions/azure-firewall.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Abnormal Deny Rate for Source IP](../content/azure-firewall-abnormal-deny-rate-for-source-ip-xdr-d36bb1e3-5abc-4037-ad9a-24ba3469819e-8be57d1a.md) |  |
+| [Abnormal Port to Protocol](../content/azure-firewall-abnormal-port-to-protocol-xdr-826f930c-2f25-4508-8e75-a95b809a4e15-9a056689.md) |  |
+| [Port Scan](../content/azure-firewall-port-scan-xdr-b2c5907b-1040-4692-9802-9946031017e8-6c7e6bc7.md) |  |
+| [Port Sweep](../content/azure-firewall-port-sweep-xdr-720335f4-ee8c-4270-9424-d0859222168c-877f211b.md) |  |
+| [Several deny actions registered](../content/azure-firewall-several-deny-actions-registered-xdr-f8dad4e9-3f19-4d70-ab7f-8f19ccd43a3e-ab8fe09b.md) |  |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [TI Map IP entity to AzureFirewall](../content/threat-intelligence-new-ti-map-ip-entity-to-azurefirewall-xdr-4992d2f3-d6c0-4271-adac-b23532ba4492-c8ac32fc.md) |  |
+
 ### Hunting Queries (5)
 
 **In solution [Azure Firewall](../solutions/azure-firewall.md):**
@@ -121,6 +139,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [AzureFirewallWorkbook-StructuredLogs](../content/azure-firewall-azurefirewallworkbook-structuredlogs-e125f99e.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Azure Firewall](../solutions/azure-firewall.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Azure Firewall Structured Logs](../content/azure-firewall-azure-firewall-structured-logs-c52afa7e-b977-51b7-ae2f-6f1e83df7f41-e557c0f9.md) |  |
 
 ## Resource Types
 

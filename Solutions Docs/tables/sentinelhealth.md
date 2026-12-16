@@ -65,7 +65,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (9)
+## Content Items Using This Table (11)
 
 ### Analytic Rules (1)
 
@@ -75,7 +75,7 @@ This table is used by the following solutions:
 |:-------------|
 | [SonicWall CSE - Event connector failing to fetch data](../content/sonicwall-cloud-secure-edge-sonicwall-cse-event-connector-failing-to-fetch-data-deb9b2cb-3ada-4276-bf1f-b2e3de3adb01-4e0abf45.md) |
 
-### Workbooks (8)
+### Workbooks (9)
 
 **In solution [Elliot by Vision](../solutions/elliot-by-vision.md):**
 
@@ -95,6 +95,12 @@ This table is used by the following solutions:
 |:-------------|
 | [AutomationHealth](../content/sentinelsoaressentials-automationhealth-09dce6f5.md) |
 
+**In solution [SonicWall Cloud Secure Edge](../solutions/sonicwall-cloud-secure-edge.md):** `SentinelResourceKind == "ApiPolling"`<br>`SentinelResourceName endswith "CSEEventsPoller"`
+
+| Workbook |
+|:-------------|
+| [SonicWallCSEEvents](../content/sonicwall-cloud-secure-edge-sonicwallcseevents-8dfda6af.md) |
+
 **GitHub Only:**
 
 | Workbook | Selection Criteria |
@@ -105,35 +111,45 @@ This table is used by the following solutions:
 | [PolySwarmStatus](../content/github-only-polyswarmstatus-e3dff4dd.md) |  |
 | [SentinelHealth](../content/github-only-sentinelhealth-408e260c.md) | `Reason == "The analytics rule is disabled`<br>`was not executed."`<br>`SentinelResourceType in "Analytics rule,Data connector"` |
 
-## Selection Criteria Summary (2 criteria, 2 total references)
+### Defender Workbooks (1)
 
-References by type: 0 connectors, 2 content items, 0 ASIM parsers, 0 other parsers.
+**In solution [SentinelSOARessentials](../solutions/sentinelsoaressentials.md):** `SentinelResourceType in "Automation rule,Playbook"`
+
+| Content Item |
+|:-------------|
+| [Automation health](../content/sentinelsoaressentials-automation-health-08ca7ffc-dcee-5754-9257-0f267d99ff02-7b24e03a.md) |
+
+## Selection Criteria Summary (3 criteria, 4 total references)
+
+References by type: 0 connectors, 4 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `SentinelResourceType in "Automation rule,Playbook"` | - | 2 | - | - | **2** |
 | `SentinelResourceKind == "ApiPolling"`<br>`SentinelResourceName contains "CSEEventsPoller"`<br>`SentinelResourceType == "Data connector"` | - | 1 | - | - | **1** |
-| `SentinelResourceType in "Automation rule,Playbook"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **2** | **0** | **0** | **2** |
+| `SentinelResourceKind == "ApiPolling"`<br>`SentinelResourceName endswith "CSEEventsPoller"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **4** | **0** | **0** | **4** |
 
 ### SentinelResourceKind
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `ApiPolling` | - | 1 | - | - | **1** |
+| `ApiPolling` | - | 2 | - | - | **2** |
 
 ### SentinelResourceName
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `contains CSEEventsPoller` | - | 1 | - | - | **1** |
+| `endswith CSEEventsPoller` | - | 1 | - | - | **1** |
 
 ### SentinelResourceType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Automation rule` | - | 2 | - | - | **2** |
+| `Playbook` | - | 2 | - | - | **2** |
 | `Data connector` | - | 1 | - | - | **1** |
-| `Automation rule` | - | 1 | - | - | **1** |
-| `Playbook` | - | 1 | - | - | **1** |
 
 ---
 

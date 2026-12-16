@@ -54,7 +54,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (21)
+## Content Items Using This Table (32)
 
 ### Analytic Rules (10)
 
@@ -72,6 +72,23 @@ This table is ingested by the following connectors:
 | [NGINX - Put file and get file from same IP address](../content/nginx-http-server-nginx-put-file-and-get-file-from-same-ip-address-e04fa38e-9fb7-438d-887a-381d5dd235e6-e2c9edd8.md) |  |
 | [NGINX - Request to sensitive files](../content/nginx-http-server-nginx-request-to-sensitive-files-2141ef6c-d158-4d44-b739-b145a4c21947-563a14f1.md) |  |
 | [NGINX - Sql injection patterns](../content/nginx-http-server-nginx-sql-injection-patterns-3bac451d-f919-4c92-9be7-694990e0ca4b-5af0860e.md) |  |
+
+### Defender Custom Detections (10)
+
+**In solution [NGINX HTTP Server](../solutions/nginx-http-server.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NGINX - Command in URI](../content/nginx-http-server-nginx-command-in-uri-xdr-d84739ce-2f46-4391-b25e-a2edbea19d7e-2e0403a8.md) |  |
+| [NGINX - Core Dump](../content/nginx-http-server-nginx-core-dump-xdr-9a7f5a97-354b-4eac-b407-a1cc7fc4b4ec-346636f7.md) |  |
+| [NGINX - Known malicious user agent](../content/nginx-http-server-nginx-known-malicious-user-agent-xdr-a10c6551-bbf2-492c-aa8a-fe6efd8c9cc1-04e4f463.md) |  |
+| [NGINX - Multiple client errors from single IP address](../content/nginx-http-server-nginx-multiple-client-errors-from-single-ip-address-xdr-42771afe-edb3-4330-bc4a-abf6a5714454-ca2b76e8.md) |  |
+| [NGINX - Multiple server errors from single IP address](../content/nginx-http-server-nginx-multiple-server-errors-from-single-ip-address-xdr-b3ae0033-552e-4c3c-b493-3edffb4473bb-51569aa0.md) |  |
+| [NGINX - Multiple user agents for single source](../content/nginx-http-server-nginx-multiple-user-agents-for-single-source-xdr-83a0b48f-1cb7-4b4f-a018-23c3203a239b-150bbacc.md) |  |
+| [NGINX - Private IP address in URL](../content/nginx-http-server-nginx-private-ip-address-in-url-xdr-1aa6bfed-f11b-402f-9007-0dccc1152ede-2ced210b.md) |  |
+| [NGINX - Put file and get file from same IP address](../content/nginx-http-server-nginx-put-file-and-get-file-from-same-ip-address-xdr-e04fa38e-9fb7-438d-887a-381d5dd235e6-9fc56e22.md) |  |
+| [NGINX - Request to sensitive files](../content/nginx-http-server-nginx-request-to-sensitive-files-xdr-2141ef6c-d158-4d44-b739-b145a4c21947-f7f29fba.md) |  |
+| [NGINX - Sql injection patterns](../content/nginx-http-server-nginx-sql-injection-patterns-xdr-3bac451d-f919-4c92-9be7-694990e0ca4b-6a89a3c4.md) |  |
 
 ### Hunting Queries (10)
 
@@ -97,6 +114,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [NGINX](../content/nginx-http-server-nginx-b8b7e921.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [NGINX HTTP Server](../solutions/nginx-http-server.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NGINX HTTP Server](../content/nginx-http-server-nginx-http-server-3a4879a1-dfee-55fa-81d9-e906d9fe894c-5d72486a.md) |  |
 
 ## Parsers Using This Table (1)
 

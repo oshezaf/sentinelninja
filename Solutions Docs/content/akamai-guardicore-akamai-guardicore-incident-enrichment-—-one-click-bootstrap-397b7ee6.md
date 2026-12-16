@@ -14,6 +14,17 @@ Deploys the entire Akamai Guardicore incident-enrichment stack in one shot: Stor
 | **Solution** | [Akamai Guardicore](../solutions/akamai-guardicore.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Akamai%20Guardicore/Playbooks/azuredeploy.json) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Logic App Connectors
 
 This playbook uses **3** Logic App connectors / built-in actions:

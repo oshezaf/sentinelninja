@@ -116,7 +116,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (48)
+## Content Items Using This Table (53)
 
 ### Analytic Rules (10)
 
@@ -154,6 +154,26 @@ This table is ingested by the following connectors:
 | [AV detections related to Hive Ransomware](../content/standalone-content-av-detections-related-to-hive-ransomware-4e5914a4-2ccd-429d-a845-fa597f0bd8c5-0f4ac020.md) |  |
 | [Microsoft Defender for Endpoint (MDE) signatures for Azure Synapse pipelines and Azure Data Factory](../content/standalone-content-microsoft-defender-for-endpoint-mde-signatures-for-azure-synapse-pipelines-and-azure--a333d8bf-22a3-4c55-a1e9-5f0a135c0253-63a30dd5.md) |  |
 | [Solorigate Defender Detections](../content/standalone-content-solorigate-defender-detections-e70fa6e0-796a-4e85-9420-98b17b0bb749-ecd5908d.md) |  |
+
+### Defender Custom Detections (3)
+
+**In solution [Microsoft Business Applications](../solutions/microsoft-business-applications.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Dataverse - Terminated employee exfiltration to USB drive](../content/microsoft-business-applications-dataverse-terminated-employee-exfiltration-to-usb-drive-xdr-c5e75cb6-cea0-49c2-a998-da414035aac1-a5144905.md) |  |
+
+**In solution [Microsoft Entra ID](../solutions/microsoft-entra-id.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [[Deprecated] Explicit MFA Deny](../content/microsoft-entra-id-[deprecated]-explicit-mfa-deny-xdr-a22740ec-fc1e-4c91-8de6-c29c6450ad00-673cf95c.md) |  |
+
+**In solution [Zinc Open Source](../solutions/zinc-open-source.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [AV detections related to Zinc actors](../content/zinc-open-source-av-detections-related-to-zinc-actors-xdr-3705158d-e008-49c9-92dd-e538e1549090-18a7e63d.md) |  |
 
 ### Hunting Queries (28)
 
@@ -229,13 +249,27 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) | `OnboardingStatus == "Can be onboarded"` |
-| [ExchangeCompromiseHunting](../content/github-only-exchangecompromisehunting-4fe3c3f0.md) | `ActionType == "FileCreated"` |
+| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) | `ActionType == "AntivirusScanCompleted"`<br>`OnboardingStatus == "Can be onboarded"` |
+| [ExchangeCompromiseHunting](../content/github-only-exchangecompromisehunting-4fe3c3f0.md) |  |
 | [MicrosoftDefenderForEndPoint](../content/github-only-microsoftdefenderforendpoint-ac005534.md) |  |
 | [MicrosoftSecurityLicenseUtilization](../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.md) |  |
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
 | [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `OnboardingStatus == "Can be onboarded"` |
+| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `ActionType == "AntivirusScanCompleted"`<br>`OnboardingStatus == "Can be onboarded"` |
+
+### Defender Workbooks (2)
+
+**In solution [HIPAA Compliance](../solutions/hipaa-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [HIPAA Compliance Workbook (Preview)](../content/hipaa-compliance-hipaa-compliance-workbook-preview-30cac020-0a57-5d5b-abeb-282bc1b66a9d-2108bec2.md) |  |
+
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Defender For EndPoint](../content/microsoft-defender-xdr-microsoft-defender-for-endpoint-05a7425a-fcda-5e24-823d-f8c9dd7a6215-c59c2033.md) |  |
 
 ## Selection Criteria Summary (4 criteria, 5 total references)
 

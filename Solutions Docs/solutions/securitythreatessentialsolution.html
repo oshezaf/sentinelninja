@@ -140,27 +140,27 @@ This solution leverages the following tables:</p>
 <tbody>
 <tr>
   <td><a href="../tables/auditlogs.html"><code>AuditLogs</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/azureactivity.html"><code>AzureActivity</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 <tr>
   <td><a href="../tables/vmconnection.html"><code>VMConnection</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 </tbody>
 </table>
@@ -176,12 +176,12 @@ This solution leverages the following tables:</p>
 <tbody>
 <tr>
   <td><a href="../tables/anomalies.html"><code>Anomalies</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>9 content item(s)</strong>:</p>
+<p>This solution includes <strong>16 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -192,6 +192,10 @@ This solution leverages the following tables:</p>
 <tbody>
 <tr>
   <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">7</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom Detection</td>
   <td style="text-align:left">7</td>
 </tr>
 <tr>
@@ -252,6 +256,53 @@ This solution leverages the following tables:</p>
   <td style="text-align:left">High</td>
   <td style="text-align:left">Persistence</td>
   <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/securitythreatessentialsolution-possible-aitm-phishing-attempt-against-microsoft-entra-id-xdr-16daa67c-b137-48dc-8eb7-76598a44791a-77924655.html">Possible AiTM Phishing Attempt Against Microsoft Entra ID</a></td>
+  <td style="text-align:left">Threat actors may phish users to hijack a sign-in session and bypass multifactor authentication (MFA...</td>
+  <td style="text-align:left"><a href="../tables/signinlogs.html"><code>SigninLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/securitythreatessentialsolution-threat-essentials-mail-redirect-via-exo-transport-rule-xdr-d7c575b2-84f5-48cb-92c5-70d7e8246284-63c8cec8.html">Threat Essentials - Mail redirect via ExO transport rule</a></td>
+  <td style="text-align:left">'Identifies when Exchange Online transport rule configured to forward emails. This could be an adver...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/securitythreatessentialsolution-threat-essentials-mass-cloud-resource-deletions-time-series-anomaly-xdr-fa2658fe-3714-4c55-bb12-2b7275c628e8-c600f342.html">Threat Essentials - Mass Cloud resource deletions Time Series Anomaly</a></td>
+  <td style="text-align:left">'This query generates baseline pattern of cloud resource deletions by an user and generated anomaly ...</td>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/securitythreatessentialsolution-threat-essentials-multiple-admin-membership-removals-from-newly-crea-xdr-199978c5-cd6d-4194-b505-8ef5800739df-4dccddbd.html">Threat Essentials - Multiple admin membership removals from newly created admin.</a></td>
+  <td style="text-align:left">'This query detects when newly created Global admin removes multiple existing global admins which ca...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/securitythreatessentialsolution-threat-essentials-nrt-user-added-to-microsoft-entra-id-privileged-gr-xdr-0a627f29-f0dd-4924-be92-c3d6dac84367-58b5664f.html">Threat Essentials - NRT User added to Microsoft Entra ID Privileged Groups</a></td>
+  <td style="text-align:left">'This will alert when a user is added to any of the Privileged Groups. For further information on Au...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/securitythreatessentialsolution-threat-essentials-time-series-anomaly-for-data-size-transferred-to-p-xdr-b49a1093-cbf6-4973-89ac-2eef98f533c6-02607c52.html">Threat Essentials - Time series anomaly for data size transferred to public internet</a></td>
+  <td style="text-align:left">Identifies anomalous data transfer to public networks using built-in KQL anomaly detection algorithm...</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em><br><a href="../tables/vmconnection.html"><code>VMConnection</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/anomalies.html"><code>Anomalies</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/securitythreatessentialsolution-threat-essentials-user-assigned-privileged-role-xdr-b09795c9-8dce-47ab-8f75-5a4afb78ef0c-562da041.html">Threat Essentials - User Assigned Privileged Role</a></td>
+  <td style="text-align:left">'Identifies when a new privileged role is assigned to a user. Any account eligible for a role is now...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

@@ -47,7 +47,7 @@ This solution uses **16 table(s)**:
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
 | [`Audit_CL`](../tables/audit-cl.md) | [Mimecast Audit](../connectors/mimecastauditapi.md) | Analytics, Workbooks |
-| [`Awareness_Performance_Details_CL`](../tables/awareness-performance-details-cl.md) | [Mimecast Awareness Training](../connectors/mimecastatapi.md) | - |
+| [`Awareness_Performance_Details_CL`](../tables/awareness-performance-details-cl.md) | [Mimecast Awareness Training](../connectors/mimecastatapi.md) | Workbooks |
 | [`Awareness_SafeScore_Details_CL`](../tables/awareness-safescore-details-cl.md) | [Mimecast Awareness Training](../connectors/mimecastatapi.md) | Workbooks |
 | [`Awareness_User_Data_CL`](../tables/awareness-user-data-cl.md) | [Mimecast Awareness Training](../connectors/mimecastatapi.md) | Workbooks |
 | [`Awareness_Watchlist_Details_CL`](../tables/awareness-watchlist-details-cl.md) | [Mimecast Awareness Training](../connectors/mimecastatapi.md) | Workbooks |
@@ -97,7 +97,7 @@ This solution includes **35 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [Mimecast_Audit_Workbook](../content/mimecast-mimecast-audit-workbook-2c0dd88f.md) | [`Audit_CL`](../tables/audit-cl.md)<br>[`MimecastEvents_CL`](../tables/mimecastevents-cl.md) |
-| [Mimecast_Awareness_Training_Workbook](../content/mimecast-mimecast-awareness-training-workbook-daf0a27a.md) | [`Awareness_SafeScore_Details_CL`](../tables/awareness-safescore-details-cl.md)<br>[`Awareness_User_Data_CL`](../tables/awareness-user-data-cl.md)<br>[`Awareness_Watchlist_Details_CL`](../tables/awareness-watchlist-details-cl.md) |
+| [Mimecast_Awareness_Training_Workbook](../content/mimecast-mimecast-awareness-training-workbook-daf0a27a.md) | [`Awareness_Performance_Details_CL`](../tables/awareness-performance-details-cl.md)<br>[`Awareness_SafeScore_Details_CL`](../tables/awareness-safescore-details-cl.md)<br>[`Awareness_User_Data_CL`](../tables/awareness-user-data-cl.md)<br>[`Awareness_Watchlist_Details_CL`](../tables/awareness-watchlist-details-cl.md) |
 | [Mimecast_Cloud_Integrated_Workbook](../content/mimecast-mimecast-cloud-integrated-workbook-5bb9e2b3.md) | [`Cloud_Integrated_CL`](../tables/cloud-integrated-cl.md) |
 | [Mimecast_HumanRisk_Workbook](../content/mimecast-mimecast-humanrisk-workbook-79f3f8c5.md) | [`MimecastHumanRisk_Attacks_CL`](../tables/mimecasthumanrisk-attacks-cl.md)<br>[`MimecastHumanRisk_Behaviors_CL`](../tables/mimecasthumanrisk-behaviors-cl.md)<br>[`MimecastHumanRisk_Individuals_CL`](../tables/mimecasthumanrisk-individuals-cl.md)<br>[`MimecastHumanRisk_Organization_CL`](../tables/mimecasthumanrisk-organization-cl.md) |
 | [Mimecast_SEG_Workbook](../content/mimecast-mimecast-seg-workbook-c2026bf1.md) | [`MimecastEvents_CL`](../tables/mimecastevents-cl.md)<br>[`Seg_Cg_CL`](../tables/seg-cg-cl.md)<br>[`Seg_Dlp_CL`](../tables/seg-dlp-cl.md) |

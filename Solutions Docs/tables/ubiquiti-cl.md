@@ -44,7 +44,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (21)
+## Content Items Using This Table (32)
 
 ### Analytic Rules (10)
 
@@ -62,6 +62,23 @@ This table is ingested by the following connectors:
 | [Ubiquiti - Unusual FTP connection to external server](../content/ubiquiti-unifi-ubiquiti-unusual-ftp-connection-to-external-server-fd200125-9d57-4838-85ca-6430c63e4e5d-50cb0928.md) |  |
 | [Ubiquiti - Unusual traffic](../content/ubiquiti-unifi-ubiquiti-unusual-traffic-31e868c0-91d3-40eb-accc-3fa73aa96f8e-8875bc63.md) |  |
 | [Ubiquiti - connection to non-corporate DNS server](../content/ubiquiti-unifi-ubiquiti-connection-to-non-corporate-dns-server-fe232837-9bdc-4e2b-8c08-cdac2610eed3-fc9a2479.md) |  |
+
+### Defender Custom Detections (10)
+
+**In solution [Ubiquiti UniFi](../solutions/ubiquiti-unifi.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Ubiquiti - Connection to known malicious IP or C2](../content/ubiquiti-unifi-ubiquiti-connection-to-known-malicious-ip-or-c2-xdr-db60ca0b-b668-439b-b889-b63b57ef20fb-2d5b5d84.md) |  |
+| [Ubiquiti - Large ICMP to external server](../content/ubiquiti-unifi-ubiquiti-large-icmp-to-external-server-xdr-6df85d74-e32f-4b71-80e5-bfe2af00be1c-01918905.md) |  |
+| [Ubiquiti - Possible connection to cryptomining pool](../content/ubiquiti-unifi-ubiquiti-possible-connection-to-cryptomining-pool-xdr-7feb3c32-2a11-4eb8-a2d7-e3792b31cb80-85101619.md) |  |
+| [Ubiquiti - RDP from external source](../content/ubiquiti-unifi-ubiquiti-rdp-from-external-source-xdr-95d5ca9b-72c5-4b80-ad5c-b6401cdc5e08-9f796634.md) |  |
+| [Ubiquiti - SSH from external source](../content/ubiquiti-unifi-ubiquiti-ssh-from-external-source-xdr-0998a19d-8451-4cdd-8493-fc342816a197-526aa4d2.md) |  |
+| [Ubiquiti - Unknown MAC Joined AP](../content/ubiquiti-unifi-ubiquiti-unknown-mac-joined-ap-xdr-9757cee3-1a6c-4d8e-a968-3b7e48ded690-826eaee7.md) |  |
+| [Ubiquiti - Unusual DNS connection](../content/ubiquiti-unifi-ubiquiti-unusual-dns-connection-xdr-14a23ded-7fb9-48ee-ba39-859517a49b51-b051481b.md) |  |
+| [Ubiquiti - Unusual FTP connection to external server](../content/ubiquiti-unifi-ubiquiti-unusual-ftp-connection-to-external-server-xdr-fd200125-9d57-4838-85ca-6430c63e4e5d-f0665a4f.md) |  |
+| [Ubiquiti - Unusual traffic](../content/ubiquiti-unifi-ubiquiti-unusual-traffic-xdr-31e868c0-91d3-40eb-accc-3fa73aa96f8e-541a0c7f.md) |  |
+| [Ubiquiti - connection to non-corporate DNS server](../content/ubiquiti-unifi-ubiquiti-connection-to-non-corporate-dns-server-xdr-fe232837-9bdc-4e2b-8c08-cdac2610eed3-6920882b.md) |  |
 
 ### Hunting Queries (10)
 
@@ -87,6 +104,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [Ubiquiti](../content/ubiquiti-unifi-ubiquiti-d31b17b9.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Ubiquiti UniFi](../solutions/ubiquiti-unifi.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Ubiquiti UniFi](../content/ubiquiti-unifi-ubiquiti-unifi-f7028067-0d56-5b9b-b4ce-a85311a700fb-59611379.md) |  |
 
 ## Parsers Using This Table (1)
 

@@ -64,17 +64,19 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Digital Guardian Data Loss Prevention](../connectors/digitalguardiandlp.md) | Analytics, Hunting, Workbooks |
+| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Digital Guardian Data Loss Prevention](../connectors/digitalguardiandlp.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **22 content item(s)**:
+This solution includes **33 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -91,6 +93,21 @@ This solution includes **22 content item(s)**:
 | [Digital Guardian - Possible SMTP protocol abuse](../content/digital-guardian-data-loss-prevention-digital-guardian-possible-smtp-protocol-abuse-a374a933-f6c4-4200-8682-70402a9054dd-001679b1.md) | High | Exfiltration | [`Syslog`](../tables/syslog.md) |
 | [Digital Guardian - Sensitive data transfer over insecure channel](../content/digital-guardian-data-loss-prevention-digital-guardian-sensitive-data-transfer-over-insecure-channel-b52cda18-c1af-40e5-91f3-1fcbf9fa267e-0175d970.md) | Medium | Exfiltration | [`Syslog`](../tables/syslog.md) |
 | [Digital Guardian - Unexpected protocol](../content/digital-guardian-data-loss-prevention-digital-guardian-unexpected-protocol-a14f2f95-bbd2-4036-ad59-e3aff132b296-acbf8917.md) | High | Exfiltration | [`Syslog`](../tables/syslog.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Digital Guardian - Bulk exfiltration to external domain](../content/digital-guardian-data-loss-prevention-digital-guardian-bulk-exfiltration-to-external-domain-xdr-5f75a873-b524-4ba5-a3b8-2c20db517148-0ea467c6.md) | 'Detects bulk exfiltration to external domain.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Digital Guardian - Exfiltration to external domain](../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-to-external-domain-xdr-a19885c8-1e44-47e3-81df-d1d109f5c92d-e8f7fa89.md) | 'Detects exfiltration to external domain.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Digital Guardian - Exfiltration to online fileshare](../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-to-online-fileshare-xdr-f7b6ddef-c1e9-46f0-8539-dbba7fb8a5b8-fb39a0e4.md) | 'Detects exfiltration to online fileshare.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Digital Guardian - Exfiltration to private email](../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-to-private-email-xdr-edead9b5-243a-466b-ae78-2dae32ab1117-fc49b300.md) | 'Detects exfiltration to private email.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Digital Guardian - Exfiltration using DNS protocol](../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-using-dns-protocol-xdr-39e25deb-49bb-4cdb-89c1-c466d596e2bd-fef624b5.md) | 'Detects exfiltration using DNS protocol.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Digital Guardian - Incident with not blocked action](../content/digital-guardian-data-loss-prevention-digital-guardian-incident-with-not-blocked-action-xdr-07bca129-e7d6-4421-b489-32abade0b6a7-07970f3e.md) | 'Detects when incident has not block action.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Digital Guardian - Multiple incidents from user](../content/digital-guardian-data-loss-prevention-digital-guardian-multiple-incidents-from-user-xdr-e8901dac-2549-4948-b793-5197a5ed697a-01bfe433.md) | 'Detects multiple incidents from user.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Digital Guardian - Possible SMTP protocol abuse](../content/digital-guardian-data-loss-prevention-digital-guardian-possible-smtp-protocol-abuse-xdr-a374a933-f6c4-4200-8682-70402a9054dd-1a0c0b39.md) | 'Detects possible SMTP protocol abuse.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Digital Guardian - Sensitive data transfer over insecure channel](../content/digital-guardian-data-loss-prevention-digital-guardian-sensitive-data-transfer-over-insecure-channel-xdr-b52cda18-c1af-40e5-91f3-1fcbf9fa267e-c918e8e5.md) | 'Detects sensitive data transfer over insecure channel.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Digital Guardian - Unexpected protocol](../content/digital-guardian-data-loss-prevention-digital-guardian-unexpected-protocol-xdr-a14f2f95-bbd2-4036-ad59-e3aff132b296-0f43ac58.md) | 'Detects RDP protocol usage for data transfer which is not common.' | [`Syslog`](../tables/syslog.md) *(read)* |
 
 ### Hunting Queries
 
@@ -112,6 +129,12 @@ This solution includes **22 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [DigitalGuardian](../content/digital-guardian-data-loss-prevention-digitalguardian-b2733981.md) | [`Syslog`](../tables/syslog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [DigitalGuardianDLP](../content/digital-guardian-data-loss-prevention-digitalguardiandlp-b40bc47b-5abb-5374-9b55-e548fff5a3d2-aef4a3ff.md) | - | [`Syslog`](../tables/syslog.md) *(read)* |
 
 ### Parsers
 

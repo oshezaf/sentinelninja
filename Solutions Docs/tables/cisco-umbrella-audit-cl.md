@@ -62,7 +62,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (31)
+## Content Items Using This Table (42)
 
 ### Analytic Rules (20)
 
@@ -91,6 +91,23 @@ This table is ingested by the following connectors:
 | [Cisco Umbrella - URI contains IP address](../content/github-only-cisco-umbrella-uri-contains-ip-address-ee1818ec-5f65-4991-b711-bcf2ab7e36c3-33d6f7f0.md) |  |
 | [Cisco Umbrella - Windows PowerShell User-Agent Detected](../content/github-only-cisco-umbrella-windows-powershell-user-agent-detected-b12b3dab-d973-45af-b07e-e29bb34d8db9-f6bce1e2.md) |  |
 
+### Defender Custom Detections (10)
+
+**In solution [CiscoUmbrella](../solutions/ciscoumbrella.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Cisco Cloud Security - Connection to Unpopular Website Detected](../content/ciscoumbrella-cisco-cloud-security-connection-to-unpopular-website-detected-xdr-75297f62-10a8-4fc1-9b2a-12f25c6f05a7-b36c1e4e.md) |  |
+| [Cisco Cloud Security - Connection to non-corporate private network](../content/ciscoumbrella-cisco-cloud-security-connection-to-non-corporate-private-network-xdr-c9b6d281-b96b-4763-b728-9a04b9fe1246-188eed66.md) |  |
+| [Cisco Cloud Security - Crypto Miner User-Agent Detected](../content/ciscoumbrella-cisco-cloud-security-crypto-miner-user-agent-detected-xdr-b619d1f1-7f39-4c7e-bf9e-afbb46457997-df5343cd.md) |  |
+| [Cisco Cloud Security - Empty User Agent Detected](../content/ciscoumbrella-cisco-cloud-security-empty-user-agent-detected-xdr-2b328487-162d-4034-b472-59f1d53684a1-934d4aff.md) |  |
+| [Cisco Cloud Security - Hack Tool User-Agent Detected](../content/ciscoumbrella-cisco-cloud-security-hack-tool-user-agent-detected-xdr-8d537f3c-094f-430c-a588-8a87da36ee3a-c62f96c5.md) |  |
+| [Cisco Cloud Security - Rare User Agent Detected](../content/ciscoumbrella-cisco-cloud-security-rare-user-agent-detected-xdr-8c8de3fa-6425-4623-9cd9-45de1dd0569a-b098f2bd.md) |  |
+| [Cisco Cloud Security - Request Allowed to harmful/malicious URI category](../content/ciscoumbrella-cisco-cloud-security-request-allowed-to-harmful-malicious-uri-category-xdr-d6bf1931-b1eb-448d-90b2-de118559c7ce-90c7c228.md) |  |
+| [Cisco Cloud Security - Request to blocklisted file type](../content/ciscoumbrella-cisco-cloud-security-request-to-blocklisted-file-type-xdr-de58ee9e-b229-4252-8537-41a4c2f4045e-13c6d6e7.md) |  |
+| [Cisco Cloud Security - URI contains IP address](../content/ciscoumbrella-cisco-cloud-security-uri-contains-ip-address-xdr-ee1818ec-5f65-4991-b711-bcf2ab7e36c3-a8d57424.md) |  |
+| [Cisco Cloud Security - Windows PowerShell User-Agent Detected](../content/ciscoumbrella-cisco-cloud-security-windows-powershell-user-agent-detected-xdr-b12b3dab-d973-45af-b07e-e29bb34d8db9-67a11f3a.md) |  |
+
 ### Hunting Queries (10)
 
 **In solution [CiscoUmbrella](../solutions/ciscoumbrella.md):**
@@ -115,6 +132,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [CiscoUmbrella](../content/ciscoumbrella-ciscoumbrella-dcc07ffb.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [CiscoUmbrella](../solutions/ciscoumbrella.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [CiscoUmbrella](../content/ciscoumbrella-ciscoumbrella-9a5bedbb-9a68-52e7-a6bd-e40a45fa84a0-a83b7cfe.md) |  |
 
 ## Parsers Using This Table (1)
 

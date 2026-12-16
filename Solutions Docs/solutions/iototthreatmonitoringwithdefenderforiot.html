@@ -89,7 +89,7 @@
 <li><a href="../connectors/iot.html">Microsoft Defender for IoT</a></li>
 </ul>
 <h2 id="internal-tables">Internal Tables</h2>
-<p>The following <strong>2 table(s)</strong> are used internally by this solution's content items:</p>
+<p>The following <strong>3 table(s)</strong> are used internally by this solution's content items:</p>
 <table>
 <thead>
 <tr>
@@ -99,6 +99,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td><a href="../tables/alertinfo.html"><code>AlertInfo</code></a></td>
+  <td>-</td>
+  <td>Custom Detection, Defender Workbook</td>
+</tr>
 <tr>
   <td><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
   <td>-</td>
@@ -112,7 +117,7 @@
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>24 content item(s)</strong> (23 in solution, 1 discovered 🔍):</p>
+<p>This solution includes <strong>40 content item(s)</strong> (39 in solution, 1 discovered 🔍):</p>
 <table>
 <thead>
 <tr>
@@ -130,6 +135,12 @@
   <td style="text-align:right">-</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:right">15</td>
+  <td style="text-align:right">15</td>
+  <td style="text-align:right">-</td>
+</tr>
+<tr>
   <td style="text-align:left">Playbooks</td>
   <td style="text-align:right">8</td>
   <td style="text-align:right">7</td>
@@ -137,6 +148,12 @@
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:right">1</td>
+  <td style="text-align:right">1</td>
+  <td style="text-align:right">-</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:right">1</td>
   <td style="text-align:right">1</td>
   <td style="text-align:right">-</td>
@@ -246,6 +263,93 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-denial-of-service-microsoft-defender-for-iot-xdr-e068187a-01f5-4737-bc13-25db4027b7ea-64c5b496.html">Denial of Service (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect attacks that would prevent the use or proper operat...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-excessive-login-attempts-microsoft-defender-for-iot-xdr-f5217b4c-3f1f-4d89-b4f3-5d7581da1c1c-bed85b1d.html">Excessive Login Attempts (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect excessive login attempts that may indicate improper...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-firmware-updates-microsoft-defender-for-iot-xdr-7cad4b66-5e83-4756-8de4-f21315ab1e77-62506a18.html">Firmware Updates (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect unauthorized firmware updates that may indicate mal...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-high-bandwidth-in-the-network-microsoft-defender-for-iot-xdr-caa4665f-21fa-462d-bb31-92226e746c68-a173b636.html">High bandwidth in the network (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect an unusually high bandwidth which may be an indicat...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-illegal-function-codes-for-ics-traffic-microsoft-defender-fo-xdr-70be4a31-9d2b-433b-bdc7-da8928988069-ca4607b6.html">Illegal Function Codes for ICS traffic (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect Illegal function codes in SCADA equipment indicatin...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-internet-access-microsoft-defender-for-iot-xdr-9ff3b13b-287a-4ed0-8f6b-7e7b66cbbcbd-d3297536.html">Internet Access (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect an OT device communicating with Internet which is p...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-multiple-scans-in-the-network-microsoft-defender-for-iot-xdr-493916d5-a094-4bfa-bdd1-d983a063ea3d-1adb98ff.html">Multiple scans in the network (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect multiple scans on the network indicating new device...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-no-traffic-on-sensor-detected-microsoft-defender-for-iot-xdr-208c3f5b-3ba2-49b5-9bca-c44e58cd5fd3-f6da75d9.html">No traffic on Sensor Detected (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect that a sensor can no longer detect the network traf...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-plc-stop-command-microsoft-defender-for-iot-xdr-a7d3f642-15d8-4e83-99ee-83ca3352525d-4caf3da8.html">PLC Stop Command (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect PLC stop commands which could indicate improper con...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-plc-unsecure-key-state-microsoft-defender-for-iot-xdr-f9df500a-e2a4-4104-a517-dc1d85bb654f-a90fde40.html">PLC unsecure key state (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect PLC operating mode changes indicating the PLC is po...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-suspicious-malware-found-in-the-network-microsoft-defender-f-xdr-6fb1acd5-356d-40f7-9b97-78d993c6a183-efdfeeaf.html">Suspicious malware found in the network (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect IoT/OT malware found on the network indicating poss...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-unauthorized-dhcp-configuration-in-the-network-microsoft-def-xdr-c52ec521-9188-4a9e-a4cd-34a3dfbc3d27-fee9d6a9.html">Unauthorized DHCP configuration in the network (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect an unauthorized DHCP configuration indicating a pos...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-unauthorized-plc-changes-microsoft-defender-for-iot-xdr-c2fb27c7-5f67-49c4-aaf3-d82934234a69-6df53ad0.html">Unauthorized PLC changes (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect unauthorized changes to PLC ladder logic code indic...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-unauthorized-device-in-the-network-microsoft-defender-for-io-xdr-f4c71e55-6192-47ca-92e2-0856ae502a46-6b4d4b0a.html">Unauthorized device in the network (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect a new device indicating a legitimate device recentl...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-unauthorized-remote-access-to-the-network-microsoft-defender-xdr-1ff4fa3d-150b-4c87-b733-26c289af0d49-f9ce01bd.html">Unauthorized remote access to the network (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left">'This alert leverages Defender for IoT to detect unauthorized remote access to network devices, if a...</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="workbooks">Workbooks</h3>
 <table>
 <thead>
@@ -258,6 +362,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-iototthreatmonitoringwithdefenderforiot-d8edfecb.html">IoTOTThreatMonitoringwithDefenderforIoT</a></td>
   <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-microsoft-defender-for-iot-1bf426e1-3fa6-5bf2-bd37-ae32dbaeacc0-032062a4.html">Microsoft Defender for IoT</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

@@ -21,6 +21,17 @@ This query detects EC2 Security Groups that allow unrestricted (0.0.0.0/0 or ::/
 | **Required Connectors** | [AWSSecurityHub](../connectors/awssecurityhub.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/AWS%20Security%20Hub/Analytic%20Rules/EC2SecurityGroupHighRiskOpenPorts.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

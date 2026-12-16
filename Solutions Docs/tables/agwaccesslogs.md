@@ -97,7 +97,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (1)
+## Content Items Using This Table (2)
 
 ### Analytic Rules (1)
 
@@ -106,6 +106,14 @@ This table is used by the following solutions:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [A potentially malicious web request was executed against a web server](../content/azure-web-application-firewall-waf-a-potentially-malicious-web-request-was-executed-against-a-web-server-46ac55ae-47b8-414a-8f94-89ccd1962178-ef0d4240.md) |  |
+
+### Defender Custom Detections (1)
+
+**In solution [Azure Web Application Firewall (WAF)](../solutions/azure-web-application-firewall-waf.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [A potentially malicious web request was executed against a web server](../content/azure-web-application-firewall-waf-a-potentially-malicious-web-request-was-executed-against-a-web-se-xdr-46ac55ae-47b8-414a-8f94-89ccd1962178-28a7c86d.md) |  |
 
 ## Resource Types
 

@@ -107,12 +107,12 @@
 <tr>
   <td><a href="../tables/jira-audit-cl.html"><code>Jira_Audit_CL</code></a> 🔶</td>
   <td><a href="../connectors/jiraauditapi.html">[DEPRECATED] Atlassian Jira Audit (using Azure Function)</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Hunting, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/jira-audit-v2-cl.html"><code>Jira_Audit_v2_CL</code></a></td>
   <td><a href="../connectors/jiraauditccpdefinition.html">Atlassian Jira Audit (via Codeless Connector Framework)</a>, <a href="../connectors/jiraauditapi.html">[DEPRECATED] Atlassian Jira Audit (using Azure Function)</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
@@ -120,7 +120,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>29 content item(s)</strong>:</p>
+<p>This solution includes <strong>39 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -131,6 +131,10 @@
 <tbody>
 <tr>
   <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">10</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom Detection</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
@@ -221,6 +225,68 @@
   <td style="text-align:left">Medium</td>
   <td style="text-align:left">Collection</td>
   <td style="text-align:left"><a href="../tables/jira-audit-cl.html"><code>Jira_Audit_CL</code></a><br><a href="../tables/jira-audit-v2-cl.html"><code>Jira_Audit_v2_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/atlassianjiraaudit-jira-global-permission-added-xdr-5b0cec45-4a91-4f08-bb1b-392427e8f440-a5fa2196.html">Jira - Global permission added</a></td>
+  <td style="text-align:left">'Detects when global permission added.'</td>
+  <td style="text-align:left"><a href="../tables/jira-audit-cl.html"><code>Jira_Audit_CL</code></a> <em>(read)</em><br><a href="../tables/jira-audit-v2-cl.html"><code>Jira_Audit_v2_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/atlassianjiraaudit-jira-new-site-admin-user-xdr-b894593a-2b4c-4573-bc47-78715224a6f5-5a020608.html">Jira - New site admin user</a></td>
+  <td style="text-align:left">'Detects new site admin user.'</td>
+  <td style="text-align:left"><a href="../tables/jira-audit-cl.html"><code>Jira_Audit_CL</code></a> <em>(read)</em><br><a href="../tables/jira-audit-v2-cl.html"><code>Jira_Audit_v2_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/atlassianjiraaudit-jira-new-user-created-xdr-8c90f30f-c612-407c-91a0-c6a6b41ac199-6342a134.html">Jira - New user created</a></td>
+  <td style="text-align:left">'Detects when new user was created.'</td>
+  <td style="text-align:left"><a href="../tables/jira-audit-cl.html"><code>Jira_Audit_CL</code></a> <em>(read)</em><br><a href="../tables/jira-audit-v2-cl.html"><code>Jira_Audit_v2_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/atlassianjiraaudit-jira-permission-scheme-updated-xdr-72592618-fa57-45e1-9f01-ca8706a5e3f5-b4b92440.html">Jira - Permission scheme updated</a></td>
+  <td style="text-align:left">'Detects when permission scheme was updated.'</td>
+  <td style="text-align:left"><a href="../tables/jira-audit-cl.html"><code>Jira_Audit_CL</code></a> <em>(read)</em><br><a href="../tables/jira-audit-v2-cl.html"><code>Jira_Audit_v2_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/atlassianjiraaudit-jira-project-roles-changed-xdr-fb6a8001-fe87-4177-a8f3-df2302215c4f-11f8e2ee.html">Jira - Project roles changed</a></td>
+  <td style="text-align:left">'Detects when project roles were changed.'</td>
+  <td style="text-align:left"><a href="../tables/jira-audit-cl.html"><code>Jira_Audit_CL</code></a> <em>(read)</em><br><a href="../tables/jira-audit-v2-cl.html"><code>Jira_Audit_v2_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/atlassianjiraaudit-jira-site-admin-user-password-changed-xdr-6bf42891-b54d-4b4e-8533-babc5b3ea4c5-9e24c7ff.html">Jira - Site admin user password changed</a></td>
+  <td style="text-align:left">Identifies password changes for users added to the site-admins group during the previous 14 days.</td>
+  <td style="text-align:left"><a href="../tables/jira-audit-cl.html"><code>Jira_Audit_CL</code></a> <em>(read)</em><br><a href="../tables/jira-audit-v2-cl.html"><code>Jira_Audit_v2_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/atlassianjiraaudit-jira-user-removed-from-group-xdr-c13ecb19-4317-4d87-9a1c-52660dd44a7d-524ec33d.html">Jira - User removed from group</a></td>
+  <td style="text-align:left">'Detects when a user was removed from group.'</td>
+  <td style="text-align:left"><a href="../tables/jira-audit-cl.html"><code>Jira_Audit_CL</code></a> <em>(read)</em><br><a href="../tables/jira-audit-v2-cl.html"><code>Jira_Audit_v2_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/atlassianjiraaudit-jira-user-removed-from-project-xdr-5d3af0aa-833e-48ed-a29a-8cfd2705c953-767ab0da.html">Jira - User removed from project</a></td>
+  <td style="text-align:left">'Detects when a user was removed from project.'</td>
+  <td style="text-align:left"><a href="../tables/jira-audit-cl.html"><code>Jira_Audit_CL</code></a> <em>(read)</em><br><a href="../tables/jira-audit-v2-cl.html"><code>Jira_Audit_v2_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/atlassianjiraaudit-jira-user%27s-password-changed-multiple-times-xdr-943176e8-b979-45c0-8ad3-58ba6cfd41f0-9d7113c5.html">Jira - User's password changed multiple times</a></td>
+  <td style="text-align:left">'Detects when user's password was changed multiple times from different IP addresses.'</td>
+  <td style="text-align:left"><a href="../tables/jira-audit-cl.html"><code>Jira_Audit_CL</code></a> <em>(read)</em><br><a href="../tables/jira-audit-v2-cl.html"><code>Jira_Audit_v2_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/atlassianjiraaudit-jira-workflow-scheme-copied-xdr-398aa0ca-45a2-4f79-bc21-ee583bbb63bc-34e0658a.html">Jira - Workflow scheme copied</a></td>
+  <td style="text-align:left">'Detects when workflow scheme was copied.'</td>
+  <td style="text-align:left"><a href="../tables/jira-audit-cl.html"><code>Jira_Audit_CL</code></a> <em>(read)</em><br><a href="../tables/jira-audit-v2-cl.html"><code>Jira_Audit_v2_CL</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

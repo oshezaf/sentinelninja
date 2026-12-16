@@ -927,7 +927,7 @@
 <ul>
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/azurediagnostics">AzureDiagnostics Schema Reference (Azure Monitor)</a></li>
 </ul>
-<h2 id="solutions">Solutions (37)</h2>
+<h2 id="solutions">Solutions (38)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a></li>
@@ -958,6 +958,7 @@
 <li><a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a></li>
 <li><a href="../solutions/nistsp80053.html">NISTSP80053</a></li>
 <li><a href="../solutions/pci-dss-compliance.html">PCI DSS Compliance</a></li>
+<li><a href="../solutions/soc-handbook.html">SOC Handbook</a></li>
 <li><a href="../solutions/sentinelsoaressentials.html">SentinelSOARessentials</a></li>
 <li><a href="../solutions/standalone-content.html">Standalone Content</a></li>
 <li><a href="../solutions/threat-intelligence.html">Threat Intelligence</a></li>
@@ -1037,7 +1038,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (112)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (165)</h2>
 <h3 id="analytic-rules">Analytic Rules (42)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
 <table>
@@ -1289,6 +1290,206 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-star-blizzard-c2-domains-august-2022-2149d9bb-8298-444c-8f99-f7bf0274dd05-bf017854.html">Star Blizzard C2 Domains August 2022</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-custom-detections">Defender Custom Detections (33)</h3>
+<p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/apache-log4j-vulnerability-detection-azure-waf-matching-for-log4j-vuln-cve-2021-44228-xdr-2de8abd6-a613-450e-95ed-08e503369fb3-fcf853d8.html">Azure WAF matching for Log4j vuln(CVE-2021-44228)</a></td>
+  <td style="text-align:left"><code>Category in &quot;ApplicationGatewayFirewallLog,FrontdoorWebApplicationFirewallLog&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.NETWORK&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/apache-log4j-vulnerability-detection-log4j-vulnerability-exploit-aka-log4shell-ip-ioc-xdr-6e575295-a7e6-464c-8192-3e1d8fd6a990-b5d666e2.html">Log4j vulnerability exploit aka Log4Shell IP IOC</a></td>
+  <td style="text-align:left"><code>Category in &quot;AzureFirewallApplicationRule,AzureFirewallNetworkRule&quot;</code><br><code>ResourceType == &quot;AZUREFIREWALLS&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/apache-log4j-vulnerability-detection-user-agent-search-for-log4j-exploitation-attempt-xdr-29283b22-a1c0-4d16-b0a9-3460b655a46a-a9a3f5ff.html">User agent search for log4j exploitation attempt</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/azure-ddos-protection.html">Azure DDoS Protection</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-ddos-protection-ddos-attack-ip-addresses-pps-threshold-xdr-6e76fd9d-8104-41eb-bad3-26054a3ad5f0-8d7c967a.html">DDoS Attack IP Addresses - PPS Threshold</a></td>
+  <td style="text-align:left"><code>Category == &quot;DDoSMitigationFlowLogs&quot;</code><br><code>ResourceType == &quot;PUBLICIPADDRESSES&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-ddos-protection-ddos-attack-ip-addresses-percent-threshold-xdr-402a42ad-f31c-48d1-8f80-0200846b7f25-903a9f03.html">DDoS Attack IP Addresses - Percent Threshold</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/azure-firewall.html">Azure Firewall</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-firewall-abnormal-deny-rate-for-source-ip-xdr-d36bb1e3-5abc-4037-ad9a-24ba3469819e-8be57d1a.html">Abnormal Deny Rate for Source IP</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-firewall-abnormal-port-to-protocol-xdr-826f930c-2f25-4508-8e75-a95b809a4e15-9a056689.html">Abnormal Port to Protocol</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-firewall-multiple-sources-affected-by-the-same-ti-destination-xdr-4644baf7-3464-45dd-bd9d-e07687e25f81-15c64fd1.html">Multiple Sources Affected by the Same TI Destination</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-firewall-port-scan-xdr-b2c5907b-1040-4692-9802-9946031017e8-6c7e6bc7.html">Port Scan</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-firewall-port-sweep-xdr-720335f4-ee8c-4270-9424-d0859222168c-877f211b.html">Port Sweep</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-firewall-several-deny-actions-registered-xdr-f8dad4e9-3f19-4d70-ab7f-8f19ccd43a3e-ab8fe09b.html">Several deny actions registered</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/azure-key-vault.html">Azure Key Vault</a>:</strong> <code>ResourceType == &quot;VAULTS&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-key-vault-azure-key-vault-access-timeseries-anomaly-xdr-0914adab-90b5-47a3-a79f-7cdcac843aa7-23bd8f0a.html">Azure Key Vault access TimeSeries anomaly</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-key-vault-mass-secret-retrieval-from-azure-key-vault-xdr-24f8c234-d1ff-40ec-8b73-96b17a3a9c1c-811a8cd7.html">Mass secret retrieval from Azure Key Vault</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-key-vault-nrt-sensitive-azure-key-vault-operations-xdr-884ead54-cb3f-4676-a1eb-b26532d6cbfd-d2a5d8d6.html">NRT Sensitive Azure Key Vault operations</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-key-vault-sensitive-azure-key-vault-operations-xdr-d6491be0-ab2d-439d-95d6-ad8ea39277c5-c2f6529e.html">Sensitive Azure Key Vault operations</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/azure-sql-database-solution-for-sentinel.html">Azure SQL Database solution for sentinel</a>:</strong> <code>Category == &quot;SQLSecurityAuditEvents&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-sql-database-solution-for-sentinel-affected-rows-stateful-anomaly-on-database-xdr-2a632013-379d-4993-956f-615063d31e10-fa503721.html">Affected rows stateful anomaly on database</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-sql-database-solution-for-sentinel-credential-errors-stateful-anomaly-on-database-xdr-daa32afa-b5b6-427d-93e9-e32f3f359dd7-4ceabae5.html">Credential errors stateful anomaly on database</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-sql-database-solution-for-sentinel-drop-attempts-stateful-anomaly-on-database-xdr-237c3855-138c-4588-a68f-b870abd3bfc9-a7f18b0f.html">Drop attempts stateful anomaly on database</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-sql-database-solution-for-sentinel-execution-attempts-stateful-anomaly-on-database-xdr-3367fd5e-44b3-4746-a9a5-dc15c8202490-5bc3e825.html">Execution attempts stateful anomaly on database</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-sql-database-solution-for-sentinel-firewall-errors-stateful-anomaly-on-database-xdr-20f87813-3de0-4a9f-a8c0-6aaa3187be08-d6fa2b27.html">Firewall errors stateful anomaly on database</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-sql-database-solution-for-sentinel-firewall-rule-manipulation-attempts-stateful-anomaly-on-dat-xdr-05030ca6-ef66-42ca-b672-2e84d4aaf5d7-ce4878e3.html">Firewall rule manipulation attempts stateful anomaly on database</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-sql-database-solution-for-sentinel-ole-object-manipulation-attempts-stateful-anomaly-on-databa-xdr-dabd7284-004b-4237-b5ee-a22acab19eb2-b2a46c2f.html">OLE object manipulation attempts stateful anomaly on database</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-sql-database-solution-for-sentinel-outgoing-connection-attempts-stateful-anomaly-on-database-xdr-c105513d-e398-4a02-bd91-54b9b2d6fa7d-400a4272.html">Outgoing connection attempts stateful anomaly on database</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-sql-database-solution-for-sentinel-response-rows-stateful-anomaly-on-database-xdr-9851c360-5fd5-4bae-a117-b66d8476bf5e-908929a0.html">Response rows stateful anomaly on database</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-sql-database-solution-for-sentinel-syntax-errors-stateful-anomaly-on-database-xdr-c815008d-f4d1-4645-b13b-8b4bc188d5de-3ec9d848.html">Syntax errors stateful anomaly on database</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/azure-web-application-firewall-waf.html">Azure Web Application Firewall (WAF)</a>:</strong> <code>Category == &quot;FrontDoorWebApplicationFirewallLog&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-afd-waf-code-injection-xdr-ded8168e-c806-4772-af30-10576e0a7529-6cfe05b2.html">AFD WAF - Code Injection</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-afd-waf-path-traversal-attack-xdr-a4d99328-e4e6-493d-b0d5-57e6f9ddae77-56d6c0b6.html">AFD WAF - Path Traversal Attack</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-front-door-premium-waf-sqli-detection-xdr-16da3a2a-af29-48a0-8606-d467c180fe18-58391f46.html">Front Door Premium WAF - SQLi Detection</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-front-door-premium-waf-xss-detection-xdr-b7643904-5081-4920-917e-a559ddc3448f-c6acf62a.html">Front Door Premium WAF - XSS Detection</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/threat-intelligence-new.html">Threat Intelligence (NEW)</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/threat-intelligence-new-ti-map-ip-entity-to-azure-sql-security-audit-events-xdr-239d987e-ee1b-4c49-b146-e88d682930a4-9dc658bc.html">TI Map IP Entity to Azure SQL Security Audit Events</a></td>
+  <td style="text-align:left"><code>Category == &quot;SQLSecurityAuditEvents&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.SQL&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/threat-intelligence-new-ti-map-ip-entity-to-azure-key-vault-logs-xdr-7c8051a7-3d29-4c0d-a340-893423f7b0a5-6c37c983.html">TI Map IP entity to Azure Key Vault logs</a></td>
+  <td style="text-align:left"><code>ResourceType == &quot;VAULTS&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/threat-intelligence-new-ti-map-ip-entity-to-azurefirewall-xdr-4992d2f3-d6c0-4271-adac-b23532ba4492-c8ac32fc.html">TI Map IP entity to AzureFirewall</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/zinc-open-source.html">Zinc Open Source</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/zinc-open-source-%5Bdeprecated%5D-zinc-actor-iocs-domains-hashes-ips-and-useragent-october-2022-xdr-95543d6d-f00d-4193-a63f-4edeefb7ec36-12104365.html">[Deprecated] - Zinc Actor IOCs domains hashes IPs and useragent - October 2022</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -1888,6 +2089,246 @@
 </tr>
 </tbody>
 </table>
+<h3 id="defender-workbooks">Defender Workbooks (20)</h3>
+<p><strong>In solution <a href="../solutions/azure-ddos-protection.html">Azure DDoS Protection</a>:</strong> <code>Category in &quot;DDoSMitigationFlowLogs,DDoSMitigationReports,DDoSProtectionNotifications&quot;</code><br><code>Message == &quot;Packet was forwarded to service&quot;</code><br><code>Message startswith &quot;Protocol violation&quot;</code><br><code>Resource in &quot;,{Resource:label}&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-ddos-protection-azure-ddos-protection-workbook-84ac055c-4250-51b1-b4f6-1bb654d1add0-f8d186a9.html">Azure DDoS Protection Workbook</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/azure-firewall.html">Azure Firewall</a>:</strong> <code>Category in &quot;AzureFirewallApplicationRule,AzureFirewallDnsProxy,AzureFirewallNetworkRule&quot;</code><br><code>Resource in &quot;,{Resource:label}&quot;</code><br><code>ResourceType == &quot;AZUREFIREWALLS&quot;</code><br><code>msg_s !has &quot;. Rule Collection:&quot;</code><br><code>msg_s !has &quot;. Url&quot;</code><br><code>msg_s !has &quot;DNAT&quot;</code><br><code>msg_s !has &quot;No rule matched&quot;</code><br><code>msg_s !has &quot;Policy:&quot;</code><br><code>msg_s !has &quot;Reason:&quot;</code><br><code>msg_s !has &quot;Rule Collection&quot;</code><br><code>msg_s !has &quot;Rule Collection:&quot;</code><br><code>msg_s !has &quot;TLS extension was missing&quot;</code><br><code>msg_s !has &quot;Type=&quot;</code><br><code>msg_s !has &quot;Url&quot;</code><br><code>msg_s !has &quot;Web Category:&quot;</code><br><code>msg_s has &quot;. No rule matched&quot;</code><br><code>msg_s has &quot;. Rule Collection:&quot;</code><br><code>msg_s has &quot;. Url&quot;</code><br><code>msg_s has &quot;DNAT&quot;</code><br><code>msg_s has &quot;Policy:&quot;</code><br><code>msg_s has &quot;Reason:&quot;</code><br><code>msg_s has &quot;Rule Collection Group&quot;</code><br><code>msg_s has &quot;Rule Collection:&quot;</code><br><code>msg_s has &quot;Type=&quot;</code><br><code>msg_s has &quot;Url&quot;</code><br><code>msg_s has &quot;Web Category:&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-firewall-azure-firewall-edd695e8-570e-5cff-b78f-41250efbe9f7-a4751fdc.html">Azure Firewall</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/azure-key-vault.html">Azure Key Vault</a>:</strong> <code>Category == &quot;AuditEvent&quot;</code><br><code>ResourceType == &quot;VAULTS&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-key-vault-azure-key-vault-security-ee5fd11b-dc37-50a1-a63d-5a9428fc20f0-31d125e6.html">Azure Key Vault Security</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/azure-web-application-firewall-waf.html">Azure Web Application Firewall (WAF)</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-azure-waf-a374c3f4-babb-5520-8832-366fe8bd6071-3ef66539.html">Microsoft Web Application Firewall (WAF) - Azure WAF</a></td>
+  <td style="text-align:left"><code>Message has &quot;attack&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-firewall-events-da2b058d-fac5-5924-9e7f-da781ce9aa5b-60ee3825.html">Microsoft Web Application Firewall (WAF) - firewall events</a></td>
+  <td style="text-align:left"><code>Message == &quot;*&quot;</code><br><code>Message has &quot;SQL Injection&quot;</code><br><code>Message has &quot;attack&quot;</code><br><code>ResourceType == &quot;APPLICATIONGATEWAYS&quot;</code><br><code>action_s in &quot;Blocked,Detected&quot;</code><br><code>instanceId_s has &quot;role&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-gateway-access-events-8d7aabc2-f97c-5cfe-bd53-4f9478e1b4e8-05947172.html">Microsoft Web Application Firewall (WAF) - gateway access events</a></td>
+  <td style="text-align:left"><code>ResourceType == &quot;APPLICATIONGATEWAYS&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-overview-b6b63aa4-e7c8-557a-b87a-2566588ed8cf-f67d59fa.html">Microsoft Web Application Firewall (WAF) - overview</a></td>
+  <td style="text-align:left"><code>ResourceType == &quot;APPLICATIONGATEWAYS&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/azure-kubernetes-service.html">Azure kubernetes Service</a>:</strong> <code>Category == &quot;kube-audit&quot;</code><br><code>Resource in &quot;clusterrolebindings,events,pods,secrets&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-kubernetes-service-azure-kubernetes-service-aks-security-4aff05e1-468f-510c-b59c-bf92d239534b-998377bb.html">Azure Kubernetes Service (AKS) Security</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a>:</strong> <code>Category in &quot;NetworkSecurityGroupEvent,kube-audit&quot;</code><br><code>Category contains &quot;SQL&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.KEYVAULT&quot;</code><br><code>ResourceType in &quot;APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/continuousdiagnostics&amp;mitigation-continuousdiagnostics&amp;mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.html">ContinuousDiagnostics&amp;Mitigation</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong> <code>Category == &quot;AzureFirewallApplicationRule&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.html">CybersecurityMaturityModelCertification(CMMC)2.0</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/dpdp-compliance.html">DPDP Compliance</a>:</strong> <code>Category == &quot;SQLSecurityAuditEvents&quot;</code><br><code>ResourceType == &quot;SERVERS/DATABASES&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dpdp-compliance-digital-personal-data-protection-dpdp-compliance-preview-0cdcebee-a4a4-5aa2-b643-48c9265b188c-80160709.html">Digital Personal Data Protection (DPDP) Compliance (Preview)</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/gdpr-compliance-&amp;-data-security.html">GDPR Compliance &amp; Data Security</a>:</strong> <code>Category == &quot;SQLSecurityAuditEvents&quot;</code><br><code>ResourceType == &quot;SERVERS/DATABASES&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/gdpr-compliance-&amp;-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.html">GDPR Compliance And Data Security (Preview)</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/hipaa-compliance.html">HIPAA Compliance</a>:</strong> <code>Category == &quot;AzureFirewallNetworkRule&quot;</code><br><code>Category == &quot;SQLSecurityAuditEvents&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/hipaa-compliance-hipaa-compliance-workbook-preview-30cac020-0a57-5d5b-abeb-282bc1b66a9d-2108bec2.html">HIPAA Compliance Workbook (Preview)</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a>:</strong> <code>Category in &quot;AzureFirewallApplicationRule,AzureFirewallNetworkRule,EntitlementManagement,FrontdoorWebApplicationFirewallLog,GatewayDiagnosticLog,GroupManagement,IKEDiagnosticLog,NetworkSecurityGroupEvent,RouteDiagnosticLog,TunnelDiagnosticLog,UserManagement,WebApplicationFirewallLogs,kube-audit&quot;</code><br><code>Category contains &quot;SQL&quot;</code><br><code>Resource == &quot;SOC-NS-AG-WAFV2&quot;</code><br><code>ResourceProvider in &quot;MICROSOFT.CONTAINERSERVICE,MICROSOFT.KEYVAULT&quot;</code><br><code>ResourceType in &quot;APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES,SERVERS/DATABASES&quot;</code><br><code>msg_s !has &quot;. Url&quot;</code><br><code>msg_s !has &quot;No rule matched&quot;</code><br><code>msg_s !has &quot;Reason:&quot;</code><br><code>msg_s !has &quot;Rule Collection&quot;</code><br><code>msg_s !has &quot;TLS extension was missing&quot;</code><br><code>msg_s !has &quot;Web Category:&quot;</code><br><code>msg_s has &quot;. No rule matched&quot;</code><br><code>msg_s has &quot;. Url&quot;</code><br><code>msg_s has &quot;Reason:&quot;</code><br><code>msg_s has &quot;Rule Collection Group&quot;</code><br><code>msg_s has &quot;Web Category:&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.html">MaturityModelForEventLogManagementM2131</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/nistsp80053.html">NISTSP80053</a>:</strong> <code>Category in &quot;NetworkSecurityGroupEvent,kube-audit&quot;</code><br><code>Category contains &quot;SQL&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.KEYVAULT&quot;</code><br><code>ResourceType in &quot;APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.html">NISTSP80053workbook</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/pci-dss-compliance.html">PCI DSS Compliance</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/pci-dss-compliance-pci-dss-compliance-741b5044-a5e9-5460-b64c-697e2d9be3b0-bdc175fa.html">PCI DSS Compliance</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/soc-handbook.html">SOC Handbook</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/soc-handbook-microsoft-sentinel-cost-dafd4964-dd34-5c98-880a-5181d81f39b5-faae680a.html">Microsoft Sentinel Cost</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/sentinelsoaressentials.html">SentinelSOARessentials</a>:</strong> <code>ResourceProvider == &quot;MICROSOFT.LOGIC&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/sentinelsoaressentials-automation-health-08ca7ffc-dcee-5754-9257-0f267d99ff02-7b24e03a.html">Automation health</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/threatanalysis&amp;response.html">ThreatAnalysis&amp;Response</a>:</strong> <code>ResourceType == &quot;PUBLICIPADDRESSES&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/threatanalysis&amp;response-dynamic-threat-modeling-response-10651302-bb47-53a9-a6d8-ad6134d83582-5ac6388b.html">Dynamic Threat Modeling Response</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a>:</strong> <code>Category in &quot;ApplicationGatewayFirewallLog,AzureFirewallApplicationRule,AzureFirewallDnsProxy,AzureFirewallNetworkRule,DDoSMitigationReports,FrontdoorWebApplicationFirewallLog,NetworkSecurityGroupEvent,WebApplicationFirewallLogs,kube-audit&quot;</code><br><code>Category contains &quot;SQL&quot;</code><br><code>Resource == &quot;SOC-NS-AG-WAFV2&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.KEYVAULT&quot;</code><br><code>ResourceType in &quot;APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES&quot;</code><br><code>msg_s !has &quot;. Url&quot;</code><br><code>msg_s !has &quot;No rule matched&quot;</code><br><code>msg_s !has &quot;Reason:&quot;</code><br><code>msg_s !has &quot;Rule Collection&quot;</code><br><code>msg_s !has &quot;TLS extension was missing&quot;</code><br><code>msg_s !has &quot;Url&quot;</code><br><code>msg_s !has &quot;Web Category:&quot;</code><br><code>msg_s has &quot;. No rule matched&quot;</code><br><code>msg_s has &quot;. Url&quot;</code><br><code>msg_s has &quot;Reason:&quot;</code><br><code>msg_s has &quot;Rule Collection Group&quot;</code><br><code>msg_s has &quot;Url&quot;</code><br><code>msg_s has &quot;Web Category:&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.html">ZeroTrust(TIC3.0)</a></td>
+</tr>
+</tbody>
+</table>
 <h2 id="parsers-using-this-table">Parsers Using This Table (2)</h2>
 <h3 id="other-parsers">Other Parsers (2)</h3>
 <table>
@@ -1911,8 +2352,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (45 criteria, 85 total references)</h2>
-<p>References by type: 14 connectors, 70 content items, 0 ASIM parsers, 1 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (46 criteria, 126 total references)</h2>
+<p>References by type: 14 connectors, 111 content items, 0 ASIM parsers, 1 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -1928,21 +2369,45 @@
 <tr>
   <td style="text-align:left"><code>Category == &quot;SQLSecurityAuditEvents&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">18</td>
+  <td style="text-align:center">28</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>18</strong></td>
+  <td style="text-align:center"><strong>28</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>ResourceType == &quot;VAULTS&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">6</td>
+  <td style="text-align:center">11</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
+  <td style="text-align:center"><strong>11</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Category == &quot;SQLSecurityAuditEvents&quot;</code><br><code>ResourceType == &quot;SERVERS/DATABASES&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ResourceProvider == &quot;MICROSOFT.LOGIC&quot;</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Category == &quot;FrontDoorWebApplicationFirewallLog&quot;</code><br><code>action_s in &quot;AnomalyScoring,Block&quot;</code><br><code>policyMode_s == &quot;Prevention&quot;</code><br><code>ruleName_s contains &quot;949110&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Category == &quot;FrontDoorWebApplicationFirewallLog&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
@@ -1958,15 +2423,23 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ResourceProvider == &quot;MICROSOFT.LOGIC&quot;</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:left"><code>ResourceType == &quot;APPLICATIONGATEWAYS&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Category == &quot;SQLSecurityAuditEvents&quot;</code><br><code>ResourceType == &quot;SERVERS/DATABASES&quot;</code></td>
+  <td style="text-align:left"><code>Category in &quot;NetworkSecurityGroupEvent,kube-audit&quot;</code><br><code>Category contains &quot;SQL&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.KEYVAULT&quot;</code><br><code>ResourceType in &quot;APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Category == &quot;DDoSMitigationFlowLogs&quot;</code><br><code>ResourceType == &quot;PUBLICIPADDRESSES&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -1974,7 +2447,15 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Category == &quot;DDoSMitigationFlowLogs&quot;</code><br><code>ResourceType == &quot;PUBLICIPADDRESSES&quot;</code></td>
+  <td style="text-align:left"><code>Category == &quot;SQLSecurityAuditEvents&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.SQL&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Category in &quot;ApplicationGatewayFirewallLog,FrontdoorWebApplicationFirewallLog&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.NETWORK&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1982,7 +2463,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Category == &quot;SQLSecurityAuditEvents&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.SQL&quot;</code></td>
+  <td style="text-align:left"><code>Category in &quot;AzureFirewallApplicationRule,AzureFirewallNetworkRule&quot;</code><br><code>ResourceType == &quot;AZUREFIREWALLS&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2022,7 +2503,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ResourceType == &quot;APPLICATIONGATEWAYS&quot;</code></td>
+  <td style="text-align:left"><code>Category in &quot;DDoSMitigationFlowLogs,DDoSMitigationReports,DDoSProtectionNotifications&quot;</code><br><code>Message == &quot;Packet was forwarded to service&quot;</code><br><code>Message startswith &quot;Protocol violation&quot;</code><br><code>Resource in &quot;,{Resource:label}&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2030,7 +2511,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Category in &quot;NetworkSecurityGroupEvent,kube-audit&quot;</code><br><code>Category contains &quot;SQL&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.KEYVAULT&quot;</code><br><code>ResourceType in &quot;APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES&quot;</code></td>
+  <td style="text-align:left"><code>Category in &quot;AzureFirewallApplicationRule,AzureFirewallDnsProxy,AzureFirewallNetworkRule&quot;</code><br><code>Resource in &quot;,{Resource:label}&quot;</code><br><code>ResourceType == &quot;AZUREFIREWALLS&quot;</code><br><code>msg_s !has &quot;. Rule Collection:&quot;</code><br><code>msg_s !has &quot;. Url&quot;</code><br><code>msg_s !has &quot;DNAT&quot;</code><br><code>msg_s !has &quot;No rule matched&quot;</code><br><code>msg_s !has &quot;Policy:&quot;</code><br><code>msg_s !has &quot;Reason:&quot;</code><br><code>msg_s !has &quot;Rule Collection&quot;</code><br><code>msg_s !has &quot;Rule Collection:&quot;</code><br><code>msg_s !has &quot;TLS extension was missing&quot;</code><br><code>msg_s !has &quot;Type=&quot;</code><br><code>msg_s !has &quot;Url&quot;</code><br><code>msg_s !has &quot;Web Category:&quot;</code><br><code>msg_s has &quot;. No rule matched&quot;</code><br><code>msg_s has &quot;. Rule Collection:&quot;</code><br><code>msg_s has &quot;. Url&quot;</code><br><code>msg_s has &quot;DNAT&quot;</code><br><code>msg_s has &quot;Policy:&quot;</code><br><code>msg_s has &quot;Reason:&quot;</code><br><code>msg_s has &quot;Rule Collection Group&quot;</code><br><code>msg_s has &quot;Rule Collection:&quot;</code><br><code>msg_s has &quot;Type=&quot;</code><br><code>msg_s has &quot;Url&quot;</code><br><code>msg_s has &quot;Web Category:&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2038,15 +2519,79 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Category == &quot;DDoSMitigationReports&quot;</code><br><code>ResourceType == &quot;PUBLICIPADDRESSES&quot;</code></td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:left"><code>Category == &quot;AuditEvent&quot;</code><br><code>ResourceType == &quot;VAULTS&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ResourceType == &quot;AZUREFIREWALLS&quot;</code></td>
+  <td style="text-align:left"><code>Category == &quot;kube-audit&quot;</code><br><code>Resource in &quot;clusterrolebindings,events,pods,secrets&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Message == &quot;*&quot;</code><br><code>Message has &quot;SQL Injection&quot;</code><br><code>Message has &quot;attack&quot;</code><br><code>ResourceType == &quot;APPLICATIONGATEWAYS&quot;</code><br><code>action_s in &quot;Blocked,Detected&quot;</code><br><code>instanceId_s has &quot;role&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Message has &quot;attack&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Category == &quot;AzureFirewallApplicationRule&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Category == &quot;AzureFirewallNetworkRule&quot;</code><br><code>Category == &quot;SQLSecurityAuditEvents&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Category in &quot;AzureFirewallApplicationRule,AzureFirewallNetworkRule,EntitlementManagement,FrontdoorWebApplicationFirewallLog,GatewayDiagnosticLog,GroupManagement,IKEDiagnosticLog,NetworkSecurityGroupEvent,RouteDiagnosticLog,TunnelDiagnosticLog,UserManagement,WebApplicationFirewallLogs,kube-audit&quot;</code><br><code>Category contains &quot;SQL&quot;</code><br><code>Resource == &quot;SOC-NS-AG-WAFV2&quot;</code><br><code>ResourceProvider in &quot;MICROSOFT.CONTAINERSERVICE,MICROSOFT.KEYVAULT&quot;</code><br><code>ResourceType in &quot;APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES,SERVERS/DATABASES&quot;</code><br><code>msg_s !has &quot;. Url&quot;</code><br><code>msg_s !has &quot;No rule matched&quot;</code><br><code>msg_s !has &quot;Reason:&quot;</code><br><code>msg_s !has &quot;Rule Collection&quot;</code><br><code>msg_s !has &quot;TLS extension was missing&quot;</code><br><code>msg_s !has &quot;Web Category:&quot;</code><br><code>msg_s has &quot;. No rule matched&quot;</code><br><code>msg_s has &quot;. Url&quot;</code><br><code>msg_s has &quot;Reason:&quot;</code><br><code>msg_s has &quot;Rule Collection Group&quot;</code><br><code>msg_s has &quot;Web Category:&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ResourceType == &quot;PUBLICIPADDRESSES&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Category in &quot;ApplicationGatewayFirewallLog,AzureFirewallApplicationRule,AzureFirewallDnsProxy,AzureFirewallNetworkRule,DDoSMitigationReports,FrontdoorWebApplicationFirewallLog,NetworkSecurityGroupEvent,WebApplicationFirewallLogs,kube-audit&quot;</code><br><code>Category contains &quot;SQL&quot;</code><br><code>Resource == &quot;SOC-NS-AG-WAFV2&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.KEYVAULT&quot;</code><br><code>ResourceType in &quot;APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES&quot;</code><br><code>msg_s !has &quot;. Url&quot;</code><br><code>msg_s !has &quot;No rule matched&quot;</code><br><code>msg_s !has &quot;Reason:&quot;</code><br><code>msg_s !has &quot;Rule Collection&quot;</code><br><code>msg_s !has &quot;TLS extension was missing&quot;</code><br><code>msg_s !has &quot;Url&quot;</code><br><code>msg_s !has &quot;Web Category:&quot;</code><br><code>msg_s has &quot;. No rule matched&quot;</code><br><code>msg_s has &quot;. Url&quot;</code><br><code>msg_s has &quot;Reason:&quot;</code><br><code>msg_s has &quot;Rule Collection Group&quot;</code><br><code>msg_s has &quot;Url&quot;</code><br><code>msg_s has &quot;Web Category:&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ResourceProvider == &quot;MICROSOFT.KEYVAULT&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -2070,31 +2615,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ResourceProvider == &quot;MICROSOFT.KEYVAULT&quot;</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>Category in &quot;cluster-autoscaler,guard,kube-apiserver,kube-audit,kube-audit-admin,kube-controller-manager,kube-scheduler&quot;</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ResourceProvider == &quot;MICROSOFT.SEARCH&quot;</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ResourceProvider == &quot;MICROSOFT.DATALAKESTORE&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -2110,15 +2631,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Category in &quot;AutomaticTuning,Basic,Blocks,DatabaseWaitStatistics,Deadlocks,DevOpsOperationsAudit,Errors,InstanceAndAppAdvanced,QueryStoreWaitStatistics,SQLInsights,SQLSecurityAuditEvents,Timeouts,WorkloadManagement&quot;</code><br><code>Category contains &quot;SQLSecurityAuditEvents&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.SQL&quot;</code><br><code>ResourceType == &quot;SERVERS/DATABASES&quot;</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ResourceProvider == &quot;MICROSOFT.BATCH&quot;</code></td>
+  <td style="text-align:left"><code>Category == &quot;DDoSMitigationReports&quot;</code><br><code>ResourceType == &quot;PUBLICIPADDRESSES&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -2142,17 +2655,41 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Category in &quot;ApplicationGatewayFirewallLog,FrontdoorWebApplicationFirewallLog&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.NETWORK&quot;</code></td>
-  <td style="text-align:center">-</td>
+  <td style="text-align:left"><code>Category in &quot;AutomaticTuning,Basic,Blocks,DatabaseWaitStatistics,Deadlocks,DevOpsOperationsAudit,Errors,InstanceAndAppAdvanced,QueryStoreWaitStatistics,SQLInsights,SQLSecurityAuditEvents,Timeouts,WorkloadManagement&quot;</code><br><code>Category contains &quot;SQLSecurityAuditEvents&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.SQL&quot;</code><br><code>ResourceType == &quot;SERVERS/DATABASES&quot;</code></td>
   <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Category in &quot;AzureFirewallApplicationRule,AzureFirewallNetworkRule&quot;</code><br><code>ResourceType == &quot;AZUREFIREWALLS&quot;</code></td>
-  <td style="text-align:center">-</td>
+  <td style="text-align:left"><code>ResourceType == &quot;AZUREFIREWALLS&quot;</code></td>
   <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ResourceProvider == &quot;MICROSOFT.SEARCH&quot;</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ResourceProvider == &quot;MICROSOFT.BATCH&quot;</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ResourceProvider == &quot;MICROSOFT.DATALAKESTORE&quot;</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>
@@ -2182,71 +2719,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Category in &quot;DDoSMitigationFlowLogs,DDoSMitigationReports,DDoSProtectionNotifications&quot;</code><br><code>Message == &quot;Packet was forwarded to service&quot;</code><br><code>Message startswith &quot;Protocol violation&quot;</code><br><code>Resource in &quot;,{Resource:label}&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Category in &quot;AzureFirewallApplicationRule,AzureFirewallDnsProxy,AzureFirewallNetworkRule&quot;</code><br><code>Resource in &quot;,{Resource:label}&quot;</code><br><code>ResourceType == &quot;AZUREFIREWALLS&quot;</code><br><code>msg_s !has &quot;. Rule Collection:&quot;</code><br><code>msg_s !has &quot;. Url&quot;</code><br><code>msg_s !has &quot;DNAT&quot;</code><br><code>msg_s !has &quot;No rule matched&quot;</code><br><code>msg_s !has &quot;Policy:&quot;</code><br><code>msg_s !has &quot;Reason:&quot;</code><br><code>msg_s !has &quot;Rule Collection&quot;</code><br><code>msg_s !has &quot;Rule Collection:&quot;</code><br><code>msg_s !has &quot;TLS extension was missing&quot;</code><br><code>msg_s !has &quot;Type=&quot;</code><br><code>msg_s !has &quot;Url&quot;</code><br><code>msg_s !has &quot;Web Category:&quot;</code><br><code>msg_s has &quot;. No rule matched&quot;</code><br><code>msg_s has &quot;. Rule Collection:&quot;</code><br><code>msg_s has &quot;. Url&quot;</code><br><code>msg_s has &quot;DNAT&quot;</code><br><code>msg_s has &quot;Policy:&quot;</code><br><code>msg_s has &quot;Reason:&quot;</code><br><code>msg_s has &quot;Rule Collection Group&quot;</code><br><code>msg_s has &quot;Rule Collection:&quot;</code><br><code>msg_s has &quot;Type=&quot;</code><br><code>msg_s has &quot;Url&quot;</code><br><code>msg_s has &quot;Web Category:&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Category == &quot;AuditEvent&quot;</code><br><code>ResourceType == &quot;VAULTS&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Category == &quot;kube-audit&quot;</code><br><code>Resource in &quot;clusterrolebindings,events,pods,secrets&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Message == &quot;*&quot;</code><br><code>Message has &quot;SQL Injection&quot;</code><br><code>Message has &quot;attack&quot;</code><br><code>ResourceType == &quot;APPLICATIONGATEWAYS&quot;</code><br><code>action_s in &quot;Blocked,Detected&quot;</code><br><code>instanceId_s has &quot;role&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Message has &quot;attack&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>Category in &quot;All,AzureFirewallNetworkRule,NetworkSecurityGroupRuleCounter&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.KEYVAULT&quot;</code><br><code>ResourceType == &quot;AZUREFIREWALLS&quot;</code><br><code>msg_s !has &quot;. Rule Collection:&quot;</code><br><code>msg_s !has &quot;DNAT&quot;</code><br><code>msg_s !has &quot;Policy:&quot;</code><br><code>msg_s !has &quot;Rule Collection:&quot;</code><br><code>msg_s !has &quot;Type=&quot;</code><br><code>msg_s has &quot;. Rule Collection:&quot;</code><br><code>msg_s has &quot;DNAT&quot;</code><br><code>msg_s has &quot;Policy:&quot;</code><br><code>msg_s has &quot;Rule Collection:&quot;</code><br><code>msg_s has &quot;Type=&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Category == &quot;AzureFirewallApplicationRule&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Category == &quot;AzureFirewallNetworkRule&quot;</code><br><code>Category == &quot;SQLSecurityAuditEvents&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2262,36 +2735,12 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Category in &quot;AzureFirewallApplicationRule,AzureFirewallNetworkRule,EntitlementManagement,FrontdoorWebApplicationFirewallLog,GatewayDiagnosticLog,GroupManagement,IKEDiagnosticLog,NetworkSecurityGroupEvent,RouteDiagnosticLog,TunnelDiagnosticLog,UserManagement,WebApplicationFirewallLogs,kube-audit&quot;</code><br><code>Category contains &quot;SQL&quot;</code><br><code>Resource == &quot;SOC-NS-AG-WAFV2&quot;</code><br><code>ResourceProvider in &quot;MICROSOFT.CONTAINERSERVICE,MICROSOFT.KEYVAULT&quot;</code><br><code>ResourceType in &quot;APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES,SERVERS/DATABASES&quot;</code><br><code>msg_s !has &quot;. Url&quot;</code><br><code>msg_s !has &quot;No rule matched&quot;</code><br><code>msg_s !has &quot;Reason:&quot;</code><br><code>msg_s !has &quot;Rule Collection&quot;</code><br><code>msg_s !has &quot;TLS extension was missing&quot;</code><br><code>msg_s !has &quot;Web Category:&quot;</code><br><code>msg_s has &quot;. No rule matched&quot;</code><br><code>msg_s has &quot;. Url&quot;</code><br><code>msg_s has &quot;Reason:&quot;</code><br><code>msg_s has &quot;Rule Collection Group&quot;</code><br><code>msg_s has &quot;Web Category:&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ResourceType == &quot;PUBLICIPADDRESSES&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Category in &quot;ApplicationGatewayFirewallLog,AzureFirewallApplicationRule,AzureFirewallDnsProxy,AzureFirewallNetworkRule,DDoSMitigationReports,FrontdoorWebApplicationFirewallLog,NetworkSecurityGroupEvent,WebApplicationFirewallLogs,kube-audit&quot;</code><br><code>Category contains &quot;SQL&quot;</code><br><code>Resource == &quot;SOC-NS-AG-WAFV2&quot;</code><br><code>ResourceProvider == &quot;MICROSOFT.KEYVAULT&quot;</code><br><code>ResourceType in &quot;APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES&quot;</code><br><code>msg_s !has &quot;. Url&quot;</code><br><code>msg_s !has &quot;No rule matched&quot;</code><br><code>msg_s !has &quot;Reason:&quot;</code><br><code>msg_s !has &quot;Rule Collection&quot;</code><br><code>msg_s !has &quot;TLS extension was missing&quot;</code><br><code>msg_s !has &quot;Url&quot;</code><br><code>msg_s !has &quot;Web Category:&quot;</code><br><code>msg_s has &quot;. No rule matched&quot;</code><br><code>msg_s has &quot;. Url&quot;</code><br><code>msg_s has &quot;Reason:&quot;</code><br><code>msg_s has &quot;Rule Collection Group&quot;</code><br><code>msg_s has &quot;Url&quot;</code><br><code>msg_s has &quot;Web Category:&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>14</strong></td>
-  <td style="text-align:center"><strong>70</strong></td>
+  <td style="text-align:center"><strong>111</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>1</strong></td>
-  <td style="text-align:center"><strong>85</strong></td>
+  <td style="text-align:center"><strong>126</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2311,13 +2760,29 @@
 <tr>
   <td style="text-align:left"><code>SQLSecurityAuditEvents</code></td>
   <td style="text-align:center">1</td>
-  <td style="text-align:center">24</td>
+  <td style="text-align:center">38</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>25</strong></td>
+  <td style="text-align:center"><strong>39</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>kube-audit</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">14</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>15</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>AzureFirewallNetworkRule</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">12</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center"><strong>13</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>NetworkSecurityGroupEvent</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">9</td>
   <td style="text-align:center">-</td>
@@ -2327,50 +2792,58 @@
 <tr>
   <td style="text-align:left"><code>ApplicationGatewayFirewallLog</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">10</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>10</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>FrontdoorWebApplicationFirewallLog</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">10</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>10</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>AzureFirewallApplicationRule</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">10</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>10</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>FrontDoorWebApplicationFirewallLog</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">8</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>8</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>AzureFirewallNetworkRule</code></td>
+  <td style="text-align:left"><code>contains SQL</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">7</td>
+  <td style="text-align:center">8</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>8</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>FrontdoorWebApplicationFirewallLog</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">7</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>7</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>NetworkSecurityGroupEvent</code></td>
+  <td style="text-align:left"><code>DDoSMitigationReports</code></td>
   <td style="text-align:center">1</td>
-  <td style="text-align:center">5</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>AzureFirewallApplicationRule</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>FrontDoorWebApplicationFirewallLog</code></td>
+  <td style="text-align:left"><code>DDoSMitigationFlowLogs</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>ApplicationGatewayAccessLog</code></td>
@@ -2389,7 +2862,7 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>contains SQL</code></td>
+  <td style="text-align:left"><code>AzureFirewallDnsProxy</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
@@ -2397,20 +2870,12 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>DDoSMitigationReports</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:left"><code>WebApplicationFirewallLogs</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>DDoSMitigationFlowLogs</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has kube-audit</code></td>
@@ -2429,7 +2894,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>AzureFirewallDnsProxy</code></td>
+  <td style="text-align:left"><code>DDoSProtectionNotifications</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2437,7 +2902,63 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>WebApplicationFirewallLogs</code></td>
+  <td style="text-align:left"><code>AuditEvent</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>EntitlementManagement</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>GatewayDiagnosticLog</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>GroupManagement</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>IKEDiagnosticLog</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>RouteDiagnosticLog</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>TunnelDiagnosticLog</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>UserManagement</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2597,79 +3118,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>DDoSProtectionNotifications</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>AuditEvent</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>All</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>EntitlementManagement</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>GatewayDiagnosticLog</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>GroupManagement</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>IKEDiagnosticLog</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>RouteDiagnosticLog</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>TunnelDiagnosticLog</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>UserManagement</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2694,42 +3143,42 @@
 <tr>
   <td style="text-align:left"><code>has attack</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Packet was forwarded to service</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Packet was forwarded to service</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>startswith Protocol violation</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>*</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has SQL Injection</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2749,13 +3198,45 @@
 <tr>
   <td style="text-align:left"><code>{Resource:label}</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>SOC-NS-AG-WAFV2</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>clusterrolebindings</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>SOC-NS-AG-WAFV2</code></td>
+  <td style="text-align:left"><code>events</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>pods</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>secrets</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2764,38 +3245,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>ClusterRoleBinding</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>clusterrolebindings</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>events</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>pods</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>secrets</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2820,26 +3269,42 @@
 <tr>
   <td style="text-align:left"><code>MICROSOFT.KEYVAULT</code></td>
   <td style="text-align:center">1</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">9</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>MICROSOFT.LOGIC</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>10</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>MICROSOFT.SQL</code></td>
   <td style="text-align:center">1</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>MICROSOFT.LOGIC</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>MICROSOFT.NETWORK</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>MICROSOFT.CONTAINERSERVICE</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>MICROSOFT.STREAMANALYTICS</code></td>
@@ -2858,7 +3323,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>MICROSOFT.SEARCH</code></td>
+  <td style="text-align:left"><code>MICROSOFT.EVENTHUB</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -2866,7 +3331,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>MICROSOFT.DATALAKESTORE</code></td>
+  <td style="text-align:left"><code>MICROSOFT.SEARCH</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -2882,25 +3347,9 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>MICROSOFT.EVENTHUB</code></td>
+  <td style="text-align:left"><code>MICROSOFT.DATALAKESTORE</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>MICROSOFT.NETWORK</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>MICROSOFT.CONTAINERSERVICE</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>
@@ -2921,23 +3370,55 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><code>APPLICATIONGATEWAYS</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">14</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>15</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>PUBLICIPADDRESSES</code></td>
   <td style="text-align:center">1</td>
-  <td style="text-align:center">7</td>
+  <td style="text-align:center">13</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>8</strong></td>
+  <td style="text-align:center"><strong>14</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>AZUREFIREWALLS</code></td>
   <td style="text-align:center">1</td>
-  <td style="text-align:center">7</td>
+  <td style="text-align:center">13</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>8</strong></td>
+  <td style="text-align:center"><strong>14</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>APPLICATIONGATEWAYS</code></td>
+  <td style="text-align:left"><code>VAULTS</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">14</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>14</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>CDNWEBAPPLICATIONFIREWALLPOLICIES</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">8</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>9</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>FRONTDOORS</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">8</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>9</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>SERVERS/DATABASES</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
@@ -2945,44 +3426,12 @@
   <td style="text-align:center"><strong>8</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>VAULTS</code></td>
+  <td style="text-align:left"><code>PROFILES</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">8</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>8</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>CDNWEBAPPLICATIONFIREWALLPOLICIES</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>FRONTDOORS</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>SERVERS/DATABASES</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>PROFILES</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 </tbody>
 </table>
@@ -3025,10 +3474,10 @@
 <tr>
   <td style="text-align:left"><code>Blocked</code></td>
   <td style="text-align:center">1</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>AnomalyScoring</code></td>
@@ -3057,10 +3506,10 @@
 <tr>
   <td style="text-align:left"><code>Detected</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>
@@ -3460,10 +3909,10 @@
 <tr>
   <td style="text-align:left"><code>has role</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>
@@ -3483,186 +3932,186 @@
 <tr>
   <td style="text-align:left"><code>!has . Url</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!has No rule matched</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!has Reason:</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!has Rule Collection</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!has TLS extension was missing</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!has Web Category:</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has . No rule matched</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has . Url</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has Reason:</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has Rule Collection Group</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has Web Category:</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!has Url</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Url</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!has . Rule Collection:</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>!has . Rule Collection:</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>!has DNAT</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!has Policy:</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!has Rule Collection:</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!has Type=</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>!has Url</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has . Rule Collection:</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has DNAT</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has Policy:</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has Rule Collection:</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has Type=</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has Url</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 </tbody>
 </table>

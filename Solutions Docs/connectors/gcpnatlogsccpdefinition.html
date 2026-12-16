@@ -68,6 +68,7 @@
 </tbody>
 </table>
 <p>The Google Cloud Platform NAT data connector provides the capability to ingest Cloud NAT Audit logs and Cloud NAT Traffic logs into Microsoft Sentinel using the Compute Engine API. Refer the <a href="https://cloud.google.com/nat/docs/overview">Product overview</a> document for more details.</p>
+<p>This data connector is one of the GCP Pub/Sub connectors based on the Codeless Connector Framework (CCF). You can ingest logs from your GCP environment using the GCP <a href="https://cloud.google.com/pubsub/docs/overview">Pub/Sub capability</a>. Details can be found in <a href="https://learn.microsoft.com/en-us/azure/sentinel/connect-google-cloud-platform?tabs=terraform%2Cterraformgke%2Cauditlogs">Ingest Google Cloud Platform log data into Microsoft Sentinel | Microsoft Learn</a>.</p>
 <h2 id="tables-ingested">Tables Ingested</h2>
 <p>This connector ingests data into the following tables:</p>
 <table>
@@ -106,20 +107,74 @@
 <blockquote>
 <p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
 </blockquote>
-<p><strong>1. Connect GCP NAT to Microsoft Sentinel</strong></p>
-<h4 id="1-setup-the-gcp-environment">1. Setup the GCP environment</h4>
-<p>Ensure to have the following resources from the GCP Console:
-Project ID, Project Name, GCP Subscription name for the project, Workload Identity Pool ID, Workspace Identity Provider ID, and a Service Account to establish the connection.
-For more information, refer the <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/GoogleCloudPlatformNAT/Data%20Connectors/README.md">Connector tutorial</a> for log setup and authentication setup tutorial.</p>
-<p>Find the Log set up script <a href="https://github.com/Azure/Azure-Sentinel/blob/master/DataConnectors/GCP/Terraform/sentinel_resources_creation/GCPCloudNATLogsSetup/GCPCloudNATLogsSetup.tf"><strong>here</strong></a>
-&amp; the Authentication set up script <a href="https://github.com/Azure/Azure-Sentinel/tree/master/DataConnectors/GCP/Terraform/sentinel_resources_creation/GCPInitialAuthenticationSetup"><strong>here</strong></a></p>
-<p><strong>Government Cloud:</strong></p>
-<h4 id="1-setup-the-gcp-environment">1. Setup the GCP environment</h4>
-<p>Ensure to have the following resources from the GCP Console:
-Project ID, Project Name, GCP Subscription name for the project, Workload Identity Pool ID, Workspace Identity Provider ID, and a Service Account to establish the connection.
-For more information, refer the <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/GoogleCloudPlatformNAT/Data%20Connectors/README.md">Connector tutorial</a> for log setup and authentication setup tutorial.</p>
-<p>Find the Log set up script <a href="https://github.com/Azure/Azure-Sentinel/blob/master/DataConnectors/GCP/Terraform/sentinel_resources_creation_gov/GCPCloudNATLogsSetup/GCPCloudNATLogsSetup.tf"><strong>here</strong></a>
-&amp; the Authentication set up script <a href="https://github.com/Azure/Azure-Sentinel/tree/master/DataConnectors/GCP/Terraform/sentinel_resources_creation_gov/GCPInitialAuthenticationSetupGov"><strong>here</strong></a></p>
+<p><strong>1. Connect GCP NAT to Microsoft Sentinel</strong>
+Please reference <a href="https://learn.microsoft.com/en-us/azure/sentinel/connect-google-cloud-platform?tabs=terraform%2Cauditlogs">Ingest Google Cloud Platform log data into Microsoft Sentinel</a>.</p>
+<h4 id="1-set-up-your-gcp-environment">1. Set up your GCP environment</h4>
+<p>You must have the following GCP resources defined and configured: topic, subscription for the topic, workload identity pool, workload identity provider, and service account with permissions to get and consume from the subscription.</p>
+<p><strong>Use a dedicated log routing sink, Pub/Sub topic, and Pub/Sub subscription for each GCP/Google connector</strong>, for example, Google Kubernetes Engine (via Codeless Connector Framework) and GCP Pub/Sub Audit Logs. Do not connect independent collectors to the same subscription; they compete for messages.</p>
+<h5 id="1-set-up-microsoft-sentinel-authentication-in-gcp">1) Set up Microsoft Sentinel authentication in GCP</h5>
+<p>Check <a href="https://learn.microsoft.com/en-us/azure/sentinel/connect-google-cloud-platform?tabs=terraform%2Cterraformgke%2Cauditlogs#set-up-gcp-authentication">Set Up GCP Authentication</a>. Use <a href="https://github.com/Azure/Azure-Sentinel/blob/master/DataConnectors/GCP/Terraform/sentinel_resources_creation/GCPInitialAuthenticationSetup/GCPInitialAuthenticationSetup.tf">GCPInitialAuthenticationSetup.tf</a> or follow the manual steps. If you already set up authentication for another GCP connector in the same project and cloud, you do not need to run the authentication setup again. Reuse the existing <code>Workload Identity Pool ID</code> and <code>Workload Identity Provider ID</code>, and verify that the service account can get and consume from this connector's subscription.</p>
+<h5 id="2-set-up-log-collection-in-gcp-and-ingestion-into-microsoft-sentinel">2) Set up log collection in GCP and ingestion into Microsoft Sentinel.</h5>
+<p>Use <a href="https://github.com/Azure/Azure-Sentinel/blob/master/DataConnectors/GCP/Terraform/sentinel_resources_creation/GCPCloudNATLogsSetup/GCPCloudNATLogsSetup.tf">GCPCloudNATLogsSetup.tf</a>, or reference the <a href="https://learn.microsoft.com/en-us/azure/sentinel/connect-google-cloud-platform?tabs=manual%2Cterraformgke%2Cauditlogs#set-up-gcp-audit-logs">manual steps for the GCP audit logs data connector</a> and adapt them to your use case.</p>
+<p>Check the filter configured in the sink, preview the matching logs, and customize the filter to collect the logs you need.</p>
+<p>NAT uses two separate subscriptions on its dedicated topic, one for traffic and one for audit. Keep that split and follow the setup script's subscription naming.</p>
+<p>For more information, refer to the <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/GoogleCloudPlatformNAT/Data%20Connectors/README.md">Connector tutorial</a> for this connector's setup guidance.</p>
+<p><strong>DCR routing:</strong> After the sink exports a log, the data collection rule (DCR) also applies the following <code>transformKql</code> conditions. Records that match none of these conditions are not ingested into these tables.</p>
+<table>
+<thead>
+<tr>
+  <th>Sentinel table</th>
+  <th>DCR condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>GCPNAT</code></td>
+  <td><code>LogName endswith 'nat_flows'</code></td>
+</tr>
+<tr>
+  <td><code>GCPNATAudit</code></td>
+  <td><code>GCPResourceType == 'gce_router' and ServiceName == 'compute.googleapis.com' and MethodName has 'v1.compute.routers.'</code></td>
+</tr>
+</tbody>
+</table>
+<p>For details about the provided scripts, see the <a href="https://github.com/Azure/Azure-Sentinel/tree/master/DataConnectors/GCP/Terraform">GCP Terraform setup documentation</a>.</p>
+<p><a href="https://learn.microsoft.com/en-us/azure/sentinel/connect-google-cloud-platform?tabs=manual%2Cterraformgke%2Cauditlogs#troubleshooting">Troubleshooting</a></p>
+<p><strong>Government Cloud:</strong>
+Please reference <a href="https://learn.microsoft.com/en-us/azure/sentinel/connect-google-cloud-platform?tabs=terraform%2Cauditlogs">Ingest Google Cloud Platform log data into Microsoft Sentinel</a>.</p>
+<h4 id="1-set-up-your-gcp-environment">1. Set up your GCP environment</h4>
+<p>You must have the following GCP resources defined and configured: topic, subscription for the topic, workload identity pool, workload identity provider, and service account with permissions to get and consume from the subscription.</p>
+<p><strong>Use a dedicated log routing sink, Pub/Sub topic, and Pub/Sub subscription for each GCP/Google connector</strong>, for example, Google Kubernetes Engine (via Codeless Connector Framework) and GCP Pub/Sub Audit Logs. Do not connect independent collectors to the same subscription; they compete for messages.</p>
+<h5 id="1-set-up-microsoft-sentinel-authentication-in-gcp">1) Set up Microsoft Sentinel authentication in GCP</h5>
+<p>Check <a href="https://learn.microsoft.com/en-us/azure/sentinel/connect-google-cloud-platform?tabs=terraform%2Cterraformgke%2Cauditlogs#set-up-gcp-authentication">Set Up GCP Authentication</a>. Use <a href="https://github.com/Azure/Azure-Sentinel/blob/master/DataConnectors/GCP/Terraform/sentinel_resources_creation_gov/GCPInitialAuthenticationSetupGov/GCPInitialAuthenticationSetupGov.tf">GCPInitialAuthenticationSetupGov.tf</a> or follow the manual steps. If you already set up authentication for another GCP connector in the same project and cloud, you do not need to run the authentication setup again. Reuse the existing <code>Workload Identity Pool ID</code> and <code>Workload Identity Provider ID</code>, and verify that the service account can get and consume from this connector's subscription.</p>
+<h5 id="2-set-up-log-collection-in-gcp-and-ingestion-into-microsoft-sentinel">2) Set up log collection in GCP and ingestion into Microsoft Sentinel.</h5>
+<p>Use <a href="https://github.com/Azure/Azure-Sentinel/blob/master/DataConnectors/GCP/Terraform/sentinel_resources_creation_gov/GCPCloudNATLogsSetup/GCPCloudNATLogsSetup.tf">GCPCloudNATLogsSetup.tf</a>, or reference the <a href="https://learn.microsoft.com/en-us/azure/sentinel/connect-google-cloud-platform?tabs=manual%2Cterraformgke%2Cauditlogs#set-up-gcp-audit-logs">manual steps for the GCP audit logs data connector</a> and adapt them to your use case.</p>
+<p>Check the filter configured in the sink, preview the matching logs, and customize the filter to collect the logs you need.</p>
+<p>NAT uses two separate subscriptions on its dedicated topic, one for traffic and one for audit. Keep that split and follow the setup script's subscription naming.</p>
+<p>For more information, refer to the <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/GoogleCloudPlatformNAT/Data%20Connectors/README.md">Connector tutorial</a> for this connector's setup guidance.</p>
+<p><strong>DCR routing:</strong> After the sink exports a log, the data collection rule (DCR) also applies the following <code>transformKql</code> conditions. Records that match none of these conditions are not ingested into these tables.</p>
+<table>
+<thead>
+<tr>
+  <th>Sentinel table</th>
+  <th>DCR condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>GCPNAT</code></td>
+  <td><code>LogName endswith 'nat_flows'</code></td>
+</tr>
+<tr>
+  <td><code>GCPNATAudit</code></td>
+  <td><code>GCPResourceType == 'gce_router' and ServiceName == 'compute.googleapis.com' and MethodName has 'v1.compute.routers.'</code></td>
+</tr>
+</tbody>
+</table>
+<h5 id="3-azure-government-terraform-scripts">3) Azure Government Terraform scripts</h5>
+<p>Use the Government-specific log setup script <a href="https://github.com/Azure/Azure-Sentinel/blob/master/DataConnectors/GCP/Terraform/sentinel_resources_creation_gov/GCPCloudNATLogsSetup/GCPCloudNATLogsSetup.tf">GCPCloudNATLogsSetup.tf</a> and authentication script <a href="https://github.com/Azure/Azure-Sentinel/blob/master/DataConnectors/GCP/Terraform/sentinel_resources_creation_gov/GCPInitialAuthenticationSetupGov/GCPInitialAuthenticationSetupGov.tf">GCPInitialAuthenticationSetupGov.tf</a>. These scripts are designed for Azure Government.</p>
+<p>For details about the provided scripts, see the <a href="https://github.com/Azure/Azure-Sentinel/tree/master/DataConnectors/GCP/Terraform">GCP Terraform setup documentation</a>.</p>
+<p><a href="https://learn.microsoft.com/en-us/azure/sentinel/connect-google-cloud-platform?tabs=manual%2Cterraformgke%2Cauditlogs#troubleshooting">Troubleshooting</a></p>
 <ul>
 <li><strong>Tenant ID: A unique identifier that is used as an input in the Terraform configuration within a GCP environment.</strong>: <code>TenantId</code><blockquote>
 <p><em>Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.</em></p>

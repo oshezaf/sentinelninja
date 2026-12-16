@@ -71,7 +71,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (2)
+## Content Items Using This Table (4)
 
 ### Workbooks (2)
 
@@ -86,6 +86,20 @@ This table is used by the following solutions:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [UEBABehaviorsAnalysisWorkbook](../content/ueba-essentials-uebabehaviorsanalysisworkbook-c444e4d9.md) |  |
+
+### Defender Workbooks (2)
+
+**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Insider Risk Management](../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.md) |  |
+
+**In solution [UEBA Essentials](../solutions/ueba-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [UEBA Behaviors Analysis Workbook](../content/ueba-essentials-ueba-behaviors-analysis-workbook-44b44b54-a8dd-54bc-88d9-4dd2be93f306-eeac6a0d.md) |  |
 
 ## Resource Types
 

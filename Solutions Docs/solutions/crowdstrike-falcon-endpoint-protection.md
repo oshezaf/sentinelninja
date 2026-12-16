@@ -79,7 +79,7 @@ This solution uses **30 table(s)**:
 | [`ASimRegistryEventLogs_CL`](../tables/asimregistryeventlogs-cl.md) | [CrowdStrike Falcon Data Replicator (CrowdStrike Managed AWS-S3)](../connectors/crowdstrikereplicatorv2.md) | - |
 | [`ASimUserManagementActivityLogs`](../tables/asimusermanagementactivitylogs.md) | [CrowdStrike Falcon Data Replicator (CrowdStrike Managed AWS-S3)](../connectors/crowdstrikereplicatorv2.md) | - |
 | [`ASimUserManagementLogs_CL`](../tables/asimusermanagementlogs-cl.md) | [CrowdStrike Falcon Data Replicator (CrowdStrike Managed AWS-S3)](../connectors/crowdstrikereplicatorv2.md) | - |
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md) (dependency), [Common Event Format (CEF) via AMA](../connectors/cefama.md) (dependency), [[Deprecated] CrowdStrike Falcon Endpoint Protection via AMA](../connectors/crowdstrikefalconendpointprotectionama.md), [[Deprecated] CrowdStrike Falcon Endpoint Protection via Legacy Agent](../connectors/crowdstrikefalconendpointprotection.md) | Analytics, Workbooks |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md) (dependency), [Common Event Format (CEF) via AMA](../connectors/cefama.md) (dependency), [[Deprecated] CrowdStrike Falcon Endpoint Protection via AMA](../connectors/crowdstrikefalconendpointprotectionama.md), [[Deprecated] CrowdStrike Falcon Endpoint Protection via Legacy Agent](../connectors/crowdstrikefalconendpointprotection.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
 | [`CrowdStrikeAlertsV2_CL`](../tables/crowdstrikealertsv2-cl.md) | [CrowdStrike API Data Connector (via Codeless Connector Framework)](../connectors/crowdstrikeapiconnector.md) | - |
 | [`CrowdStrikeCasesV2_CL`](../tables/crowdstrikecasesv2-cl.md) | [CrowdStrike API Data Connector (via Codeless Connector Framework)](../connectors/crowdstrikeapiconnector.md) | - |
 | [`CrowdStrikeDetectionsV2_CL`](../tables/crowdstrikedetectionsv2-cl.md) | [CrowdStrike API Data Connector (via Codeless Connector Framework)](../connectors/crowdstrikeapiconnector.md) | - |
@@ -107,14 +107,16 @@ The following **1 table(s)** are used internally by this solution's content item
 
 ## Content Items
 
-This solution includes **11 content item(s)** (10 in solution, 1 discovered 🔍):
+This solution includes **14 content item(s)** (13 in solution, 1 discovered 🔍):
 
 | Content Type | Total | In Solution | Discovered |
 |:-------------|------:|------------:|-----------:|
 | Parsers | 5 | 4 | 1 |
 | Playbooks | 3 | 3 | - |
 | Analytic Rules | 2 | 2 | - |
+| Custom Detection | 2 | 2 | - |
 | Workbooks | 1 | 1 | - |
+| Defender Workbook | 1 | 1 | - |
 
 ### Analytic Rules
 
@@ -123,11 +125,24 @@ This solution includes **11 content item(s)** (10 in solution, 1 discovered 🔍
 | [Common Event Format (CEF) via AMA - Critical Severity Detection](../content/crowdstrike-falcon-endpoint-protection-common-event-format-cef-via-ama-critical-severity-detection-f7d298b2-726c-42a5-bbac-0d7f9950f527-2c942313.md) | High | Execution, Impact | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 | [Common Event Format (CEF) via AMA - Critical or High Severity Detections by User](../content/crowdstrike-falcon-endpoint-protection-common-event-format-cef-via-ama-critical-or-high-severity-detecti-4465ebde-b381-45f7-ad08-7d818070a11c-f81cc940.md) | High | Impact, DefenseEvasion | - |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Common Event Format (CEF) via AMA - Critical Severity Detection](../content/crowdstrike-falcon-endpoint-protection-common-event-format-cef-via-ama-critical-severity-detection-xdr-f7d298b2-726c-42a5-bbac-0d7f9950f527-82695ce8.md) | 'Creates an incident when a CrowdStrike Falcon sensor detection is triggered with Critical severity.... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Common Event Format (CEF) via AMA - Critical or High Severity Detections by User](../content/crowdstrike-falcon-endpoint-protection-common-event-format-cef-via-ama-critical-or-high-severity-det-xdr-4465ebde-b381-45f7-ad08-7d818070a11c-a4e6c3eb.md) | 'Creates an incident when a large number of Critical or High severity CrowdStrike Falcon sensor dete... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [CrowdStrikeFalconEndpointProtection](../content/crowdstrike-falcon-endpoint-protection-crowdstrikefalconendpointprotection-b9a8efc3.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [CrowdStrike Falcon Endpoint Protection](../content/crowdstrike-falcon-endpoint-protection-crowdstrike-falcon-endpoint-protection-9168784b-c82d-5d09-af3a-0a37f5588b99-d595fb7a.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Playbooks
 

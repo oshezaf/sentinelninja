@@ -98,7 +98,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (44)
+## Content Items Using This Table (58)
 
 ### Analytic Rules (17)
 
@@ -168,6 +168,37 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Europium - Hash and IP IOCs - September 2022](../content/standalone-content-europium-hash-and-ip-iocs-september-2022-9d8b5a18-b7db-4c23-84a6-95febaf7e1e4-24b34350.md) |  |
 | [Mercury - Domain, Hash and IP IOCs - August 2022](../content/standalone-content-mercury-domain,-hash-and-ip-iocs-august-2022-ae10c588-7ff7-486c-9920-ab8b0bdb6ede-8b4a9fab.md) |  |
+
+### Defender Custom Detections (9)
+
+**In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Log4j vulnerability exploit aka Log4Shell IP IOC](../content/apache-log4j-vulnerability-detection-log4j-vulnerability-exploit-aka-log4shell-ip-ioc-xdr-6e575295-a7e6-464c-8192-3e1d8fd6a990-b5d666e2.md) |  |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [TI Map Domain entity to DnsEvents](../content/threat-intelligence-new-ti-map-domain-entity-to-dnsevents-xdr-03a8e294-3fc7-4d65-9da2-cff91fb5b6dc-7126d9ab.md) |  |
+| [TI Map IP Entity to DnsEvents](../content/threat-intelligence-new-ti-map-ip-entity-to-dnsevents-xdr-6418fd33-92f2-407b-bd61-91c0d4bbcb8a-f8fc7a6e.md) | `SubType == "LookupQuery"` |
+
+**In solution [Windows Server DNS](../solutions/windows-server-dns.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [DNS events related to ToR proxies](../content/windows-server-dns-dns-events-related-to-tor-proxies-xdr-a83ef0f4-dace-4767-bce3-ebd32599d2a0-f7a6757e.md) |  |
+| [DNS events related to mining pools](../content/windows-server-dns-dns-events-related-to-mining-pools-xdr-0d76e9cf-788d-4a69-ac7d-f234826b5bed-c34d87cf.md) |  |
+| [NRT DNS events related to mining pools](../content/windows-server-dns-nrt-dns-events-related-to-mining-pools-xdr-d5b32cd4-2328-43da-ab47-cd289c1f5efc-f595e351.md) |  |
+| [Potential DGA detected](../content/windows-server-dns-potential-dga-detected-xdr-a0907abe-6925-4d90-af2b-c7e89dc201a6-d413db75.md) |  |
+| [Rare client observed with high reverse DNS lookup count](../content/windows-server-dns-rare-client-observed-with-high-reverse-dns-lookup-count-xdr-15ae38a2-2e29-48f7-883f-863fb25a5a06-bff7ce40.md) |  |
+
+**In solution [Zinc Open Source](../solutions/zinc-open-source.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [[Deprecated] - Zinc Actor IOCs domains hashes IPs and useragent - October 2022](../content/zinc-open-source-[deprecated]-zinc-actor-iocs-domains-hashes-ips-and-useragent-october-2022-xdr-95543d6d-f00d-4193-a63f-4edeefb7ec36-12104365.md) |  |
 
 ### Hunting Queries (10)
 
@@ -255,6 +286,38 @@ This table is ingested by the following connectors:
 | [UserMap](../content/github-only-usermap-db59dcfa.md) |  |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
 
+### Defender Workbooks (5)
+
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |  |
+
+**In solution [Windows Server DNS](../solutions/windows-server-dns.md):** `SubType in "ConfigurationChange,DynamicRegistration,LookupQuery"`
+
+| Content Item |
+|:-------------|
+| [DNS](../content/windows-server-dns-dns-dd5ee099-c7dd-5aef-b112-602fa30b486b-015f5fe7.md) |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
+
 ## Parsers Using This Table (1)
 
 ### ASIM Parsers (1)
@@ -272,16 +335,17 @@ This table collects data from the following Azure resource types:
 - `microsoft.azurestackhci/virtualmachines`
 - `microsoft.scvmm/virtualmachines`
 
-## Selection Criteria Summary (3 criteria, 7 total references)
+## Selection Criteria Summary (4 criteria, 9 total references)
 
-References by type: 0 connectors, 7 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 9 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `SubType == "LookupQuery"` | - | 5 | - | - | **5** |
+| `SubType == "LookupQuery"` | - | 6 | - | - | **6** |
 | `IPAddresses != "127.0.0.1"` | - | 1 | - | - | **1** |
 | `ResultCode == "0"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **7** | **0** | **0** | **7** |
+| `SubType in "ConfigurationChange,DynamicRegistration,LookupQuery"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **9** | **0** | **0** | **9** |
 
 ### IPAddresses
 
@@ -299,7 +363,9 @@ References by type: 0 connectors, 7 content items, 0 ASIM parsers, 0 other parse
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `LookupQuery` | - | 5 | - | - | **5** |
+| `LookupQuery` | - | 7 | - | - | **7** |
+| `ConfigurationChange` | - | 1 | - | - | **1** |
+| `DynamicRegistration` | - | 1 | - | - | **1** |
 
 ---
 

@@ -42,7 +42,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (25)
+## Content Items Using This Table (35)
 
 ### Analytic Rules (10)
 
@@ -60,6 +60,23 @@ This table is ingested by the following connectors:
 | [GWorkspace - Two-step authentification disabled for a user](../content/googleworkspacereports-gworkspace-two-step-authentification-disabled-for-a-user-c8cc02d0-5da6-11ec-bf63-0242ac130002-5aea9b56.md) |  |
 | [GWorkspace - Unexpected OS update](../content/googleworkspacereports-gworkspace-unexpected-os-update-c02b0c8e-5da6-11ec-bf63-0242ac130002-b0fa8bff.md) |  |
 | [GWorkspace - User access has been changed](../content/googleworkspacereports-gworkspace-user-access-has-been-changed-92fae638-5da8-11ec-bf63-0242ac130002-d415780d.md) |  |
+
+### Defender Custom Detections (10)
+
+**In solution [GoogleWorkspaceReports](../solutions/googleworkspacereports.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [GWorkspace - API Access Granted](../content/googleworkspacereports-gworkspace-api-access-granted-xdr-c45a9804-5da8-11ec-bf63-0242ac130002-3be17876.md) |  |
+| [GWorkspace - Admin permissions granted](../content/googleworkspacereports-gworkspace-admin-permissions-granted-xdr-03f25156-6172-11ec-90d6-0242ac120003-f41f0207.md) |  |
+| [GWorkspace - Alert events](../content/googleworkspacereports-gworkspace-alert-events-xdr-e369d246-5da8-11ec-bf63-0242ac130002-2226c283.md) |  |
+| [GWorkspace - An Outbound Relay has been added to a G Suite Domain](../content/googleworkspacereports-gworkspace-an-outbound-relay-has-been-added-to-a-g-suite-domain-xdr-ead87cd6-5da7-11ec-bf63-0242ac130002-feebb8ea.md) |  |
+| [GWorkspace - Multiple user agents for single source](../content/googleworkspacereports-gworkspace-multiple-user-agents-for-single-source-xdr-6ff0e16e-5999-11ec-bf63-0242ac130002-4f39f60e.md) |  |
+| [GWorkspace - Possible brute force attack](../content/googleworkspacereports-gworkspace-possible-brute-force-attack-xdr-8f6cd9a4-5e57-11ec-bf63-0242ac130002-9b6d7fa3.md) |  |
+| [GWorkspace - Possible maldoc file name in Google drive](../content/googleworkspacereports-gworkspace-possible-maldoc-file-name-in-google-drive-xdr-d80d02a8-5da6-11ec-bf63-0242ac130002-e5481ae4.md) |  |
+| [GWorkspace - Two-step authentification disabled for a user](../content/googleworkspacereports-gworkspace-two-step-authentification-disabled-for-a-user-xdr-c8cc02d0-5da6-11ec-bf63-0242ac130002-91544177.md) |  |
+| [GWorkspace - Unexpected OS update](../content/googleworkspacereports-gworkspace-unexpected-os-update-xdr-c02b0c8e-5da6-11ec-bf63-0242ac130002-e1d1f541.md) |  |
+| [GWorkspace - User access has been changed](../content/googleworkspacereports-gworkspace-user-access-has-been-changed-xdr-92fae638-5da8-11ec-bf63-0242ac130002-603a483c.md) |  |
 
 ### Hunting Queries (14)
 

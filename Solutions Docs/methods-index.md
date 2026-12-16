@@ -12,11 +12,11 @@ Data connectors use different collection methods to ingest data into Microsoft S
 
 | Collection Method | Total | Active | Deprecated 🚫 | Unpublished ⚠️ |
 |:------------------|------:|-------:|-------------:|---------------:|
-| [CCF](methods/ccf.md) | **274** | 233 | 5 | 36 |
+| [CCF](methods/ccf.md) | **274** | 232 | 5 | 37 |
 | [AMA](methods/ama.md) | **169** | 37 | 122 | 10 |
 | [Azure Function](methods/azure-function.md) | **131** | 75 | 34 | 22 |
-| [CCF Push](methods/ccf-push.md) | **62** | 56 | 0 | 6 |
-| [REST Pull API](methods/rest-pull-api.md) | **48** | 32 | 1 | 15 |
+| [CCF Push](methods/ccf-push.md) | **63** | 56 | 0 | 7 |
+| [REST Pull API](methods/rest-pull-api.md) | **48** | 31 | 1 | 16 |
 | [Azure Diagnostics](methods/azure-diagnostics.md) | **18** | 17 | 0 | 1 |
 | [Native](methods/native.md) | **17** | 15 | 1 | 1 |
 | [Azure Function (TI Upload API)](methods/azure-function-ti-upload-api.md) | **15** | 12 | 1 | 2 |
@@ -25,7 +25,7 @@ Data connectors use different collection methods to ingest data into Microsoft S
 | [Defender](methods/defender.md) | **1** | 1 | 0 | 0 |
 | [Azure Function (TI Upload API)|Unknown](methods/azure-function-ti-upload-api-unknown.md) | **1** | 1 | 0 | 0 |
 | [MMA](methods/mma.md) | **1** | 1 | 0 | 0 |
-| **Total** | **751** | **494** | **164** | **93** |
+| **Total** | **752** | **492** | **164** | **96** |
 
 ---
 
@@ -64,12 +64,12 @@ API-based connectors (CCF Push, Azure Function, REST Push API, and Custom Log) u
 | Collection Method | [Log Ingestion API](methods/log-ingestion-api.md) | [HTTP Data Collector API](methods/http-data-collector-api.md) | [Undetermined](methods/undetermined.md) | **Total** |
 |:-----------------|------:|------:|------:|------:|
 | [Azure Function](methods/azure-function.md) | 49 | 69 | 3 | **121** |
-| [CCF Push](methods/ccf-push.md) | 62 | - | - | **62** |
+| [CCF Push](methods/ccf-push.md) | 63 | - | - | **63** |
 | [REST Pull API](methods/rest-pull-api.md) | 1 | 47 | - | **48** |
 | [Azure Function (TI Upload API)](methods/azure-function-ti-upload-api.md) | - | - | - | **0** |
 | [CCF](methods/ccf.md) | 11 | - | - | **11** |
 | [Azure Function (TI Upload API)\|Unknown](methods/azure-function-ti-upload-api-unknown.md) | - | - | - | **0** |
-| **Total** | **123** | **116** | **3** | **267** |
+| **Total** | **124** | **116** | **3** | **268** |
 
 ---
 

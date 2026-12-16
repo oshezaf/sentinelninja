@@ -826,11 +826,13 @@
 </ul>
 <h2 id="additional-information">Additional Information</h2>
 <p>📖 <strong>Related Documentation:</strong> <a href="https://learn.microsoft.com/azure/sentinel/dns-ama-fields#asim-normalized-dns-schema">ASIM normalized DNS schema</a> - describes the mapping of Windows DNS server fields into the normalized field names as they appear in the <a href="https://learn.microsoft.com/azure/sentinel/normalization-schema-dns#schema-details">DNS normalization schema</a></p>
-<h2 id="solutions">Solutions (5)</h2>
+<h2 id="solutions">Solutions (7)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
 <li><a href="../solutions/crowdstrike-falcon-endpoint-protection.html">CrowdStrike Falcon Endpoint Protection</a></li>
+<li><a href="../solutions/dns-essentials.html">DNS Essentials</a></li>
 <li><a href="../solutions/lumen-defender-threat-feed.html">Lumen Defender Threat Feed</a></li>
+<li><a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a></li>
 <li><a href="../solutions/sap-logserv.html">SAP LogServ</a></li>
 <li><a href="../solutions/synqlyintegrationconnector.html">SynqlyIntegrationConnector</a></li>
 <li><a href="../solutions/windows-server-dns.html">Windows Server DNS</a></li>
@@ -864,7 +866,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (1)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (3)</h2>
 <h3 id="workbooks">Workbooks (1)</h3>
 <p><strong>In solution <a href="../solutions/lumen-defender-threat-feed.html">Lumen Defender Threat Feed</a>:</strong></p>
 <table>
@@ -877,6 +879,35 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/lumen-defender-threat-feed-lumen-threat-feed-overview-139c887c.html">Lumen-Threat-Feed-Overview</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbooks">Defender Workbooks (2)</h3>
+<p><strong>In solution <a href="../solutions/dns-essentials.html">DNS Essentials</a>:</strong> <code>EventResultDetails == &quot;NXDOMAIN&quot;</code><br><code>EventSubType in &quot;request,response&quot;</code><br><code>Type in &quot;DNS_Summarized_Logs_ipV1_CL,DNS_Summarized_Logs_ip_CL,DNS_Summarized_Logs_sourceInfoV1_CL,DNS_Summarized_Logs_sourceInfo_CL&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dns-essentials-dns-essentials-workbook-3723d634-8e30-59ff-af78-28d5c00ced0d-a073f454.html">DNS Essentials Workbook</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.html">MaturityModelForEventLogManagementM2131</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -923,8 +954,8 @@
 <ul>
 <li><code>microsoft.securityinsights/dnsnormalized</code></li>
 </ul>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (2 criteria, 2 total references)</h2>
-<p>References by type: 2 connectors, 0 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (3 criteria, 3 total references)</h2>
+<p>References by type: 2 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -938,14 +969,6 @@
 </thead>
 <tbody>
 <tr>
-  <td style="text-align:left"><code>EventProduct in &quot;AzureVNet,BIND,SAP Web Dispatcher&quot;</code></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>EventProduct == &quot;DNS Server&quot;</code><br><code>EventResult == &quot;Failure&quot;</code><br><code>EventResultDetails == &quot;NXDOMAIN&quot;</code><br><code>EventType == &quot;Query&quot;</code><br><code>EventVendor == &quot;Microsoft&quot;</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -954,12 +977,28 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>EventProduct in &quot;AzureVNet,BIND,SAP Web Dispatcher&quot;</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>EventResultDetails == &quot;NXDOMAIN&quot;</code><br><code>EventSubType in &quot;request,response&quot;</code><br><code>Type in &quot;DNS_Summarized_Logs_ipV1_CL,DNS_Summarized_Logs_ip_CL,DNS_Summarized_Logs_sourceInfoV1_CL,DNS_Summarized_Logs_sourceInfo_CL&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>1</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 </tbody>
 </table>
@@ -977,6 +1016,15 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td style="text-align:left"><code>DNS Server</code></td>
+  <td style="text-align:left"><code>Microsoft</code></td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
 <tr>
   <td style="text-align:left"><code>AzureVNet</code></td>
   <td style="text-align:left"></td>
@@ -998,15 +1046,6 @@
 <tr>
   <td style="text-align:left"><code>SAP Web Dispatcher</code></td>
   <td style="text-align:left"></td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>DNS Server</code></td>
-  <td style="text-align:left"><code>Microsoft</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -1054,7 +1093,38 @@
 <tr>
   <td style="text-align:left"><code>NXDOMAIN</code></td>
   <td style="text-align:center">1</td>
+  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="eventsubtype">EventSubType</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>request</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>response</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>
@@ -1078,6 +1148,53 @@
   <td style="text-align:left"><code>Query</code></td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="type">Type</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>DNS_Summarized_Logs_ipV1_CL</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DNS_Summarized_Logs_ip_CL</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DNS_Summarized_Logs_sourceInfoV1_CL</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DNS_Summarized_Logs_sourceInfo_CL</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>1</strong></td>

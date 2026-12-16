@@ -62,19 +62,19 @@ This solution uses **13 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`AuditLogs`](../tables/auditlogs.md) | - | Analytics, Hunting |
-| [`DataverseActivity`](../tables/dataverseactivity.md) | [Microsoft Dataverse](../connectors/dataverse.md) | Analytics, Hunting, Workbooks |
-| [`DeviceEvents`](../tables/deviceevents.md) | - | Analytics, Hunting |
-| [`DeviceFileEvents`](../tables/devicefileevents.md) | - | Analytics |
-| [`DeviceInfo`](../tables/deviceinfo.md) | - | Analytics, Hunting |
-| [`EmailEvents`](../tables/emailevents.md) | - | Analytics |
-| [`FinanceOperationsActivity_CL`](../tables/financeoperationsactivity-cl.md) | [Dynamics 365 Finance and Operations](../connectors/dynamics365finance.md) | Analytics |
-| [`OfficeActivity`](../tables/officeactivity.md) | - | Analytics |
-| [`PowerAutomateActivity`](../tables/powerautomateactivity.md) | [Microsoft Power Automate](../connectors/powerautomate.md) | Analytics |
-| [`PowerPlatformAdminActivity`](../tables/powerplatformadminactivity.md) | [Microsoft Power Platform Admin Activity](../connectors/powerplatformadmin.md) | Analytics, Hunting |
-| [`SigninLogs`](../tables/signinlogs.md) | - | Analytics, Hunting |
-| [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) | - | Analytics |
-| [`UrlClickEvents`](../tables/urlclickevents.md) | - | Analytics |
+| [`AuditLogs`](../tables/auditlogs.md) | - | Analytics, Custom Detection, Hunting |
+| [`DataverseActivity`](../tables/dataverseactivity.md) | [Microsoft Dataverse](../connectors/dataverse.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`DeviceEvents`](../tables/deviceevents.md) | - | Analytics, Custom Detection, Hunting |
+| [`DeviceFileEvents`](../tables/devicefileevents.md) | - | Analytics, Custom Detection |
+| [`DeviceInfo`](../tables/deviceinfo.md) | - | Analytics, Custom Detection, Hunting |
+| [`EmailEvents`](../tables/emailevents.md) | - | Analytics, Custom Detection |
+| [`FinanceOperationsActivity_CL`](../tables/financeoperationsactivity-cl.md) | [Dynamics 365 Finance and Operations](../connectors/dynamics365finance.md) | Analytics, Custom Detection |
+| [`OfficeActivity`](../tables/officeactivity.md) | - | Analytics, Custom Detection |
+| [`PowerAutomateActivity`](../tables/powerautomateactivity.md) | [Microsoft Power Automate](../connectors/powerautomate.md) | Analytics, Custom Detection |
+| [`PowerPlatformAdminActivity`](../tables/powerplatformadminactivity.md) | [Microsoft Power Platform Admin Activity](../connectors/powerplatformadmin.md) | Analytics, Custom Detection, Hunting |
+| [`SigninLogs`](../tables/signinlogs.md) | - | Analytics, Custom Detection, Hunting |
+| [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) | - | Analytics, Custom Detection |
+| [`UrlClickEvents`](../tables/urlclickevents.md) | - | Analytics, Custom Detection |
 
 ### Internal Tables
 
@@ -83,19 +83,21 @@ The following **2 table(s)** are used internally by this solution's content item
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
 | [`IdentityInfo`](../tables/identityinfo.md) | - | Hunting |
-| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics, Hunting |
+| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics, Custom Detection, Hunting |
 
 ## Content Items
 
-This solution includes **72 content item(s)**:
+This solution includes **122 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 49 |
+| Custom Detection | 49 |
 | Hunting Queries | 8 |
 | Playbooks | 8 |
 | Parsers | 5 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Watchlists | 1 |
 
 ### Analytic Rules
@@ -152,6 +154,60 @@ This solution includes **72 content item(s)**:
 | [Power Platform - DLP policy updated or removed](../content/microsoft-business-applications-power-platform-dlp-policy-updated-or-removed-1b2e6172-85c5-417a-90c3-7cc80cb787f5-a317faa0.md) | Low | DefenseEvasion | [`PowerPlatformAdminActivity`](../tables/powerplatformadminactivity.md) |
 | [Power Platform - Possibly compromised user accesses Power Platform services](../content/microsoft-business-applications-power-platform-possibly-compromised-user-accesses-power-platform-service-54d48840-1c64-4399-afee-ad39a069118d-23dcba32.md) | High | InitialAccess, LateralMovement | [`SigninLogs`](../tables/signinlogs.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Dataverse - Anomalous application user activity](../content/microsoft-business-applications-dataverse-anomalous-application-user-activity-xdr-0820da12-e895-417f-9175-7c256fcfb33e-a284edf1.md) | Identifies anomalies in activity patterns of Dataverse application (non-interactive) users, based on... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Audit log data deletion](../content/microsoft-business-applications-dataverse-audit-log-data-deletion-xdr-f1634822-b7e9-44f5-95ac-fa4a04f14513-37826b0d.md) | Identifies audit log data deletion activity in Dataverse. | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Audit logging disabled](../content/microsoft-business-applications-dataverse-audit-logging-disabled-xdr-ea07523b-e6b8-469b-9e25-cdef1ae6fb45-00da50e0.md) | Identifies a change in system audit configuration whereby audit logging is turned off. | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Bulk record ownership re-assignment or sharing](../content/microsoft-business-applications-dataverse-bulk-record-ownership-re-assignment-or-sharing-xdr-6e480329-84bc-409a-b97b-22e8102af3ca-4e79fdc4.md) | Identifies individual record ownership changes including sharing of records with other users/teams o... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Executable uploaded to SharePoint document management site](../content/microsoft-business-applications-dataverse-executable-uploaded-to-sharepoint-document-management-site-xdr-ba5e608f-7879-4927-8b0d-a9948b4fe6f3-fdeb1c4c.md) | Identifies executable files and scripts uploaded to SharePoint sites used for Dynamics document mana... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Dataverse - Export activity from terminated or notified employee](../content/microsoft-business-applications-dataverse-export-activity-from-terminated-or-notified-employee-xdr-0881b209-62c9-4b15-9f9a-e0c1d1b1eb7b-8f5deb1f.md) | This query identifies Dataverse export activity triggered by terminated, or employees about to leave... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Guest user exfiltration following Power Platform defense impairment](../content/microsoft-business-applications-dataverse-guest-user-exfiltration-following-power-platform-defense-i-xdr-39efbf4b-b347-4cc7-895e-99a868bf29ea-b5e627a7.md) | Identifies a chain of events starting with disablement of Power Platform tenant isolation and remova... | [`AuditLogs`](../tables/auditlogs.md) *(read)*<br>[`PowerPlatformAdminActivity`](../tables/powerplatformadminactivity.md) *(read)*<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)* |
+| [Dataverse - Hierarchy security manipulation](../content/microsoft-business-applications-dataverse-hierarchy-security-manipulation-xdr-2df0adf5-92a8-4ee0-a123-3eb5be1eed02-8af160d1.md) | Identifies suspicious behaviors in hierarchy security including: - Hierarchy security disabled. - Us... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Honeypot instance activity](../content/microsoft-business-applications-dataverse-honeypot-instance-activity-xdr-11650b85-d8cc-49c4-8c04-a8a739635983-fdb69c90.md) | Identifies activities in a predefined Honeypot Dataverse instance. Alerts when either sign-in to the... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Login by a sensitive privileged user](../content/microsoft-business-applications-dataverse-login-by-a-sensitive-privileged-user-xdr-f327816b-9328-4b17-9290-a02adc2f4928-00ae2264.md) | Identifies Dataverse and Dynamics 365 logons by sensitive users. | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Login from IP in the block list](../content/microsoft-business-applications-dataverse-login-from-ip-in-the-block-list-xdr-666fef96-1bb8-4abf-ad72-e5cb49561381-ee22b184.md) | Identifies Dataverse sign-in activity from IPv4 addresses which are on a predefined block list. Bloc... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Login from IP not in the allow list](../content/microsoft-business-applications-dataverse-login-from-ip-not-in-the-allow-list-xdr-81c693fe-f6c4-4352-bc10-3526f6e22637-21b59611.md) | Identifies logons from IPv4 addresses not matching IPv4 subnets maintained on an allow list. This an... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Malware found in SharePoint document management site](../content/microsoft-business-applications-dataverse-malware-found-in-sharepoint-document-management-site-xdr-2e3878bb-d519-43aa-9992-ea069df099e4-4b5c0032.md) | This query identifies malware uploaded via Dynamics 365 document management or directly in SharePoin... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)*<br>[`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Dataverse - Mass deletion of records](../content/microsoft-business-applications-dataverse-mass-deletion-of-records-xdr-716cf6d4-97ad-407b-923e-6790083acb58-e4eb88f3.md) | Identifies large scale record delete operations based on a predefined threshold and also detects sch... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Mass download from SharePoint document management](../content/microsoft-business-applications-dataverse-mass-download-from-sharepoint-document-management-xdr-95e02f1b-5886-4043-8f0e-a42e6e23330f-96993c75.md) | Identifies mass download (in the last hour) of files from SharePoint sites configured for document m... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Dataverse - Mass export of records to Excel](../content/microsoft-business-applications-dataverse-mass-export-of-records-to-excel-xdr-57000f0d-ff5d-4166-94b6-aa5fb62b16ec-42f7832e.md) | Identifies users exporting a large amount of records from Dynamics 365 to Excel, significantly more ... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Mass record updates](../content/microsoft-business-applications-dataverse-mass-record-updates-xdr-df577f0f-1d8a-4420-9057-a07f0edb15c8-b61b1a60.md) | This query detects mass record update changes in Dataverse and Dynamics 365, exceeding a pre-defined... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - New Dataverse application user activity type](../content/microsoft-business-applications-dataverse-new-dataverse-application-user-activity-type-xdr-5c768e7d-7e5e-4d57-80d4-3f50c96fbf70-628ea0bd.md) | Identifies new or previously unseen activity types associated with Dataverse application (non-intera... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - New non-interactive identity granted access](../content/microsoft-business-applications-dataverse-new-non-interactive-identity-granted-access-xdr-682e230c-e5da-4085-8666-701d1f1be7de-68dc2003.md) | Identifies API level access grants, either via the delegated permissions of a Microsoft Entra applic... | [`AuditLogs`](../tables/auditlogs.md) *(read)*<br>[`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - New sign-in from an unauthorized domain](../content/microsoft-business-applications-dataverse-new-sign-in-from-an-unauthorized-domain-xdr-4c1c9aee-8e44-4bb9-bd53-f3e7d6761282-a7aed525.md) | Identifies Dataverse sign-in activity originating from users with UPN suffixes that have not been se... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - New user agent type that was not used before](../content/microsoft-business-applications-dataverse-new-user-agent-type-that-was-not-used-before-xdr-34a5d79b-8f9a-420c-aa64-7f4d262ac29a-89f2d736.md) | Identifies users accessing Dataverse from a User Agent that has not been seen in any Dataverse insta... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - New user agent type that was not used with Office 365](../content/microsoft-business-applications-dataverse-new-user-agent-type-that-was-not-used-with-office-365-xdr-094b3c0a-1f63-42f7-9535-c8c7b7198328-9758614e.md) | Identifies users accessing Dynamics with a User Agent that has not been seen in any Office 365 workl... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)*<br>[`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Dataverse - Organization settings modified](../content/microsoft-business-applications-dataverse-organization-settings-modified-xdr-a6f6b734-3db8-4259-a988-69e0b8eac0c2-7893b9c8.md) | Identifies changes made at organization level in the Dataverse environment. | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Removal of blocked file extensions](../content/microsoft-business-applications-dataverse-removal-of-blocked-file-extensions-xdr-1b1061be-2595-4492-af6d-1c8a5fc9576d-436ce839.md) | Identifies modifications to an environment's blocked file extensions and extracts the removed extens... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - SharePoint document management site added or updated](../content/microsoft-business-applications-dataverse-sharepoint-document-management-site-added-or-updated-xdr-c4c3510a-0ee0-4561-9835-47882ffa7f46-d558da4c.md) | Identifies modifications of SharePoint document management integration. Document management allows s... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Suspicious security role modifications](../content/microsoft-business-applications-dataverse-suspicious-security-role-modifications-xdr-e44a58b2-b63a-4eb9-92da-85660d73495c-e46343ab.md) | Identifies an unusual pattern of events whereby a new role is created followed by the creator adding... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - Suspicious use of TDS endpoint](../content/microsoft-business-applications-dataverse-suspicious-use-of-tds-endpoint-xdr-d875af10-6bb9-4d6a-a6e4-78439a98bf4b-c11b6df3.md) | Identifies Dataverse TDS (Tabular Data Stream) protocol based queries where the source user or IP ad... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)*<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)* |
+| [Dataverse - Suspicious use of Web API](../content/microsoft-business-applications-dataverse-suspicious-use-of-web-api-xdr-8a6ecba2-ccfe-4c8c-b086-fa3e6ff7fa86-bcaee20a.md) | Identifies sign-in across multiple Dataverse environments, breaching a predefined threshold, origina... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)* |
+| [Dataverse - TI map IP to DataverseActivity](../content/microsoft-business-applications-dataverse-ti-map-ip-to-dataverseactivity-xdr-56d5aa0c-d871-4167-ba13-61c2f0fd17bf-8ee3554c.md) | Identifies a match in DataverseActivity from any IP IOC from Microsoft Sentinel Threat Intelligence. | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)*<br>[`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) *(read)* |
+| [Dataverse - TI map URL to DataverseActivity](../content/microsoft-business-applications-dataverse-ti-map-url-to-dataverseactivity-xdr-d88a0e22-3b6a-40c2-af28-c064b44d03b7-59bd1374.md) | Identifies a match in DataverseActivity from any URL IOC from Microsoft Sentinel Threat Intelligence... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)*<br>[`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) *(read)* |
+| [Dataverse - Terminated employee exfiltration over email](../content/microsoft-business-applications-dataverse-terminated-employee-exfiltration-over-email-xdr-de039242-47e0-43fa-84d7-b6be24305349-8a90f37b.md) | This query identifies Dataverse exfiltration via email by terminated employees. | [`EmailEvents`](../tables/emailevents.md) *(read)*<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)* |
+| [Dataverse - Terminated employee exfiltration to USB drive](../content/microsoft-business-applications-dataverse-terminated-employee-exfiltration-to-usb-drive-xdr-c5e75cb6-cea0-49c2-a998-da414035aac1-a5144905.md) | Identifies files downloaded from Dataverse by departing or terminated employees which are copied to ... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)*<br>[`DeviceEvents`](../tables/deviceevents.md) *(read)*<br>[`DeviceFileEvents`](../tables/devicefileevents.md) *(read)*<br>[`DeviceInfo`](../tables/deviceinfo.md) *(read)* |
+| [Dataverse - Unusual sign-in following disabled IP address-based cookie binding protection](../content/microsoft-business-applications-dataverse-unusual-sign-in-following-disabled-ip-address-based-cookie-xdr-d7c9549c-7246-4555-8e53-d7b0db546764-fee2b7c2.md) | Identifies previously unseen IP and user agents in a Dataverse instance following disabling of cooki... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [Dataverse - User bulk retrieval outside normal activity](../content/microsoft-business-applications-dataverse-user-bulk-retrieval-outside-normal-activity-xdr-08cb7ffc-59c6-4e7d-88e0-327371c9431b-83f026da.md) | Identifies users retrieving significantly more records from Dataverse than they have previously in t... | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
+| [F&O - Bank account change following network alias reassignment](../content/microsoft-business-applications-f&o-bank-account-change-following-network-alias-reassignment-xdr-dccbdb5b-2ce7-4931-bfbe-f1ad6523ee64-c437df3d.md) | Identifies changes to user accounts where the network alias was modified to a new value. Shortly aft... | [`FinanceOperationsActivity_CL`](../tables/financeoperationsactivity-cl.md) *(read)* |
+| [F&O - Mass update or deletion of user records](../content/microsoft-business-applications-f&o-mass-update-or-deletion-of-user-records-xdr-5ab00fbb-ba2c-44dc-b02e-f119639b9a11-99668952.md) | Identifies large delete or update operations on Finance & Operations user records based on predefine... | [`FinanceOperationsActivity_CL`](../tables/financeoperationsactivity-cl.md) *(read)* |
+| [F&O - Non-interactive account mapped to self or sensitive privileged user](../content/microsoft-business-applications-f&o-non-interactive-account-mapped-to-self-or-sensitive-privileged-u-xdr-5b7cc7f9-fe54-4138-9fb0-d650807345d3-1e924827.md) | Identifies changes to Microsoft Entra client apps registered for Finance & Operations, specifically ... | [`FinanceOperationsActivity_CL`](../tables/financeoperationsactivity-cl.md) *(read)* |
+| [F&O - Reverted bank account number modifications](../content/microsoft-business-applications-f&o-reverted-bank-account-number-modifications-xdr-44b1021c-d517-4b7a-9ba6-a91eab94e632-9f428074.md) | Identifies changes to bank account numbers in Finance & Operations, whereby a bank account number is... | [`FinanceOperationsActivity_CL`](../tables/financeoperationsactivity-cl.md) *(read)* |
+| [F&O - Unusual sign-in activity using single factor authentication](../content/microsoft-business-applications-f&o-unusual-sign-in-activity-using-single-factor-authentication-xdr-919e939f-95e2-4978-846e-13a721c89ea1-9d8ddf9a.md) | Identifies sucessful sign-in events to Finance & Operations and Lifecycle Services using single fact... | [`SigninLogs`](../tables/signinlogs.md) *(read)* |
+| [Power Apps - App activity from unauthorized geo](../content/microsoft-business-applications-power-apps-app-activity-from-unauthorized-geo-xdr-7ec1e61d-f3b7-4f40-bb1a-357a63913c23-bf7d2bd0.md) | Identifies Power Apps activity from countries in a predefined list of unauthorized countries. | [`PowerPlatformAdminActivity`](../tables/powerplatformadminactivity.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)* |
+| [Power Apps - Bulk sharing of Power Apps to newly created guest users](../content/microsoft-business-applications-power-apps-bulk-sharing-of-power-apps-to-newly-created-guest-users-xdr-943acfa0-9285-4eb0-a9c0-42e36177ef19-21919154.md) | Identifies unusual bulk sharing, based on a predefined threshold in the query, of Power Apps to newl... | [`AuditLogs`](../tables/auditlogs.md) *(read)*<br>[`PowerPlatformAdminActivity`](../tables/powerplatformadminactivity.md) *(read)* |
+| [Power Apps - Multiple apps deleted](../content/microsoft-business-applications-power-apps-multiple-apps-deleted-xdr-ed88638d-8627-4c20-ba08-67c13807a9b1-d255a76c.md) | Identifies mass delete activity where multiple Power Apps are deleted, matching a predefined thresho... | [`PowerPlatformAdminActivity`](../tables/powerplatformadminactivity.md) *(read)* |
+| [Power Apps - Multiple users access a malicious link after launching new app](../content/microsoft-business-applications-power-apps-multiple-users-access-a-malicious-link-after-launching-ne-xdr-4bd7e93a-0646-4e02-8dcb-aa16d16618f4-1f007a86.md) | Identifies a chain of events, where a new Power App is created, followed by mulitple users launching... | [`PowerPlatformAdminActivity`](../tables/powerplatformadminactivity.md) *(read)*<br>[`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) *(read)*<br>[`UrlClickEvents`](../tables/urlclickevents.md) *(read)*<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)* |
+| [Power Automate - Departing employee flow activity](../content/microsoft-business-applications-power-automate-departing-employee-flow-activity-xdr-b1e11b8c-545a-4dea-a912-0008e160d183-4092ad53.md) | Identifies instances where an employee who has been notified or is already terminated, on the Termin... | [`PowerAutomateActivity`](../tables/powerautomateactivity.md) *(read)* |
+| [Power Automate - Unusual bulk deletion of flow resources](../content/microsoft-business-applications-power-automate-unusual-bulk-deletion-of-flow-resources-xdr-56cb646e-56a0-4f0e-8866-9bc1dd15da78-d6451520.md) | Identifies bulk deletion of Power Automate flows that exceed a predefined threshold defined in the q... | [`PowerAutomateActivity`](../tables/powerautomateactivity.md) *(read)* |
+| [Power Platform - Account added to privileged Microsoft Entra roles](../content/microsoft-business-applications-power-platform-account-added-to-privileged-microsoft-entra-roles-xdr-71d829d6-eb50-4a17-8a64-655fae8d71e1-0329a812.md) | Identifies changes to privileged directory roles impacting Power Platform: - Dynamics 365 Admins - P... | [`AuditLogs`](../tables/auditlogs.md) *(read)* |
+| [Power Platform - Connector added to a sensitive environment](../content/microsoft-business-applications-power-platform-connector-added-to-a-sensitive-environment-xdr-886a5655-3d12-42f1-8927-4095789c575e-bae8ba4a.md) | Identifies occurrences of new API connector creations within Power Platform, specifically targeting ... | [`PowerPlatformAdminActivity`](../tables/powerplatformadminactivity.md) *(read)* |
+| [Power Platform - DLP policy updated or removed](../content/microsoft-business-applications-power-platform-dlp-policy-updated-or-removed-xdr-1b2e6172-85c5-417a-90c3-7cc80cb787f5-c9c8311e.md) | Identifies changes to DLP policy, specifically policies which are updated or removed. | [`PowerPlatformAdminActivity`](../tables/powerplatformadminactivity.md) *(read)* |
+| [Power Platform - Possibly compromised user accesses Power Platform services](../content/microsoft-business-applications-power-platform-possibly-compromised-user-accesses-power-platform-ser-xdr-54d48840-1c64-4399-afee-ad39a069118d-e301bc2d.md) | Identifies user accounts flagged at risk in Microsoft Entra Identity Protection and correlates these... | [`SigninLogs`](../tables/signinlogs.md) *(read)* |
+
 ### Hunting Queries
 
 | Name | Tactics | Tables Used |
@@ -170,6 +226,12 @@ This solution includes **72 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [Dynamics365Activity](../content/microsoft-business-applications-dynamics365activity-1015284f.md) | [`DataverseActivity`](../tables/dataverseactivity.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Dynamics 365 Activity](../content/microsoft-business-applications-dynamics-365-activity-48e11353-4cf8-5253-a08c-bab36cb58429-acef940c.md) | - | [`DataverseActivity`](../tables/dataverseactivity.md) *(read)* |
 
 ### Playbooks
 

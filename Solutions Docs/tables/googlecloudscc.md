@@ -65,7 +65,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (11)
+## Content Items Using This Table (17)
 
 ### Analytic Rules (5)
 
@@ -78,6 +78,18 @@ This table is ingested by the following connectors:
 | [GCP Security Command Center - Detect Open/Unrestricted API Keys](../content/google-cloud-platform-security-command-center-gcp-security-command-center-detect-open-unrestricted-api-k-d8e30113-373a-4f49-a0ad-1a5d8b95b729-e3f9ca23.md) |  |
 | [GCP Security Command Center - Detect Resources with Logging Disabled](../content/google-cloud-platform-security-command-center-gcp-security-command-center-detect-resources-with-logging--d1fe8d30-4852-463a-b6ee-3b459788b75d-dd5c52f3.md) |  |
 | [GCP Security Command Center - Detect projects with API Keys present](../content/google-cloud-platform-security-command-center-gcp-security-command-center-detect-projects-with-api-keys--395f3ced-3923-4b83-b05d-8d077fd48c1e-0dec98c0.md) |  |
+
+### Defender Custom Detections (5)
+
+**In solution [Google Cloud Platform Security Command Center](../solutions/google-cloud-platform-security-command-center.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [GCP Security Command Center - Detect DNSSEC disabled for DNS zones](../content/google-cloud-platform-security-command-center-gcp-security-command-center-detect-dnssec-disabled-for-xdr-a9c7a4be-b7e7-4045-8028-0d1ffaa049af-396fdc99.md) |  |
+| [GCP Security Command Center - Detect Firewall rules allowing unrestricted high-risk ports](../content/google-cloud-platform-security-command-center-gcp-security-command-center-detect-firewall-rules-allo-xdr-f4f92ca4-6ebe-4f2a-90e5-b0d04b709651-a50f2658.md) |  |
+| [GCP Security Command Center - Detect Open/Unrestricted API Keys](../content/google-cloud-platform-security-command-center-gcp-security-command-center-detect-open-unrestricted-a-xdr-d8e30113-373a-4f49-a0ad-1a5d8b95b729-ade9eb12.md) |  |
+| [GCP Security Command Center - Detect Resources with Logging Disabled](../content/google-cloud-platform-security-command-center-gcp-security-command-center-detect-resources-with-logg-xdr-d1fe8d30-4852-463a-b6ee-3b459788b75d-44e30b06.md) |  |
+| [GCP Security Command Center - Detect projects with API Keys present](../content/google-cloud-platform-security-command-center-gcp-security-command-center-detect-projects-with-api-k-xdr-395f3ced-3923-4b83-b05d-8d077fd48c1e-a256754b.md) |  |
 
 ### Hunting Queries (5)
 
@@ -98,6 +110,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [GCPSecurityCommandCenter](../content/google-cloud-platform-security-command-center-gcpsecuritycommandcenter-9721ba4c.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Google Cloud Platform Security Command Center](../solutions/google-cloud-platform-security-command-center.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Google Cloud Platform Security Command Center](../content/google-cloud-platform-security-command-center-google-cloud-platform-security-command-center-f6aa23b8-caad-539b-897c-2cc9789f03ed-5717ec97.md) |  |
 
 ## Parsers Using This Table (1)
 

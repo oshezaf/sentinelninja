@@ -168,7 +168,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (396)
+## Content Items Using This Table (503)
 
 ### Analytic Rules (246)
 
@@ -558,6 +558,161 @@ This table is ingested by the following connectors:
 | [Multiple Password Reset by user](../content/standalone-content-multiple-password-reset-by-user-0b9ae89d-8cad-461c-808f-0494f70ad5c4-910658bf.md) | `Facility in "auth,authpriv"`<br>`SyslogMessage matchesregex ".*password changed for.*"` |
 | [PulseConnectSecure - CVE-2021-22893 Possible Pulse Connect Secure RCE Vulnerability Attack](../content/standalone-content-pulseconnectsecure-cve-2021-22893-possible-pulse-connect-secure-rce-vulnerability-att-d0c82b7f-40b2-4180-a4d6-7aa0541b7599-46e4de61.md) |  |
 
+### Defender Custom Detections (83)
+
+**In solution [Cisco ISE](../solutions/cisco-ise.md):** `ProcessName has_any "CISE,CSCO"`
+
+| Content Item |
+|:-------------|
+| [CiscoISE -  Command executed with the highest privileges from new IP](../content/cisco-ise-ciscoise-command-executed-with-the-highest-privileges-from-new-ip-xdr-1fa0da3e-ec99-484f-aadb-93f59764e158-a8ebd562.md) |
+| [CiscoISE - Attempt to delete local store logs](../content/cisco-ise-ciscoise-attempt-to-delete-local-store-logs-xdr-b6549a28-d61c-476e-b350-4404352ee427-274287be.md) |
+| [CiscoISE - Backup failed](../content/cisco-ise-ciscoise-backup-failed-xdr-4eddd44a-25e4-41af-930d-0c17218bec74-9c0af833.md) |
+| [CiscoISE - Certificate has expired](../content/cisco-ise-ciscoise-certificate-has-expired-xdr-6107cba5-2974-4c22-8222-2a6f7bbea664-943209e0.md) |
+| [CiscoISE - Command executed with the highest privileges by new user](../content/cisco-ise-ciscoise-command-executed-with-the-highest-privileges-by-new-user-xdr-e71890a2-5f61-4790-b1ed-cf1d92d3e398-2eca2f0b.md) |
+| [CiscoISE - Device PostureStatus changed to non-compliant](../content/cisco-ise-ciscoise-device-posturestatus-changed-to-non-compliant-xdr-548a2eda-d3eb-46cc-8d4b-1601551629e4-392a4430.md) |
+| [CiscoISE - Device changed IP in last 24 hours](../content/cisco-ise-ciscoise-device-changed-ip-in-last-24-hours-xdr-0c509e9b-121e-4951-9f9b-43722e052b4f-41b8886d.md) |
+| [CiscoISE - ISE administrator password has been reset](../content/cisco-ise-ciscoise-ise-administrator-password-has-been-reset-xdr-e63b4d90-d0a8-4609-b187-babfcc7f86d7-5c54c9a0.md) |
+| [CiscoISE - Log collector was suspended](../content/cisco-ise-ciscoise-log-collector-was-suspended-xdr-ce171782-1643-4f21-bbb7-fa954b1e6897-41cf9bde.md) |
+| [CiscoISE - Log files deleted](../content/cisco-ise-ciscoise-log-files-deleted-xdr-21d3be4c-6088-4e76-b6eb-d25479019cb9-30c3ed3f.md) |
+
+**In solution [CiscoWSA](../solutions/ciscowsa.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Cisco WSA - Access to unwanted site](../content/ciscowsa-cisco-wsa-access-to-unwanted-site-xdr-38029e86-030c-46c4-8a91-a2be7c74d74c-efbdea7b.md) |  |
+| [Cisco WSA - Internet access from public IP](../content/ciscowsa-cisco-wsa-internet-access-from-public-ip-xdr-4250b050-e1c6-4926-af04-9484bbd7e94f-fd17392c.md) |  |
+| [Cisco WSA - Multiple attempts to download unwanted file](../content/ciscowsa-cisco-wsa-multiple-attempts-to-download-unwanted-file-xdr-46b6c6fc-2c1a-4270-be10-9d444d83f027-44b4b787.md) |  |
+| [Cisco WSA - Multiple errors to URL](../content/ciscowsa-cisco-wsa-multiple-errors-to-url-xdr-1db49647-435c-41ad-bf8c-7130ba75429d-f972cb5d.md) |  |
+| [Cisco WSA - Multiple errors to resource from risky category](../content/ciscowsa-cisco-wsa-multiple-errors-to-resource-from-risky-category-xdr-ebf9db0c-ba7b-4249-b9ec-50a05fa7c7c9-447cef1f.md) |  |
+| [Cisco WSA - Multiple infected files](../content/ciscowsa-cisco-wsa-multiple-infected-files-xdr-93186e3d-5dc2-4a00-a993-fa1448db8734-b58c1949.md) |  |
+| [Cisco WSA - Suspected protocol abuse](../content/ciscowsa-cisco-wsa-suspected-protocol-abuse-xdr-6f756792-4888-48a5-97cf-40d9430dc932-90947aed.md) |  |
+| [Cisco WSA - Unexpected URL](../content/ciscowsa-cisco-wsa-unexpected-url-xdr-010644fd-2830-4451-9e0e-606cc192f2e7-9c4f8a2a.md) |  |
+| [Cisco WSA - Unexpected file type](../content/ciscowsa-cisco-wsa-unexpected-file-type-xdr-8e9d1f70-d529-4598-9d3e-5dd5164d1d02-225d4c2d.md) |  |
+| [Cisco WSA - Unexpected uploads](../content/ciscowsa-cisco-wsa-unexpected-uploads-xdr-32c460ad-2d40-43e9-8ead-5cdd1d7a3163-4dcdd435.md) |  |
+| [Cisco WSA - Unscannable file or scan error](../content/ciscowsa-cisco-wsa-unscannable-file-or-scan-error-xdr-9b61a945-ebcb-4245-b6e4-51f3addb5248-79d2abb7.md) |  |
+
+**In solution [Digital Guardian Data Loss Prevention](../solutions/digital-guardian-data-loss-prevention.md):** `SyslogMessage contains "managed_device_id"`<br>`SyslogMessage contains "number_of_incidents"`
+
+| Content Item |
+|:-------------|
+| [Digital Guardian - Bulk exfiltration to external domain](../content/digital-guardian-data-loss-prevention-digital-guardian-bulk-exfiltration-to-external-domain-xdr-5f75a873-b524-4ba5-a3b8-2c20db517148-0ea467c6.md) |
+| [Digital Guardian - Exfiltration to external domain](../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-to-external-domain-xdr-a19885c8-1e44-47e3-81df-d1d109f5c92d-e8f7fa89.md) |
+| [Digital Guardian - Exfiltration to online fileshare](../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-to-online-fileshare-xdr-f7b6ddef-c1e9-46f0-8539-dbba7fb8a5b8-fb39a0e4.md) |
+| [Digital Guardian - Exfiltration to private email](../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-to-private-email-xdr-edead9b5-243a-466b-ae78-2dae32ab1117-fc49b300.md) |
+| [Digital Guardian - Exfiltration using DNS protocol](../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-using-dns-protocol-xdr-39e25deb-49bb-4cdb-89c1-c466d596e2bd-fef624b5.md) |
+| [Digital Guardian - Incident with not blocked action](../content/digital-guardian-data-loss-prevention-digital-guardian-incident-with-not-blocked-action-xdr-07bca129-e7d6-4421-b489-32abade0b6a7-07970f3e.md) |
+| [Digital Guardian - Multiple incidents from user](../content/digital-guardian-data-loss-prevention-digital-guardian-multiple-incidents-from-user-xdr-e8901dac-2549-4948-b793-5197a5ed697a-01bfe433.md) |
+| [Digital Guardian - Possible SMTP protocol abuse](../content/digital-guardian-data-loss-prevention-digital-guardian-possible-smtp-protocol-abuse-xdr-a374a933-f6c4-4200-8682-70402a9054dd-1a0c0b39.md) |
+| [Digital Guardian - Sensitive data transfer over insecure channel](../content/digital-guardian-data-loss-prevention-digital-guardian-sensitive-data-transfer-over-insecure-channel-xdr-b52cda18-c1af-40e5-91f3-1fcbf9fa267e-c918e8e5.md) |
+| [Digital Guardian - Unexpected protocol](../content/digital-guardian-data-loss-prevention-digital-guardian-unexpected-protocol-xdr-a14f2f95-bbd2-4036-ad59-e3aff132b296-0f43ac58.md) |
+
+**In solution [GitLab](../solutions/gitlab.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [GitLab - Abnormal number of repositories deleted](../content/gitlab-gitlab-abnormal-number-of-repositories-deleted-xdr-3efd09bd-a582-4410-b7ec-5ff21cfad7bd-bc2cdf6a.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
+| [GitLab - Brute-force Attempts](../content/gitlab-gitlab-brute-force-attempts-xdr-2238d13a-cf05-4973-a83f-d12a25dbb153-c26b2c9b.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Application-Logs"` |
+| [GitLab - External User Added to GitLab](../content/gitlab-gitlab-external-user-added-to-gitlab-xdr-c1544d8f-cbbd-4e35-8d32-5b9312279833-1711c9c9.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
+| [GitLab - Local Auth - No MFA](../content/gitlab-gitlab-local-auth-no-mfa-xdr-e0b45487-5c79-482d-8ac0-695de8c031af-47117acb.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
+| [GitLab - Personal Access Tokens creation over time](../content/gitlab-gitlab-personal-access-tokens-creation-over-time-xdr-4d6d8b0e-6d9a-4857-a141-f5d89393cddb-5de3191d.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
+| [GitLab - Repository visibility to Public](../content/gitlab-gitlab-repository-visibility-to-public-xdr-8b291c3d-90ba-4ebf-af2c-0283192d430e-8048e756.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
+| [GitLab - User Impersonation](../content/gitlab-gitlab-user-impersonation-xdr-0f4f16a2-b464-4c10-9a42-993da3e15a40-f1a788b3.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
+
+**In solution [Infoblox NIOS](../solutions/infoblox-nios.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Excessive NXDOMAIN DNS Queries](../content/infoblox-nios-excessive-nxdomain-dns-queries-xdr-b8266f81-2715-41a6-9062-42486cbc9c73-19a1b193.md) | `SyslogMessage !has "response:"`<br>`SyslogMessage has_all "client"` |
+| [Potential DHCP Starvation Attack](../content/infoblox-nios-potential-dhcp-starvation-attack-xdr-57e56fc9-417a-4f41-a579-5475aea7b8ce-1b6fef02.md) |  |
+
+**In solution [OracleDatabaseAudit](../solutions/oracledatabaseaudit.md):** `SyslogMessage contains "Oracle Unified Audit"`
+
+| Content Item |
+|:-------------|
+| [OracleDBAudit - Connection to database from external IP](../content/oracledatabaseaudit-oracledbaudit-connection-to-database-from-external-ip-xdr-54aa2c17-acfd-4e3a-a1c4-99c88cf34ebe-8db5d7e2.md) |
+| [OracleDBAudit - Connection to database from unknown IP](../content/oracledatabaseaudit-oracledbaudit-connection-to-database-from-unknown-ip-xdr-80b1dd6d-1aea-471e-be7a-a4a0afdeec80-3c5c1190.md) |
+| [OracleDBAudit - Multiple tables dropped in short time](../content/oracledatabaseaudit-oracledbaudit-multiple-tables-dropped-in-short-time-xdr-b3aa0e5a-75a2-4613-80ec-93a1be3aeb8f-31037747.md) |
+| [OracleDBAudit - New user account](../content/oracledatabaseaudit-oracledbaudit-new-user-account-xdr-cca7b348-e904-4a7a-8f26-d22d4d477119-4aec7ed5.md) |
+| [OracleDBAudit - Query on Sensitive Table](../content/oracledatabaseaudit-oracledbaudit-query-on-sensitive-table-xdr-d7fdcad5-ce96-4db6-9a5e-4a86a5166e5e-d3e8a81e.md) |
+| [OracleDBAudit - SQL injection patterns](../content/oracledatabaseaudit-oracledbaudit-sql-injection-patterns-xdr-ab352f0d-7c55-4ab2-a22e-b1c2d995e193-6486309a.md) |
+| [OracleDBAudit - Shutdown Server](../content/oracledatabaseaudit-oracledbaudit-shutdown-server-xdr-27cc2cdc-ba67-4906-a6ef-ecbc9c284f4e-33dba72c.md) |
+| [OracleDBAudit - Unusual user activity on multiple tables](../content/oracledatabaseaudit-oracledbaudit-unusual-user-activity-on-multiple-tables-xdr-75024e1c-26e7-4e73-821d-95e5decdd8db-3c9900ac.md) |
+| [OracleDBAudit - User activity after long inactivity time](../content/oracledatabaseaudit-oracledbaudit-user-activity-after-long-inactivity-time-xdr-5e93a535-036b-4570-9e58-d8992f30e1ae-2e7c9f42.md) |
+| [OracleDBAudit - User connected to database from new IP](../content/oracledatabaseaudit-oracledbaudit-user-connected-to-database-from-new-ip-xdr-39a0995e-f4a9-4869-a0ae-36d6d9049bfd-3cb7cffb.md) |
+
+**In solution [Pulse Connect Secure](../solutions/pulse-connect-secure.md):** `Facility == "local7"`
+
+| Content Item |
+|:-------------|
+| [PulseConnectSecure - Large Number of Distinct Failed User Logins](../content/pulse-connect-secure-pulseconnectsecure-large-number-of-distinct-failed-user-logins-xdr-1fa1528e-f746-4794-8a41-14827f4cb798-a4cf4125.md) |
+| [PulseConnectSecure - Potential Brute Force Attempts](../content/pulse-connect-secure-pulseconnectsecure-potential-brute-force-attempts-xdr-34663177-8abf-4db1-b0a4-5683ab273f44-89bb16d4.md) |
+
+**In solution [Sophos XG Firewall](../solutions/sophos-xg-firewall.md):** `Facility == "local0"`
+
+| Content Item |
+|:-------------|
+| [Excessive Amount of Denied Connections from a Single Source](../content/sophos-xg-firewall-excessive-amount-of-denied-connections-from-a-single-source-xdr-3d645a88-2724-41a7-adea-db74c439cf79-10809469.md) |
+| [Port Scan Detected](../content/sophos-xg-firewall-port-scan-detected-xdr-427e4c9e-8cf4-4094-a684-a2d060dbca38-4f9ea5b3.md) |
+
+**In solution [Symantec Endpoint Protection](../solutions/symantec-endpoint-protection.md):** `ProcessName == "SymantecServer"`
+
+| Content Item |
+|:-------------|
+| [Excessive Blocked Traffic Events Generated by User](../content/symantec-endpoint-protection-excessive-blocked-traffic-events-generated-by-user-xdr-fa0ab69c-7124-4f62-acdd-61017cf6ce89-af4c075b.md) |
+| [Malware Detected](../content/symantec-endpoint-protection-malware-detected-xdr-072ee087-17e1-474d-b162-bbe38bcab9f9-1bc99819.md) |
+
+**In solution [Symantec VIP](../solutions/symantec-vip.md):** `Facility == "local5"`
+
+| Content Item |
+|:-------------|
+| [ClientDeniedAccess](../content/symantec-vip-clientdeniedaccess-xdr-a9956d3a-07a9-44a6-a279-081a85020cae-8757d89e.md) |
+| [Excessive Failed Authentication from Invalid Inputs](../content/symantec-vip-excessive-failed-authentication-from-invalid-inputs-xdr-c775a46b-21b1-46d7-afa6-37e3e577a27b-f3b8d4e5.md) |
+
+**In solution [SymantecProxySG](../solutions/symantecproxysg.md):** `Computer == "datasource"`<br>`Facility == "local0"`
+
+| Content Item |
+|:-------------|
+| [Excessive Denied Proxy Traffic](../content/symantecproxysg-excessive-denied-proxy-traffic-xdr-7a58b253-0ef2-4248-b4e5-c350f15a8346-093e0960.md) |
+| [User Accessed Suspicious URL Categories](../content/symantecproxysg-user-accessed-suspicious-url-categories-xdr-fb0f4a93-d8ad-4b54-9931-85bdb7550f90-4396e314.md) |
+
+**In solution [Syslog](../solutions/syslog.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Failed logon attempts in authpriv](../content/syslog-failed-logon-attempts-in-authpriv-xdr-e7ec9fa6-e7f7-41ed-a34b-b956837a3ee6-9cd7bbc4.md) | `Facility == "authpriv"`<br>`SyslogMessage has "authentication failure"`<br>`SyslogMessage has "uid=0"`<br>`SyslogMessage has "user unknown"` |
+| [NRT Squid proxy events related to mining pools](../content/syslog-nrt-squid-proxy-events-related-to-mining-pools-xdr-dd03057e-4347-4853-bf1e-2b2d21eb4e59-2e6291c3.md) | `ProcessName contains "squid"` |
+| [SFTP File transfer above threshold](../content/syslog-sftp-file-transfer-above-threshold-xdr-bb6a74c8-889d-4c6e-8412-7d5efe33f4ed-df2c2c95.md) | `ProcessName has "sftp"`<br>`SyslogMessage has "bytes read"`<br>`SyslogMessage has "close"`<br>`SyslogMessage has "session opened for"` |
+| [SFTP File transfer folder count above threshold](../content/syslog-sftp-file-transfer-folder-count-above-threshold-xdr-7355434e-09d5-4401-b56d-e03e9379dfb1-feefef4f.md) | `ProcessName has "sftp"`<br>`SyslogMessage has "bytes read"`<br>`SyslogMessage has "close"`<br>`SyslogMessage has "session opened for"` |
+| [SSH - Potential Brute Force](../content/syslog-ssh-potential-brute-force-xdr-e1ce0eab-10d1-4aae-863f-9a383345ba88-622d024c.md) | `ProcessName == "sshd"`<br>`SyslogMessage contains "Failed password for invalid user"` |
+| [Squid proxy events for ToR proxies](../content/syslog-squid-proxy-events-for-tor-proxies-xdr-90d3f6ec-80fb-48e0-9937-2c70c9df9bad-581b8b35.md) | `ProcessName contains "squid"` |
+| [Squid proxy events related to mining pools](../content/syslog-squid-proxy-events-related-to-mining-pools-xdr-80733eb7-35b2-45b6-b2b8-3c51df258206-715ff51b.md) | `ProcessName contains "squid"` |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [TI Map Domain entity to Syslog](../content/threat-intelligence-new-ti-map-domain-entity-to-syslog-xdr-cd19434e-10f2-4e2f-b3c1-ce6f08ac5357-7801c9d5.md) |  |
+| [TI Map URL Entity to Syslog Data](../content/threat-intelligence-new-ti-map-url-entity-to-syslog-data-xdr-4de24a28-dcd0-4a0d-bf14-96d8483dc05a-3aeaa660.md) |  |
+
+**In solution [VMWareESXi](../solutions/vmwareesxi.md):** `ProcessName has_any "hostd-probe,vmkwarning,vpxd-main"`
+
+| Content Item |
+|:-------------|
+| [VMware ESXi - Dormant VM started](../content/vmwareesxi-vmware-esxi-dormant-vm-started-xdr-4cdcd5d8-89df-4076-a917-bc50abb9f2ab-4d6c9f36.md) |
+| [VMware ESXi - Low patch disk space](../content/vmwareesxi-vmware-esxi-low-patch-disk-space-xdr-48d992ba-d404-4159-a8c6-46f51d1325c7-464661b4.md) |
+| [VMware ESXi - Low temp directory space](../content/vmwareesxi-vmware-esxi-low-temp-directory-space-xdr-2ee727f7-b7c2-4034-b6c9-d245d5a29343-a4815b96.md) |
+| [VMware ESXi - Multiple Failed Shell Login via SSH](../content/vmwareesxi-vmware-esxi-multiple-failed-shell-login-via-ssh-xdr-22d177d5-588c-4f1a-a332-2695f52079bb-f8b53044.md) |
+| [VMware ESXi - Multiple VMs stopped](../content/vmwareesxi-vmware-esxi-multiple-vms-stopped-xdr-5fe1af14-cd40-48ff-b581-3a12a1f90785-1a15bb38.md) |
+| [VMware ESXi - Multiple new VMs started](../content/vmwareesxi-vmware-esxi-multiple-new-vms-started-xdr-bdea247f-7d17-498c-ac0e-c7e764cbdbbe-9883930d.md) |
+| [VMware ESXi - New VM started](../content/vmwareesxi-vmware-esxi-new-vm-started-xdr-0f4a80de-344f-47c0-bc19-cb120c59b6f0-17e4ef21.md) |
+| [VMware ESXi - Root impersonation](../content/vmwareesxi-vmware-esxi-root-impersonation-xdr-23a3cf72-9497-408e-8144-87958a60d31a-31853188.md) |
+| [VMware ESXi - Root login](../content/vmwareesxi-vmware-esxi-root-login-xdr-deb448a8-6a9d-4f8c-8a95-679a0a2cd62c-7c86fec3.md) |
+| [VMware ESXi - Root password changed](../content/vmwareesxi-vmware-esxi-root-password-changed-xdr-17b0ea43-5aeb-4dc4-ac3a-be84acb8d5b7-9d93de44.md) |
+| [VMware ESXi - SSH Enable on ESXi Host](../content/vmwareesxi-vmware-esxi-ssh-enable-on-esxi-host-xdr-4f5b5d79-ff4e-4edd-ae3e-9e1187f0b924-6dc3527f.md) |
+| [VMware ESXi - Shared or stolen root account](../content/vmwareesxi-vmware-esxi-shared-or-stolen-root-account-xdr-9c496d6c-42a3-4896-9b6c-00254386928f-231a0c47.md) |
+| [VMware ESXi - Unexpected disk image](../content/vmwareesxi-vmware-esxi-unexpected-disk-image-xdr-395c5560-ddc2-45b2-aafe-2e3f64528d3d-799b4b07.md) |
+| [VMware ESXi - VM stopped](../content/vmwareesxi-vmware-esxi-vm-stopped-xdr-43889f30-7bce-4d8a-93bb-29c9615ca8dd-172d8e63.md) |
+
 ### Hunting Queries (87)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
@@ -914,7 +1069,7 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [VeeamDataPlatformMonitoring](../content/veeam-veeamdataplatformmonitoring-a61e8871.md) | `SyslogMessage has "instanceId"` |
-| [VeeamSecurityActivities](../content/veeam-veeamsecurityactivities-f559a349.md) | `SyslogMessage has "instanceId"`<br>`SyslogMessage has "predefined_alarm_id"`<br>`SyslogMessage has "predefined_alarm_id"` |
+| [VeeamSecurityActivities](../content/veeam-veeamsecurityactivities-f559a349.md) | `SyslogMessage has "instanceId"`<br>`SyslogMessage has "predefined_alarm_id"`<br>`SyslogMessage has "instanceId"` |
 
 **In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
 
@@ -951,6 +1106,152 @@ This table is ingested by the following connectors:
 | [WatchGuardFireboxWorkbook](../content/github-only-watchguardfireboxworkbook-20acd14a.md) |  |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
 | [syslogoverview](../content/github-only-syslogoverview-74ed5a6a.md) |  |
+
+### Defender Workbooks (24)
+
+**In solution [Cisco ISE](../solutions/cisco-ise.md):** `ProcessName has_any "CISE,CSCO"`
+
+| Content Item |
+|:-------------|
+| [Cisco ISE](../content/cisco-ise-cisco-ise-061ba044-e3c1-5bf8-a023-57e13ccc8402-3f736d60.md) |
+
+**In solution [CiscoMeraki](../solutions/ciscomeraki.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [CiscoMerakiWorkbook](../content/ciscomeraki-ciscomerakiworkbook-5004579a-7beb-5ea0-8879-be54e89c62f6-796dcc4c.md) |  |
+
+**In solution [CiscoWSA](../solutions/ciscowsa.md):** `ProcessName == "cisco_wsa"`
+
+| Content Item |
+|:-------------|
+| [CiscoWSA](../content/ciscowsa-ciscowsa-3f0df5f7-4465-5265-b473-3cf4b89322c4-73064a18.md) |
+
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
+
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |  |
+
+**In solution [DPDP Compliance](../solutions/dpdp-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Digital Personal Data Protection (DPDP) Compliance (Preview)](../content/dpdp-compliance-digital-personal-data-protection-dpdp-compliance-preview-0cdcebee-a4a4-5aa2-b643-48c9265b188c-80160709.md) |  |
+
+**In solution [Digital Guardian Data Loss Prevention](../solutions/digital-guardian-data-loss-prevention.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [DigitalGuardianDLP](../content/digital-guardian-data-loss-prevention-digitalguardiandlp-b40bc47b-5abb-5374-9b55-e548fff5a3d2-aef4a3ff.md) |  |
+
+**In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [GDPR Compliance And Data Security (Preview)](../content/gdpr-compliance-&-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.md) |  |
+
+**In solution [HIPAA Compliance](../solutions/hipaa-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [HIPAA Compliance Workbook (Preview)](../content/hipaa-compliance-hipaa-compliance-workbook-preview-30cac020-0a57-5d5b-abeb-282bc1b66a9d-2108bec2.md) |  |
+
+**In solution [Infoblox NIOS](../solutions/infoblox-nios.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Infoblox NIOS](../content/infoblox-nios-infoblox-nios-967bfc74-0327-5a79-9397-a47b47c34dc8-85b33eba.md) |  |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `ProcessName has_any "fdm,hostd,hostd-probe,vmkernel,vmkwarning,vobd,vpxa,vpxd-main"`<br>`SyslogMessage contains "runas"`<br>`SyslogMessage contains "sudo"`
+
+| Content Item |
+|:-------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
+
+**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):** `Facility in "auth,authpriv"`
+
+| Content Item |
+|:-------------|
+| [Insider Risk Management](../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.md) |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |  |
+
+**In solution [OracleDatabaseAudit](../solutions/oracledatabaseaudit.md):** `SyslogMessage contains "Oracle Unified Audit"`
+
+| Content Item |
+|:-------------|
+| [Oracle Database Audit](../content/oracledatabaseaudit-oracle-database-audit-647d0d73-51e5-570c-acfd-2edde328d070-6396473d.md) |
+
+**In solution [PCI DSS Compliance](../solutions/pci-dss-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [PCI DSS Compliance](../content/pci-dss-compliance-pci-dss-compliance-741b5044-a5e9-5460-b64c-697e2d9be3b0-bdc175fa.md) |  |
+
+**In solution [Pulse Connect Secure](../solutions/pulse-connect-secure.md):** `Facility == "local7"`
+
+| Content Item |
+|:-------------|
+| [Pulse Connect Secure](../content/pulse-connect-secure-pulse-connect-secure-03203837-d842-5113-9698-eba2fe945f2b-c7360e26.md) |
+
+**In solution [SOX IT Compliance](../solutions/sox-it-compliance.md):** `SyslogMessage has_any "ALTER TABLE,CREATE TABLE,DROP TABLE,database modified,schema change"`<br>`SyslogMessage has_any "auditd stopped,logging stopped,rsyslog stopped,syslog stopped"`<br>`SyslogMessage has_any "change,config,edit,modified,updated"`<br>`SyslogMessage has_any "change,config,modified,registry,updated"`<br>`SyslogMessage has_any "checksum mismatch,file deleted,file modified,file tamper"`
+
+| Content Item |
+|:-------------|
+| [SOXITCompliance](../content/sox-it-compliance-soxitcompliance-92992aac-b0c0-5748-9d46-9439c3d9a2b7-2062b30a.md) |
+
+**In solution [Sophos XG Firewall](../solutions/sophos-xg-firewall.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Sophos XG Firewall](../content/sophos-xg-firewall-sophos-xg-firewall-8bf8ddf8-307c-5612-aa62-201e9b606459-80cf2853.md) |  |
+
+**In solution [Symantec Endpoint Protection](../solutions/symantec-endpoint-protection.md):** `ProcessName == "SymantecServer"`
+
+| Content Item |
+|:-------------|
+| [Symantec Endpoint Protection](../content/symantec-endpoint-protection-symantec-endpoint-protection-aa61639a-799d-5e94-b128-9db3d841b924-08be8470.md) |
+
+**In solution [Symantec VIP](../solutions/symantec-vip.md):** `Facility == "local5"`
+
+| Content Item |
+|:-------------|
+| [Symantec VIP](../content/symantec-vip-symantec-vip-1b0ee3d8-9a12-5112-97a0-ccb3a755f8ae-74502853.md) |
+
+**In solution [SymantecProxySG](../solutions/symantecproxysg.md):** `Computer == "datasource"`<br>`Facility == "local0"`
+
+| Content Item |
+|:-------------|
+| [Symantec ProxySG](../content/symantecproxysg-symantec-proxysg-0e0046b1-1422-53be-9088-f166cea640c0-7fe10488.md) |
+
+**In solution [Syslog](../solutions/syslog.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [LinuxMachines](../content/syslog-linuxmachines-86af6d5b-c5cd-520c-a27a-e0a19411bf1d-bf8ccb95.md) |  |
+
+**In solution [VMWareESXi](../solutions/vmwareesxi.md):** `ProcessName has_any "hostd-probe,vmkwarning,vpxd-main"`
+
+| Content Item |
+|:-------------|
+| [VMware ESXi](../content/vmwareesxi-vmware-esxi-98b5cf63-b549-5223-822e-9981b56934a0-8f455c47.md) |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
 
 ## Parsers Using This Table (99)
 
@@ -1079,49 +1380,54 @@ This table collects data from the following Azure resource types:
 - `microsoft.compute/virtualmachinescalesets`
 - `microsoft.hybridcontainerservice/provisionedclusters`
 
-## Selection Criteria Summary (102 criteria, 428 total references)
+## Selection Criteria Summary (104 criteria, 508 total references)
 
-References by type: 29 connectors, 319 content items, 22 ASIM parsers, 58 other parsers.
+References by type: 29 connectors, 399 content items, 22 ASIM parsers, 58 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `SyslogMessage has "instanceId"` | - | 112 | - | 3 | **115** |
-| `ProcessName has_any "hostd-probe,vmkwarning,vpxd-main"` | 1 | 25 | - | 1 | **27** |
-| `ProcessName has_any "CISE,CSCO"` | 1 | 21 | 4 | 1 | **27** |
+| `ProcessName has_any "hostd-probe,vmkwarning,vpxd-main"` | 1 | 40 | - | 1 | **42** |
+| `ProcessName has_any "CISE,CSCO"` | 1 | 32 | 4 | 1 | **38** |
+| `SyslogMessage contains "Oracle Unified Audit"` | 1 | 32 | - | 2 | **35** |
 | `ProcessName contains "EPOEvents"`<br>`SyslogMessage contains "<EPOevent>"`<br>`SyslogMessage contains "<UpdateEvents>"` | 1 | 25 | - | 1 | **27** |
-| `ProcessName == "cisco_wsa"` | 1 | 22 | - | 1 | **24** |
-| `SyslogMessage contains "Oracle Unified Audit"` | 1 | 21 | - | 2 | **24** |
+| `ProcessName == "cisco_wsa"` | 1 | 23 | - | 1 | **25** |
+| `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` | - | 12 | - | 1 | **13** |
+| `ProcessName contains "squid"` | - | 10 | - | - | **10** |
+| `SyslogMessage contains "managed_device_id"`<br>`SyslogMessage contains "number_of_incidents"` | - | 10 | - | - | **10** |
+| `Facility == "local0"` | 2 | 5 | - | 2 | **9** |
 | `SyslogMessage has "illumio_pce/agent"` | - | 8 | - | 1 | **9** |
-| `Facility == "local0"` | 2 | 3 | - | 2 | **7** |
-| `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` | - | 6 | - | 1 | **7** |
-| `ProcessName contains "squid"` | - | 7 | - | - | **7** |
+| `ProcessName == "SymantecServer"` | 1 | 6 | - | 1 | **8** |
+| `Facility == "local7"` | 1 | 6 | - | 1 | **8** |
+| `Facility == "local5"` | 1 | 6 | - | 1 | **8** |
+| `Computer == "datasource"`<br>`Facility == "local0"` | - | 6 | - | 1 | **7** |
 | `Facility == "user"`<br>`SyslogMessage has "AUOMS_EXECVE"` | - | 7 | - | - | **7** |
+| `SyslogMessage !has "response:"`<br>`SyslogMessage has_all "client"` | 2 | 2 | - | 2 | **6** |
 | `ProcessName == "ERAServer"` | 1 | 3 | - | 2 | **6** |
 | `ProcessName == "gw-audit"` | - | 6 | - | - | **6** |
-| `Facility == "local7"` | 1 | 3 | - | 1 | **5** |
-| `Facility == "local5"` | 1 | 3 | - | 1 | **5** |
-| `SyslogMessage !has "response:"`<br>`SyslogMessage has_all "client"` | 2 | 1 | - | 2 | **5** |
-| `ProcessName == "SymantecServer"` | 1 | 3 | - | 1 | **5** |
 | `ProcessName == "box_Firewall_Activity"` | 1 | 1 | - | 2 | **4** |
 | `SyslogMessage has "purity.alert"` | - | 2 | - | 2 | **4** |
 | `CollectorHostName == "SAPLogServ"`<br>`SourceSystem == "HANADB"` | - | 4 | - | - | **4** |
-| `Computer == "datasource"`<br>`Facility == "local0"` | - | 3 | - | 1 | **4** |
+| `ProcessName has "sftp"`<br>`SyslogMessage has "bytes read"`<br>`SyslogMessage has "close"`<br>`SyslogMessage has "session opened for"` | - | 4 | - | - | **4** |
 | `SyslogMessage has_all "<Provider Name="` | - | - | 4 | - | **4** |
 | `Facility != "cron"` | 3 | - | - | - | **3** |
 | `ProcessName contains "Exabeam"` | 1 | - | - | 2 | **3** |
 | `SyslogMessage contains "AuditLog"`<br>`SyslogMessage contains "Device,"`<br>`SyslogMessage contains "DeviceControl"`<br>`SyslogMessage contains "ScriptControl"`<br>`SyslogMessage contains "Threat"` | 1 | - | - | 2 | **3** |
-| `SyslogMessage has "Stealthwatch"` | 1 | - | - | 1 | **2** |
-| `ProcessName == "SyslogAlertForwarderNSP"` | 1 | - | - | 1 | **2** |
-| `ProcessName == "openvpn"` | 1 | - | - | 1 | **2** |
-| `SyslogMessage contains "SYSTEM_MSG"`<br>`SyslogMessage contains "%LOG_LOCAL"` | 1 | - | - | 1 | **2** |
+| `Facility == "local7"`<br>`ProcessName == "GitLab-Application-Logs"` | - | 2 | - | 1 | **3** |
 | `ProcessName == "RT_FLOW"`<br>`ProcessName in "RT_IDS,sshd"`<br>`ProcessName !in "sshd,RT_IDS,RT_FLOW"` | 1 | - | - | 1 | **2** |
+| `SyslogMessage contains "SYSTEM_MSG"`<br>`SyslogMessage contains "%LOG_LOCAL"` | 1 | - | - | 1 | **2** |
 | `SyslogMessage has_all "Alert"` | 1 | - | - | 1 | **2** |
-| `Facility == "local7"`<br>`ProcessName == "GitLab-Application-Logs"` | - | 1 | - | 1 | **2** |
-| `ProcessName has "sftp"`<br>`SyslogMessage has "bytes read"`<br>`SyslogMessage has "close"`<br>`SyslogMessage has "session opened for"` | - | 2 | - | - | **2** |
+| `ProcessName == "SyslogAlertForwarderNSP"` | 1 | - | - | 1 | **2** |
+| `SyslogMessage has "Stealthwatch"` | 1 | - | - | 1 | **2** |
+| `ProcessName == "openvpn"` | 1 | - | - | 1 | **2** |
+| `Facility == "authpriv"`<br>`SyslogMessage has "authentication failure"`<br>`SyslogMessage has "uid=0"`<br>`SyslogMessage has "user unknown"` | - | 2 | - | - | **2** |
+| `ProcessName == "sshd"`<br>`SyslogMessage contains "Failed password for invalid user"` | - | 2 | - | - | **2** |
 | `ProcessName startswith "sshd"`<br>`SyslogMessage startswith "Accepted keyboard-interactive"`<br>`SyslogMessage startswith "Accepted password for"` | - | 2 | - | - | **2** |
+| `Facility in "auth,authpriv"` | - | 2 | - | - | **2** |
+| `SyslogMessage has_any "ALTER TABLE,CREATE TABLE,DROP TABLE,database modified,schema change"`<br>`SyslogMessage has_any "auditd stopped,logging stopped,rsyslog stopped,syslog stopped"`<br>`SyslogMessage has_any "change,config,edit,modified,updated"`<br>`SyslogMessage has_any "change,config,modified,registry,updated"`<br>`SyslogMessage has_any "checksum mismatch,file deleted,file modified,file tamper"` | - | 2 | - | - | **2** |
+| `ProcessName == "gw-audit"`<br>`SyslogMessage contains "gw-audit[-]:"`<br>`SyslogMessage contains "portal portal[-]:"` | 1 | - | - | - | **1** |
 | `ProcessName == "sysmon"` | 1 | - | - | - | **1** |
 | `Facility == "local7"`<br>`ProcessName in "GitLab-Access-Logs,GitLab-Application-Logs,GitLab-Audit-Logs"`<br>`SyslogMessage contains "HTTP"`<br>`SyslogMessage has_any "DELETE,GET,PATCH,POST,PUT"` | 1 | - | - | - | **1** |
-| `ProcessName == "gw-audit"`<br>`SyslogMessage contains "gw-audit[-]:"`<br>`SyslogMessage contains "portal portal[-]:"` | 1 | - | - | - | **1** |
 | `CollectorHostName == "SAPLogServ"` | 1 | - | - | - | **1** |
 | `SyslogMessage contains "found an infected file"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "Ransomware incident detected"` | - | 1 | - | - | **1** |
@@ -1129,8 +1435,6 @@ References by type: 29 connectors, 319 content items, 22 ASIM parsers, 58 other 
 | `SyslogMessage has "The Filer has detected a new ransomware attack"` | - | 1 | - | - | **1** |
 | `SyslogMessage has "The Filer has enforced the mitigation policy on volume"` | - | 1 | - | - | **1** |
 | `SyslogMessage has "invalid username or password"`<br>`SyslogMessage has "purity.alert"` | - | 1 | - | - | **1** |
-| `Facility == "authpriv"`<br>`SyslogMessage has "authentication failure"`<br>`SyslogMessage has "uid=0"`<br>`SyslogMessage has "user unknown"` | - | 1 | - | - | **1** |
-| `ProcessName == "sshd"`<br>`SyslogMessage contains "Failed password for invalid user"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "VCF Alert"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "VCF Drop"`<br>`SyslogMessage contains "packet too big"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "Reverse path forwarding check fail"`<br>`SyslogMessage contains "VCF Drop"` | - | 1 | - | - | **1** |
@@ -1147,10 +1451,9 @@ References by type: 29 connectors, 319 content items, 22 ASIM parsers, 58 other 
 | `ProcessName == "gw-audit"`<br>`SyslogMessage contains "ctera_audit"`<br>`SyslogMessage contains "op=delete"` | - | 1 | - | - | **1** |
 | `SyslogMessage has "disk=Policy"`<br>`SyslogMessage has "disk=Traffic"`<br>`SyslogMessage has "illumio_pce/system_health"`<br>`SyslogMessage has "src=collector"`<br>`SyslogMessage has "src=disk_latency"`<br>`SyslogMessage has "src=flow_analytics"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "runas"`<br>`SyslogMessage contains "sudo"`<br>`ProcessName has_any "hostd-probe,vmkwarning,vpxd-main"` | - | 1 | - | - | **1** |
-| `Facility in "auth,authpriv"` | - | 1 | - | - | **1** |
-| `SyslogMessage has_any "ALTER TABLE,CREATE TABLE,DROP TABLE,database modified,schema change"`<br>`SyslogMessage has_any "auditd stopped,logging stopped,rsyslog stopped,syslog stopped"`<br>`SyslogMessage has_any "change,config,edit,modified,updated"`<br>`SyslogMessage has_any "change,config,modified,registry,updated"`<br>`SyslogMessage has_any "checksum mismatch,file deleted,file modified,file tamper"` | - | 1 | - | - | **1** |
-| `SyslogMessage has "instanceId"`<br>`SyslogMessage has "predefined_alarm_id"`<br>`SyslogMessage has "predefined_alarm_id"` | - | 1 | - | - | **1** |
+| `SyslogMessage has "instanceId"`<br>`SyslogMessage has "predefined_alarm_id"`<br>`SyslogMessage has "instanceId"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "ACTION=VCF"`<br>`SyslogMessage contains "VCF Alert"` | - | 1 | - | - | **1** |
+| `ProcessName has_any "fdm,hostd,hostd-probe,vmkernel,vmkwarning,vobd,vpxa,vpxd-main"`<br>`SyslogMessage contains "runas"`<br>`SyslogMessage contains "sudo"` | - | 1 | - | - | **1** |
 | `ProcessName == "DNAC"`<br>`SyslogMessage has "LOGIN_USER_EVENT"`<br>`SyslogMessage has "LOGOFF_USER_EVENT"` | - | - | 1 | - | **1** |
 | `SyslogMessage has "Accepted password"`<br>`SyslogMessage has "Failed password"`<br>`SyslogMessage startswith "%FTD-5-199017"` | - | - | 1 | - | **1** |
 | `SyslogMessage has "%SEC_LOGIN-4-LOGIN_FAILED"`<br>`SyslogMessage has "%SEC_LOGIN-5-LOGIN_SUCCESS"`<br>`SyslogMessage has "%SYS-6-LOGOUT"` | - | - | 1 | - | **1** |
@@ -1187,51 +1490,56 @@ References by type: 29 connectors, 319 content items, 22 ASIM parsers, 58 other 
 | `SyslogMessage has "gss_accept_sec_context"` | - | - | - | 1 | **1** |
 | `SyslogMessage has "zone"` | - | - | - | 1 | **1** |
 | `SyslogMessage has "predefined_alarm_id"` | - | - | - | 1 | **1** |
-| **Total** | **29** | **319** | **22** | **58** | **428** |
+| **Total** | **29** | **399** | **22** | **58** | **508** |
 
 ### Facility / ProcessName
 
 | Facility | ProcessName | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:---------|:---------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-|  | `has_any hostd-probe` | 1 | 26 | - | 1 | **28** |
-|  | `has_any vmkwarning` | 1 | 26 | - | 1 | **28** |
-|  | `has_any vpxd-main` | 1 | 26 | - | 1 | **28** |
-|  | `has_any CISE` | 1 | 21 | 4 | 1 | **27** |
-|  | `has_any CSCO` | 1 | 21 | 4 | 1 | **27** |
+|  | `has_any hostd-probe` | 1 | 42 | - | 1 | **44** |
+|  | `has_any vmkwarning` | 1 | 42 | - | 1 | **44** |
+|  | `has_any vpxd-main` | 1 | 42 | - | 1 | **44** |
+|  | `has_any CISE` | 1 | 32 | 4 | 1 | **38** |
+|  | `has_any CSCO` | 1 | 32 | 4 | 1 | **38** |
 |  | `contains EPOEvents` | 1 | 25 | - | 1 | **27** |
-|  | `cisco_wsa` | 1 | 22 | - | 1 | **24** |
-| `local0` |  | 2 | 6 | - | 3 | **11** |
-| `local7` | `GitLab-Audit-Logs` | 1 | 6 | - | 1 | **8** |
+|  | `cisco_wsa` | 1 | 23 | - | 1 | **25** |
+| `local0` |  | 2 | 11 | - | 3 | **16** |
+| `local7` | `GitLab-Audit-Logs` | 1 | 12 | - | 1 | **14** |
+|  | `contains squid` | - | 10 | - | - | **10** |
 |  | `gw-audit` | 1 | 7 | - | - | **8** |
+|  | `SymantecServer` | 1 | 6 | - | 1 | **8** |
+| `local7` |  | 1 | 6 | - | 1 | **8** |
+| `local5` |  | 1 | 6 | - | 1 | **8** |
 | `user` |  | - | 8 | - | - | **8** |
-|  | `contains squid` | - | 7 | - | - | **7** |
 |  | `ERAServer` | 1 | 3 | - | 2 | **6** |
-| `local7` |  | 1 | 3 | - | 1 | **5** |
-| `local5` |  | 1 | 3 | - | 1 | **5** |
-|  | `SymantecServer` | 1 | 3 | - | 1 | **5** |
-|  | `sshd` | 1 | 1 | 1 | 1 | **4** |
+|  | `sshd` | 1 | 2 | 1 | 1 | **5** |
+| `authpriv` |  | - | 5 | - | - | **5** |
 |  | `box_Firewall_Activity` | 1 | 1 | - | 2 | **4** |
+| `local7` | `GitLab-Application-Logs` | 1 | 2 | - | 1 | **4** |
+|  | `has sftp` | - | 4 | - | - | **4** |
 | `!= cron` |  | 3 | - | - | - | **3** |
 |  | `contains Exabeam` | 1 | - | - | 2 | **3** |
-| `local7` | `GitLab-Application-Logs` | 1 | 1 | - | 1 | **3** |
-| `authpriv` |  | - | 3 | - | - | **3** |
+| `auth` |  | - | 3 | - | - | **3** |
 |  | `startswith sshd` | - | 3 | - | - | **3** |
-|  | `SyslogAlertForwarderNSP` | 1 | - | - | 1 | **2** |
-|  | `openvpn` | 1 | - | - | 1 | **2** |
-| `local7` | `GitLab-Access-Logs` | 1 | - | - | 1 | **2** |
 |  | `RT_FLOW` | 1 | - | - | 1 | **2** |
 |  | `RT_IDS` | 1 | - | - | 1 | **2** |
 |  | `!= sshd` | 1 | - | - | 1 | **2** |
 |  | `!= RT_IDS` | 1 | - | - | 1 | **2** |
 |  | `!= RT_FLOW` | 1 | - | - | 1 | **2** |
-|  | `has sftp` | - | 2 | - | - | **2** |
+|  | `SyslogAlertForwarderNSP` | 1 | - | - | 1 | **2** |
+|  | `openvpn` | 1 | - | - | 1 | **2** |
+| `local7` | `GitLab-Access-Logs` | 1 | - | - | 1 | **2** |
 | `contains auth` | `!= sudo` | - | 2 | - | - | **2** |
-| `auth` |  | - | 2 | - | - | **2** |
 |  | `sudo` | - | 1 | 1 | - | **2** |
 |  | `sysmon` | 1 | - | - | - | **1** |
 | `cron` | `CRON` | - | 1 | - | - | **1** |
 | `cron` | `CROND` | - | 1 | - | - | **1** |
 | `cron` | `crontab` | - | 1 | - | - | **1** |
+|  | `has_any fdm` | - | 1 | - | - | **1** |
+|  | `has_any hostd` | - | 1 | - | - | **1** |
+|  | `has_any vmkernel` | - | 1 | - | - | **1** |
+|  | `has_any vobd` | - | 1 | - | - | **1** |
+|  | `has_any vpxa` | - | 1 | - | - | **1** |
 |  | `DNAC` | - | - | 1 | - | **1** |
 |  | `has CISE_Administrative_and_Operational_Audit` | - | - | 1 | - | **1** |
 |  | `Twistlock-Console` | - | - | 1 | - | **1** |
@@ -1261,7 +1569,7 @@ References by type: 29 connectors, 319 content items, 22 ASIM parsers, 58 other 
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `datasource` | - | 3 | - | 1 | **4** |
+| `datasource` | - | 6 | - | 1 | **7** |
 | `CiscoMeraki` | - | - | 1 | - | **1** |
 | `LinuxAuthpriv` | - | - | 1 | - | **1** |
 
@@ -1281,15 +1589,24 @@ References by type: 29 connectors, 319 content items, 22 ASIM parsers, 58 other 
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has instanceId` | - | 113 | - | 3 | **116** |
+| `has instanceId` | - | 114 | - | 3 | **117** |
+| `contains Oracle Unified Audit` | 1 | 32 | - | 2 | **35** |
 | `contains <EPOevent>` | 1 | 25 | - | 1 | **27** |
 | `contains <UpdateEvents>` | 1 | 25 | - | 1 | **27** |
-| `contains Oracle Unified Audit` | 1 | 21 | - | 2 | **24** |
+| `contains managed_device_id` | - | 10 | - | - | **10** |
+| `contains number_of_incidents` | - | 10 | - | - | **10** |
 | `has AUOMS_EXECVE` | - | 10 | - | - | **10** |
 | `has illumio_pce/agent` | - | 8 | - | 1 | **9** |
-| `!has response:` | 2 | 1 | 1 | 2 | **6** |
-| `has_all client` | 2 | 1 | 1 | 2 | **6** |
+| `!has response:` | 2 | 2 | 1 | 2 | **7** |
+| `has_all client` | 2 | 2 | 1 | 2 | **7** |
 | `has purity.alert` | - | 3 | - | 2 | **5** |
+| `has bytes read` | - | 4 | - | - | **4** |
+| `has close` | - | 4 | - | - | **4** |
+| `has session opened for` | - | 4 | - | - | **4** |
+| `has_any change` | - | 4 | - | - | **4** |
+| `has_any config` | - | 4 | - | - | **4** |
+| `has_any modified` | - | 4 | - | - | **4** |
+| `has_any updated` | - | 4 | - | - | **4** |
 | `has_all <Provider Name=` | - | - | 4 | - | **4** |
 | `contains AuditLog` | 1 | - | - | 2 | **3** |
 | `contains Device,` | 1 | - | - | 2 | **3** |
@@ -1298,20 +1615,20 @@ References by type: 29 connectors, 319 content items, 22 ASIM parsers, 58 other 
 | `contains Threat` | 1 | - | - | 2 | **3** |
 | `startswith Accepted keyboard-interactive` | - | 3 | - | - | **3** |
 | `startswith Accepted password for` | - | 3 | - | - | **3** |
-| `has predefined_alarm_id` | - | 2 | - | 1 | **3** |
-| `has Stealthwatch` | 1 | - | - | 1 | **2** |
 | `contains SYSTEM_MSG` | 1 | - | - | 1 | **2** |
 | `contains %LOG_LOCAL` | 1 | - | - | 1 | **2** |
+| `has_all Alert` | 1 | - | - | 1 | **2** |
+| `has Stealthwatch` | 1 | - | - | 1 | **2** |
 | `contains HTTP` | 1 | - | - | 1 | **2** |
 | `has_any DELETE` | 1 | - | - | 1 | **2** |
 | `has_any GET` | 1 | - | - | 1 | **2** |
 | `has_any PATCH` | 1 | - | - | 1 | **2** |
 | `has_any POST` | 1 | - | - | 1 | **2** |
 | `has_any PUT` | 1 | - | - | 1 | **2** |
-| `has_all Alert` | 1 | - | - | 1 | **2** |
-| `has bytes read` | - | 2 | - | - | **2** |
-| `has close` | - | 2 | - | - | **2** |
-| `has session opened for` | - | 2 | - | - | **2** |
+| `has authentication failure` | - | 2 | - | - | **2** |
+| `has uid=0` | - | 2 | - | - | **2** |
+| `has user unknown` | - | 2 | - | - | **2** |
+| `contains Failed password for invalid user` | - | 2 | - | - | **2** |
 | `contains VCF Alert` | - | 2 | - | - | **2** |
 | `contains VCF Drop` | - | 2 | - | - | **2** |
 | `has jndi` | - | 2 | - | - | **2** |
@@ -1323,10 +1640,24 @@ References by type: 29 connectors, 319 content items, 22 ASIM parsers, 58 other 
 | `has_any nis` | - | 2 | - | - | **2** |
 | `has_any rmi` | - | 2 | - | - | **2** |
 | `has COMMAND=` | - | 1 | 1 | - | **2** |
-| `has_any change` | - | 2 | - | - | **2** |
-| `has_any config` | - | 2 | - | - | **2** |
-| `has_any modified` | - | 2 | - | - | **2** |
-| `has_any updated` | - | 2 | - | - | **2** |
+| `contains runas` | - | 2 | - | - | **2** |
+| `contains sudo` | - | 2 | - | - | **2** |
+| `has_any ALTER TABLE` | - | 2 | - | - | **2** |
+| `has_any CREATE TABLE` | - | 2 | - | - | **2** |
+| `has_any DROP TABLE` | - | 2 | - | - | **2** |
+| `has_any database modified` | - | 2 | - | - | **2** |
+| `has_any schema change` | - | 2 | - | - | **2** |
+| `has_any auditd stopped` | - | 2 | - | - | **2** |
+| `has_any logging stopped` | - | 2 | - | - | **2** |
+| `has_any rsyslog stopped` | - | 2 | - | - | **2** |
+| `has_any syslog stopped` | - | 2 | - | - | **2** |
+| `has_any edit` | - | 2 | - | - | **2** |
+| `has_any registry` | - | 2 | - | - | **2** |
+| `has_any checksum mismatch` | - | 2 | - | - | **2** |
+| `has_any file deleted` | - | 2 | - | - | **2** |
+| `has_any file modified` | - | 2 | - | - | **2** |
+| `has_any file tamper` | - | 2 | - | - | **2** |
+| `has predefined_alarm_id` | - | 1 | - | 1 | **2** |
 | `has_any AccessRight` | - | - | - | 2 | **2** |
 | `has_any AdminGroup` | - | - | - | 2 | **2** |
 | `has_any AdminMember` | - | - | - | 2 | **2** |
@@ -1346,10 +1677,6 @@ References by type: 29 connectors, 319 content items, 22 ASIM parsers, 58 other 
 | `has The Filer has detected a new ransomware attack` | - | 1 | - | - | **1** |
 | `has The Filer has enforced the mitigation policy on volume` | - | 1 | - | - | **1** |
 | `has invalid username or password` | - | 1 | - | - | **1** |
-| `has authentication failure` | - | 1 | - | - | **1** |
-| `has uid=0` | - | 1 | - | - | **1** |
-| `has user unknown` | - | 1 | - | - | **1** |
-| `contains Failed password for invalid user` | - | 1 | - | - | **1** |
 | `contains packet too big` | - | 1 | - | - | **1** |
 | `contains Reverse path forwarding check fail` | - | 1 | - | - | **1** |
 | `has Accepted` | - | 1 | - | - | **1** |
@@ -1369,23 +1696,6 @@ References by type: 29 connectors, 319 content items, 22 ASIM parsers, 58 other 
 | `has src=collector` | - | 1 | - | - | **1** |
 | `has src=disk_latency` | - | 1 | - | - | **1** |
 | `has src=flow_analytics` | - | 1 | - | - | **1** |
-| `contains runas` | - | 1 | - | - | **1** |
-| `contains sudo` | - | 1 | - | - | **1** |
-| `has_any ALTER TABLE` | - | 1 | - | - | **1** |
-| `has_any CREATE TABLE` | - | 1 | - | - | **1** |
-| `has_any DROP TABLE` | - | 1 | - | - | **1** |
-| `has_any database modified` | - | 1 | - | - | **1** |
-| `has_any schema change` | - | 1 | - | - | **1** |
-| `has_any auditd stopped` | - | 1 | - | - | **1** |
-| `has_any logging stopped` | - | 1 | - | - | **1** |
-| `has_any rsyslog stopped` | - | 1 | - | - | **1** |
-| `has_any syslog stopped` | - | 1 | - | - | **1** |
-| `has_any edit` | - | 1 | - | - | **1** |
-| `has_any registry` | - | 1 | - | - | **1** |
-| `has_any checksum mismatch` | - | 1 | - | - | **1** |
-| `has_any file deleted` | - | 1 | - | - | **1** |
-| `has_any file modified` | - | 1 | - | - | **1** |
-| `has_any file tamper` | - | 1 | - | - | **1** |
 | `contains ACTION=VCF` | - | 1 | - | - | **1** |
 | `has LOGIN_USER_EVENT` | - | - | 1 | - | **1** |
 | `has LOGOFF_USER_EVENT` | - | - | 1 | - | **1** |

@@ -105,7 +105,7 @@
 <tr>
   <td><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> 🔶</td>
   <td><a href="../connectors/ddos.html">Azure DDoS Protection</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
 </tr>
 </tbody>
 </table>
@@ -113,7 +113,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>3 content item(s)</strong>:</p>
+<p>This solution includes <strong>6 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -127,7 +127,15 @@
   <td style="text-align:left">2</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">2</td>
+</tr>
+<tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 </tbody>
@@ -157,6 +165,28 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-ddos-protection-ddos-attack-ip-addresses-pps-threshold-xdr-6e76fd9d-8104-41eb-bad3-26054a3ad5f0-8d7c967a.html">DDoS Attack IP Addresses - PPS Threshold</a></td>
+  <td style="text-align:left">Identifies IP addresses that generates maximal traffic rate over 10k PPS during DDoS attack mitigati...</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-ddos-protection-ddos-attack-ip-addresses-percent-threshold-xdr-402a42ad-f31c-48d1-8f80-0200846b7f25-903a9f03.html">DDoS Attack IP Addresses - Percent Threshold</a></td>
+  <td style="text-align:left">Identifies IP addresses that generate over 5% of traffic during DDoS attack mitigation</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="workbooks">Workbooks</h3>
 <table>
 <thead>
@@ -169,6 +199,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/azure-ddos-protection-azddosstandardworkbook-5256dfab.html">AzDDoSStandardWorkbook</a></td>
   <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-ddos-protection-azure-ddos-protection-workbook-84ac055c-4250-51b1-b4f6-1bb654d1add0-f8d186a9.html">Azure DDoS Protection Workbook</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

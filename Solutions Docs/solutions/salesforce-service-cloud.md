@@ -61,9 +61,9 @@ This solution uses **8 table(s)**:
 | [`SalesforceLoginHistoryV2_CL`](../tables/salesforceloginhistoryv2-cl.md) | [Salesforce Audit Logs (via Codeless Connector Framework)](../connectors/salesforceauditlogsconnector.md) | - |
 | [`SalesforceMarketingCloudAuditEvents_CL`](../tables/salesforcemarketingcloudauditevents-cl.md) | [Salesforce Marketing Cloud (via Codeless Connector Framework)](../connectors/salesforcemktcloudconnector.md) | - |
 | [`SalesforceMarketingCloudSecurityEvents_CL`](../tables/salesforcemarketingcloudsecurityevents-cl.md) | [Salesforce Marketing Cloud (via Codeless Connector Framework)](../connectors/salesforcemktcloudconnector.md) | - |
-| [`SalesforceServiceCloudV2_CL`](../tables/salesforceservicecloudv2-cl.md) | [[DEPRECATED] Salesforce Service Cloud](../connectors/salesforceservicecloud.md) | Analytics, Workbooks |
-| [`SalesforceServiceCloudV3_CL`](../tables/salesforceservicecloudv3-cl.md) | [Salesforce Service Cloud (via Codeless Connector Framework)](../connectors/salesforceeventlogconnector.md), [[DEPRECATED] Salesforce Service Cloud](../connectors/salesforceservicecloud.md) | Analytics, Workbooks |
-| [`SalesforceServiceCloud_CL`](../tables/salesforceservicecloud-cl.md) 🔶 | [[DEPRECATED] Salesforce Service Cloud](../connectors/salesforceservicecloud.md) | Analytics, Workbooks |
+| [`SalesforceServiceCloudV2_CL`](../tables/salesforceservicecloudv2-cl.md) | [[DEPRECATED] Salesforce Service Cloud](../connectors/salesforceservicecloud.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
+| [`SalesforceServiceCloudV3_CL`](../tables/salesforceservicecloudv3-cl.md) | [Salesforce Service Cloud (via Codeless Connector Framework)](../connectors/salesforceeventlogconnector.md), [[DEPRECATED] Salesforce Service Cloud](../connectors/salesforceservicecloud.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
+| [`SalesforceServiceCloud_CL`](../tables/salesforceservicecloud-cl.md) 🔶 | [[DEPRECATED] Salesforce Service Cloud](../connectors/salesforceservicecloud.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
 
 ### Internal Tables
 
@@ -71,20 +71,22 @@ The following **1 table(s)** are used internally by this solution's content item
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`ThreatIntelIndicators`](../tables/threatintelindicators.md) | - | Workbooks |
+| [`ThreatIntelIndicators`](../tables/threatintelindicators.md) | - | Defender Workbook, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **6 content item(s)**:
+This solution includes **10 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 3 |
+| Custom Detection | 3 |
 | Parsers | 2 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Analytic Rules
 
@@ -94,11 +96,25 @@ This solution includes **6 content item(s)**:
 | [Potential Password Spray Attack](../content/salesforce-service-cloud-potential-password-spray-attack-64d16e62-1a17-4a35-9ea7-2b9fe6f07118-5b230e48.md) | Medium | CredentialAccess | [`SalesforceServiceCloudV2_CL`](../tables/salesforceservicecloudv2-cl.md)<br>[`SalesforceServiceCloudV3_CL`](../tables/salesforceservicecloudv3-cl.md)<br>[`SalesforceServiceCloud_CL`](../tables/salesforceservicecloud-cl.md) |
 | [User Sign in from different countries](../content/salesforce-service-cloud-user-sign-in-from-different-countries-3094e036-e5ae-4d6e-8626-b0f86ebc71f2-a92654f0.md) | Medium | InitialAccess | [`SalesforceServiceCloudV2_CL`](../tables/salesforceservicecloudv2-cl.md)<br>[`SalesforceServiceCloudV3_CL`](../tables/salesforceservicecloudv3-cl.md)<br>[`SalesforceServiceCloud_CL`](../tables/salesforceservicecloud-cl.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Brute force attack against user credentials](../content/salesforce-service-cloud-brute-force-attack-against-user-credentials-xdr-5a6ce089-e756-40fb-b022-c8e8864a973a-f4651a7e.md) | 'Identifies evidence of brute force activity against a user based on multiple authentication failure... | [`SalesforceServiceCloudV2_CL`](../tables/salesforceservicecloudv2-cl.md) *(read)*<br>[`SalesforceServiceCloudV3_CL`](../tables/salesforceservicecloudv3-cl.md) *(read)*<br>[`SalesforceServiceCloud_CL`](../tables/salesforceservicecloud-cl.md) *(read)* |
+| [Salesforce - Potential Password Spray Attack](../content/salesforce-service-cloud-salesforce-potential-password-spray-attack-xdr-64d16e62-1a17-4a35-9ea7-2b9fe6f07118-0c3f3199.md) | 'This query searches for failed attempts to log in from more than 15 various users within a 5 minute... | [`SalesforceServiceCloudV2_CL`](../tables/salesforceservicecloudv2-cl.md) *(read)*<br>[`SalesforceServiceCloudV3_CL`](../tables/salesforceservicecloudv3-cl.md) *(read)*<br>[`SalesforceServiceCloud_CL`](../tables/salesforceservicecloud-cl.md) *(read)* |
+| [User Sign in from different countries](../content/salesforce-service-cloud-user-sign-in-from-different-countries-xdr-3094e036-e5ae-4d6e-8626-b0f86ebc71f2-6c5038a9.md) | 'This query searches for successful user logins from different countries within 30 mins.' | [`SalesforceServiceCloudV2_CL`](../tables/salesforceservicecloudv2-cl.md) *(read)*<br>[`SalesforceServiceCloudV3_CL`](../tables/salesforceservicecloudv3-cl.md) *(read)*<br>[`SalesforceServiceCloud_CL`](../tables/salesforceservicecloud-cl.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [SalesforceServiceCloud](../content/salesforce-service-cloud-salesforceservicecloud-a9451acb.md) | [`SalesforceServiceCloudV2_CL`](../tables/salesforceservicecloudv2-cl.md)<br>[`SalesforceServiceCloudV3_CL`](../tables/salesforceservicecloudv3-cl.md)<br>[`SalesforceServiceCloud_CL`](../tables/salesforceservicecloud-cl.md)<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Salesforce Service Cloud](../content/salesforce-service-cloud-salesforce-service-cloud-79a1dc73-d60d-52f5-b3b3-13089bdb0b4d-06d47293.md) | - | [`SalesforceServiceCloudV2_CL`](../tables/salesforceservicecloudv2-cl.md) *(read)*<br>[`SalesforceServiceCloudV3_CL`](../tables/salesforceservicecloudv3-cl.md) *(read)*<br>[`SalesforceServiceCloud_CL`](../tables/salesforceservicecloud-cl.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
 
 ### Parsers
 

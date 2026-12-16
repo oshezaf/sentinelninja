@@ -67,7 +67,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (6)
+## Content Items Using This Table (8)
 
 ### Hunting Queries (3)
 
@@ -103,6 +103,20 @@ This table is used by the following solutions:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [MicrosoftSecurityLicenseUtilization](../content/github-only-microsoftsecuritylicenseutilization-8b43f00a.md) |  |
+
+### Defender Workbooks (2)
+
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |  |
+
+**In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Dynamic Threat Modeling Response](../content/threatanalysis&response-dynamic-threat-modeling-response-10651302-bb47-53a9-a6d8-ad6134d83582-5ac6388b.md) |  |
 
 ## Selection Criteria Summary (1 criteria, 2 total references)
 

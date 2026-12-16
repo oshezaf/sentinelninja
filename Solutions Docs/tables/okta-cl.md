@@ -123,7 +123,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (20)
+## Content Items Using This Table (30)
 
 ### Analytic Rules (9)
 
@@ -140,6 +140,22 @@ This table is ingested by the following connectors:
 | [Potential Password Spray Attack](../content/okta-single-sign-on-potential-password-spray-attack-e27dd7e5-4367-4c40-a2b7-fcd7e7a8a508-8d39fbf2.md) |  |
 | [User Login from Different Countries within 3 hours](../content/okta-single-sign-on-user-login-from-different-countries-within-3-hours-2954d424-f786-4677-9ffc-c24c44c6e7d5-965998c8.md) |  |
 | [User Session Impersonation(Okta)](../content/okta-single-sign-on-user-session-impersonation-okta-35846296-4052-4de2-8098-beb6bb5f2203-cf2f2ba3.md) |  |
+
+### Defender Custom Detections (9)
+
+**In solution [Okta Single Sign-On](../solutions/okta-single-sign-on.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Device Registration from Malicious IP](../content/okta-single-sign-on-device-registration-from-malicious-ip-xdr-e36c6bd6-f86a-4282-93a5-b4a1b48dd849-73c195fb.md) |  |
+| [Failed Logins from Unknown or Invalid User](../content/okta-single-sign-on-failed-logins-from-unknown-or-invalid-user-xdr-884be6e7-e568-418e-9c12-89229865ffde-845db695.md) |  |
+| [High-Risk Admin Activity](../content/okta-single-sign-on-high-risk-admin-activity-xdr-9f82a735-ae43-4c03-afb4-d5d153e1ace1-5ee97d5f.md) |  |
+| [MFA Fatigue (OKTA)](../content/okta-single-sign-on-mfa-fatigue-okta-xdr-c2697b81-7fe9-4f57-ba1d-de46c6f91f9c-ae05bb45.md) |  |
+| [New Device/Location sign-in along with critical operation](../content/okta-single-sign-on-new-device-location-sign-in-along-with-critical-operation-xdr-41e843a8-92e7-444d-8d72-638f1145d1e1-a6038991.md) |  |
+| [Okta Fast Pass phishing Detection](../content/okta-single-sign-on-okta-fast-pass-phishing-detection-xdr-78d2b06c-8dc0-40e1-91c8-66d916c186f3-4dd3668b.md) |  |
+| [Potential Password Spray Attack](../content/okta-single-sign-on-potential-password-spray-attack-xdr-e27dd7e5-4367-4c40-a2b7-fcd7e7a8a508-be846775.md) |  |
+| [User Login from Different Countries within 3 hours](../content/okta-single-sign-on-user-login-from-different-countries-within-3-hours-xdr-2954d424-f786-4677-9ffc-c24c44c6e7d5-fd56b9e5.md) |  |
+| [User Session Impersonation(Okta)](../content/okta-single-sign-on-user-session-impersonation-okta-xdr-35846296-4052-4de2-8098-beb6bb5f2203-39f2c720.md) |  |
 
 ### Hunting Queries (10)
 
@@ -165,6 +181,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [OktaSingleSignOn](../content/okta-single-sign-on-oktasinglesignon-21c9f54c.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Okta Single Sign-On](../solutions/okta-single-sign-on.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [OktaSingleSignOn](../content/okta-single-sign-on-oktasinglesignon-5f45c040-f93a-5821-88b3-98703519f076-24fe3369.md) |  |
 
 ## Parsers Using This Table (2)
 

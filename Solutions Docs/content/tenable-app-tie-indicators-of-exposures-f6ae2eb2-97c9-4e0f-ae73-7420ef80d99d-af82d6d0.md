@@ -20,13 +20,25 @@ Searches for triggered Indicators of Exposures.
 | **Required Connectors** | [TenableIE](../connectors/tenableie.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Tenable%20App/Analytic%20Rules/TIEIndicatorsOfExposures.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:
 
 | Table | Transformations | Ingestion API | Lake-Only |
 |:------|:---------------:|:-------------:|:---------:|
-| [`AlsidForADLog_CL`](../tables/alsidforadlog-cl.md) | ? | ✓ | ? |
+| [`Tenable_IE_CL`](../tables/tenable-ie-cl.md) | ✓ | ✓ | ✓ |
+| [`Tenable_ad_CL`](../tables/tenable-ad-cl.md) | ? | ✓ | ? |
 
 ---
 

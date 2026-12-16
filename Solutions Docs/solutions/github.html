@@ -116,17 +116,17 @@
 <tr>
   <td><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a></td>
   <td><a href="../connectors/githubecauditlogpolling.html">[Deprecated] GitHub Enterprise Audit Log</a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 <tr>
   <td><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a></td>
   <td><a href="../connectors/githubauditdefinitionv2.html">GitHub Enterprise Audit Log (via Codeless Connector Framework)</a>, <a href="../connectors/githubecauditlogpolling.html">[Deprecated] GitHub Enterprise Audit Log</a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 <tr>
   <td><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a></td>
   <td><a href="../connectors/githubauditblobconnector.html">GitHub Enterprise Audit Log (via Azure Storage)</a>, <a href="../connectors/githubecauditlogpolling.html">[Deprecated] GitHub Enterprise Audit Log</a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 <tr>
   <td><a href="../tables/githubrepologs-cl.html"><code>GitHubRepoLogs_CL</code></a></td>
@@ -144,7 +144,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>29 content item(s)</strong>:</p>
+<p>This solution includes <strong>42 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -156,6 +156,10 @@
 <tr>
   <td style="text-align:left">Analytic Rules</td>
   <td style="text-align:left">14</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">13</td>
 </tr>
 <tr>
   <td style="text-align:left">Hunting Queries</td>
@@ -265,6 +269,83 @@
   <td style="text-align:left">Medium</td>
   <td style="text-align:left">DefenseEvasion</td>
   <td style="text-align:left"><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a><br><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a><br><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/github-github-a-payment-method-was-removed-xdr-6bb50582-caac-4a9b-9afb-3fee766ebbf7-0fda4574.html">GitHub - A payment method was removed</a></td>
+  <td style="text-align:left">'Detect activities when a payment method was removed. This query runs every day and its severity is ...</td>
+  <td style="text-align:left"><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-github-oauth-application-a-client-secret-was-removed-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c5-001037a3.html">GitHub - Oauth application - a client secret was removed</a></td>
+  <td style="text-align:left">'Detect activities when a client secret was removed. This query runs every day and its severity is M...</td>
+  <td style="text-align:left"><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-github-repository-was-created-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c2-7aa13eb3.html">GitHub - Repository was created</a></td>
+  <td style="text-align:left">'Detect activities when a repository was created. This query runs every day and its severity is Medi...</td>
+  <td style="text-align:left"><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-github-repository-was-destroyed-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c3-a6898a5f.html">GitHub - Repository was destroyed</a></td>
+  <td style="text-align:left">'Detect activities when a repository was destroyed. This query runs every day and its severity is Me...</td>
+  <td style="text-align:left"><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-github-user-visibility-was-changed-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe20c9-d33441f2.html">GitHub - User visibility Was changed</a></td>
+  <td style="text-align:left">'Detect activities when a user visibility Was changed. This query runs every day and its severity is...</td>
+  <td style="text-align:left"><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-github-user-was-added-to-the-organization-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c4-b4ec7780.html">GitHub - User was added to the organization</a></td>
+  <td style="text-align:left">'Detect activities when a user was added to the organization. This query runs every day and its seve...</td>
+  <td style="text-align:left"><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-github-user-was-blocked-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c8-3134676f.html">GitHub - User was blocked</a></td>
+  <td style="text-align:left">'Detect activities when a user was blocked on the repository. This query runs every day and its seve...</td>
+  <td style="text-align:left"><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-github-user-was-invited-to-the-repository-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe40c9-7ff04926.html">GitHub - User was invited to the repository</a></td>
+  <td style="text-align:left">'Detect activities when a user was invited to the repository. This query runs every day and its seve...</td>
+  <td style="text-align:left"><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-github-pull-request-was-created-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c7-4e79d11a.html">GitHub - pull request was created</a></td>
+  <td style="text-align:left">'Detect activities when a pull request was created. This query runs every day and its severity is Me...</td>
+  <td style="text-align:left"><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-github-pull-request-was-merged-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c6-a2dd1a43.html">GitHub - pull request was merged</a></td>
+  <td style="text-align:left">'Detect activities when a pull request was merged. This query runs every day and its severity is Med...</td>
+  <td style="text-align:left"><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-github-activites-from-a-new-country-xdr-f041e01d-840d-43da-95c8-4188f6cef546-6e1cb142.html">GitHub Activites from a New Country</a></td>
+  <td style="text-align:left">'Detect activities from a location that was not recently or was never visited by the user or by any ...</td>
+  <td style="text-align:left"><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-github-two-factor-auth-disable-xdr-3ff0fffb-d963-40c0-b235-3404f915add7-c8ffa62e.html">GitHub Two Factor Auth Disable</a></td>
+  <td style="text-align:left">'Two-factor authentication is a process where a user is prompted during the sign-in process for an a...</td>
+  <td style="text-align:left"><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/github-nrt-github-two-factor-auth-disable-xdr-594c653d-719a-4c23-b028-36e3413e632e-2c38a839.html">NRT GitHub Two Factor Auth Disable</a></td>
+  <td style="text-align:left">'Two-factor authentication is a process where a user is prompted during the sign-in process for an a...</td>
+  <td style="text-align:left"><a href="../tables/githubauditlogpolling-cl.html"><code>GitHubAuditLogPolling_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv2-cl.html"><code>GitHubAuditLogsV2_CL</code></a> <em>(read)</em><br><a href="../tables/githubauditlogsv3-cl.html"><code>GitHubAuditLogsV3_CL</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

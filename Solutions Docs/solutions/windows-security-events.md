@@ -46,24 +46,27 @@ This solution provides **2 data connector(s)**:
 
 ## Tables Used
 
-This solution uses **4 table(s)**:
+This solution uses **5 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`DeviceProcessEvents`](../tables/deviceprocessevents.md) | - | Analytics |
-| [`Event`](../tables/event.md) | - | Analytics, Hunting |
-| [`SecurityEvent`](../tables/securityevent.md) | [Security Events via Legacy Agent](../connectors/securityevents.md), [Windows Security Events via AMA](../connectors/windowssecurityevents.md) | Analytics, Hunting, Workbooks |
+| [`DeviceProcessEvents`](../tables/deviceprocessevents.md) | - | Analytics, Custom Detection |
+| [`Event`](../tables/event.md) | - | Analytics, Custom Detection, Hunting |
+| [`InsightsMetrics`](../tables/insightsmetrics.md) | - | Defender Workbook, Workbooks |
+| [`SecurityEvent`](../tables/securityevent.md) | [Security Events via Legacy Agent](../connectors/securityevents.md), [Windows Security Events via AMA](../connectors/windowssecurityevents.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 | [`WindowsEvent`](../tables/windowsevent.md) | - | Hunting |
 
 ## Content Items
 
-This solution includes **73 content item(s)**:
+This solution includes **96 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Hunting Queries | 50 |
 | Analytic Rules | 21 |
+| Custom Detection | 21 |
 | Workbooks | 2 |
+| Defender Workbook | 2 |
 
 ### Analytic Rules
 
@@ -90,6 +93,32 @@ This solution includes **73 content item(s)**:
 | [SecurityEvent - Multiple authentication failures followed by a success](../content/windows-security-events-securityevent-multiple-authentication-failures-followed-by-a-success-cf3ede88-a429-493b-9108-3e46d3c741f7-2bfab486.md) | Low | CredentialAccess | [`SecurityEvent`](../tables/securityevent.md) |
 | [Starting or Stopping HealthService to Avoid Detection](../content/windows-security-events-starting-or-stopping-healthservice-to-avoid-detection-2bc7b4ae-eeaa-4538-ba15-ef298ec1ffae-cde90857.md) | Medium | DefenseEvasion | [`SecurityEvent`](../tables/securityevent.md) |
 | [WMI Spawning Suspicious Child Process (Living off the Land)](../content/windows-security-events-wmi-spawning-suspicious-child-process-living-off-the-land-3c8e5f0b-1d4a-4b69-9c2e-7f0d3a5e8b1f-c2b2f4ac.md) | High | Execution, LateralMovement, Persistence | [`DeviceProcessEvents`](../tables/deviceprocessevents.md)<br>[`SecurityEvent`](../tables/securityevent.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [AD FS Remote Auth Sync Connection](../content/windows-security-events-ad-fs-remote-auth-sync-connection-xdr-2f4165a6-c4fb-4e94-861e-37f1b4d6c0e6-772906a9.md) | 'Identifies suspicious AD FS authentication by correlating Security events from "AD FS Auditing" wit... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [AD FS Remote HTTP Network Connection](../content/windows-security-events-ad-fs-remote-http-network-connection-xdr-d57c33a9-76b9-40e0-9dfa-ff0404546410-7b7cb9c8.md) | 'This detection uses Sysmon events (NetworkConnect events) to detect incoming network traffic on por... | [`Event`](../tables/event.md) *(read)* |
+| [AD user enabled and password not set within 48 hours](../content/windows-security-events-ad-user-enabled-and-password-not-set-within-48-hours-xdr-62085097-d113-459f-9ea7-30216f2ee6af-73927d1c.md) | 'Identifies when an account is enabled with a default password and the password is not set by the us... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [ADFS Database Named Pipe Connection](../content/windows-security-events-adfs-database-named-pipe-connection-xdr-dcdf9bfc-c239-4764-a9f9-3612e6dff49c-cefac777.md) | 'This detection uses Sysmon telemetry to detect suspicious local connections via a named pipe to the... | [`Event`](../tables/event.md) *(read)* |
+| [Excessive Windows Logon Failures](../content/windows-security-events-excessive-windows-logon-failures-xdr-2391ce61-8c8d-41ac-9723-d945b2e90720-a5c195ad.md) | 'This query identifies user accounts which has over 50 Windows logon failures today and at least 33%... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Exchange OAB Virtual Directory Attribute Containing Potential Webshell](../content/windows-security-events-exchange-oab-virtual-directory-attribute-containing-potential-webshell-xdr-faf1a6ff-53b5-4f92-8c55-4b20e9957594-d4413877.md) | 'This query uses Windows Event ID 5136 in order to detect potential webshell deployment by exploitat... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Gain Code Execution on ADFS Server via SMB + Remote Service or Scheduled Task](../content/windows-security-events-gain-code-execution-on-adfs-server-via-smb-+-remote-service-or-scheduled-tas-xdr-12dcea64-bec2-41c9-9df2-9f28461b1295-7bd0c35c.md) | 'This query detects instances where an attacker has gained the ability to execute code on an ADFS Se... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Microsoft Entra ID Local Device Join Information and Transport Key Registry Keys Access](../content/windows-security-events-microsoft-entra-id-local-device-join-information-and-transport-key-registry--xdr-a356c8bd-c81d-428b-aa36-83be706be034-373dca3f.md) | 'This detection uses Windows security events to detect suspicious access attempts by the same proces... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [NRT Base64 Encoded Windows Process Command-lines](../content/windows-security-events-nrt-base64-encoded-windows-process-command-lines-xdr-c3e5dbaa-a540-408c-8b36-68bdfb3df088-c5a4492c.md) | 'This detection identifies instances of a base64 encoded PE file header seen in the process command ... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [NRT Process executed from binary hidden in Base64 encoded file](../content/windows-security-events-nrt-process-executed-from-binary-hidden-in-base64-encoded-file-xdr-7ad4c32b-d0d2-411c-a0e8-b557afa12fce-056c0e83.md) | 'Encoding malicious software is a technique used to obfuscate files from detection. The first Comman... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [NRT Security Event log cleared](../content/windows-security-events-nrt-security-event-log-cleared-xdr-508cef41-2cd8-4d40-a519-b04826a9085f-329fd6d8.md) | 'Checks for event id 1102 which indicates the security event log was cleared. It uses Event Source N... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [New EXE deployed via Default Domain or Default Domain Controller Policies](../content/windows-security-events-new-exe-deployed-via-default-domain-or-default-domain-controller-policies-xdr-05b4bccd-dd12-423d-8de4-5a6fb526bb4f-e4c09a47.md) | 'This detection highlights executables deployed to hosts via either the Default Domain or Default Do... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Non Domain Controller Active Directory Replication](../content/windows-security-events-non-domain-controller-active-directory-replication-xdr-b9d2eebc-5dcb-4888-8165-900db44443ab-c7667e59.md) | 'This query detects potential attempts by non-computer accounts (non domain controllers) to retrieve... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Potential Fodhelper UAC Bypass](../content/windows-security-events-potential-fodhelper-uac-bypass-xdr-56f3f35c-3aca-4437-a1fb-b7a84dc4af00-c942af44.md) | 'This detection looks for the steps required to conduct a UAC bypass using Fodhelper.exe. By default... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Potential re-named sdelete usage](../content/windows-security-events-potential-re-named-sdelete-usage-xdr-720d12c6-a08c-44c4-b18f-2236412d59b0-e46c04f0.md) | 'This detection looks for command line parameters associated with the use of Sysinternals sdelete (h... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Process Execution Frequency Anomaly](../content/windows-security-events-process-execution-frequency-anomaly-xdr-2c55fe7a-b06f-4029-a5b9-c54a2320d7b8-b48b8f81.md) | 'This detection identifies anomalous spike in frequency of executions of sensitive processes which a... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Scheduled Task Hide](../content/windows-security-events-scheduled-task-hide-xdr-6dd2629c-534b-4275-8201-d7968b4fa77e-fbf484cc.md) | 'Identifies malware hiding scheduled tasks by deleting the SD (Security Descriptor) value, making ta... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Sdelete deployed via GPO and run recursively](../content/windows-security-events-sdelete-deployed-via-gpo-and-run-recursively-xdr-d9f28fdf-abc8-4f1a-a7e7-1aaec87a2fc5-9e324817.md) | 'This query looks for the Sdelete process being run recursively after being deployed to a host via G... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [SecurityEvent - Multiple authentication failures followed by a success](../content/windows-security-events-securityevent-multiple-authentication-failures-followed-by-a-success-xdr-cf3ede88-a429-493b-9108-3e46d3c741f7-eb789546.md) | 'Identifies accounts who have failed to logon to the domain multiple times in a row, followed by a s... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Starting or Stopping HealthService to Avoid Detection](../content/windows-security-events-starting-or-stopping-healthservice-to-avoid-detection-xdr-2bc7b4ae-eeaa-4538-ba15-ef298ec1ffae-dee6e8d7.md) | 'This query detects events where an actor is stopping or starting HealthService to disable telemetry... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [WMI Spawning Suspicious Child Process (Living off the Land)](../content/windows-security-events-wmi-spawning-suspicious-child-process-living-off-the-land-xdr-3c8e5f0b-1d4a-4b69-9c2e-7f0d3a5e8b1f-e02df510.md) | Detects WmiPrvSE.exe (the WMI Provider Host) spawning high-risk processes such as PowerShell, cmd.ex... | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)* |
 
 ### Hunting Queries
 
@@ -150,8 +179,15 @@ This solution includes **73 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [EventAnalyzer](../content/windows-security-events-eventanalyzer-30e8f73e.md) | [`SecurityEvent`](../tables/securityevent.md) |
+| [EventAnalyzer](../content/windows-security-events-eventanalyzer-30e8f73e.md) | [`InsightsMetrics`](../tables/insightsmetrics.md)<br>[`SecurityEvent`](../tables/securityevent.md) |
 | [IdentityAndAccess](../content/windows-security-events-identityandaccess-d8681d3f.md) | [`SecurityEvent`](../tables/securityevent.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [EventAnalyzer](../content/windows-security-events-eventanalyzer-82d884a4-f72d-542e-ad9e-53c6db81345e-28420d04.md) | - | [`InsightsMetrics`](../tables/insightsmetrics.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [IdentityAndAccess](../content/windows-security-events-identityandaccess-58f6d420-d02b-5778-902a-c5c6bbd77cda-07a55433.md) | - | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
 
 ## Release Notes
 

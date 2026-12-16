@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚠️ Perimeter 81 Activity Logs Push Connector via Codeless Connector Framework &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#connectors" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="perimeter-81-activity-logs">⚠️ Perimeter 81 Activity Logs (Push Connector via Codeless Connector Framework)</h1>
+<blockquote>
+<p>⚠️ <strong>Unpublished:</strong> This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.</p>
+</blockquote>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Perimeter81_Logo.svg" alt="" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Connector ID</strong></td>
+  <td style="text-align:left"><code>Perimeter81PushConnector</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">Microsoft Corporation</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Used in Solutions</strong></td>
+  <td style="text-align:left"><a href="../solutions/perimeter-81.html">Perimeter 81</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Collection Method</strong></td>
+  <td style="text-align:left"><a href="../methods/ccf-push.html">CCF Push</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Connector Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Perimeter%2081/Data%20Connectors/Perimeter81PushConnector_CCF/Perimeter81_ConnectorDefinition.json">Perimeter81_ConnectorDefinition.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DCR Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Perimeter%2081/Data%20Connectors/Perimeter81PushConnector_CCF/Perimeter81_DCR.json">Perimeter81_DCR.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Configuration</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Perimeter%2081/Data%20Connectors/Perimeter81PushConnector_CCF/Perimeter81_PollingConfig.json">Perimeter81_PollingConfig.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Capabilities</strong></td>
+  <td style="text-align:left"><code>Push</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Ingestion API</strong></td>
+  <td style="text-align:left"><a href="../methods/log-ingestion-api.html">Log Ingestion API</a> — <em>CCF Push connectors use DCR-based Log Ingestion API</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Microsoft Learn</strong></td>
+  <td style="text-align:left"><a href="https://learn.microsoft.com/azure/sentinel/data-connectors-reference#perimeter-81-activity-logs">View on Learn</a></td>
+</tr>
+</tbody>
+</table>
+<p>Connects Perimeter 81 (Check Point SASE) activity logs to Microsoft Sentinel via the Azure Monitor DCE/DCR Logs Ingestion API. Replaces the legacy HTTP Data Collector API connector with Entra ID service principal authentication scoped to the Data Collection Rule.</p>
+<h2 id="tables-ingested">Tables Ingested</h2>
+<p>This connector ingests data into the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/perimeter81activitylogsv2-cl.html"><code>Perimeter81ActivityLogsV2_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>Tip:</strong> Tables with Ingestion API support allow data ingestion via the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Data Collector API</a>, which also enables custom transformations during ingestion.</p>
+</blockquote>
+<h2 id="permissions">Permissions</h2>
+<p><strong>Resource Provider Permissions:</strong></p>
+<ul>
+<li><strong>Workspace</strong> (Workspace): Read and Write permissions are required.</li>
+</ul>
+<p><strong>Custom Permissions:</strong></p>
+<ul>
+<li><strong>Microsoft.Insights/dataCollectionEndpoints</strong>: Data Collection Endpoint is required for the modern push connector to receive data from the external security system.</li>
+<li><strong>Microsoft.Insights/dataCollectionRules</strong>: Data Collection Rule is required to define the schema and transformations for incoming data.</li>
+<li><strong>Microsoft.Authorization/roleAssignments</strong>: Role assignment is required to grant the Entra application permissions to send data to the Data Collection Rule.</li>
+</ul>
+<h2 id="setup-instructions">Setup Instructions</h2>
+<blockquote>
+<p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
+</blockquote>
+<p><strong>1. Create ARM Resources and Provide the Required Permissions</strong></p>
+<p>This connector receives data from external security systems that push logs to Microsoft Sentinel. The external system must be configured to send raw event data to the Microsoft Sentinel Ingestion API. Clicking on <strong>Deploy</strong> will trigger the creation of Log Analytics tables and a Data Collection Rule (DCR). It will then create an Entra application, link the DCR to it, and set the entered secret in the application. This setup enables data to be sent securely to the DCR using an Entra token.</p>
+<p><a href="https://review.learn.microsoft.com/azure/sentinel/create-push-codeless-connector">Learn more about the connector setup process</a></p>
+<h2 id="azure-resource-deployment">Azure Resource Deployment</h2>
+<p>The deployment process will create the following resources:</p>
+<ul>
+<li>Log Analytics custom table(s)</li>
+<li>Data Collection Endpoint (DCE)</li>
+<li>Data Collection Rule (DCR)</li>
+<li>Entra ID Application Registration</li>
+<li>Role assignments for data ingestion
+Deploy Perimeter 81 Activity Logs connector resources</li>
+</ul>
+<h3 id="configuration-values">Configuration Values</h3>
+<p>After deployment, copy the following values to configure your external security system:</p>
+<ul>
+<li><strong>Tenant ID (Directory ID)</strong>: <code>{0}</code></li>
+<li><strong>Entra App Registration Application ID</strong>: <code>{0}</code></li>
+<li><strong>Entra App Registration Secret</strong>: <code>{0}</code></li>
+<li><strong>Data Collection Endpoint Url</strong>: <code>{0}</code></li>
+<li><strong>Data Collection Rule Immutable ID</strong>: <code>{0}</code></li>
+<li><strong>Stream Name (Perimeter81ActivityLogsV2)</strong>: <code>Custom-Perimeter81ActivityLogsV2_CL</code></li>
+</ul>
+<p>ℹ️ Keep these values secure. You will need them to configure your external security system.</p>
+<p><strong>2. Configure your external system to push logs</strong></p>
+<p>Use the following parameters to configure your external security system to send logs to the workspace.</p>
+<h3 id="configuration-steps">Configuration Steps</h3>
+<ol>
+<li>Access your external security system's configuration interface.</li>
+<li>Navigate to the data forwarding, integration, or SIEM settings.</li>
+<li>Select <strong>Azure Monitor</strong> or <strong>Microsoft Sentinel</strong> as the destination.</li>
+<li>Select <strong>Data Collection Endpoint</strong> as the authentication method.</li>
+<li>Configure the required fields using the values from the previous step:<ul>
+<li><strong>Tenant ID</strong>: Copy from above</li>
+<li><strong>Application (Client) ID</strong>: Copy from above</li>
+<li><strong>Client Secret</strong>: Copy from above</li>
+<li><strong>Data Collection Endpoint</strong>: Copy from above</li>
+<li><strong>Data Collection Rule Immutable ID</strong>: Copy from above</li>
+<li><strong>Stream Name</strong>: Copy the appropriate stream name from above</li>
+</ul>
+</li>
+<li>Save the configuration and enable/start the forwarder.</li>
+</ol>
+<h3 id="validation">Validation</h3>
+<blockquote>
+<p><strong>Note</strong>: Data will appear in the <strong>Perimeter81ActivityLogsV2</strong> table in your Log Analytics workspace within a few minutes.</p>
+</blockquote>
+<p>To verify data is being received, run the following query in your Log Analytics workspace:</p>
+<pre><code class="language-kusto">Perimeter81ActivityLogsV2
+| where TimeGenerated &gt; ago(1h)
+| take 10
+</code></pre>
+<h3 id="troubleshooting">Troubleshooting</h3>
+<p>If data is not appearing:</p>
+<ul>
+<li>Verify the configuration values are correct</li>
+<li>Check that the forwarder/integration is enabled and running</li>
+<li>Review logs in your external security system for any errors</li>
+<li>Ensure network connectivity from your system to Azure</li>
+<li>Verify the Entra application has the correct permissions
+After deploying the Azure resources, configure <strong>Check Point Portal Event Forwarding</strong> to push activity logs to the new DCE/DCR endpoint using Entra ID app credentials.</li>
+</ul>
+<h3 id="configure-check-point-portal-event-forwarding">Configure Check Point Portal Event Forwarding</h3>
+<p>In the Check Point Infinity Portal, go to <strong>Account Settings &gt; Event Forwarding</strong> and create (or edit) a destination:</p>
+<ol>
+<li><strong>Forwarding method</strong>: Push to SIEM</li>
+<li><strong>SIEM server</strong>: Microsoft Sentinel</li>
+<li>Enter the values shown above:</li>
+</ol>
+<table>
+<thead>
+<tr>
+  <th>Setting</th>
+  <th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Azure Tenant ID</strong></td>
+  <td>Your Microsoft Entra Directory (tenant) ID</td>
+</tr>
+<tr>
+  <td><strong>Application (Client) ID</strong></td>
+  <td>Entra ID app registration client ID</td>
+</tr>
+<tr>
+  <td><strong>Client Secret</strong></td>
+  <td>Client secret generated for the app registration</td>
+</tr>
+<tr>
+  <td><strong>Client Secret Expiration Date</strong></td>
+  <td>From the app registration's Certificates &amp; secrets page</td>
+</tr>
+<tr>
+  <td><strong>Data Collection Endpoint</strong></td>
+  <td>Data Collection Endpoint URL from Step 1</td>
+</tr>
+<tr>
+  <td><strong>DCR Immutable ID</strong></td>
+  <td>Data Collection Rule Immutable ID from Step 1</td>
+</tr>
+<tr>
+  <td><strong>Stream Name</strong></td>
+  <td>Stream Name from Step 1</td>
+</tr>
+</tbody>
+</table>
+<ol start="4">
+<li>Run <strong>Test Connectivity</strong>, then create a <strong>forwarding rule</strong> with <strong>Format: CEF</strong>.</li>
+<li>Under <strong>Services</strong>, select <strong>both <code>SASE</code> and <code>Infinity Portal</code></strong> — administrative and membership actions (logins, sign-outs, group changes) are classified under <code>Infinity Portal</code>, not <code>SASE</code>, even though they originate from the SASE module. Selecting only <code>SASE</code> will show <strong>No traffic detected</strong> indefinitely.</li>
+<li>Send each CEF event as a separate JSON object with <code>TimeGenerated</code> and <code>RawData</code>. Do not concatenate multiple CEF events in one <code>RawData</code> value; DCR transformations cannot split one input record into multiple output records.</li>
+</ol>
+<p>For full instructions, see <a href="https://sc1.checkpoint.com/documents/Portal/CHKP_Portal/EN/event_forwarding_push/microsoft_sentinel_integration_overview_and_setup.html">Check Point Portal: Push to SIEM</a>.</p>
+<h3 id="important-connection-status">Important: Connection Status</h3>
+<p>This is a <strong>push-based connector</strong> - it receives data from Check Point Event Forwarding and does not maintain an active polling connection. The connector shows as <strong>Connected</strong> when data has been received within the last 7 days.</p>
+<p>Single-event CEF payloads are parsed into structured columns at ingestion. The original <code>RawData</code> is retained. Records containing multiple CEF events are marked <code>ParseStatus = Batched</code> and preserved without populating event columns, because DCR KQL cannot split one record into multiple rows. Non-CEF messages (including connectivity tests) and malformed CEF are retained with <code>NonCef</code> and <code>MalformedCef</code> statuses. Structured event queries exclude these unparsed records; use the batched and unparsed payloads query to inspect them. Legacy CLv1 compatibility remains the responsibility of the marketplace solution's parser.</p>
+<p><strong>1. Uninstall connector</strong></p>
+<p>Use this PowerShell script to delete the connector instance.</p>
+<h3 id="delete-the-connector-instance">Delete the Connector Instance</h3>
+<p>Run the following PowerShell commands to remove the data connector instance:</p>
+<pre><code class="language-powershell">$sub = &quot;&lt;subscription-id&gt;&quot;
+$rg  = &quot;&lt;resource-group-name&gt;&quot;
+$ws  = &quot;&lt;workspace-name&gt;&quot;
+$connectorName = &quot;Perimeter81PushConnector&quot;
+
+Write-Host &quot;Deleting $connectorName...&quot; -NoNewline
+az rest --method DELETE --uri &quot;/subscriptions/$sub/resourceGroups/$rg/providers/Microsoft.OperationalInsights/workspaces/$ws/providers/Microsoft.SecurityInsights/dataConnectors/$connectorName`?api-version=2024-09-01&quot;
+Write-Host &quot; Done&quot; -ForegroundColor Green
+</code></pre>
+<blockquote>
+<p>NOTE: Replace <code>&lt;subscription-id&gt;</code>, <code>&lt;resource-group-name&gt;</code>, and <code>&lt;workspace-name&gt;</code> with your actual Azure values before running the script.
+This removes the push connector instance. Historical data in your Log Analytics workspace will be retained.</p>
+</blockquote>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+
+</div>
+
+</body>
+</html>

@@ -110,12 +110,12 @@
 <tr>
   <td><a href="../tables/gcpdns.html"><code>GCPDNS</code></a></td>
   <td><a href="../connectors/gcpdnslogsccpdefinition.html">Google Cloud Platform DNS (via Codeless Connector Framework)</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/gcp-dns-cl.html"><code>GCP_DNS_CL</code></a> 🔶</td>
   <td><a href="../connectors/gcpdnsdataconnector.html">[DEPRECATED] Google Cloud Platform DNS</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
@@ -123,7 +123,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>23 content item(s)</strong>:</p>
+<p>This solution includes <strong>35 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -137,11 +137,19 @@
   <td style="text-align:left">11</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">11</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -229,6 +237,73 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/googlecloudplatformdns-google-dns-cve-2020-1350-sigred-exploitation-pattern-xdr-1267d53d-f5fd-418b-b8da-34453a5994c2-835fedf6.html">Google DNS - CVE-2020-1350 (SIGRED) exploitation pattern</a></td>
+  <td style="text-align:left">'Detects exploitation pattern of CVE-2020-1350 (SIGRED) vulnerability.'</td>
+  <td style="text-align:left"><a href="../tables/gcpdns.html"><code>GCPDNS</code></a> <em>(read)</em><br><a href="../tables/gcp-dns-cl.html"><code>GCP_DNS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/googlecloudplatformdns-google-dns-cve-2021-34527-printnightmare-external-exploit-xdr-e632e73a-06c4-47f6-8bed-b2498aa6e30f-272fe73c.html">Google DNS - CVE-2021-34527 (PrintNightmare) external exploit</a></td>
+  <td style="text-align:left">'Detects CVE-2021-34527 (PrintNightmare) external exploit'</td>
+  <td style="text-align:left"><a href="../tables/gcpdns.html"><code>GCPDNS</code></a> <em>(read)</em><br><a href="../tables/gcp-dns-cl.html"><code>GCP_DNS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/googlecloudplatformdns-google-dns-cve-2021-40444-exploitation-xdr-6758c671-e9ee-495d-b6b0-92ffd08a8c3b-6b4fe1c3.html">Google DNS - CVE-2021-40444 exploitation</a></td>
+  <td style="text-align:left">'Detects CVE-2021-40444 exploitation.'</td>
+  <td style="text-align:left"><a href="../tables/gcpdns.html"><code>GCPDNS</code></a> <em>(read)</em><br><a href="../tables/gcp-dns-cl.html"><code>GCP_DNS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/googlecloudplatformdns-google-dns-exchange-online-autodiscover-abuse-xdr-424c2aca-5367-4247-917a-5d0f7035e40e-7ff025a6.html">Google DNS - Exchange online autodiscover abuse</a></td>
+  <td style="text-align:left">'Detects possible Exchange online autodiscover abuse.'</td>
+  <td style="text-align:left"><a href="../tables/gcpdns.html"><code>GCPDNS</code></a> <em>(read)</em><br><a href="../tables/gcp-dns-cl.html"><code>GCP_DNS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/googlecloudplatformdns-google-dns-ip-check-activity-xdr-35221a58-cacb-4174-9bb4-ee777784fbce-c528bd28.html">Google DNS - IP check activity</a></td>
+  <td style="text-align:left">'Detects requests to ip lookup resources.'</td>
+  <td style="text-align:left"><a href="../tables/gcpdns.html"><code>GCPDNS</code></a> <em>(read)</em><br><a href="../tables/gcp-dns-cl.html"><code>GCP_DNS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/googlecloudplatformdns-google-dns-malicous-python-packages-xdr-75491db8-eaf7-40bb-a46a-279872cc82f5-daebd780.html">Google DNS - Malicous Python packages</a></td>
+  <td style="text-align:left">'Detects requests to resources with malicious Python packages.'</td>
+  <td style="text-align:left"><a href="../tables/gcpdns.html"><code>GCPDNS</code></a> <em>(read)</em><br><a href="../tables/gcp-dns-cl.html"><code>GCP_DNS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/googlecloudplatformdns-google-dns-multiple-errors-for-source-xdr-7e81a935-5e91-45a5-92fd-3b58c180513b-1c48b302.html">Google DNS - Multiple errors for source</a></td>
+  <td style="text-align:left">'Detects multiple errors for the same source IP address.'</td>
+  <td style="text-align:left"><a href="../tables/gcpdns.html"><code>GCPDNS</code></a> <em>(read)</em><br><a href="../tables/gcp-dns-cl.html"><code>GCP_DNS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/googlecloudplatformdns-google-dns-multiple-errors-to-same-domain-xdr-da04a5d6-e2be-4cba-8cdb-a3f2efa87e9e-3fb34a80.html">Google DNS - Multiple errors to same domain</a></td>
+  <td style="text-align:left">'Detects multiple errors to same domain.'</td>
+  <td style="text-align:left"><a href="../tables/gcpdns.html"><code>GCPDNS</code></a> <em>(read)</em><br><a href="../tables/gcp-dns-cl.html"><code>GCP_DNS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/googlecloudplatformdns-google-dns-possible-data-exfiltration-xdr-705bed63-668f-4508-9d2d-26faf4010700-917c6cce.html">Google DNS - Possible data exfiltration</a></td>
+  <td style="text-align:left">'Detects possible data exfiltration.'</td>
+  <td style="text-align:left"><a href="../tables/gcpdns.html"><code>GCPDNS</code></a> <em>(read)</em><br><a href="../tables/gcp-dns-cl.html"><code>GCP_DNS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/googlecloudplatformdns-google-dns-request-to-dynamic-dns-service-xdr-09fc03e0-daec-4b22-8afa-4bba30d7e909-fa8349c6.html">Google DNS - Request to dynamic DNS service</a></td>
+  <td style="text-align:left">'Detects requests to ip lookup resources.'</td>
+  <td style="text-align:left"><a href="../tables/gcpdns.html"><code>GCPDNS</code></a> <em>(read)</em><br><a href="../tables/gcp-dns-cl.html"><code>GCP_DNS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/googlecloudplatformdns-google-dns-unc2452-nobelium-apt-group-activity-xdr-22a613ea-c338-4f91-bbd3-3be97b00ebf9-7609821c.html">Google DNS - UNC2452 (Nobelium) APT Group activity</a></td>
+  <td style="text-align:left">'Detects UNC2452 (Nobelium) APT Group activity.'</td>
+  <td style="text-align:left"><a href="../tables/gcpdns.html"><code>GCPDNS</code></a> <em>(read)</em><br><a href="../tables/gcp-dns-cl.html"><code>GCP_DNS_CL</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -303,6 +378,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/googlecloudplatformdns-gcpdns-15de76e5.html">GCPDNS</a></td>
   <td style="text-align:left"><a href="../tables/gcpdns.html"><code>GCPDNS</code></a><br><a href="../tables/gcp-dns-cl.html"><code>GCP_DNS_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/googlecloudplatformdns-google-cloud-platform-dns-cab39a28-2249-54de-966d-e5cc4cfcf94c-9f6238bc.html">Google Cloud Platform DNS</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/gcpdns.html"><code>GCPDNS</code></a> <em>(read)</em><br><a href="../tables/gcp-dns-cl.html"><code>GCP_DNS_CL</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

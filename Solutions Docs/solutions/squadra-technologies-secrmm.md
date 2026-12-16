@@ -45,11 +45,10 @@ This solution provides **1 data connector(s)** (plus 1 discovered⚠️):
 
 ## Tables Used
 
-This solution uses **2 table(s)**:
+This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`Event`](../tables/event.md) | - | Workbooks |
 | [`secRMM_CL`](../tables/secrmm-cl.md) 🔶 | [Squadra Technologies secRMM](../connectors/squadratechnologiessecrmm.md), [Squadra Technologies secRMM (via Codeless Connector Framework)](../connectors/squadratechnologiessecrmmpush.md) | Analytics, Workbooks |
 
 
@@ -74,7 +73,7 @@ This solution includes **2 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [AzureSentinelWorkbookForRemovableStorageSecurityEvents](../content/squadra-technologies-secrmm-azuresentinelworkbookforremovablestoragesecurityevents-c1ab5ac4.md) | [`Event`](../tables/event.md)<br>[`secRMM_CL`](../tables/secrmm-cl.md) |
+| [AzureSentinelWorkbookForRemovableStorageSecurityEvents](../content/squadra-technologies-secrmm-azuresentinelworkbookforremovablestoragesecurityevents-c1ab5ac4.md) | [`secRMM_CL`](../tables/secrmm-cl.md) |
 
 ## Release Notes
 

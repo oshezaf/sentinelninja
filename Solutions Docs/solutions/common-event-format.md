@@ -57,21 +57,28 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md), [Common Event Format (CEF) via AMA](../connectors/cefama.md) | Workbooks |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md), [Common Event Format (CEF) via AMA](../connectors/cefama.md) | Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **1 content item(s)**:
+This solution includes **2 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [CEFOverviewWorkbook](../content/common-event-format-cefoverviewworkbook-a335b98c.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Common Event Format Logs Overview](../content/common-event-format-common-event-format-logs-overview-4853d78c-69eb-517f-8dcc-174533b6dbeb-c2afbdbc.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ## Release Notes
 

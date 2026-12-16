@@ -55,22 +55,24 @@ This solution uses **3 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md) | [Cisco Secure Endpoint (via Codeless Connector Framework)](../connectors/ciscosecureendpointlogsccpdefinition.md) | Analytics, Hunting, Workbooks |
-| [`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md) | [Cisco Secure Endpoint (via Codeless Connector Framework)](../connectors/ciscosecureendpointlogsccpdefinition.md) | Analytics, Hunting, Workbooks |
-| [`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) 🔶 | [[DEPRECATED] Cisco Secure Endpoint (AMP)](../connectors/ciscosecureendpoint.md) | Analytics, Hunting, Workbooks |
+| [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md) | [Cisco Secure Endpoint (via Codeless Connector Framework)](../connectors/ciscosecureendpointlogsccpdefinition.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md) | [Cisco Secure Endpoint (via Codeless Connector Framework)](../connectors/ciscosecureendpointlogsccpdefinition.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) 🔶 | [[DEPRECATED] Cisco Secure Endpoint (AMP)](../connectors/ciscosecureendpoint.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **23 content item(s)**:
+This solution includes **35 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 11 |
+| Custom Detection | 11 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -88,6 +90,22 @@ This solution includes **23 content item(s)**:
 | [Cisco SE - Ransomware Activity](../content/cisco-secure-endpoint-cisco-se-ransomware-activity-c9629114-0f49-4b50-9f1b-345287b2eebf-74a95a48.md) | High | Impact | [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md)<br>[`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md)<br>[`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) |
 | [Cisco SE - Unexpected binary file](../content/cisco-secure-endpoint-cisco-se-unexpected-binary-file-eabb9c20-7b0b-4a77-81e8-b06944f351c6-e45f58b7.md) | Medium | InitialAccess | [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md)<br>[`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md)<br>[`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) |
 | [Cisco SE High Events Last Hour](../content/cisco-secure-endpoint-cisco-se-high-events-last-hour-4683ebce-07ad-4089-89e3-39d8fe83c011-74a85d28.md) | High | Execution, InitialAccess | [`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Cisco SE - Connection to known C2 server](../content/cisco-secure-endpoint-cisco-se-connection-to-known-c2-server-xdr-0f788a93-dc88-4f80-89ef-bef7cd0fef05-92d1d4b7.md) | 'This rule is triggered when connection to known C2 is detected from host.' | [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md) *(read)*<br>[`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md) *(read)*<br>[`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) *(read)* |
+| [Cisco SE - Dropper activity on host](../content/cisco-secure-endpoint-cisco-se-dropper-activity-on-host-xdr-b6df3e11-de70-4779-ac9a-276c454a9025-0821593c.md) | 'Detects possible dropper activity on host.' | [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md) *(read)*<br>[`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md) *(read)*<br>[`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) *(read)* |
+| [Cisco SE - Generic IOC](../content/cisco-secure-endpoint-cisco-se-generic-ioc-xdr-bccdbc39-31d3-4e2b-9df2-e4c9eecba825-cbf4c8a4.md) | 'This rule is triggered when generic IOC is observed on host.' | [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md) *(read)*<br>[`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md) *(read)*<br>[`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) *(read)* |
+| [Cisco SE - Malware execusion on host](../content/cisco-secure-endpoint-cisco-se-malware-execusion-on-host-xdr-aea4468e-6322-48b6-bd83-f9d300cce855-845d3a8a.md) | 'Detects malware execution on host.' | [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md) *(read)*<br>[`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md) *(read)*<br>[`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) *(read)* |
+| [Cisco SE - Malware outbreak](../content/cisco-secure-endpoint-cisco-se-malware-outbreak-xdr-225053c7-085b-4fca-a18f-c367f9228bf3-397c6ab8.md) | 'Detects possible malware outbreak.' | [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md) *(read)*<br>[`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md) *(read)*<br>[`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) *(read)* |
+| [Cisco SE - Multiple malware on host](../content/cisco-secure-endpoint-cisco-se-multiple-malware-on-host-xdr-b13489d7-feb1-4ad3-9a4c-09f6d64448fd-1b8917e2.md) | 'This rule triggers when multiple malware where detected on host.' | [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md) *(read)*<br>[`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md) *(read)*<br>[`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) *(read)* |
+| [Cisco SE - Policy update failure](../content/cisco-secure-endpoint-cisco-se-policy-update-failure-xdr-64fece0a-44db-4bab-844d-fd503dc0aaba-00dde159.md) | 'Detects policy updates failures.' | [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md) *(read)*<br>[`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md) *(read)*<br>[`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) *(read)* |
+| [Cisco SE - Possible webshell](../content/cisco-secure-endpoint-cisco-se-possible-webshell-xdr-d2c97cc9-1ccc-494d-bad4-564700451a2b-7f096e63.md) | 'Detects possible webshell on host.' | [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md) *(read)*<br>[`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md) *(read)*<br>[`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) *(read)* |
+| [Cisco SE - Ransomware Activity](../content/cisco-secure-endpoint-cisco-se-ransomware-activity-xdr-c9629114-0f49-4b50-9f1b-345287b2eebf-edd41449.md) | 'This rule is triggered when possible ransomware activity is detected on host.' | [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md) *(read)*<br>[`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md) *(read)*<br>[`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) *(read)* |
+| [Cisco SE - Unexpected binary file](../content/cisco-secure-endpoint-cisco-se-unexpected-binary-file-xdr-eabb9c20-7b0b-4a77-81e8-b06944f351c6-7e0f1b45.md) | 'Detects binary files in uncommon locations.' | [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md) *(read)*<br>[`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md) *(read)*<br>[`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) *(read)* |
+| [Cisco SE High Events Last Hour](../content/cisco-secure-endpoint-cisco-se-high-events-last-hour-xdr-4683ebce-07ad-4089-89e3-39d8fe83c011-06883bb0.md) | 'Find events from Cisco Secure Endpoint that are of High severity in the last hour.' | [`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) *(read)* |
 
 ### Hunting Queries
 
@@ -109,6 +127,12 @@ This solution includes **23 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [Cisco Secure Endpoint Overview](../content/cisco-secure-endpoint-cisco-secure-endpoint-overview-653ce4d3.md) | [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md)<br>[`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md)<br>[`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Cisco Secure Endpoint](../content/cisco-secure-endpoint-cisco-secure-endpoint-a0621e11-d2fc-5da2-bb06-1668c7374511-bd722d4a.md) | - | [`CiscoSecureEndpointAuditLogsV2_CL`](../tables/ciscosecureendpointauditlogsv2-cl.md) *(read)*<br>[`CiscoSecureEndpointEventsV2_CL`](../tables/ciscosecureendpointeventsv2-cl.md) *(read)*<br>[`CiscoSecureEndpoint_CL`](../tables/ciscosecureendpoint-cl.md) *(read)* |
 
 ### Parsers
 

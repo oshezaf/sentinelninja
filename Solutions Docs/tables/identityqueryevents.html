@@ -259,7 +259,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (14)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (15)</h2>
 <h3 id="hunting-queries">Hunting Queries (10)</h3>
 <p><strong>GitHub Only:</strong></p>
 <table>
@@ -272,11 +272,11 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-dnspattern-%5Bnobelium%5D-6c87bdb8-a44e-452a-b782-542640d985e3-79e5127f.html">DNSPattern [Nobelium]</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType in &quot;DNS query,DnsQueryResponse&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-encodeddomainurl-%5Bnobelium%5D-c561bf69-6a6c-4d0a-960a-b69e0e7c8f51-72f5ce64.html">EncodedDomainURL [Nobelium]</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType in &quot;DNS query,DnsQueryResponse&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-multipleldaps-13476066-24d0-4b19-8fd5-28fe42ab35f6-3119160b.html">MultipleLdaps</a></td>
@@ -292,7 +292,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-roasting-17a34f6c-b3ba-42a0-810a-1746281e672d-a36a08fa.html">Roasting</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;LDAP query&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-sensitiveldaps-86d343dd-1b7c-496f-adba-be52469574d6-2e1f5877.html">SensitiveLdaps</a></td>
@@ -313,16 +313,18 @@
 </tbody>
 </table>
 <h3 id="workbooks">Workbooks (4)</h3>
-<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType in &quot;LogonFailed,LogonSuccess&quot;</code></p>
+<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-microsoftdefenderforidentity-19dcc30d.html">MicrosoftDefenderForIdentity</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -345,7 +347,23 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-microsoftdefenderforidentity-215ba93a.html">microsoftdefenderforidentity</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;LogonFailed,LogonSuccess&quot;</code></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbooks">Defender Workbooks (1)</h3>
+<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-microsoft-defender-for-identity-200c5dd2-9786-5619-8425-4508a238d76a-5d1e0dd6.html">Microsoft Defender For Identity</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -366,10 +384,10 @@
 <tr>
   <td style="text-align:left"><code>ActionType == &quot;LDAP query&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">6</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>ActionType == &quot;DNS query&quot;</code><br><code>QueryTarget has &quot;appsync-api&quot;</code><br><code>QueryTarget has &quot;avsvmcloud.com&quot;</code></td>
@@ -380,12 +398,12 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType in &quot;LogonFailed,LogonSuccess&quot;</code></td>
+  <td style="text-align:left"><code>ActionType in &quot;DNS query,DnsQueryResponse&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
@@ -413,34 +431,26 @@
 <tr>
   <td style="text-align:left"><code>LDAP query</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">6</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>DNS query</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DnsQueryResponse</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>LogonFailed</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>LogonSuccess</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 </tbody>
 </table>

@@ -21,6 +21,17 @@ Dynatrace has detected an ongoing attack in your environment.
 | **Required Connectors** | [DynatraceAttacks](../connectors/dynatraceattacks.md), [DynatraceAttacksCCPDefinition](../connectors/dynatraceattacksccpdefinition.md), [DTAttacksV3CCPDefinition](../connectors/dtattacksv3ccpdefinition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Dynatrace/Analytic%20Rules/DynatraceApplicationSecurity_AttackDetection.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

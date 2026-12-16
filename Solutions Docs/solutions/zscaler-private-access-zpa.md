@@ -79,22 +79,33 @@ This solution uses **16 table(s)**:
 | [`Tomcat_CL`](../tables/tomcat-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`VectraStream_CL`](../tables/vectrastream-cl.md) 🔶 | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
-| [`ZPA_CL`](../tables/zpa-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency), [[Deprecated] Zscaler Private Access](../connectors/zscalerprivateaccess.md) | Analytics, Hunting, Workbooks |
+| [`ZPA_CL`](../tables/zpa-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency), [[Deprecated] Zscaler Private Access](../connectors/zscalerprivateaccess.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 | [`meraki_CL`](../tables/meraki-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`vcenter_CL`](../tables/vcenter-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
+
+### Internal Tables
+
+The following **2 table(s)** are used internally by this solution's content items:
+
+| Table | Used By Connectors | Used By Content |
+|-------|-------------------|----------------|
+| [`AlertInfo`](../tables/alertinfo.md) | - | Defender Workbook |
+| [`SecurityAlert`](../tables/securityalert.md) | - | Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **22 content item(s)**:
+This solution includes **33 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -111,6 +122,21 @@ This solution includes **22 content item(s)**:
 | [Zscaler - ZPA connections from new IP](../content/zscaler-private-access-zpa-zscaler-zpa-connections-from-new-ip-24f0779d-3927-403a-aac1-cc8791653606-b6a233fe.md) | Medium | InitialAccess | [`ZPA_CL`](../tables/zpa-cl.md) |
 | [Zscaler - ZPA connections from new country](../content/zscaler-private-access-zpa-zscaler-zpa-connections-from-new-country-c4902121-7a7e-44d1-810b-88d26db622ff-6623ecbd.md) | Medium | InitialAccess | [`ZPA_CL`](../tables/zpa-cl.md) |
 | [Zscaler - ZPA connections outside operational hours](../content/zscaler-private-access-zpa-zscaler-zpa-connections-outside-operational-hours-2859ad22-46c8-4cc7-ad7b-80ce0cba0af3-55a9e7fc.md) | Medium | InitialAccess | [`ZPA_CL`](../tables/zpa-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Zscaler - Connections by dormant user](../content/zscaler-private-access-zpa-zscaler-connections-by-dormant-user-xdr-66bc77ee-3e45-11ec-9bbc-0242ac130002-b1da6fbd.md) | 'Detects ZPA connections by dormant user.' | [`ZPA_CL`](../tables/zpa-cl.md) *(read)* |
+| [Zscaler - Forbidden countries](../content/zscaler-private-access-zpa-zscaler-forbidden-countries-xdr-b3d112b4-3e1e-11ec-9bbc-0242ac130002-b0b4fe89.md) | 'Detects suspicious ZPA connections from forbidden countries.' | [`ZPA_CL`](../tables/zpa-cl.md) *(read)* |
+| [Zscaler - Shared ZPA session](../content/zscaler-private-access-zpa-zscaler-shared-zpa-session-xdr-40a98355-0e52-479f-8c91-4ab659cba878-6c0dc361.md) | 'Detects shared ZPA session.' | [`ZPA_CL`](../tables/zpa-cl.md) *(read)* |
+| [Zscaler - Unexpected ZPA session duration](../content/zscaler-private-access-zpa-zscaler-unexpected-zpa-session-duration-xdr-e07846e0-43ad-11ec-81d3-0242ac130003-9c5e009c.md) | 'Detects Unexpected ZPA session duration.' | [`ZPA_CL`](../tables/zpa-cl.md) *(read)* |
+| [Zscaler - Unexpected event count of rejects by policy](../content/zscaler-private-access-zpa-zscaler-unexpected-event-count-of-rejects-by-policy-xdr-593e3e2a-43ce-11ec-81d3-0242ac130003-61fcd403.md) | 'Detects unexpected event count of rejects by policy.' | [`ZPA_CL`](../tables/zpa-cl.md) *(read)* |
+| [Zscaler - Unexpected update operation](../content/zscaler-private-access-zpa-zscaler-unexpected-update-operation-xdr-672e2846-4226-11ec-81d3-0242ac130003-ab107fcf.md) | 'Detects unexpected version of update operation.' | [`ZPA_CL`](../tables/zpa-cl.md) *(read)* |
+| [Zscaler - ZPA connections by new user](../content/zscaler-private-access-zpa-zscaler-zpa-connections-by-new-user-xdr-236a7ec1-0120-40f2-a157-c1a72dde8bcb-17057932.md) | 'Detects ZPA connections by new user.' | [`ZPA_CL`](../tables/zpa-cl.md) *(read)* |
+| [Zscaler - ZPA connections from new IP](../content/zscaler-private-access-zpa-zscaler-zpa-connections-from-new-ip-xdr-24f0779d-3927-403a-aac1-cc8791653606-432c1b45.md) | 'Detects ZPA connections from new IP.' | [`ZPA_CL`](../tables/zpa-cl.md) *(read)* |
+| [Zscaler - ZPA connections from new country](../content/zscaler-private-access-zpa-zscaler-zpa-connections-from-new-country-xdr-c4902121-7a7e-44d1-810b-88d26db622ff-a97b9b0c.md) | 'Detects ZPA connections from new country.' | [`ZPA_CL`](../tables/zpa-cl.md) *(read)* |
+| [Zscaler - ZPA connections outside operational hours](../content/zscaler-private-access-zpa-zscaler-zpa-connections-outside-operational-hours-xdr-2859ad22-46c8-4cc7-ad7b-80ce0cba0af3-c3ae89a9.md) | 'Detects ZAP connections outside operational hours.' | [`ZPA_CL`](../tables/zpa-cl.md) *(read)* |
 
 ### Hunting Queries
 
@@ -131,7 +157,13 @@ This solution includes **22 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [ZscalerZPA](../content/zscaler-private-access-zpa-zscalerzpa-0c8a39a9.md) | [`ZPA_CL`](../tables/zpa-cl.md) |
+| [ZscalerZPA](../content/zscaler-private-access-zpa-zscalerzpa-0c8a39a9.md) | [`ZPA_CL`](../tables/zpa-cl.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Zscaler Private Access (ZPA)](../content/zscaler-private-access-zpa-zscaler-private-access-zpa-2e550322-63c4-5a6e-8547-980aad2b23e0-e8c00a49.md) | - | [`ZPA_CL`](../tables/zpa-cl.md) *(read)*<br>*Internal use:*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)* |
 
 ### Parsers
 

@@ -106,7 +106,7 @@
 <tr>
   <td><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a></td>
   <td><a href="../connectors/aws.html">Amazon Web Services</a>, <a href="../connectors/awss3.html">Amazon Web Services S3</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/awscloudwatch.html"><code>AWSCloudWatch</code></a></td>
@@ -116,7 +116,7 @@
 <tr>
   <td><a href="../tables/awsguardduty.html"><code>AWSGuardDuty</code></a></td>
   <td><a href="../connectors/awss3.html">Amazon Web Services S3</a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 <tr>
   <td><a href="../tables/awsvpcflow.html"><code>AWSVPCFlow</code></a></td>
@@ -131,7 +131,7 @@
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>102 content item(s)</strong>:</p>
+<p>This solution includes <strong>165 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -145,11 +145,19 @@
   <td style="text-align:left">61</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">61</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">39</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">2</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">2</td>
 </tr>
 </tbody>
@@ -533,6 +541,323 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-aws-guardduty-detector-disabled-or-suspended-xdr-9da99021-d318-4711-a78a-6dea76129b3a-e4770a95.html">AWSCloudTrail - AWS GuardDuty detector disabled or suspended</a></td>
+  <td style="text-align:left">Identifies AWS GuardDuty detectors being disabled or suspended. This behavior can indicate defense e...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-amazon-ecr-image-scanning-disabled-xdr-19602494-94af-43c8-90ba-eb0e14999612-868e3fa0.html">AWSCloudTrail - Amazon ECR image scanning disabled</a></td>
+  <td style="text-align:left">Identifies Amazon ECR image scanning being disabled. This change can reduce visibility into vulnerab...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-changes-to-aws-elastic-load-balancer-security-groups-xdr-c7bfadd4-34a6-4fa5-82f8-3691a32261e8-fa4f1e0c.html">AWSCloudTrail - Changes to AWS Elastic Load Balancer security groups</a></td>
+  <td style="text-align:left">Detects AWS CloudTrail events that modify Elastic Load Balancer security group associations. Unautho...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-changes-to-aws-security-group-ingress-and-egress-settings-xdr-4f19d4e3-ec5f-4abc-9e61-819eb131758c-93366cff.html">AWSCloudTrail - Changes to AWS Security Group ingress and egress settings</a></td>
+  <td style="text-align:left">A Security Group acts as a virtual firewall for an AWS instance to control inbound and outbound traf...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-changes-to-amazon-vpc-settings-xdr-65360bb0-8986-4ade-a89d-af3cf44d28aa-c32babc6.html">AWSCloudTrail - Changes to Amazon VPC settings</a></td>
+  <td style="text-align:left">Identifies changes to Amazon VPC(Virtual Private Cloud) settings that can alter network exposure, ro...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-changes-to-internet-facing-aws-rds-database-instances-xdr-8c2ef238-67a0-497d-b1dd-5c8a0f533e25-9e0b7e79.html">AWSCloudTrail - Changes to internet facing AWS RDS Database instances</a></td>
+  <td style="text-align:left">Identifies AWS CloudTrail events associated with changes to Amazon RDS database security groups and ...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-cloudformation-policy-created-then-used-for-privilege-escalation-xdr-efdc3cff-f006-426f-97fd-4657862f7b9a-589c121c.html">AWSCloudTrail - CloudFormation policy created then used for privilege escalation</a></td>
+  <td style="text-align:left">Identifies creation of IAM policies that grant CloudFormation and IAM permissions commonly used for ...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-created-crud-s3-policy-and-then-privilege-escalation-xdr-467cbe7e-e6d4-4f4e-8e44-84dd01932c32-76129bce.html">AWSCloudTrail - Created CRUD S3 policy and then privilege escalation</a></td>
+  <td style="text-align:left">Identifies creation of IAM policies that grant broad Amazon S3 CRUD permissions, followed by policy ...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-creating-keys-with-encrypt-policy-without-mfa-xdr-454133a7-5427-4a7c-bdc4-0adfa84dda16-35ea69d0.html">AWSCloudTrail - Creating keys with encrypt policy without MFA</a></td>
+  <td style="text-align:left">Identifies AWS KMS key creation or policy changes that allow <code>kms:Encrypt</code> or <code>kms:*</code> to any princip...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-creation-of-access-key-for-iam-user-xdr-9a6554e6-63d9-4f94-9b32-64d1d40628f2-ee6d7185.html">AWSCloudTrail - Creation of Access Key for IAM User</a></td>
+  <td style="text-align:left">Detects creation of a new IAM access key on an existing user account, which could be used to establi...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-creation-of-crud-dynamodb-policy-and-then-privilege-escalation-xdr-6f675c17-7a61-440c-abd1-c73ef4d748ec-28641b5f.html">AWSCloudTrail - Creation of CRUD DynamoDB policy and then privilege escalation</a></td>
+  <td style="text-align:left">Identifies creation of IAM policies that provide broad CRUD permissions for DynamoDB, followed by po...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-creation-of-crud-kms-policy-and-then-privilege-escalation-xdr-8e15998e-1e32-4b6d-abd1-e8482e8f3def-e3be511c.html">AWSCloudTrail - Creation of CRUD KMS policy and then privilege escalation</a></td>
+  <td style="text-align:left">Identifies creation of IAM policies that grant permissions for broad KMS CRUD actions, followed by a...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-creation-of-crud-lambda-policy-and-then-privilege-escalation-xdr-22115d3c-e87c-485a-9130-33797d619124-ab2793f5.html">AWSCloudTrail - Creation of CRUD Lambda policy and then privilege escalation</a></td>
+  <td style="text-align:left">Identifies creation of IAM policies that grant broad AWS Lambda CRUD permissions and subsequent poli...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-creation-of-datapipeline-policy-and-then-privilege-escalation-xdr-6009c632-94e9-4ffb-a11a-b4b99f457f88-95f6b7a8.html">AWSCloudTrail - Creation of DataPipeline policy and then privilege escalation</a></td>
+  <td style="text-align:left">Identifies creation of IAM policies that combine AWS Data Pipeline permissions with IAM privileges s...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-creation-of-ec2-policy-and-then-privilege-escalation-xdr-a694e977-740c-4578-9f8f-5e39029f1d23-5288d616.html">AWSCloudTrail - Creation of EC2 policy and then privilege escalation</a></td>
+  <td style="text-align:left">Identifies creation of IAM policies that grant broad EC2 permissions or EC2 actions combined with IA...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-creation-of-glue-policy-and-then-privilege-escalation-xdr-56626956-304f-4408-8ea6-7ba5746ce09e-e558e8b7.html">AWSCloudTrail - Creation of Glue policy and then privilege escalation</a></td>
+  <td style="text-align:left">Identifies creation of IAM policies that grant broad AWS Glue permissions paired with IAM permission...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-creation-of-lambda-policy-and-then-privilege-escalation-xdr-796a45ee-220b-42be-8415-c8c933cf3b6d-4fce4af9.html">AWSCloudTrail - Creation of Lambda policy and then privilege escalation</a></td>
+  <td style="text-align:left">Identifies creation of IAM policies that grant broad AWS Lambda permissions followed by attachment t...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-creation-of-ssm-policy-and-then-privilege-escalation-xdr-aaa2c05e-fdd4-4fa0-9072-6cffe3641b34-b95d615d.html">AWSCloudTrail - Creation of SSM policy and then privilege escalation</a></td>
+  <td style="text-align:left">Identifies creation of IAM policies that grant broad AWS Systems Manager permissions followed by att...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-creation-of-new-crud-iam-policy-and-then-privilege-escalation-xdr-8a607285-d95c-473d-8aab-59920de63af6-29f96791.html">AWSCloudTrail - Creation of new CRUD IAM policy and then privilege escalation</a></td>
+  <td style="text-align:left">Identifies creation of IAM policies that grant broad IAM CRUD permissions, followed by attachment of...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-ec2-startup-shell-script-changed-xdr-f8577e4d-8481-437b-a94e-06f615985668-5fb92d13.html">AWSCloudTrail - EC2 Startup Shell Script Changed</a></td>
+  <td style="text-align:left">Identifies changes to the EC2 startup script. The shell script will be executed as root/SYSTEM every...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-ecr-image-scan-findings-high-or-critical-xdr-f6928301-56da-4d2c-aabe-e1a552bc8892-53a52bfd.html">AWSCloudTrail - ECR image scan findings high or critical</a></td>
+  <td style="text-align:left">Identifies Amazon ECR image scan findings that report high or critical severity vulnerabilities. The...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-failed-attempts-to-change-aws-cloudtrail-logs-xdr-610d3850-c26f-4f20-8d86-f10fdf2425f5-e82bfdad.html">AWSCloudTrail - Failed Attempts to Change AWS CloudTrail Logs</a></td>
+  <td style="text-align:left">Identifies FAILED or denied attempts to manipulate AWS CloudTrail, CloudWatch/EventBridge, or VPC Fl...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-full-admin-policy-created-and-then-attached-to-roles,-users-or-gro-xdr-826bb2f8-7894-4785-9a6b-a8a855d8366f-03a394ba.html">AWSCloudTrail - Full Admin policy created and then attached to Roles, Users or Groups</a></td>
+  <td style="text-align:left">Identifies creation of IAM policies that grant full administrative access and subsequent attachment ...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-login-to-aws-management-console-without-mfa-xdr-d25b1998-a592-4bc5-8a3a-92b39eedb1bc-87f1de5d.html">AWSCloudTrail - Login to AWS Management Console without MFA</a></td>
+  <td style="text-align:left">Identifies successful AWS Management Console sign-ins where CloudTrail records a ConsoleLogin event ...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-monitor-aws-credential-abuse-or-hijacking-xdr-32555639-b639-4c2b-afda-c0ae0abefa55-e0384a62.html">AWSCloudTrail - Monitor AWS Credential abuse or hijacking</a></td>
+  <td style="text-align:left">Identifies AWS STS <code>GetCallerIdentity</code> calls made by assumed-role sessions. An attacker who has assu...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-nrt-login-to-aws-management-console-without-mfa-xdr-0ee2aafb-4500-4e36-bcb1-e90eec2f0b9b-7fb6086d.html">AWSCloudTrail - NRT Login to AWS Management Console without MFA</a></td>
+  <td style="text-align:left">'Multi-Factor Authentication (MFA) helps you to prevent credential compromise. This alert identifies...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-network-acl-with-all-the-open-ports-to-a-specified-cidr-xdr-f8ea7d50-e33b-4b9d-9c3e-a59fcbcee281-0d79f029.html">AWSCloudTrail - Network ACL with all the open ports to a specified CIDR</a></td>
+  <td style="text-align:left">Detects Network ACL entries that allow very broad inbound access ranges, including all protocols or ...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-policy-version-set-to-default-xdr-874a1762-3fd7-4489-b411-6d4a9e9e8a59-29be48a6.html">AWSCloudTrail - Policy version set to default</a></td>
+  <td style="text-align:left">Detects SetDefaultPolicyVersion activity that makes a different IAM policy version active. Attackers...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-privilege-escalation-via-crud-dynamodb-policy-xdr-b9be2aa6-911d-4131-8658-d2a537ed49f4-8264bdad.html">AWSCloudTrail - Privilege escalation via CRUD DynamoDB policy</a></td>
+  <td style="text-align:left">Detects creation of inline IAM policies that grant broad DynamoDB create, read, update, and delete p...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-privilege-escalation-via-crud-iam-policy-xdr-e20d35a3-4fec-4c8b-81b1-fc33b41990b0-f25f0d88.html">AWSCloudTrail - Privilege escalation via CRUD IAM policy</a></td>
+  <td style="text-align:left">Detects creation of inline IAM policies that grant broad IAM create, read, update, and delete capabi...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-privilege-escalation-via-crud-kms-policy-xdr-d7c39e15-997f-49e5-a782-73bf07db8aa5-8f650f09.html">AWSCloudTrail - Privilege escalation via CRUD KMS policy</a></td>
+  <td style="text-align:left">Detects inline IAM policy updates that grant broad KMS create, read, update, enable/disable, and del...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-privilege-escalation-via-crud-lambda-policy-xdr-d0953d50-3dc1-4fa3-80fa-4d3e973a0959-4c2da90a.html">AWSCloudTrail - Privilege escalation via CRUD Lambda policy</a></td>
+  <td style="text-align:left">Detects inline IAM policy updates that grant broad AWS Lambda lifecycle permissions and related dest...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-privilege-escalation-via-crud-s3-policy-xdr-fc3061bb-319c-4fe9-abe2-f59899a6d907-067340ad.html">AWSCloudTrail - Privilege escalation via CRUD S3 policy</a></td>
+  <td style="text-align:left">Detects inline IAM policy updates that grant broad Amazon S3 create, read, update, and delete permis...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-privilege-escalation-via-cloudformation-policy-xdr-719d5204-10ab-4b1f-aee1-da7326750260-baa2ba3e.html">AWSCloudTrail - Privilege escalation via CloudFormation policy</a></td>
+  <td style="text-align:left">Detects creation of inline IAM policies with CloudFormation and IAM permissions associated with priv...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-privilege-escalation-via-datapipeline-policy-xdr-48896551-1c28-4a09-8388-e51e5a927d23-a327ca0d.html">AWSCloudTrail - Privilege escalation via DataPipeline policy</a></td>
+  <td style="text-align:left">Detects inline IAM policy updates that combine Data Pipeline permissions with IAM privileges such as...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-privilege-escalation-via-ec2-policy-xdr-a2b2a984-c820-4d93-830e-139bffd81fa3-e867ac02.html">AWSCloudTrail - Privilege escalation via EC2 policy</a></td>
+  <td style="text-align:left">Detects inline IAM policy updates that grant broad EC2 permissions or EC2 actions paired with IAM pa...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-privilege-escalation-via-glue-policy-xdr-370f0e5e-da1d-4a14-8ced-d1d7ab66a8d7-b1252b3f.html">AWSCloudTrail - Privilege escalation via Glue policy</a></td>
+  <td style="text-align:left">Detects inline IAM policy updates that grant broad AWS Glue permissions or Glue actions paired with ...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-privilege-escalation-via-lambda-policy-xdr-8e01c41d-bd4c-4bbe-aed5-18592735052d-908e14c8.html">AWSCloudTrail - Privilege escalation via Lambda policy</a></td>
+  <td style="text-align:left">Detects inline IAM policy updates that grant broad AWS Lambda permissions, including combinations th...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-privilege-escalation-via-ssm-policy-xdr-c668c09f-5a49-43f9-b249-6b89a31ec8fb-774259c6.html">AWSCloudTrail - Privilege escalation via SSM policy</a></td>
+  <td style="text-align:left">Detects inline IAM policy updates that grant broad AWS Systems Manager permissions. This can enable ...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-privilege-escalation-with-administratoraccess-managed-policy-xdr-139e7116-3884-4246-9978-c8f740770bdf-4e14c343.html">AWSCloudTrail - Privilege escalation with AdministratorAccess managed policy</a></td>
+  <td style="text-align:left">Detects successful attachment of the AWS managed AdministratorAccess policy to users, roles, or grou...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-privilege-escalation-with-fullaccess-managed-policy-xdr-afb4191b-a142-4065-a0da-f721ee3d006c-b44a1405.html">AWSCloudTrail - Privilege escalation with FullAccess managed policy</a></td>
+  <td style="text-align:left">Detects successful attachment of AWS managed policies containing FullAccess permissions to users, ro...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-privilege-escalation-with-admin-managed-policy-xdr-49ce5322-60d7-4b02-ad79-99f650aa5790-3ec60460.html">AWSCloudTrail - Privilege escalation with admin managed policy</a></td>
+  <td style="text-align:left">Detects successful attachment of admin-related managed IAM policies to users, roles, or groups, excl...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-rds-instance-publicly-exposed-xdr-8f1630c2-2e45-4df2-be43-50fba90f601d-1cca988c.html">AWSCloudTrail - RDS instance publicly exposed</a></td>
+  <td style="text-align:left">Detects RDS instance creation or modification events where the database is configured as publicly ac...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-s3-object-exfiltration-from-anonymous-user-xdr-15d3bf4e-8708-41c8-a836-8b0aa5be730e-6459f91e.html">AWSCloudTrail - S3 Object Exfiltration from Anonymous User</a></td>
+  <td style="text-align:left">Detects S3 GetObject activity performed by anonymous principals, which can indicate unauthorized obj...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-s3-bucket-access-point-publicly-exposed-xdr-b7a44e0d-ae4c-4fb2-be1b-aa0e45f2327b-a254d52e.html">AWSCloudTrail - S3 bucket access point publicly exposed</a></td>
+  <td style="text-align:left">Detects S3 access point policy changes that allow public principals. Public exposure through access ...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-s3-bucket-exposed-via-acl-xdr-6b9b4ee6-f4c1-4b86-8c8c-beb0bb59ae44-87891693.html">AWSCloudTrail - S3 bucket exposed via ACL</a></td>
+  <td style="text-align:left">Detects S3 bucket ACL changes that grant public or broadly authenticated access. Overly permissive A...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-s3-bucket-exposed-via-policy-xdr-44a5b65e-b0a9-4591-aabc-388fd92a28c4-39e7b5e8.html">AWSCloudTrail - S3 bucket exposed via policy</a></td>
+  <td style="text-align:left">Detects S3 bucket policy updates that allow public principals without restrictive conditions. Public...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-s3-bucket-suspicious-ransomware-activity-xdr-b442b9e2-5cc4-4129-a85b-a5ef38a9e5f0-03fb88e8.html">AWSCloudTrail - S3 bucket suspicious ransomware activity</a></td>
+  <td style="text-align:left">Detects a ransomware-like sequence where objects are read from an S3 bucket and then overwritten usi...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-s3-object-publicly-exposed-xdr-09f2a28b-3286-4268-9e2f-33805f104e5d-4ea39171.html">AWSCloudTrail - S3 object publicly exposed</a></td>
+  <td style="text-align:left">Detects S3 object ACL changes that expose objects to public or broadly authenticated users. This can...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-saml-update-identity-provider-xdr-bce1dcba-4948-414d-8838-6385afb9d496-859c0b50.html">AWSCloudTrail - SAML update identity provider</a></td>
+  <td style="text-align:left">Detects updates to AWS SAML identity provider configuration. Unauthorized changes can allow adversar...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-ssm-document-is-publicly-exposed-xdr-75647b58-bcc8-4eb5-9658-46698d3fa153-66b454c2.html">AWSCloudTrail - SSM document is publicly exposed</a></td>
+  <td style="text-align:left">Detects an AWS Systems Manager (SSM) document that has been made publicly accessible, which could le...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-successful-api-executed-from-a-tor-exit-node-xdr-0adab960-5565-4978-ba6d-044553e4acc4-e9378304.html">AWSCloudTrail - Successful API executed from a Tor exit node</a></td>
+  <td style="text-align:left">Identifies successful AWS CloudTrail API activity originating from an IP address identified as a TOR...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-successful-tampering-with-aws-cloudtrail-logs-xdr-633a91df-d031-4b6e-a413-607a61540559-0362addb.html">AWSCloudTrail - Successful Tampering with AWS CloudTrail Logs</a></td>
+  <td style="text-align:left">Identifies successful attempts to disable, delete, or weaken AWS logging telemetry, including CloudT...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-successful-brute-force-attack-on-s3-bucket-xdr-31b9e94b-0df6-4a3d-a297-3457b53c5d86-8f9ff755.html">AWSCloudTrail - Successful brute force attack on S3 Bucket</a></td>
+  <td style="text-align:left">Detects repeated failed GetObject attempts against an S3 bucket followed by a successful access from...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-suspicious-aws-cli-command-execution-xdr-8c2dc344-9352-4ca1-8863-b1b7a5e09e59-5dc5a751.html">AWSCloudTrail - Suspicious AWS CLI Command Execution</a></td>
+  <td style="text-align:left">'This detection focuses on identifying potentially suspicious activities involving the execution of ...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-suspicious-aws-ec2-compute-resource-deployments-xdr-9e457dc4-81f0-4d25-bc37-a5fa4a17946a-a137b32e.html">AWSCloudTrail - Suspicious AWS EC2 Compute Resource Deployments</a></td>
+  <td style="text-align:left">'This detection focused on Suspicious deployment of AWS EC2 resource (virtual machine) scale sets wa...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-suspicious-command-sent-to-ec2-xdr-21702832-aff3-4bd6-a8e1-663b6818503d-b99538dc.html">AWSCloudTrail - Suspicious command sent to EC2</a></td>
+  <td style="text-align:left">An attacker with the necessary AWS permissions could be executing code remotely on an EC2 instance v...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-suspicious-overly-permissive-kms-key-policy-created-xdr-60dfc193-0f73-4279-b43c-110ade02b201-1e86c237.html">AWSCloudTrail - Suspicious overly permissive KMS key policy created</a></td>
+  <td style="text-align:left">Detects creation or update of KMS key policies that grant broad encryption permissions to all princi...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-unauthorized-ec2-instance-setup-attempt-xdr-f7210a45-12a4-4d02-b59e-f23476827a4b-17b4d82f.html">AWSCloudTrail - Unauthorized EC2 Instance Setup Attempt</a></td>
+  <td style="text-align:left">Detects an unauthorized attempt to launch an EC2 instance by a user without the necessary permission...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awscloudtrail-user-iam-enumeration-xdr-cfaaf0bc-16d1-48df-ac8b-9d901bbd516a-185a1fe5.html">AWSCloudTrail - User IAM Enumeration</a></td>
+  <td style="text-align:left">Detects enumeration of IAM account configuration via repeated API calls to list roles, users, groups...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-awsguardduty-guardduty-alert-xdr-bf0cde21-0c41-48f6-a40c-6b5bd71fa106-2e5a4dfc.html">AWSGuardDuty - GuardDuty Alert</a></td>
+  <td style="text-align:left">Identifies Amazon GuardDuty findings and creates a Microsoft Sentinel alert for each finding. Use th...</td>
+  <td style="text-align:left"><a href="../tables/awsguardduty.html"><code>AWSGuardDuty</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -756,6 +1081,28 @@
 <tr>
   <td style="text-align:left"><a href="../content/amazon-web-services-amazonwebservicesuseractivities-9c51ee6e.html">AmazonWebServicesUserActivities</a></td>
   <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-aws-network-activities-c5021bdf-ce85-5891-8d20-38090dfd354a-711c76ac.html">AWS Network Activities</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/amazon-web-services-aws-user-activities-695d936a-8f45-5ed4-97c2-e2e4c1cd8782-5363f5eb.html">AWS User Activities</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

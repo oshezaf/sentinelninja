@@ -37,7 +37,7 @@ This solution may contain other components such as analytics rules, workbooks, h
 
 ## Tables Used
 
-This solution queries **19 table(s)** from its content items:
+This solution queries **18 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
@@ -56,8 +56,7 @@ This solution queries **19 table(s)** from its content items:
 | [`DeviceInfo`](../tables/deviceinfo.md) | Hunting, Workbooks |
 | [`DeviceNetworkInfo`](../tables/devicenetworkinfo.md) | Hunting, Workbooks |
 | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) | Hunting |
-| [`Event`](../tables/event.md) | Workbooks |
-| [`SecurityEvent`](../tables/securityevent.md) | Hunting |
+| [`SecurityEvent`](../tables/securityevent.md) | Hunting, Workbooks |
 | [`SigninLogs`](../tables/signinlogs.md) | Hunting, Workbooks |
 | [`StorageBlobLogs`](../tables/storagebloblogs.md) | Hunting, Workbooks |
 
@@ -143,7 +142,7 @@ This solution includes **55 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [HybridAttack-Cloud&Identity](../content/hybrid-attack-cloud-&-identity-hybridattack-cloud&identity-847f4a4f.md) | [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md)<br>[`AADServicePrincipalSignInLogs`](../tables/aadserviceprincipalsigninlogs.md)<br>[`AADUserRiskEvents`](../tables/aaduserriskevents.md)<br>[`AuditLogs`](../tables/auditlogs.md)<br>[`AzureActivity`](../tables/azureactivity.md)<br>[`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`CloudAppEvents`](../tables/cloudappevents.md)<br>[`CloudAuditEvents`](../tables/cloudauditevents.md)<br>[`CloudProcessEvents`](../tables/cloudprocessevents.md)<br>[`CloudStorageAggregatedEvents`](../tables/cloudstorageaggregatedevents.md)<br>[`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`DeviceInfo`](../tables/deviceinfo.md)<br>[`DeviceNetworkInfo`](../tables/devicenetworkinfo.md)<br>[`Event`](../tables/event.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>[`StorageBlobLogs`](../tables/storagebloblogs.md)<br>*Internal use:*<br>[`BehaviorAnalytics`](../tables/behavioranalytics.md)<br>[`IdentityInfo`](../tables/identityinfo.md)<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
+| [HybridAttack-Cloud&Identity](../content/hybrid-attack-cloud-&-identity-hybridattack-cloud&identity-847f4a4f.md) | [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md)<br>[`AADServicePrincipalSignInLogs`](../tables/aadserviceprincipalsigninlogs.md)<br>[`AADUserRiskEvents`](../tables/aaduserriskevents.md)<br>[`AuditLogs`](../tables/auditlogs.md)<br>[`AzureActivity`](../tables/azureactivity.md)<br>[`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`CloudAppEvents`](../tables/cloudappevents.md)<br>[`CloudAuditEvents`](../tables/cloudauditevents.md)<br>[`CloudProcessEvents`](../tables/cloudprocessevents.md)<br>[`CloudStorageAggregatedEvents`](../tables/cloudstorageaggregatedevents.md)<br>[`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`DeviceInfo`](../tables/deviceinfo.md)<br>[`DeviceNetworkInfo`](../tables/devicenetworkinfo.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>[`StorageBlobLogs`](../tables/storagebloblogs.md)<br>*Internal use:*<br>[`BehaviorAnalytics`](../tables/behavioranalytics.md)<br>[`IdentityInfo`](../tables/identityinfo.md)<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
 
 ## Release Notes
 

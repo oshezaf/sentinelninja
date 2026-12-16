@@ -94,7 +94,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (57)
+## Content Items Using This Table (67)
 
 ### Analytic Rules (39)
 
@@ -176,6 +176,43 @@ This table is ingested by the following connectors:
 | [User account added to built in domain local or global group](../content/standalone-content-user-account-added-to-built-in-domain-local-or-global-group-a35f2c18-1b97-458f-ad26-e033af18eb99-fb766415.md) | `EventID in "4728,4732,4756"` |
 | [User account created and deleted within 10 mins](../content/standalone-content-user-account-created-and-deleted-within-10-mins-4b93c5af-d20b-4236-b696-a28b8c51407f-630c51ec.md) | `EventID in "4720,4726"` |
 | [User account enabled and disabled within 10 mins](../content/standalone-content-user-account-enabled-and-disabled-within-10-mins-3d023f64-8225-41a2-9570-2bd7c2c4535e-4f6dcffb.md) | `EventID in "4722,4725"` |
+
+### Defender Custom Detections (10)
+
+**In solution [Attacker Tools Threat Protection Essentials](../solutions/attacker-tools-threat-protection-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Powershell Empire Cmdlets Executed in Command Line](../content/attacker-tools-threat-protection-essentials-powershell-empire-cmdlets-executed-in-command-line-xdr-ef88eb96-861c-43a0-ab16-f3835a97c928-8c4d141c.md) |  |
+
+**In solution [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Base64 encoded Windows process command-lines](../content/endpoint-threat-protection-essentials-base64-encoded-windows-process-command-lines-xdr-ca67c83e-7fff-4127-a3e3-1af66d6d4cad-7a962da2.md) |  |
+| [Malware in the recycle bin](../content/endpoint-threat-protection-essentials-malware-in-the-recycle-bin-xdr-75bf9902-0789-47c1-a5d8-f57046aa72df-54588325.md) |  |
+| [Process executed from binary hidden in Base64 encoded file](../content/endpoint-threat-protection-essentials-process-executed-from-binary-hidden-in-base64-encoded-file-xdr-d6190dde-8fd2-456a-ac5b-0a32400b0464-f660b296.md) |  |
+| [Security Event log cleared](../content/endpoint-threat-protection-essentials-security-event-log-cleared-xdr-80da0a8f-cfe1-4cd0-a895-8bc1771a720e-6cbfa475.md) | `EventID == "1102"`<br>`Provider == "Microsoft-Windows-Eventlog"` |
+
+**In solution [Network Threat Protection Essentials](../solutions/network-threat-protection-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Network endpoint to host executable correlation](../content/network-threat-protection-essentials-network-endpoint-to-host-executable-correlation-xdr-01f64465-b1ef-41ea-a7f5-31553a11ad43-9a70365c.md) |  |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [TI Map Email entity to SecurityEvent](../content/threat-intelligence-new-ti-map-email-entity-to-securityevent-xdr-0a59051d-aed4-4fb6-bf84-bc80534482b2-805460d6.md) |  |
+| [TI Map File Hash to Security Event](../content/threat-intelligence-new-ti-map-file-hash-to-security-event-xdr-9f7dc779-1e51-4925-ae4a-db1db933077f-909acb2e.md) |  |
+
+**In solution [Windows Forwarded Events](../solutions/windows-forwarded-events.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Caramel Tsunami Actor IOC - July 2021](../content/windows-forwarded-events-caramel-tsunami-actor-ioc-july-2021-xdr-066395ac-ef91-4993-8bf6-25c61ab0ca5a-49cd4309.md) | `EventData has_any "reg add"`<br>`EventID == "4688"` |
+| [Chia_Crypto_Mining IOC - June 2021](../content/windows-forwarded-events-chia-crypto-mining-ioc-june-2021-xdr-4d173248-439b-4741-8b37-f63ad0c896ae-b78373b8.md) | `EventID == "4688"` |
 
 ### Hunting Queries (15)
 
@@ -260,17 +297,17 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/securityinsights`
 
-## Selection Criteria Summary (33 criteria, 37 total references)
+## Selection Criteria Summary (33 criteria, 40 total references)
 
-References by type: 1 connectors, 24 content items, 12 ASIM parsers, 0 other parsers.
+References by type: 1 connectors, 27 content items, 12 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `EventID == "4688"` | - | 3 | 1 | - | **4** |
+| `EventID == "4688"` | - | 4 | 1 | - | **5** |
+| `EventID == "1102"`<br>`Provider == "Microsoft-Windows-Eventlog"` | - | 2 | - | - | **2** |
+| `EventData has_any "reg add"`<br>`EventID == "4688"` | - | 2 | - | - | **2** |
 | `EventID in "12,13,4657"` | - | 2 | - | - | **2** |
 | `Provider startswith "Microsoft"` | 1 | - | - | - | **1** |
-| `EventID == "1102"`<br>`Provider == "Microsoft-Windows-Eventlog"` | - | 1 | - | - | **1** |
-| `EventData has_any "reg add"`<br>`EventID == "4688"` | - | 1 | - | - | **1** |
 | `EventID in "1,19,20,21,4624,4688"` | - | 1 | - | - | **1** |
 | `EventID == "4625"` | - | 1 | - | - | **1** |
 | `EventID in "4723,4724"` | - | 1 | - | - | **1** |
@@ -299,13 +336,13 @@ References by type: 1 connectors, 24 content items, 12 ASIM parsers, 0 other par
 | `EventID == "4689"` | - | - | 1 | - | **1** |
 | `EventID in "12,13,14"`<br>`Provider == "Microsoft-Windows-Sysmon"` | - | - | 1 | - | **1** |
 | `EventID in "4657,4663"` | - | - | 1 | - | **1** |
-| **Total** | **1** | **24** | **12** | **0** | **37** |
+| **Total** | **1** | **27** | **12** | **0** | **40** |
 
 ### EventData
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has_any reg add` | - | 1 | - | - | **1** |
+| `has_any reg add` | - | 2 | - | - | **2** |
 | `has UNKNOWN` | - | 1 | - | - | **1** |
 | `has lsass.exe` | - | 1 | - | - | **1** |
 
@@ -313,17 +350,17 @@ References by type: 1 connectors, 24 content items, 12 ASIM parsers, 0 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `4688` | - | 9 | 1 | - | **10** |
+| `4688` | - | 11 | 1 | - | **12** |
 | `4663` | - | 2 | 2 | - | **4** |
 | `1` | - | 2 | 1 | - | **3** |
 | `12` | - | 2 | 1 | - | **3** |
 | `13` | - | 2 | 1 | - | **3** |
 | `4657` | - | 2 | 1 | - | **3** |
+| `1102` | - | 2 | - | - | **2** |
 | `4624` | - | 2 | - | - | **2** |
 | `4728` | - | 2 | - | - | **2** |
 | `4732` | - | 2 | - | - | **2** |
 | `4756` | - | 2 | - | - | **2** |
-| `1102` | - | 1 | - | - | **1** |
 | `19` | - | 1 | - | - | **1** |
 | `20` | - | 1 | - | - | **1** |
 | `21` | - | 1 | - | - | **1** |
@@ -365,7 +402,7 @@ References by type: 1 connectors, 24 content items, 12 ASIM parsers, 0 other par
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `Microsoft-Windows-Sysmon` | - | 1 | 6 | - | **7** |
-| `Microsoft-Windows-Eventlog` | - | 1 | 1 | - | **2** |
+| `Microsoft-Windows-Eventlog` | - | 2 | 1 | - | **3** |
 | `startswith Microsoft` | 1 | - | - | - | **1** |
 
 ---

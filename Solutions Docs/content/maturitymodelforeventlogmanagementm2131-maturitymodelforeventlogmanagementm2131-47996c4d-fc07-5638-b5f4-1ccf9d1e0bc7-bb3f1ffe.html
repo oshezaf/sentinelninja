@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaturityModelForEventLogManagementM2131 &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="maturitymodelforeventlogmanagementm2131">MaturityModelForEventLogManagementM2131</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Defender Workbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>ID</strong></td>
+  <td style="text-align:left"><code>47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Instance ID</strong></td>
+  <td style="text-align:left"><code>c6dbf1a3-bcaa-5c23-a7ef-3a7f1fc76a30</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Content Version</strong></td>
+  <td style="text-align:left"><code>3.2.2</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Schema Version</strong></td>
+  <td style="text-align:left"><code>1.0.0</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Resource Type</strong></td>
+  <td style="text-align:left"><code>Microsoft.Security/workbooks</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>API Version</strong></td>
+  <td style="text-align:left"><code>2026-06-01-preview</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Deployment Scope</strong></td>
+  <td style="text-align:left">tenant</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Query Surface</strong></td>
+  <td style="text-align:left">advanced_hunting</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/MaturityModelForEventLogManagementM2131/XDR%20Workbooks/MaturityModelForEventLogManagement_M2131.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="content-provenance">Content Provenance</h2>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Evidence</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Provenance</strong></td>
+  <td style="text-align:left">native</td>
+</tr>
+</tbody>
+</table>
+<h2 id="evidence-state">Evidence State</h2>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Evidence</th>
+  <th style="text-align:left">State</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Repository</strong></td>
+  <td style="text-align:left"><code>found</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Manifest Selection</strong></td>
+  <td style="text-align:left"><code>selected</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Package Serialization</strong></td>
+  <td style="text-align:left"><code>payload_and_registration</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Catalog</strong></td>
+  <td style="text-align:left"><code>not_checked</code></td>
+</tr>
+</tbody>
+</table>
+<p>No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.</p>
+<h2 id="tables-used">Tables Used</h2>
+<p>This content item queries data from the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:left">Selection Criteria</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/aadmanagedidentitysigninlogs.html"><code>AADManagedIdentitySignInLogs</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/aadserviceprincipalsigninlogs.html"><code>AADServicePrincipalSignInLogs</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/asimdnsactivitylogs.html"><code>ASimDnsActivityLogs</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/asimnetworksessionlogs.html"><code>ASimNetworkSessionLogs</code></a></td>
+  <td style="text-align:left"><code>Type in &quot;microsoft.logic/workflows,microsoft.managedservices/registrationassignments,microsoft.network/routetables,microsoft.security/assessments/subassessments&quot;</code><br><code>Type == &quot;microsoft.insights/components&quot;</code><br><code>Type contains &quot;application&quot;</code><br><code>Type contains &quot;container&quot;</code><br><code>Type contains &quot;load&quot;</code><br><code>Type contains &quot;network&quot;</code><br><code>Type contains &quot;traffic&quot;</code><br><code>Type contains &quot;virtualNetworks&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/awsguardduty.html"><code>AWSGuardDuty</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/awsvpcflow.html"><code>AWSVPCFlow</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/alertevidence.html"><code>AlertEvidence</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/apprequests.html"><code>AppRequests</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/azureactivity.html"><code>AzureActivity</code></a></td>
+  <td style="text-align:left"><code>ActivityStatusValue == &quot;Success&quot;</code><br><code>ActivitySubstatusValue in &quot;Created,OK&quot;</code><br><code>OperationName in &quot;Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,Reset user password,Update user&quot;</code><br><code>OperationName !contains &quot;external&quot;</code><br><code>OperationName !contains &quot;invite&quot;</code><br><code>OperationName !contains &quot;licnense&quot;</code><br><code>OperationName contains &quot;group&quot;</code><br><code>OperationName contains &quot;member&quot;</code><br><code>OperationName contains &quot;principal&quot;</code><br><code>OperationName contains &quot;role&quot;</code><br><code>OperationName contains &quot;user&quot;</code><br><code>OperationNameValue contains &quot;Microsoft.Network/loadBalancers/&quot;</code><br><code>OperationNameValue contains &quot;Network&quot;</code><br><code>ResourceProviderValue in &quot;MICROSOFT.CONTAINERSERVICE,MICROSOFT.LOGIC&quot;</code></td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> 🔶</td>
+  <td style="text-align:left"><code>Category in &quot;AzureFirewallApplicationRule,AzureFirewallNetworkRule,EntitlementManagement,FrontdoorWebApplicationFirewallLog,GatewayDiagnosticLog,GroupManagement,IKEDiagnosticLog,NetworkSecurityGroupEvent,RouteDiagnosticLog,TunnelDiagnosticLog,UserManagement,WebApplicationFirewallLogs,kube-audit&quot;</code><br><code>Category contains &quot;SQL&quot;</code><br><code>Resource == &quot;SOC-NS-AG-WAFV2&quot;</code><br><code>ResourceProvider in &quot;MICROSOFT.CONTAINERSERVICE,MICROSOFT.KEYVAULT&quot;</code><br><code>ResourceType in &quot;APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES,SERVERS/DATABASES&quot;</code><br><code>msg_s !has &quot;. Url&quot;</code><br><code>msg_s !has &quot;No rule matched&quot;</code><br><code>msg_s !has &quot;Reason:&quot;</code><br><code>msg_s !has &quot;Rule Collection&quot;</code><br><code>msg_s !has &quot;TLS extension was missing&quot;</code><br><code>msg_s !has &quot;Web Category:&quot;</code><br><code>msg_s has &quot;. No rule matched&quot;</code><br><code>msg_s has &quot;. Url&quot;</code><br><code>msg_s has &quot;Reason:&quot;</code><br><code>msg_s has &quot;Rule Collection Group&quot;</code><br><code>msg_s has &quot;Web Category:&quot;</code></td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/behavioranalytics.html"><code>BehaviorAnalytics</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/carbonblack-alerts-cl.html"><code>CarbonBlack_Alerts_CL</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/cloudappevents.html"><code>CloudAppEvents</code></a></td>
+  <td style="text-align:left"><code>ActionType in &quot;Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/configurationchange.html"><code>ConfigurationChange</code></a></td>
+  <td style="text-align:left"><code>ConfigChangeType == &quot;Registry&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/configurationdata.html"><code>ConfigurationData</code></a></td>
+  <td style="text-align:left"><code>ConfigDataType == &quot;Registry&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/devicenetworkinfo.html"><code>DeviceNetworkInfo</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/dnsevents.html"><code>DnsEvents</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/dynamics365activity.html"><code>Dynamics365Activity</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/emailevents.html"><code>EmailEvents</code></a></td>
+  <td style="text-align:left"><code>DeliveryAction == &quot;Junked&quot;</code><br><code>DetectionMethods contains &quot;spam&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/gcp-iam-cl.html"><code>GCP_IAM_CL</code></a> 🔶</td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/heartbeat.html"><code>Heartbeat</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a></td>
+  <td style="text-align:left"><code>AssignedRoles contains &quot;Admin&quot;</code><br><code>AssignedRoles contains &quot;admin&quot;</code><br><code>AssignedRoles contains &quot;contributor&quot;</code><br><code>AssignedRoles contains &quot;owner&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/informationprotectionlogs-cl.html"><code>InformationProtectionLogs_CL</code></a> 🔶</td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/insightsmetrics.html"><code>InsightsMetrics</code></a></td>
+  <td style="text-align:left"><code>Namespace in &quot;Memory,Network,Processor&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/intuneauditlogs.html"><code>IntuneAuditLogs</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/intunedevices.html"><code>IntuneDevices</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/intuneoperationallogs.html"><code>IntuneOperationalLogs</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/kubeevents-cl.html"><code>KubeEvents_CL</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/microsoftpurviewinformationprotection.html"><code>MicrosoftPurviewInformationProtection</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a></td>
+  <td style="text-align:left"><code>OfficeWorkload == &quot;Exchange&quot;</code><br><code>RecordType == &quot;ExchangeAdmin&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/qualyshostdetectionv3-cl.html"><code>QualysHostDetectionV3_CL</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/securityrecommendation.html"><code>SecurityRecommendation</code></a></td>
+  <td style="text-align:left"><code>RecommendationDisplayName contains &quot;AWS&quot;</code><br><code>RecommendationDisplayName contains &quot;Amazon&quot;</code><br><code>RecommendationDisplayName contains &quot;certificate&quot;</code><br><code>RecommendationDisplayName contains &quot;container&quot;</code><br><code>RecommendationDisplayName contains &quot;database&quot;</code><br><code>RecommendationDisplayName contains &quot;encrypt&quot;</code><br><code>RecommendationDisplayName contains &quot;endpoint protection&quot;</code><br><code>RecommendationDisplayName contains &quot;exploit&quot;</code><br><code>RecommendationDisplayName contains &quot;key&quot;</code><br><code>RecommendationDisplayName contains &quot;kube&quot;</code><br><code>RecommendationDisplayName contains &quot;pod&quot;</code><br><code>RecommendationDisplayName contains &quot;sql&quot;</code><br><code>RecommendationDisplayName contains &quot;vault&quot;</code><br><code>RecommendationDisplayName contains &quot;virus&quot;</code><br><code>RecommendationDisplayName contains &quot;vuln&quot;</code><br><code>RecommendationDisplayName has &quot;GCP&quot;</code><br><code>RecommendationDisplayName has &quot;Google&quot;</code><br><code>RecommendationState in &quot;Healthy,NotApplicable,Removed,Unhealthy&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/securityregulatorycompliance.html"><code>SecurityRegulatoryCompliance</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
+  <td style="text-align:left"><code>AppDisplayName in &quot;Azure Active Directory PowerShell,Microsoft Azure CLI&quot;</code><br><code>AppDisplayName contains &quot;ACOM&quot;</code><br><code>AppDisplayName contains &quot;CLI&quot;</code><br><code>AppDisplayName contains &quot;PowerShell&quot;</code><br><code>AppDisplayName contains &quot;command&quot;</code><br><code>AppDisplayName contains &quot;graph&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/storagebloblogs.html"><code>StorageBlobLogs</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/storagefilelogs.html"><code>StorageFileLogs</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a></td>
+  <td style="text-align:left"><code>ProcessName has_any &quot;fdm,hostd,hostd-probe,vmkernel,vmkwarning,vobd,vpxa,vpxd-main&quot;</code><br><code>SyslogMessage contains &quot;runas&quot;</code><br><code>SyslogMessage contains &quot;sudo&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/threatintelligenceindicator.html"><code>ThreatIntelligenceIndicator</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/update.html"><code>Update</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/usage.html"><code>Usage</code></a></td>
+  <td style="text-align:left"><code>DataType !contains &quot;RST&quot;</code><br><code>DataType !contains &quot;SRCH&quot;</code></td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/vmcomputer.html"><code>VMComputer</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/vmprocess.html"><code>VMProcess</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✗</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/windowsfirewall.html"><code>WindowsFirewall</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="defender-workbooks.html">Back to Defender Workbooks</a> · <a href="../solutions/maturitymodelforeventlogmanagementm2131.html">Back to MaturityModelForEventLogManagementM2131</a></p>
+
+</div>
+
+</body>
+</html>

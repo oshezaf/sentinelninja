@@ -75,9 +75,15 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (1)
+## Content Items Using This Table (2)
 
-### Workbooks (1)
+### Workbooks (2)
+
+**In solution [Veeam](../solutions/veeam.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [VeeamSecurityActivities](../content/veeam-veeamsecurityactivities-f559a349.md) |  |
 
 **GitHub Only:**
 

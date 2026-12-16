@@ -97,7 +97,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (23)
+## Content Items Using This Table (30)
 
 ### Analytic Rules (3)
 
@@ -113,6 +113,14 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Missing Domain Controller Heartbeat](../content/standalone-content-missing-domain-controller-heartbeat-b8b8ba09-1e89-45a1-8bd7-691cd23bfa32-3caae499.md) |  |
 | [OMI Vulnerability Exploitation](../content/standalone-content-omi-vulnerability-exploitation-3cc5ccd8-b416-4141-bb2d-4eba370e37a5-f90e5eee.md) |  |
+
+### Defender Custom Detections (1)
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [M2131_AssetStoppedLogging](../content/maturitymodelforeventlogmanagementm2131-m2131-assetstoppedlogging-xdr-4be5b645-1d08-49e4-b58d-07294ff19223-74b359e3.md) |  |
 
 ### Workbooks (20)
 
@@ -191,6 +199,44 @@ This table is ingested by the following connectors:
 | [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
 | [WindowsFirewall](../content/github-only-windowsfirewall-e0440cb8.md) | `Solutions contains "windowsFirewall"` |
 
+### Defender Workbooks (6)
+
+**In solution [DORA Compliance](../solutions/dora-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [DORA Compliance Workbook (Preview)](../content/dora-compliance-dora-compliance-workbook-preview-ee40cbe9-c36a-5a73-80a2-5dadefae5d03-93d521be.md) |  |
+
+**In solution [HIPAA Compliance](../solutions/hipaa-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [HIPAA Compliance Workbook (Preview)](../content/hipaa-compliance-hipaa-compliance-workbook-preview-30cac020-0a57-5d5b-abeb-282bc1b66a9d-2108bec2.md) |  |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |  |
+
+**In solution [PCI DSS Compliance](../solutions/pci-dss-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [PCI DSS Compliance](../content/pci-dss-compliance-pci-dss-compliance-741b5044-a5e9-5460-b64c-697e2d9be3b0-bdc175fa.md) |  |
+
+**In solution [Windows Firewall](../solutions/windows-firewall.md):** `Solutions contains "windowsFirewall"`
+
+| Content Item |
+|:-------------|
+| [Windows Firewall](../content/windows-firewall-windows-firewall-80c9fb2b-e992-5547-a029-b7d28fd287b3-c3ec5aaa.md) |
+
 ## Resource Types
 
 This table collects data from the following Azure resource types:
@@ -205,20 +251,20 @@ This table collects data from the following Azure resource types:
 - `microsoft.hybridcontainerservice/provisionedclusters`
 - `microsoft.automation/automationaccounts`
 
-## Selection Criteria Summary (1 criteria, 1 total references)
+## Selection Criteria Summary (1 criteria, 2 total references)
 
-References by type: 0 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 2 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Solutions contains "windowsFirewall"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **1** | **0** | **0** | **1** |
+| `Solutions contains "windowsFirewall"` | - | 2 | - | - | **2** |
+| **Total** | **0** | **2** | **0** | **0** | **2** |
 
 ### Solutions
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `contains windowsFirewall` | - | 1 | - | - | **1** |
+| `contains windowsFirewall` | - | 2 | - | - | **2** |
 
 ---
 

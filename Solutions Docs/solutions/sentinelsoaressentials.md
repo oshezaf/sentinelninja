@@ -43,8 +43,8 @@ This solution queries **2 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Workbooks |
-| [`SentinelHealth`](../tables/sentinelhealth.md) | Workbooks |
+| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Defender Workbook, Workbooks |
+| [`SentinelHealth`](../tables/sentinelhealth.md) | Defender Workbook, Workbooks |
 
 ### Internal Tables
 
@@ -53,25 +53,34 @@ The following **2 table(s)** are used internally by this solution's content item
 | Table | Used By Content |
 |-------|----------------|
 | [`SecurityAlert`](../tables/securityalert.md) | Playbooks |
-| [`SecurityIncident`](../tables/securityincident.md) | Playbooks, Workbooks |
+| [`SecurityIncident`](../tables/securityincident.md) | Defender Workbook, Playbooks, Workbooks |
 
 ## Content Items
 
-This solution includes **29 content item(s)** (28 in solution, 1 discovered 🔍):
+This solution includes **32 content item(s)** (31 in solution, 1 discovered 🔍):
 
 | Content Type | Total | In Solution | Discovered |
 |:-------------|------:|------------:|-----------:|
 | Playbooks | 25 | 25 | - |
 | Workbooks | 4 | 3 | 1 |
+| Defender Workbook | 3 | 3 | - |
 
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
-| [AutomationHealth](../content/sentinelsoaressentials-automationhealth-09dce6f5.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`SentinelHealth`](../tables/sentinelhealth.md) |
+| [AutomationHealth](../content/sentinelsoaressentials-automationhealth-09dce6f5.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`SentinelHealth`](../tables/sentinelhealth.md)<br>*Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
 | [IncidentOverview](../content/sentinelsoaressentials-incidentoverview-c5ea1b65.md) ⚠️ | - |
 | [IncidentTasksWorkbook](../content/sentinelsoaressentials-incidenttasksworkbook-37a89581.md) | *Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
 | [SecurityOperationsEfficiency](../content/sentinelsoaressentials-securityoperationsefficiency-4e91f3d3.md) | *Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Automation health](../content/sentinelsoaressentials-automation-health-08ca7ffc-dcee-5754-9257-0f267d99ff02-7b24e03a.md) | - | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)*<br>[`SentinelHealth`](../tables/sentinelhealth.md) *(read)*<br>*Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) *(read)* |
+| [Incident Tasks Workbook](../content/sentinelsoaressentials-incident-tasks-workbook-8c6c41b0-1c44-59fa-87ce-be87def92069-2f68f0a7.md) | - | *Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) *(read)* |
+| [Security Operations Efficiency](../content/sentinelsoaressentials-security-operations-efficiency-0e463800-898b-56a8-bc5d-5e130875634b-73547077.md) | - | *Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) *(read)* |
 
 ### Playbooks
 

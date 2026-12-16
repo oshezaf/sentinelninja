@@ -55,28 +55,21 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Operation Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/operation)
 
-## Solutions (14)
+## Solutions (7)
 
 This table is used by the following solutions:
 
-- [AirlockDigital](../solutions/airlockdigital.md)
 - [Azure SQL Database solution for sentinel](../solutions/azure-sql-database-solution-for-sentinel.md)
 - [BigID](../solutions/bigid.md)
 - [DPDP Compliance](../solutions/dpdp-compliance.md)
 - [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md)
-- [Global Secure Access](../solutions/global-secure-access.md)
-- [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [Microsoft 365](../solutions/microsoft-365.md)
-- [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md)
-- [NISTSP80053](../solutions/nistsp80053.md)
 - [SOC Handbook](../solutions/soc-handbook.md)
-- [SOX IT Compliance](../solutions/sox-it-compliance.md)
 - [Standalone Content](../solutions/standalone-content.md)
-- [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md)
 
 ---
 
-## Content Items Using This Table (29)
+## Content Items Using This Table (25)
 
 ### Analytic Rules (1)
 
@@ -95,13 +88,7 @@ This table is used by the following solutions:
 | [Permutations on logon attempts by UserPrincipalNames indicating potential brute force](../content/standalone-content-permutations-on-logon-attempts-by-userprincipalnames-indicating-potential-brute-force-472e83d6-ccec-47b8-b1cd-75500f936981-b5d1e233.md) |  |
 | [User Granted Access and created resources](../content/standalone-content-user-granted-access-and-created-resources-b6baa3bb-a231-4e50-8ad1-4e28a958a0d3-539e3d9e.md) |  |
 
-### Workbooks (26)
-
-**In solution [AirlockDigital](../solutions/airlockdigital.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [AirlockDigital](../content/airlockdigital-airlockdigital-f4806f05.md) |  |
+### Workbooks (19)
 
 **In solution [Azure SQL Database solution for sentinel](../solutions/azure-sql-database-solution-for-sentinel.md):**
 
@@ -127,18 +114,6 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [GDPRComplianceAndDataSecurity](../content/gdpr-compliance-&-data-security-gdprcomplianceanddatasecurity-a0958a9a.md) |  |
 
-**In solution [Global Secure Access](../solutions/global-secure-access.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [GSAM365EnrichedEvents](../content/global-secure-access-gsam365enrichedevents-b8162378.md) |  |
-
-**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [MaturityModelForEventLogManagement_M2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagement-m2131-12ca6fed.md) |  |
-
 **In solution [Microsoft 365](../solutions/microsoft-365.md):**
 
 | Workbook | Selection Criteria |
@@ -147,35 +122,11 @@ This table is used by the following solutions:
 | [Office365](../content/microsoft-365-office365-0c09583c.md) |  |
 | [SharePointAndOneDrive](../content/microsoft-365-sharepointandonedrive-f8028d14.md) |  |
 
-**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [InsiderRiskManagement](../content/microsoftpurviewinsiderriskmanagement-insiderriskmanagement-37830b82.md) |  |
-
-**In solution [NISTSP80053](../solutions/nistsp80053.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [NISTSP80053](../content/nistsp80053-nistsp80053-1f654213.md) |  |
-
 **In solution [SOC Handbook](../solutions/soc-handbook.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [InvestigationInsights](../content/soc-handbook-investigationinsights-6227a80b.md) |  |
-
-**In solution [SOX IT Compliance](../solutions/sox-it-compliance.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [SOXITCompliance](../content/sox-it-compliance-soxitcompliance-6426e0a3.md) |  |
-
-**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [ZeroTrustTIC3](../content/zerotrust-tic3.0-zerotrusttic3-75b06a8b.md) |  |
 
 **GitHub Only:**
 
@@ -192,6 +143,16 @@ This table is used by the following solutions:
 | [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) |  |
 | [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) | `OperationCategory in "Data Collection Status,Workspace Configuration"` |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
+
+### Defender Workbooks (3)
+
+**In solution [Microsoft 365](../solutions/microsoft-365.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Exchange Online](../content/microsoft-365-exchange-online-3fc2088e-d456-51f5-a736-1eec5e9d9ec0-740677c8.md) |  |
+| [Office 365](../content/microsoft-365-office-365-12cdd514-b80a-5b86-84be-96d1770503e4-134cb1d2.md) |  |
+| [SharePoint & OneDrive](../content/microsoft-365-sharepoint-&-onedrive-db284054-834a-5f59-bebf-e4e0cde1758d-c38c1d9b.md) |  |
 
 ---
 

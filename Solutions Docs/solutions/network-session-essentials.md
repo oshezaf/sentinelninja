@@ -145,13 +145,14 @@ The following **11 table(s)** are used internally by this solution's content ite
 
 ## Content Items
 
-This solution includes **40 content item(s)**:
+This solution includes **46 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Summary Rule | 18 |
 | Analytic Rules | 9 |
 | Hunting Queries | 7 |
+| Custom Detection | 6 |
 | Workbooks | 2 |
 | Playbooks | 2 |
 | Parsers | 1 |
@@ -170,6 +171,17 @@ This solution includes **40 content item(s)**:
 | [Port scan detected  (ASIM Network Session schema)](../content/network-session-essentials-port-scan-detected-asim-network-session-schema-1da9853f-3dea-4ea9-b7e5-26730da3d537-7c6a0649.md) | Medium | Discovery | - |
 | [Potential beaconing activity (ASIM Network Session schema)](../content/network-session-essentials-potential-beaconing-activity-asim-network-session-schema-fcb9d75c-c3c1-4910-8697-f136bfef2363-a9186e67.md) | Low | CommandAndControl | - |
 | [Remote Desktop Network Brute force (ASIM Network Session schema)](../content/network-session-essentials-remote-desktop-network-brute-force-asim-network-session-schema-b7dc801e-1e79-48bb-91e8-2229a8e6d40b-c413aad1.md) | Medium | CredentialAccess | - |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Anomaly in SMB Traffic(ASIM Network Session schema)](../content/network-session-essentials-anomaly-in-smb-traffic-asim-network-session-schema-xdr-8717e498-7b5d-4e23-9e7c-fa4913dbfd79-4c353596.md) | 'This detection detects abnormal SMB traffic, a file-sharing protocol. By calculating the average de... | - |
+| [Excessive number of failed connections from a single source (ASIM Network Session schema)](../content/network-session-essentials-excessive-number-of-failed-connections-from-a-single-source-asim-network--xdr-4902eddb-34f7-44a8-ac94-8486366e9494-b6f276b9.md) | 'This rule identifies a single source that generates an excessive amount of failed connections. Modi... | - |
+| [Network Port Sweep from External Network (ASIM Network Session schema)](../content/network-session-essentials-network-port-sweep-from-external-network-asim-network-session-schema-xdr-cd8faa84-4464-4b4e-96dc-b22f50c27541-6af9e3d1.md) | 'This detection rule detects scenarios when a particular port is being scanned by multiple external ... | - |
+| [Port scan detected  (ASIM Network Session schema)](../content/network-session-essentials-port-scan-detected-asim-network-session-schema-xdr-1da9853f-3dea-4ea9-b7e5-26730da3d537-7ad1f1a9.md) | 'This rule identifies a possible port scan, in which a single source tries to access a large number ... | - |
+| [Potential beaconing activity (ASIM Network Session schema)](../content/network-session-essentials-potential-beaconing-activity-asim-network-session-schema-xdr-fcb9d75c-c3c1-4910-8697-f136bfef2363-118d10fe.md) | This rule identifies beaconing patterns from Network traffic logs based on recurrent frequency patte... | - |
+| [Remote Desktop Network Brute force (ASIM Network Session schema)](../content/network-session-essentials-remote-desktop-network-brute-force-asim-network-session-schema-xdr-b7dc801e-1e79-48bb-91e8-2229a8e6d40b-d72c0588.md) | 'This detection identifies RDP application network traffic and filters any source/destination pair g... | - |
 
 ### Hunting Queries
 

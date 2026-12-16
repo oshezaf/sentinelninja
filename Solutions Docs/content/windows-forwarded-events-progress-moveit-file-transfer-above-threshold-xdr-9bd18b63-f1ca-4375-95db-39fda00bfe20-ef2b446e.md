@@ -1,0 +1,61 @@
+# Progress MOVEIt File transfer above threshold
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Content Index](../content/content-index.md)
+
+---
+
+Identifies Progress MOVEIt File Transfers above certain threshold in a 15min time period. Please note that entity mapping for arrays is not supported, so when there is a single value in an array, we will pull that value from the array as a single string to populate the entity to support entity mapping features within Sentinel. Additionally, if the array is multivalued, we will input a string to indicate this with a unique hash so that matching will not occur.
+
+| Attribute | Value |
+|:----------|:------|
+| **Type** | Defender Custom Detection |
+| **Solution** | [Windows Forwarded Events](../solutions/windows-forwarded-events.md) |
+| **ID** | `xdr-9bd18b63-f1ca-4375-95db-39fda00bfe20` |
+| **Content Version** | `3.1.0` |
+| **Schema Version** | `1.0.0` |
+| **Resource Type** | `Microsoft.Security/detectionRules` |
+| **API Version** | `2026-06-01-preview` |
+| **Deployment Scope** | tenant |
+| **Query Surface** | advanced_hunting |
+| **Severity** | medium |
+| **Status** | disabled |
+| **Kind** | CustomDetection |
+| **Tactics** | Exfiltration |
+| **Techniques** | T1020 |
+| **Required Connectors** | [WindowsForwardedEvents](../connectors/windowsforwardedevents.md) |
+| **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Windows%20Forwarded%20Events/XDR%20Detections/moveit_file_transfer_above_threshold.yaml) |
+
+## Content Provenance
+
+| Evidence | Value |
+|:---------|:------|
+| **Provenance** | converted |
+| **Source Content** | `Analytic Rules/moveit_file_transfer_above_threshold.yaml` (AnalyticsRule) — ID `9bd18b63-f1ca-4375-95db-39fda00bfe20` |
+
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `payload_and_registration` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
+|:------|:-------------|:---------------:|:-------------:|:---------:|
+| [`Event`](../tables/event.md) | `EventID == "0"`<br>`EventLog == "Application"`<br>`RenderedDescription has_any "Downloaded"`<br>`Source == "MOVEit DMZ Audit"` | ✓ | ✓ | ✗ |
+
+---
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Defender Custom Detections](defender-custom-detections.md) · [Back to Windows Forwarded Events](../solutions/windows-forwarded-events.md)
+

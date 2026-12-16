@@ -63,17 +63,19 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md) (dependency), [Common Event Format (CEF) via AMA](../connectors/cefama.md) (dependency), [[Deprecated] Claroty via AMA](../connectors/clarotyama.md), [[Deprecated] Claroty via Legacy Agent](../connectors/claroty.md) | Analytics, Hunting, Workbooks |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md) (dependency), [Common Event Format (CEF) via AMA](../connectors/cefama.md) (dependency), [[Deprecated] Claroty via AMA](../connectors/clarotyama.md), [[Deprecated] Claroty via Legacy Agent](../connectors/claroty.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **22 content item(s)**:
+This solution includes **33 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -90,6 +92,21 @@ This solution includes **22 content item(s)**:
 | [Claroty - Suspicious activity](../content/claroty-claroty-suspicious-activity-99ad9f3c-304c-44c5-a61f-3a17f8b58218-64471eca.md) | High | Discovery | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 | [Claroty - Suspicious file transfer](../content/claroty-claroty-suspicious-file-transfer-5cf35bad-677f-4c23-8927-1611e7ff6f28-b144365c.md) | High | Discovery, Exfiltration | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 | [Claroty - Threat detected](../content/claroty-claroty-threat-detected-731e5ac4-7fe1-4b06-9941-532f2e008bb3-84acea52.md) | High | Discovery, Reconnaissance | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Claroty - Asset Down](../content/claroty-claroty-asset-down-xdr-fd6e3416-0421-4166-adb9-186e555a7008-5e13d094.md) | 'Triggers asset is down.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Claroty - Critical baseline deviation](../content/claroty-claroty-critical-baseline-deviation-xdr-9a8b4321-e2be-449b-8227-a78227441b2a-761ab490.md) | Detects Claroty events where EventOriginalType or EventType indicates a Baseline Deviation and Event... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Claroty - Login to uncommon location](../content/claroty-claroty-login-to-uncommon-location-xdr-e7dbcbc3-b18f-4635-b27c-718195c369f1-7423413d.md) | Detects user login to uncommon location. | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Claroty - Multiple failed logins by user](../content/claroty-claroty-multiple-failed-logins-by-user-xdr-4b5bb3fc-c690-4f54-9a74-016213d699b4-be21cb86.md) | Detects multiple failed logins by the same user in Claroty SRA event logs. The rule looks for failed... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Claroty - Multiple failed logins to same destinations](../content/claroty-claroty-multiple-failed-logins-to-same-destinations-xdr-1c2310ef-19bf-4caf-b2b0-a4c983932fa5-79553488.md) | Detects multiple failed login attempts to the same Claroty SRA destination site within a 5-minute wi... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Claroty - New Asset](../content/claroty-claroty-new-asset-xdr-6c29b611-ce69-4016-bf99-eca639fee1f5-b0238f0f.md) | 'Triggers when Claroty reports a new asset event in the environment, indicating that a previously un... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Claroty - Policy violation](../content/claroty-claroty-policy-violation-xdr-3b22ac47-e02c-4599-a37a-57f965de17be-d33e7dfe.md) | 'Detects Claroty policy violation events from ClarotyEvent when EventOriginalType or EventType conta... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Claroty - Suspicious activity](../content/claroty-claroty-suspicious-activity-xdr-99ad9f3c-304c-44c5-a61f-3a17f8b58218-ac3cf495.md) | Detects suspicious behavior that is generally indicative of malware. | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Claroty - Suspicious file transfer](../content/claroty-claroty-suspicious-file-transfer-xdr-5cf35bad-677f-4c23-8927-1611e7ff6f28-4113cf8c.md) | Detects Claroty events where EventOriginalType or EventType contains Suspicious File Transfer and ma... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Claroty - Threat detected](../content/claroty-claroty-threat-detected-xdr-731e5ac4-7fe1-4b06-9941-532f2e008bb3-af07839a.md) | Detects Claroty events where EventOriginalType or EventType contains 'Threat', identifying Threat-re... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Hunting Queries
 
@@ -111,6 +128,12 @@ This solution includes **22 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [ClarotyOverview](../content/claroty-clarotyoverview-724141ff.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Claroty](../content/claroty-claroty-36078a11-6f22-5b31-85e8-e652cb2d2e4c-2435af9f.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Parsers
 

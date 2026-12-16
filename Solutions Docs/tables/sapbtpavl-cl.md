@@ -77,7 +77,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (2)
+## Content Items Using This Table (4)
 
 ### Analytic Rules (1)
 
@@ -87,6 +87,14 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [SAP BTP - Use of custom app with high or critical vulnerability](../content/sap-btp-sap-btp-use-of-custom-app-with-high-or-critical-vulnerability-8a4c9e2f-6b1d-4e7a-9c3f-2d5b8f1a6e4c-1f4a73ac.md) |  |
 
+### Defender Custom Detections (1)
+
+**In solution [SAP BTP](../solutions/sap-btp.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [SAP BTP - Use of custom app with high or critical vulnerability](../content/sap-btp-sap-btp-use-of-custom-app-with-high-or-critical-vulnerability-xdr-8a4c9e2f-6b1d-4e7a-9c3f-2d5b8f1a6e4c-816aed00.md) |  |
+
 ### Workbooks (1)
 
 **In solution [SAP BTP](../solutions/sap-btp.md):**
@@ -94,6 +102,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [SAPBTPActivity](../content/sap-btp-sapbtpactivity-8f5b3a2b.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [SAP BTP](../solutions/sap-btp.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [SAP BTP Activity](../content/sap-btp-sap-btp-activity-6e116eaa-1c1a-5502-abcb-c2373057e781-5ad4570a.md) |  |
 
 ---
 

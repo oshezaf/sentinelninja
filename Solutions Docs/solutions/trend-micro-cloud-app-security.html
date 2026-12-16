@@ -108,12 +108,12 @@
 <tr>
   <td><a href="../tables/trendmicrocasv2-cl.html"><code>TrendMicroCASV2_CL</code></a></td>
   <td><a href="../connectors/trendmicrocasconnector.html">Trend Micro Cloud App Security (via Codeless Connector Framework)</a></td>
-  <td>-</td>
+  <td>Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/trendmicrocas-cl.html"><code>TrendMicroCAS_CL</code></a> 🔶</td>
   <td><a href="../connectors/trendmicrocas.html">Trend Micro Cloud App Security</a></td>
-  <td>-</td>
+  <td>Custom Detection</td>
 </tr>
 </tbody>
 </table>
@@ -121,7 +121,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>22 content item(s)</strong>:</p>
+<p>This solution includes <strong>33 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -135,11 +135,19 @@
   <td style="text-align:left">10</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">10</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -221,6 +229,68 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-cloud-app-security-trend-micro-cas-dlp-violation-xdr-1ddeb8ad-cad9-4db4-b074-f9da003ca3ed-5254b53c.html">Trend Micro CAS - DLP violation</a></td>
+  <td style="text-align:left">'Detects when DLP policy violation occurs.'</td>
+  <td style="text-align:left"><a href="../tables/trendmicrocasv2-cl.html"><code>TrendMicroCASV2_CL</code></a> <em>(read)</em><br><a href="../tables/trendmicrocas-cl.html"><code>TrendMicroCAS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-cloud-app-security-trend-micro-cas-infected-user-xdr-3649dfb8-a5ca-47dd-8965-cd2f633ca533-10b913f5.html">Trend Micro CAS - Infected user</a></td>
+  <td style="text-align:left">'Detects when malware was detected for user account.'</td>
+  <td style="text-align:left"><a href="../tables/trendmicrocasv2-cl.html"><code>TrendMicroCASV2_CL</code></a> <em>(read)</em><br><a href="../tables/trendmicrocas-cl.html"><code>TrendMicroCAS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-cloud-app-security-trend-micro-cas-multiple-infected-users-xdr-65c2a6fe-ff7b-46b0-9278-61265f77f3bc-e6546c7a.html">Trend Micro CAS - Multiple infected users</a></td>
+  <td style="text-align:left">'Detects when same malware was detected for multiple user account.'</td>
+  <td style="text-align:left"><a href="../tables/trendmicrocasv2-cl.html"><code>TrendMicroCASV2_CL</code></a> <em>(read)</em><br><a href="../tables/trendmicrocas-cl.html"><code>TrendMicroCAS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-cloud-app-security-trend-micro-cas-possible-phishing-mail-xdr-9e7b3811-d743-479c-a296-635410562429-59a54a71.html">Trend Micro CAS - Possible phishing mail</a></td>
+  <td style="text-align:left">'Detects possible phishing mail.'</td>
+  <td style="text-align:left"><a href="../tables/trendmicrocasv2-cl.html"><code>TrendMicroCASV2_CL</code></a> <em>(read)</em><br><a href="../tables/trendmicrocas-cl.html"><code>TrendMicroCAS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-cloud-app-security-trend-micro-cas-ransomware-infection-xdr-0bec3f9a-dbe9-4b4c-9ff6-498d64bbef90-4b0c0f4e.html">Trend Micro CAS - Ransomware infection</a></td>
+  <td style="text-align:left">'Triggeres when ransomware was detected.'</td>
+  <td style="text-align:left"><a href="../tables/trendmicrocasv2-cl.html"><code>TrendMicroCASV2_CL</code></a> <em>(read)</em><br><a href="../tables/trendmicrocas-cl.html"><code>TrendMicroCAS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-cloud-app-security-trend-micro-cas-ransomware-outbreak-xdr-38e043ce-a1fd-497b-8d4f-ce5ca2db90cd-97b00abf.html">Trend Micro CAS - Ransomware outbreak</a></td>
+  <td style="text-align:left">'Triggeres when ransomware was detected on several accounts.'</td>
+  <td style="text-align:left"><a href="../tables/trendmicrocasv2-cl.html"><code>TrendMicroCASV2_CL</code></a> <em>(read)</em><br><a href="../tables/trendmicrocas-cl.html"><code>TrendMicroCAS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-cloud-app-security-trend-micro-cas-suspicious-filename-xdr-52c4640a-1e2b-4155-b69e-e1869c9a57c9-ccbca6d0.html">Trend Micro CAS - Suspicious filename</a></td>
+  <td style="text-align:left">'Detects unexpected filename.'</td>
+  <td style="text-align:left"><a href="../tables/trendmicrocasv2-cl.html"><code>TrendMicroCASV2_CL</code></a> <em>(read)</em><br><a href="../tables/trendmicrocas-cl.html"><code>TrendMicroCAS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-cloud-app-security-trend-micro-cas-threat-detected-and-not-blocked-xdr-c8e2ad52-bd5f-4f74-a2f7-6c3ab8ba687a-a32d8537.html">Trend Micro CAS - Threat detected and not blocked</a></td>
+  <td style="text-align:left">'Detects when threat was not blocked by CAS solution.'</td>
+  <td style="text-align:left"><a href="../tables/trendmicrocasv2-cl.html"><code>TrendMicroCASV2_CL</code></a> <em>(read)</em><br><a href="../tables/trendmicrocas-cl.html"><code>TrendMicroCAS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-cloud-app-security-trend-micro-cas-unexpected-file-on-file-share-xdr-de54f817-f338-46bf-989b-4e016ea6b71b-a5a75bba.html">Trend Micro CAS - Unexpected file on file share</a></td>
+  <td style="text-align:left">'Detects unexpected files on file share.'</td>
+  <td style="text-align:left"><a href="../tables/trendmicrocasv2-cl.html"><code>TrendMicroCASV2_CL</code></a> <em>(read)</em><br><a href="../tables/trendmicrocas-cl.html"><code>TrendMicroCAS_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-cloud-app-security-trend-micro-cas-unexpected-file-via-mail-xdr-201fd2d1-9131-4b29-bace-ce5d19f3e4ee-4cd02e45.html">Trend Micro CAS - Unexpected file via mail</a></td>
+  <td style="text-align:left">'Detects when unexpected file received via mail.'</td>
+  <td style="text-align:left"><a href="../tables/trendmicrocasv2-cl.html"><code>TrendMicroCASV2_CL</code></a> <em>(read)</em><br><a href="../tables/trendmicrocas-cl.html"><code>TrendMicroCAS_CL</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -294,6 +364,23 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/trend-micro-cloud-app-security-trendmicrocas-43101d68.html">TrendMicroCAS</a></td>
+  <td style="text-align:left">-</td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-cloud-app-security-trendmicrocas-eff1b646-522e-55ff-b064-75b58f08b3ce-9fc3f06f.html">TrendMicroCAS</a></td>
+  <td style="text-align:left">-</td>
   <td style="text-align:left">-</td>
 </tr>
 </tbody>

@@ -123,7 +123,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (21)
+## Content Items Using This Table (33)
 
 ### Analytic Rules (11)
 
@@ -142,6 +142,24 @@ This table is ingested by the following connectors:
 | [Palo Alto Prisma Cloud - Network ACL allow all outbound traffic](../content/paloaltoprismacloud-palo-alto-prisma-cloud-network-acl-allow-all-outbound-traffic-4264e133-eec2-438f-af85-05e869308f94-116f8f70.md) |  |
 | [Palo Alto Prisma Cloud - Network ACL allow ingress traffic to server administration ports](../content/paloaltoprismacloud-palo-alto-prisma-cloud-network-acl-allow-ingress-traffic-to-server-administration-po-df89f4bf-720e-41c5-a209-15e41e400d35-f7048dd1.md) |  |
 | [Palo Alto Prisma Cloud - Network ACLs Inbound rule to allow All Traffic](../content/paloaltoprismacloud-palo-alto-prisma-cloud-network-acls-inbound-rule-to-allow-all-traffic-6098b34a-1e6b-440a-9e3b-fb4d5944ade1-8af38af1.md) |  |
+
+### Defender Custom Detections (11)
+
+**In solution [PaloAltoPrismaCloud](../solutions/paloaltoprismacloud.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Palo Alto Prisma Cloud - Access keys are not rotated for 90 days](../content/paloaltoprismacloud-palo-alto-prisma-cloud-access-keys-are-not-rotated-for-90-days-xdr-777d4993-31bb-4d45-b949-84f58e09fa2f-e395329d.md) |  |
+| [Palo Alto Prisma Cloud - Anomalous access key usage](../content/paloaltoprismacloud-palo-alto-prisma-cloud-anomalous-access-key-usage-xdr-bd602b90-f7f9-4ae9-bf8c-3672a24deb39-96bb636b.md) |  |
+| [Palo Alto Prisma Cloud - High risk score alert](../content/paloaltoprismacloud-palo-alto-prisma-cloud-high-risk-score-alert-xdr-617b02d8-0f47-4f3c-afed-1926a45e7b28-5365f086.md) |  |
+| [Palo Alto Prisma Cloud - High severity alert opened for several days](../content/paloaltoprismacloud-palo-alto-prisma-cloud-high-severity-alert-opened-for-several-days-xdr-c5bf680f-fa37-47c3-9f38-e839a9b99c05-a1afdcd6.md) |  |
+| [Palo Alto Prisma Cloud - IAM Group with Administrator Access Permissions](../content/paloaltoprismacloud-palo-alto-prisma-cloud-iam-group-with-administrator-access-permissions-xdr-ac76d9c0-17a3-4aaa-a341-48f4c0b1c882-d3b8da9a.md) |  |
+| [Palo Alto Prisma Cloud - Inactive user](../content/paloaltoprismacloud-palo-alto-prisma-cloud-inactive-user-xdr-7f78fa52-9833-41de-b5c5-76e61b8af9c1-7d9f0d35.md) |  |
+| [Palo Alto Prisma Cloud - Maximum risk score alert](../content/paloaltoprismacloud-palo-alto-prisma-cloud-maximum-risk-score-alert-xdr-119a574d-f37a-403a-a67a-4d6f5083d9cf-55bfaf53.md) |  |
+| [Palo Alto Prisma Cloud - Multiple failed logins for user](../content/paloaltoprismacloud-palo-alto-prisma-cloud-multiple-failed-logins-for-user-xdr-4f688252-bf9b-4136-87bf-d540b5be1050-892e0766.md) |  |
+| [Palo Alto Prisma Cloud - Network ACL allow all outbound traffic](../content/paloaltoprismacloud-palo-alto-prisma-cloud-network-acl-allow-all-outbound-traffic-xdr-4264e133-eec2-438f-af85-05e869308f94-da3001b5.md) |  |
+| [Palo Alto Prisma Cloud - Network ACL allow ingress traffic to server administration ports](../content/paloaltoprismacloud-palo-alto-prisma-cloud-network-acl-allow-ingress-traffic-to-server-administratio-xdr-df89f4bf-720e-41c5-a209-15e41e400d35-c531573c.md) |  |
+| [Palo Alto Prisma Cloud - Network ACLs Inbound rule to allow All Traffic](../content/paloaltoprismacloud-palo-alto-prisma-cloud-network-acls-inbound-rule-to-allow-all-traffic-xdr-6098b34a-1e6b-440a-9e3b-fb4d5944ade1-1b501eb5.md) |  |
 
 ### Hunting Queries (9)
 
@@ -166,6 +184,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [PaloAltoPrismaCloudOverview](../content/paloaltoprismacloud-paloaltoprismacloudoverview-8eaa7569.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [PaloAltoPrismaCloud](../solutions/paloaltoprismacloud.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Palo Alto Prisma](../content/paloaltoprismacloud-palo-alto-prisma-369dab60-0e88-5538-91d0-deacbd9f9cdd-825c4bb7.md) |  |
 
 ## Parsers Using This Table (1)
 

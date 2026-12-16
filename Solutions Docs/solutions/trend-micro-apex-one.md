@@ -65,17 +65,19 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md) (dependency), [Common Event Format (CEF) via AMA](../connectors/cefama.md) (dependency), [[Deprecated] Trend Micro Apex One via AMA](../connectors/trendmicroapexoneama.md), [[Deprecated] Trend Micro Apex One via Legacy Agent](../connectors/trendmicroapexone.md) | Analytics, Hunting, Workbooks |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md) (dependency), [Common Event Format (CEF) via AMA](../connectors/cefama.md) (dependency), [[Deprecated] Trend Micro Apex One via AMA](../connectors/trendmicroapexoneama.md), [[Deprecated] Trend Micro Apex One via Legacy Agent](../connectors/trendmicroapexone.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **22 content item(s)**:
+This solution includes **33 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -92,6 +94,21 @@ This solution includes **22 content item(s)**:
 | [ApexOne - Spyware with failed response](../content/trend-micro-apex-one-apexone-spyware-with-failed-response-c92d9fe4-67b6-11ec-90d6-0242ac120003-c437c42d.md) | High | InitialAccess | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 | [ApexOne - Suspicious commandline arguments](../content/trend-micro-apex-one-apexone-suspicious-commandline-arguments-4d7199b2-67b8-11ec-90d6-0242ac120003-ad589883.md) | High | Execution | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 | [ApexOne - Suspicious connections](../content/trend-micro-apex-one-apexone-suspicious-connections-9e3dc038-67b7-11ec-90d6-0242ac120003-1a074d22.md) | High | CommandAndControl | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [ApexOne - Attack Discovery Detection](../content/trend-micro-apex-one-apexone-attack-discovery-detection-xdr-7a3193b8-67b7-11ec-90d6-0242ac120003-4535f51d.md) | 'Detects Attack Discovery Detection events.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [ApexOne - C&C callback events](../content/trend-micro-apex-one-apexone-c&c-callback-events-xdr-1a87cd10-67b7-11ec-90d6-0242ac120003-5b6de37b.md) | 'Detects C&C callback events.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [ApexOne - Commands in Url](../content/trend-micro-apex-one-apexone-commands-in-url-xdr-4a9a5900-67b7-11ec-90d6-0242ac120003-2bb1aa80.md) | 'Detects commands in Url.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [ApexOne - Device access permissions was changed](../content/trend-micro-apex-one-apexone-device-access-permissions-was-changed-xdr-b463b952-67b8-11ec-90d6-0242ac120003-84bc8be9.md) | 'Query shows device access permissions was changed.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [ApexOne - Inbound remote access connection](../content/trend-micro-apex-one-apexone-inbound-remote-access-connection-xdr-6303235a-ee70-42a4-b969-43e7b969b916-a1e3c28a.md) | 'Detects inbound remote access connection.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [ApexOne - Multiple deny or terminate actions on single IP](../content/trend-micro-apex-one-apexone-multiple-deny-or-terminate-actions-on-single-ip-xdr-cd94e078-67b7-11ec-90d6-0242ac120003-1d01f1f0.md) | 'Detects multiple deny or terminate actions on single IP.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [ApexOne - Possible exploit or execute operation](../content/trend-micro-apex-one-apexone-possible-exploit-or-execute-operation-xdr-e289d762-6cc2-11ec-90d6-0242ac120003-c0ed8e05.md) | 'Detects possible exploit or execute operation.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [ApexOne - Spyware with failed response](../content/trend-micro-apex-one-apexone-spyware-with-failed-response-xdr-c92d9fe4-67b6-11ec-90d6-0242ac120003-75e02710.md) | 'Detects spyware with failed response.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [ApexOne - Suspicious commandline arguments](../content/trend-micro-apex-one-apexone-suspicious-commandline-arguments-xdr-4d7199b2-67b8-11ec-90d6-0242ac120003-c2762914.md) | 'Detects suspicious commandline arguments.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [ApexOne - Suspicious connections](../content/trend-micro-apex-one-apexone-suspicious-connections-xdr-9e3dc038-67b7-11ec-90d6-0242ac120003-95437c66.md) | 'Detects suspicious connections.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Hunting Queries
 
@@ -113,6 +130,12 @@ This solution includes **22 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [TrendMicroApexOne](../content/trend-micro-apex-one-trendmicroapexone-36972fb3.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Trend Micro Apex One](../content/trend-micro-apex-one-trend-micro-apex-one-1b56f9f7-a69e-53e9-84fd-ca375b1fabd1-8981d2cc.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Parsers
 

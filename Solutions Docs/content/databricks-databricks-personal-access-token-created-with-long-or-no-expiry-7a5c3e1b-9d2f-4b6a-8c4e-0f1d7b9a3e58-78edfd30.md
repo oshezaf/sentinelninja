@@ -21,6 +21,17 @@ Detects a Databricks personal access token being created with a lifetime longer 
 | **Required Connectors** | [DatabricksAuditLogs](../connectors/databricksauditlogs.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Databricks/Analytic%20Rules/DatabricksTokenCreatedWithLongOrNoExpiry.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

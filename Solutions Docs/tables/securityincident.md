@@ -70,7 +70,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [SecurityIncident Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/securityincident)
 
-## Solutions (39)
+## Solutions (40)
 
 This table is used by the following solutions:
 
@@ -99,6 +99,7 @@ This table is used by the following solutions:
 - [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md)
 - [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md)
 - [NISTSP80053](../solutions/nistsp80053.md)
+- [Recorded Future](../solutions/recorded-future.md)
 - [ReversingLabs](../solutions/reversinglabs.md)
 - [SOC Handbook](../solutions/soc-handbook.md)
 - [SOC-Process-Framework](../solutions/soc-process-framework.md)
@@ -116,7 +117,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (78)
+## Content Items Using This Table (100)
 
 ### Analytic Rules (4)
 
@@ -153,7 +154,7 @@ This table is used by the following solutions:
 |:-------------|
 | [SOCRadar Incident Correlation](../content/socradar-socradar-incident-correlation-3a665ce4-b824-4a79-861b-c9f80ab4daba-143cdc23.md) |
 
-### Workbooks (64)
+### Workbooks (69)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
 
@@ -306,6 +307,13 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [NISTSP80053](../content/nistsp80053-nistsp80053-1f654213.md) |  |
 
+**In solution [Recorded Future](../solutions/recorded-future.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [RecordedFutureMalwareThreatHunting](../content/recorded-future-recordedfuturemalwarethreathunting-8c8ddaa1.md) |  |
+| [RecordedFutureThreatActorHunting](../content/recorded-future-recordedfuturethreatactorhunting-26a6d59e.md) |  |
+
 **In solution [ReversingLabs](../solutions/reversinglabs.md):** `Comments !contains "Comment created from playbook"`
 
 | Workbook |
@@ -328,12 +336,15 @@ This table is used by the following solutions:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
+| [SOCIRPlanning](../content/soc-process-framework-socirplanning-18961eff.md) |  |
 | [SOCProcessFramework](../content/soc-process-framework-socprocessframework-5c770df0.md) |  |
+| [UpdateSOCMaturityScore](../content/soc-process-framework-updatesocmaturityscore-d96c410d.md) |  |
 
 **In solution [SentinelSOARessentials](../solutions/sentinelsoaressentials.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
+| [AutomationHealth](../content/sentinelsoaressentials-automationhealth-09dce6f5.md) |  |
 | [IncidentTasksWorkbook](../content/sentinelsoaressentials-incidenttasksworkbook-37a89581.md) | `Owner == "Unassigned"`<br>`Owner != "Unassigned"`<br>`Tasks != "[]"` |
 | [SecurityOperationsEfficiency](../content/sentinelsoaressentials-securityoperationsefficiency-4e91f3d3.md) | `ModifiedBy !in "Alert Grouping,Fusion,Incident created from alert"` |
 
@@ -409,37 +420,132 @@ This table is used by the following solutions:
 | [User_Analytics_Workbook](../content/github-only-user-analytics-workbook-b95f3e5a.md) |  |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
 
-## Selection Criteria Summary (19 criteria, 20 total references)
+### Defender Workbooks (17)
 
-References by type: 0 connectors, 20 content items, 0 ASIM parsers, 0 other parsers.
+**In solution [Azure Key Vault](../solutions/azure-key-vault.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Azure Key Vault Security](../content/azure-key-vault-azure-key-vault-security-ee5fd11b-dc37-50a1-a63d-5a9428fc20f0-31d125e6.md) |  |
+
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
+
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):** `Classification in "BenignPositive,FalsePositive,TruePositive,Undetermined"`<br>`Severity == "High"`<br>`Title contains "PII"`<br>`Title contains "USB"`<br>`Title contains "access"`<br>`Title contains "account"`<br>`Title contains "backdoor"`<br>`Title contains "beacon"`<br>`Title contains "brute"`<br>`Title contains "c2"`<br>`Title contains "confidential"`<br>`Title contains "cred"`<br>`Title contains "data"`<br>`Title contains "deny"`<br>`Title contains "drive"`<br>`Title contains "execution"`<br>`Title contains "exfil"`<br>`Title contains "exploit"`<br>`Title contains "file"`<br>`Title contains "intellectual"`<br>`Title contains "leak"`<br>`Title contains "logon"`<br>`Title contains "loss"`<br>`Title contains "media"`<br>`Title contains "removable"`<br>`Title contains "restricted"`<br>`Title contains "sensitive"`<br>`Title contains "shared"`<br>`Title contains "sign"`<br>`Title contains "software"`<br>`Title contains "spill"`<br>`Title contains "storage"`<br>`Title contains "test"`<br>`Title contains "tool"`<br>`Title contains "trojan"`<br>`Title contains "usb"`<br>`Title contains "virus"`<br>`Title contains "ware"`
+
+| Content Item |
+|:-------------|
+| [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |
+
+**In solution [DORA Compliance](../solutions/dora-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [DORA Compliance Workbook (Preview)](../content/dora-compliance-dora-compliance-workbook-preview-ee40cbe9-c36a-5a73-80a2-5dadefae5d03-93d521be.md) |  |
+
+**In solution [DPDP Compliance](../solutions/dpdp-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Digital Personal Data Protection (DPDP) Compliance (Preview)](../content/dpdp-compliance-digital-personal-data-protection-dpdp-compliance-preview-0cdcebee-a4a4-5aa2-b643-48c9265b188c-80160709.md) |  |
+
+**In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [GDPR Compliance And Data Security (Preview)](../content/gdpr-compliance-&-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.md) |  |
+
+**In solution [HIPAA Compliance](../solutions/hipaa-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [HIPAA Compliance Workbook (Preview)](../content/hipaa-compliance-hipaa-compliance-workbook-preview-30cac020-0a57-5d5b-abeb-282bc1b66a9d-2108bec2.md) |  |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
+
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `Classification == "TruePositive"`
+
+| Content Item |
+|:-------------|
+| [Microsoft Defender for Office 365 Detections and Insights](../content/microsoft-defender-xdr-microsoft-defender-for-office-365-detections-and-insights-e39952df-ba60-50cf-80f6-76f7a2ebf57c-6e21dedc.md) |
+
+**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Insider Risk Management](../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.md) |  |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |  |
+
+**In solution [SentinelSOARessentials](../solutions/sentinelsoaressentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Automation health](../content/sentinelsoaressentials-automation-health-08ca7ffc-dcee-5754-9257-0f267d99ff02-7b24e03a.md) |  |
+| [Incident Tasks Workbook](../content/sentinelsoaressentials-incident-tasks-workbook-8c6c41b0-1c44-59fa-87ce-be87def92069-2f68f0a7.md) |  |
+| [Security Operations Efficiency](../content/sentinelsoaressentials-security-operations-efficiency-0e463800-898b-56a8-bc5d-5e130875634b-73547077.md) | `ModifiedBy !in "Alert Grouping,Fusion,Incident created from alert"` |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Threat Intelligence](../content/threat-intelligence-new-threat-intelligence-95ed1b54-3b77-50d2-931c-ec25a70092ba-effb3eca.md) |  |
+
+**In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Dynamic Threat Modeling Response](../content/threatanalysis&response-dynamic-threat-modeling-response-10651302-bb47-53a9-a6d8-ad6134d83582-5ac6388b.md) |  |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):** `AdditionalData contains "Microsoft Defender for Endpoint"`
+
+| Content Item |
+|:-------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |
+
+## Selection Criteria Summary (19 criteria, 24 total references)
+
+References by type: 0 connectors, 24 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `ModifiedBy !in "Alert Grouping,Fusion,Incident created from alert"` | - | 2 | - | - | **2** |
+| `ModifiedBy !in "Alert Grouping,Fusion,Incident created from alert"` | - | 3 | - | - | **3** |
+| `Classification in "BenignPositive,FalsePositive,TruePositive,Undetermined"`<br>`Severity == "High"`<br>`Title contains "PII"`<br>`Title contains "USB"`<br>`Title contains "access"`<br>`Title contains "account"`<br>`Title contains "backdoor"`<br>`Title contains "beacon"`<br>`Title contains "brute"`<br>`Title contains "c2"`<br>`Title contains "confidential"`<br>`Title contains "cred"`<br>`Title contains "data"`<br>`Title contains "deny"`<br>`Title contains "drive"`<br>`Title contains "execution"`<br>`Title contains "exfil"`<br>`Title contains "exploit"`<br>`Title contains "file"`<br>`Title contains "intellectual"`<br>`Title contains "leak"`<br>`Title contains "logon"`<br>`Title contains "loss"`<br>`Title contains "media"`<br>`Title contains "removable"`<br>`Title contains "restricted"`<br>`Title contains "sensitive"`<br>`Title contains "shared"`<br>`Title contains "sign"`<br>`Title contains "software"`<br>`Title contains "spill"`<br>`Title contains "storage"`<br>`Title contains "test"`<br>`Title contains "tool"`<br>`Title contains "trojan"`<br>`Title contains "usb"`<br>`Title contains "virus"`<br>`Title contains "ware"` | - | 2 | - | - | **2** |
+| `Classification == "TruePositive"` | - | 2 | - | - | **2** |
+| `AdditionalData contains "Microsoft Defender for Endpoint"` | - | 2 | - | - | **2** |
 | `Labels has "SOCRadar"`<br>`Labels has "Synced"` | - | 1 | - | - | **1** |
 | `Title has_any "travel"` | - | 1 | - | - | **1** |
 | `Labels has "SOCRadar"` | - | 1 | - | - | **1** |
 | `Severity == "High"`<br>`Title !contains "URL"`<br>`Title !contains "net"`<br>`Title !contains "normalization"`<br>`Title !contains "web"`<br>`Title contains "AAD"`<br>`Title contains "Account"`<br>`Title contains "Identity"`<br>`Title contains "Login"`<br>`Title contains "Sign"`<br>`Title contains "User"`<br>`Title contains "WAF"`<br>`Title contains "access"`<br>`Title contains "anti"`<br>`Title contains "app"`<br>`Title contains "auth"`<br>`Title contains "cert"`<br>`Title contains "certificate"`<br>`Title contains "cred"`<br>`Title contains "data"`<br>`Title contains "dns"`<br>`Title contains "dos"`<br>`Title contains "exploit"`<br>`Title contains "impersonate"`<br>`Title contains "inject"`<br>`Title contains "intrusion"`<br>`Title contains "key"`<br>`Title contains "mal"`<br>`Title contains "mining"`<br>`Title contains "password"`<br>`Title contains "program"`<br>`Title contains "secret"`<br>`Title contains "sensitive"`<br>`Title contains "service principal"`<br>`Title contains "tool"`<br>`Title contains "travel"`<br>`Title contains "virus"`<br>`Title contains "ware"`<br>`Title contains "worm"` | - | 1 | - | - | **1** |
 | `ModifiedBy contains "playbook - censys"` | - | 1 | - | - | **1** |
-| `Classification in "BenignPositive,FalsePositive,TruePositive,Undetermined"`<br>`Severity == "High"`<br>`Title contains "PII"`<br>`Title contains "USB"`<br>`Title contains "access"`<br>`Title contains "account"`<br>`Title contains "backdoor"`<br>`Title contains "beacon"`<br>`Title contains "brute"`<br>`Title contains "c2"`<br>`Title contains "confidential"`<br>`Title contains "cred"`<br>`Title contains "data"`<br>`Title contains "deny"`<br>`Title contains "drive"`<br>`Title contains "execution"`<br>`Title contains "exfil"`<br>`Title contains "exploit"`<br>`Title contains "file"`<br>`Title contains "intellectual"`<br>`Title contains "leak"`<br>`Title contains "logon"`<br>`Title contains "loss"`<br>`Title contains "media"`<br>`Title contains "removable"`<br>`Title contains "restricted"`<br>`Title contains "sensitive"`<br>`Title contains "shared"`<br>`Title contains "sign"`<br>`Title contains "software"`<br>`Title contains "spill"`<br>`Title contains "storage"`<br>`Title contains "test"`<br>`Title contains "tool"`<br>`Title contains "trojan"`<br>`Title contains "usb"`<br>`Title contains "virus"`<br>`Title contains "ware"` | - | 1 | - | - | **1** |
 | `Classification in "BenignPositive,FalsePositive,TruePositive"`<br>`Classification !in "TruePositive,BenignPositive,FalsePositive"`<br>`Title has_any "travel"`<br>`Title startswith "VH LAB"`<br>`Title startswith "VH TEST"` | - | 1 | - | - | **1** |
 | `Title has "Infoblox - IQ for TD Insight"` | - | 1 | - | - | **1** |
 | `AdditionalData contains "T0801"`<br>`AdditionalData contains "T0803"`<br>`AdditionalData contains "T0806"`<br>`AdditionalData contains "T0807"`<br>`AdditionalData contains "T0809"`<br>`AdditionalData contains "T0811"`<br>`AdditionalData contains "T0814"`<br>`AdditionalData contains "T0816"`<br>`AdditionalData contains "T0817"`<br>`AdditionalData contains "T0821"`<br>`AdditionalData contains "T0822"`<br>`AdditionalData contains "T0826"`<br>`AdditionalData contains "T0828"`<br>`AdditionalData contains "T0831"`<br>`AdditionalData contains "T0836"`<br>`AdditionalData contains "T0838"`<br>`AdditionalData contains "T0839"`<br>`AdditionalData contains "T0842"`<br>`AdditionalData contains "T0843"`<br>`AdditionalData contains "T0845"`<br>`AdditionalData contains "T0846"`<br>`AdditionalData contains "T0847"`<br>`AdditionalData contains "T0848"`<br>`AdditionalData contains "T0849"`<br>`AdditionalData contains "T0851"`<br>`AdditionalData contains "T0855"`<br>`AdditionalData contains "T0857"`<br>`AdditionalData contains "T0858"`<br>`AdditionalData contains "T0859"`<br>`AdditionalData contains "T0861"`<br>`AdditionalData contains "T0863"`<br>`AdditionalData contains "T0865"`<br>`AdditionalData contains "T0866"`<br>`AdditionalData contains "T0867"`<br>`AdditionalData contains "T0869"`<br>`AdditionalData contains "T0871"`<br>`AdditionalData contains "T0874"`<br>`AdditionalData contains "T0874T0812"`<br>`AdditionalData contains "T0881"`<br>`AdditionalData contains "T0882"`<br>`AdditionalData contains "T0883"`<br>`AdditionalData contains "T0884"`<br>`AdditionalData contains "T0885"`<br>`AdditionalData contains "T0886"`<br>`AdditionalData contains "T0889"`<br>`Severity in "High,Low,Medium"`<br>`Title contains "(MDIoT)"` | - | 1 | - | - | **1** |
 | `Classification in "BenignPositive,FalsePositive,TruePositive"`<br>`Classification has "IOC"`<br>`Classification has "IOPA"`<br>`Title !has "not blocked within"`<br>`Title !startswith "Malanta feed:"`<br>`Title has "Malanta"`<br>`Title startswith "Malanta"` | - | 1 | - | - | **1** |
 | `Severity in "High,Informational,Low,Medium"` | - | 1 | - | - | **1** |
-| `Classification == "TruePositive"` | - | 1 | - | - | **1** |
 | `Comments !contains "Comment created from playbook"` | - | 1 | - | - | **1** |
 | `Owner == "Unassigned"`<br>`Owner != "Unassigned"`<br>`Tasks != "[]"` | - | 1 | - | - | **1** |
 | `ModifiedBy != "Incident created from alert"` | - | 1 | - | - | **1** |
 | `SourceSystem startswith "ThreatConnect-"` | - | 1 | - | - | **1** |
 | `Title contains "Critical"`<br>`Title contains "IPS"`<br>`Title contains "adopted"`<br>`Title contains "data connector"`<br>`Title contains "log shipping"`<br>`Title startswith "UniFi Site Manager"` | - | 1 | - | - | **1** |
-| `AdditionalData contains "Microsoft Defender for Endpoint"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **20** | **0** | **0** | **20** |
+| **Total** | **0** | **24** | **0** | **0** | **24** |
 
 ### AdditionalData
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `contains Microsoft Defender for Endpoint` | - | 2 | - | - | **2** |
 | `contains T0801` | - | 1 | - | - | **1** |
 | `contains T0803` | - | 1 | - | - | **1** |
 | `contains T0806` | - | 1 | - | - | **1** |
@@ -485,16 +591,15 @@ References by type: 0 connectors, 20 content items, 0 ASIM parsers, 0 other pars
 | `contains T0885` | - | 1 | - | - | **1** |
 | `contains T0886` | - | 1 | - | - | **1** |
 | `contains T0889` | - | 1 | - | - | **1** |
-| `contains Microsoft Defender for Endpoint` | - | 1 | - | - | **1** |
 
 ### Classification
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `TruePositive` | - | 4 | - | - | **4** |
-| `BenignPositive` | - | 3 | - | - | **3** |
-| `FalsePositive` | - | 3 | - | - | **3** |
-| `Undetermined` | - | 1 | - | - | **1** |
+| `TruePositive` | - | 6 | - | - | **6** |
+| `BenignPositive` | - | 4 | - | - | **4** |
+| `FalsePositive` | - | 4 | - | - | **4** |
+| `Undetermined` | - | 2 | - | - | **2** |
 | `!= TruePositive` | - | 1 | - | - | **1** |
 | `!= BenignPositive` | - | 1 | - | - | **1** |
 | `!= FalsePositive` | - | 1 | - | - | **1** |
@@ -518,9 +623,9 @@ References by type: 0 connectors, 20 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!= Incident created from alert` | - | 3 | - | - | **3** |
-| `!= Alert Grouping` | - | 2 | - | - | **2** |
-| `!= Fusion` | - | 2 | - | - | **2** |
+| `!= Incident created from alert` | - | 4 | - | - | **4** |
+| `!= Alert Grouping` | - | 3 | - | - | **3** |
+| `!= Fusion` | - | 3 | - | - | **3** |
 | `contains playbook - censys` | - | 1 | - | - | **1** |
 
 ### Owner
@@ -534,7 +639,7 @@ References by type: 0 connectors, 20 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `High` | - | 4 | - | - | **4** |
+| `High` | - | 5 | - | - | **5** |
 | `Low` | - | 2 | - | - | **2** |
 | `Medium` | - | 2 | - | - | **2** |
 | `Informational` | - | 1 | - | - | **1** |
@@ -555,15 +660,43 @@ References by type: 0 connectors, 20 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `contains access` | - | 3 | - | - | **3** |
+| `contains cred` | - | 3 | - | - | **3** |
+| `contains data` | - | 3 | - | - | **3** |
+| `contains exploit` | - | 3 | - | - | **3** |
+| `contains sensitive` | - | 3 | - | - | **3** |
+| `contains tool` | - | 3 | - | - | **3** |
+| `contains virus` | - | 3 | - | - | **3** |
+| `contains ware` | - | 3 | - | - | **3** |
 | `has_any travel` | - | 2 | - | - | **2** |
-| `contains access` | - | 2 | - | - | **2** |
-| `contains cred` | - | 2 | - | - | **2** |
-| `contains data` | - | 2 | - | - | **2** |
-| `contains exploit` | - | 2 | - | - | **2** |
-| `contains sensitive` | - | 2 | - | - | **2** |
-| `contains tool` | - | 2 | - | - | **2** |
-| `contains virus` | - | 2 | - | - | **2** |
-| `contains ware` | - | 2 | - | - | **2** |
+| `contains PII` | - | 2 | - | - | **2** |
+| `contains USB` | - | 2 | - | - | **2** |
+| `contains account` | - | 2 | - | - | **2** |
+| `contains backdoor` | - | 2 | - | - | **2** |
+| `contains beacon` | - | 2 | - | - | **2** |
+| `contains brute` | - | 2 | - | - | **2** |
+| `contains c2` | - | 2 | - | - | **2** |
+| `contains confidential` | - | 2 | - | - | **2** |
+| `contains deny` | - | 2 | - | - | **2** |
+| `contains drive` | - | 2 | - | - | **2** |
+| `contains execution` | - | 2 | - | - | **2** |
+| `contains exfil` | - | 2 | - | - | **2** |
+| `contains file` | - | 2 | - | - | **2** |
+| `contains intellectual` | - | 2 | - | - | **2** |
+| `contains leak` | - | 2 | - | - | **2** |
+| `contains logon` | - | 2 | - | - | **2** |
+| `contains loss` | - | 2 | - | - | **2** |
+| `contains media` | - | 2 | - | - | **2** |
+| `contains removable` | - | 2 | - | - | **2** |
+| `contains restricted` | - | 2 | - | - | **2** |
+| `contains shared` | - | 2 | - | - | **2** |
+| `contains sign` | - | 2 | - | - | **2** |
+| `contains software` | - | 2 | - | - | **2** |
+| `contains spill` | - | 2 | - | - | **2** |
+| `contains storage` | - | 2 | - | - | **2** |
+| `contains test` | - | 2 | - | - | **2** |
+| `contains trojan` | - | 2 | - | - | **2** |
+| `contains usb` | - | 2 | - | - | **2** |
 | `!contains URL` | - | 1 | - | - | **1** |
 | `!contains net` | - | 1 | - | - | **1** |
 | `!contains normalization` | - | 1 | - | - | **1** |
@@ -594,34 +727,6 @@ References by type: 0 connectors, 20 content items, 0 ASIM parsers, 0 other pars
 | `contains service principal` | - | 1 | - | - | **1** |
 | `contains travel` | - | 1 | - | - | **1** |
 | `contains worm` | - | 1 | - | - | **1** |
-| `contains PII` | - | 1 | - | - | **1** |
-| `contains USB` | - | 1 | - | - | **1** |
-| `contains account` | - | 1 | - | - | **1** |
-| `contains backdoor` | - | 1 | - | - | **1** |
-| `contains beacon` | - | 1 | - | - | **1** |
-| `contains brute` | - | 1 | - | - | **1** |
-| `contains c2` | - | 1 | - | - | **1** |
-| `contains confidential` | - | 1 | - | - | **1** |
-| `contains deny` | - | 1 | - | - | **1** |
-| `contains drive` | - | 1 | - | - | **1** |
-| `contains execution` | - | 1 | - | - | **1** |
-| `contains exfil` | - | 1 | - | - | **1** |
-| `contains file` | - | 1 | - | - | **1** |
-| `contains intellectual` | - | 1 | - | - | **1** |
-| `contains leak` | - | 1 | - | - | **1** |
-| `contains logon` | - | 1 | - | - | **1** |
-| `contains loss` | - | 1 | - | - | **1** |
-| `contains media` | - | 1 | - | - | **1** |
-| `contains removable` | - | 1 | - | - | **1** |
-| `contains restricted` | - | 1 | - | - | **1** |
-| `contains shared` | - | 1 | - | - | **1** |
-| `contains sign` | - | 1 | - | - | **1** |
-| `contains software` | - | 1 | - | - | **1** |
-| `contains spill` | - | 1 | - | - | **1** |
-| `contains storage` | - | 1 | - | - | **1** |
-| `contains test` | - | 1 | - | - | **1** |
-| `contains trojan` | - | 1 | - | - | **1** |
-| `contains usb` | - | 1 | - | - | **1** |
 | `startswith VH LAB` | - | 1 | - | - | **1** |
 | `startswith VH TEST` | - | 1 | - | - | **1** |
 | `has Infoblox - IQ for TD Insight` | - | 1 | - | - | **1** |

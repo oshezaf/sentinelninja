@@ -12,6 +12,17 @@
 | **Solution** | [Global Secure Access](../solutions/global-secure-access.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Global%20Secure%20Access/Workbooks/GSAM365EnrichedEvents.json) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:
@@ -21,7 +32,6 @@ This content item queries data from the following tables:
 | [`EnrichedMicrosoft365AuditLogs`](../tables/enrichedmicrosoft365auditlogs.md) | `Workload in "Exchange,Other,SharePoint,Teams"` | ✓ | ✗ | ✓ |
 | [`NetworkAccessTraffic`](../tables/networkaccesstraffic.md) | `TrafficType in "entra,microsoft365"` | ✓ | ✗ | ✓ |
 | [`OfficeActivity`](../tables/officeactivity.md) | `OfficeWorkload in "Exchange,OneDrive,SPO/OneDrive,SharePoint,Teams"` | ✓ | ✗ | ✓ |
-| [`Operation`](../tables/operation.md) |  | ✗ | ✗ | ✗ |
 
 ---
 

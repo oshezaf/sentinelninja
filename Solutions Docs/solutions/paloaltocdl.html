@@ -128,12 +128,12 @@
 <tr>
   <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
   <td><a href="../connectors/cef.html">Common Event Format (CEF)</a> (dependency), <a href="../connectors/cefama.html">Common Event Format (CEF) via AMA</a> (dependency), <a href="../connectors/paloaltocdlama.html">[Deprecated] Palo Alto Networks Cortex Data Lake (CDL) via AMA</a>, <a href="../connectors/paloaltocdl.html">[Deprecated] Palo Alto Networks Cortex Data Lake (CDL) via Legacy Agent</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>22 content item(s)</strong>:</p>
+<p>This solution includes <strong>33 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -147,11 +147,19 @@
   <td style="text-align:left">10</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">10</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -233,6 +241,68 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/paloaltocdl-paloalto-dropping-or-denying-session-with-traffic-xdr-ba663b74-51f4-11ec-bf63-0242ac130002-8c9f8d2b.html">PaloAlto - Dropping or denying session with traffic</a></td>
+  <td style="text-align:left">'Detects dropping or denying session with traffic.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/paloaltocdl-paloalto-file-type-changed-xdr-9150ad68-51c8-11ec-bf63-0242ac130002-79e4194e.html">PaloAlto - File type changed</a></td>
+  <td style="text-align:left">'Detects when file type changed.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/paloaltocdl-paloalto-forbidden-countries-xdr-9fcc7734-4d1b-11ec-81d3-0242ac130003-03d37511.html">PaloAlto - Forbidden countries</a></td>
+  <td style="text-align:left">'Detects suspicious connections from forbidden countries.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/paloaltocdl-paloalto-inbound-connection-to-high-risk-ports-xdr-b2dd2dac-51c9-11ec-bf63-0242ac130002-7ec0ecfe.html">PaloAlto - Inbound connection to high risk ports</a></td>
+  <td style="text-align:left">'Detects inbound connection to high risk ports.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/paloaltocdl-paloalto-mac-address-conflict-xdr-976d2eee-51cb-11ec-bf63-0242ac130002-5d08ce59.html">PaloAlto - MAC address conflict</a></td>
+  <td style="text-align:left">'Detects several users with the same MAC address.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/paloaltocdl-paloalto-possible-attack-without-response-xdr-b6d54840-51d3-11ec-bf63-0242ac130002-d9cfb240.html">PaloAlto - Possible attack without response</a></td>
+  <td style="text-align:left">'Detects possible attack without response.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/paloaltocdl-paloalto-possible-flooding-xdr-feb185cc-51f4-11ec-bf63-0242ac130002-fba6902f.html">PaloAlto - Possible flooding</a></td>
+  <td style="text-align:left">'Detects possible flooding.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/paloaltocdl-paloalto-possible-port-scan-xdr-3575a9c0-51c9-11ec-bf63-0242ac130002-6eb63667.html">PaloAlto - Possible port scan</a></td>
+  <td style="text-align:left">'Detects possible port scan.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/paloaltocdl-paloalto-put-and-post-method-request-in-high-risk-file-type-xdr-f12e9d10-51ca-11ec-bf63-0242ac130002-0aaa6a94.html">PaloAlto - Put and post method request in high risk file type</a></td>
+  <td style="text-align:left">'Detects put and post method request in high risk file type.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/paloaltocdl-paloalto-user-privileges-was-changed-xdr-38f9e010-51ca-11ec-bf63-0242ac130002-9bc7d0ce.html">PaloAlto - User privileges was changed</a></td>
+  <td style="text-align:left">'Detects changing of user privileges.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -307,6 +377,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/paloaltocdl-paloaltocdl-00280c2a.html">PaloAltoCDL</a></td>
   <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/paloaltocdl-palo-alto-networks-cortex-data-lake-773946da-4934-5692-a92c-77d1e11edd2a-90cf064c.html">Palo Alto Networks Cortex Data Lake</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

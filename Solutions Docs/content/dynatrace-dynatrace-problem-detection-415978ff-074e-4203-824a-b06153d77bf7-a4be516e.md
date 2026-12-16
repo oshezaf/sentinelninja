@@ -21,6 +21,17 @@ Detect application & infrastructure problems in your environment
 | **Required Connectors** | [DynatraceProblems](../connectors/dynatraceproblems.md), [DynatraceProblemsCCPDefinition](../connectors/dynatraceproblemsccpdefinition.md), [DTProblemsV3CCPDefinition](../connectors/dtproblemsv3ccpdefinition.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Dynatrace/Analytic%20Rules/Dynatrace_ProblemDetection.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

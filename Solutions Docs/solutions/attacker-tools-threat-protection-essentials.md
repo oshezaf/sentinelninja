@@ -63,20 +63,21 @@ This solution queries **6 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`DeviceProcessEvents`](../tables/deviceprocessevents.md) | Analytics |
+| [`DeviceProcessEvents`](../tables/deviceprocessevents.md) | Analytics, Custom Detection |
 | [`DnsEvents`](../tables/dnsevents.md) | Hunting |
-| [`Event`](../tables/event.md) | Analytics |
-| [`SecurityEvent`](../tables/securityevent.md) | Analytics, Hunting |
+| [`Event`](../tables/event.md) | Analytics, Custom Detection |
+| [`SecurityEvent`](../tables/securityevent.md) | Analytics, Custom Detection, Hunting |
 | [`VMConnection`](../tables/vmconnection.md) | Hunting |
-| [`WindowsEvent`](../tables/windowsevent.md) | Analytics, Hunting |
+| [`WindowsEvent`](../tables/windowsevent.md) | Analytics, Custom Detection, Hunting |
 
 ## Content Items
 
-This solution includes **7 content item(s)**:
+This solution includes **12 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 5 |
+| Custom Detection | 5 |
 | Hunting Queries | 2 |
 
 ### Analytic Rules
@@ -88,6 +89,16 @@ This solution includes **7 content item(s)**:
 | [PowerShell Encoded Command Execution (Living off the Land)](../content/attacker-tools-threat-protection-essentials-powershell-encoded-command-execution-living-off-the-land-7b2f4d1a-9c3e-4f72-8b1d-3e6a9f2c4b8d-1e416822.md) | Medium | Execution, DefenseEvasion | [`DeviceProcessEvents`](../tables/deviceprocessevents.md)<br>[`SecurityEvent`](../tables/securityevent.md) |
 | [Powershell Empire Cmdlets Executed in Command Line](../content/attacker-tools-threat-protection-essentials-powershell-empire-cmdlets-executed-in-command-line-ef88eb96-861c-43a0-ab16-f3835a97c928-001fa98c.md) | Medium | Collection, CommandAndControl, CredentialAccess, DefenseEvasion, Discovery, Execution, Exfiltration, LateralMovement, Persistence, PrivilegeEscalation | [`SecurityEvent`](../tables/securityevent.md)<br>[`WindowsEvent`](../tables/windowsevent.md) |
 | [Probable AdFind Recon Tool Usage](../content/attacker-tools-threat-protection-essentials-probable-adfind-recon-tool-usage-c63ae777-d5e0-4113-8c9a-c2c9d3d09fcd-3713de66.md) | High | Discovery | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Credential Dumping Tools - File Artifacts](../content/attacker-tools-threat-protection-essentials-credential-dumping-tools-file-artifacts-xdr-32ffb19e-8ed8-40ed-87a0-1adb4746b7c4-83a03b8b.md) | 'This query detects the creation of credential dumping tools files. Several credential dumping tools... | [`Event`](../tables/event.md) *(read)* |
+| [Credential Dumping Tools - Service Installation](../content/attacker-tools-threat-protection-essentials-credential-dumping-tools-service-installation-xdr-4ebbb5c2-8802-11ec-a8a3-0242ac120002-b3f3ffc1.md) | 'This query detects the installation of a Windows service that contains artifacts from credential du... | [`Event`](../tables/event.md) *(read)* |
+| [PowerShell Encoded Command Execution (Living off the Land)](../content/attacker-tools-threat-protection-essentials-powershell-encoded-command-execution-living-off-the-land-xdr-7b2f4d1a-9c3e-4f72-8b1d-3e6a9f2c4b8d-ae0e5a12.md) | Detects PowerShell or pwsh.exe launched with encoded command flags (-EncodedCommand, -enc, -ec, -enc... | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Powershell Empire Cmdlets Executed in Command Line](../content/attacker-tools-threat-protection-essentials-powershell-empire-cmdlets-executed-in-command-line-xdr-ef88eb96-861c-43a0-ab16-f3835a97c928-8c4d141c.md) | 'This query identifies use of PowerShell Empire's cmdlets within the command line data of the PowerS... | [`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`WindowsEvent`](../tables/windowsevent.md) *(read)* |
+| [Probable AdFind Recon Tool Usage](../content/attacker-tools-threat-protection-essentials-probable-adfind-recon-tool-usage-xdr-c63ae777-d5e0-4113-8c9a-c2c9d3d09fcd-69556c1a.md) | 'This query identifies the host and account that executed AdFind, by hash and filename, in addition ... | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) *(read)* |
 
 ### Hunting Queries
 

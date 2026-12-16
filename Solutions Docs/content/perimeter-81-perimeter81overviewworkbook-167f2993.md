@@ -12,13 +12,16 @@
 | **Solution** | [Perimeter 81](../solutions/perimeter-81.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Perimeter%2081/Workbooks/Perimeter81OverviewWorkbook.json) |
 
-## Tables Used
+## Evidence State
 
-This content item queries data from the following tables:
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
 
-| Table | Transformations | Ingestion API | Lake-Only |
-|:------|:---------------:|:-------------:|:---------:|
-| [`Perimeter81_CL`](../tables/perimeter81-cl.md) 🔶 | ✗ | ✓ | ✗ |
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
 
 ---
 

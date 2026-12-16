@@ -62,17 +62,19 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Infoblox NIOS](../connectors/infobloxnios.md) | Analytics, Workbooks |
+| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Infoblox NIOS](../connectors/infobloxnios.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **26 content item(s)**:
+This solution includes **29 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Parsers | 22 |
 | Analytic Rules | 2 |
+| Custom Detection | 2 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Watchlists | 1 |
 
 ### Analytic Rules
@@ -82,11 +84,24 @@ This solution includes **26 content item(s)**:
 | [Excessive NXDOMAIN DNS Queries](../content/infoblox-nios-excessive-nxdomain-dns-queries-b8266f81-2715-41a6-9062-42486cbc9c73-d5682e5d.md) | Medium | CommandAndControl | [`Syslog`](../tables/syslog.md) |
 | [Potential DHCP Starvation Attack](../content/infoblox-nios-potential-dhcp-starvation-attack-57e56fc9-417a-4f41-a579-5475aea7b8ce-acc426ab.md) | Medium | InitialAccess | [`Syslog`](../tables/syslog.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Excessive NXDOMAIN DNS Queries](../content/infoblox-nios-excessive-nxdomain-dns-queries-xdr-b8266f81-2715-41a6-9062-42486cbc9c73-19a1b193.md) | 'This creates an incident in the event a client generates excessive amounts of DNS queries for non-e... | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Potential DHCP Starvation Attack](../content/infoblox-nios-potential-dhcp-starvation-attack-xdr-57e56fc9-417a-4f41-a579-5475aea7b8ce-1b6fef02.md) | 'This creates an incident in the event that an excessive amount of DHCPREQUEST have been recieved by... | [`Syslog`](../tables/syslog.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [Infoblox-Workbook-V2](../content/infoblox-nios-infoblox-workbook-v2-a1f70727.md) | [`Syslog`](../tables/syslog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Infoblox NIOS](../content/infoblox-nios-infoblox-nios-967bfc74-0327-5a79-9397-a47b47c34dc8-85b33eba.md) | - | [`Syslog`](../tables/syslog.md) *(read)* |
 
 ### Parsers
 

@@ -14,6 +14,17 @@ This playbook will add an attacker's source IP address to Microsoft Sentinel Thr
 | **Solution** | [Dynatrace](../solutions/dynatrace.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Dynatrace/Playbooks/Add_DynatraceApplicationSecurityAttackSourceIpSTIXThreatIntelligence/azuredeploy.json) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Logic App Connectors
 
 This playbook uses **4** Logic App connectors / built-in actions:

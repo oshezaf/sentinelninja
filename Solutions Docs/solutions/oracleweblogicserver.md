@@ -72,7 +72,7 @@ This solution uses **16 table(s)**:
 | [`MarkLogicAudit_CL`](../tables/marklogicaudit-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`MongoDBAudit_CL`](../tables/mongodbaudit-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`NGINX_CL`](../tables/nginx-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
-| [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency), [[Deprecated] Oracle WebLogic Server](../connectors/oracleweblogicserver.md) | Analytics, Hunting, Workbooks |
+| [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency), [[Deprecated] Oracle WebLogic Server](../connectors/oracleweblogicserver.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 | [`PostgreSQL_CL`](../tables/postgresql-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`SecurityBridgeLogs_CL`](../tables/securitybridgelogs-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`SquidProxy_CL`](../tables/squidproxy-cl.md) 🔶 | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
@@ -88,13 +88,15 @@ This solution uses **16 table(s)**:
 
 ## Content Items
 
-This solution includes **22 content item(s)**:
+This solution includes **33 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -111,6 +113,21 @@ This solution includes **22 content item(s)**:
 | [Oracle - Put file and get file from same IP address](../content/oracleweblogicserver-oracle-put-file-and-get-file-from-same-ip-address-033e98d2-5740-11ec-bf63-0242ac130002-3a782d67.md) | Medium | InitialAccess | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) |
 | [Oracle - Put suspicious file](../content/oracleweblogicserver-oracle-put-suspicious-file-edc2f2b4-573f-11ec-bf63-0242ac130002-ad5063a6.md) | Medium | InitialAccess, Exfiltration | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) |
 | [Oracle - Request to sensitive files](../content/oracleweblogicserver-oracle-request-to-sensitive-files-9cc9ed36-573f-11ec-bf63-0242ac130002-d086dba1.md) | High | InitialAccess | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Oracle - Command in URI](../content/oracleweblogicserver-oracle-command-in-uri-xdr-6ae36a5e-573f-11ec-bf63-0242ac130002-93145bdb.md) | 'Detects command in URI' | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) *(read)* |
+| [Oracle - Malicious user agent](../content/oracleweblogicserver-oracle-malicious-user-agent-xdr-51d050ee-5740-11ec-bf63-0242ac130002-42529d5a.md) | 'Detects known malicious user agent strings' | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) *(read)* |
+| [Oracle - Multiple client errors from single IP](../content/oracleweblogicserver-oracle-multiple-client-errors-from-single-ip-xdr-41775080-5740-11ec-bf63-0242ac130002-4723e27d.md) | 'Detects multiple client errors from one source in short timeframe' | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) *(read)* |
+| [Oracle - Multiple server errors from single IP](../content/oracleweblogicserver-oracle-multiple-server-errors-from-single-ip-xdr-268f4fde-5740-11ec-bf63-0242ac130002-2f02b658.md) | 'Detects multiple server errors from one source in short timeframe' | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) *(read)* |
+| [Oracle - Multiple user agents for single source](../content/oracleweblogicserver-oracle-multiple-user-agents-for-single-source-xdr-44c7d12a-573f-11ec-bf63-0242ac130002-e321df40.md) | 'Detects requests with different user agents from one source in short timeframe.' | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) *(read)* |
+| [Oracle - Oracle WebLogic Exploit CVE-2021-2109](../content/oracleweblogicserver-oracle-oracle-weblogic-exploit-cve-2021-2109-xdr-67950168-5740-11ec-bf63-0242ac130002-20c038b8.md) | 'Detects exploitation of Oracle WebLogic vulnerability CVE-2021-2109' | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) *(read)* |
+| [Oracle - Private IP in URL](../content/oracleweblogicserver-oracle-private-ip-in-url-xdr-153ce6d8-5740-11ec-bf63-0242ac130002-9333074d.md) | 'Detects requests to unusual URL' | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) *(read)* |
+| [Oracle - Put file and get file from same IP address](../content/oracleweblogicserver-oracle-put-file-and-get-file-from-same-ip-address-xdr-033e98d2-5740-11ec-bf63-0242ac130002-9e321f1f.md) | 'Detects put or get files from one source in short timeframe' | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) *(read)* |
+| [Oracle - Put suspicious file](../content/oracleweblogicserver-oracle-put-suspicious-file-xdr-edc2f2b4-573f-11ec-bf63-0242ac130002-cee38f17.md) | 'Detects PUT or POST of suspicious file' | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) *(read)* |
+| [Oracle - Request to sensitive files](../content/oracleweblogicserver-oracle-request-to-sensitive-files-xdr-9cc9ed36-573f-11ec-bf63-0242ac130002-81f7b9da.md) | 'Detects request to sensitive files.' | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) *(read)* |
 
 ### Hunting Queries
 
@@ -132,6 +149,12 @@ This solution includes **22 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [OracleWorkbook](../content/oracleweblogicserver-oracleworkbook-2039f357.md) | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Oracle WebLogic Server](../content/oracleweblogicserver-oracle-weblogic-server-c4fe915d-fba8-50bf-9095-ee4fb7319012-75e0b834.md) | - | [`OracleWebLogicServer_CL`](../tables/oracleweblogicserver-cl.md) *(read)* |
 
 ### Parsers
 

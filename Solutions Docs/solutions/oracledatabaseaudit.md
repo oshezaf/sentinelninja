@@ -64,17 +64,19 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Oracle Database Audit](../connectors/oracledatabaseaudit.md) | Analytics, Hunting, Workbooks |
+| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Oracle Database Audit](../connectors/oracledatabaseaudit.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **22 content item(s)**:
+This solution includes **33 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -91,6 +93,21 @@ This solution includes **22 content item(s)**:
 | [OracleDBAudit - Unusual user activity on multiple tables](../content/oracledatabaseaudit-oracledbaudit-unusual-user-activity-on-multiple-tables-75024e1c-26e7-4e73-821d-95e5decdd8db-dbe1e2fb.md) | Medium | Collection | [`Syslog`](../tables/syslog.md) |
 | [OracleDBAudit - User activity after long inactivity time](../content/oracledatabaseaudit-oracledbaudit-user-activity-after-long-inactivity-time-5e93a535-036b-4570-9e58-d8992f30e1ae-1821ecca.md) | Medium | InitialAccess, Persistence | [`Syslog`](../tables/syslog.md) |
 | [OracleDBAudit - User connected to database from new IP](../content/oracledatabaseaudit-oracledbaudit-user-connected-to-database-from-new-ip-39a0995e-f4a9-4869-a0ae-36d6d9049bfd-fe409afd.md) | Low | InitialAccess | [`Syslog`](../tables/syslog.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [OracleDBAudit - Connection to database from external IP](../content/oracledatabaseaudit-oracledbaudit-connection-to-database-from-external-ip-xdr-54aa2c17-acfd-4e3a-a1c4-99c88cf34ebe-8db5d7e2.md) | 'Detects when connection to database is from external IP source.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [OracleDBAudit - Connection to database from unknown IP](../content/oracledatabaseaudit-oracledbaudit-connection-to-database-from-unknown-ip-xdr-80b1dd6d-1aea-471e-be7a-a4a0afdeec80-3c5c1190.md) | 'Detects when user connects to a database from IP address which is not present in AllowList.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [OracleDBAudit - Multiple tables dropped in short time](../content/oracledatabaseaudit-oracledbaudit-multiple-tables-dropped-in-short-time-xdr-b3aa0e5a-75a2-4613-80ec-93a1be3aeb8f-31037747.md) | 'Detects when user drops many tables in short period of time.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [OracleDBAudit - New user account](../content/oracledatabaseaudit-oracledbaudit-new-user-account-xdr-cca7b348-e904-4a7a-8f26-d22d4d477119-4aec7ed5.md) | 'Detects when an action was made by new user.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [OracleDBAudit - Query on Sensitive Table](../content/oracledatabaseaudit-oracledbaudit-query-on-sensitive-table-xdr-d7fdcad5-ce96-4db6-9a5e-4a86a5166e5e-d3e8a81e.md) | 'Detects when user queries sensitive tables.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [OracleDBAudit - SQL injection patterns](../content/oracledatabaseaudit-oracledbaudit-sql-injection-patterns-xdr-ab352f0d-7c55-4ab2-a22e-b1c2d995e193-6486309a.md) | 'Detects common known SQL injection patterns used in automated scripts.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [OracleDBAudit - Shutdown Server](../content/oracledatabaseaudit-oracledbaudit-shutdown-server-xdr-27cc2cdc-ba67-4906-a6ef-ecbc9c284f4e-33dba72c.md) | 'Detects when "SHUTDOWN" command was sent to server.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [OracleDBAudit - Unusual user activity on multiple tables](../content/oracledatabaseaudit-oracledbaudit-unusual-user-activity-on-multiple-tables-xdr-75024e1c-26e7-4e73-821d-95e5decdd8db-3c9900ac.md) | 'Detects when user queries many tables in short period of time.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [OracleDBAudit - User activity after long inactivity time](../content/oracledatabaseaudit-oracledbaudit-user-activity-after-long-inactivity-time-xdr-5e93a535-036b-4570-9e58-d8992f30e1ae-2e7c9f42.md) | 'Detects when an action was made by a user which last activity was observed more than 30 days ago.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [OracleDBAudit - User connected to database from new IP](../content/oracledatabaseaudit-oracledbaudit-user-connected-to-database-from-new-ip-xdr-39a0995e-f4a9-4869-a0ae-36d6d9049bfd-3cb7cffb.md) | 'Detects when a user connects to database from new IP address.' | [`Syslog`](../tables/syslog.md) *(read)* |
 
 ### Hunting Queries
 
@@ -112,6 +129,12 @@ This solution includes **22 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [OracleDatabaseAudit](../content/oracledatabaseaudit-oracledatabaseaudit-7eda506f.md) | [`Syslog`](../tables/syslog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Oracle Database Audit](../content/oracledatabaseaudit-oracle-database-audit-647d0d73-51e5-570c-acfd-2edde328d070-6396473d.md) | - | [`Syslog`](../tables/syslog.md) *(read)* |
 
 ### Parsers
 

@@ -70,7 +70,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (7)
+## Content Items Using This Table (13)
 
 ### Analytic Rules (4)
 
@@ -93,6 +93,27 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [NIST SP 800-53 Posture Changed](../content/nistsp80053-nist-sp-800-53-posture-changed-dd834c97-4638-4bb3-a4e3-807e8b0580dc-3c44ad7b.md) |  |
 
+### Defender Custom Detections (4)
+
+**In solution [AzureSecurityBenchmark](../solutions/azuresecuritybenchmark.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Azure Security Benchmark Posture Changed](../content/azuresecuritybenchmark-azure-security-benchmark-posture-changed-xdr-0610e72f-ceaf-42d1-879e-952a1bd8d07a-fb738d49.md) |  |
+
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):** `ComplianceStandard == "NIST-SP-800-171-R2"`<br>`State == "Failed"`
+
+| Content Item |
+|:-------------|
+| [CMMC 2.0 Level 1 (Foundational) Readiness Posture](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cmmc-2.0-level-1-foundational-readiness-posture-xdr-fb127436-e5c4-4e31-85a8-d3507128dd09-94650e13.md) |
+| [CMMC 2.0 Level 2 (Advanced) Readiness Posture](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cmmc-2.0-level-2-advanced-readiness-posture-xdr-7bfe573b-3069-4e81-98fe-9a4cffbcbc24-311cb35b.md) |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NIST SP 800-53 Posture Changed](../content/nistsp80053-nist-sp-800-53-posture-changed-xdr-dd834c97-4638-4bb3-a4e3-807e8b0580dc-690c8e44.md) |  |
+
 ### Workbooks (3)
 
 **In solution [AzureSecurityBenchmark](../solutions/azuresecuritybenchmark.md):** `ComplianceStandard == "Microsoft-cloud-security-benchmark"`<br>`State == "Failed"`
@@ -113,30 +134,44 @@ This table is used by the following solutions:
 |:-------------|
 | [NISTSP80053](../content/nistsp80053-nistsp80053-1f654213.md) |
 
-## Selection Criteria Summary (3 criteria, 4 total references)
+### Defender Workbooks (2)
 
-References by type: 0 connectors, 4 content items, 0 ASIM parsers, 0 other parsers.
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):** `ComplianceStandard == "NIST-SP-800-53-R4"`
+
+| Content Item |
+|:-------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |
+
+## Selection Criteria Summary (3 criteria, 7 total references)
+
+References by type: 0 connectors, 7 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `ComplianceStandard == "NIST-SP-800-171-R2"`<br>`State == "Failed"` | - | 2 | - | - | **2** |
+| `ComplianceStandard == "NIST-SP-800-171-R2"`<br>`State == "Failed"` | - | 4 | - | - | **4** |
+| `ComplianceStandard == "NIST-SP-800-53-R4"` | - | 2 | - | - | **2** |
 | `ComplianceStandard == "Microsoft-cloud-security-benchmark"`<br>`State == "Failed"` | - | 1 | - | - | **1** |
-| `ComplianceStandard == "NIST-SP-800-53-R4"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **4** | **0** | **0** | **4** |
+| **Total** | **0** | **7** | **0** | **0** | **7** |
 
 ### ComplianceStandard
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `NIST-SP-800-171-R2` | - | 2 | - | - | **2** |
+| `NIST-SP-800-171-R2` | - | 4 | - | - | **4** |
+| `NIST-SP-800-53-R4` | - | 2 | - | - | **2** |
 | `Microsoft-cloud-security-benchmark` | - | 1 | - | - | **1** |
-| `NIST-SP-800-53-R4` | - | 1 | - | - | **1** |
 
 ### State
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Failed` | - | 3 | - | - | **3** |
+| `Failed` | - | 5 | - | - | **5** |
 
 ---
 

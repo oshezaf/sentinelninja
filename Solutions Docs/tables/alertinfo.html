@@ -151,13 +151,25 @@
 <li><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/alertinfo">AlertInfo Schema Reference (Azure Monitor)</a></li>
 <li><a href="https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-alertinfo-table">AlertInfo Schema Reference (Defender XDR)</a></li>
 </ul>
-<h2 id="solutions">Solutions (1)</h2>
+<h2 id="solutions">Solutions (13)</h2>
 <p>This table is used by the following solutions:</p>
 <ul>
+<li><a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a></li>
+<li><a href="../solutions/azure-kubernetes-service.html">Azure kubernetes Service</a></li>
+<li><a href="../solutions/dns-essentials.html">DNS Essentials</a></li>
+<li><a href="../solutions/iototthreatmonitoringwithdefenderforiot.html">IoTOTThreatMonitoringwithDefenderforIoT</a></li>
+<li><a href="../solutions/microsoft-defender-threat-intelligence.html">Microsoft Defender Threat Intelligence</a></li>
 <li><a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a></li>
+<li><a href="../solutions/microsoft-defender-for-cloud.html">Microsoft Defender for Cloud</a></li>
+<li><a href="../solutions/microsoft-defender-for-cloud-apps.html">Microsoft Defender for Cloud Apps</a></li>
+<li><a href="../solutions/microsoftpurviewinsiderriskmanagement.html">MicrosoftPurviewInsiderRiskManagement</a></li>
+<li><a href="../solutions/multi-cloud-attack-coverage-essentials-resource-abuse.html">Multi Cloud Attack Coverage Essentials - Resource Abuse</a></li>
+<li><a href="../solutions/soc-handbook.html">SOC Handbook</a></li>
+<li><a href="../solutions/web-shells-threat-protection.html">Web Shells Threat Protection</a></li>
+<li><a href="../solutions/zscaler-private-access-zpa.html">Zscaler Private Access (ZPA)</a></li>
 </ul>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (35)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (68)</h2>
 <h3 id="analytic-rules">Analytic Rules (1)</h3>
 <p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>Title in &quot;An active \,Echo command over pipe on localhost,Event log was cleared,File backups were deleted,Known attack framework activity was observed,Suspicious \,Suspicious decoded content,Suspicious process launch by Rundll32.exe,\,behavior was prevented,malware was detected&quot;</code></p>
 <table>
@@ -169,6 +181,129 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-potential-ransomware-activity-related-to-cobalt-strike-4bd9ce9d-8586-4beb-8fdb-bd018cacbe7d-af20888f.html">Potential Ransomware activity related to Cobalt Strike</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-custom-detections">Defender Custom Detections (20)</h3>
+<p><strong>In solution <a href="../solutions/iototthreatmonitoringwithdefenderforiot.html">IoTOTThreatMonitoringwithDefenderforIoT</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-denial-of-service-microsoft-defender-for-iot-xdr-e068187a-01f5-4737-bc13-25db4027b7ea-64c5b496.html">Denial of Service (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title == &quot;Suspicion of Denial Of Service Attack&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-excessive-login-attempts-microsoft-defender-for-iot-xdr-f5217b4c-3f1f-4d89-b4f3-5d7581da1c1c-bed85b1d.html">Excessive Login Attempts (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title in &quot;Excessive Login Attempts,Excessive Number of Sessions,Excessive SMB login attempts,Password Guessing Attempt Detected&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-firmware-updates-microsoft-defender-for-iot-xdr-7cad4b66-5e83-4756-8de4-f21315ab1e77-62506a18.html">Firmware Updates (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title has_any &quot;Beckhoff Software Changed&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-high-bandwidth-in-the-network-microsoft-defender-for-iot-xdr-caa4665f-21fa-462d-bb31-92226e746c68-a173b636.html">High bandwidth in the network (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title in &quot;ARP Spoofing,Abnormal Traffic Bandwidth,Abnormal Traffic Bandwidth Between Devices,ICMP Flooding&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-illegal-function-codes-for-ics-traffic-microsoft-defender-fo-xdr-70be4a31-9d2b-433b-bdc7-da8928988069-ca4607b6.html">Illegal Function Codes for ICS traffic (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-internet-access-microsoft-defender-for-iot-xdr-9ff3b13b-287a-4ed0-8f6b-7e7b66cbbcbd-d3297536.html">Internet Access (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title has &quot;Internet&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-multiple-scans-in-the-network-microsoft-defender-for-iot-xdr-493916d5-a094-4bfa-bdd1-d983a063ea3d-1adb98ff.html">Multiple scans in the network (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title has &quot;Scan&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-no-traffic-on-sensor-detected-microsoft-defender-for-iot-xdr-208c3f5b-3ba2-49b5-9bca-c44e58cd5fd3-f6da75d9.html">No traffic on Sensor Detected (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title == &quot;No Traffic Detected on Sensor Interface&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-plc-stop-command-microsoft-defender-for-iot-xdr-a7d3f642-15d8-4e83-99ee-83ca3352525d-4caf3da8.html">PLC Stop Command (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-plc-unsecure-key-state-microsoft-defender-for-iot-xdr-f9df500a-e2a4-4104-a517-dc1d85bb654f-a90fde40.html">PLC unsecure key state (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title has &quot;PLC Operating Mode Changed&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-suspicious-malware-found-in-the-network-microsoft-defender-f-xdr-6fb1acd5-356d-40f7-9b97-78d993c6a183-efdfeeaf.html">Suspicious malware found in the network (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-unauthorized-dhcp-configuration-in-the-network-microsoft-def-xdr-c52ec521-9188-4a9e-a4cd-34a3dfbc3d27-fee9d6a9.html">Unauthorized DHCP configuration in the network (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title == &quot;Device Failed to Receive a Dynamic IP Address&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-unauthorized-plc-changes-microsoft-defender-for-iot-xdr-c2fb27c7-5f67-49c4-aaf3-d82934234a69-6df53ad0.html">Unauthorized PLC changes (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-unauthorized-device-in-the-network-microsoft-defender-for-io-xdr-f4c71e55-6192-47ca-92e2-0856ae502a46-6b4d4b0a.html">Unauthorized device in the network (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title in &quot;Abnormal usage of MAC Addresses,Field Device Discovered Unexpectedly,New Asset Detected,New LLDP Device Configuration&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-unauthorized-remote-access-to-the-network-microsoft-defender-xdr-1ff4fa3d-150b-4c87-b733-26c289af0d49-f9ce01bd.html">Unauthorized remote access to the network (Microsoft Defender for IoT)</a></td>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title == &quot;Unauthorized SSH Access&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoftpurviewinsiderriskmanagement.html">MicrosoftPurviewInsiderRiskManagement</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoftpurviewinsiderriskmanagement-insider-risk-high-user-security-alert-correlations-xdr-a4fb4255-f55b-4c24-b396-976ee075d406-ea1a4506.html">Insider Risk_High User Security Alert Correlations</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoftpurviewinsiderriskmanagement-insider-risk-high-user-security-incidents-correlation-xdr-28a75d10-9b75-4192-9863-e452c3ad24db-2c337399.html">Insider Risk_High User Security Incidents Correlation</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoftpurviewinsiderriskmanagement-insider-risk-microsoft-purview-insider-risk-management-alert-o-xdr-69660e65-0e5c-4700-8b99-5caf59786606-4fb6b188.html">Insider Risk_Microsoft Purview Insider Risk Management Alert Observed</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/multi-cloud-attack-coverage-essentials-resource-abuse.html">Multi Cloud Attack Coverage Essentials - Resource Abuse</a>:</strong> <code>ServiceSource has &quot;Azure Active Directory Identity Protection&quot;</code><br><code>Severity == &quot;High&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/multi-cloud-attack-coverage-essentials-resource-abuse-user-impersonation-by-identity-protection-aler-xdr-11c3d541-5fa5-49df-8218-d1c98584473b-f894383e.html">User impersonation by Identity Protection alerts</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/web-shells-threat-protection.html">Web Shells Threat Protection</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/web-shells-threat-protection-malicious-web-application-requests-linked-with-microsoft-defender-for-e-xdr-fbfbf530-506b-49a4-81ad-4030885a195c-c6567603.html">Malicious web application requests linked with Microsoft Defender for Endpoint (formerly Microsoft Defender ATP) alerts</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -243,11 +378,11 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-exploitguardblockofficechildprocess-1-fed32a95-bba6-47a6-8519-8d2a2cee97f9-0998c1f7.html">ExploitGuardBlockOfficeChildProcess (1)</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType == &quot;AsrOfficeChildProcessAudited&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-exploitguardblockofficechildprocess-3-521f58f9-92b8-407b-9434-798a9f527b3c-86c63dc2.html">ExploitGuardBlockOfficeChildProcess (3)</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType == &quot;AsrOfficeChildProcessAudited&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-file-backup-deletion-alerts-21444f27-9184-45bf-a335-7b7169a56790-6fbb279e.html">File Backup Deletion Alerts</a></td>
@@ -271,7 +406,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-open-email-link-67be3fdd-6942-45f8-8663-d825b61d1ab9-581f8253.html">Open email link</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType == &quot;BrowserLaunchedToOpenUrl&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-potential-ransomware-activity-related-to-cobalt-strike-95db9b9c-7a12-4c0b-85c8-1c54f67c5ac7-3e03f975.html">Potential ransomware activity related to Cobalt Strike</a></td>
@@ -343,8 +478,154 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (13 criteria, 23 total references)</h2>
-<p>References by type: 0 connectors, 23 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h3 id="defender-workbooks">Defender Workbooks (13)</h3>
+<p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/apache-log4j-vulnerability-detection-log4j-impact-assessment-6bd361fd-a4c7-5e05-877f-07d078873daf-e9aea898.html">Log4j Impact Assessment</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/azure-kubernetes-service.html">Azure kubernetes Service</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-kubernetes-service-azure-kubernetes-service-aks-security-4aff05e1-468f-510c-b59c-bf92d239534b-998377bb.html">Azure Kubernetes Service (AKS) Security</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/dns-essentials.html">DNS Essentials</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dns-essentials-dns-essentials-workbook-3723d634-8e30-59ff-af78-28d5c00ced0d-a073f454.html">DNS Essentials Workbook</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/iototthreatmonitoringwithdefenderforiot.html">IoTOTThreatMonitoringwithDefenderforIoT</a>:</strong> <code>Severity in &quot;High,Low,Medium&quot;</code><br><code>Title contains &quot;(MDIoT)&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/iototthreatmonitoringwithdefenderforiot-microsoft-defender-for-iot-1bf426e1-3fa6-5bf2-bd37-ae32dbaeacc0-032062a4.html">Microsoft Defender for IoT</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoft-defender-threat-intelligence.html">Microsoft Defender Threat Intelligence</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-threat-intelligence-threat-intelligence-cdcb223e-111c-5b0a-9cd6-897300a99102-8d235327.html">Threat Intelligence</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoft-defender-for-cloud.html">Microsoft Defender for Cloud</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-for-cloud-log4j-vulnerability-investigation-75227e84-ede4-5ec9-8fef-019b27905590-79b0a718.html">Log4j Vulnerability Investigation</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoft-defender-for-cloud-apps.html">Microsoft Defender for Cloud Apps</a>:</strong> <code>ServiceSource in &quot;Microsoft Cloud App Security,Microsoft Defender for Cloud Apps,Microsoft Sentinel&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-for-cloud-apps-microsoft-cloud-app-security-discovery-logs-1627240b-1542-5b7b-8dd3-1b77b712b5f5-6c822a01.html">Microsoft Cloud App Security - discovery logs</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/soc-handbook.html">SOC Handbook</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/soc-handbook-anomaliesvisulization-3fd46ee4-5c63-5663-8854-640a0ccd17ed-1994ad69.html">AnomaliesVisulization</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/soc-handbook-intsights-ioc-workbook-d0cabaee-17fa-5286-ac03-1b2c87bcd9af-ccd05c2a.html">IntSights IOC Workbook</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/soc-handbook-mitre-att&amp;ck-workbook-2c6448ee-ca09-5df8-a77f-daf66b0d7e80-e6488a6c.html">MITRE ATT&amp;CK Workbook</a></td>
+  <td style="text-align:left"><code>AttackTechniques has &quot;DefenseEvasion&quot;</code><br><code>AttackTechniques has &quot;Execution&quot;</code><br><code>AttackTechniques has &quot;InitialAccess&quot;</code><br><code>AttackTechniques has &quot;Persistence&quot;</code><br><code>AttackTechniques has &quot;PrivilegeEscalation&quot;</code><br><code>AttackTechniques has &quot;Reconnaissance&quot;</code><br><code>AttackTechniques has &quot;ResourceDevelopment&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/soc-handbook-security-alerts-3605f837-318a-54b7-b465-bafd7374a7b0-c28b03f0.html">Security Alerts</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/soc-handbook-security-operations-efficiency-527ca25c-ae98-5e60-aae1-71920771966e-7ad520ec.html">Security Operations Efficiency</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/zscaler-private-access-zpa.html">Zscaler Private Access (ZPA)</a>:</strong> <code>Title has &quot;VPN&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/zscaler-private-access-zpa-zscaler-private-access-zpa-2e550322-63c4-5a6e-8547-980aad2b23e0-e8c00a49.html">Zscaler Private Access (ZPA)</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (32 criteria, 46 total references)</h2>
+<p>References by type: 0 connectors, 46 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -357,6 +638,14 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
 <tr>
   <td style="text-align:left"><code>Title in &quot;An active \,Echo command over pipe on localhost,Event log was cleared,File backups were deleted,Known attack framework activity was observed,Suspicious \,Suspicious decoded content,Suspicious process launch by Rundll32.exe,\,behavior was prevented,malware was detected&quot;</code></td>
   <td style="text-align:center">-</td>
@@ -422,7 +711,119 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>ActionType == &quot;AsrOfficeChildProcessAudited&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title == &quot;Suspicion of Denial Of Service Attack&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title in &quot;Excessive Login Attempts,Excessive Number of Sessions,Excessive SMB login attempts,Password Guessing Attempt Detected&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title has_any &quot;Beckhoff Software Changed&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title in &quot;ARP Spoofing,Abnormal Traffic Bandwidth,Abnormal Traffic Bandwidth Between Devices,ICMP Flooding&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title == &quot;No Traffic Detected on Sensor Interface&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title has &quot;PLC Operating Mode Changed&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title has &quot;Internet&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title has &quot;Scan&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title in &quot;Abnormal usage of MAC Addresses,Field Device Discovered Unexpectedly,New Asset Detected,New LLDP Device Configuration&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title == &quot;Device Failed to Receive a Dynamic IP Address&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>DetectionSource == &quot;IoTSecurity&quot;</code><br><code>Title == &quot;Unauthorized SSH Access&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ServiceSource has &quot;Azure Active Directory Identity Protection&quot;</code><br><code>Severity == &quot;High&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>Title in &quot;Event log was cleared,File backups were deleted,Suspicious decoded content,malware was detected&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActionType == &quot;BrowserLaunchedToOpenUrl&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -462,12 +863,255 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>Severity in &quot;High,Low,Medium&quot;</code><br><code>Title contains &quot;(MDIoT)&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ServiceSource in &quot;Microsoft Cloud App Security,Microsoft Defender for Cloud Apps,Microsoft Sentinel&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>AttackTechniques has &quot;DefenseEvasion&quot;</code><br><code>AttackTechniques has &quot;Execution&quot;</code><br><code>AttackTechniques has &quot;InitialAccess&quot;</code><br><code>AttackTechniques has &quot;Persistence&quot;</code><br><code>AttackTechniques has &quot;PrivilegeEscalation&quot;</code><br><code>AttackTechniques has &quot;Reconnaissance&quot;</code><br><code>AttackTechniques has &quot;ResourceDevelopment&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Title has &quot;VPN&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>23</strong></td>
+  <td style="text-align:center"><strong>46</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>23</strong></td>
+  <td style="text-align:center"><strong>46</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="actiontype">ActionType</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>AsrOfficeChildProcessAudited</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>BrowserLaunchedToOpenUrl</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="attacktechniques">AttackTechniques</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>has DefenseEvasion</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Execution</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has InitialAccess</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Persistence</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has PrivilegeEscalation</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Reconnaissance</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has ResourceDevelopment</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="detectionsource">DetectionSource</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>IoTSecurity</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">15</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>15</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="servicesource">ServiceSource</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>has Azure Active Directory Identity Protection</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Microsoft Cloud App Security</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Microsoft Defender for Cloud Apps</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Microsoft Sentinel</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="severity">Severity</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Value</th>
+  <th style="text-align:center">Connectors</th>
+  <th style="text-align:center">Content Items</th>
+  <th style="text-align:center">ASIM Parsers</th>
+  <th style="text-align:center">Other Parsers</th>
+  <th style="text-align:center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><code>High</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Low</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Medium</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 </tbody>
 </table>
@@ -621,6 +1265,166 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>Suspicion of Denial Of Service Attack</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Excessive Login Attempts</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Excessive Number of Sessions</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Excessive SMB login attempts</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Password Guessing Attempt Detected</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any Beckhoff Software Changed</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ARP Spoofing</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Abnormal Traffic Bandwidth</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Abnormal Traffic Bandwidth Between Devices</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ICMP Flooding</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>No Traffic Detected on Sensor Interface</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has PLC Operating Mode Changed</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Internet</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Scan</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Abnormal usage of MAC Addresses</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Field Device Discovered Unexpectedly</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>New Asset Detected</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>New LLDP Device Configuration</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Device Failed to Receive a Dynamic IP Address</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Unauthorized SSH Access</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>contains Defender AV detected</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -630,6 +1434,22 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>Sticky Keys binary hijack detected</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>contains (MDIoT)</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has VPN</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

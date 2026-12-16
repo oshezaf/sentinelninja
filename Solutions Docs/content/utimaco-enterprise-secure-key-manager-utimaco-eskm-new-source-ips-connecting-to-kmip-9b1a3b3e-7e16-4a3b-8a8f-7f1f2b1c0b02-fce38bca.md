@@ -18,6 +18,17 @@ Identifies new client IPs connecting to Utimaco ESKM in the last 24 hours that w
 | **Required Connectors** | [UtimacoESKMConnector](../connectors/utimacoeskmconnector.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Utimaco%20Enterprise%20Secure%20Key%20Manager/Hunting%20Queries/UtimacoESKM_NewSourceIPs.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

@@ -41,10 +41,10 @@ This solution queries **4 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`DeviceFileEvents`](../tables/devicefileevents.md) | Workbooks |
-| [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) | Workbooks |
-| [`Event`](../tables/event.md) | Workbooks |
-| [`Heartbeat`](../tables/heartbeat.md) | Workbooks |
+| [`DeviceFileEvents`](../tables/devicefileevents.md) | Defender Workbook, Workbooks |
+| [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) | Defender Workbook, Workbooks |
+| [`Event`](../tables/event.md) | Defender Workbook, Workbooks |
+| [`Heartbeat`](../tables/heartbeat.md) | Defender Workbook, Workbooks |
 
 ### Internal Tables
 
@@ -52,23 +52,30 @@ The following **3 table(s)** are used internally by this solution's content item
 
 | Table | Used By Content |
 |-------|----------------|
-| [`SecurityAlert`](../tables/securityalert.md) | Workbooks |
-| [`SecurityIncident`](../tables/securityincident.md) | Workbooks |
-| [`ThreatIntelIndicators`](../tables/threatintelindicators.md) | Workbooks |
+| [`SecurityAlert`](../tables/securityalert.md) | Defender Workbook, Workbooks |
+| [`SecurityIncident`](../tables/securityincident.md) | Defender Workbook, Workbooks |
+| [`ThreatIntelIndicators`](../tables/threatintelindicators.md) | Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **1 content item(s)**:
+This solution includes **2 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [DORACompliance](../content/dora-compliance-doracompliance-21bcc12f.md) | [`DeviceFileEvents`](../tables/devicefileevents.md)<br>[`DeviceNetworkEvents`](../tables/devicenetworkevents.md)<br>[`Event`](../tables/event.md)<br>[`Heartbeat`](../tables/heartbeat.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md)<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [DORA Compliance Workbook (Preview)](../content/dora-compliance-dora-compliance-workbook-preview-ee40cbe9-c36a-5a73-80a2-5dadefae5d03-93d521be.md) | - | [`DeviceFileEvents`](../tables/devicefileevents.md) *(read)*<br>[`DeviceNetworkEvents`](../tables/devicenetworkevents.md) *(read)*<br>[`Event`](../tables/event.md) *(read)*<br>[`Heartbeat`](../tables/heartbeat.md) *(read)*<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)*<br>[`SecurityIncident`](../tables/securityincident.md) *(read)*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
 
 ## Release Notes
 

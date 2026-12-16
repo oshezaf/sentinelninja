@@ -48,35 +48,35 @@ This solution uses **29 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md) | - | Analytics |
-| [`ASimAuditEventLogs`](../tables/asimauditeventlogs.md) | - | Analytics |
-| [`AWSCloudTrail`](../tables/awscloudtrail.md) | - | Analytics |
-| [`AZFWApplicationRule`](../tables/azfwapplicationrule.md) | - | Analytics |
-| [`AZFWNetworkRule`](../tables/azfwnetworkrule.md) | - | Analytics |
-| [`AppServiceHTTPLogs`](../tables/appservicehttplogs.md) | - | Analytics |
-| [`AuditLogs`](../tables/auditlogs.md) | - | Analytics |
-| [`AzureActivity`](../tables/azureactivity.md) | - | Analytics |
-| [`AzureDiagnostics`](../tables/azurediagnostics.md) 🔶 | - | Analytics |
-| [`AzureNetworkAnalytics_CL`](../tables/azurenetworkanalytics-cl.md) 🔶 | - | Analytics |
-| [`CiscoDuo_CL`](../tables/ciscoduo-cl.md) 🔶 | - | Analytics |
-| [`CloudAppEvents`](../tables/cloudappevents.md) | - | Analytics |
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Threat Intelligence Platforms](../connectors/threatintelligence.md) | Analytics |
-| [`DeviceFileEvents`](../tables/devicefileevents.md) | - | Analytics |
-| [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) | - | Analytics |
-| [`DnsEvents`](../tables/dnsevents.md) | - | Analytics |
-| [`EmailEvents`](../tables/emailevents.md) | - | Analytics |
-| [`EmailUrlInfo`](../tables/emailurlinfo.md) | - | Analytics |
-| [`GitHub_CL`](../tables/github-cl.md) | - | Analytics |
-| [`OfficeActivity`](../tables/officeactivity.md) | - | Analytics, Hunting |
-| [`SecurityEvent`](../tables/securityevent.md) | - | Analytics, Hunting |
-| [`SigninLogs`](../tables/signinlogs.md) | - | Analytics |
-| [`Syslog`](../tables/syslog.md) | - | Analytics, Hunting |
+| [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md) | - | Analytics, Custom Detection |
+| [`ASimAuditEventLogs`](../tables/asimauditeventlogs.md) | - | Analytics, Custom Detection |
+| [`AWSCloudTrail`](../tables/awscloudtrail.md) | - | Analytics, Custom Detection |
+| [`AZFWApplicationRule`](../tables/azfwapplicationrule.md) | - | Analytics, Custom Detection |
+| [`AZFWNetworkRule`](../tables/azfwnetworkrule.md) | - | Analytics, Custom Detection |
+| [`AppServiceHTTPLogs`](../tables/appservicehttplogs.md) | - | Analytics, Custom Detection |
+| [`AuditLogs`](../tables/auditlogs.md) | - | Analytics, Custom Detection |
+| [`AzureActivity`](../tables/azureactivity.md) | - | Analytics, Custom Detection |
+| [`AzureDiagnostics`](../tables/azurediagnostics.md) 🔶 | - | Analytics, Custom Detection |
+| [`AzureNetworkAnalytics_CL`](../tables/azurenetworkanalytics-cl.md) 🔶 | - | Analytics, Custom Detection |
+| [`CiscoDuo_CL`](../tables/ciscoduo-cl.md) 🔶 | - | Analytics, Custom Detection |
+| [`CloudAppEvents`](../tables/cloudappevents.md) | - | Analytics, Custom Detection |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Threat Intelligence Platforms](../connectors/threatintelligence.md) | Analytics, Custom Detection |
+| [`DeviceFileEvents`](../tables/devicefileevents.md) | - | Analytics, Custom Detection |
+| [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) | - | Analytics, Custom Detection |
+| [`DnsEvents`](../tables/dnsevents.md) | - | Analytics, Custom Detection |
+| [`EmailEvents`](../tables/emailevents.md) | - | Analytics, Custom Detection |
+| [`EmailUrlInfo`](../tables/emailurlinfo.md) | - | Analytics, Custom Detection |
+| [`GitHub_CL`](../tables/github-cl.md) | - | Analytics, Custom Detection |
+| [`OfficeActivity`](../tables/officeactivity.md) | - | Analytics, Custom Detection, Hunting |
+| [`SecurityEvent`](../tables/securityevent.md) | - | Analytics, Custom Detection, Hunting |
+| [`SigninLogs`](../tables/signinlogs.md) | - | Analytics, Custom Detection |
+| [`Syslog`](../tables/syslog.md) | - | Analytics, Custom Detection, Hunting |
 | [`ThreatIntelExportOperation`](../tables/threatintelexportoperation.md) | [Threat intelligence - TAXII Export](../connectors/threatintelligencetaxiiexport.md) | - |
 | [`ThreatIntelObjects`](../tables/threatintelobjects.md) | [Microsoft Defender Threat Intelligence](../connectors/microsoftdefenderthreatintelligence.md), [Threat Intelligence Platforms](../connectors/threatintelligence.md), [Threat Intelligence Upload API (Preview)](../connectors/threatintelligenceuploadindicatorsapi.md), [Threat intelligence - TAXII](../connectors/threatintelligencetaxii.md) | - |
-| [`UrlClickEvents`](../tables/urlclickevents.md) | - | Analytics |
-| [`VMConnection`](../tables/vmconnection.md) | - | Analytics, Hunting |
-| [`W3CIISLog`](../tables/w3ciislog.md) | - | Analytics |
-| [`WindowsEvent`](../tables/windowsevent.md) | - | Analytics |
+| [`UrlClickEvents`](../tables/urlclickevents.md) | - | Analytics, Custom Detection |
+| [`VMConnection`](../tables/vmconnection.md) | - | Analytics, Custom Detection, Hunting |
+| [`W3CIISLog`](../tables/w3ciislog.md) | - | Analytics, Custom Detection |
+| [`WindowsEvent`](../tables/windowsevent.md) | - | Analytics, Custom Detection |
 
 ### Internal Tables
 
@@ -84,22 +84,24 @@ The following **3 table(s)** are used internally by this solution's content item
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics, Workbooks |
-| [`SecurityIncident`](../tables/securityincident.md) | - | Workbooks |
-| [`ThreatIntelIndicators`](../tables/threatintelindicators.md) | [Microsoft Defender Threat Intelligence](../connectors/microsoftdefenderthreatintelligence.md), [Threat Intelligence Platforms](../connectors/threatintelligence.md), [Threat Intelligence Upload API (Preview)](../connectors/threatintelligenceuploadindicatorsapi.md), [Threat intelligence - TAXII](../connectors/threatintelligencetaxii.md) | Analytics, Hunting, Workbooks |
+| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics, Custom Detection, Defender Workbook, Workbooks |
+| [`SecurityIncident`](../tables/securityincident.md) | - | Defender Workbook, Workbooks |
+| [`ThreatIntelIndicators`](../tables/threatintelindicators.md) | [Microsoft Defender Threat Intelligence](../connectors/microsoftdefenderthreatintelligence.md), [Threat Intelligence Platforms](../connectors/threatintelligence.md), [Threat Intelligence Upload API (Preview)](../connectors/threatintelligenceuploadindicatorsapi.md), [Threat intelligence - TAXII](../connectors/threatintelligencetaxii.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **59 content item(s)**:
+This solution includes **112 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 52 |
+| Custom Detection | 52 |
 | Hunting Queries | 5 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -159,6 +161,63 @@ This solution includes **59 content item(s)**:
 | [TI Map URL entity to Cloud App Events](../content/threat-intelligence-new-ti-map-url-entity-to-cloud-app-events-526df43b-f514-477c-af7a-c8d3586457fb-d0a8ae7b.md) | Medium | CommandAndControl | [`CloudAppEvents`](../tables/cloudappevents.md)<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
 | [TI Map URL entity to Web Session Events (ASIM Web Session schema)](../content/threat-intelligence-new-ti-map-url-entity-to-web-session-events-asim-web-session-schema-3b4a8c72-5a2e-4f1e-b61a-9d8b2a6d7a21-aba81a50.md) | Medium | CommandAndControl, InitialAccess | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [TI Map Domain Entity to DeviceNetworkEvents](../content/threat-intelligence-new-ti-map-domain-entity-to-devicenetworkevents-xdr-1546f3b3-de8a-4e62-bfea-815422154981-d8223856.md) | 'This query identifies any Domain indicators of compromise (IOCs) from threat intelligence (TI) by s... | [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Domain entity to Cloud App Events](../content/threat-intelligence-new-ti-map-domain-entity-to-cloud-app-events-xdr-a7d2b1e4-dd9c-40fd-9651-1a136eb8f0df-509818ac.md) | 'Identifies compromises and attacks and detect malicious activities in one's domain entity from TI.' | [`CloudAppEvents`](../tables/cloudappevents.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Domain entity to Dns Events (ASIM DNS Schema)](../content/threat-intelligence-new-ti-map-domain-entity-to-dns-events-asim-dns-schema-xdr-7c1ea2e6-6210-412c-92e4-180803a741b4-6987c584.md) | Identifies a match in DNS events from any Domain IOC from TI This analytic rule uses [ASIM](https://... | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Domain entity to DnsEvents](../content/threat-intelligence-new-ti-map-domain-entity-to-dnsevents-xdr-03a8e294-3fc7-4d65-9da2-cff91fb5b6dc-7126d9ab.md) | Identifies a match in DnsEvents from any Domain IOC from TI | [`DnsEvents`](../tables/dnsevents.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Domain entity to EmailEvents](../content/threat-intelligence-new-ti-map-domain-entity-to-emailevents-xdr-bc3bb047-70b8-4a4b-ac21-e3b1172881a4-1fc29667.md) | Identifies a match in EmailEvents table from any Domain IOC from TI | [`EmailEvents`](../tables/emailevents.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Domain entity to EmailUrlInfo](../content/threat-intelligence-new-ti-map-domain-entity-to-emailurlinfo-xdr-b56e2290-c65b-45a5-9636-3651e85bbe5d-f7fc7397.md) | 'Identifies a match in EmailUrlInfo table from any Domain IOC from TI.' | [`EmailEvents`](../tables/emailevents.md) *(read)*<br>[`EmailUrlInfo`](../tables/emailurlinfo.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Domain entity to PaloAlto](../content/threat-intelligence-new-ti-map-domain-entity-to-paloalto-xdr-418192ba-01b8-4be8-89b7-5b5396a9d062-e64aaa50.md) | 'Identifies a match in Palo Alto data in CommonSecurityLog table from any Domain IOC from TI' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Domain entity to PaloAlto CommonSecurityLog](../content/threat-intelligence-new-ti-map-domain-entity-to-paloalto-commonsecuritylog-xdr-094a4e6e-1a0d-4d49-9d64-cfc3b01a0be1-923ed826.md) | Identifies a match in PaloAlto CommonSecurityLog table from any Domain IOC from TI | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Domain entity to SecurityAlert](../content/threat-intelligence-new-ti-map-domain-entity-to-securityalert-xdr-df88b403-1cb9-49ea-a43d-b6613051cf7f-947cbe4e.md) | 'Identifies a match in SecurityAlert table from any Domain IOC from TI' | *Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Domain entity to Syslog](../content/threat-intelligence-new-ti-map-domain-entity-to-syslog-xdr-cd19434e-10f2-4e2f-b3c1-ce6f08ac5357-7801c9d5.md) | Identifies a match in Syslog table from any Domain IOC from TI | [`Syslog`](../tables/syslog.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Domain entity to Web Session Events (ASIM Web Session schema)](../content/threat-intelligence-new-ti-map-domain-entity-to-web-session-events-asim-web-session-schema-xdr-afa4cb9e-6fec-4742-a17f-f494b54c01e7-5da1df54.md) | 'This rule identifies Web Sessions for which the target URL hostname is a known IoC. This rule uses ... | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Email entity to AzureActivity](../content/threat-intelligence-new-ti-map-email-entity-to-azureactivity-xdr-a9a4d1ee-0f52-4a1f-8def-a2fb4462104c-9b656765.md) | 'Identifies a match in AzureActivity table from any Email IOC from TI' | [`AzureActivity`](../tables/azureactivity.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Email entity to Cloud App Events](../content/threat-intelligence-new-ti-map-email-entity-to-cloud-app-events-xdr-0385e99c-ae45-45f4-aecf-00104485cd6b-c0242f5f.md) | 'Identifies compromises and attacks and detect malicious activities in one's email entity from TI' | [`CloudAppEvents`](../tables/cloudappevents.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Email entity to EmailEvents](../content/threat-intelligence-new-ti-map-email-entity-to-emailevents-xdr-18b61c3f-55fa-4eb9-8721-72dabd1eb3cb-d97d9116.md) | 'Identifies a match in EmailEvents table from any Email IOC from TI' | [`EmailEvents`](../tables/emailevents.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Email entity to OfficeActivity](../content/threat-intelligence-new-ti-map-email-entity-to-officeactivity-xdr-795d43a3-6edc-4c99-971f-00d05841e5ac-0adf4c22.md) | 'Identifies a match in OfficeActivity table from any Email IOC from TI' | [`OfficeActivity`](../tables/officeactivity.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Email entity to PaloAlto CommonSecurityLog](../content/threat-intelligence-new-ti-map-email-entity-to-paloalto-commonsecuritylog-xdr-17fe80fe-072f-44d4-b62c-97a5bce56a64-d05c3e23.md) | 'Identifies a match in CommonSecurityLog table from any Email IOC from TI' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Email entity to SecurityAlert](../content/threat-intelligence-new-ti-map-email-entity-to-securityalert-xdr-4b451ade-ed28-48e2-8fe7-60ae83ab2fa5-4fa28206.md) | 'Identifies a match in SecurityAlert table from any Email IOC from TI which will extend coverage to ... | *Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Email entity to SecurityEvent](../content/threat-intelligence-new-ti-map-email-entity-to-securityevent-xdr-0a59051d-aed4-4fb6-bf84-bc80534482b2-805460d6.md) | 'Identifies a match in SecurityEvent table from any Email IOC from TI' | [`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`WindowsEvent`](../tables/windowsevent.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map Email entity to SigninLogs](../content/threat-intelligence-new-ti-map-email-entity-to-signinlogs-xdr-4b5a7f32-899d-4d22-8de2-0ec90b911a72-7ff2d8a3.md) | 'Identifies a match in SigninLogs table from any Email IOC from TI' | [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map File Hash to CommonSecurityLog Event](../content/threat-intelligence-new-ti-map-file-hash-to-commonsecuritylog-event-xdr-432996e9-8a93-4407-985f-13707b318a0b-b8b5475e.md) | 'Identifies a match in CommonSecurityLog Event data from any FileHash IOC from TI' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map File Hash to DeviceFileEvents Event](../content/threat-intelligence-new-ti-map-file-hash-to-devicefileevents-event-xdr-d6f04915-4471-4cb3-b163-a8b72997cf72-77a66590.md) | 'Identifies a match in DeviceFileEvents Event data from any FileHash IOC from TI' | [`DeviceFileEvents`](../tables/devicefileevents.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map File Hash to Security Event](../content/threat-intelligence-new-ti-map-file-hash-to-security-event-xdr-9f7dc779-1e51-4925-ae4a-db1db933077f-909acb2e.md) | 'Identifies a match in Security Event data from any File Hash IOC from TI' | [`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`WindowsEvent`](../tables/windowsevent.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP Entity to Azure SQL Security Audit Events](../content/threat-intelligence-new-ti-map-ip-entity-to-azure-sql-security-audit-events-xdr-239d987e-ee1b-4c49-b146-e88d682930a4-9dc658bc.md) | This query maps any IP indicators of compromise (IOCs) from threat intelligence (TI), by searching f... | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP Entity to AzureActivity](../content/threat-intelligence-new-ti-map-ip-entity-to-azureactivity-xdr-7a0c9989-1618-4126-9290-fb77b976d181-16b1e8a9.md) | This query maps any IP indicators of compromise (IOCs) from threat intelligence (TI), by searching f... | [`AzureActivity`](../tables/azureactivity.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP Entity to CommonSecurityLog](../content/threat-intelligence-new-ti-map-ip-entity-to-commonsecuritylog-xdr-cdd1933b-ef94-48a4-b94a-18d45b902751-4bbef595.md) | This query maps any IP indicators of compromise (IOCs) from threat intelligence (TI), by searching f... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP Entity to DeviceNetworkEvents](../content/threat-intelligence-new-ti-map-ip-entity-to-devicenetworkevents-xdr-2474343c-9135-42ec-9c40-a1bace43da5c-bc26289e.md) | 'Identifies a match in DeviceNetworkEvents Event data from any IP Indicator from TI.' | [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP Entity to DnsEvents](../content/threat-intelligence-new-ti-map-ip-entity-to-dnsevents-xdr-6418fd33-92f2-407b-bd61-91c0d4bbcb8a-f8fc7a6e.md) | This query maps any IP indicators of compromise (IOCs) from threat intelligence (TI), by searching f... | [`DnsEvents`](../tables/dnsevents.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP Entity to Duo Security](../content/threat-intelligence-new-ti-map-ip-entity-to-duo-security-xdr-4988c238-a118-442c-80bd-6c689a1b2e97-39f02a96.md) | 'This query maps any IP indicators of compromise (IOCs) from threat intelligence (TI), by searching ... | [`CiscoDuo_CL`](../tables/ciscoduo-cl.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP Entity to SigninLogs](../content/threat-intelligence-new-ti-map-ip-entity-to-signinlogs-xdr-edfc9d8a-6fb3-49e2-80c9-fea15d941799-a44ccec5.md) | 'This query maps any IP indicators of compromise (IOCs) from threat intelligence (TI), by searching ... | [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP Entity to VMConnection](../content/threat-intelligence-new-ti-map-ip-entity-to-vmconnection-xdr-aed70d71-adb2-4f73-becd-02150b13950b-04f47400.md) | This query maps any IP indicators of compromise (IOCs) from threat intelligence (TI), by searching f... | [`VMConnection`](../tables/vmconnection.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP Entity to W3CIISLog](../content/threat-intelligence-new-ti-map-ip-entity-to-w3ciislog-xdr-888c4736-e604-48eb-b2c7-3462356d9510-02861d8e.md) | This query maps any IP indicators of compromise (IOCs) from threat intelligence (TI), by searching f... | [`W3CIISLog`](../tables/w3ciislog.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP entity to AWSCloudTrail](../content/threat-intelligence-new-ti-map-ip-entity-to-awscloudtrail-xdr-69f55be4-1b13-42d0-b975-a1e59c996dd2-09f5e693.md) | Identifies a match in AWSCloudTrail from any IP IOC from TI | [`AWSCloudTrail`](../tables/awscloudtrail.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP entity to AppServiceHTTPLogs](../content/threat-intelligence-new-ti-map-ip-entity-to-appservicehttplogs-xdr-206277b1-9a2c-4c62-9ee8-a4c888810d3c-cc518996.md) | Identifies a match in AppServiceHTTPLogs from any IP IOC from TI | [`AppServiceHTTPLogs`](../tables/appservicehttplogs.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP entity to Azure Key Vault logs](../content/threat-intelligence-new-ti-map-ip-entity-to-azure-key-vault-logs-xdr-7c8051a7-3d29-4c0d-a340-893423f7b0a5-6c37c983.md) | Identifies a match in Azure Key Vault logs from any IP IOC from TI | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP entity to AzureFirewall](../content/threat-intelligence-new-ti-map-ip-entity-to-azurefirewall-xdr-4992d2f3-d6c0-4271-adac-b23532ba4492-c8ac32fc.md) | Identifies a match in AzureFirewall (NetworkRule & ApplicationRule Logs) from any IP IOC from TI | [`AZFWApplicationRule`](../tables/azfwapplicationrule.md) *(read)*<br>[`AZFWNetworkRule`](../tables/azfwnetworkrule.md) *(read)*<br>[`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP entity to AzureNetworkAnalytics_CL (NSG Flow Logs)](../content/threat-intelligence-new-ti-map-ip-entity-to-azurenetworkanalytics-cl-nsg-flow-logs-xdr-929160b7-4449-4307-a3f9-bb742d1b8f01-d40134dd.md) | Identifies a match in AzureNetworkAnalytics_CL (NSG Flow Logs) from any IP IOC from TI that was Allo... | [`AzureNetworkAnalytics_CL`](../tables/azurenetworkanalytics-cl.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP entity to Cloud App Events](../content/threat-intelligence-new-ti-map-ip-entity-to-cloud-app-events-xdr-16a45aee-5e39-4d1b-b508-40f847c99353-dc1d436b.md) | 'Identifies compromises and attacks and detect malicious activities in one's IP entity from TI' | [`CloudAppEvents`](../tables/cloudappevents.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP entity to DNS Events (ASIM DNS schema)](../content/threat-intelligence-new-ti-map-ip-entity-to-dns-events-asim-dns-schema-xdr-b306fba8-1a28-449f-aa24-30362e16d4f5-673d81a4.md) | 'This rule identifies DNS requests for which response IP address is a known IoC. This analytic rule ... | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP entity to GitHub_CL](../content/threat-intelligence-new-ti-map-ip-entity-to-github-cl-xdr-43d6c173-64c8-4416-b32e-636a9f318d15-9d443aca.md) | 'Identifies a match in GitHub_CL table from any IP IOC from TI' | [`GitHub_CL`](../tables/github-cl.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP entity to Network Session Events (ASIM Network Session schema)](../content/threat-intelligence-new-ti-map-ip-entity-to-network-session-events-asim-network-session-schema-xdr-54f4ceb4-fd83-4633-b5b0-c0de9feb8890-6f2e4aa8.md) | 'This rule identifies a match Network Sessions for which the source or destination IP address is a k... | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP entity to OfficeActivity](../content/threat-intelligence-new-ti-map-ip-entity-to-officeactivity-xdr-f50280e5-5eb1-4e95-99fd-9d584a987bdd-10eb7ada.md) | This query maps any IP indicators of compromise (IOCs) from threat intelligence (TI), by searching f... | [`OfficeActivity`](../tables/officeactivity.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP entity to Web Session Events (ASIM Web Session schema)](../content/threat-intelligence-new-ti-map-ip-entity-to-web-session-events-asim-web-session-schema-xdr-0548be6c-135e-4eb6-b9ff-14a09df62c77-099772f9.md) | This rule identifies Web Sessions for which the source IP address is a known IoC. This rule uses the... | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map IP entity to Workday(ASimAuditEventLogs)](../content/threat-intelligence-new-ti-map-ip-entity-to-workday-asimauditeventlogs-xdr-92e8e945-6e99-4e4b-bef8-468b4c19fc3a-a873d877.md) | Detects a match in Workday activity from any IP Indicator of Compromise (IOC) provided by Threat Int... | [`ASimAuditEventLogs`](../tables/asimauditeventlogs.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map URL Entity to AuditLogs](../content/threat-intelligence-new-ti-map-url-entity-to-auditlogs-xdr-9991c277-e0a1-4079-8c40-fbfca2705615-85157a07.md) | 'This query identifies any URL indicators of compromise (IOCs) from threat intelligence (TI) by sear... | [`AuditLogs`](../tables/auditlogs.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map URL Entity to DeviceNetworkEvents](../content/threat-intelligence-new-ti-map-url-entity-to-devicenetworkevents-xdr-4f0356b2-d344-4c19-9375-31b9575d80cb-3851f63a.md) | 'This query identifies any URL indicators of compromise (IOCs) from threat intelligence (TI) by sear... | [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map URL Entity to EmailUrlInfo](../content/threat-intelligence-new-ti-map-url-entity-to-emailurlinfo-xdr-9e32e545-e60c-47de-9941-f9ca1ada0a42-e92a84b3.md) | 'This query identifies any URL indicators of compromise (IOCs) from threat intelligence (TI) by sear... | [`EmailEvents`](../tables/emailevents.md) *(read)*<br>[`EmailUrlInfo`](../tables/emailurlinfo.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map URL Entity to PaloAlto Data](../content/threat-intelligence-new-ti-map-url-entity-to-paloalto-data-xdr-32b437c4-dddb-45b3-9aae-5188e80624b0-9a75443e.md) | 'This query identifies any URL indicators of compromise (IOCs) from threat intelligence (TI) by sear... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map URL Entity to SecurityAlert Data](../content/threat-intelligence-new-ti-map-url-entity-to-securityalert-data-xdr-3b6bdb38-93c5-452f-ab3a-97a3d1320d16-34bc687e.md) | 'This query identifies any URL indicators of compromise (IOCs) from threat intelligence (TI) by sear... | *Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map URL Entity to Syslog Data](../content/threat-intelligence-new-ti-map-url-entity-to-syslog-data-xdr-4de24a28-dcd0-4a0d-bf14-96d8483dc05a-3aeaa660.md) | 'This query identifies any URL indicators of compromise (IOCs) from threat intelligence (TI) by sear... | [`Syslog`](../tables/syslog.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map URL Entity to UrlClickEvents](../content/threat-intelligence-new-ti-map-url-entity-to-urlclickevents-xdr-ad4fa1f2-2189-459c-9458-f77d2039d2f5-bf4dbe06.md) | 'This query identifies any URL indicators of compromise (IOCs) from threat intelligence (TI) by sear... | [`UrlClickEvents`](../tables/urlclickevents.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map URL entity to Cloud App Events](../content/threat-intelligence-new-ti-map-url-entity-to-cloud-app-events-xdr-526df43b-f514-477c-af7a-c8d3586457fb-943db8df.md) | 'Identifies compromises and attacks and detect malicious activities in one's URL entity from TI' | [`CloudAppEvents`](../tables/cloudappevents.md) *(read)*<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+| [TI Map URL entity to Web Session Events (ASIM Web Session schema)](../content/threat-intelligence-new-ti-map-url-entity-to-web-session-events-asim-web-session-schema-xdr-3b4a8c72-5a2e-4f1e-b61a-9d8b2a6d7a21-d88eebf3.md) | This rule identifies Web Sessions where the full requested URL matches a known malicious URL from Th... | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
+
 ### Hunting Queries
 
 | Name | Tactics | Tables Used |
@@ -174,6 +233,12 @@ This solution includes **59 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [ThreatIntelligenceNew](../content/threat-intelligence-new-threatintelligencenew-535206c7.md) | *Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md)<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Threat Intelligence](../content/threat-intelligence-new-threat-intelligence-95ed1b54-3b77-50d2-931c-ec25a70092ba-effb3eca.md) | - | *Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)*<br>[`SecurityIncident`](../tables/securityincident.md) *(read)*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
 
 ### Parsers
 

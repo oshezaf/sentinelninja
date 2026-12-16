@@ -82,15 +82,9 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (5)
+## Content Items Using This Table (4)
 
-### Workbooks (5)
-
-**In solution [Microsoft Entra ID](../solutions/microsoft-entra-id.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [ConditionalAccessSISM](../content/microsoft-entra-id-conditionalaccesssism-90abe712.md) |  |
+### Workbooks (4)
 
 **GitHub Only:**
 

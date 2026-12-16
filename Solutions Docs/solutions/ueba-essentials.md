@@ -44,8 +44,8 @@ This solution queries **4 table(s)** from its content items:
 | Table | Used By Content |
 |-------|----------------|
 | [`AuditLogs`](../tables/auditlogs.md) | Hunting |
-| [`SentinelBehaviorEntities`](../tables/sentinelbehaviorentities.md) | Workbooks |
-| [`SentinelBehaviorInfo`](../tables/sentinelbehaviorinfo.md) | Workbooks |
+| [`SentinelBehaviorEntities`](../tables/sentinelbehaviorentities.md) | Defender Workbook, Workbooks |
+| [`SentinelBehaviorInfo`](../tables/sentinelbehaviorinfo.md) | Defender Workbook, Workbooks |
 | [`SigninLogs`](../tables/signinlogs.md) | Hunting |
 
 ### Internal Tables
@@ -60,12 +60,13 @@ The following **3 table(s)** are used internally by this solution's content item
 
 ## Content Items
 
-This solution includes **31 content item(s)**:
+This solution includes **32 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Hunting Queries | 30 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Hunting Queries
 
@@ -107,6 +108,12 @@ This solution includes **31 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [UEBABehaviorsAnalysisWorkbook](../content/ueba-essentials-uebabehaviorsanalysisworkbook-c444e4d9.md) | [`SentinelBehaviorEntities`](../tables/sentinelbehaviorentities.md)<br>[`SentinelBehaviorInfo`](../tables/sentinelbehaviorinfo.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [UEBA Behaviors Analysis Workbook](../content/ueba-essentials-ueba-behaviors-analysis-workbook-44b44b54-a8dd-54bc-88d9-4dd2be93f306-eeac6a0d.md) | - | [`SentinelBehaviorEntities`](../tables/sentinelbehaviorentities.md) *(read)*<br>[`SentinelBehaviorInfo`](../tables/sentinelbehaviorinfo.md) *(read)* |
 
 ## Release Notes
 

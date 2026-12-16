@@ -41,15 +41,15 @@ This solution queries **9 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Workbooks |
-| [`DeviceFileEvents`](../tables/devicefileevents.md) | Workbooks |
-| [`DeviceInfo`](../tables/deviceinfo.md) | Workbooks |
-| [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) | Workbooks |
-| [`DeviceProcessEvents`](../tables/deviceprocessevents.md) | Workbooks |
-| [`Heartbeat`](../tables/heartbeat.md) | Workbooks |
-| [`SecurityEvent`](../tables/securityevent.md) | Workbooks |
-| [`SigninLogs`](../tables/signinlogs.md) | Workbooks |
-| [`Syslog`](../tables/syslog.md) | Workbooks |
+| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Defender Workbook, Workbooks |
+| [`DeviceFileEvents`](../tables/devicefileevents.md) | Defender Workbook, Workbooks |
+| [`DeviceInfo`](../tables/deviceinfo.md) | Defender Workbook, Workbooks |
+| [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) | Defender Workbook, Workbooks |
+| [`DeviceProcessEvents`](../tables/deviceprocessevents.md) | Defender Workbook, Workbooks |
+| [`Heartbeat`](../tables/heartbeat.md) | Defender Workbook, Workbooks |
+| [`SecurityEvent`](../tables/securityevent.md) | Defender Workbook, Workbooks |
+| [`SigninLogs`](../tables/signinlogs.md) | Defender Workbook, Workbooks |
+| [`Syslog`](../tables/syslog.md) | Defender Workbook, Workbooks |
 
 ### Internal Tables
 
@@ -57,24 +57,31 @@ The following **4 table(s)** are used internally by this solution's content item
 
 | Table | Used By Content |
 |-------|----------------|
-| [`SecurityAlert`](../tables/securityalert.md) | Workbooks |
-| [`SecurityIncident`](../tables/securityincident.md) | Workbooks |
-| [`ThreatIntelIndicators`](../tables/threatintelindicators.md) | Workbooks |
-| [`Watchlist`](../tables/watchlist.md) | Workbooks |
+| [`SecurityAlert`](../tables/securityalert.md) | Defender Workbook, Workbooks |
+| [`SecurityIncident`](../tables/securityincident.md) | Defender Workbook, Workbooks |
+| [`ThreatIntelIndicators`](../tables/threatintelindicators.md) | Defender Workbook, Workbooks |
+| [`Watchlist`](../tables/watchlist.md) | Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **1 content item(s)**:
+This solution includes **2 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [HIPAACompliance](../content/hipaa-compliance-hipaacompliance-3850f8c8.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`DeviceFileEvents`](../tables/devicefileevents.md)<br>[`DeviceInfo`](../tables/deviceinfo.md)<br>[`DeviceNetworkEvents`](../tables/devicenetworkevents.md)<br>[`DeviceProcessEvents`](../tables/deviceprocessevents.md)<br>[`Heartbeat`](../tables/heartbeat.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>[`Syslog`](../tables/syslog.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md)<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md)<br>[`Watchlist`](../tables/watchlist.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [HIPAA Compliance Workbook (Preview)](../content/hipaa-compliance-hipaa-compliance-workbook-preview-30cac020-0a57-5d5b-abeb-282bc1b66a9d-2108bec2.md) | - | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)*<br>[`DeviceFileEvents`](../tables/devicefileevents.md) *(read)*<br>[`DeviceInfo`](../tables/deviceinfo.md) *(read)*<br>[`DeviceNetworkEvents`](../tables/devicenetworkevents.md) *(read)*<br>[`DeviceProcessEvents`](../tables/deviceprocessevents.md) *(read)*<br>[`Heartbeat`](../tables/heartbeat.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)*<br>[`Syslog`](../tables/syslog.md) *(read)*<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)*<br>[`SecurityIncident`](../tables/securityincident.md) *(read)*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)*<br>[`Watchlist`](../tables/watchlist.md) *(read)* |
 
 ## Release Notes
 

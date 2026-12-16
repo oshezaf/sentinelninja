@@ -112,7 +112,7 @@
 <tr>
   <td><a href="../tables/dnsevents.html"><code>DnsEvents</code></a></td>
   <td><a href="../connectors/dns.html">DNS</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/dnsinventory.html"><code>DnsInventory</code></a></td>
@@ -127,7 +127,7 @@
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>15 content item(s)</strong>:</p>
+<p>This solution includes <strong>21 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -145,7 +145,15 @@
   <td style="text-align:left">5</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">5</td>
+</tr>
+<tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 </tbody>
@@ -190,6 +198,43 @@
   <td style="text-align:left">Medium</td>
   <td style="text-align:left">Discovery</td>
   <td style="text-align:left"><a href="../tables/dnsevents.html"><code>DnsEvents</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/windows-server-dns-dns-events-related-to-tor-proxies-xdr-a83ef0f4-dace-4767-bce3-ebd32599d2a0-f7a6757e.html">DNS events related to ToR proxies</a></td>
+  <td style="text-align:left">'Identifies IP addresses performing DNS lookups associated with common ToR proxies.'</td>
+  <td style="text-align:left"><a href="../tables/dnsevents.html"><code>DnsEvents</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/windows-server-dns-dns-events-related-to-mining-pools-xdr-0d76e9cf-788d-4a69-ac7d-f234826b5bed-c34d87cf.html">DNS events related to mining pools</a></td>
+  <td style="text-align:left">'Identifies IP addresses that may be performing DNS lookups associated with common currency mining p...</td>
+  <td style="text-align:left"><a href="../tables/dnsevents.html"><code>DnsEvents</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/windows-server-dns-nrt-dns-events-related-to-mining-pools-xdr-d5b32cd4-2328-43da-ab47-cd289c1f5efc-f595e351.html">NRT DNS events related to mining pools</a></td>
+  <td style="text-align:left">'Identifies IP addresses that may be performing DNS lookups associated with common currency mining p...</td>
+  <td style="text-align:left"><a href="../tables/dnsevents.html"><code>DnsEvents</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/windows-server-dns-potential-dga-detected-xdr-a0907abe-6925-4d90-af2b-c7e89dc201a6-d413db75.html">Potential DGA detected</a></td>
+  <td style="text-align:left">'Identifies clients with a high NXDomain count, which could be indicative of a DGA (cycling through ...</td>
+  <td style="text-align:left"><a href="../tables/dnsevents.html"><code>DnsEvents</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/windows-server-dns-rare-client-observed-with-high-reverse-dns-lookup-count-xdr-15ae38a2-2e29-48f7-883f-863fb25a5a06-bff7ce40.html">Rare client observed with high reverse DNS lookup count</a></td>
+  <td style="text-align:left">'Identifies clients with a high reverse DNS counts that could be carrying out reconnaissance or disc...</td>
+  <td style="text-align:left"><a href="../tables/dnsevents.html"><code>DnsEvents</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>
@@ -262,6 +307,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/windows-server-dns-dns-ed7f9abb.html">Dns</a></td>
   <td style="text-align:left"><a href="../tables/dnsevents.html"><code>DnsEvents</code></a><br><a href="../tables/dnsinventory.html"><code>DnsInventory</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/windows-server-dns-dns-dd5ee099-c7dd-5aef-b112-602fa30b486b-015f5fe7.html">DNS</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/dnsevents.html"><code>DnsEvents</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

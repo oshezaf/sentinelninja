@@ -91,7 +91,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (38)
+## Content Items Using This Table (69)
 
 ### Analytic Rules (30)
 
@@ -130,6 +130,43 @@ This table is ingested by the following connectors:
 | [Dataverse - Unusual sign-in following disabled IP address-based cookie binding protection](../content/microsoft-business-applications-dataverse-unusual-sign-in-following-disabled-ip-address-based-cookie-bin-d7c9549c-7246-4555-8e53-d7b0db546764-05625607.md) |  |
 | [Dataverse - User bulk retrieval outside normal activity](../content/microsoft-business-applications-dataverse-user-bulk-retrieval-outside-normal-activity-08cb7ffc-59c6-4e7d-88e0-327371c9431b-d673ce2b.md) | `Message == "RetrieveMultiple"` |
 
+### Defender Custom Detections (30)
+
+**In solution [Microsoft Business Applications](../solutions/microsoft-business-applications.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Dataverse - Anomalous application user activity](../content/microsoft-business-applications-dataverse-anomalous-application-user-activity-xdr-0820da12-e895-417f-9175-7c256fcfb33e-a284edf1.md) |  |
+| [Dataverse - Audit log data deletion](../content/microsoft-business-applications-dataverse-audit-log-data-deletion-xdr-f1634822-b7e9-44f5-95ac-fa4a04f14513-37826b0d.md) | `Message in "DeleteAuditData,DeleteRecordChangeHistory"` |
+| [Dataverse - Audit logging disabled](../content/microsoft-business-applications-dataverse-audit-logging-disabled-xdr-ea07523b-e6b8-469b-9e25-cdef1ae6fb45-00da50e0.md) |  |
+| [Dataverse - Bulk record ownership re-assignment or sharing](../content/microsoft-business-applications-dataverse-bulk-record-ownership-re-assignment-or-sharing-xdr-6e480329-84bc-409a-b97b-22e8102af3ca-4e79fdc4.md) | `Message in "Assign,GrantAccess,ModifyAccess"` |
+| [Dataverse - Export activity from terminated or notified employee](../content/microsoft-business-applications-dataverse-export-activity-from-terminated-or-notified-employee-xdr-0881b209-62c9-4b15-9f9a-e0c1d1b1eb7b-8f5deb1f.md) |  |
+| [Dataverse - Hierarchy security manipulation](../content/microsoft-business-applications-dataverse-hierarchy-security-manipulation-xdr-2df0adf5-92a8-4ee0-a123-3eb5be1eed02-8af160d1.md) |  |
+| [Dataverse - Honeypot instance activity](../content/microsoft-business-applications-dataverse-honeypot-instance-activity-xdr-11650b85-d8cc-49c4-8c04-a8a739635983-fdb69c90.md) | `Message == "UserSignIn"` |
+| [Dataverse - Login by a sensitive privileged user](../content/microsoft-business-applications-dataverse-login-by-a-sensitive-privileged-user-xdr-f327816b-9328-4b17-9290-a02adc2f4928-00ae2264.md) |  |
+| [Dataverse - Login from IP in the block list](../content/microsoft-business-applications-dataverse-login-from-ip-in-the-block-list-xdr-666fef96-1bb8-4abf-ad72-e5cb49561381-ee22b184.md) | `Message == "UserSignIn"` |
+| [Dataverse - Login from IP not in the allow list](../content/microsoft-business-applications-dataverse-login-from-ip-not-in-the-allow-list-xdr-81c693fe-f6c4-4352-bc10-3526f6e22637-21b59611.md) |  |
+| [Dataverse - Malware found in SharePoint document management site](../content/microsoft-business-applications-dataverse-malware-found-in-sharepoint-document-management-site-xdr-2e3878bb-d519-43aa-9992-ea069df099e4-4b5c0032.md) |  |
+| [Dataverse - Mass deletion of records](../content/microsoft-business-applications-dataverse-mass-deletion-of-records-xdr-716cf6d4-97ad-407b-923e-6790083acb58-e4eb88f3.md) | `Message == "BulkDelete"` |
+| [Dataverse - Mass export of records to Excel](../content/microsoft-business-applications-dataverse-mass-export-of-records-to-excel-xdr-57000f0d-ff5d-4166-94b6-aa5fb62b16ec-42f7832e.md) |  |
+| [Dataverse - Mass record updates](../content/microsoft-business-applications-dataverse-mass-record-updates-xdr-df577f0f-1d8a-4420-9057-a07f0edb15c8-b61b1a60.md) | `Message == "Update"` |
+| [Dataverse - New Dataverse application user activity type](../content/microsoft-business-applications-dataverse-new-dataverse-application-user-activity-type-xdr-5c768e7d-7e5e-4d57-80d4-3f50c96fbf70-628ea0bd.md) |  |
+| [Dataverse - New non-interactive identity granted access](../content/microsoft-business-applications-dataverse-new-non-interactive-identity-granted-access-xdr-682e230c-e5da-4085-8666-701d1f1be7de-68dc2003.md) |  |
+| [Dataverse - New sign-in from an unauthorized domain](../content/microsoft-business-applications-dataverse-new-sign-in-from-an-unauthorized-domain-xdr-4c1c9aee-8e44-4bb9-bd53-f3e7d6761282-a7aed525.md) | `Message == "UserSignIn"` |
+| [Dataverse - New user agent type that was not used before](../content/microsoft-business-applications-dataverse-new-user-agent-type-that-was-not-used-before-xdr-34a5d79b-8f9a-420c-aa64-7f4d262ac29a-89f2d736.md) | `UserAgent has_any "Gecko"` |
+| [Dataverse - New user agent type that was not used with Office 365](../content/microsoft-business-applications-dataverse-new-user-agent-type-that-was-not-used-with-office-365-xdr-094b3c0a-1f63-42f7-9535-c8c7b7198328-9758614e.md) |  |
+| [Dataverse - Organization settings modified](../content/microsoft-business-applications-dataverse-organization-settings-modified-xdr-a6f6b734-3db8-4259-a988-69e0b8eac0c2-7893b9c8.md) | `EntityName == "organization"`<br>`Message == "Update"` |
+| [Dataverse - Removal of blocked file extensions](../content/microsoft-business-applications-dataverse-removal-of-blocked-file-extensions-xdr-1b1061be-2595-4492-af6d-1c8a5fc9576d-436ce839.md) | `EntityName == "organization"`<br>`Message == "Update"` |
+| [Dataverse - SharePoint document management site added or updated](../content/microsoft-business-applications-dataverse-sharepoint-document-management-site-added-or-updated-xdr-c4c3510a-0ee0-4561-9835-47882ffa7f46-d558da4c.md) | `EntityName == "sharepointsite"`<br>`Message in "Create,Update"` |
+| [Dataverse - Suspicious security role modifications](../content/microsoft-business-applications-dataverse-suspicious-security-role-modifications-xdr-e44a58b2-b63a-4eb9-92da-85660d73495c-e46343ab.md) |  |
+| [Dataverse - Suspicious use of TDS endpoint](../content/microsoft-business-applications-dataverse-suspicious-use-of-tds-endpoint-xdr-d875af10-6bb9-4d6a-a6e4-78439a98bf4b-c11b6df3.md) | `Message == "ExecutePowerBISql"` |
+| [Dataverse - Suspicious use of Web API](../content/microsoft-business-applications-dataverse-suspicious-use-of-web-api-xdr-8a6ecba2-ccfe-4c8c-b086-fa3e6ff7fa86-bcaee20a.md) | `Message == "UserSignIn"` |
+| [Dataverse - TI map IP to DataverseActivity](../content/microsoft-business-applications-dataverse-ti-map-ip-to-dataverseactivity-xdr-56d5aa0c-d871-4167-ba13-61c2f0fd17bf-8ee3554c.md) |  |
+| [Dataverse - TI map URL to DataverseActivity](../content/microsoft-business-applications-dataverse-ti-map-url-to-dataverseactivity-xdr-d88a0e22-3b6a-40c2-af28-c064b44d03b7-59bd1374.md) | `Fields has "http"`<br>`Message in "Create,Update"` |
+| [Dataverse - Terminated employee exfiltration to USB drive](../content/microsoft-business-applications-dataverse-terminated-employee-exfiltration-to-usb-drive-xdr-c5e75cb6-cea0-49c2-a998-da414035aac1-a5144905.md) |  |
+| [Dataverse - Unusual sign-in following disabled IP address-based cookie binding protection](../content/microsoft-business-applications-dataverse-unusual-sign-in-following-disabled-ip-address-based-cookie-xdr-d7c9549c-7246-4555-8e53-d7b0db546764-fee2b7c2.md) |  |
+| [Dataverse - User bulk retrieval outside normal activity](../content/microsoft-business-applications-dataverse-user-bulk-retrieval-outside-normal-activity-xdr-08cb7ffc-59c6-4e7d-88e0-327371c9431b-83f026da.md) | `Message == "RetrieveMultiple"` |
+
 ### Hunting Queries (7)
 
 **In solution [Microsoft Business Applications](../solutions/microsoft-business-applications.md):**
@@ -152,73 +189,81 @@ This table is ingested by the following connectors:
 |:-------------|
 | [Dynamics365Activity](../content/microsoft-business-applications-dynamics365activity-1015284f.md) |
 
-## Selection Criteria Summary (13 criteria, 17 total references)
+### Defender Workbooks (1)
 
-References by type: 0 connectors, 17 content items, 0 ASIM parsers, 0 other parsers.
+**In solution [Microsoft Business Applications](../solutions/microsoft-business-applications.md):** `Message in "Delete,SendEmail"`<br>`Message contains "ExportToExcel"`<br>`Message contains "Retrieve"`<br>`OriginalObjectId startswith "GrantAccess"`
+
+| Content Item |
+|:-------------|
+| [Dynamics 365 Activity](../content/microsoft-business-applications-dynamics-365-activity-48e11353-4cf8-5253-a08c-bab36cb58429-acef940c.md) |
+
+## Selection Criteria Summary (13 criteria, 33 total references)
+
+References by type: 0 connectors, 33 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Message == "UserSignIn"` | - | 4 | - | - | **4** |
-| `EntityName == "organization"`<br>`Message == "Update"` | - | 2 | - | - | **2** |
-| `Message in "DeleteAuditData,DeleteRecordChangeHistory"` | - | 1 | - | - | **1** |
+| `Message == "UserSignIn"` | - | 8 | - | - | **8** |
+| `EntityName == "organization"`<br>`Message == "Update"` | - | 4 | - | - | **4** |
+| `Message in "DeleteAuditData,DeleteRecordChangeHistory"` | - | 2 | - | - | **2** |
+| `Message in "Assign,GrantAccess,ModifyAccess"` | - | 2 | - | - | **2** |
+| `Message == "BulkDelete"` | - | 2 | - | - | **2** |
+| `Message == "Update"` | - | 2 | - | - | **2** |
+| `UserAgent has_any "Gecko"` | - | 2 | - | - | **2** |
+| `EntityName == "sharepointsite"`<br>`Message in "Create,Update"` | - | 2 | - | - | **2** |
+| `Message == "ExecutePowerBISql"` | - | 2 | - | - | **2** |
+| `Fields has "http"`<br>`Message in "Create,Update"` | - | 2 | - | - | **2** |
+| `Message == "RetrieveMultiple"` | - | 2 | - | - | **2** |
+| `Message in "Delete,SendEmail"`<br>`Message contains "ExportToExcel"`<br>`Message contains "Retrieve"`<br>`OriginalObjectId startswith "GrantAccess"` | - | 2 | - | - | **2** |
 | `Message in "Disable Organization Audit,Update,UpdateAuditSettings"` | - | 1 | - | - | **1** |
-| `Message in "Assign,GrantAccess,ModifyAccess"` | - | 1 | - | - | **1** |
-| `Message == "BulkDelete"` | - | 1 | - | - | **1** |
-| `Message == "Update"` | - | 1 | - | - | **1** |
-| `UserAgent has_any "Gecko"` | - | 1 | - | - | **1** |
-| `EntityName == "sharepointsite"`<br>`Message in "Create,Update"` | - | 1 | - | - | **1** |
-| `Message == "ExecutePowerBISql"` | - | 1 | - | - | **1** |
-| `Fields has "http"`<br>`Message in "Create,Update"` | - | 1 | - | - | **1** |
-| `Message == "RetrieveMultiple"` | - | 1 | - | - | **1** |
-| `Message in "Delete,SendEmail"`<br>`Message contains "ExportToExcel"`<br>`Message contains "Retrieve"`<br>`OriginalObjectId startswith "GrantAccess"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **17** | **0** | **0** | **17** |
+| **Total** | **0** | **33** | **0** | **0** | **33** |
 
 ### EntityName
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `organization` | - | 2 | - | - | **2** |
-| `sharepointsite` | - | 1 | - | - | **1** |
+| `organization` | - | 4 | - | - | **4** |
+| `sharepointsite` | - | 2 | - | - | **2** |
 
 ### Fields
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has http` | - | 1 | - | - | **1** |
+| `has http` | - | 2 | - | - | **2** |
 
 ### Message
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Update` | - | 6 | - | - | **6** |
-| `UserSignIn` | - | 4 | - | - | **4** |
-| `Create` | - | 2 | - | - | **2** |
-| `DeleteAuditData` | - | 1 | - | - | **1** |
-| `DeleteRecordChangeHistory` | - | 1 | - | - | **1** |
+| `Update` | - | 11 | - | - | **11** |
+| `UserSignIn` | - | 8 | - | - | **8** |
+| `Create` | - | 4 | - | - | **4** |
+| `DeleteAuditData` | - | 2 | - | - | **2** |
+| `DeleteRecordChangeHistory` | - | 2 | - | - | **2** |
+| `Assign` | - | 2 | - | - | **2** |
+| `GrantAccess` | - | 2 | - | - | **2** |
+| `ModifyAccess` | - | 2 | - | - | **2** |
+| `BulkDelete` | - | 2 | - | - | **2** |
+| `ExecutePowerBISql` | - | 2 | - | - | **2** |
+| `RetrieveMultiple` | - | 2 | - | - | **2** |
+| `Delete` | - | 2 | - | - | **2** |
+| `SendEmail` | - | 2 | - | - | **2** |
+| `contains ExportToExcel` | - | 2 | - | - | **2** |
+| `contains Retrieve` | - | 2 | - | - | **2** |
 | `Disable Organization Audit` | - | 1 | - | - | **1** |
 | `UpdateAuditSettings` | - | 1 | - | - | **1** |
-| `Assign` | - | 1 | - | - | **1** |
-| `GrantAccess` | - | 1 | - | - | **1** |
-| `ModifyAccess` | - | 1 | - | - | **1** |
-| `BulkDelete` | - | 1 | - | - | **1** |
-| `ExecutePowerBISql` | - | 1 | - | - | **1** |
-| `RetrieveMultiple` | - | 1 | - | - | **1** |
-| `Delete` | - | 1 | - | - | **1** |
-| `SendEmail` | - | 1 | - | - | **1** |
-| `contains ExportToExcel` | - | 1 | - | - | **1** |
-| `contains Retrieve` | - | 1 | - | - | **1** |
 
 ### OriginalObjectId
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `startswith GrantAccess` | - | 1 | - | - | **1** |
+| `startswith GrantAccess` | - | 2 | - | - | **2** |
 
 ### UserAgent
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has_any Gecko` | - | 1 | - | - | **1** |
+| `has_any Gecko` | - | 2 | - | - | **2** |
 
 ---
 

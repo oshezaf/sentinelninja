@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Microsoft Defender for Office 365 Detections and Insights &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#content" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../asim-browser.html" class="nav-doc-link" title="ASIM Schema Browser">🔎 ASIM Browser</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="microsoft-defender-for-office-365-detections-and-insights">Microsoft Defender for Office 365 Detections and Insights</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#content">Back to Content Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Type</strong></td>
+  <td style="text-align:left">Defender Workbook</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Solution</strong></td>
+  <td style="text-align:left"><a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>ID</strong></td>
+  <td style="text-align:left"><code>e39952df-ba60-50cf-80f6-76f7a2ebf57c</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Instance ID</strong></td>
+  <td style="text-align:left"><code>e39952df-ba60-50cf-80f6-76f7a2ebf57c</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Content Version</strong></td>
+  <td style="text-align:left"><code>3.2.2</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Schema Version</strong></td>
+  <td style="text-align:left"><code>1.0.0</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Resource Type</strong></td>
+  <td style="text-align:left"><code>Microsoft.Security/workbooks</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>API Version</strong></td>
+  <td style="text-align:left"><code>2026-06-01-preview</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Deployment Scope</strong></td>
+  <td style="text-align:left">tenant</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Query Surface</strong></td>
+  <td style="text-align:left">advanced_hunting</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Microsoft%20Defender%20XDR/XDR%20Workbooks/MicrosoftDefenderForOffice365detectionsandinsights.json">View on GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="content-provenance">Content Provenance</h2>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Evidence</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Provenance</strong></td>
+  <td style="text-align:left">native</td>
+</tr>
+</tbody>
+</table>
+<h2 id="evidence-state">Evidence State</h2>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Evidence</th>
+  <th style="text-align:left">State</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Repository</strong></td>
+  <td style="text-align:left"><code>found</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Manifest Selection</strong></td>
+  <td style="text-align:left"><code>selected</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Package Serialization</strong></td>
+  <td style="text-align:left"><code>payload_and_registration</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Catalog</strong></td>
+  <td style="text-align:left"><code>not_checked</code></td>
+</tr>
+</tbody>
+</table>
+<p>No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.</p>
+<h2 id="tables-used">Tables Used</h2>
+<p>This content item queries data from the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:left">Selection Criteria</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/alertevidence.html"><code>AlertEvidence</code></a></td>
+  <td style="text-align:left"><code>ActionType == &quot;Automated Remediation&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/cloudappevents.html"><code>CloudAppEvents</code></a></td>
+  <td style="text-align:left"><code>ActionType in &quot;AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,SubmissionNotification,TeamsImpersonationDetected,UserSubmission&quot;</code><br><code>ActionType == &quot;Automated Remediation&quot;</code><br><code>ActionType contains &quot;AdminSubmission&quot;</code><br><code>ActionType contains &quot;AdminSubmissionTriage&quot;</code><br><code>ActionType contains &quot;Submission&quot;</code><br><code>ActionType contains &quot;UserSubmission&quot;</code><br><code>ActionType contains &quot;UserSubmissionTriage&quot;</code><br><code>ActionType contains &quot;ZAP&quot;</code><br><code>ActionType has &quot;ClickAllowed&quot;</code><br><code>ActionType has &quot;ClickBlocked&quot;</code><br><code>ActionType has &quot;Malware ZAP&quot;</code><br><code>ActionType has &quot;Phish ZAP&quot;</code><br><code>ActionType has &quot;Spam ZAP&quot;</code><br><code>ActionType has &quot;ZAP&quot;</code><br><code>ActionType has_any &quot;ClickAllowed&quot;</code><br><code>ActionType has_any &quot;ClickBlocked&quot;</code><br><code>ActionType has_any &quot;UrlErrorPage&quot;</code><br><code>ActionType has_any &quot;UrlScanInProgress&quot;</code><br><code>ActionType startswith &quot;AdminSubmission&quot;</code><br><code>ActionType startswith &quot;UserSubmission&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/emailevents.html"><code>EmailEvents</code></a></td>
+  <td style="text-align:left"><code>ActionType in &quot;AdminSubmissionSubmitted,Spam ZAP,UserSubmission&quot;</code><br><code>OrgLevelAction in &quot;Allow,Block&quot;</code><br><code>OrgLevelPolicy != &quot;Phishing simulation&quot;</code><br><code>OrgLevelPolicy != &quot;SecOps Mailbox&quot;</code><br><code>OrgLevelPolicy !in &quot;Phishing simulation,SecOps Mailbox&quot;</code><br><code>UserLevelAction in &quot;Allow,Block&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/emailpostdeliveryevents.html"><code>EmailPostDeliveryEvents</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/filemaliciouscontentinfo.html"><code>FileMaliciousContentInfo</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/messageevents.html"><code>MessageEvents</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/messagepostdeliveryevents.html"><code>MessagePostDeliveryEvents</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/messageurlinfo.html"><code>MessageUrlInfo</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
+  <td style="text-align:left"><code>Classification == &quot;TruePositive&quot;</code></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/urlclickevents.html"><code>UrlClickEvents</code></a></td>
+  <td style="text-align:left"></td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">✗</td>
+  <td style="text-align:center">✓</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="defender-workbooks.html">Back to Defender Workbooks</a> · <a href="../solutions/microsoft-defender-xdr.html">Back to Microsoft Defender XDR</a></p>
+
+</div>
+
+</body>
+</html>

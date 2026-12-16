@@ -70,7 +70,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (21)
+## Content Items Using This Table (31)
 
 ### Analytic Rules (10)
 
@@ -88,6 +88,23 @@ This table is ingested by the following connectors:
 | [Jira - User removed from project](../content/atlassianjiraaudit-jira-user-removed-from-project-5d3af0aa-833e-48ed-a29a-8cfd2705c953-c166d30e.md) |  |
 | [Jira - User's password changed multiple times](../content/atlassianjiraaudit-jira-user's-password-changed-multiple-times-943176e8-b979-45c0-8ad3-58ba6cfd41f0-4f11f866.md) |  |
 | [Jira - Workflow scheme copied](../content/atlassianjiraaudit-jira-workflow-scheme-copied-398aa0ca-45a2-4f79-bc21-ee583bbb63bc-cf3ceea7.md) |  |
+
+### Defender Custom Detections (10)
+
+**In solution [AtlassianJiraAudit](../solutions/atlassianjiraaudit.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Jira - Global permission added](../content/atlassianjiraaudit-jira-global-permission-added-xdr-5b0cec45-4a91-4f08-bb1b-392427e8f440-a5fa2196.md) |  |
+| [Jira - New site admin user](../content/atlassianjiraaudit-jira-new-site-admin-user-xdr-b894593a-2b4c-4573-bc47-78715224a6f5-5a020608.md) |  |
+| [Jira - New user created](../content/atlassianjiraaudit-jira-new-user-created-xdr-8c90f30f-c612-407c-91a0-c6a6b41ac199-6342a134.md) |  |
+| [Jira - Permission scheme updated](../content/atlassianjiraaudit-jira-permission-scheme-updated-xdr-72592618-fa57-45e1-9f01-ca8706a5e3f5-b4b92440.md) |  |
+| [Jira - Project roles changed](../content/atlassianjiraaudit-jira-project-roles-changed-xdr-fb6a8001-fe87-4177-a8f3-df2302215c4f-11f8e2ee.md) |  |
+| [Jira - Site admin user password changed](../content/atlassianjiraaudit-jira-site-admin-user-password-changed-xdr-6bf42891-b54d-4b4e-8533-babc5b3ea4c5-9e24c7ff.md) |  |
+| [Jira - User removed from group](../content/atlassianjiraaudit-jira-user-removed-from-group-xdr-c13ecb19-4317-4d87-9a1c-52660dd44a7d-524ec33d.md) |  |
+| [Jira - User removed from project](../content/atlassianjiraaudit-jira-user-removed-from-project-xdr-5d3af0aa-833e-48ed-a29a-8cfd2705c953-767ab0da.md) |  |
+| [Jira - User's password changed multiple times](../content/atlassianjiraaudit-jira-user's-password-changed-multiple-times-xdr-943176e8-b979-45c0-8ad3-58ba6cfd41f0-9d7113c5.md) |  |
+| [Jira - Workflow scheme copied](../content/atlassianjiraaudit-jira-workflow-scheme-copied-xdr-398aa0ca-45a2-4f79-bc21-ee583bbb63bc-34e0658a.md) |  |
 
 ### Hunting Queries (10)
 

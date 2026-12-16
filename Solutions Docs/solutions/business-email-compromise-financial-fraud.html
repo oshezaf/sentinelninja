@@ -152,7 +152,7 @@
 </tr>
 <tr>
   <td><a href="../tables/auditlogs.html"><code>AuditLogs</code></a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 <tr>
   <td><a href="../tables/awsbucketapilogs-cl.html"><code>AwsBucketAPILogs_CL</code></a></td>
@@ -164,7 +164,7 @@
 </tr>
 <tr>
   <td><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 <tr>
   <td><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
@@ -188,12 +188,12 @@
 </tr>
 <tr>
   <td><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>20 content item(s)</strong>:</p>
+<p>This solution includes <strong>25 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -209,6 +209,10 @@
 <tr>
   <td style="text-align:left">Analytic Rules</td>
   <td style="text-align:left">7</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">5</td>
 </tr>
 </tbody>
 </table>
@@ -264,6 +268,43 @@
   <td style="text-align:left">Low</td>
   <td style="text-align:left">PrivilegeEscalation</td>
   <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/business-email-compromise-financial-fraud-account-elevated-to-new-role-xdr-c1c66f0b-5531-4a3e-a619-9d2f770ef730-076585f0.html">Account Elevated to New Role</a></td>
+  <td style="text-align:left">'Detects an account that is elevated to a new role where that account has not had that role in the l...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/business-email-compromise-financial-fraud-authentication-method-changed-for-privileged-account-xdr-feb0a2fb-ae75-4343-8cbc-ed545f1da289-cc093a8c.html">Authentication Method Changed for Privileged Account</a></td>
+  <td style="text-align:left">'Identifies authentication methods being changed for a privileged account. This could be an indicati...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/business-email-compromise-financial-fraud-malicious-bec-inbox-rule-xdr-8ac77493-3cae-4840-8634-15fb23f8fb68-542f1ae6.html">Malicious BEC Inbox Rule</a></td>
+  <td style="text-align:left">'Often times after the initial compromise in a BEC attack the attackers create inbox rules to delete...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/business-email-compromise-financial-fraud-privileged-account-permissions-changed-xdr-0433c8a3-9aa6-4577-beef-2ea23be41137-6203dd8f.html">Privileged Account Permissions Changed</a></td>
+  <td style="text-align:left">'Detects changes to permissions assigned to admin users. Threat actors may try and increase permissi...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/business-email-compromise-financial-fraud-user-added-to-admin-role-xdr-2a09f8cb-deb7-4c40-b08b-9137667f1c0b-09a73c8c.html">User Added to Admin Role</a></td>
+  <td style="text-align:left">'Detects a user being added to a new privileged role. Monitor these additions to ensure the users ar...</td>
+  <td style="text-align:left"><a href="../tables/auditlogs.html"><code>AuditLogs</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

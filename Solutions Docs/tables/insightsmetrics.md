@@ -53,23 +53,44 @@ Official Microsoft Learn documentation for field/column information:
 
 - [InsightsMetrics Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/insightsmetrics)
 
-## Solutions (1)
+## Solutions (2)
 
 This table is used by the following solutions:
 
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
+- [Windows Security Events](../solutions/windows-security-events.md)
 
 ---
 
-## Content Items Using This Table (1)
+## Content Items Using This Table (4)
 
-### Workbooks (1)
+### Workbooks (2)
 
 **In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `Namespace in "Memory,Network,Processor"`
 
 | Workbook |
 |:-------------|
 | [MaturityModelForEventLogManagement_M2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagement-m2131-12ca6fed.md) |
+
+**In solution [Windows Security Events](../solutions/windows-security-events.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [EventAnalyzer](../content/windows-security-events-eventanalyzer-30e8f73e.md) |  |
+
+### Defender Workbooks (2)
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `Namespace in "Memory,Network,Processor"`
+
+| Content Item |
+|:-------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
+
+**In solution [Windows Security Events](../solutions/windows-security-events.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [EventAnalyzer](../content/windows-security-events-eventanalyzer-82d884a4-f72d-542e-ad9e-53c6db81345e-28420d04.md) |  |
 
 ## Resource Types
 
@@ -86,22 +107,22 @@ This table collects data from the following Azure resource types:
 - `microsoft.hybridcontainerservice/provisionedclusters`
 - `microsoft.devices/iothubs`
 
-## Selection Criteria Summary (1 criteria, 1 total references)
+## Selection Criteria Summary (1 criteria, 2 total references)
 
-References by type: 0 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 2 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Namespace in "Memory,Network,Processor"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **1** | **0** | **0** | **1** |
+| `Namespace in "Memory,Network,Processor"` | - | 2 | - | - | **2** |
+| **Total** | **0** | **2** | **0** | **0** | **2** |
 
 ### Namespace
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Memory` | - | 1 | - | - | **1** |
-| `Network` | - | 1 | - | - | **1** |
-| `Processor` | - | 1 | - | - | **1** |
+| `Memory` | - | 2 | - | - | **2** |
+| `Network` | - | 2 | - | - | **2** |
+| `Processor` | - | 2 | - | - | **2** |
 
 ---
 

@@ -66,7 +66,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (22)
+## Content Items Using This Table (34)
 
 ### Analytic Rules (11)
 
@@ -85,6 +85,24 @@ This table is ingested by the following connectors:
 | [Sentinel One - Rule disabled](../content/sentinelone-sentinel-one-rule-disabled-84e210dd-8982-4398-b6f3-264fd72d036c-8dd4a965.md) |  |
 | [Sentinel One - Same custom rule triggered on different hosts](../content/sentinelone-sentinel-one-same-custom-rule-triggered-on-different-hosts-5586d378-1bce-4d9b-9ac8-e7271c9d5a9a-6f74484f.md) |  |
 | [Sentinel One - User viewed agent's passphrase](../content/sentinelone-sentinel-one-user-viewed-agent's-passphrase-51999097-60f4-42c0-bee8-fa28160e5583-1188d485.md) |  |
+
+### Defender Custom Detections (11)
+
+**In solution [SentinelOne](../solutions/sentinelone.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Sentinel One - Admin login from new location](../content/sentinelone-sentinel-one-admin-login-from-new-location-xdr-382f37b3-b49a-492f-b436-a4717c8c5c3e-8a3981de.md) |  |
+| [Sentinel One - Agent uninstalled from multiple hosts](../content/sentinelone-sentinel-one-agent-uninstalled-from-multiple-hosts-xdr-4ad87e4a-d045-4c6b-9652-c9de27fcb442-b5ae492e.md) |  |
+| [Sentinel One - Alert from custom rule](../content/sentinelone-sentinel-one-alert-from-custom-rule-xdr-5f37de91-ff2b-45fb-9eda-49e9f76a3942-a5c980d9.md) |  |
+| [Sentinel One - Blacklist hash deleted](../content/sentinelone-sentinel-one-blacklist-hash-deleted-xdr-de339761-2298-4b37-8f1b-80ebd4f0b5f6-8eb44d9b.md) |  |
+| [Sentinel One - Exclusion added](../content/sentinelone-sentinel-one-exclusion-added-xdr-4224409f-a7bf-45eb-a931-922d79575a05-bc3ba6bf.md) |  |
+| [Sentinel One - Multiple alerts on host](../content/sentinelone-sentinel-one-multiple-alerts-on-host-xdr-47e427e6-61bc-4e24-8d16-a12871b9f939-6b332dc7.md) |  |
+| [Sentinel One - New admin created](../content/sentinelone-sentinel-one-new-admin-created-xdr-e73d293d-966c-47ec-b8e0-95255755f12c-b2825ad6.md) |  |
+| [Sentinel One - Rule deleted](../content/sentinelone-sentinel-one-rule-deleted-xdr-e171b587-22bd-46ec-b96c-7c99024847a7-86e52d71.md) |  |
+| [Sentinel One - Rule disabled](../content/sentinelone-sentinel-one-rule-disabled-xdr-84e210dd-8982-4398-b6f3-264fd72d036c-44c31e61.md) |  |
+| [Sentinel One - Same custom rule triggered on different hosts](../content/sentinelone-sentinel-one-same-custom-rule-triggered-on-different-hosts-xdr-5586d378-1bce-4d9b-9ac8-e7271c9d5a9a-7db1a946.md) |  |
+| [Sentinel One - User viewed agent's passphrase](../content/sentinelone-sentinel-one-user-viewed-agent's-passphrase-xdr-51999097-60f4-42c0-bee8-fa28160e5583-de564065.md) |  |
 
 ### Hunting Queries (10)
 
@@ -110,6 +128,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [SentinelOne](../content/sentinelone-sentinelone-8f12ec76.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [SentinelOne](../solutions/sentinelone.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [SentinelOneWorkbook](../content/sentinelone-sentineloneworkbook-4062f7ba-34e5-5514-975c-69a518e69d6d-5b901b44.md) |  |
 
 ## Parsers Using This Table (1)
 

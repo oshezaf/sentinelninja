@@ -59,10 +59,11 @@ This solution uses **5 table(s)**:
 
 ### Internal Tables
 
-The following **1 table(s)** are used internally by this solution's content items:
+The following **2 table(s)** are used internally by this solution's content items:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
+| [`SecurityIncident`](../tables/securityincident.md) | - | Workbooks |
 | [`ThreatIntelIndicators`](../tables/threatintelindicators.md) | - | Analytics, Hunting, Workbooks |
 
 ## Content Items
@@ -106,9 +107,9 @@ This solution includes **41 content item(s)** (37 in solution, 4 discovered 🔍
 | [RecordedFutureDomainCorrelation](../content/recorded-future-recordedfuturedomaincorrelation-be3669be.md) | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
 | [RecordedFutureHashCorrelation](../content/recorded-future-recordedfuturehashcorrelation-1e41d39d.md) | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
 | [RecordedFutureIPCorrelation](../content/recorded-future-recordedfutureipcorrelation-65ad70f0.md) | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
-| [RecordedFutureMalwareThreatHunting](../content/recorded-future-recordedfuturemalwarethreathunting-8c8ddaa1.md) | [`RecordedFutureThreatMapMalware_V2_CL`](../tables/recordedfuturethreatmapmalware-v2-cl.md) |
+| [RecordedFutureMalwareThreatHunting](../content/recorded-future-recordedfuturemalwarethreathunting-8c8ddaa1.md) | [`RecordedFutureThreatMapMalware_V2_CL`](../tables/recordedfuturethreatmapmalware-v2-cl.md)<br>*Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md)<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
 | [RecordedFuturePlaybookAlertOverview](../content/recorded-future-recordedfutureplaybookalertoverview-60ee4c91.md) | - |
-| [RecordedFutureThreatActorHunting](../content/recorded-future-recordedfuturethreatactorhunting-26a6d59e.md) | [`RecordedFutureThreatMap_V2_CL`](../tables/recordedfuturethreatmap-v2-cl.md) |
+| [RecordedFutureThreatActorHunting](../content/recorded-future-recordedfuturethreatactorhunting-26a6d59e.md) | [`RecordedFutureThreatMap_V2_CL`](../tables/recordedfuturethreatmap-v2-cl.md)<br>*Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md)<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
 | [RecordedFutureURLCorrelation](../content/recorded-future-recordedfutureurlcorrelation-7c307c28.md) | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
 
 ### Playbooks

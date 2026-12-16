@@ -54,20 +54,22 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) 🔶 | [Bitglass](../connectors/bitglass.md) | Analytics, Hunting, Workbooks |
+| [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) 🔶 | [Bitglass](../connectors/bitglass.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **22 content item(s)**:
+This solution includes **33 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -84,6 +86,21 @@ This solution includes **22 content item(s)**:
 | [Bitglass - The SmartEdge endpoint agent was uninstalled](../content/bitglass-bitglass-the-smartedge-endpoint-agent-was-uninstalled-40f69a27-8c68-4c8c-bb7c-7eb0f0a8a1fa-7868fb40.md) | Medium | DefenseEvasion | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) |
 | [Bitglass - User Agent string has changed for user](../content/bitglass-bitglass-user-agent-string-has-changed-for-user-4dd61530-859f-49e7-bd27-a173cb1a4589-16f45a1a.md) | Medium | InitialAccess | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) |
 | [Bitglass - User login from new geo location](../content/bitglass-bitglass-user-login-from-new-geo-location-34401e66-9fe9-476b-a443-3a3f89e4f3b0-7cd9f088.md) | Medium | InitialAccess | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Bitglass - Impossible travel distance](../content/bitglass-bitglass-impossible-travel-distance-xdr-cdb6e4a4-b9bd-4c30-94b9-ecce5a72d528-2c617037.md) | 'Detects logins from different geo locations.' | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) *(read)* |
+| [Bitglass - Login from new device](../content/bitglass-bitglass-login-from-new-device-xdr-bfca0251-1581-4185-906b-4805099e3216-ea224d30.md) | 'Detects when a user logins from new device.' | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) *(read)* |
+| [Bitglass - Multiple failed logins](../content/bitglass-bitglass-multiple-failed-logins-xdr-7c570bfc-9f20-490e-80e8-b898c7ce4bda-8e33d93a.md) | 'Detects multiple failed logins.' | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) *(read)* |
+| [Bitglass - Multiple files shared with external entity](../content/bitglass-bitglass-multiple-files-shared-with-external-entity-xdr-09690f9b-33d1-4372-a6aa-eb7d3b3cdebc-dc6f015a.md) | 'Detects when multiple files shared with external entity.' | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) *(read)* |
+| [Bitglass - New admin user](../content/bitglass-bitglass-new-admin-user-xdr-8c8602e6-315d-400f-9d1e-23bbdee1dbfe-4170a76f.md) | 'Detects new admin user.' | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) *(read)* |
+| [Bitglass - New risky user](../content/bitglass-bitglass-new-risky-user-xdr-a123668c-d907-41b9-bf3f-8cb4cd7b163a-fde43f89.md) | 'Detects new risky user.' | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) *(read)* |
+| [Bitglass - Suspicious file uploads](../content/bitglass-bitglass-suspicious-file-uploads-xdr-4b272e82-19f1-40d1-bfdf-74fbb6353e8b-cac91d69.md) | 'Detects suspicious file upload activity.' | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) *(read)* |
+| [Bitglass - The SmartEdge endpoint agent was uninstalled](../content/bitglass-bitglass-the-smartedge-endpoint-agent-was-uninstalled-xdr-40f69a27-8c68-4c8c-bb7c-7eb0f0a8a1fa-c169e022.md) | 'Detects when SmartEdge endpoint agent was uninstalled.' | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) *(read)* |
+| [Bitglass - User Agent string has changed for user](../content/bitglass-bitglass-user-agent-string-has-changed-for-user-xdr-4dd61530-859f-49e7-bd27-a173cb1a4589-51d1a408.md) | 'Detects when User Agent string has changed for user.' | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) *(read)* |
+| [Bitglass - User login from new geo location](../content/bitglass-bitglass-user-login-from-new-geo-location-xdr-34401e66-9fe9-476b-a443-3a3f89e4f3b0-5e4d6f63.md) | 'Detects user login from new geo location.' | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) *(read)* |
 
 ### Hunting Queries
 
@@ -105,6 +122,12 @@ This solution includes **22 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [Bitglass](../content/bitglass-bitglass-1a09746b.md) | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Bitglass](../content/bitglass-bitglass-bb341c5b-d75a-5c11-9501-149ab66b9260-63d7a172.md) | - | [`BitglassLogs_CL`](../tables/bitglasslogs-cl.md) *(read)* |
 
 ### Parsers
 

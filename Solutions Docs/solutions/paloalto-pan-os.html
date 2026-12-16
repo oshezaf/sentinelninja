@@ -128,12 +128,12 @@
 <tr>
   <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
   <td><a href="../connectors/cef.html">Common Event Format (CEF)</a> (dependency), <a href="../connectors/cefama.html">Common Event Format (CEF) via AMA</a> (dependency), <a href="../connectors/paloaltonetworksama.html">[Deprecated] Palo Alto Networks (Firewall) via AMA</a>, <a href="../connectors/paloaltonetworks.html">[Deprecated] Palo Alto Networks (Firewall) via Legacy Agent</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>16 content item(s)</strong>:</p>
+<p>This solution includes <strong>23 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -151,11 +151,19 @@
   <td style="text-align:left">5</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">5</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">2</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">2</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">2</td>
 </tr>
 </tbody>
@@ -203,6 +211,43 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/paloalto-pan-os-microsoft-covid-19-file-hash-indicator-matches-xdr-2be4ef67-a93f-4d8a-981a-88158cb73abd-d2dabba5.html">Microsoft COVID-19 file hash indicator matches</a></td>
+  <td style="text-align:left">Identifies a match in CommonSecurityLog Event data from any FileHash published in the Microsoft COVI...</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/paloalto-pan-os-palo-alto-possible-internal-to-external-port-scanning-xdr-5b72f527-e3f6-4a00-9908-8e4fee14da9f-e01b978e.html">Palo Alto - possible internal to external port scanning</a></td>
+  <td style="text-align:left">'Identifies a list of internal Source IPs (10.x.x.x Hosts) that have triggered 10 or more non-gracef...</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/paloalto-pan-os-palo-alto-possible-nmap-scan-on-with-top-100-option-xdr-4d61bb9a-7f6d-45b1-ac0e-517e2a92f6fd-d1a3654b.html">Palo Alto - possible nmap scan on with top 100 option</a></td>
+  <td style="text-align:left">'Detect possible execution of Nmap top 100 option. This detection will detect scanning of 90% of Top...</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/paloalto-pan-os-palo-alto-potential-beaconing-detected-xdr-f0be259a-34ac-4946-aa15-ca2b115d5feb-f816ee0f.html">Palo Alto - potential beaconing detected</a></td>
+  <td style="text-align:left">Identifies beaconing patterns from Palo Alto Network traffic logs based on recurrent timedelta patte...</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/paloalto-pan-os-palo-alto-threat-signatures-from-unusual-ip-addresses-xdr-89a86f70-615f-4a79-9621-6f68c50f365f-a665a3ea.html">Palo Alto Threat signatures from Unusual IP addresses</a></td>
+  <td style="text-align:left">'Identifies Palo Alto Threat signatures from unusual IP addresses which are not historically seen. T...</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -241,6 +286,28 @@
 <tr>
   <td style="text-align:left"><a href="../content/paloalto-pan-os-paloaltooverview-9f519554.html">PaloAltoOverview</a></td>
   <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/paloalto-pan-os-palo-alto-network-threat-2347398d-dbfd-5cbb-bcec-3f89ff9246bb-15d0c863.html">Palo Alto Network Threat</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/paloalto-pan-os-palo-alto-overview-c3eaca0b-63ec-598f-9c2d-e999a82095ed-5d259cd9.html">Palo Alto overview</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

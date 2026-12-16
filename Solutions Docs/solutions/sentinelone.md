@@ -70,26 +70,28 @@ This solution uses **13 table(s)**:
 | [`OneAlerts_CL`](../tables/onealerts-cl.md) | [SentinelOne (via Codeless Connector Framework)](../connectors/sentineloneccp.md) | - |
 | [`OneGroups_CL`](../tables/onegroups-cl.md) | [SentinelOne (via Codeless Connector Framework)](../connectors/sentineloneccp.md), [SentinelOne V2 (via Codeless Connector Framework)](../connectors/sentinelonev2connector.md) | - |
 | [`OneThreats_CL`](../tables/onethreats-cl.md) | [SentinelOne (via Codeless Connector Framework)](../connectors/sentineloneccp.md), [SentinelOne V2 (via Codeless Connector Framework)](../connectors/sentinelonev2connector.md) | - |
-| [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md) | [[DEPRECATED] SentinelOne (using Azure Function)](../connectors/sentinelone.md) | Analytics, Hunting, Workbooks |
-| [`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md) | [[DEPRECATED] SentinelOne (using Azure Function)](../connectors/sentinelone.md) | Analytics, Hunting, Workbooks |
-| [`SentinelOneAlertsV2_CL`](../tables/sentinelonealertsv2-cl.md) | [[DEPRECATED] SentinelOne (using Azure Function)](../connectors/sentinelone.md) | Analytics, Hunting, Workbooks |
-| [`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) | [[DEPRECATED] SentinelOne (using Azure Function)](../connectors/sentinelone.md) | Analytics, Hunting, Workbooks |
-| [`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) | [[DEPRECATED] SentinelOne (using Azure Function)](../connectors/sentinelone.md) | Analytics, Hunting, Workbooks |
-| [`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) | [[DEPRECATED] SentinelOne (using Azure Function)](../connectors/sentinelone.md) | Analytics, Hunting, Workbooks |
-| [`SentinelOne_CL`](../tables/sentinelone-cl.md) 🔶 | [[DEPRECATED] SentinelOne (using Azure Function)](../connectors/sentinelone.md) | Analytics, Hunting, Workbooks |
+| [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md) | [[DEPRECATED] SentinelOne (using Azure Function)](../connectors/sentinelone.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md) | [[DEPRECATED] SentinelOne (using Azure Function)](../connectors/sentinelone.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`SentinelOneAlertsV2_CL`](../tables/sentinelonealertsv2-cl.md) | [[DEPRECATED] SentinelOne (using Azure Function)](../connectors/sentinelone.md) | Analytics, Defender Workbook, Hunting, Workbooks |
+| [`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) | [[DEPRECATED] SentinelOne (using Azure Function)](../connectors/sentinelone.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) | [[DEPRECATED] SentinelOne (using Azure Function)](../connectors/sentinelone.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) | [[DEPRECATED] SentinelOne (using Azure Function)](../connectors/sentinelone.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`SentinelOne_CL`](../tables/sentinelone-cl.md) 🔶 | [[DEPRECATED] SentinelOne (using Azure Function)](../connectors/sentinelone.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **23 content item(s)**:
+This solution includes **35 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 11 |
+| Custom Detection | 11 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -107,6 +109,22 @@ This solution includes **23 content item(s)**:
 | [Sentinel One - Rule disabled](../content/sentinelone-sentinel-one-rule-disabled-84e210dd-8982-4398-b6f3-264fd72d036c-8dd4a965.md) | Medium | DefenseEvasion | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md)<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md)<br>[`SentinelOneAlertsV2_CL`](../tables/sentinelonealertsv2-cl.md)<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md)<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md)<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md)<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) |
 | [Sentinel One - Same custom rule triggered on different hosts](../content/sentinelone-sentinel-one-same-custom-rule-triggered-on-different-hosts-5586d378-1bce-4d9b-9ac8-e7271c9d5a9a-6f74484f.md) | High | InitialAccess, LateralMovement | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md)<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md)<br>[`SentinelOneAlertsV2_CL`](../tables/sentinelonealertsv2-cl.md)<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md)<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md)<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md)<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) |
 | [Sentinel One - User viewed agent's passphrase](../content/sentinelone-sentinel-one-user-viewed-agent's-passphrase-51999097-60f4-42c0-bee8-fa28160e5583-1188d485.md) | Medium | CredentialAccess | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md)<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md)<br>[`SentinelOneAlertsV2_CL`](../tables/sentinelonealertsv2-cl.md)<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md)<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md)<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md)<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Sentinel One - Admin login from new location](../content/sentinelone-sentinel-one-admin-login-from-new-location-xdr-382f37b3-b49a-492f-b436-a4717c8c5c3e-8a3981de.md) | 'Detects admin user login from new location (IP address).' | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md) *(read)*<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md) *(read)*<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) *(read)*<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) *(read)*<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) *(read)*<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) *(read)* |
+| [Sentinel One - Agent uninstalled from multiple hosts](../content/sentinelone-sentinel-one-agent-uninstalled-from-multiple-hosts-xdr-4ad87e4a-d045-4c6b-9652-c9de27fcb442-b5ae492e.md) | 'Detects when agent was uninstalled from multiple hosts.' | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md) *(read)*<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md) *(read)*<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) *(read)*<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) *(read)*<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) *(read)*<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) *(read)* |
+| [Sentinel One - Alert from custom rule](../content/sentinelone-sentinel-one-alert-from-custom-rule-xdr-5f37de91-ff2b-45fb-9eda-49e9f76a3942-a5c980d9.md) | 'Detects when alert from custom rule received.' | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md) *(read)*<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md) *(read)*<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) *(read)*<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) *(read)*<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) *(read)*<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) *(read)* |
+| [Sentinel One - Blacklist hash deleted](../content/sentinelone-sentinel-one-blacklist-hash-deleted-xdr-de339761-2298-4b37-8f1b-80ebd4f0b5f6-8eb44d9b.md) | 'Detects when blacklist hash was deleted.' | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md) *(read)*<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md) *(read)*<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) *(read)*<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) *(read)*<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) *(read)*<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) *(read)* |
+| [Sentinel One - Exclusion added](../content/sentinelone-sentinel-one-exclusion-added-xdr-4224409f-a7bf-45eb-a931-922d79575a05-bc3ba6bf.md) | 'Detects when new exclusion added.' | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md) *(read)*<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md) *(read)*<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) *(read)*<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) *(read)*<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) *(read)*<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) *(read)* |
+| [Sentinel One - Multiple alerts on host](../content/sentinelone-sentinel-one-multiple-alerts-on-host-xdr-47e427e6-61bc-4e24-8d16-a12871b9f939-6b332dc7.md) | 'Detects when multiple alerts received from same host.' | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md) *(read)*<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md) *(read)*<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) *(read)*<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) *(read)*<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) *(read)*<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) *(read)* |
+| [Sentinel One - New admin created](../content/sentinelone-sentinel-one-new-admin-created-xdr-e73d293d-966c-47ec-b8e0-95255755f12c-b2825ad6.md) | 'Detects when new admin user is created.' | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md) *(read)*<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md) *(read)*<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) *(read)*<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) *(read)*<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) *(read)*<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) *(read)* |
+| [Sentinel One - Rule deleted](../content/sentinelone-sentinel-one-rule-deleted-xdr-e171b587-22bd-46ec-b96c-7c99024847a7-86e52d71.md) | 'Detects when a rule was deleted.' | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md) *(read)*<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md) *(read)*<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) *(read)*<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) *(read)*<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) *(read)*<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) *(read)* |
+| [Sentinel One - Rule disabled](../content/sentinelone-sentinel-one-rule-disabled-xdr-84e210dd-8982-4398-b6f3-264fd72d036c-44c31e61.md) | 'Detects when a rule was disabled.' | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md) *(read)*<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md) *(read)*<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) *(read)*<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) *(read)*<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) *(read)*<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) *(read)* |
+| [Sentinel One - Same custom rule triggered on different hosts](../content/sentinelone-sentinel-one-same-custom-rule-triggered-on-different-hosts-xdr-5586d378-1bce-4d9b-9ac8-e7271c9d5a9a-7db1a946.md) | 'Detects when same custom rule was triggered on different hosts.' | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md) *(read)*<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md) *(read)*<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) *(read)*<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) *(read)*<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) *(read)*<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) *(read)* |
+| [Sentinel One - User viewed agent's passphrase](../content/sentinelone-sentinel-one-user-viewed-agent's-passphrase-xdr-51999097-60f4-42c0-bee8-fa28160e5583-de564065.md) | 'Detects when a user viewed agent's passphrase.' | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md) *(read)*<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md) *(read)*<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) *(read)*<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) *(read)*<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) *(read)*<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) *(read)* |
 
 ### Hunting Queries
 
@@ -128,6 +146,12 @@ This solution includes **23 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [SentinelOne](../content/sentinelone-sentinelone-8f12ec76.md) | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md)<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md)<br>[`SentinelOneAlertsV2_CL`](../tables/sentinelonealertsv2-cl.md)<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md)<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md)<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md)<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [SentinelOneWorkbook](../content/sentinelone-sentineloneworkbook-4062f7ba-34e5-5514-975c-69a518e69d6d-5b901b44.md) | - | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md) *(read)*<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md) *(read)*<br>[`SentinelOneAlertsV2_CL`](../tables/sentinelonealertsv2-cl.md) *(read)*<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md) *(read)*<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md) *(read)*<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md) *(read)*<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) *(read)* |
 
 ### Parsers
 

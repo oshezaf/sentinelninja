@@ -113,7 +113,7 @@
 <tbody>
 <tr>
   <td><a href="../tables/securityevent.html"><code>SecurityEvent</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 </tbody>
 </table>
@@ -138,7 +138,7 @@
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>21 content item(s)</strong> (20 in solution, 1 discovered 🔍):</p>
+<p>This solution includes <strong>40 content item(s)</strong> (39 in solution, 1 discovered 🔍):</p>
 <table>
 <thead>
 <tr>
@@ -151,6 +151,12 @@
 <tbody>
 <tr>
   <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:right">19</td>
+  <td style="text-align:right">19</td>
+  <td style="text-align:right">-</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom Detection</td>
   <td style="text-align:right">19</td>
   <td style="text-align:right">19</td>
   <td style="text-align:right">-</td>
@@ -287,6 +293,113 @@
   <td style="text-align:left">High</td>
   <td style="text-align:left">PrivilegeEscalation</td>
   <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm001.1-group-added-to-group-outside-the-object-tier-leve-xdr-b300c7f8-dc5e-4fc6-879b-63f0013358ce-c149e9f2.html">PROD (TM001.1) - GROUP - Added to Group Outside the Object Tier Level</a></td>
+  <td style="text-align:left">Added an object to a member of a Tier Model group that is outside of the same Tier. Example a Tier 0...</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm002.1-object-created-or-deleted-a-tier-level-object-xdr-b58adf25-fb44-4296-9b6c-0e6b97139dad-91ae01cb.html">PROD (TM002.1) - OBJECT - Created or Deleted a Tier Level Object</a></td>
+  <td style="text-align:left">A Tier Model object was created or deleted</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm003.1-object-moved-or-recovered-a-tier-level-account-xdr-1d858e12-777d-4156-b0af-b5ef410739e6-19514c16.html">PROD (TM003.1) - OBJECT - Moved or Recovered a Tier Level Account</a></td>
+  <td style="text-align:left">Moving or Recovering of a Tier Model object.</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm004.1-object-enabled,-disabled,-unlocked,-or-password-r-xdr-1da0cf44-c927-4b6f-9b43-91871b2391b3-59dfde64.html">PROD (TM004.1) - OBJECT - Enabled, Disabled, Unlocked, or Password Reset of a Tier Level Object</a></td>
+  <td style="text-align:left">A Tier Model object has been modified to Enable, Disable, or Unlock of a Tier Level Object.</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm005.1-gpo-linked,-unlinked,-or-enforced-at-tier-level-o-xdr-02cf2172-0eb7-4a4a-bce7-7251cdd3e233-212fbf2d.html">PROD (TM005.1) - GPO - Linked, Unlinked, or Enforced at Tier Level OU</a></td>
+  <td style="text-align:left">Linking, Unlinking, or Enforcing of a GPO within the Tier Level OU structure</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm006.1-acl-modified-at-tier-level-ou-xdr-f3e2433b-6456-4009-a1cb-0d4eb3a36125-b9c27158.html">PROD (TM006.1) - ACL - Modified at Tier Level OU</a></td>
+  <td style="text-align:left">ACL modification of any Tier Model OU.</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm007.1-ou-created-or-deleted-at-tier-level-xdr-4e027b5f-fc4a-4de6-be24-3eb9324e2fc8-e00735a8.html">PROD (TM007.1) - OU - Created or Deleted at Tier Level</a></td>
+  <td style="text-align:left">Creation or Deletion of an OU within the Tier Model</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm008.1-gpo-linked,-unlinked,-or-enforced-at-root-of-doma-xdr-fe468726-b1dc-4e76-adad-3480de4a2c56-445b2a10.html">PROD (TM008.1) - GPO - Linked, Unlinked, or Enforced at Root of Domain</a></td>
+  <td style="text-align:left">Linked, Unlinked, or Enforced GPOs at the Root of the Domain which could overwrite Tier Model GPOs.</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm009.1-acl-modified-at-root-of-the-domain-xdr-7437402c-800b-4cf3-90d9-0c1f12204375-cd3371b6.html">PROD (TM009.1) - ACL - Modified at Root of the Domain</a></td>
+  <td style="text-align:left">ACL Modification at the Root of the Domain.</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm010.1-bitlocker-stored-bitlocker-recovery-key-to-tier-l-xdr-eea9c640-afe0-4ce4-9a41-c409d4c2c924-93df026e.html">PROD (TM010.1) - BITLOCKER - Stored Bitlocker Recovery Key to Tier Level Computer Object</a></td>
+  <td style="text-align:left">A Bitlocker recovery key was stored within a Tier Model computer object.</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm011.1-laps-tier-level-computer-object-laps-password-exp-xdr-daf2b9f7-dcf2-4b45-831a-d7142318c7e9-defa796a.html">PROD (TM011.1) - LAPS - Tier Level Computer Object LAPS Password Expiration Time Set Manually</a></td>
+  <td style="text-align:left">Alert if a Tier Model computer object LAPS password was manually expired.</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm012.1-gpo-enforced-outside-of-tier-model-xdr-05846968-15cc-4309-bddc-eaa296f84af1-618a2380.html">PROD (TM012.1) - GPO - Enforced Outside of Tier Model</a></td>
+  <td style="text-align:left">Enforcing of a GPO could bypass or override Tier Model GPOs.</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm013.1-ou-block-inheritance-was-enabled-on-an-ou-xdr-17371300-904a-4af5-9550-cf57ee727bb7-44205206.html">PROD (TM013.1) - OU - Block Inheritance was Enabled on an OU</a></td>
+  <td style="text-align:left">Blocking Inheritance on an OU will deny Tier Model GPOs from applying.</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm014.1-gpo-linked,-unlinked,-or-enforced-at-the-ad-site--xdr-38f2f6f4-2869-401c-8341-e3a5c11018a5-6f2d0b3b.html">PROD (TM014.1) - GPO - Linked, Unlinked, or Enforced at the AD Site Level</a></td>
+  <td style="text-align:left">Monitoring AD Site GPOs being Linked, Unlinked, or Enforced.</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm015.1-acl-modified-at-krbtgt-or-adminsdholder-object-le-xdr-a9f94bf1-856e-40ff-a176-24f967da1e27-070089d9.html">PROD (TM015.1) - ACL - Modified at KRBTGT or AdminSDHolder Object Level</a></td>
+  <td style="text-align:left">ACL changes to the KRBTGT or AdminSDHolder special objects.</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm016.1-group-added-to-well-known-or-tier-model-group-xdr-763fc00b-4971-43c2-9cd1-f12b58a542bd-93659759.html">PROD (TM016.1) - GROUP - Added to Well-Known or Tier Model Group</a></td>
+  <td style="text-align:left">Well-Known Groups are classified as Tier 0, and Tier Model groups that provide permission over Tier ...</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm017.1-group-tier-0-added-to-allow-rodc-password-replica-xdr-634a69b4-0e46-4349-8463-af1c8d191620-7d615565.html">PROD (TM017.1) - GROUP - Tier 0 Added to Allow RODC Password Replication Group</a></td>
+  <td style="text-align:left">Adding a Tier 0 object to the Allow RODC Password Replication Group.</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm018.1-domain-child-domain-promoted-within-the-forest-xdr-ff1bec81-e241-44bf-98ed-c6e37805a2e3-824ab2c5.html">PROD (TM018.1) - DOMAIN - Child Domain promoted within the Forest</a></td>
+  <td style="text-align:left">New child domain has been promoted within the Forest and should have the Tier Model deployed.</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-active-directory-tier-model-prod-tm019.1-trust-a-new-ad-trust-has-been-established-xdr-891315d2-e080-4ac8-af5a-50bae17f2d4d-df674988.html">PROD (TM019.1) - TRUST - A new AD Trust has been established</a></td>
+  <td style="text-align:left">A new Trust has been established with the Forest or Domains. The other forest should have a Tier Mod...</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

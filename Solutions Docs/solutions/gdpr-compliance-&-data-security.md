@@ -57,47 +57,54 @@ This solution depends on **5 other solution(s)**:
 
 ## Tables Used
 
-This solution queries **12 table(s)** from its content items:
+This solution queries **13 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md) | Workbooks |
-| [`AADUserRiskEvents`](../tables/aaduserriskevents.md) | Workbooks |
-| [`AuditLogs`](../tables/auditlogs.md) | Workbooks |
-| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Workbooks |
-| [`LAQueryLogs`](../tables/laquerylogs.md) | Workbooks |
-| [`MicrosoftPurviewInformationProtection`](../tables/microsoftpurviewinformationprotection.md) | Workbooks |
-| [`OfficeActivity`](../tables/officeactivity.md) | Workbooks |
+| [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md) | Defender Workbook, Workbooks |
+| [`AADUserRiskEvents`](../tables/aaduserriskevents.md) | Defender Workbook, Workbooks |
+| [`ASimWebSessionLogs`](../tables/asimwebsessionlogs.md) | Defender Workbook |
+| [`AuditLogs`](../tables/auditlogs.md) | Defender Workbook, Workbooks |
+| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Defender Workbook, Workbooks |
+| [`LAQueryLogs`](../tables/laquerylogs.md) | Defender Workbook, Workbooks |
+| [`MicrosoftPurviewInformationProtection`](../tables/microsoftpurviewinformationprotection.md) | Defender Workbook, Workbooks |
+| [`OfficeActivity`](../tables/officeactivity.md) | Defender Workbook, Workbooks |
 | [`Operation`](../tables/operation.md) | Workbooks |
-| [`PurviewDataSensitivityLogs`](../tables/purviewdatasensitivitylogs.md) | Workbooks |
-| [`SecurityEvent`](../tables/securityevent.md) | Workbooks |
-| [`SigninLogs`](../tables/signinlogs.md) | Workbooks |
-| [`Syslog`](../tables/syslog.md) | Workbooks |
+| [`PurviewDataSensitivityLogs`](../tables/purviewdatasensitivitylogs.md) | Defender Workbook, Workbooks |
+| [`SecurityEvent`](../tables/securityevent.md) | Defender Workbook, Workbooks |
+| [`SigninLogs`](../tables/signinlogs.md) | Defender Workbook, Workbooks |
+| [`Syslog`](../tables/syslog.md) | Defender Workbook, Workbooks |
 
 ### Internal Tables
 
-The following **4 table(s)** are used internally by this solution's content items:
+The following **3 table(s)** are used internally by this solution's content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`Anomalies`](../tables/anomalies.md) | Workbooks |
-| [`BehaviorAnalytics`](../tables/behavioranalytics.md) | Workbooks |
-| [`SecurityAlert`](../tables/securityalert.md) | Workbooks |
-| [`SecurityIncident`](../tables/securityincident.md) | Workbooks |
+| [`BehaviorAnalytics`](../tables/behavioranalytics.md) | Defender Workbook, Workbooks |
+| [`SecurityAlert`](../tables/securityalert.md) | Defender Workbook, Workbooks |
+| [`SecurityIncident`](../tables/securityincident.md) | Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **1 content item(s)**:
+This solution includes **2 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
-| [GDPRComplianceAndDataSecurity](../content/gdpr-compliance-&-data-security-gdprcomplianceanddatasecurity-a0958a9a.md) | [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md)<br>[`AADUserRiskEvents`](../tables/aaduserriskevents.md)<br>[`AuditLogs`](../tables/auditlogs.md)<br>[`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`LAQueryLogs`](../tables/laquerylogs.md)<br>[`MicrosoftPurviewInformationProtection`](../tables/microsoftpurviewinformationprotection.md)<br>[`OfficeActivity`](../tables/officeactivity.md)<br>[`Operation`](../tables/operation.md)<br>[`PurviewDataSensitivityLogs`](../tables/purviewdatasensitivitylogs.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>[`Syslog`](../tables/syslog.md)<br>*Internal use:*<br>[`Anomalies`](../tables/anomalies.md)<br>[`BehaviorAnalytics`](../tables/behavioranalytics.md)<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
+| [GDPRComplianceAndDataSecurity](../content/gdpr-compliance-&-data-security-gdprcomplianceanddatasecurity-a0958a9a.md) | [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md)<br>[`AADUserRiskEvents`](../tables/aaduserriskevents.md)<br>[`AuditLogs`](../tables/auditlogs.md)<br>[`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`LAQueryLogs`](../tables/laquerylogs.md)<br>[`MicrosoftPurviewInformationProtection`](../tables/microsoftpurviewinformationprotection.md)<br>[`OfficeActivity`](../tables/officeactivity.md)<br>[`Operation`](../tables/operation.md)<br>[`PurviewDataSensitivityLogs`](../tables/purviewdatasensitivitylogs.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>[`Syslog`](../tables/syslog.md)<br>*Internal use:*<br>[`BehaviorAnalytics`](../tables/behavioranalytics.md)<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [GDPR Compliance And Data Security (Preview)](../content/gdpr-compliance-&-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.md) | - | [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md) *(read)*<br>[`AADUserRiskEvents`](../tables/aaduserriskevents.md) *(read)*<br>[`ASimWebSessionLogs`](../tables/asimwebsessionlogs.md) *(read)*<br>[`AuditLogs`](../tables/auditlogs.md) *(read)*<br>[`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)*<br>[`LAQueryLogs`](../tables/laquerylogs.md) *(read)*<br>[`MicrosoftPurviewInformationProtection`](../tables/microsoftpurviewinformationprotection.md) *(read)*<br>[`OfficeActivity`](../tables/officeactivity.md) *(read)*<br>[`PurviewDataSensitivityLogs`](../tables/purviewdatasensitivitylogs.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)*<br>[`Syslog`](../tables/syslog.md) *(read)*<br>*Internal use:*<br>[`BehaviorAnalytics`](../tables/behavioranalytics.md) *(read)*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)*<br>[`SecurityIncident`](../tables/securityincident.md) *(read)* |
 
 ## Release Notes
 

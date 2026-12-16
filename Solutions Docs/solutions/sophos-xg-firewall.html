@@ -127,12 +127,12 @@
 <tr>
   <td><a href="../tables/syslog.html"><code>Syslog</code></a></td>
   <td><a href="../connectors/syslogama.html">Syslog via AMA</a> (dependency), <a href="../connectors/syslog.html">Syslog via Legacy Agent</a> (dependency), <a href="../connectors/sophosxgfirewall.html">[Deprecated] Sophos XG Firewall</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>4 content item(s)</strong>:</p>
+<p>This solution includes <strong>7 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -146,7 +146,15 @@
   <td style="text-align:left">2</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">2</td>
+</tr>
+<tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -180,6 +188,28 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/sophos-xg-firewall-excessive-amount-of-denied-connections-from-a-single-source-xdr-3d645a88-2724-41a7-adea-db74c439cf79-10809469.html">Excessive Amount of Denied Connections from a Single Source</a></td>
+  <td style="text-align:left">'This creates an incident in the event that a single source IP address generates a excessive amount ...</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/sophos-xg-firewall-port-scan-detected-xdr-427e4c9e-8cf4-4094-a684-a2d060dbca38-4f9ea5b3.html">Port Scan Detected</a></td>
+  <td style="text-align:left">'This alert creates an incident when a source IP addresses attempt to communicate with a large amoun...</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="workbooks">Workbooks</h3>
 <table>
 <thead>
@@ -192,6 +222,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/sophos-xg-firewall-sophosxgfirewall-c77fae3a.html">SophosXGFirewall</a></td>
   <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/sophos-xg-firewall-sophos-xg-firewall-8bf8ddf8-307c-5612-aa62-201e9b606459-80cf2853.html">Sophos XG Firewall</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

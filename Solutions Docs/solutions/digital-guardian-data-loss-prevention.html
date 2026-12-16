@@ -127,12 +127,12 @@
 <tr>
   <td><a href="../tables/syslog.html"><code>Syslog</code></a></td>
   <td><a href="../connectors/syslogama.html">Syslog via AMA</a> (dependency), <a href="../connectors/syslog.html">Syslog via Legacy Agent</a> (dependency), <a href="../connectors/digitalguardiandlp.html">[Deprecated] Digital Guardian Data Loss Prevention</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>22 content item(s)</strong>:</p>
+<p>This solution includes <strong>33 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -146,11 +146,19 @@
   <td style="text-align:left">10</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">10</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -232,6 +240,68 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-bulk-exfiltration-to-external-domain-xdr-5f75a873-b524-4ba5-a3b8-2c20db517148-0ea467c6.html">Digital Guardian - Bulk exfiltration to external domain</a></td>
+  <td style="text-align:left">'Detects bulk exfiltration to external domain.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-to-external-domain-xdr-a19885c8-1e44-47e3-81df-d1d109f5c92d-e8f7fa89.html">Digital Guardian - Exfiltration to external domain</a></td>
+  <td style="text-align:left">'Detects exfiltration to external domain.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-to-online-fileshare-xdr-f7b6ddef-c1e9-46f0-8539-dbba7fb8a5b8-fb39a0e4.html">Digital Guardian - Exfiltration to online fileshare</a></td>
+  <td style="text-align:left">'Detects exfiltration to online fileshare.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-to-private-email-xdr-edead9b5-243a-466b-ae78-2dae32ab1117-fc49b300.html">Digital Guardian - Exfiltration to private email</a></td>
+  <td style="text-align:left">'Detects exfiltration to private email.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-exfiltration-using-dns-protocol-xdr-39e25deb-49bb-4cdb-89c1-c466d596e2bd-fef624b5.html">Digital Guardian - Exfiltration using DNS protocol</a></td>
+  <td style="text-align:left">'Detects exfiltration using DNS protocol.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-incident-with-not-blocked-action-xdr-07bca129-e7d6-4421-b489-32abade0b6a7-07970f3e.html">Digital Guardian - Incident with not blocked action</a></td>
+  <td style="text-align:left">'Detects when incident has not block action.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-multiple-incidents-from-user-xdr-e8901dac-2549-4948-b793-5197a5ed697a-01bfe433.html">Digital Guardian - Multiple incidents from user</a></td>
+  <td style="text-align:left">'Detects multiple incidents from user.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-possible-smtp-protocol-abuse-xdr-a374a933-f6c4-4200-8682-70402a9054dd-1a0c0b39.html">Digital Guardian - Possible SMTP protocol abuse</a></td>
+  <td style="text-align:left">'Detects possible SMTP protocol abuse.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-sensitive-data-transfer-over-insecure-channel-xdr-b52cda18-c1af-40e5-91f3-1fcbf9fa267e-c918e8e5.html">Digital Guardian - Sensitive data transfer over insecure channel</a></td>
+  <td style="text-align:left">'Detects sensitive data transfer over insecure channel.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digital-guardian-unexpected-protocol-xdr-a14f2f95-bbd2-4036-ad59-e3aff132b296-0f43ac58.html">Digital Guardian - Unexpected protocol</a></td>
+  <td style="text-align:left">'Detects RDP protocol usage for data transfer which is not common.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -306,6 +376,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digitalguardian-b2733981.html">DigitalGuardian</a></td>
   <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/digital-guardian-data-loss-prevention-digitalguardiandlp-b40bc47b-5abb-5374-9b55-e548fff5a3d2-aef4a3ff.html">DigitalGuardianDLP</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

@@ -37,7 +37,6 @@ This connector ingests data into the following tables:
 
 **Resource Provider Permissions:**
 - **Workspace** (Workspace): Read and Write permissions are required.
-- **Keys** (Workspace): Read permissions to shared keys for the workspace are required. [See the documentation to learn more about workspace keys](https://docs.microsoft.com/azure/azure-monitor/platform/agent-windows#obtain-workspace-id-and-key)
 
 **Custom Permissions:**
 - **PrismaCloudCompute API Key**: A Palo Alto Prisma Cloud CWPP Monitor API username and password is required. [See the documentation to learn more about PrismaCloudCompute SIEM API](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Palo%20Alto%20Prisma%20Cloud%20CWPP/Data%20Connectors/readme.md).
@@ -48,12 +47,41 @@ This connector ingests data into the following tables:
 
 **1. Connect Palo Alto Prisma Cloud CWPP Security Events to Microsoft Sentinel**
 
-To enable the Palo Alto Prisma Cloud CWPP Security Events for Microsoft Sentinel, provide the required information below and click on Connect.
->
-- **Path to console**: europe-west3.cloud.twistlock.com/{sasid}
-- **Prisma Access Key (API)**: Prisma Access Key (API)
-- **Secret**: (password field)
-- Click 'Connect' to establish connection
+Add a separate connection for each Prisma Cloud Compute console. All connections write to PrismaCloudCompute_CL.
+When replacing an existing single-instance connection, disconnect it before adding its replacement to avoid duplicate collection. Use a unique connection name and re-enter the console credentials. Changing the connection name creates a new connection and does not preserve the old polling checkpoint.
+
+**2. Connections**
+
+Add and manage connector connections.
+**Connector Management Interface**
+
+This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.
+
+📊 **View Existing Collectors**: A management table displays all currently configured data collectors with the following information:
+- **Connection Name**
+- **Domain**
+- **Data Type**
+
+➕ **Add New Collector**: Click the "Add new collector" button to configure a new data collector (see configuration form below).
+
+🔧 **Manage Collectors**: Use the actions menu to delete or modify existing collectors.
+
+> 💡 **Portal-Only Feature**: This configuration interface is only available when viewing the connector in the Microsoft Sentinel portal. You cannot configure data collectors through this static documentation.
+
+**Add Connection**
+
+*Configure a new connection*
+
+When you click the "Add Connection" button in the portal, a configuration form will open. You'll need to provide:
+
+*Connection settings*
+
+- **Connection Name** (required): Unique connection name
+- **Console URL (without https://)** (required): europe-west3.cloud.twistlock.com/{sasid}
+- **Prisma Access Key (API)** (required): Prisma Access Key (API)
+- **Secret** (required): Secret
+
+> 💡 **Portal-Only Feature**: This configuration form is only available in the Microsoft Sentinel portal.
 
 ---
 

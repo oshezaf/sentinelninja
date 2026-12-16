@@ -87,7 +87,7 @@
 <li><a href="../connectors/officeatp.html">Microsoft Defender for Office 365 (Preview)</a></li>
 </ul>
 <h2 id="tables-used">Tables Used</h2>
-<p>This solution uses <strong>3 table(s)</strong>:</p>
+<p>This solution uses <strong>10 table(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -98,24 +98,77 @@
 </thead>
 <tbody>
 <tr>
+  <td><a href="../tables/cloudappevents.html"><code>CloudAppEvents</code></a></td>
+  <td>-</td>
+  <td>Defender Workbook</td>
+</tr>
+<tr>
   <td><a href="../tables/emailattachmentinfo.html"><code>EmailAttachmentInfo</code></a></td>
   <td>-</td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/emailevents.html"><code>EmailEvents</code></a></td>
   <td>-</td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/emailpostdeliveryevents.html"><code>EmailPostDeliveryEvents</code></a></td>
+  <td>-</td>
+  <td>Defender Workbook</td>
 </tr>
 <tr>
   <td><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a></td>
   <td>-</td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/filemaliciouscontentinfo.html"><code>FileMaliciousContentInfo</code></a></td>
+  <td>-</td>
+  <td>Defender Workbook</td>
+</tr>
+<tr>
+  <td><a href="../tables/messageevents.html"><code>MessageEvents</code></a></td>
+  <td>-</td>
+  <td>Defender Workbook</td>
+</tr>
+<tr>
+  <td><a href="../tables/messagepostdeliveryevents.html"><code>MessagePostDeliveryEvents</code></a></td>
+  <td>-</td>
+  <td>Defender Workbook</td>
+</tr>
+<tr>
+  <td><a href="../tables/messageurlinfo.html"><code>MessageUrlInfo</code></a></td>
+  <td>-</td>
+  <td>Defender Workbook</td>
+</tr>
+<tr>
+  <td><a href="../tables/urlclickevents.html"><code>UrlClickEvents</code></a></td>
+  <td>-</td>
+  <td>Defender Workbook</td>
+</tr>
+</tbody>
+</table>
+<h3 id="internal-tables">Internal Tables</h3>
+<p>The following <strong>1 table(s)</strong> are used internally by this solution's content items:</p>
+<table>
+<thead>
+<tr>
+  <th>Table</th>
+  <th>Used By Connectors</th>
+  <th>Used By Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="../tables/alertevidence.html"><code>AlertEvidence</code></a></td>
+  <td>-</td>
+  <td>Defender Workbook</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>6 content item(s)</strong>:</p>
+<p>This solution includes <strong>8 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -127,6 +180,10 @@
 <tr>
   <td style="text-align:left">Playbooks</td>
   <td style="text-align:left">5</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
+  <td style="text-align:left">2</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
@@ -146,6 +203,28 @@
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-for-office-365-microsoftdefenderforoffice365-cc793056.html">MicrosoftDefenderForOffice365</a></td>
   <td style="text-align:left"><a href="../tables/emailattachmentinfo.html"><code>EmailAttachmentInfo</code></a><br><a href="../tables/emailevents.html"><code>EmailEvents</code></a><br><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-3b0f3eee-3047-526b-aae0-e259182d264d-6c3510c0.html">Microsoft Defender For Office 365</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/emailattachmentinfo.html"><code>EmailAttachmentInfo</code></a> <em>(read)</em><br><a href="../tables/emailevents.html"><code>EmailEvents</code></a> <em>(read)</em><br><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-detections-and-insights-isoc-55a394cc-f0af-55c1-8ff2-ec483e3e68a3-128f10ae.html">Microsoft Defender for Office 365 Detections and Insights - ISOC</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/cloudappevents.html"><code>CloudAppEvents</code></a> <em>(read)</em><br><a href="../tables/emailevents.html"><code>EmailEvents</code></a> <em>(read)</em><br><a href="../tables/emailpostdeliveryevents.html"><code>EmailPostDeliveryEvents</code></a> <em>(read)</em><br><a href="../tables/emailurlinfo.html"><code>EmailUrlInfo</code></a> <em>(read)</em><br><a href="../tables/filemaliciouscontentinfo.html"><code>FileMaliciousContentInfo</code></a> <em>(read)</em><br><a href="../tables/messageevents.html"><code>MessageEvents</code></a> <em>(read)</em><br><a href="../tables/messagepostdeliveryevents.html"><code>MessagePostDeliveryEvents</code></a> <em>(read)</em><br><a href="../tables/messageurlinfo.html"><code>MessageUrlInfo</code></a> <em>(read)</em><br><a href="../tables/urlclickevents.html"><code>UrlClickEvents</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/alertevidence.html"><code>AlertEvidence</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

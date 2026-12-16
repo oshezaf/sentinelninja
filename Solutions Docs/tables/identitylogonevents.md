@@ -90,7 +90,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (11)
+## Content Items Using This Table (12)
 
 ### Analytic Rules (1)
 
@@ -125,7 +125,7 @@ This table is ingested by the following connectors:
 
 ### Workbooks (4)
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `LogonType in "Credentials validation,Resource access"`
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "LogonFailed,LogonSuccess"`<br>`LogonType in "Credentials validation,Resource access"`
 
 | Workbook |
 |:-------------|
@@ -137,20 +137,28 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
 | [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) | `ActionType in "LogonFailed,LogonSuccess,TicketRequested"` |
-| [microsoftdefenderforidentity](../content/github-only-microsoftdefenderforidentity-215ba93a.md) | `LogonType in "Credentials validation,Resource access"` |
+| [microsoftdefenderforidentity](../content/github-only-microsoftdefenderforidentity-215ba93a.md) | `ActionType in "LogonFailed,LogonSuccess"`<br>`LogonType in "Credentials validation,Resource access"` |
 
-## Selection Criteria Summary (5 criteria, 7 total references)
+### Defender Workbooks (1)
 
-References by type: 0 connectors, 7 content items, 0 ASIM parsers, 0 other parsers.
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "LogonFailed,LogonSuccess"`<br>`LogonType in "Credentials validation,Resource access"`
+
+| Content Item |
+|:-------------|
+| [Microsoft Defender For Identity](../content/microsoft-defender-xdr-microsoft-defender-for-identity-200c5dd2-9786-5619-8425-4508a238d76a-5d1e0dd6.md) |
+
+## Selection Criteria Summary (5 criteria, 8 total references)
+
+References by type: 0 connectors, 8 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `ActionType == "LogonSuccess"`<br>`Protocol == "Kerberos"` | - | 3 | - | - | **3** |
+| `ActionType in "LogonFailed,LogonSuccess"`<br>`LogonType in "Credentials validation,Resource access"` | - | 2 | - | - | **2** |
 | `Application == "Active Directory"`<br>`LogonType in "Failed logon,Resource access"`<br>`Protocol == "Kerberos"` | - | 1 | - | - | **1** |
 | `AccountName startswith "XXX"` | - | 1 | - | - | **1** |
 | `ISP != "INTERNAL_NETWORK"` | - | 1 | - | - | **1** |
-| `LogonType in "Credentials validation,Resource access"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **7** | **0** | **0** | **7** |
+| **Total** | **0** | **8** | **0** | **0** | **8** |
 
 ### AccountName
 
@@ -162,7 +170,8 @@ References by type: 0 connectors, 7 content items, 0 ASIM parsers, 0 other parse
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `LogonSuccess` | - | 3 | - | - | **3** |
+| `LogonSuccess` | - | 5 | - | - | **5** |
+| `LogonFailed` | - | 2 | - | - | **2** |
 
 ### Application
 
@@ -180,9 +189,9 @@ References by type: 0 connectors, 7 content items, 0 ASIM parsers, 0 other parse
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Resource access` | - | 2 | - | - | **2** |
+| `Resource access` | - | 3 | - | - | **3** |
+| `Credentials validation` | - | 2 | - | - | **2** |
 | `Failed logon` | - | 1 | - | - | **1** |
-| `Credentials validation` | - | 1 | - | - | **1** |
 
 ### Protocol
 

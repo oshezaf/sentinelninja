@@ -98,22 +98,22 @@
 <tr>
   <td><a href="../tables/mcasshadowitreporting.html"><code>McasShadowItReporting</code></a></td>
   <td><a href="../connectors/microsoftcloudappsecurity.html">Microsoft Defender for Cloud Apps</a></td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/storagebloblogs.html"><code>StorageBlobLogs</code></a></td>
   <td>-</td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/storagefilelogs.html"><code>StorageFileLogs</code></a></td>
   <td>-</td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 </tbody>
 </table>
 <h3 id="internal-tables">Internal Tables</h3>
-<p>The following <strong>1 table(s)</strong> are used internally by this solution's content items:</p>
+<p>The following <strong>3 table(s)</strong> are used internally by this solution's content items:</p>
 <table>
 <thead>
 <tr>
@@ -124,6 +124,16 @@
 </thead>
 <tbody>
 <tr>
+  <td><a href="../tables/alertevidence.html"><code>AlertEvidence</code></a></td>
+  <td>-</td>
+  <td>Custom Detection</td>
+</tr>
+<tr>
+  <td><a href="../tables/alertinfo.html"><code>AlertInfo</code></a></td>
+  <td>-</td>
+  <td>Defender Workbook</td>
+</tr>
+<tr>
   <td><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
   <td>-</td>
   <td>Analytics, Workbooks</td>
@@ -131,7 +141,7 @@
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>2 content item(s)</strong>:</p>
+<p>This solution includes <strong>4 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -145,7 +155,15 @@
   <td style="text-align:left">1</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 </tbody>
@@ -169,6 +187,23 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-for-cloud-apps-linked-malicious-storage-artifacts-xdr-b9e3b9f8-a406-4151-9891-e5ff1ddd8c1d-e45f5a72.html">Linked Malicious Storage Artifacts</a></td>
+  <td style="text-align:left">'This query identifies the additional files uploaded by the same IP address which triggered a malwar...</td>
+  <td style="text-align:left"><a href="../tables/storagebloblogs.html"><code>StorageBlobLogs</code></a> <em>(read)</em><br><a href="../tables/storagefilelogs.html"><code>StorageFileLogs</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/alertevidence.html"><code>AlertEvidence</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="workbooks">Workbooks</h3>
 <table>
 <thead>
@@ -181,6 +216,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-for-cloud-apps-microsoftcloudappsecurity-0234df86.html">MicrosoftCloudAppSecurity</a></td>
   <td style="text-align:left"><a href="../tables/mcasshadowitreporting.html"><code>McasShadowItReporting</code></a><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-for-cloud-apps-microsoft-cloud-app-security-discovery-logs-1627240b-1542-5b7b-8dd3-1b77b712b5f5-6c822a01.html">Microsoft Cloud App Security - discovery logs</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/mcasshadowitreporting.html"><code>McasShadowItReporting</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

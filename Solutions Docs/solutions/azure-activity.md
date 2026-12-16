@@ -43,7 +43,7 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`AzureActivity`](../tables/azureactivity.md) | [Azure Activity](../connectors/azureactivity.md) | Analytics, Hunting, Workbooks |
+| [`AzureActivity`](../tables/azureactivity.md) | [Azure Activity](../connectors/azureactivity.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ### Internal Tables
 
@@ -51,17 +51,19 @@ The following **1 table(s)** are used internally by this solution's content item
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`IdentityInfo`](../tables/identityinfo.md) | - | Analytics |
+| [`IdentityInfo`](../tables/identityinfo.md) | - | Analytics, Custom Detection |
 
 ## Content Items
 
-This solution includes **31 content item(s)**:
+This solution includes **47 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Hunting Queries | 15 |
 | Analytic Rules | 14 |
+| Custom Detection | 14 |
 | Workbooks | 2 |
+| Defender Workbook | 2 |
 
 ### Analytic Rules
 
@@ -81,6 +83,25 @@ This solution includes **31 content item(s)**:
 | [Suspicious Resource deployment](../content/azure-activity-suspicious-resource-deployment-9fb57e58-3ed8-4b89-afcf-c8e786508b1c-a84aefba.md) | Low | Impact | [`AzureActivity`](../tables/azureactivity.md) |
 | [Suspicious granting of permissions to an account](../content/azure-activity-suspicious-granting-of-permissions-to-an-account-b2c15736-b9eb-4dae-8b02-3016b6a45a32-6643d8bb.md) | Medium | Persistence, PrivilegeEscalation | [`AzureActivity`](../tables/azureactivity.md)<br>*Internal use:*<br>[`IdentityInfo`](../tables/identityinfo.md) |
 | [Suspicious number of resource creation or deployment activities](../content/azure-activity-suspicious-number-of-resource-creation-or-deployment-activities-361dd1e3-1c11-491e-82a3-bb2e44ac36ba-812975d5.md) | Medium | Impact | [`AzureActivity`](../tables/azureactivity.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Azure Machine Learning Write Operations](../content/azure-activity-azure-machine-learning-write-operations-xdr-68c89998-8052-4c80-a1f6-9d81060b6d57-b2e75dea.md) | 'Shows the most prevalent users who perform write operations on Azure Machine Learning resources. Li... | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
+| [Creation of expensive computes in Azure](../content/azure-activity-creation-of-expensive-computes-in-azure-xdr-9736e5f1-7b6e-4bfb-a708-e53ff1d182c3-6e11a2bb.md) | 'Identifies the creation of large size or expensive VMs (with GPUs or with a large number of virtual... | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
+| [Mass Cloud resource deletions Time Series Anomaly](../content/azure-activity-mass-cloud-resource-deletions-time-series-anomaly-xdr-ed43bdb7-eaab-4ea4-be52-6951fcfa7e3b-6ae2a83a.md) | 'This query generates the baseline pattern of cloud resource deletions by an individual and generate... | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
+| [Microsoft Entra ID Hybrid Health AD FS New Server](../content/azure-activity-microsoft-entra-id-hybrid-health-ad-fs-new-server-xdr-88f453ff-7b9e-45bb-8c12-4058ca5e44ee-9833ae07.md) | 'This detection uses AzureActivity logs (Administrative category) to identify the creation or update... | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
+| [Microsoft Entra ID Hybrid Health AD FS Service Delete](../content/azure-activity-microsoft-entra-id-hybrid-health-ad-fs-service-delete-xdr-86a036b2-3686-42eb-b417-909fc0867771-32f55bab.md) | 'This detection uses AzureActivity logs (Administrative category) to identify the deletion of an Mic... | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
+| [Microsoft Entra ID Hybrid Health AD FS Suspicious Application](../content/azure-activity-microsoft-entra-id-hybrid-health-ad-fs-suspicious-application-xdr-d9938c3b-16f9-444d-bc22-ea9a9110e0fd-8178f91c.md) | 'This detection uses AzureActivity logs (Administrative category) to identify a suspicious applicati... | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
+| [NRT Creation of expensive computes in Azure](../content/azure-activity-nrt-creation-of-expensive-computes-in-azure-xdr-56fe0db0-6779-46fa-b3c5-006082a53064-e2e2ee1c.md) | 'Identifies the creation of large size or expensive VMs (with GPUs or with a large number of virtual... | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
+| [NRT Microsoft Entra ID Hybrid Health AD FS New Server](../content/azure-activity-nrt-microsoft-entra-id-hybrid-health-ad-fs-new-server-xdr-ec491363-5fe7-4eff-b68e-f42dcb76fcf6-2285d21e.md) | 'This detection uses AzureActivity logs (Administrative category) to identify the creation or update... | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
+| [New CloudShell User](../content/azure-activity-new-cloudshell-user-xdr-6d7214d9-4a28-44df-aafb-0910b9e6ae3e-22160888.md) | 'Identifies when a user creates an Azure CloudShell for the first time. Monitor this activity to ens... | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
+| [Rare subscription-level operations in Azure](../content/azure-activity-rare-subscription-level-operations-in-azure-xdr-23de46ea-c425-4a77-b456-511ae4855d69-a329c9de.md) | 'This query looks for a few sensitive subscription-level events based on Azure Activity Logs. For ex... | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
+| [Subscription moved to another tenant](../content/azure-activity-subscription-moved-to-another-tenant-xdr-48c026d8-7f36-4a95-9568-6f1420d66e37-0460dbed.md) | 'This detection uses AzureActivity logs (Security category) to identify when a subscription is moved... | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
+| [Suspicious Resource deployment](../content/azure-activity-suspicious-resource-deployment-xdr-9fb57e58-3ed8-4b89-afcf-c8e786508b1c-c45c1c44.md) | 'Identifies when a rare Resource and ResourceGroup deployment occurs by a previously unseen caller.' | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
+| [Suspicious granting of permissions to an account](../content/azure-activity-suspicious-granting-of-permissions-to-an-account-xdr-b2c15736-b9eb-4dae-8b02-3016b6a45a32-ff6c141e.md) | 'Identifies IPs from which users grant access to other users on Azure resources and alerts when a pr... | [`AzureActivity`](../tables/azureactivity.md) *(read)*<br>*Internal use:*<br>[`IdentityInfo`](../tables/identityinfo.md) *(read)* |
+| [Suspicious number of resource creation or deployment activities](../content/azure-activity-suspicious-number-of-resource-creation-or-deployment-activities-xdr-361dd1e3-1c11-491e-82a3-bb2e44ac36ba-895fa2c2.md) | 'Indicates when an anomalous number of VM creations or deployment activities occur in Azure via the ... | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
 
 ### Hunting Queries
 
@@ -108,6 +129,13 @@ This solution includes **31 content item(s)**:
 |:-----|:------------|
 | [AzureActivity](../content/azure-activity-azureactivity-dc7bc453.md) | [`AzureActivity`](../tables/azureactivity.md) |
 | [AzureServiceHealthWorkbook](../content/azure-activity-azureservicehealthworkbook-d3085bda.md) | [`AzureActivity`](../tables/azureactivity.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [AzureActivity](../content/azure-activity-azureactivity-8aefdd4e-a1c4-5766-a1a9-1cbbf154cc87-13a3896a.md) | - | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
+| [AzureServiceHealthWorkbook](../content/azure-activity-azureservicehealthworkbook-725220bb-fbff-5e1b-bc3c-498018de3624-168e2531.md) | - | [`AzureActivity`](../tables/azureactivity.md) *(read)* |
 
 ## Release Notes
 

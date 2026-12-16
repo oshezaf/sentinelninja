@@ -63,7 +63,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Event Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/event)
 
-## Solutions (22)
+## Solutions (21)
 
 This table is used by the following solutions:
 
@@ -76,16 +76,15 @@ This table is used by the following solutions:
 - [DORA Compliance](../solutions/dora-compliance.md)
 - [Elliot by Vision](../solutions/elliot-by-vision.md)
 - [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md)
-- [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md)
 - [Intel471](../solutions/intel471.md)
 - [Legacy IOC based Threat Protection](../solutions/legacy-ioc-based-threat-protection.md)
+- [Malware Protection Essentials](../solutions/malware-protection-essentials.md)
+- [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md)
 - [Microsoft Exchange Security - Exchange On-Premises](../solutions/microsoft-exchange-security-exchange-on-premises.md)
 - [Microsoft Exchange Security - Exchange Online](../solutions/microsoft-exchange-security-exchange-online.md)
 - [PCI DSS Compliance](../solutions/pci-dss-compliance.md)
-- [Squadra Technologies SecRmm](../solutions/squadra-technologies-secrmm.md)
 - [Standalone Content](../solutions/standalone-content.md)
-- [Veeam](../solutions/veeam.md)
 - [Windows Forwarded Events](../solutions/windows-forwarded-events.md)
 - [Windows Security Events](../solutions/windows-security-events.md)
 - [Zinc Open Source](../solutions/zinc-open-source.md)
@@ -103,7 +102,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (72)
+## Content Items Using This Table (99)
 
 ### Analytic Rules (30)
 
@@ -177,6 +176,74 @@ This table is ingested by the following connectors:
 | [Silk Typhoon Suspicious UM Service Error](../content/standalone-content-silk-typhoon-suspicious-um-service-error-0625fcce-6d52-491e-8c68-1d9b801d25b9-6787e2f2.md) | `EventLevelName == "error"`<br>`EventLog == "Application"`<br>`RenderedDescription !contains "System.OutOfMemoryException"`<br>`RenderedDescription contains "MSExchange Unified Messaging"`<br>`RenderedDescription contains "TextFormattingRunProperties"`<br>`RenderedDescription contains "umworkerprocess"`<br>`RenderedDescription startswith "An unhandled exception occurred in a UM worker process"`<br>`RenderedDescription startswith "The Microsoft Exchange Unified Messaging service"`<br>`RenderedDescription startswith "Watson report"`<br>`Source startswith "MSExchange"` |
 | [Solorigate Named Pipe](../content/standalone-content-solorigate-named-pipe-11b4c19d-2a79-4da3-af38-b067e1273dee-7c9da0a1.md) |  |
 
+### Defender Custom Detections (26)
+
+**In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Log4j vulnerability exploit aka Log4Shell IP IOC](../content/apache-log4j-vulnerability-detection-log4j-vulnerability-exploit-aka-log4shell-ip-ioc-xdr-6e575295-a7e6-464c-8192-3e1d8fd6a990-b5d666e2.md) |  |
+
+**In solution [Attacker Tools Threat Protection Essentials](../solutions/attacker-tools-threat-protection-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Credential Dumping Tools - File Artifacts](../content/attacker-tools-threat-protection-essentials-credential-dumping-tools-file-artifacts-xdr-32ffb19e-8ed8-40ed-87a0-1adb4746b7c4-83a03b8b.md) | `EventID == "11"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` |
+| [Credential Dumping Tools - Service Installation](../content/attacker-tools-threat-protection-essentials-credential-dumping-tools-service-installation-xdr-4ebbb5c2-8802-11ec-a8a3-0242ac120002-b3f3ffc1.md) | `EventID == "7045"`<br>`Source == "Service Control Manager"` |
+
+**In solution [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Detecting Macro Invoking ShellBrowserWindow COM Objects](../content/endpoint-threat-protection-essentials-detecting-macro-invoking-shellbrowserwindow-com-objects-xdr-e7470b35-0128-4508-bfc9-e01cfb3c2eb7-991801f3.md) | `EventID == "1"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` |
+| [Dumping LSASS Process Into a File](../content/endpoint-threat-protection-essentials-dumping-lsass-process-into-a-file-xdr-a7b9df32-1367-402d-b385-882daf6e3020-3b81dbea.md) | `EventID == "10"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` |
+| [Lateral Movement via DCOM](../content/endpoint-threat-protection-essentials-lateral-movement-via-dcom-xdr-50cbf34a-4cdd-45d7-b3f5-8b53a1d0d14f-fb30766e.md) | `EventID == "1"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` |
+| [Registry Persistence via AppCert DLL Modification](../content/endpoint-threat-protection-essentials-registry-persistence-via-appcert-dll-modification-xdr-c61ad0ac-ad68-4ebb-b41a-74296d3e0044-a44bac68.md) | `EventID == "13"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` |
+| [Registry Persistence via AppInit DLLs Modification](../content/endpoint-threat-protection-essentials-registry-persistence-via-appinit-dlls-modification-xdr-9367dff0-941d-44e2-8875-cb48570c7add-09808bf8.md) | `EventID == "13"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` |
+| [WDigest downgrade attack](../content/endpoint-threat-protection-essentials-wdigest-downgrade-attack-xdr-f6502545-ae3a-4232-a8b0-79d87e5c98d7-bcb35af1.md) | `EventID == "13"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` |
+| [Windows Binaries Lolbins Renamed](../content/endpoint-threat-protection-essentials-windows-binaries-lolbins-renamed-xdr-cbf6ad48-fa5c-4bf7-b205-28dbadb91255-8e6b8143.md) | `EventID == "1"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` |
+
+**In solution [Malware Protection Essentials](../solutions/malware-protection-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Detect Malicious Usage of Recovery Tools to Delete Backup Files](../content/malware-protection-essentials-detect-malicious-usage-of-recovery-tools-to-delete-backup-files-xdr-259de2c1-c546-4c6d-a17c-df639722f4d7-9a9616bc.md) | `EventID == "1"`<br>`Source == "Microsoft-Windows-Sysmon"` |
+| [Detect Print Processors Registry Driver Key Creation/Modification](../content/malware-protection-essentials-detect-print-processors-registry-driver-key-creation-modification-xdr-7edde3d4-9859-4a00-b93c-b19ddda55320-00bb75ea.md) | `EventID in "12,13,14"`<br>`Source == "Microsoft-Windows-Sysmon"` |
+| [Detect Registry Run Key Creation/Modification](../content/malware-protection-essentials-detect-registry-run-key-creation-modification-xdr-dd041e4e-1ee2-41ec-ba4e-82a71d628260-3543a204.md) | `EventID in "12,13,14"`<br>`Source == "Microsoft-Windows-Sysmon"` |
+| [Detect Windows Allow Firewall Rule Addition/Modification](../content/malware-protection-essentials-detect-windows-allow-firewall-rule-addition-modification-xdr-056593d4-ca3b-47a7-be9d-d1d0884a1d36-5ea647f4.md) | `EventID in "12,13,14"`<br>`Source == "Microsoft-Windows-Sysmon"` |
+| [Detect Windows Update Disabled from Registry](../content/malware-protection-essentials-detect-windows-update-disabled-from-registry-xdr-f1443a87-78d5-40c3-b051-f468f0f2def0-aa04a929.md) | `EventID in "12,13,14"`<br>`Source == "Microsoft-Windows-Sysmon"` |
+| [Process Creation with Suspicious CommandLine Arguments](../content/malware-protection-essentials-process-creation-with-suspicious-commandline-arguments-xdr-fdbcc0eb-44fb-467e-a51d-a91df0780a81-1bdd0931.md) | `EventID == "1"`<br>`Source == "Microsoft-Windows-Sysmon"` |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [M2131_EventLogManagementPostureChanged_EL0](../content/maturitymodelforeventlogmanagementm2131-m2131-eventlogmanagementposturechanged-el0-xdr-1f8fcca5-47ed-409d-a8fa-d49ef821feaf-4e96f536.md) |  |
+| [M2131_EventLogManagementPostureChanged_EL1](../content/maturitymodelforeventlogmanagementm2131-m2131-eventlogmanagementposturechanged-el1-xdr-036ce0a8-a1ff-4731-a078-02b3207fa4f3-e5167e65.md) |  |
+| [M2131_EventLogManagementPostureChanged_EL2](../content/maturitymodelforeventlogmanagementm2131-m2131-eventlogmanagementposturechanged-el2-xdr-e1bb07c4-066b-4069-9b8e-f5275c592b6d-aa39d9cd.md) |  |
+| [M2131_EventLogManagementPostureChanged_EL3](../content/maturitymodelforeventlogmanagementm2131-m2131-eventlogmanagementposturechanged-el3-xdr-672bfd77-4542-4ef1-acf9-e006dcd70c51-c6b69e52.md) |  |
+
+**In solution [Windows Forwarded Events](../solutions/windows-forwarded-events.md):** `EventID == "0"`<br>`EventLog == "Application"`<br>`RenderedDescription has_any "Downloaded"`<br>`Source == "MOVEit DMZ Audit"`
+
+| Content Item |
+|:-------------|
+| [Progress MOVEIt File transfer above threshold](../content/windows-forwarded-events-progress-moveit-file-transfer-above-threshold-xdr-9bd18b63-f1ca-4375-95db-39fda00bfe20-ef2b446e.md) |
+| [Progress MOVEIt File transfer folder count above threshold](../content/windows-forwarded-events-progress-moveit-file-transfer-folder-count-above-threshold-xdr-26a993ca-0a96-45a0-8405-05a210fb98f8-746396ed.md) |
+
+**In solution [Windows Security Events](../solutions/windows-security-events.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [AD FS Remote HTTP Network Connection](../content/windows-security-events-ad-fs-remote-http-network-connection-xdr-d57c33a9-76b9-40e0-9dfa-ff0404546410-7b7cb9c8.md) | `EventID in "18,3"`<br>`Source == "Microsoft-Windows-Sysmon"` |
+| [ADFS Database Named Pipe Connection](../content/windows-security-events-adfs-database-named-pipe-connection-xdr-dcdf9bfc-c239-4764-a9f9-3612e6dff49c-cefac777.md) | `EventID == "18"`<br>`Source == "Microsoft-Windows-Sysmon"` |
+
+**In solution [Zinc Open Source](../solutions/zinc-open-source.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Zinc Actor IOCs files - October 2022](../content/zinc-open-source-zinc-actor-iocs-files-october-2022-xdr-9a7f6651-801b-491c-a548-8b454b356eaa-27ea97c7.md) |  |
+| [[Deprecated] - Zinc Actor IOCs domains hashes IPs and useragent - October 2022](../content/zinc-open-source-[deprecated]-zinc-actor-iocs-domains-hashes-ips-and-useragent-october-2022-xdr-95543d6d-f00d-4193-a63f-4edeefb7ec36-12104365.md) |  |
+
 ### Hunting Queries (20)
 
 **In solution [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md):**
@@ -229,7 +296,7 @@ This table is ingested by the following connectors:
 | [Rare firewall rule changes using netsh](../content/github-only-rare-firewall-rule-changes-using-netsh-3dc5dc8b-160b-407e-9925-24a91e3599df-309055ae.md) | `Source == "Microsoft-Windows-Sysmon"` |
 | [Windows System Shutdown/Reboot(Sysmon)](../content/github-only-windows-system-shutdown-reboot-sysmon-024b3726-add7-4e06-842d-932034ba21f7-a74b2f46.md) | `EventID == "1"`<br>`Source == "Microsoft-Windows-Sysmon"` |
 
-### Workbooks (22)
+### Workbooks (19)
 
 **In solution [Azure Web Application Firewall (WAF)](../solutions/azure-web-application-firewall-waf.md):**
 
@@ -262,12 +329,6 @@ This table is ingested by the following connectors:
 | [ElliotByVision](../content/elliot-by-vision-elliotbyvision-086de240.md) |  |
 | [ElliotByVision](../content/elliot-by-vision-elliotbyvision-086de240.md) |  |
 
-**In solution [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [HybridAttack-Cloud&Identity](../content/hybrid-attack-cloud-&-identity-hybridattack-cloud&identity-847f4a4f.md) |  |
-
 **In solution [Microsoft Exchange Security - Exchange On-Premises](../solutions/microsoft-exchange-security-exchange-on-premises.md):** `EventID in "1,6"`<br>`EventLog == "MSExchange Management"`
 
 | Workbook |
@@ -287,18 +348,6 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [PCIDSSCompliance](../content/pci-dss-compliance-pcidsscompliance-b201eb3d.md) |  |
 
-**In solution [Squadra Technologies SecRmm](../solutions/squadra-technologies-secrmm.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [AzureSentinelWorkbookForRemovableStorageSecurityEvents](../content/squadra-technologies-secrmm-azuresentinelworkbookforremovablestoragesecurityevents-c1ab5ac4.md) |  |
-
-**In solution [Veeam](../solutions/veeam.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [VeeamSecurityActivities](../content/veeam-veeamsecurityactivities-f559a349.md) |  |
-
 **GitHub Only:**
 
 | Workbook | Selection Criteria |
@@ -312,6 +361,32 @@ This table is ingested by the following connectors:
 | [SysmonThreatHunting](../content/github-only-sysmonthreathunting-ea4856c6.md) | `RenderedDescription contains "File create"`<br>`RenderedDescription contains "Image loaded"`<br>`RenderedDescription contains "Network connect"`<br>`RenderedDescription contains "Process access"`<br>`RenderedDescription contains "Process create"`<br>`Source contains "sysmon"` |
 | [VeeamSecurityActivities](../content/github-only-veeamsecurityactivities-c31c4544.md) |  |
 | [WebApplicationFirewallWAFTypeEvents](../content/github-only-webapplicationfirewallwaftypeevents-96b07e7c.md) |  |
+
+### Defender Workbooks (4)
+
+**In solution [Azure Web Application Firewall (WAF)](../solutions/azure-web-application-firewall-waf.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Web Application Firewall (WAF) - Azure WAF](../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-azure-waf-a374c3f4-babb-5520-8832-366fe8bd6071-3ef66539.md) |  |
+
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):** `RenderedDescription contains "Hello"`
+
+| Content Item |
+|:-------------|
+| [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |
+
+**In solution [DORA Compliance](../solutions/dora-compliance.md):** `EventID in "1001,1069,1205"`<br>`EventLevelName == "Error"`<br>`RenderedDescription has_any "failover"`
+
+| Content Item |
+|:-------------|
+| [DORA Compliance Workbook (Preview)](../content/dora-compliance-dora-compliance-workbook-preview-ee40cbe9-c36a-5a73-80a2-5dadefae5d03-93d521be.md) |
+
+**In solution [PCI DSS Compliance](../solutions/pci-dss-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [PCI DSS Compliance](../content/pci-dss-compliance-pci-dss-compliance-741b5044-a5e9-5460-b64c-697e2d9be3b0-bdc175fa.md) |  |
 
 ## Parsers Using This Table (14)
 
@@ -351,63 +426,64 @@ This table collects data from the following Azure resource types:
 - `microsoft.compute/virtualmachinescalesets`
 - `microsoft.azurestackhci/clusters`
 
-## Selection Criteria Summary (33 criteria, 61 total references)
+## Selection Criteria Summary (33 criteria, 82 total references)
 
-References by type: 4 connectors, 44 content items, 6 ASIM parsers, 7 other parsers.
+References by type: 4 connectors, 65 content items, 6 ASIM parsers, 7 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `EventID == "1"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` | - | 9 | - | - | **9** |
 | `Source == "Microsoft-Windows-Sysmon"` | - | 8 | - | 1 | **9** |
-| `EventID == "1"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` | - | 6 | - | - | **6** |
+| `EventID == "13"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` | - | 7 | - | - | **7** |
 | `EventID in "1,6"`<br>`EventLog == "MSExchange Management"` | - | 5 | - | 1 | **6** |
-| `EventID == "13"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` | - | 4 | - | - | **4** |
-| `EventID == "1"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 3 | 1 | - | **4** |
-| `EventID == "7045"`<br>`Source == "Service Control Manager"` | - | 3 | - | - | **3** |
+| `EventID == "1"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 5 | 1 | - | **6** |
+| `EventID in "12,13,14"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 4 | 1 | - | **5** |
+| `EventID == "7045"`<br>`Source == "Service Control Manager"` | - | 4 | - | - | **4** |
+| `EventID == "0"`<br>`EventLog == "Application"`<br>`RenderedDescription has_any "Downloaded"`<br>`Source == "MOVEit DMZ Audit"` | - | 4 | - | - | **4** |
 | `EventID == "3"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 1 | 1 | - | **2** |
-| `EventID == "0"`<br>`EventLog == "Application"`<br>`RenderedDescription has_any "Downloaded"`<br>`Source == "MOVEit DMZ Audit"` | - | 2 | - | - | **2** |
+| `EventID == "11"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` | - | 2 | - | - | **2** |
+| `EventID == "10"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` | - | 2 | - | - | **2** |
+| `EventID == "18"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 2 | - | - | **2** |
+| `EventID in "18,3"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 2 | - | - | **2** |
+| `RenderedDescription contains "Hello"` | - | 2 | - | - | **2** |
+| `EventID in "1001,1069,1205"`<br>`EventLevelName == "Error"`<br>`RenderedDescription has_any "failover"` | - | 2 | - | - | **2** |
+| `EventLog == "Application"` | 1 | - | - | - | **1** |
+| `EventLog == "MSExchange Management"` | 1 | - | - | - | **1** |
 | `EventLevel in "1,2,3"`<br>`Source == "ALCWebCTRL"` | 1 | - | - | - | **1** |
 | `EventLog in "Application,MSExchange Management,System"` | 1 | - | - | - | **1** |
-| `EventLog == "MSExchange Management"` | 1 | - | - | - | **1** |
-| `EventLog == "Application"` | 1 | - | - | - | **1** |
-| `EventID == "11"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` | - | 1 | - | - | **1** |
-| `EventID == "10"`<br>`EventLog == "Microsoft-Windows-Sysmon/Operational"` | - | 1 | - | - | **1** |
-| `EventID == "18"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 1 | - | - | **1** |
-| `EventID in "18,3"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 1 | - | - | **1** |
 | `EventID in "1,7"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 1 | - | - | **1** |
 | `EventLevelName == "error"`<br>`EventLog == "Application"`<br>`RenderedDescription !contains "System.OutOfMemoryException"`<br>`RenderedDescription contains "MSExchange Unified Messaging"`<br>`RenderedDescription contains "TextFormattingRunProperties"`<br>`RenderedDescription contains "umworkerprocess"`<br>`RenderedDescription startswith "An unhandled exception occurred in a UM worker process"`<br>`RenderedDescription startswith "The Microsoft Exchange Unified Messaging service"`<br>`RenderedDescription startswith "Watson report"`<br>`Source startswith "MSExchange"` | - | 1 | - | - | **1** |
 | `ParameterXml in "<Param>WinDefend</Param>,<Param>sgrmbroker</Param>"`<br>`Source == "Microsoft-Windows-SENSE"` | - | 1 | - | - | **1** |
 | `EventID == "7045"` | - | 1 | - | - | **1** |
 | `EventID == "1"`<br>`EventLog has "shutdown.exe"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 1 | - | - | **1** |
 | `EventID == "33205"`<br>`EventLog == "Application"`<br>`RenderedDescription has_all "database_name:AdfsConfigurationV4"`<br>`Source == "MSSQL$MICROSOFT##WID"` | - | 1 | - | - | **1** |
-| `RenderedDescription contains "Hello"` | - | 1 | - | - | **1** |
-| `EventID in "1001,1069,1205"`<br>`EventLevelName == "Error"`<br>`RenderedDescription has_any "failover"` | - | 1 | - | - | **1** |
 | `EventID == "22"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | - | 1 | - | **1** |
 | `EventID in "11,23,26"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | - | 1 | - | **1** |
 | `EventID == "5"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | - | 1 | - | **1** |
-| `EventID in "12,13,14"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | - | 1 | - | **1** |
 | `Source contains "MSSQL"` | - | - | - | 1 | **1** |
 | `EventID in "1,10,11,12,13,14,15,16,17,18,19,2,20,21,22,3,4,5,6,7,8,9"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | - | - | 1 | **1** |
 | `EventID in "1,10,11,12,13,14,15,16,17,18,19,2,20,21,22,23,3,4,5,6,7,8,9"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | - | - | 1 | **1** |
 | `EventID in "1,10,11,12,13,14,15,16,17,18,19,2,20,21,22,23,24,255,3,4,5,6,7,8,9"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | - | - | 1 | **1** |
 | `EventID in "1,10,11,12,13,14,15,16,17,18,19,2,20,21,3,4,5,6,7,8,9"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | - | - | 1 | **1** |
-| **Total** | **4** | **44** | **6** | **7** | **61** |
+| **Total** | **4** | **65** | **6** | **7** | **82** |
 
 ### EventID
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `1` | - | 16 | 1 | 5 | **22** |
+| `1` | - | 21 | 1 | 5 | **27** |
+| `13` | - | 11 | 1 | 4 | **16** |
 | `6` | - | 5 | - | 5 | **10** |
-| `13` | - | 4 | 1 | 4 | **9** |
-| `3` | - | 2 | 1 | 4 | **7** |
-| `11` | - | 1 | 1 | 4 | **6** |
-| `18` | - | 2 | - | 4 | **6** |
-| `10` | - | 1 | - | 4 | **5** |
+| `12` | - | 4 | 1 | 4 | **9** |
+| `14` | - | 4 | 1 | 4 | **9** |
+| `3` | - | 3 | 1 | 4 | **8** |
+| `18` | - | 4 | - | 4 | **8** |
+| `11` | - | 2 | 1 | 4 | **7** |
+| `10` | - | 2 | - | 4 | **6** |
+| `7045` | - | 5 | - | - | **5** |
 | `7` | - | 1 | - | 4 | **5** |
 | `5` | - | - | 1 | 4 | **5** |
-| `12` | - | - | 1 | 4 | **5** |
-| `14` | - | - | 1 | 4 | **5** |
-| `7045` | - | 4 | - | - | **4** |
+| `0` | - | 4 | - | - | **4** |
 | `22` | - | - | 1 | 3 | **4** |
 | `15` | - | - | - | 4 | **4** |
 | `16` | - | - | - | 4 | **4** |
@@ -420,11 +496,10 @@ References by type: 4 connectors, 44 content items, 6 ASIM parsers, 7 other pars
 | `8` | - | - | - | 4 | **4** |
 | `9` | - | - | - | 4 | **4** |
 | `23` | - | - | 1 | 2 | **3** |
-| `0` | - | 2 | - | - | **2** |
+| `1001` | - | 2 | - | - | **2** |
+| `1069` | - | 2 | - | - | **2** |
+| `1205` | - | 2 | - | - | **2** |
 | `33205` | - | 1 | - | - | **1** |
-| `1001` | - | 1 | - | - | **1** |
-| `1069` | - | 1 | - | - | **1** |
-| `1205` | - | 1 | - | - | **1** |
 | `26` | - | - | 1 | - | **1** |
 | `24` | - | - | - | 1 | **1** |
 | `255` | - | - | - | 1 | **1** |
@@ -441,16 +516,16 @@ References by type: 4 connectors, 44 content items, 6 ASIM parsers, 7 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Error` | - | 2 | - | - | **2** |
 | `error` | - | 1 | - | - | **1** |
-| `Error` | - | 1 | - | - | **1** |
 
 ### EventLog
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Microsoft-Windows-Sysmon/Operational` | - | 12 | - | - | **12** |
+| `Microsoft-Windows-Sysmon/Operational` | - | 20 | - | - | **20** |
+| `Application` | 2 | 6 | - | - | **8** |
 | `MSExchange Management` | 2 | 5 | - | 1 | **8** |
-| `Application` | 2 | 4 | - | - | **6** |
 | `System` | 1 | - | - | - | **1** |
 | `has shutdown.exe` | - | 1 | - | - | **1** |
 
@@ -465,7 +540,9 @@ References by type: 4 connectors, 44 content items, 6 ASIM parsers, 7 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has_any Downloaded` | - | 2 | - | - | **2** |
+| `has_any Downloaded` | - | 4 | - | - | **4** |
+| `contains Hello` | - | 2 | - | - | **2** |
+| `has_any failover` | - | 2 | - | - | **2** |
 | `!contains System.OutOfMemoryException` | - | 1 | - | - | **1** |
 | `contains MSExchange Unified Messaging` | - | 1 | - | - | **1** |
 | `contains TextFormattingRunProperties` | - | 1 | - | - | **1** |
@@ -474,16 +551,14 @@ References by type: 4 connectors, 44 content items, 6 ASIM parsers, 7 other pars
 | `startswith The Microsoft Exchange Unified Messaging service` | - | 1 | - | - | **1** |
 | `startswith Watson report` | - | 1 | - | - | **1** |
 | `has_all database_name:AdfsConfigurationV4` | - | 1 | - | - | **1** |
-| `contains Hello` | - | 1 | - | - | **1** |
-| `has_any failover` | - | 1 | - | - | **1** |
 
 ### Source
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Microsoft-Windows-Sysmon` | - | 16 | 6 | 5 | **27** |
-| `Service Control Manager` | - | 3 | - | - | **3** |
-| `MOVEit DMZ Audit` | - | 2 | - | - | **2** |
+| `Microsoft-Windows-Sysmon` | - | 24 | 6 | 5 | **35** |
+| `Service Control Manager` | - | 4 | - | - | **4** |
+| `MOVEit DMZ Audit` | - | 4 | - | - | **4** |
 | `ALCWebCTRL` | 1 | - | - | - | **1** |
 | `startswith MSExchange` | - | 1 | - | - | **1** |
 | `Microsoft-Windows-SENSE` | - | 1 | - | - | **1** |

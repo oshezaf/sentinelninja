@@ -49,19 +49,21 @@ This solution uses **3 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`OfficeActivity`](../tables/officeactivity.md) | [Microsoft 365 (formerly, Office 365)](../connectors/office365.md) | Analytics, Hunting, Workbooks |
-| [`Operation`](../tables/operation.md) | - | Workbooks |
+| [`OfficeActivity`](../tables/officeactivity.md) | [Microsoft 365 (formerly, Office 365)](../connectors/office365.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`Operation`](../tables/operation.md) | - | Defender Workbook, Workbooks |
 | [`SigninLogs`](../tables/signinlogs.md) | - | Hunting |
 
 ## Content Items
 
-This solution includes **40 content item(s)** (39 in solution, 1 discovered 🔍):
+This solution includes **58 content item(s)** (57 in solution, 1 discovered 🔍):
 
 | Content Type | Total | In Solution | Discovered |
 |:-------------|------:|------------:|-----------:|
 | Hunting Queries | 21 | 21 | - |
 | Analytic Rules | 16 | 15 | 1 |
+| Custom Detection | 15 | 15 | - |
 | Workbooks | 3 | 3 | - |
+| Defender Workbook | 3 | 3 | - |
 
 ### Analytic Rules
 
@@ -88,6 +90,26 @@ This solution includes **40 content item(s)** (39 in solution, 1 discovered 🔍
 | Name | Status | Description |
 |:-----|:-------|:------------|
 | [Possible Forest Blizzard attempted credential harvesting - Sept 2020](../content/microsoft-365-possible-forest-blizzard-attempted-credential-harvesting-sept-2020-04384937-e927-4595-8f3c-89ff58ed231f-c339f23c.md) ⚠️ | Retired | This analytic rule is retired because IoCs are outdated. It is recommended to use Microsoft Entra ID Solution's Analytic rules instead to detect crede... |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Accessed files shared by temporary external user](../content/microsoft-365-accessed-files-shared-by-temporary-external-user-xdr-bff058b2-500e-4ae5-bb49-a5b1423cbd5b-60a69b87.md) | 'This detection identifies when an external user is added to a Team or Teams chat and shares a file ... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Exchange AuditLog Disabled](../content/microsoft-365-exchange-auditlog-disabled-xdr-194dd92e-d6e7-4249-85a5-273350a7f5ce-5c217363.md) | 'Identifies when the exchange audit logging has been disabled which may be an adversary attempt to e... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Exchange workflow MailItemsAccessed operation anomaly](../content/microsoft-365-exchange-workflow-mailitemsaccessed-operation-anomaly-xdr-b4ceb583-4c44-4555-8ecf-39f572e827ba-ab5a0b90.md) | 'Identifies anomalous increases in Exchange mail items accessed operations. The query leverages KQL ... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [External user added and removed in short timeframe](../content/microsoft-365-external-user-added-and-removed-in-short-timeframe-xdr-bff093b2-500e-4ae5-bb49-a5b1423cbd5b-00d198af.md) | 'This detection flags the occurrences of external user accounts that are added to a Team and then re... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Mail redirect via ExO transport rule](../content/microsoft-365-mail-redirect-via-exo-transport-rule-xdr-500415fb-bba7-4227-a08a-9857fb61b6a7-f09fcdd1.md) | 'Identifies when Exchange Online transport rule configured to forward emails. This could be an adver... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Malicious Inbox Rule](../content/microsoft-365-malicious-inbox-rule-xdr-7b907bf7-77d4-41d0-a208-5643ff75bf9a-0504f4e3.md) | 'Often times after the initial compromise the attackers create inbox rules to delete emails that con... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Multiple Teams deleted by a single user](../content/microsoft-365-multiple-teams-deleted-by-a-single-user-xdr-173f8699-6af5-484a-8b06-8c47ba89b380-09706141.md) | 'This detection flags the occurrences of deleting multiple teams within an hour. This data is a part... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Multiple users email forwarded to same destination](../content/microsoft-365-multiple-users-email-forwarded-to-same-destination-xdr-871ba14c-88ef-48aa-ad38-810f26760ca3-5b006369.md) | 'Identifies when multiple (more than one) users mailboxes are configured to forward to the same dest... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [New executable via Office FileUploaded Operation](../content/microsoft-365-new-executable-via-office-fileuploaded-operation-xdr-d722831e-88f5-4e25-b106-4ef6e29f8c13-9f9855b1.md) | 'Identifies when executable file types are uploaded to Office services such as SharePoint and OneDri... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Office Policy Tampering](../content/microsoft-365-office-policy-tampering-xdr-fbd72eb8-087e-466b-bd54-1ca6ea08c6d3-bdb6a5bb.md) | 'Identifies if any tampering is done to either auditlog, ATP Safelink, SafeAttachment, AntiPhish or ... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Office365 Sharepoint File transfer Folders above threshold](../content/microsoft-365-office365-sharepoint-file-transfer-folders-above-threshold-xdr-8a547285-801c-4290-aa2e-5e7e20ca157d-877b37b9.md) | 'Identifies Office365 Sharepoint File Transfers with distinct folder count above certain threshold i... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Office365 Sharepoint File transfer above threshold](../content/microsoft-365-office365-sharepoint-file-transfer-above-threshold-xdr-8b4f03e7-3460-4401-824d-e65a8dd464f0-136b931a.md) | 'Identifies Office365 Sharepoint File Transfers above certain threshold in a 15min time period. Plea... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [Rare and potentially high-risk Office operations](../content/microsoft-365-rare-and-potentially-high-risk-office-operations-xdr-957cb240-f45d-4491-9ba5-93430a3c08be-2c2a5ded.md) | 'Identifies Office operations that are typically rare and can provide capabilities useful to attacke... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [SharePointFileOperation via devices with previously unseen user agents](../content/microsoft-365-sharepointfileoperation-via-devices-with-previously-unseen-user-agents-xdr-5dd76a87-9f87-4576-bab3-268b0e2b338b-16fd927c.md) | 'Identifies anomalies if the number of documents uploaded or downloaded from device(s) associated wi... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
+| [SharePointFileOperation via previously unseen IPs](../content/microsoft-365-sharepointfileoperation-via-previously-unseen-ips-xdr-4b11568b-3f5f-4ba1-80c8-7f1dc8390eb7-380a86d4.md) | 'Identifies anomalies using user behavior by setting a threshold for significant changes in file upl... | [`OfficeActivity`](../tables/officeactivity.md) *(read)* |
 
 ### Hunting Queries
 
@@ -122,6 +144,14 @@ This solution includes **40 content item(s)** (39 in solution, 1 discovered 🔍
 | [ExchangeOnline](../content/microsoft-365-exchangeonline-c35f597f.md) | [`OfficeActivity`](../tables/officeactivity.md)<br>[`Operation`](../tables/operation.md) |
 | [Office365](../content/microsoft-365-office365-0c09583c.md) | [`OfficeActivity`](../tables/officeactivity.md)<br>[`Operation`](../tables/operation.md) |
 | [SharePointAndOneDrive](../content/microsoft-365-sharepointandonedrive-f8028d14.md) | [`OfficeActivity`](../tables/officeactivity.md)<br>[`Operation`](../tables/operation.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Exchange Online](../content/microsoft-365-exchange-online-3fc2088e-d456-51f5-a736-1eec5e9d9ec0-740677c8.md) | - | [`OfficeActivity`](../tables/officeactivity.md) *(read)*<br>[`Operation`](../tables/operation.md) *(read)* |
+| [Office 365](../content/microsoft-365-office-365-12cdd514-b80a-5b86-84be-96d1770503e4-134cb1d2.md) | - | [`OfficeActivity`](../tables/officeactivity.md) *(read)*<br>[`Operation`](../tables/operation.md) *(read)* |
+| [SharePoint & OneDrive](../content/microsoft-365-sharepoint-&-onedrive-db284054-834a-5f59-bebf-e4e0cde1758d-c38c1d9b.md) | - | [`OfficeActivity`](../tables/officeactivity.md) *(read)*<br>[`Operation`](../tables/operation.md) *(read)* |
 
 > ⚠️ Items marked with ⚠️ are not listed in the Solution JSON file. They were discovered by scanning the solution folder and may be legacy items, under development, or excluded from the official solution package.
 

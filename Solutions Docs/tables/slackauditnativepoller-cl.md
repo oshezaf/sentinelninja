@@ -42,7 +42,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (20)
+## Content Items Using This Table (21)
 
 ### Analytic Rules (9)
 
@@ -84,6 +84,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [SlackAudit](../content/slackaudit-slackaudit-1483bfeb.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [SlackAudit](../solutions/slackaudit.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [SlackAudit](../content/slackaudit-slackaudit-1f30fdae-d5fe-5c30-b13d-897d762e0a06-d2886b09.md) |  |
 
 ## Parsers Using This Table (1)
 

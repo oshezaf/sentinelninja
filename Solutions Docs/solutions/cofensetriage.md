@@ -46,7 +46,7 @@ This solution uses **3 table(s)**:
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
 | [`Cofense_Triage_failed_indicators_CL`](../tables/cofense-triage-failed-indicators-cl.md) 🔶 | [Cofense Triage Threat Indicators Ingestion](../connectors/cofensetriage.md) | - |
-| [`Report_links_data_CL`](../tables/report-links-data-cl.md) 🔶 | [Cofense Triage Threat Indicators Ingestion](../connectors/cofensetriage.md) | Workbooks |
+| [`Report_links_data_CL`](../tables/report-links-data-cl.md) 🔶 | [Cofense Triage Threat Indicators Ingestion](../connectors/cofensetriage.md) | - |
 | [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) | [Cofense Triage Threat Indicators Ingestion](../connectors/cofensetriage.md) | - |
 
 ### Internal Tables
@@ -72,7 +72,7 @@ This solution includes **1 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [CofenseTriageThreatIndicators](../content/cofensetriage-cofensetriagethreatindicators-b9ec5acc.md) | [`Report_links_data_CL`](../tables/report-links-data-cl.md)<br>*Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
+| [CofenseTriageThreatIndicators](../content/cofensetriage-cofensetriagethreatindicators-b9ec5acc.md) | *Internal use:*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
 
 ## Release Notes
 

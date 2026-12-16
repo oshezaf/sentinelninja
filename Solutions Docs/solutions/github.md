@@ -57,9 +57,9 @@ This solution uses **6 table(s)**:
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
 | [`GitHubAdvancedSecurityAlerts_CL`](../tables/githubadvancedsecurityalerts-cl.md) 🔶 | [GitHub (using Webhooks) V2](../connectors/githubwebhookv2.md) | Workbooks |
-| [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) | [[Deprecated] GitHub Enterprise Audit Log](../connectors/githubecauditlogpolling.md) | Analytics, Hunting |
-| [`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) | [GitHub Enterprise Audit Log (via Codeless Connector Framework)](../connectors/githubauditdefinitionv2.md), [[Deprecated] GitHub Enterprise Audit Log](../connectors/githubecauditlogpolling.md) | Analytics, Hunting |
-| [`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) | [GitHub Enterprise Audit Log (via Azure Storage)](../connectors/githubauditblobconnector.md), [[Deprecated] GitHub Enterprise Audit Log](../connectors/githubecauditlogpolling.md) | Analytics, Hunting |
+| [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) | [[Deprecated] GitHub Enterprise Audit Log](../connectors/githubecauditlogpolling.md) | Analytics, Custom Detection, Hunting |
+| [`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) | [GitHub Enterprise Audit Log (via Codeless Connector Framework)](../connectors/githubauditdefinitionv2.md), [[Deprecated] GitHub Enterprise Audit Log](../connectors/githubecauditlogpolling.md) | Analytics, Custom Detection, Hunting |
+| [`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) | [GitHub Enterprise Audit Log (via Azure Storage)](../connectors/githubauditblobconnector.md), [[Deprecated] GitHub Enterprise Audit Log](../connectors/githubecauditlogpolling.md) | Analytics, Custom Detection, Hunting |
 | [`GitHubRepoLogs_CL`](../tables/githubrepologs-cl.md) | - | Analytics |
 | [`githubscanaudit_CL`](../tables/githubscanaudit-cl.md) | [GitHub (using Webhooks)](../connectors/githubwebhook.md), [GitHub (using Webhooks) V2](../connectors/githubwebhookv2.md) | Workbooks |
 
@@ -68,11 +68,12 @@ This solution uses **6 table(s)**:
 
 ## Content Items
 
-This solution includes **29 content item(s)**:
+This solution includes **42 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 14 |
+| Custom Detection | 13 |
 | Hunting Queries | 8 |
 | Parsers | 5 |
 | Workbooks | 2 |
@@ -95,6 +96,24 @@ This solution includes **29 content item(s)**:
 | [GitHub Security Vulnerability in Repository](../content/github-github-security-vulnerability-in-repository-5436f471-b03d-41cb-b333-65891f887c43-30f5673a.md) | Informational | InitialAccess, Execution, PrivilegeEscalation, DefenseEvasion, CredentialAccess, LateralMovement | [`GitHubRepoLogs_CL`](../tables/githubrepologs-cl.md) |
 | [GitHub Two Factor Auth Disable](../content/github-github-two-factor-auth-disable-3ff0fffb-d963-40c0-b235-3404f915add7-154f9e3d.md) | Medium | DefenseEvasion | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md)<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md)<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) |
 | [NRT GitHub Two Factor Auth Disable](../content/github-nrt-github-two-factor-auth-disable-594c653d-719a-4c23-b028-36e3413e632e-4470b247.md) | Medium | DefenseEvasion | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md)<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md)<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [GitHub - A payment method was removed](../content/github-github-a-payment-method-was-removed-xdr-6bb50582-caac-4a9b-9afb-3fee766ebbf7-0fda4574.md) | 'Detect activities when a payment method was removed. This query runs every day and its severity is ... | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) *(read)*<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) *(read)*<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) *(read)* |
+| [GitHub - Oauth application - a client secret was removed](../content/github-github-oauth-application-a-client-secret-was-removed-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c5-001037a3.md) | 'Detect activities when a client secret was removed. This query runs every day and its severity is M... | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) *(read)*<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) *(read)*<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) *(read)* |
+| [GitHub - Repository was created](../content/github-github-repository-was-created-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c2-7aa13eb3.md) | 'Detect activities when a repository was created. This query runs every day and its severity is Medi... | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) *(read)*<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) *(read)*<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) *(read)* |
+| [GitHub - Repository was destroyed](../content/github-github-repository-was-destroyed-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c3-a6898a5f.md) | 'Detect activities when a repository was destroyed. This query runs every day and its severity is Me... | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) *(read)*<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) *(read)*<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) *(read)* |
+| [GitHub - User visibility Was changed](../content/github-github-user-visibility-was-changed-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe20c9-d33441f2.md) | 'Detect activities when a user visibility Was changed. This query runs every day and its severity is... | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) *(read)*<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) *(read)*<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) *(read)* |
+| [GitHub - User was added to the organization](../content/github-github-user-was-added-to-the-organization-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c4-b4ec7780.md) | 'Detect activities when a user was added to the organization. This query runs every day and its seve... | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) *(read)*<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) *(read)*<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) *(read)* |
+| [GitHub - User was blocked](../content/github-github-user-was-blocked-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c8-3134676f.md) | 'Detect activities when a user was blocked on the repository. This query runs every day and its seve... | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) *(read)*<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) *(read)*<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) *(read)* |
+| [GitHub - User was invited to the repository](../content/github-github-user-was-invited-to-the-repository-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe40c9-7ff04926.md) | 'Detect activities when a user was invited to the repository. This query runs every day and its seve... | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) *(read)*<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) *(read)*<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) *(read)* |
+| [GitHub - pull request was created](../content/github-github-pull-request-was-created-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c7-4e79d11a.md) | 'Detect activities when a pull request was created. This query runs every day and its severity is Me... | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) *(read)*<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) *(read)*<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) *(read)* |
+| [GitHub - pull request was merged](../content/github-github-pull-request-was-merged-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c6-a2dd1a43.md) | 'Detect activities when a pull request was merged. This query runs every day and its severity is Med... | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) *(read)*<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) *(read)*<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) *(read)* |
+| [GitHub Activites from a New Country](../content/github-github-activites-from-a-new-country-xdr-f041e01d-840d-43da-95c8-4188f6cef546-6e1cb142.md) | 'Detect activities from a location that was not recently or was never visited by the user or by any ... | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) *(read)*<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) *(read)*<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) *(read)* |
+| [GitHub Two Factor Auth Disable](../content/github-github-two-factor-auth-disable-xdr-3ff0fffb-d963-40c0-b235-3404f915add7-c8ffa62e.md) | 'Two-factor authentication is a process where a user is prompted during the sign-in process for an a... | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) *(read)*<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) *(read)*<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) *(read)* |
+| [NRT GitHub Two Factor Auth Disable](../content/github-nrt-github-two-factor-auth-disable-xdr-594c653d-719a-4c23-b028-36e3413e632e-2c38a839.md) | 'Two-factor authentication is a process where a user is prompted during the sign-in process for an a... | [`GitHubAuditLogPolling_CL`](../tables/githubauditlogpolling-cl.md) *(read)*<br>[`GitHubAuditLogsV2_CL`](../tables/githubauditlogsv2-cl.md) *(read)*<br>[`GitHubAuditLogsV3_CL`](../tables/githubauditlogsv3-cl.md) *(read)* |
 
 ### Hunting Queries
 

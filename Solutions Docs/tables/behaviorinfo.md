@@ -18,6 +18,13 @@ Behaviors from Microsoft Defender for Cloud Apps (not available for GCC) and Use
 | **Azure Monitor Tables Reference** | [View Documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/behaviorinfo) |
 | **Defender XDR Advanced Hunting Schema** | [View Documentation](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-behaviorinfo-table) |
 
+## Contents
+
+- [Schema](#schema)
+- [Schema References](#schema-references)
+- [Solutions](#solutions)
+- [Content Items](#content-items-using-this-table)
+
 ## Schema (20 columns)
 
 **Source:** [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/behaviorinfo)
@@ -52,7 +59,27 @@ Official Microsoft Learn documentation for field/column information:
 - [BehaviorInfo Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/behaviorinfo)
 - [BehaviorInfo Schema Reference (Defender XDR)](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-behaviorinfo-table)
 
+## Solutions (1)
+
+This table is used by the following solutions:
+
+- [Microsoft Entra ID](../solutions/microsoft-entra-id.md)
+
 ---
+
+## Content Items Using This Table (5)
+
+### Defender Custom Detections (5)
+
+**In solution [Microsoft Entra ID](../solutions/microsoft-entra-id.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MFA Rejected by User](../content/microsoft-entra-id-mfa-rejected-by-user-xdr-d99cf5c3-d660-436c-895b-8a8f8448da23-f016b2d4.md) |  |
+| [Sign-ins from IPs that attempt sign-ins to disabled accounts](../content/microsoft-entra-id-sign-ins-from-ips-that-attempt-sign-ins-to-disabled-accounts-xdr-500c103a-0319-4d56-8e99-3cec8d860757-b5a40700.md) |  |
+| [Successful logon from IP and failure from a different IP](../content/microsoft-entra-id-successful-logon-from-ip-and-failure-from-a-different-ip-xdr-02ef8d7e-fc3a-4d86-a457-650fa571d8d2-1048ba46.md) |  |
+| [Suspicious Sign In Followed by MFA Modification](../content/microsoft-entra-id-suspicious-sign-in-followed-by-mfa-modification-xdr-aec77100-25c5-4254-a20a-8027ed92c46c-e11bf560.md) |  |
+| [User Accounts - Sign in Failure due to CA Spikes](../content/microsoft-entra-id-user-accounts-sign-in-failure-due-to-ca-spikes-xdr-3a9d5ede-2b9d-43a2-acc4-d272321ff77c-bf4a0641.md) |  |
 
 ---
 

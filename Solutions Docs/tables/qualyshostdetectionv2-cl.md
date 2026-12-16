@@ -58,7 +58,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (4)
+## Content Items Using This Table (7)
 
 ### Analytic Rules (2)
 
@@ -68,6 +68,15 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [High Number of Urgent Vulnerabilities Detected](../content/qualysvm-high-number-of-urgent-vulnerabilities-detected-3edb7215-250b-40c0-8b46-79093949242d-7adbb1bc.md) |  |
 | [New High Severity Vulnerability Detected Across Multiple Hosts](../content/qualysvm-new-high-severity-vulnerability-detected-across-multiple-hosts-6116dc19-475a-4148-84b2-efe89c073e27-fbfde951.md) |  |
+
+### Defender Custom Detections (2)
+
+**In solution [QualysVM](../solutions/qualysvm.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [High Number of Urgent Vulnerabilities Detected](../content/qualysvm-high-number-of-urgent-vulnerabilities-detected-xdr-3edb7215-250b-40c0-8b46-79093949242d-be7d302a.md) |  |
+| [New High Severity Vulnerability Detected Across Multiple Hosts](../content/qualysvm-new-high-severity-vulnerability-detected-across-multiple-hosts-xdr-6116dc19-475a-4148-84b2-efe89c073e27-3437947c.md) |  |
 
 ### Workbooks (2)
 
@@ -82,6 +91,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [QualysVMv2](../content/github-only-qualysvmv2-2417a2a6.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [QualysVM](../solutions/qualysvm.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Qualys Vulnerability Management](../content/qualysvm-qualys-vulnerability-management-79ea68a3-5281-5214-b75b-fa80030a85cb-486219c2.md) |  |
 
 ## Parsers Using This Table (1)
 

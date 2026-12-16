@@ -81,7 +81,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (61)
+## Content Items Using This Table (62)
 
 ### Hunting Queries (58)
 
@@ -167,6 +167,14 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [MicrosoftDefenderForEndPoint](../content/github-only-microsoftdefenderforendpoint-ac005534.md) |  |
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Defender For EndPoint](../content/microsoft-defender-xdr-microsoft-defender-for-endpoint-05a7425a-fcda-5e24-823d-f8c9dd7a6215-c59c2033.md) |  |
 
 ## Selection Criteria Summary (54 criteria, 54 total references)
 

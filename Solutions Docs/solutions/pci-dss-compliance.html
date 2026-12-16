@@ -82,7 +82,7 @@
 <p><strong>This solution does not include data connectors.</strong></p>
 <p>This solution may contain other components such as analytics rules, workbooks, hunting queries, or playbooks.</p>
 <h2 id="tables-used">Tables Used</h2>
-<p>This solution queries <strong>5 table(s)</strong> from its content items:</p>
+<p>This solution queries <strong>6 table(s)</strong> from its content items:</p>
 <table>
 <thead>
 <tr>
@@ -93,23 +93,27 @@
 <tbody>
 <tr>
   <td><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a></td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
+</tr>
+<tr>
+  <td><a href="../tables/azuremetrics.html"><code>AzureMetrics</code></a></td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/event.html"><code>Event</code></a></td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/heartbeat.html"><code>Heartbeat</code></a></td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/securityevent.html"><code>SecurityEvent</code></a></td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/syslog.html"><code>Syslog</code></a></td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 </tbody>
 </table>
@@ -125,16 +129,16 @@
 <tbody>
 <tr>
   <td><a href="../tables/anomalies.html"><code>Anomalies</code></a></td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/watchlist.html"><code>Watchlist</code></a></td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>1 content item(s)</strong>:</p>
+<p>This solution includes <strong>2 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -145,6 +149,10 @@
 <tbody>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 </tbody>
@@ -160,7 +168,24 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/pci-dss-compliance-pcidsscompliance-b201eb3d.html">PCIDSSCompliance</a></td>
-  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a><br><a href="../tables/event.html"><code>Event</code></a><br><a href="../tables/heartbeat.html"><code>Heartbeat</code></a><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a><br><a href="../tables/syslog.html"><code>Syslog</code></a><br><em>Internal use:</em><br><a href="../tables/anomalies.html"><code>Anomalies</code></a><br><a href="../tables/watchlist.html"><code>Watchlist</code></a></td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a><br><a href="../tables/azuremetrics.html"><code>AzureMetrics</code></a><br><a href="../tables/event.html"><code>Event</code></a><br><a href="../tables/heartbeat.html"><code>Heartbeat</code></a><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a><br><a href="../tables/syslog.html"><code>Syslog</code></a><br><em>Internal use:</em><br><a href="../tables/anomalies.html"><code>Anomalies</code></a><br><a href="../tables/watchlist.html"><code>Watchlist</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/pci-dss-compliance-pci-dss-compliance-741b5044-a5e9-5460-b64c-697e2d9be3b0-bdc175fa.html">PCI DSS Compliance</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em><br><a href="../tables/azuremetrics.html"><code>AzureMetrics</code></a> <em>(read)</em><br><a href="../tables/event.html"><code>Event</code></a> <em>(read)</em><br><a href="../tables/heartbeat.html"><code>Heartbeat</code></a> <em>(read)</em><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em><br><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/anomalies.html"><code>Anomalies</code></a> <em>(read)</em><br><a href="../tables/watchlist.html"><code>Watchlist</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

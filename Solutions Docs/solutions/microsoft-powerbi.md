@@ -49,21 +49,28 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`PowerBIActivity`](../tables/powerbiactivity.md) | [Microsoft PowerBI](../connectors/officepowerbi.md) | Workbooks |
+| [`PowerBIActivity`](../tables/powerbiactivity.md) | [Microsoft PowerBI](../connectors/officepowerbi.md) | Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **1 content item(s)**:
+This solution includes **2 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [MicrosoftPowerBIActivityWorkbook](../content/microsoft-powerbi-microsoftpowerbiactivityworkbook-657a784e.md) | [`PowerBIActivity`](../tables/powerbiactivity.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Microsoft PowerBI Activity Workbook](../content/microsoft-powerbi-microsoft-powerbi-activity-workbook-8268339f-f7d7-53d7-b056-aa13772410b1-64ce868c.md) | - | [`PowerBIActivity`](../tables/powerbiactivity.md) *(read)* |
 
 ## Release Notes
 

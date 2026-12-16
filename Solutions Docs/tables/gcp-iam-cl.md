@@ -132,7 +132,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (28)
+## Content Items Using This Table (44)
 
 ### Analytic Rules (10)
 
@@ -150,6 +150,23 @@ This table is ingested by the following connectors:
 | [GCP IAM - Publicly exposed storage bucket](../content/googlecloudplatformiam-gcp-iam-publicly-exposed-storage-bucket-4a433846-4b05-4a27-99d7-92093feded79-7f5ffaae.md) |  |
 | [GCP IAM - Service Account Enumeration](../content/googlecloudplatformiam-gcp-iam-service-account-enumeration-50e0437e-912d-4cd0-ac19-fef0aebdd3d7-5d27b7f1.md) |  |
 | [GCP IAM - Service Account Keys Enumeration](../content/googlecloudplatformiam-gcp-iam-service-account-keys-enumeration-7ad3cfed-18c0-44af-9e9d-9fb5472a2321-1e046e4f.md) |  |
+
+### Defender Custom Detections (10)
+
+**In solution [GoogleCloudPlatformIAM](../solutions/googlecloudplatformiam.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [GCP IAM - Disable Data Access Logging](../content/googlecloudplatformiam-gcp-iam-disable-data-access-logging-xdr-2530a631-9605-404d-ae58-58ef1f91b17c-f6759c23.md) |  |
+| [GCP IAM - Empty user agent](../content/googlecloudplatformiam-gcp-iam-empty-user-agent-xdr-9e0d8632-d33d-4075-979e-c972674f77b3-831cef44.md) |  |
+| [GCP IAM - High privileged role added to service account](../content/googlecloudplatformiam-gcp-iam-high-privileged-role-added-to-service-account-xdr-86112c4b-2535-4178-aa0e-ed9e32e3f054-88fa3b11.md) |  |
+| [GCP IAM - New Authentication Token for Service Account](../content/googlecloudplatformiam-gcp-iam-new-authentication-token-for-service-account-xdr-80e4db30-5636-4fbd-8816-24c3ded8d243-1cc7422e.md) |  |
+| [GCP IAM - New Service Account](../content/googlecloudplatformiam-gcp-iam-new-service-account-xdr-a768aa52-453e-4e3e-80c2-62928d2e2f56-dce70a2a.md) |  |
+| [GCP IAM - New Service Account Key](../content/googlecloudplatformiam-gcp-iam-new-service-account-key-xdr-fc135860-8773-4ead-b5be-9789af1ff8ff-48346734.md) |  |
+| [GCP IAM - Privileges Enumeration](../content/googlecloudplatformiam-gcp-iam-privileges-enumeration-xdr-52d88912-fa8b-4db2-b247-ee9225e41e8f-8078e6ce.md) |  |
+| [GCP IAM - Publicly exposed storage bucket](../content/googlecloudplatformiam-gcp-iam-publicly-exposed-storage-bucket-xdr-4a433846-4b05-4a27-99d7-92093feded79-34620c55.md) |  |
+| [GCP IAM - Service Account Enumeration](../content/googlecloudplatformiam-gcp-iam-service-account-enumeration-xdr-50e0437e-912d-4cd0-ac19-fef0aebdd3d7-d54b47f0.md) |  |
+| [GCP IAM - Service Account Keys Enumeration](../content/googlecloudplatformiam-gcp-iam-service-account-keys-enumeration-xdr-7ad3cfed-18c0-44af-9e9d-9fb5472a2321-aa710826.md) |  |
 
 ### Hunting Queries (10)
 
@@ -212,6 +229,44 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) |  |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
+
+### Defender Workbooks (6)
+
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
+
+**In solution [GoogleCloudPlatformIAM](../solutions/googlecloudplatformiam.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Google Cloud Platform IAM](../content/googlecloudplatformiam-google-cloud-platform-iam-3ddd2ee2-4dbc-5c01-b838-8898bad6e495-05c82953.md) |  |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |  |
+
+**In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Dynamic Threat Modeling Response](../content/threatanalysis&response-dynamic-threat-modeling-response-10651302-bb47-53a9-a6d8-ad6134d83582-5ac6388b.md) |  |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
 
 ## Parsers Using This Table (1)
 

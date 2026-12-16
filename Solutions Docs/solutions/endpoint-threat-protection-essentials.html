@@ -125,7 +125,7 @@
 <tbody>
 <tr>
   <td><a href="../tables/deviceevents.html"><code>DeviceEvents</code></a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 <tr>
   <td><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a></td>
@@ -133,24 +133,24 @@
 </tr>
 <tr>
   <td><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 <tr>
   <td><a href="../tables/event.html"><code>Event</code></a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 <tr>
   <td><a href="../tables/securityevent.html"><code>SecurityEvent</code></a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 <tr>
   <td><a href="../tables/windowsevent.html"><code>WindowsEvent</code></a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>30 content item(s)</strong>:</p>
+<p>This solution includes <strong>45 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -161,6 +161,10 @@
 <tbody>
 <tr>
   <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">15</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom Detection</td>
   <td style="text-align:left">15</td>
 </tr>
 <tr>
@@ -269,6 +273,93 @@
   <td style="text-align:left">Medium</td>
   <td style="text-align:left">Execution</td>
   <td style="text-align:left"><a href="../tables/event.html"><code>Event</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-base64-encoded-windows-process-command-lines-xdr-ca67c83e-7fff-4127-a3e3-1af66d6d4cad-7a962da2.html">Base64 encoded Windows process command-lines</a></td>
+  <td style="text-align:left">'Identifies instances of a base64-encoded PE file header seen in the process command line parameter....</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em><br><a href="../tables/windowsevent.html"><code>WindowsEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-certutil-used-for-file-download-living-off-the-land-xdr-4a9d3c2e-7f1b-4e58-9a0c-2d5b8e3f1a7c-58441a40.html">CertUtil Used for File Download (Living off the Land)</a></td>
+  <td style="text-align:left">Detects certutil.exe being used to download files from remote URLs via the -urlcache or -verifyctl f...</td>
+  <td style="text-align:left"><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a> <em>(read)</em><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-detecting-macro-invoking-shellbrowserwindow-com-objects-xdr-e7470b35-0128-4508-bfc9-e01cfb3c2eb7-991801f3.html">Detecting Macro Invoking ShellBrowserWindow COM Objects</a></td>
+  <td style="text-align:left">'This query detects a macro invoking ShellBrowserWindow COM Objects evade naive parent/child Office ...</td>
+  <td style="text-align:left"><a href="../tables/event.html"><code>Event</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-dumping-lsass-process-into-a-file-xdr-a7b9df32-1367-402d-b385-882daf6e3020-3b81dbea.html">Dumping LSASS Process Into a File</a></td>
+  <td style="text-align:left">'Adversaries may attempt to access credential material stored in the process memory of the Local Sec...</td>
+  <td style="text-align:left"><a href="../tables/event.html"><code>Event</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-lateral-movement-via-dcom-xdr-50cbf34a-4cdd-45d7-b3f5-8b53a1d0d14f-fb30766e.html">Lateral Movement via DCOM</a></td>
+  <td style="text-align:left">'This query detects a fairly uncommon attack technique using the Windows Distributed Component Objec...</td>
+  <td style="text-align:left"><a href="../tables/event.html"><code>Event</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-malware-in-the-recycle-bin-xdr-75bf9902-0789-47c1-a5d8-f57046aa72df-54588325.html">Malware in the recycle bin</a></td>
+  <td style="text-align:left">'The query detects Windows binaries that can be used for executing malware and have been hidden in t...</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em><br><a href="../tables/windowsevent.html"><code>WindowsEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-potential-remote-desktop-tunneling-xdr-d2e8fd50-8d66-11ec-b909-0242ac120002-7517f46a.html">Potential Remote Desktop Tunneling</a></td>
+  <td style="text-align:left">'This query detects remote desktop authentication attempts with a localhost source address, which ca...</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-process-executed-from-binary-hidden-in-base64-encoded-file-xdr-d6190dde-8fd2-456a-ac5b-0a32400b0464-f660b296.html">Process executed from binary hidden in Base64 encoded file</a></td>
+  <td style="text-align:left">'Encoding malicious software is a technique used to obfuscate files from detection. The first Comman...</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em><br><a href="../tables/windowsevent.html"><code>WindowsEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-registry-persistence-via-appcert-dll-modification-xdr-c61ad0ac-ad68-4ebb-b41a-74296d3e0044-a44bac68.html">Registry Persistence via AppCert DLL Modification</a></td>
+  <td style="text-align:left">'Adversaries may establish persistence and/or elevate privileges by executing malicious content trig...</td>
+  <td style="text-align:left"><a href="../tables/event.html"><code>Event</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-registry-persistence-via-appinit-dlls-modification-xdr-9367dff0-941d-44e2-8875-cb48570c7add-09808bf8.html">Registry Persistence via AppInit DLLs Modification</a></td>
+  <td style="text-align:left">'Adversaries may establish persistence and/or elevate privileges by executing malicious content trig...</td>
+  <td style="text-align:left"><a href="../tables/event.html"><code>Event</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-security-event-log-cleared-xdr-80da0a8f-cfe1-4cd0-a895-8bc1771a720e-6cbfa475.html">Security Event log cleared</a></td>
+  <td style="text-align:left">'Checks for event id 1102 which indicates the security event log was cleared. It uses Event Source N...</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em><br><a href="../tables/windowsevent.html"><code>WindowsEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-suspicious-powershell-commandlet-executed-xdr-b5153fb3-ada9-4ce4-9131-79c771efb50d-407f3d6c.html">Suspicious Powershell Commandlet Executed</a></td>
+  <td style="text-align:left">This analytic rule detects when a suspicious PowerShell commandlet is executed on a host. Threat act...</td>
+  <td style="text-align:left"><a href="../tables/deviceevents.html"><code>DeviceEvents</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-wdigest-downgrade-attack-xdr-f6502545-ae3a-4232-a8b0-79d87e5c98d7-bcb35af1.html">WDigest downgrade attack</a></td>
+  <td style="text-align:left">'When the WDigest Authentication protocol is enabled, plain text passwords are stored in the Local S...</td>
+  <td style="text-align:left"><a href="../tables/event.html"><code>Event</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-windows-binaries-executed-from-non-default-directory-xdr-15049017-527f-4d3b-b011-b0e99e68ef45-6e6bd06c.html">Windows Binaries Executed from Non-Default Directory</a></td>
+  <td style="text-align:left">'The query detects Windows binaries, that can be executed from a non-default directory (e.g. C:\Wind...</td>
+  <td style="text-align:left"><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/endpoint-threat-protection-essentials-windows-binaries-lolbins-renamed-xdr-cbf6ad48-fa5c-4bf7-b205-28dbadb91255-8e6b8143.html">Windows Binaries Lolbins Renamed</a></td>
+  <td style="text-align:left">'This query detects the execution of renamed Windows binaries (Lolbins). This is a common technique ...</td>
+  <td style="text-align:left"><a href="../tables/event.html"><code>Event</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

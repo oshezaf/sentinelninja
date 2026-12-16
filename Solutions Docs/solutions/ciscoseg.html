@@ -128,12 +128,12 @@
 <tr>
   <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
   <td><a href="../connectors/cef.html">Common Event Format (CEF)</a> (dependency), <a href="../connectors/cefama.html">Common Event Format (CEF) via AMA</a> (dependency), <a href="../connectors/ciscosegama.html">[Deprecated] Cisco Secure Email Gateway via AMA</a>, <a href="../connectors/ciscoseg.html">[Deprecated] Cisco Secure Email Gateway via Legacy Agent</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>23 content item(s)</strong>:</p>
+<p>This solution includes <strong>35 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -147,11 +147,19 @@
   <td style="text-align:left">11</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">11</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -239,6 +247,73 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoseg-cisco-seg-dlp-policy-violation-xdr-df5c34dd-e1e6-4e07-90b1-4309ebfe754c-3e33c4fb.html">Cisco SEG - DLP policy violation</a></td>
+  <td style="text-align:left">'Detects DLP policy violation.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoseg-cisco-seg-malicious-attachment-not-blocked-xdr-236e872c-31d1-4b45-ac2a-fda3af465c97-16de77d6.html">Cisco SEG - Malicious attachment not blocked</a></td>
+  <td style="text-align:left">'Detects mails with malicious attachments which were not blocked.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoseg-cisco-seg-multiple-large-emails-sent-to-external-recipient-xdr-1399a9a5-6200-411e-8c34-ca5658754cf7-55a07512.html">Cisco SEG - Multiple large emails sent to external recipient</a></td>
+  <td style="text-align:left">'Detects possible data exfiltration.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoseg-cisco-seg-multiple-suspiciuos-attachments-received-xdr-dfdb9a73-4335-4bb4-b29b-eb713bce61a6-4cdd98e0.html">Cisco SEG - Multiple suspiciuos attachments received</a></td>
+  <td style="text-align:left">'Detects possibly phishing emails.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoseg-cisco-seg-possible-outbreak-xdr-53242559-95ea-4d4c-b003-107e8f06304b-6e0c266a.html">Cisco SEG - Possible outbreak</a></td>
+  <td style="text-align:left">'Detects possible outbreak activity.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoseg-cisco-seg-potential-phishing-link-xdr-2e5158e1-9fc2-40ff-a909-c701a13a0405-cbda0ea8.html">Cisco SEG - Potential phishing link</a></td>
+  <td style="text-align:left">'Detects mails with suspicious links.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoseg-cisco-seg-suspicious-link-xdr-506291dd-8050-4c98-a92f-58e376080a0a-bcd6f2f9.html">Cisco SEG - Suspicious link</a></td>
+  <td style="text-align:left">'Detects mails with suspicious links.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoseg-cisco-seg-suspicious-sender-domain-xdr-ef0a253c-95b5-48e1-8ebc-dbeb073b9338-70b44186.html">Cisco SEG - Suspicious sender domain</a></td>
+  <td style="text-align:left">'Detects suspicious sender domain age.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoseg-cisco-seg-unexpected-attachment-xdr-f8ba18c4-81e3-4db0-8f85-4989f2ed2ade-7b23baf6.html">Cisco SEG - Unexpected attachment</a></td>
+  <td style="text-align:left">'Detects possibly malicious attachments.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoseg-cisco-seg-unexpected-link-xdr-9cb4a02d-3708-42ba-b33b-0fdd360ce4b6-623e00a2.html">Cisco SEG - Unexpected link</a></td>
+  <td style="text-align:left">'Detects mails with suspicious links.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoseg-cisco-seg-unscannable-attacment-xdr-c66b8ced-8c76-415b-a0f3-08c7030a857d-3a8b44fe.html">Cisco SEG - Unscannable attacment</a></td>
+  <td style="text-align:left">'Detects unscannable attachments in mails.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -313,6 +388,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/ciscoseg-ciscoseg-8d0b6fd3.html">CiscoSEG</a></td>
   <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/ciscoseg-cisco-secure-email-gateway-eb43ece1-8b3e-5a0c-be94-008ef35a0568-5bf48f0c.html">Cisco Secure Email Gateway</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

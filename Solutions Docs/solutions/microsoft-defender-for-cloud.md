@@ -16,7 +16,7 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | Security - Threat Protection |
-| **Version** | 3.2.1 |
+| **Version** | 3.2.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2022-05-17 |
 | **Last Updated** | 2026-10-16 |
@@ -54,23 +54,27 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`CoreAzureBackup`](../tables/coreazurebackup.md) | - | Analytics |
+| [`CoreAzureBackup`](../tables/coreazurebackup.md) | - | Analytics, Custom Detection |
 
 ### Internal Tables
 
-The following **1 table(s)** are used internally by this solution's content items:
+The following **3 table(s)** are used internally by this solution's content items:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics |
+| [`AlertEvidence`](../tables/alertevidence.md) | - | Defender Workbook |
+| [`AlertInfo`](../tables/alertinfo.md) | - | Defender Workbook |
+| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics, Custom Detection |
 
 ## Content Items
 
-This solution includes **1 content item(s)**:
+This solution includes **5 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
+| Defender Workbook | 3 |
 | Analytic Rules | 1 |
+| Custom Detection | 1 |
 
 ### Analytic Rules
 
@@ -78,10 +82,25 @@ This solution includes **1 content item(s)**:
 |:-----|:---------|:--------|:------------|
 | [Detect CoreBackUp Deletion Activity from related Security Alerts](../content/microsoft-defender-for-cloud-detect-corebackup-deletion-activity-from-related-security-alerts-011c84d8-85f0-4370-b864-24c13455aa94-595b66d7.md) | Medium | Impact | [`CoreAzureBackup`](../tables/coreazurebackup.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Detect CoreBackUp Deletion Activity from related Security Alerts](../content/microsoft-defender-for-cloud-detect-corebackup-deletion-activity-from-related-security-alerts-xdr-011c84d8-85f0-4370-b864-24c13455aa94-a71c10c3.md) | 'The query identifies any efforts by an attacker to delete backup containers, while also searching f... | [`CoreAzureBackup`](../tables/coreazurebackup.md) *(read)*<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)* |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Azure Arc Connected Servers - Multicloud and Hybrid Inventory](../content/microsoft-defender-for-cloud-azure-arc-connected-servers-multicloud-and-hybrid-inventory-9d38c35c-baf0-5bcb-b19e-026a692504b1-17920c3a.md) | - | - |
+| [Defender CSPM Posture and Attack Path Analysis](../content/microsoft-defender-for-cloud-defender-cspm-posture-and-attack-path-analysis-a1f655b3-a398-58d5-85c1-efb334e02adc-b4b6c0ed.md) | - | - |
+| [Log4j Vulnerability Investigation](../content/microsoft-defender-for-cloud-log4j-vulnerability-investigation-75227e84-ede4-5ec9-8fef-019b27905590-79b0a718.md) | - | *Internal use:*<br>[`AlertEvidence`](../tables/alertevidence.md) *(read)*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)* |
+
 ## Release Notes
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                              |
 |-------------|-------------------------------|-------------------------------------------------|
+| 3.2.2 | 09-12-2026 | Added 3 **Defender Native Workbooks** (`ArcMulticloudInventory.json`, `DefenderCSPM.json`, `Log4jVulnerability.json`) under `XDR Workbooks/` and updated the solution package to 3.2.2. |
 | 3.2.1 | 15-10-2026 | Added 1 disabled **Defender XDR Custom Detection** (`CoreBackupDeletionwithSecurityAlert.yaml`) alongside the existing Sentinel **Analytic Rule** and updated the solution package to 3.2.1. |
 | 3.0.3       |	06-12-2025	                  |Moved MicrosoftDefenderForCloudTenantBased's **Data Connector** from public preview to Global Availability | 
 | 3.0.2       |	15-04-2024	                  |Updated **Data Connector** MicrosoftDefenderForCloudTenantBased's kind as GenericUI | 

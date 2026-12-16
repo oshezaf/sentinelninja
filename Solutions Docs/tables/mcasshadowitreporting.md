@@ -81,7 +81,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (3)
+## Content Items Using This Table (4)
 
 ### Workbooks (3)
 
@@ -97,6 +97,14 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [M365SecurityPosture](../content/github-only-m365securityposture-c0d92b62.md) |  |
 | [MicrosoftCloudAppSecurity](../content/github-only-microsoftcloudappsecurity-2887ca06.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Microsoft Defender for Cloud Apps](../solutions/microsoft-defender-for-cloud-apps.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Cloud App Security - discovery logs](../content/microsoft-defender-for-cloud-apps-microsoft-cloud-app-security-discovery-logs-1627240b-1542-5b7b-8dd3-1b77b712b5f5-6c822a01.md) |  |
 
 ---
 

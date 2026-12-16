@@ -40,40 +40,51 @@ This solution may contain other components such as analytics rules, workbooks, h
 
 ## Tables Used
 
-This solution queries **6 table(s)** from its content items:
+This solution queries **8 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`AzureActivity`](../tables/azureactivity.md) | Workbooks |
-| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Workbooks |
-| [`DeviceTvmSecureConfigurationAssessment`](../tables/devicetvmsecureconfigurationassessment.md) | Workbooks |
-| [`GCP_IAM_CL`](../tables/gcp-iam-cl.md) | Workbooks |
-| [`SigninLogs`](../tables/signinlogs.md) | Workbooks |
-| [`Usage`](../tables/usage.md) | Workbooks |
+| [`AWSCloudTrail`](../tables/awscloudtrail.md) | Defender Workbook, Workbooks |
+| [`AzureActivity`](../tables/azureactivity.md) | Defender Workbook, Workbooks |
+| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Defender Workbook, Workbooks |
+| [`DeviceTvmSecureConfigurationAssessment`](../tables/devicetvmsecureconfigurationassessment.md) | Defender Workbook, Workbooks |
+| [`GCP_IAM_CL`](../tables/gcp-iam-cl.md) | Defender Workbook, Workbooks |
+| [`OfficeActivity`](../tables/officeactivity.md) | Defender Workbook, Workbooks |
+| [`SigninLogs`](../tables/signinlogs.md) | Defender Workbook, Workbooks |
+| [`Usage`](../tables/usage.md) | Defender Workbook, Workbooks |
 
 ### Internal Tables
 
-The following **2 table(s)** are used internally by this solution's content items:
+The following **3 table(s)** are used internally by this solution's content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`SecurityAlert`](../tables/securityalert.md) | Workbooks |
-| [`SecurityIncident`](../tables/securityincident.md) | Workbooks |
+| [`AlertEvidence`](../tables/alertevidence.md) | Defender Workbook, Workbooks |
+| [`SecurityAlert`](../tables/securityalert.md) | Defender Workbook, Workbooks |
+| [`SecurityIncident`](../tables/securityincident.md) | Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **2 content item(s)**:
+This solution includes **4 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Workbooks | 2 |
+| Defender Workbook | 2 |
 
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
-| [DynamicThreatModeling&Response](../content/threatanalysis&response-dynamicthreatmodeling&response-54123c47.md) | [`AzureActivity`](../tables/azureactivity.md)<br>[`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`DeviceTvmSecureConfigurationAssessment`](../tables/devicetvmsecureconfigurationassessment.md)<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
+| [DynamicThreatModeling&Response](../content/threatanalysis&response-dynamicthreatmodeling&response-54123c47.md) | [`AWSCloudTrail`](../tables/awscloudtrail.md)<br>[`AzureActivity`](../tables/azureactivity.md)<br>[`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`DeviceTvmSecureConfigurationAssessment`](../tables/devicetvmsecureconfigurationassessment.md)<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md)<br>[`OfficeActivity`](../tables/officeactivity.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>*Internal use:*<br>[`AlertEvidence`](../tables/alertevidence.md)<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
 | [ThreatAnalysis&Response](../content/threatanalysis&response-threatanalysis&response-56e66291.md) | [`Usage`](../tables/usage.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Dynamic Threat Modeling Response](../content/threatanalysis&response-dynamic-threat-modeling-response-10651302-bb47-53a9-a6d8-ad6134d83582-5ac6388b.md) | - | [`AWSCloudTrail`](../tables/awscloudtrail.md) *(read)*<br>[`AzureActivity`](../tables/azureactivity.md) *(read)*<br>[`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)*<br>[`DeviceTvmSecureConfigurationAssessment`](../tables/devicetvmsecureconfigurationassessment.md) *(read)*<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) *(read)*<br>[`OfficeActivity`](../tables/officeactivity.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)*<br>*Internal use:*<br>[`AlertEvidence`](../tables/alertevidence.md) *(read)*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)*<br>[`SecurityIncident`](../tables/securityincident.md) *(read)* |
+| [Threat Analysis Response](../content/threatanalysis&response-threat-analysis-response-33d649f2-9fa6-5c1a-8766-3d91d8c67b66-e5d6a01f.md) | - | [`Usage`](../tables/usage.md) *(read)*<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)* |
 
 ## Additional Documentation
 

@@ -75,7 +75,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (6)
+## Content Items Using This Table (12)
 
 ### Analytic Rules (6)
 
@@ -90,48 +90,61 @@ This table is used by the following solutions:
 | [App Gateway WAF - Scanner Detection](../content/azure-web-application-firewall-waf-app-gateway-waf-scanner-detection-9b8dd8fd-f192-42eb-84f6-541920400a7a-40d3fac2.md) | `Action in "Blocked,Matched"`<br>`Message contains "Found User-Agent associated with security scanner"` |
 | [App Gateway WAF - XSS Detection](../content/azure-web-application-firewall-waf-app-gateway-waf-xss-detection-1c7ff502-2ad4-4970-9d29-9210c6753138-cf69ab37.md) | `Action in "Blocked,Matched"`<br>`Message has "XSS"` |
 
+### Defender Custom Detections (6)
+
+**In solution [Azure Web Application Firewall (WAF)](../solutions/azure-web-application-firewall-waf.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [A potentially malicious web request was executed against a web server](../content/azure-web-application-firewall-waf-a-potentially-malicious-web-request-was-executed-against-a-web-se-xdr-46ac55ae-47b8-414a-8f94-89ccd1962178-28a7c86d.md) |  |
+| [App GW WAF - Code Injection](../content/azure-web-application-firewall-waf-app-gw-waf-code-injection-xdr-912a18fc-6165-446b-8740-81ae6c3f75ee-0de5846a.md) | `Action in "Blocked,Matched"`<br>`Message has "File Inclusion"`<br>`Message has "Injection"` |
+| [App GW WAF - Path Traversal Attack](../content/azure-web-application-firewall-waf-app-gw-waf-path-traversal-attack-xdr-b6c3a8a6-d22c-4882-9c57-abc01690938b-dafbf528.md) | `Action in "Blocked,Matched"`<br>`Message has "Path Traversal Attack"`<br>`RuleId == "949110"` |
+| [App Gateway WAF - SQLi Detection](../content/azure-web-application-firewall-waf-app-gateway-waf-sqli-detection-xdr-bdb2cd63-99f2-472e-b1b9-acba473b6744-8c9ebf12.md) | `Action in "Blocked,Matched"`<br>`Message has "SQL Injection"` |
+| [App Gateway WAF - Scanner Detection](../content/azure-web-application-firewall-waf-app-gateway-waf-scanner-detection-xdr-9b8dd8fd-f192-42eb-84f6-541920400a7a-937854f7.md) | `Action in "Blocked,Matched"`<br>`Message contains "Found User-Agent associated with security scanner"` |
+| [App Gateway WAF - XSS Detection](../content/azure-web-application-firewall-waf-app-gateway-waf-xss-detection-xdr-1c7ff502-2ad4-4970-9d29-9210c6753138-4b956bcd.md) | `Action in "Blocked,Matched"`<br>`Message has "XSS"` |
+
 ## Resource Types
 
 This table collects data from the following Azure resource types:
 
 - `microsoft.network/applicationgateways`
 
-## Selection Criteria Summary (5 criteria, 5 total references)
+## Selection Criteria Summary (5 criteria, 10 total references)
 
-References by type: 0 connectors, 5 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 10 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Action in "Blocked,Matched"`<br>`Message has "File Inclusion"`<br>`Message has "Injection"` | - | 1 | - | - | **1** |
-| `Action in "Blocked,Matched"`<br>`Message has "Path Traversal Attack"`<br>`RuleId == "949110"` | - | 1 | - | - | **1** |
-| `Action in "Blocked,Matched"`<br>`Message contains "Found User-Agent associated with security scanner"` | - | 1 | - | - | **1** |
-| `Action in "Blocked,Matched"`<br>`Message has "SQL Injection"` | - | 1 | - | - | **1** |
-| `Action in "Blocked,Matched"`<br>`Message has "XSS"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **5** | **0** | **0** | **5** |
+| `Action in "Blocked,Matched"`<br>`Message has "File Inclusion"`<br>`Message has "Injection"` | - | 2 | - | - | **2** |
+| `Action in "Blocked,Matched"`<br>`Message has "Path Traversal Attack"`<br>`RuleId == "949110"` | - | 2 | - | - | **2** |
+| `Action in "Blocked,Matched"`<br>`Message contains "Found User-Agent associated with security scanner"` | - | 2 | - | - | **2** |
+| `Action in "Blocked,Matched"`<br>`Message has "SQL Injection"` | - | 2 | - | - | **2** |
+| `Action in "Blocked,Matched"`<br>`Message has "XSS"` | - | 2 | - | - | **2** |
+| **Total** | **0** | **10** | **0** | **0** | **10** |
 
 ### Action
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Blocked` | - | 5 | - | - | **5** |
-| `Matched` | - | 5 | - | - | **5** |
+| `Blocked` | - | 10 | - | - | **10** |
+| `Matched` | - | 10 | - | - | **10** |
 
 ### Message
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has File Inclusion` | - | 1 | - | - | **1** |
-| `has Injection` | - | 1 | - | - | **1** |
-| `has Path Traversal Attack` | - | 1 | - | - | **1** |
-| `contains Found User-Agent associated with security scanner` | - | 1 | - | - | **1** |
-| `has SQL Injection` | - | 1 | - | - | **1** |
-| `has XSS` | - | 1 | - | - | **1** |
+| `has File Inclusion` | - | 2 | - | - | **2** |
+| `has Injection` | - | 2 | - | - | **2** |
+| `has Path Traversal Attack` | - | 2 | - | - | **2** |
+| `contains Found User-Agent associated with security scanner` | - | 2 | - | - | **2** |
+| `has SQL Injection` | - | 2 | - | - | **2** |
+| `has XSS` | - | 2 | - | - | **2** |
 
 ### RuleId
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `949110` | - | 1 | - | - | **1** |
+| `949110` | - | 2 | - | - | **2** |
 
 ---
 

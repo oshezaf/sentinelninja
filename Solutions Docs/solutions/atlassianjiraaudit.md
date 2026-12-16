@@ -57,19 +57,20 @@ This solution uses **2 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`Jira_Audit_CL`](../tables/jira-audit-cl.md) 🔶 | [[DEPRECATED] Atlassian Jira Audit (using Azure Function)](../connectors/jiraauditapi.md) | Analytics, Hunting, Workbooks |
-| [`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) | [Atlassian Jira Audit (via Codeless Connector Framework)](../connectors/jiraauditccpdefinition.md), [[DEPRECATED] Atlassian Jira Audit (using Azure Function)](../connectors/jiraauditapi.md) | Analytics, Hunting, Workbooks |
+| [`Jira_Audit_CL`](../tables/jira-audit-cl.md) 🔶 | [[DEPRECATED] Atlassian Jira Audit (using Azure Function)](../connectors/jiraauditapi.md) | Analytics, Custom Detection, Hunting, Workbooks |
+| [`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) | [Atlassian Jira Audit (via Codeless Connector Framework)](../connectors/jiraauditccpdefinition.md), [[DEPRECATED] Atlassian Jira Audit (using Azure Function)](../connectors/jiraauditapi.md) | Analytics, Custom Detection, Hunting, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **29 content item(s)**:
+This solution includes **39 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 10 |
 | Playbooks | 7 |
 | Workbooks | 1 |
@@ -89,6 +90,21 @@ This solution includes **29 content item(s)**:
 | [Jira - User removed from project](../content/atlassianjiraaudit-jira-user-removed-from-project-5d3af0aa-833e-48ed-a29a-8cfd2705c953-c166d30e.md) | Medium | Impact | [`Jira_Audit_CL`](../tables/jira-audit-cl.md)<br>[`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) |
 | [Jira - User's password changed multiple times](../content/atlassianjiraaudit-jira-user's-password-changed-multiple-times-943176e8-b979-45c0-8ad3-58ba6cfd41f0-4f11f866.md) | High | Persistence | [`Jira_Audit_CL`](../tables/jira-audit-cl.md)<br>[`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) |
 | [Jira - Workflow scheme copied](../content/atlassianjiraaudit-jira-workflow-scheme-copied-398aa0ca-45a2-4f79-bc21-ee583bbb63bc-cf3ceea7.md) | Medium | Collection | [`Jira_Audit_CL`](../tables/jira-audit-cl.md)<br>[`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Jira - Global permission added](../content/atlassianjiraaudit-jira-global-permission-added-xdr-5b0cec45-4a91-4f08-bb1b-392427e8f440-a5fa2196.md) | 'Detects when global permission added.' | [`Jira_Audit_CL`](../tables/jira-audit-cl.md) *(read)*<br>[`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) *(read)* |
+| [Jira - New site admin user](../content/atlassianjiraaudit-jira-new-site-admin-user-xdr-b894593a-2b4c-4573-bc47-78715224a6f5-5a020608.md) | 'Detects new site admin user.' | [`Jira_Audit_CL`](../tables/jira-audit-cl.md) *(read)*<br>[`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) *(read)* |
+| [Jira - New user created](../content/atlassianjiraaudit-jira-new-user-created-xdr-8c90f30f-c612-407c-91a0-c6a6b41ac199-6342a134.md) | 'Detects when new user was created.' | [`Jira_Audit_CL`](../tables/jira-audit-cl.md) *(read)*<br>[`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) *(read)* |
+| [Jira - Permission scheme updated](../content/atlassianjiraaudit-jira-permission-scheme-updated-xdr-72592618-fa57-45e1-9f01-ca8706a5e3f5-b4b92440.md) | 'Detects when permission scheme was updated.' | [`Jira_Audit_CL`](../tables/jira-audit-cl.md) *(read)*<br>[`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) *(read)* |
+| [Jira - Project roles changed](../content/atlassianjiraaudit-jira-project-roles-changed-xdr-fb6a8001-fe87-4177-a8f3-df2302215c4f-11f8e2ee.md) | 'Detects when project roles were changed.' | [`Jira_Audit_CL`](../tables/jira-audit-cl.md) *(read)*<br>[`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) *(read)* |
+| [Jira - Site admin user password changed](../content/atlassianjiraaudit-jira-site-admin-user-password-changed-xdr-6bf42891-b54d-4b4e-8533-babc5b3ea4c5-9e24c7ff.md) | Identifies password changes for users added to the site-admins group during the previous 14 days. | [`Jira_Audit_CL`](../tables/jira-audit-cl.md) *(read)*<br>[`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) *(read)* |
+| [Jira - User removed from group](../content/atlassianjiraaudit-jira-user-removed-from-group-xdr-c13ecb19-4317-4d87-9a1c-52660dd44a7d-524ec33d.md) | 'Detects when a user was removed from group.' | [`Jira_Audit_CL`](../tables/jira-audit-cl.md) *(read)*<br>[`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) *(read)* |
+| [Jira - User removed from project](../content/atlassianjiraaudit-jira-user-removed-from-project-xdr-5d3af0aa-833e-48ed-a29a-8cfd2705c953-767ab0da.md) | 'Detects when a user was removed from project.' | [`Jira_Audit_CL`](../tables/jira-audit-cl.md) *(read)*<br>[`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) *(read)* |
+| [Jira - User's password changed multiple times](../content/atlassianjiraaudit-jira-user's-password-changed-multiple-times-xdr-943176e8-b979-45c0-8ad3-58ba6cfd41f0-9d7113c5.md) | 'Detects when user's password was changed multiple times from different IP addresses.' | [`Jira_Audit_CL`](../tables/jira-audit-cl.md) *(read)*<br>[`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) *(read)* |
+| [Jira - Workflow scheme copied](../content/atlassianjiraaudit-jira-workflow-scheme-copied-xdr-398aa0ca-45a2-4f79-bc21-ee583bbb63bc-34e0658a.md) | 'Detects when workflow scheme was copied.' | [`Jira_Audit_CL`](../tables/jira-audit-cl.md) *(read)*<br>[`Jira_Audit_v2_CL`](../tables/jira-audit-v2-cl.md) *(read)* |
 
 ### Hunting Queries
 

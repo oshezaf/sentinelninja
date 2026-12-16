@@ -51,35 +51,41 @@ This solution depends on **3 other solution(s)**:
 
 ## Tables Used
 
-This solution queries **11 table(s)** from its content items:
+This solution queries **10 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`AuditLogs`](../tables/auditlogs.md) | Workbooks |
-| [`AzureActivity`](../tables/azureactivity.md) | Workbooks |
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | Workbooks |
+| [`AuditLogs`](../tables/auditlogs.md) | Defender Workbook, Workbooks |
+| [`AzureActivity`](../tables/azureactivity.md) | Defender Workbook, Workbooks |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | Defender Workbook, Workbooks |
 | [`ConfigurationChange`](../tables/configurationchange.md) | Workbooks |
 | [`Heartbeat`](../tables/heartbeat.md) | Workbooks |
-| [`IdentityDirectoryEvents`](../tables/identitydirectoryevents.md) | Workbooks |
-| [`OfficeActivity`](../tables/officeactivity.md) | Workbooks |
-| [`Operation`](../tables/operation.md) | Workbooks |
-| [`SecurityEvent`](../tables/securityevent.md) | Workbooks |
-| [`SigninLogs`](../tables/signinlogs.md) | Workbooks |
-| [`Syslog`](../tables/syslog.md) | Workbooks |
+| [`IdentityDirectoryEvents`](../tables/identitydirectoryevents.md) | Defender Workbook, Workbooks |
+| [`OfficeActivity`](../tables/officeactivity.md) | Defender Workbook, Workbooks |
+| [`SecurityEvent`](../tables/securityevent.md) | Defender Workbook, Workbooks |
+| [`SigninLogs`](../tables/signinlogs.md) | Defender Workbook, Workbooks |
+| [`Syslog`](../tables/syslog.md) | Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **1 content item(s)**:
+This solution includes **2 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
-| [SOXITCompliance](../content/sox-it-compliance-soxitcompliance-6426e0a3.md) | [`AuditLogs`](../tables/auditlogs.md)<br>[`AzureActivity`](../tables/azureactivity.md)<br>[`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`ConfigurationChange`](../tables/configurationchange.md)<br>[`Heartbeat`](../tables/heartbeat.md)<br>[`IdentityDirectoryEvents`](../tables/identitydirectoryevents.md)<br>[`OfficeActivity`](../tables/officeactivity.md)<br>[`Operation`](../tables/operation.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>[`Syslog`](../tables/syslog.md) |
+| [SOXITCompliance](../content/sox-it-compliance-soxitcompliance-6426e0a3.md) | [`AuditLogs`](../tables/auditlogs.md)<br>[`AzureActivity`](../tables/azureactivity.md)<br>[`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`ConfigurationChange`](../tables/configurationchange.md)<br>[`Heartbeat`](../tables/heartbeat.md)<br>[`IdentityDirectoryEvents`](../tables/identitydirectoryevents.md)<br>[`OfficeActivity`](../tables/officeactivity.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>[`Syslog`](../tables/syslog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [SOXITCompliance](../content/sox-it-compliance-soxitcompliance-92992aac-b0c0-5748-9d46-9439c3d9a2b7-2062b30a.md) | - | [`AuditLogs`](../tables/auditlogs.md) *(read)*<br>[`AzureActivity`](../tables/azureactivity.md) *(read)*<br>[`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)*<br>[`IdentityDirectoryEvents`](../tables/identitydirectoryevents.md) *(read)*<br>[`OfficeActivity`](../tables/officeactivity.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)*<br>[`Syslog`](../tables/syslog.md) *(read)* |
 
 ## Release Notes
 

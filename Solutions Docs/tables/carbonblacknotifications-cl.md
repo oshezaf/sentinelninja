@@ -220,7 +220,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (1)
+## Content Items Using This Table (2)
 
 ### Analytic Rules (1)
 
@@ -229,6 +229,14 @@ This table is ingested by the following connectors:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [Critical Threat Detected](../content/vmware-carbon-black-cloud-critical-threat-detected-2ca4e7fc-c61a-49e5-9736-5da8035c47e0-a9660dac.md) |  |
+
+### Defender Custom Detections (1)
+
+**In solution [VMware Carbon Black Cloud](../solutions/vmware-carbon-black-cloud.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Critical Threat Detected](../content/vmware-carbon-black-cloud-critical-threat-detected-xdr-2ca4e7fc-c61a-49e5-9736-5da8035c47e0-683de78a.md) |  |
 
 ---
 

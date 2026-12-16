@@ -201,7 +201,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (2)
+## Content Items Using This Table (3)
 
 ### Analytic Rules (2)
 
@@ -216,6 +216,14 @@ This table is ingested by the following connectors:
 | Analytic Rule |
 |:-------------|
 | [TI Map IP entity to Workday(ASimAuditEventLogs)](../content/threat-intelligence-new-ti-map-ip-entity-to-workday-asimauditeventlogs-92e8e945-6e99-4e4b-bef8-468b4c19fc3a-b0388bf0.md) |
+
+### Defender Custom Detections (1)
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):** `EventVendor == "Workday"`
+
+| Content Item |
+|:-------------|
+| [TI Map IP entity to Workday(ASimAuditEventLogs)](../content/threat-intelligence-new-ti-map-ip-entity-to-workday-asimauditeventlogs-xdr-92e8e945-6e99-4e4b-bef8-468b4c19fc3a-a873d877.md) |
 
 ## Parsers Using This Table (2)
 
@@ -237,22 +245,22 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/auditeventnormalized`
 
-## Selection Criteria Summary (3 criteria, 4 total references)
+## Selection Criteria Summary (3 criteria, 5 total references)
 
-References by type: 2 connectors, 2 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 2 connectors, 3 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `EventVendor == "Workday"` | - | 2 | - | - | **2** |
+| `EventVendor == "Workday"` | - | 3 | - | - | **3** |
 | `EventProduct == "Workday"` | 1 | - | - | - | **1** |
 | `EventProduct == "Meraki"`<br>`EventType == "IDS Alert"`<br>`EventVendor == "Cisco"` | 1 | - | - | - | **1** |
-| **Total** | **2** | **2** | **0** | **0** | **4** |
+| **Total** | **2** | **3** | **0** | **0** | **5** |
 
 ### EventProduct / EventVendor
 
 | EventProduct | EventVendor | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:---------|:---------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-|  | `Workday` | - | 2 | - | - | **2** |
+|  | `Workday` | - | 3 | - | - | **3** |
 | `Workday` |  | 1 | - | - | - | **1** |
 | `Meraki` | `Cisco` | 1 | - | - | - | **1** |
 

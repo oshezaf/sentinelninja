@@ -65,10 +65,10 @@ This solution queries **5 table(s)** from its content items:
 | Table | Used By Content |
 |-------|----------------|
 | [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) | Workbooks |
-| [`WebSession_Summarized_DstIPV1_CL`](../tables/websession-summarized-dstipv1-cl.md) | Analytics, Playbooks, Workbooks |
-| [`WebSession_Summarized_SrcIPV1_CL`](../tables/websession-summarized-srcipv1-cl.md) | Analytics, Playbooks, Workbooks |
-| [`WebSession_Summarized_SrcInfoV1_CL`](../tables/websession-summarized-srcinfov1-cl.md) | Analytics, Playbooks, Workbooks |
-| [`WebSession_Summarized_ThreatInfoV1_CL`](../tables/websession-summarized-threatinfov1-cl.md) | Analytics, Playbooks, Workbooks |
+| [`WebSession_Summarized_DstIPV1_CL`](../tables/websession-summarized-dstipv1-cl.md) | Analytics, Custom Detection, Playbooks, Workbooks |
+| [`WebSession_Summarized_SrcIPV1_CL`](../tables/websession-summarized-srcipv1-cl.md) | Analytics, Custom Detection, Playbooks, Workbooks |
+| [`WebSession_Summarized_SrcInfoV1_CL`](../tables/websession-summarized-srcinfov1-cl.md) | Analytics, Custom Detection, Playbooks, Workbooks |
+| [`WebSession_Summarized_ThreatInfoV1_CL`](../tables/websession-summarized-threatinfov1-cl.md) | Analytics, Custom Detection, Playbooks, Workbooks |
 
 ### Internal Tables
 
@@ -76,21 +76,22 @@ The following **7 table(s)** are used internally by this solution's content item
 
 | Table | Used By Content |
 |-------|----------------|
-| [`Anomalies`](../tables/anomalies.md) | Analytics |
+| [`Anomalies`](../tables/anomalies.md) | Analytics, Custom Detection |
 | [`SecurityAlert`](../tables/securityalert.md) | Workbooks |
-| [`Watchlist`](../tables/watchlist.md) | Analytics |
-| [`WebSession_Summarized_DstIP_CL`](../tables/websession-summarized-dstip-cl.md) | Analytics, Playbooks (writes), Workbooks |
-| [`WebSession_Summarized_SrcIP_CL`](../tables/websession-summarized-srcip-cl.md) | Analytics, Playbooks (writes), Workbooks |
-| [`WebSession_Summarized_SrcInfo_CL`](../tables/websession-summarized-srcinfo-cl.md) | Analytics, Playbooks (writes), Workbooks |
-| [`WebSession_Summarized_ThreatInfo_CL`](../tables/websession-summarized-threatinfo-cl.md) | Analytics, Playbooks (writes), Workbooks |
+| [`Watchlist`](../tables/watchlist.md) | Analytics, Custom Detection |
+| [`WebSession_Summarized_DstIP_CL`](../tables/websession-summarized-dstip-cl.md) | Analytics, Custom Detection, Playbooks (writes), Workbooks |
+| [`WebSession_Summarized_SrcIP_CL`](../tables/websession-summarized-srcip-cl.md) | Analytics, Custom Detection, Playbooks (writes), Workbooks |
+| [`WebSession_Summarized_SrcInfo_CL`](../tables/websession-summarized-srcinfo-cl.md) | Analytics, Custom Detection, Playbooks (writes), Workbooks |
+| [`WebSession_Summarized_ThreatInfo_CL`](../tables/websession-summarized-threatinfo-cl.md) | Analytics, Custom Detection, Playbooks (writes), Workbooks |
 
 ## Content Items
 
-This solution includes **28 content item(s)**:
+This solution includes **43 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 15 |
+| Custom Detection | 15 |
 | Hunting Queries | 9 |
 | Playbooks | 2 |
 | Workbooks | 1 |
@@ -115,6 +116,26 @@ This solution includes **28 content item(s)**:
 | [Detect web requests to potentially harmful files (ASIM Web Session)](../content/web-session-essentials-detect-web-requests-to-potentially-harmful-files-asim-web-session-c6608467-3678-45fe-b038-b590ce6d00fb-170f0dec.md) | Medium | InitialAccess, Persistence, Execution | *Internal use:*<br>[`Watchlist`](../tables/watchlist.md) |
 | [Identify instances where a single source is observed using multiple user agents (ASIM Web Session)](../content/web-session-essentials-identify-instances-where-a-single-source-is-observed-using-multiple-user-agents-a-813ccf3b-0321-4622-b0bc-63518fd14454-4eaea7cb.md) | Medium | InitialAccess, CredentialAccess | - |
 | [The download of potentially risky files from the Discord Content Delivery Network (CDN) (ASIM Web Session)](../content/web-session-essentials-the-download-of-potentially-risky-files-from-the-discord-content-delivery-network-b7fe8f27-7010-404b-aec5-6e5245cea580-7bb8623e.md) | Medium | CommandAndControl | *Internal use:*<br>[`Watchlist`](../tables/watchlist.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Detect Local File Inclusion(LFI) in web requests (ASIM Web Session)](../content/web-session-essentials-detect-local-file-inclusion-lfi-in-web-requests-asim-web-session-xdr-7bb55d05-ef39-4a40-8079-0bc3c05e7881-ebaecfae.md) | 'LFI vulnerabilities allow an attacker to read (and sometimes execute) files on the victim machine. ... | *Internal use:*<br>[`Watchlist`](../tables/watchlist.md) *(read)* |
+| [Detect URLs containing known malicious keywords or commands (ASIM Web Session)](../content/web-session-essentials-detect-urls-containing-known-malicious-keywords-or-commands-asim-web-session-xdr-32c08696-2e37-4730-86f8-97d9c8b184c9-01fc4a8b.md) | 'The utilization of system commands or functions in the request URL may suggest that an attacker is ... | *Internal use:*<br>[`Watchlist`](../tables/watchlist.md) *(read)* |
+| [Detect instances of multiple client errors occurring within a brief period of time (ASIM Web Session)](../content/web-session-essentials-detect-instances-of-multiple-client-errors-occurring-within-a-brief-period-of-xdr-faa40333-1e8b-40cc-a003-51ae41fa886f-38df6089.md) | 'This detection mechanism identifies situations where multiple client errors originate from a single... | - |
+| [Detect instances of multiple server errors occurring within a brief period of time (ASIM Web Session)](../content/web-session-essentials-detect-instances-of-multiple-server-errors-occurring-within-a-brief-period-of-xdr-a59ba76c-0205-4966-948e-3d5640140688-edbe4145.md) | 'This detection mechanism identifies situations where multiple server errors originate from a single... | - |
+| [Detect known risky user agents (ASIM Web Session)](../content/web-session-essentials-detect-known-risky-user-agents-asim-web-session-xdr-6a4dbcf8-f5e2-4b33-b34f-2db6487613f0-26321df0.md) | 'This rule is designed to flag web requests that contain a user agent header that is recognized as m... | *Internal use:*<br>[`Watchlist`](../tables/watchlist.md) *(read)* |
+| [Detect potential file enumeration activity (ASIM Web Session)](../content/web-session-essentials-detect-potential-file-enumeration-activity-asim-web-session-xdr-b3731ce1-1f04-47c4-95c2-9827408c4375-9127a5d2.md) | 'This detection method identifies potential cases of file enumeration activity. The query is designe... | - |
+| [Detect potential presence of a malicious file with a double extension (ASIM Web Session)](../content/web-session-essentials-detect-potential-presence-of-a-malicious-file-with-a-double-extension-asim-we-xdr-6a71687f-00cf-44d3-93fc-8cbacc7b5615-57597964.md) | 'Double extension vulnerability is a significant concern in file uploads, as it can lead to various ... | - |
+| [Detect presence of private IP addresses in URLs (ASIM Web Session)](../content/web-session-essentials-detect-presence-of-private-ip-addresses-in-urls-asim-web-session-xdr-e3a7722a-e099-45a9-9afb-6618e8f05405-ba2cc5ad.md) | 'This rule identifies requests made to atypical URLs, as malware can exploit IP addresses for commun... | - |
+| [Detect presence of uncommon user agents in web requests (ASIM Web Session)](../content/web-session-essentials-detect-presence-of-uncommon-user-agents-in-web-requests-asim-web-session-xdr-2d50d937-d7f2-4c05-b151-9af7f9ec747e-91070791.md) | 'This rule assists in detecting rare user agents, which may indicate web browsing activity by an unc... | [`WebSession_Summarized_DstIPV1_CL`](../tables/websession-summarized-dstipv1-cl.md) *(read)*<br>[`WebSession_Summarized_SrcIPV1_CL`](../tables/websession-summarized-srcipv1-cl.md) *(read)*<br>[`WebSession_Summarized_SrcInfoV1_CL`](../tables/websession-summarized-srcinfov1-cl.md) *(read)*<br>[`WebSession_Summarized_ThreatInfoV1_CL`](../tables/websession-summarized-threatinfov1-cl.md) *(read)*<br>*Internal use:*<br>[`WebSession_Summarized_DstIP_CL`](../tables/websession-summarized-dstip-cl.md) *(read)*<br>[`WebSession_Summarized_SrcIP_CL`](../tables/websession-summarized-srcip-cl.md) *(read)*<br>[`WebSession_Summarized_SrcInfo_CL`](../tables/websession-summarized-srcinfo-cl.md) *(read)*<br>[`WebSession_Summarized_ThreatInfo_CL`](../tables/websession-summarized-threatinfo-cl.md) *(read)* |
+| [Detect requests for an uncommon resources on the web (ASIM Web Session)](../content/web-session-essentials-detect-requests-for-an-uncommon-resources-on-the-web-asim-web-session-xdr-c99cf650-c53b-4c4c-9671-7d7500191a10-97c8316b.md) | 'This detection mechanism examines connections made to a domain where only a single file is requeste... | - |
+| [Detect threat information in web requests (ASIM Web Session)](../content/web-session-essentials-detect-threat-information-in-web-requests-asim-web-session-xdr-7d2ed1c7-da26-45fd-b4ea-b6f2bbeccea7-ef722dbd.md) | 'This rule would generate an alert if EvenSeverity is 'High' or 'ThreatRiskLevel' or 'ThreatOriginal... | - |
+| [Detect unauthorized data transfers using timeseries anomaly (ASIM Web Session)](../content/web-session-essentials-detect-unauthorized-data-transfers-using-timeseries-anomaly-asim-web-session-xdr-5965d3e7-8ed0-477c-9b42-e75d9237fab0-0e99c7e0.md) | 'This query utilizes built-in KQL anomaly detection algorithms to identify anomalous data transfers ... | [`WebSession_Summarized_DstIPV1_CL`](../tables/websession-summarized-dstipv1-cl.md) *(read)*<br>[`WebSession_Summarized_SrcIPV1_CL`](../tables/websession-summarized-srcipv1-cl.md) *(read)*<br>[`WebSession_Summarized_SrcInfoV1_CL`](../tables/websession-summarized-srcinfov1-cl.md) *(read)*<br>[`WebSession_Summarized_ThreatInfoV1_CL`](../tables/websession-summarized-threatinfov1-cl.md) *(read)*<br>*Internal use:*<br>[`Anomalies`](../tables/anomalies.md) *(read)*<br>[`WebSession_Summarized_DstIP_CL`](../tables/websession-summarized-dstip-cl.md) *(read)*<br>[`WebSession_Summarized_SrcIP_CL`](../tables/websession-summarized-srcip-cl.md) *(read)*<br>[`WebSession_Summarized_SrcInfo_CL`](../tables/websession-summarized-srcinfo-cl.md) *(read)*<br>[`WebSession_Summarized_ThreatInfo_CL`](../tables/websession-summarized-threatinfo-cl.md) *(read)* |
+| [Detect web requests to potentially harmful files (ASIM Web Session)](../content/web-session-essentials-detect-web-requests-to-potentially-harmful-files-asim-web-session-xdr-c6608467-3678-45fe-b038-b590ce6d00fb-b0ce0106.md) | 'This rule detects web requests made to URLs containing file types such as .ps1, .bat, .vbs,.scr etc... | *Internal use:*<br>[`Watchlist`](../tables/watchlist.md) *(read)* |
+| [Identify instances where a single source is observed using multiple user agents (ASIM Web Session)](../content/web-session-essentials-identify-instances-where-a-single-source-is-observed-using-multiple-user-agen-xdr-813ccf3b-0321-4622-b0bc-63518fd14454-84b6394e.md) | 'This detection mechanism identifies requests originating from a single source within a brief time p... | - |
+| [The download of potentially risky files from the Discord Content Delivery Network (CDN) (ASIM Web Session)](../content/web-session-essentials-the-download-of-potentially-risky-files-from-the-discord-content-delivery-net-xdr-b7fe8f27-7010-404b-aec5-6e5245cea580-2063e83c.md) | 'This detection mechanism identifies instances where requests are made to Discord CDN addresses for ... | *Internal use:*<br>[`Watchlist`](../tables/watchlist.md) *(read)* |
 
 ### Hunting Queries
 

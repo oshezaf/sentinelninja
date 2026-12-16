@@ -68,35 +68,39 @@ This solution may contain other components such as analytics rules, workbooks, h
 
 ## Tables Used
 
-This solution queries **2 table(s)** from its content items:
+This solution queries **3 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`DNS_Summarized_Logs_ipV1_CL`](../tables/dns-summarized-logs-ipv1-cl.md) | Analytics, Hunting, Playbooks, Workbooks |
-| [`DNS_Summarized_Logs_sourceInfoV1_CL`](../tables/dns-summarized-logs-sourceinfov1-cl.md) | Analytics, Hunting, Playbooks, Workbooks |
+| [`ASimDnsActivityLogs`](../tables/asimdnsactivitylogs.md) | Defender Workbook |
+| [`DNS_Summarized_Logs_ipV1_CL`](../tables/dns-summarized-logs-ipv1-cl.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Playbooks, Workbooks |
+| [`DNS_Summarized_Logs_sourceInfoV1_CL`](../tables/dns-summarized-logs-sourceinfov1-cl.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Playbooks, Workbooks |
 
 ### Internal Tables
 
-The following **5 table(s)** are used internally by this solution's content items:
+The following **6 table(s)** are used internally by this solution's content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`Anomalies`](../tables/anomalies.md) | Analytics, Hunting |
-| [`DNS_Summarized_Logs_ip_CL`](../tables/dns-summarized-logs-ip-cl.md) | Analytics, Hunting, Playbooks (writes), Workbooks |
-| [`DNS_Summarized_Logs_sourceInfo_CL`](../tables/dns-summarized-logs-sourceinfo-cl.md) | Analytics, Hunting, Playbooks (writes), Workbooks |
+| [`AlertInfo`](../tables/alertinfo.md) | Defender Workbook |
+| [`Anomalies`](../tables/anomalies.md) | Analytics, Custom Detection, Hunting |
+| [`DNS_Summarized_Logs_ip_CL`](../tables/dns-summarized-logs-ip-cl.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Playbooks (writes), Workbooks |
+| [`DNS_Summarized_Logs_sourceInfo_CL`](../tables/dns-summarized-logs-sourceinfo-cl.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Playbooks (writes), Workbooks |
 | [`SecurityAlert`](../tables/securityalert.md) | Workbooks |
-| [`ThreatIntelIndicators`](../tables/threatintelindicators.md) | Workbooks |
+| [`ThreatIntelIndicators`](../tables/threatintelindicators.md) | Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **23 content item(s)**:
+This solution includes **33 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Hunting Queries | 10 |
 | Analytic Rules | 9 |
+| Custom Detection | 9 |
 | Playbooks | 2 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -112,6 +116,20 @@ This solution includes **23 content item(s)**:
 | [Potential DGA(Domain Generation Algorithm) detected via Repetitive Failures - Static threshold based (ASIM DNS Solution)](../content/dns-essentials-potential-dga-domain-generation-algorithm-detected-via-repetitive-failures-static-thresho-89ba52fa-96a7-4653-829a-ca49bb13336c-71c9371c.md) | Medium | CommandAndControl | - |
 | [Rare client observed with high reverse DNS lookup count - Anomaly based (ASIM DNS Solution)](../content/dns-essentials-rare-client-observed-with-high-reverse-dns-lookup-count-anomaly-based-asim-dns-solution-0fe6bde4-b215-480c-99b4-84a96edcdbd7-c30ddd41.md) | Medium | Reconnaissance | - |
 | [Rare client observed with high reverse DNS lookup count - Static threshold based (ASIM DNS Solution)](../content/dns-essentials-rare-client-observed-with-high-reverse-dns-lookup-count-static-threshold-based-asim-dns-s-77b7c820-5f60-4779-8bdb-f06e21add5f1-4a01cdd0.md) | Medium | Reconnaissance | - |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Detect DNS queries reporting multiple errors from different clients - Anomaly Based (ASIM DNS Solution)](../content/dns-essentials-detect-dns-queries-reporting-multiple-errors-from-different-clients-anomaly-based-asi-xdr-cf687598-5a2c-46f8-81c8-06b15ed489b1-6295c9da.md) | 'This rule makes use of the series decompose anomaly method to generate an alert when multiple clien... | [`DNS_Summarized_Logs_ipV1_CL`](../tables/dns-summarized-logs-ipv1-cl.md) *(read)*<br>[`DNS_Summarized_Logs_sourceInfoV1_CL`](../tables/dns-summarized-logs-sourceinfov1-cl.md) *(read)*<br>*Internal use:*<br>[`Anomalies`](../tables/anomalies.md) *(read)*<br>[`DNS_Summarized_Logs_ip_CL`](../tables/dns-summarized-logs-ip-cl.md) *(read)*<br>[`DNS_Summarized_Logs_sourceInfo_CL`](../tables/dns-summarized-logs-sourceinfo-cl.md) *(read)* |
+| [Detect DNS queries reporting multiple errors from different clients - Static threshold based (ASIM DNS Solution)](../content/dns-essentials-detect-dns-queries-reporting-multiple-errors-from-different-clients-static-threshold--xdr-5b8344eb-fa28-4ac3-bcff-bc19d5d63089-d573d00d.md) | 'This rule creates an alert when multiple clients report errors for the same DNS query. This helps i... | - |
+| [Detect excessive NXDOMAIN DNS queries - Anomaly based (ASIM DNS Solution)](../content/dns-essentials-detect-excessive-nxdomain-dns-queries-anomaly-based-asim-dns-solution-xdr-02f23312-1a33-4390-8b80-f7cd4df4dea0-a7a30213.md) | 'This rule makes use of the series decompose anomaly method to generate an alert when client request... | [`DNS_Summarized_Logs_ipV1_CL`](../tables/dns-summarized-logs-ipv1-cl.md) *(read)*<br>[`DNS_Summarized_Logs_sourceInfoV1_CL`](../tables/dns-summarized-logs-sourceinfov1-cl.md) *(read)*<br>*Internal use:*<br>[`Anomalies`](../tables/anomalies.md) *(read)*<br>[`DNS_Summarized_Logs_ip_CL`](../tables/dns-summarized-logs-ip-cl.md) *(read)*<br>[`DNS_Summarized_Logs_sourceInfo_CL`](../tables/dns-summarized-logs-sourceinfo-cl.md) *(read)* |
+| [Detect excessive NXDOMAIN DNS queries - Static threshold based (ASIM DNS Solution)](../content/dns-essentials-detect-excessive-nxdomain-dns-queries-static-threshold-based-asim-dns-solution-xdr-4ab8b09e-3c23-4974-afbe-7e653779eb2b-b1478387.md) | 'This rule generates an alert when the configured threshold for DNS queries to non-existent domains ... | - |
+| [Ngrok Reverse Proxy on Network (ASIM DNS Solution)](../content/dns-essentials-ngrok-reverse-proxy-on-network-asim-dns-solution-xdr-50b0dfb7-2c94-4eaf-a332-a5936d78c263-d343e6a6.md) | 'This detection identifies the top four Ngrok domains from DNS resolution. Ngrok reverse proxy can b... | - |
+| [Potential DGA(Domain Generation Algorithm) detected via Repetitive Failures - Anomaly based (ASIM DNS Solution)](../content/dns-essentials-potential-dga-domain-generation-algorithm-detected-via-repetitive-failures-anomaly-ba-xdr-01191239-274e-43c9-b154-3a042692af06-7d6f6da7.md) | 'This rule makes use of the series decompose anomaly method to detect clients with a high NXDomain r... | [`DNS_Summarized_Logs_ipV1_CL`](../tables/dns-summarized-logs-ipv1-cl.md) *(read)*<br>[`DNS_Summarized_Logs_sourceInfoV1_CL`](../tables/dns-summarized-logs-sourceinfov1-cl.md) *(read)*<br>*Internal use:*<br>[`Anomalies`](../tables/anomalies.md) *(read)*<br>[`DNS_Summarized_Logs_ip_CL`](../tables/dns-summarized-logs-ip-cl.md) *(read)*<br>[`DNS_Summarized_Logs_sourceInfo_CL`](../tables/dns-summarized-logs-sourceinfo-cl.md) *(read)* |
+| [Potential DGA(Domain Generation Algorithm) detected via Repetitive Failures - Static threshold based (ASIM DNS Solution)](../content/dns-essentials-potential-dga-domain-generation-algorithm-detected-via-repetitive-failures-static-thr-xdr-89ba52fa-96a7-4653-829a-ca49bb13336c-af64196f.md) | 'This rule identifies clients with a high NXDomain count, which could be indicative of a DGA (cyclin... | - |
+| [Rare client observed with high reverse DNS lookup count - Anomaly based (ASIM DNS Solution)](../content/dns-essentials-rare-client-observed-with-high-reverse-dns-lookup-count-anomaly-based-asim-dns-soluti-xdr-0fe6bde4-b215-480c-99b4-84a96edcdbd7-9504e314.md) | 'This rule makes use of the series decompose anomaly method to identify clients with high reverse DN... | - |
+| [Rare client observed with high reverse DNS lookup count - Static threshold based (ASIM DNS Solution)](../content/dns-essentials-rare-client-observed-with-high-reverse-dns-lookup-count-static-threshold-based-asim-d-xdr-77b7c820-5f60-4779-8bdb-f06e21add5f1-8695aaef.md) | 'This rule identifies clients with high reverse DNS counts, which could be carrying out reconnaissan... | - |
 
 ### Hunting Queries
 
@@ -133,6 +151,12 @@ This solution includes **23 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [DNSSolutionWorkbook](../content/dns-essentials-dnssolutionworkbook-9b8ac8e7.md) | [`DNS_Summarized_Logs_ipV1_CL`](../tables/dns-summarized-logs-ipv1-cl.md)<br>[`DNS_Summarized_Logs_sourceInfoV1_CL`](../tables/dns-summarized-logs-sourceinfov1-cl.md)<br>*Internal use:*<br>[`DNS_Summarized_Logs_ip_CL`](../tables/dns-summarized-logs-ip-cl.md)<br>[`DNS_Summarized_Logs_sourceInfo_CL`](../tables/dns-summarized-logs-sourceinfo-cl.md)<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [DNS Essentials Workbook](../content/dns-essentials-dns-essentials-workbook-3723d634-8e30-59ff-af78-28d5c00ced0d-a073f454.md) | - | [`ASimDnsActivityLogs`](../tables/asimdnsactivitylogs.md) *(read)*<br>[`DNS_Summarized_Logs_ipV1_CL`](../tables/dns-summarized-logs-ipv1-cl.md) *(read)*<br>[`DNS_Summarized_Logs_sourceInfoV1_CL`](../tables/dns-summarized-logs-sourceinfov1-cl.md) *(read)*<br>*Internal use:*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)*<br>[`DNS_Summarized_Logs_ip_CL`](../tables/dns-summarized-logs-ip-cl.md) *(read)*<br>[`DNS_Summarized_Logs_sourceInfo_CL`](../tables/dns-summarized-logs-sourceinfo-cl.md) *(read)*<br>[`ThreatIntelIndicators`](../tables/threatintelindicators.md) *(read)* |
 
 ### Playbooks
 

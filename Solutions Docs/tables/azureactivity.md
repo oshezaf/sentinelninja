@@ -113,7 +113,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (96)
+## Content Items Using This Table (125)
 
 ### Analytic Rules (26)
 
@@ -183,6 +183,52 @@ This table is ingested by the following connectors:
 | [Azure VM Run Command operations executing a unique PowerShell script](../content/standalone-content-azure-vm-run-command-operations-executing-a-unique-powershell-script-5239248b-abfb-4c6a-8177-b104ade5db56-babdd66c.md) |  |
 | [Workspace deletion activity from an infected device](../content/standalone-content-workspace-deletion-activity-from-an-infected-device-a5b3429d-f1da-42b9-883c-327ecb7b91ff-0617925d.md) | `ActivityStatusValue has_any "Succeeded"`<br>`OperationNameValue has_any "/workspaces/computes/delete"` |
 
+### Defender Custom Detections (19)
+
+**In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Log4j vulnerability exploit aka Log4Shell IP IOC](../content/apache-log4j-vulnerability-detection-log4j-vulnerability-exploit-aka-log4shell-ip-ioc-xdr-6e575295-a7e6-464c-8192-3e1d8fd6a990-b5d666e2.md) |  |
+
+**In solution [Azure Activity](../solutions/azure-activity.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Azure Machine Learning Write Operations](../content/azure-activity-azure-machine-learning-write-operations-xdr-68c89998-8052-4c80-a1f6-9d81060b6d57-b2e75dea.md) | `OperationNameValue !contains "MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE"`<br>`OperationNameValue contains "write"`<br>`ResourceProviderValue == "MICROSOFT.MACHINELEARNINGSERVICES"` |
+| [Creation of expensive computes in Azure](../content/azure-activity-creation-of-expensive-computes-in-azure-xdr-9736e5f1-7b6e-4bfb-a708-e53ff1d182c3-6e11a2bb.md) | `ActivityStatusValue startswith "Accept"`<br>`Properties has "vmSize"` |
+| [Mass Cloud resource deletions Time Series Anomaly](../content/azure-activity-mass-cloud-resource-deletions-time-series-anomaly-xdr-ed43bdb7-eaab-4ea4-be52-6951fcfa7e3b-6ae2a83a.md) |  |
+| [Microsoft Entra ID Hybrid Health AD FS New Server](../content/azure-activity-microsoft-entra-id-hybrid-health-ad-fs-new-server-xdr-88f453ff-7b9e-45bb-8c12-4058ca5e44ee-9833ae07.md) | `CategoryValue == "Administrative"`<br>`OperationNameValue == "Microsoft.ADHybridHealthService/services/servicemembers/action"`<br>`ResourceProviderValue == "Microsoft.ADHybridHealthService"`<br>`_ResourceId has "AdFederationService"` |
+| [Microsoft Entra ID Hybrid Health AD FS Service Delete](../content/azure-activity-microsoft-entra-id-hybrid-health-ad-fs-service-delete-xdr-86a036b2-3686-42eb-b417-909fc0867771-32f55bab.md) | `CategoryValue == "Administrative"`<br>`OperationNameValue == "Microsoft.ADHybridHealthService/services/delete"`<br>`ResourceProviderValue == "Microsoft.ADHybridHealthService"`<br>`_ResourceId has "AdFederationService"` |
+| [Microsoft Entra ID Hybrid Health AD FS Suspicious Application](../content/azure-activity-microsoft-entra-id-hybrid-health-ad-fs-suspicious-application-xdr-d9938c3b-16f9-444d-bc22-ea9a9110e0fd-8178f91c.md) | `CategoryValue == "Administrative"`<br>`ResourceProviderValue == "Microsoft.ADHybridHealthService"`<br>`_ResourceId has "AdFederationService"` |
+| [NRT Creation of expensive computes in Azure](../content/azure-activity-nrt-creation-of-expensive-computes-in-azure-xdr-56fe0db0-6779-46fa-b3c5-006082a53064-e2e2ee1c.md) | `ActivityStatusValue startswith "Accept"`<br>`OperationNameValue in "microsoft.compute/virtualmachines/write,microsoft.resources/deployments/write"`<br>`Properties has "vmSize"` |
+| [NRT Microsoft Entra ID Hybrid Health AD FS New Server](../content/azure-activity-nrt-microsoft-entra-id-hybrid-health-ad-fs-new-server-xdr-ec491363-5fe7-4eff-b68e-f42dcb76fcf6-2285d21e.md) | `CategoryValue == "Administrative"`<br>`OperationNameValue == "Microsoft.ADHybridHealthService/services/servicemembers/action"`<br>`ResourceId has "AdFederationService"`<br>`ResourceProviderValue == "Microsoft.ADHybridHealthService"` |
+| [New CloudShell User](../content/azure-activity-new-cloudshell-user-xdr-6d7214d9-4a28-44df-aafb-0910b9e6ae3e-22160888.md) | `ActivityStatusValue == "Success"`<br>`OperationNameValue in "Microsoft.Storage/storageAccounts/listKeys/action,Microsoft.Storage/storageAccounts/write"`<br>`ResourceGroup has "cloud-shell"` |
+| [Rare subscription-level operations in Azure](../content/azure-activity-rare-subscription-level-operations-in-azure-xdr-23de46ea-c425-4a77-b456-511ae4855d69-a329c9de.md) |  |
+| [Subscription moved to another tenant](../content/azure-activity-subscription-moved-to-another-tenant-xdr-48c026d8-7f36-4a95-9568-6f1420d66e37-0460dbed.md) | `CategoryValue == "Security"`<br>`OperationNameValue == "Microsoft.Subscription/updateTenant/action"` |
+| [Suspicious Resource deployment](../content/azure-activity-suspicious-resource-deployment-xdr-9fb57e58-3ed8-4b89-afcf-c8e786508b1c-c45c1c44.md) |  |
+| [Suspicious granting of permissions to an account](../content/azure-activity-suspicious-granting-of-permissions-to-an-account-xdr-b2c15736-b9eb-4dae-8b02-3016b6a45a32-ff6c141e.md) |  |
+| [Suspicious number of resource creation or deployment activities](../content/azure-activity-suspicious-number-of-resource-creation-or-deployment-activities-xdr-361dd1e3-1c11-491e-82a3-bb2e44ac36ba-895fa2c2.md) |  |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `ActivityStatusValue == "Succeeded"`<br>`OperationNameValue contains "Microsoft.SecurityInsights/dataConnectors/"`
+
+| Content Item |
+|:-------------|
+| [M2131_DataConnectorAddedChangedRemoved](../content/maturitymodelforeventlogmanagementm2131-m2131-dataconnectoraddedchangedremoved-xdr-eeb11b6b-e626-4228-b74d-3e730dca8999-d8ab5783.md) |
+
+**In solution [SecurityThreatEssentialSolution](../solutions/securitythreatessentialsolution.md):** `OperationNameValue endswith "delete"`
+
+| Content Item |
+|:-------------|
+| [Threat Essentials - Mass Cloud resource deletions Time Series Anomaly](../content/securitythreatessentialsolution-threat-essentials-mass-cloud-resource-deletions-time-series-anomaly-xdr-fa2658fe-3714-4c55-bb12-2b7275c628e8-c600f342.md) |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [TI Map Email entity to AzureActivity](../content/threat-intelligence-new-ti-map-email-entity-to-azureactivity-xdr-a9a4d1ee-0f52-4a1f-8def-a2fb4462104c-9b656765.md) |  |
+| [TI Map IP Entity to AzureActivity](../content/threat-intelligence-new-ti-map-ip-entity-to-azureactivity-xdr-7a0c9989-1618-4126-9290-fb77b976d181-16b1e8a9.md) |  |
+
 ### Hunting Queries (39)
 
 **In solution [Azure Activity](../solutions/azure-activity.md):**
@@ -245,7 +291,7 @@ This table is ingested by the following connectors:
 | [Anomalous Resource Creation and related Network Activity](../content/standalone-content-anomalous-resource-creation-and-related-network-activity-ac25d05d-362d-4a8d-b4e7-58c0edd2379c-4c2ca03a.md) |  |
 | [Azure CloudShell Usage](../content/standalone-content-azure-cloudshell-usage-42831fb3-f61d-41e9-95d9-f08797479a0e-b432effb.md) | `ActivityStatusValue == "Success"`<br>`OperationNameValue == "Microsoft.Storage/storageAccounts/listKeys/action"`<br>`OperationNameValue != "Microsoft.Storage/storageAccounts/listKeys/action"`<br>`ResourceGroup has "cloud-shell-storage"` |
 | [Azure rare subscription level operations](../content/standalone-content-azure-rare-subscription-level-operations-ef05eb0d-38ce-454e-a39d-4e42801be8b9-4a419014.md) |  |
-| [User Granted Access and created resources](../content/standalone-content-user-granted-access-and-created-resources-b6baa3bb-a231-4e50-8ad1-4e28a958a0d3-539e3d9e.md) | `OperationName has "Create"` |
+| [User Granted Access and created resources](../content/standalone-content-user-granted-access-and-created-resources-b6baa3bb-a231-4e50-8ad1-4e28a958a0d3-539e3d9e.md) |  |
 
 **GitHub Only:**
 
@@ -348,7 +394,7 @@ This table is ingested by the following connectors:
 | [AzureActivity](../content/github-only-azureactivity-31e8481e.md) | `Level in "Error,Informational,Warning"` |
 | [AzureLogCoverage](../content/github-only-azurelogcoverage-05245bb5.md) |  |
 | [AzureServiceHealthWorkbook](../content/github-only-azureservicehealthworkbook-c0a0870d.md) | `CategoryValue == "ServiceHealth"`<br>`Level in "Error,Information,Warning"` |
-| [AzureThreatResearchMatrixWorkbook](../content/github-only-azurethreatresearchmatrixworkbook-50f10e78.md) | `ActivityStatus == "Succeeded"`<br>`ActivityStatusValue in "Accepted,Failed,Start,Succeeded,Success"`<br>`ActivityStatusValue != "Start"`<br>`ActivityStatusValue has_any "Succeeded"`<br>`ActivitySubstatusValue in "Created,OK"`<br>`CategoryValue == "Security"`<br>`OperationName in "Add application,Add conditional access policy,Delete conditional access policy,Invite external user,Redeem external user invite,Update application – Certificates`<br>`secrets management,Update conditional access policy"`<br>`OperationName in "Add service principal,Add user,Admin deleted security info,Admin registered security info,Admin updated security info,Register device,Unregister device,User changed default security info,User deleted security info,User registered security info"`<br>`OperationName has "Add app role assignment to service principal"`<br>`OperationName has "Add delegated permission grant"`<br>`OperationName has "Consent to application"`<br>`OperationName has_any "Update user"`<br>`OperationNameValue in "MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE,Microsoft.Authorization/policies/deny/action,Microsoft.Authorization/policies/deployIfNotExists/action,Microsoft.Management"`<br>`OperationNameValue in "MICROSOFT.COMPUTE/SNAPSHOTS/WRITE,MICROSOFT.COMPUTE/VIRTUALMACHINES/EXTENSIONS/WRITE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/DELETE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/WRITE,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/MOVERESOURCES/ACTION,MICROSOFT.SERIALCONSOLE/SERIALPORTS/CONNECT/ACTION,Microsoft.Compute/disks/BeginGetAccess/action,Microsoft.ManagedServices/registrationAssignments/Write"`<br>`OperationNameValue contains "dnszones"`<br>`OperationNameValue endswith "write"`<br>`OperationNameValue has_any "ipfilterrules"`<br>`Properties contains "got moved from tenant"`<br>`Properties contains "publicipaddress"`<br>`ResourceProviderValue == "MICROSOFT.STORAGE"`<br>`_ResourceId contains "VMAccessWindowsPasswordReset"` |
+| [AzureThreatResearchMatrixWorkbook](../content/github-only-azurethreatresearchmatrixworkbook-50f10e78.md) | `ActivityStatus == "Succeeded"`<br>`ActivityStatusValue in "Accepted,Failed,Start,Succeeded,Success"`<br>`ActivityStatusValue != "Start"`<br>`ActivityStatusValue has_any "Succeeded"`<br>`ActivitySubstatusValue in "Created,OK"`<br>`CategoryValue == "Security"`<br>`OperationNameValue in "MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE,Microsoft.Authorization/policies/deny/action,Microsoft.Authorization/policies/deployIfNotExists/action,Microsoft.Management"`<br>`OperationNameValue in "MICROSOFT.COMPUTE/SNAPSHOTS/WRITE,MICROSOFT.COMPUTE/VIRTUALMACHINES/EXTENSIONS/WRITE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/DELETE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/WRITE,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/MOVERESOURCES/ACTION,MICROSOFT.SERIALCONSOLE/SERIALPORTS/CONNECT/ACTION,Microsoft.Compute/disks/BeginGetAccess/action,Microsoft.ManagedServices/registrationAssignments/Write"`<br>`OperationNameValue contains "dnszones"`<br>`OperationNameValue endswith "write"`<br>`OperationNameValue has_any "ipfilterrules"`<br>`Properties contains "got moved from tenant"`<br>`Properties contains "publicipaddress"`<br>`ResourceProviderValue == "MICROSOFT.STORAGE"`<br>`_ResourceId contains "VMAccessWindowsPasswordReset"` |
 | [CopilotforSecurityMonitoring](../content/github-only-copilotforsecuritymonitoring-b67b6028.md) | `ActivityStatusValue == "Success"`<br>`OperationNameValue in "MICROSOFT.SECURITYCOPILOT/CAPACITIES/WRITE,MICROSOFT.SECURITYCOPILOT/REGISTER/ACTION"` |
 | [DataCollectionHealthMonitoring](../content/github-only-datacollectionhealthmonitoring-360bf8be.md) |  |
 | [Data_Latency_Workbook](../content/github-only-data-latency-workbook-6c04e6e6.md) | `ResourceProvider == "Microsoft.HybridCompute"` |
@@ -360,6 +406,63 @@ This table is ingested by the following connectors:
 | [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
 | [WorkspaceAuditing](../content/github-only-workspaceauditing-b4e840dd.md) | `ActivityStatusValue contains "Failed"`<br>`ActivityStatusValue contains "Succeeded"`<br>`OperationNameValue contains "SecurityInsights"` |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `Caller contains "@"`<br>`OperationName in "Add app role assignment grant to user,Add application,Add group,Add member to role,Add member to role completed (PIM activation),Add user,Create access package,Reset user password,Update conditional access policy,Update user,User requests access package assignment"`<br>`OperationName contains "PIM"`<br>`OperationName contains "create access package"`<br>`OperationName contains "permanent"`<br>`OperationName has "User requests access package assignment"`<br>`OperationName has "application"` |
+
+### Defender Workbooks (10)
+
+**In solution [Azure Activity](../solutions/azure-activity.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [AzureActivity](../content/azure-activity-azureactivity-8aefdd4e-a1c4-5766-a1a9-1cbbf154cc87-13a3896a.md) | `Level in "Error,Informational,Warning"` |
+| [AzureServiceHealthWorkbook](../content/azure-activity-azureservicehealthworkbook-725220bb-fbff-5e1b-bc3c-498018de3624-168e2531.md) | `CategoryValue == "ServiceHealth"`<br>`Level in "Error,Information,Warning"` |
+
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):** `OperationName contains "PIM"`
+
+| Content Item |
+|:-------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |
+
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):** `OperationName in "Add member to role,Add user,NetworkSecurityGroupEvents,Reset user password,Update user"`<br>`OperationName contains "Add"`<br>`OperationName contains "Audit"`<br>`OperationName contains "Change"`<br>`OperationName contains "Create"`<br>`OperationName contains "Delete"`<br>`OperationName contains "Log"`<br>`OperationName contains "Monitor"`<br>`OperationName contains "PIM"`<br>`OperationName contains "Remove"`<br>`OperationName contains "Update"`<br>`OperationName contains "Write"`<br>`OperationName contains "reset"`<br>`OperationNameValue contains "Insights"`
+
+| Content Item |
+|:-------------|
+| [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `ActivityStatusValue == "Success"`<br>`ActivitySubstatusValue in "Created,OK"`<br>`OperationName in "Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,Reset user password,Update user"`<br>`OperationName !contains "external"`<br>`OperationName !contains "invite"`<br>`OperationName !contains "licnense"`<br>`OperationName contains "group"`<br>`OperationName contains "member"`<br>`OperationName contains "principal"`<br>`OperationName contains "role"`<br>`OperationName contains "user"`<br>`OperationNameValue contains "Microsoft.Network/loadBalancers/"`<br>`OperationNameValue contains "Network"`<br>`ResourceProviderValue in "MICROSOFT.CONTAINERSERVICE,MICROSOFT.LOGIC"`
+
+| Content Item |
+|:-------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
+
+**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):** `ActivityStatus in "Accepted,Succeeded"`<br>`ActivitySubstatusValue in "Created,OK"`<br>`OperationName in "Add member to role,Add user,Consent to application,Create Deployment,Create or Update Virtual Machine,Create role assignment,List Storage Account Keys,Reset user password,Update user"`<br>`OperationName in "Set domain authentication,Set federation settings on domain,Sign-in activity"`<br>`OperationName != "Consent to application"`<br>`OperationName contains "Create"`<br>`OperationName contains "Delete"`<br>`OperationName contains "Update"`<br>`OperationName contains "delet"`<br>`OperationName contains "delete"`<br>`OperationName contains "remove"`<br>`OperationName has "Create"`<br>`OperationName has_any "Create,Update"`<br>`OperationName has_any "Ip,Security Rule"`
+
+| Content Item |
+|:-------------|
+| [Insider Risk Management](../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.md) |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):** `ActivityStatusValue in "Succeeded,Success"`<br>`OperationName contains "Delete"`<br>`OperationName contains "PIM"`<br>`OperationName contains "Remove"`<br>`OperationNameValue contains "cluster"`<br>`OperationNameValue contains "insights"`<br>`OperationNameValue contains "storage"`<br>`OperationNameValue startswith "Microsoft.Logic"`
+
+| Content Item |
+|:-------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |
+
+**In solution [SOX IT Compliance](../solutions/sox-it-compliance.md):** `OperationNameValue has_any "write"`
+
+| Content Item |
+|:-------------|
+| [SOXITCompliance](../content/sox-it-compliance-soxitcompliance-92992aac-b0c0-5748-9d46-9439c3d9a2b7-2062b30a.md) |
+
+**In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Dynamic Threat Modeling Response](../content/threatanalysis&response-dynamic-threat-modeling-response-10651302-bb47-53a9-a6d8-ad6134d83582-5ac6388b.md) |  |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):** `ActivityStatusValue in "Succeeded,Success"`<br>`OperationName in "Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,AzureFirewallThreatIntelLog,NetworkSecurityGroupEvents,Reset user password,Update user"`<br>`OperationName contains "PIM"`<br>`OperationNameValue startswith "Microsoft.Logic"`
+
+| Content Item |
+|:-------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |
 
 ## Parsers Using This Table (1)
 
@@ -509,28 +612,38 @@ This table collects data from the following Azure resource types:
 - `microsoft.network/bastionhosts`
 - `microsoft.healthcareapis/services`
 
-## Selection Criteria Summary (42 criteria, 49 total references)
+## Selection Criteria Summary (44 criteria, 68 total references)
 
-References by type: 0 connectors, 48 content items, 1 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 67 content items, 1 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `CategoryValue == "Administrative"`<br>`OperationNameValue == "Microsoft.ADHybridHealthService/services/servicemembers/action"`<br>`ResourceProviderValue == "Microsoft.ADHybridHealthService"`<br>`_ResourceId has "AdFederationService"` | - | 2 | - | - | **2** |
-| `ActivityStatusValue startswith "Accept"`<br>`Properties has "vmSize"` | - | 2 | - | - | **2** |
-| `OperationNameValue !contains "MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE"`<br>`OperationNameValue contains "write"`<br>`ResourceProviderValue == "MICROSOFT.MACHINELEARNINGSERVICES"` | - | 2 | - | - | **2** |
-| `OperationNameValue endswith "delete"` | - | 2 | - | - | **2** |
+| `CategoryValue == "Administrative"`<br>`OperationNameValue == "Microsoft.ADHybridHealthService/services/servicemembers/action"`<br>`ResourceProviderValue == "Microsoft.ADHybridHealthService"`<br>`_ResourceId has "AdFederationService"` | - | 3 | - | - | **3** |
+| `ActivityStatusValue startswith "Accept"`<br>`Properties has "vmSize"` | - | 3 | - | - | **3** |
+| `OperationNameValue !contains "MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE"`<br>`OperationNameValue contains "write"`<br>`ResourceProviderValue == "MICROSOFT.MACHINELEARNINGSERVICES"` | - | 3 | - | - | **3** |
+| `OperationNameValue endswith "delete"` | - | 3 | - | - | **3** |
+| `CategoryValue == "Administrative"`<br>`OperationNameValue == "Microsoft.ADHybridHealthService/services/delete"`<br>`ResourceProviderValue == "Microsoft.ADHybridHealthService"`<br>`_ResourceId has "AdFederationService"` | - | 2 | - | - | **2** |
+| `CategoryValue == "Administrative"`<br>`ResourceProviderValue == "Microsoft.ADHybridHealthService"`<br>`_ResourceId has "AdFederationService"` | - | 2 | - | - | **2** |
+| `ActivityStatusValue == "Success"`<br>`OperationNameValue in "Microsoft.Storage/storageAccounts/listKeys/action,Microsoft.Storage/storageAccounts/write"`<br>`ResourceGroup has "cloud-shell"` | - | 2 | - | - | **2** |
+| `CategoryValue == "Security"`<br>`OperationNameValue == "Microsoft.Subscription/updateTenant/action"` | - | 2 | - | - | **2** |
+| `ActivityStatusValue == "Succeeded"`<br>`OperationNameValue contains "Microsoft.SecurityInsights/dataConnectors/"` | - | 2 | - | - | **2** |
 | `CategoryValue == "Administrative"` | - | 1 | 1 | - | **2** |
 | `Authorization has "virtualMachines"`<br>`OperationNameValue == "Microsoft.Compute/virtualMachines/runCommand/action"` | - | 2 | - | - | **2** |
 | `ActivitySubstatusValue in "Created,OK"` | - | 2 | - | - | **2** |
-| `CategoryValue == "Administrative"`<br>`OperationNameValue == "Microsoft.ADHybridHealthService/services/delete"`<br>`ResourceProviderValue == "Microsoft.ADHybridHealthService"`<br>`_ResourceId has "AdFederationService"` | - | 1 | - | - | **1** |
-| `CategoryValue == "Administrative"`<br>`ResourceProviderValue == "Microsoft.ADHybridHealthService"`<br>`_ResourceId has "AdFederationService"` | - | 1 | - | - | **1** |
-| `ActivityStatusValue == "Success"`<br>`OperationNameValue in "Microsoft.Storage/storageAccounts/listKeys/action,Microsoft.Storage/storageAccounts/write"`<br>`ResourceGroup has "cloud-shell"` | - | 1 | - | - | **1** |
-| `CategoryValue == "Security"`<br>`OperationNameValue == "Microsoft.Subscription/updateTenant/action"` | - | 1 | - | - | **1** |
+| `Level in "Error,Informational,Warning"` | - | 2 | - | - | **2** |
+| `CategoryValue == "ServiceHealth"`<br>`Level in "Error,Information,Warning"` | - | 2 | - | - | **2** |
+| `OperationName contains "PIM"` | - | 2 | - | - | **2** |
+| `OperationName in "Add member to role,Add user,NetworkSecurityGroupEvents,Reset user password,Update user"`<br>`OperationName contains "Add"`<br>`OperationName contains "Audit"`<br>`OperationName contains "Change"`<br>`OperationName contains "Create"`<br>`OperationName contains "Delete"`<br>`OperationName contains "Log"`<br>`OperationName contains "Monitor"`<br>`OperationName contains "PIM"`<br>`OperationName contains "Remove"`<br>`OperationName contains "Update"`<br>`OperationName contains "Write"`<br>`OperationName contains "reset"`<br>`OperationNameValue contains "Insights"` | - | 2 | - | - | **2** |
+| `ActivityStatusValue == "Success"`<br>`ActivitySubstatusValue in "Created,OK"`<br>`OperationName in "Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,Reset user password,Update user"`<br>`OperationName !contains "external"`<br>`OperationName !contains "invite"`<br>`OperationName !contains "licnense"`<br>`OperationName contains "group"`<br>`OperationName contains "member"`<br>`OperationName contains "principal"`<br>`OperationName contains "role"`<br>`OperationName contains "user"`<br>`OperationNameValue contains "Microsoft.Network/loadBalancers/"`<br>`OperationNameValue contains "Network"`<br>`ResourceProviderValue in "MICROSOFT.CONTAINERSERVICE,MICROSOFT.LOGIC"` | - | 2 | - | - | **2** |
+| `ActivityStatus in "Accepted,Succeeded"`<br>`ActivitySubstatusValue in "Created,OK"`<br>`OperationName in "Add member to role,Add user,Consent to application,Create Deployment,Create or Update Virtual Machine,Create role assignment,List Storage Account Keys,Reset user password,Update user"`<br>`OperationName in "Set domain authentication,Set federation settings on domain,Sign-in activity"`<br>`OperationName != "Consent to application"`<br>`OperationName contains "Create"`<br>`OperationName contains "Delete"`<br>`OperationName contains "Update"`<br>`OperationName contains "delet"`<br>`OperationName contains "delete"`<br>`OperationName contains "remove"`<br>`OperationName has "Create"`<br>`OperationName has_any "Create,Update"`<br>`OperationName has_any "Ip,Security Rule"` | - | 2 | - | - | **2** |
+| `ActivityStatusValue in "Succeeded,Success"`<br>`OperationName contains "Delete"`<br>`OperationName contains "PIM"`<br>`OperationName contains "Remove"`<br>`OperationNameValue contains "cluster"`<br>`OperationNameValue contains "insights"`<br>`OperationNameValue contains "storage"`<br>`OperationNameValue startswith "Microsoft.Logic"` | - | 2 | - | - | **2** |
+| `ActivityStatusValue in "Succeeded,Success"`<br>`OperationName in "Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,AzureFirewallThreatIntelLog,NetworkSecurityGroupEvents,Reset user password,Update user"`<br>`OperationName contains "PIM"`<br>`OperationNameValue startswith "Microsoft.Logic"` | - | 2 | - | - | **2** |
 | `Authorization has "virtualMachines"`<br>`Caller contains "@"`<br>`OperationNameValue == "MICROSOFT.COMPUTE/VIRTUALMACHINES/RUNCOMMAND/ACTION"` | - | 1 | - | - | **1** |
-| `ActivityStatusValue == "Succeeded"`<br>`OperationNameValue contains "Microsoft.SecurityInsights/dataConnectors/"` | - | 1 | - | - | **1** |
 | `ActivityStatusValue has_any "Success"`<br>`Caller has "@"`<br>`OperationNameValue == "MICROSOFT.INSIGHTS/DIAGNOSTICSETTINGS/DELETE"`<br>`OperationNameValue != "MICROSOFT.INSIGHTS/DIAGNOSTICSETTINGS/DELETE"`<br>`OperationNameValue endswith "/DELETE"` | - | 1 | - | - | **1** |
 | `Authorization has "virtualMachines"`<br>`OperationNameValue == "MICROSOFT.COMPUTE/VIRTUALMACHINES/RUNCOMMAND/ACTION"` | - | 1 | - | - | **1** |
 | `ActivityStatusValue has_any "Succeeded"`<br>`OperationNameValue has_any "/workspaces/computes/delete"` | - | 1 | - | - | **1** |
+| `CategoryValue == "Administrative"`<br>`OperationNameValue == "Microsoft.ADHybridHealthService/services/servicemembers/action"`<br>`ResourceId has "AdFederationService"`<br>`ResourceProviderValue == "Microsoft.ADHybridHealthService"` | - | 1 | - | - | **1** |
+| `ActivityStatusValue startswith "Accept"`<br>`OperationNameValue in "microsoft.compute/virtualmachines/write,microsoft.resources/deployments/write"`<br>`Properties has "vmSize"` | - | 1 | - | - | **1** |
 | `ActivitySubstatusValue in "Created,OK"`<br>`CategoryValue == "Administrative"` | - | 1 | - | - | **1** |
 | `ActivityStatusValue == "Succeeded"`<br>`OperationNameValue == "microsoft.storage/storageaccounts/listkeys/action"` | - | 1 | - | - | **1** |
 | `ActivitySubstatusValue in "Accepted,Created,OK"` | - | 1 | - | - | **1** |
@@ -544,35 +657,27 @@ References by type: 0 connectors, 48 content items, 1 ASIM parsers, 0 other pars
 | `OperationName contains "delete"`<br>`OperationName contains "remove"` | - | 1 | - | - | **1** |
 | `ActivityStatusValue == "Success"`<br>`OperationNameValue == "Microsoft.Storage/storageAccounts/listKeys/action"`<br>`OperationNameValue != "Microsoft.Storage/storageAccounts/listKeys/action"`<br>`ResourceGroup has "cloud-shell-storage"` | - | 1 | - | - | **1** |
 | `ActivityStatus == "Succeeded"` | - | 1 | - | - | **1** |
-| `OperationName has "Create"` | - | 1 | - | - | **1** |
-| `Level in "Error,Informational,Warning"` | - | 1 | - | - | **1** |
-| `CategoryValue == "ServiceHealth"`<br>`Level in "Error,Information,Warning"` | - | 1 | - | - | **1** |
 | `ActivityStatusValue == "Succeeded"`<br>`Caller has "@"` | - | 1 | - | - | **1** |
 | `ActivityStatusValue in "Succeeded,Success"`<br>`OperationName in "Add member to role,Add user,AzureFirewallIDSLog,NetworkSecurityGroupEvents,Reset user password,Update user"`<br>`OperationName contains "PIM"`<br>`OperationName contains "create"`<br>`OperationName contains "delete"`<br>`OperationName contains "lockbox"`<br>`OperationName contains "remove"`<br>`OperationName contains "update"`<br>`OperationNameValue contains "recovery"`<br>`OperationNameValue startswith "Microsoft.KeyVault"`<br>`OperationNameValue startswith "Microsoft.Logic"` | - | 1 | - | - | **1** |
-| `OperationName contains "PIM"` | - | 1 | - | - | **1** |
-| `OperationName in "Add member to role,Add user,NetworkSecurityGroupEvents,Reset user password,Update user"`<br>`OperationName contains "Add"`<br>`OperationName contains "Audit"`<br>`OperationName contains "Change"`<br>`OperationName contains "Create"`<br>`OperationName contains "Delete"`<br>`OperationName contains "Log"`<br>`OperationName contains "Monitor"`<br>`OperationName contains "PIM"`<br>`OperationName contains "Remove"`<br>`OperationName contains "Update"`<br>`OperationName contains "Write"`<br>`OperationName contains "reset"`<br>`OperationNameValue contains "Insights"` | - | 1 | - | - | **1** |
 | `ActivityStatusValue == "Success"`<br>`Caller contains "@"`<br>`OperationName in "Add app role assignment to service principal,Add delegated permission grant,Add service principal credentials,Admin deleted security info,Admin registered security info,Admin updated security info,Consent to application,GetBlob,ListBlobs,ListBlobsHierarchySegment,ListContainersSegment,Set domain authentication,Set federation settings on domain,User changed default security info,User deleted security info,User registered security info,User updated security info"`<br>`OperationName has_any "clusterrolebindings,rolebindings"`<br>`OperationName has_any "cronjobs,daemonsets"`<br>`OperationName has_any "cronjobs/create,daemonsets/create"`<br>`OperationNameValue == "Microsoft.Authorization/roleAssignments/delete"`<br>`OperationNameValue contains "WebApplicationFirewall"`<br>`OperationNameValue contains "azureFirewall"`<br>`OperationNameValue contains "firewallPolicies"`<br>`OperationNameValue contains "networkSecurityGroup"`<br>`OperationNameValue contains "roleAssignments"`<br>`OperationNameValue contains "routeTable"`<br>`OperationNameValue contains "routes/"`<br>`OperationNameValue contains "subnets"`<br>`OperationNameValue contains "virtualNetworkGateway"` | - | 1 | - | - | **1** |
-| `ActivityStatusValue == "Success"`<br>`ActivitySubstatusValue in "Created,OK"`<br>`OperationName in "Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,Reset user password,Update user"`<br>`OperationName !contains "external"`<br>`OperationName !contains "invite"`<br>`OperationName !contains "licnense"`<br>`OperationName contains "group"`<br>`OperationName contains "member"`<br>`OperationName contains "principal"`<br>`OperationName contains "role"`<br>`OperationName contains "user"`<br>`OperationNameValue contains "Microsoft.Network/loadBalancers/"`<br>`OperationNameValue contains "Network"`<br>`ResourceProviderValue in "MICROSOFT.CONTAINERSERVICE,MICROSOFT.LOGIC"` | - | 1 | - | - | **1** |
-| `ActivityStatus in "Accepted,Succeeded"`<br>`ActivitySubstatusValue in "Created,OK"`<br>`OperationName in "Add member to role,Add user,Consent to application,Create Deployment,Create or Update Virtual Machine,Create role assignment,List Storage Account Keys,Reset user password,Update user"`<br>`OperationName in "Set domain authentication,Set federation settings on domain,Sign-in activity"`<br>`OperationName != "Consent to application"`<br>`OperationName contains "Create"`<br>`OperationName contains "Delete"`<br>`OperationName contains "Update"`<br>`OperationName contains "delet"`<br>`OperationName contains "delete"`<br>`OperationName contains "remove"`<br>`OperationName has "Create"`<br>`OperationName has_any "Create,Update"`<br>`OperationName has_any "Ip,Security Rule"` | - | 1 | - | - | **1** |
-| `ActivityStatusValue in "Succeeded,Success"`<br>`OperationName contains "Delete"`<br>`OperationName contains "PIM"`<br>`OperationName contains "Remove"`<br>`OperationNameValue contains "cluster"`<br>`OperationNameValue contains "insights"`<br>`OperationNameValue contains "storage"`<br>`OperationNameValue startswith "Microsoft.Logic"` | - | 1 | - | - | **1** |
 | `OperationName == "Consent to application"`<br>`OperationName == "Disable Strong Authentication"`<br>`OperationName contains "password"` | - | 1 | - | - | **1** |
-| `ActivityStatusValue in "Succeeded,Success"`<br>`OperationName in "Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,AzureFirewallThreatIntelLog,NetworkSecurityGroupEvents,Reset user password,Update user"`<br>`OperationName contains "PIM"`<br>`OperationNameValue startswith "Microsoft.Logic"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **48** | **1** | **0** | **49** |
+| `OperationNameValue has_any "write"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **67** | **1** | **0** | **68** |
 
 ### ActivityStatus
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Succeeded` | - | 3 | - | - | **3** |
-| `Accepted` | - | 1 | - | - | **1** |
+| `Succeeded` | - | 4 | - | - | **4** |
+| `Accepted` | - | 2 | - | - | **2** |
 
 ### ActivityStatusValue
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Succeeded` | - | 8 | - | - | **8** |
-| `Success` | - | 7 | - | - | **7** |
-| `startswith Accept` | - | 2 | - | - | **2** |
+| `Success` | - | 11 | - | - | **11** |
+| `Succeeded` | - | 11 | - | - | **11** |
+| `startswith Accept` | - | 4 | - | - | **4** |
 | `has_any Succeeded` | - | 2 | - | - | **2** |
 | `has_any Success` | - | 1 | - | - | **1** |
 | `Accepted` | - | 1 | - | - | **1** |
@@ -581,8 +686,8 @@ References by type: 0 connectors, 48 content items, 1 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Created` | - | 7 | - | - | **7** |
-| `OK` | - | 6 | - | - | **6** |
+| `Created` | - | 9 | - | - | **9** |
+| `OK` | - | 8 | - | - | **8** |
 | `Accepted` | - | 2 | - | - | **2** |
 
 ### Authorization
@@ -602,53 +707,72 @@ References by type: 0 connectors, 48 content items, 1 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Administrative` | - | 7 | 1 | - | **8** |
-| `Security` | - | 1 | - | - | **1** |
-| `ServiceHealth` | - | 1 | - | - | **1** |
+| `Administrative` | - | 11 | 1 | - | **12** |
+| `Security` | - | 2 | - | - | **2** |
+| `ServiceHealth` | - | 2 | - | - | **2** |
 
 ### Level
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Error` | - | 2 | - | - | **2** |
-| `Warning` | - | 2 | - | - | **2** |
-| `Informational` | - | 1 | - | - | **1** |
-| `Information` | - | 1 | - | - | **1** |
+| `Error` | - | 4 | - | - | **4** |
+| `Warning` | - | 4 | - | - | **4** |
+| `Informational` | - | 2 | - | - | **2** |
+| `Information` | - | 2 | - | - | **2** |
 
 ### OperationName
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Add member to role` | - | 5 | - | - | **5** |
-| `Add user` | - | 5 | - | - | **5** |
-| `Reset user password` | - | 5 | - | - | **5** |
-| `Update user` | - | 5 | - | - | **5** |
-| `contains PIM` | - | 5 | - | - | **5** |
-| `contains delete` | - | 3 | - | - | **3** |
-| `contains remove` | - | 3 | - | - | **3** |
-| `AzureFirewallIDSLog` | - | 3 | - | - | **3** |
-| `NetworkSecurityGroupEvents` | - | 3 | - | - | **3** |
-| `contains Delete` | - | 3 | - | - | **3** |
-| `Consent to application` | - | 3 | - | - | **3** |
-| `Create role assignment` | - | 2 | - | - | **2** |
+| `Add member to role` | - | 9 | - | - | **9** |
+| `Add user` | - | 9 | - | - | **9** |
+| `Reset user password` | - | 9 | - | - | **9** |
+| `Update user` | - | 9 | - | - | **9** |
+| `contains PIM` | - | 9 | - | - | **9** |
+| `contains Delete` | - | 6 | - | - | **6** |
+| `AzureFirewallIDSLog` | - | 5 | - | - | **5** |
+| `NetworkSecurityGroupEvents` | - | 5 | - | - | **5** |
+| `contains delete` | - | 4 | - | - | **4** |
+| `contains remove` | - | 4 | - | - | **4** |
+| `contains Create` | - | 4 | - | - | **4** |
+| `contains Remove` | - | 4 | - | - | **4** |
+| `contains Update` | - | 4 | - | - | **4** |
+| `Consent to application` | - | 4 | - | - | **4** |
+| `ApplicationGatewayFirewall` | - | 4 | - | - | **4** |
+| `Create role assignment` | - | 3 | - | - | **3** |
+| `Set domain authentication` | - | 3 | - | - | **3** |
+| `Set federation settings on domain` | - | 3 | - | - | **3** |
+| `contains Add` | - | 2 | - | - | **2** |
+| `contains Audit` | - | 2 | - | - | **2** |
+| `contains Change` | - | 2 | - | - | **2** |
+| `contains Log` | - | 2 | - | - | **2** |
+| `contains Monitor` | - | 2 | - | - | **2** |
+| `contains Write` | - | 2 | - | - | **2** |
+| `contains reset` | - | 2 | - | - | **2** |
+| `!contains external` | - | 2 | - | - | **2** |
+| `!contains invite` | - | 2 | - | - | **2** |
+| `!contains licnense` | - | 2 | - | - | **2** |
+| `contains group` | - | 2 | - | - | **2** |
+| `contains member` | - | 2 | - | - | **2** |
+| `contains principal` | - | 2 | - | - | **2** |
+| `contains role` | - | 2 | - | - | **2** |
+| `contains user` | - | 2 | - | - | **2** |
+| `Create Deployment` | - | 2 | - | - | **2** |
+| `Create or Update Virtual Machine` | - | 2 | - | - | **2** |
+| `List Storage Account Keys` | - | 2 | - | - | **2** |
+| `Sign-in activity` | - | 2 | - | - | **2** |
+| `!= Consent to application` | - | 2 | - | - | **2** |
+| `contains delet` | - | 2 | - | - | **2** |
 | `has Create` | - | 2 | - | - | **2** |
-| `contains Create` | - | 2 | - | - | **2** |
-| `contains Remove` | - | 2 | - | - | **2** |
-| `contains Update` | - | 2 | - | - | **2** |
-| `Set domain authentication` | - | 2 | - | - | **2** |
-| `Set federation settings on domain` | - | 2 | - | - | **2** |
-| `ApplicationGatewayFirewall` | - | 2 | - | - | **2** |
+| `has_any Create` | - | 2 | - | - | **2** |
+| `has_any Update` | - | 2 | - | - | **2** |
+| `has_any Ip` | - | 2 | - | - | **2** |
+| `has_any Security Rule` | - | 2 | - | - | **2** |
+| `AzureFirewallThreatIntelLog` | - | 2 | - | - | **2** |
 | `Create or Update Virtual Machine Extension` | - | 1 | - | - | **1** |
 | `contains create` | - | 1 | - | - | **1** |
 | `contains lockbox` | - | 1 | - | - | **1** |
 | `contains update` | - | 1 | - | - | **1** |
-| `contains Add` | - | 1 | - | - | **1** |
-| `contains Audit` | - | 1 | - | - | **1** |
-| `contains Change` | - | 1 | - | - | **1** |
-| `contains Log` | - | 1 | - | - | **1** |
-| `contains Monitor` | - | 1 | - | - | **1** |
-| `contains Write` | - | 1 | - | - | **1** |
-| `contains reset` | - | 1 | - | - | **1** |
 | `Add app role assignment to service principal` | - | 1 | - | - | **1** |
 | `Add delegated permission grant` | - | 1 | - | - | **1** |
 | `Add service principal credentials` | - | 1 | - | - | **1** |
@@ -669,57 +793,44 @@ References by type: 0 connectors, 48 content items, 1 ASIM parsers, 0 other pars
 | `has_any daemonsets` | - | 1 | - | - | **1** |
 | `has_any cronjobs/create` | - | 1 | - | - | **1** |
 | `has_any daemonsets/create` | - | 1 | - | - | **1** |
-| `!contains external` | - | 1 | - | - | **1** |
-| `!contains invite` | - | 1 | - | - | **1** |
-| `!contains licnense` | - | 1 | - | - | **1** |
-| `contains group` | - | 1 | - | - | **1** |
-| `contains member` | - | 1 | - | - | **1** |
-| `contains principal` | - | 1 | - | - | **1** |
-| `contains role` | - | 1 | - | - | **1** |
-| `contains user` | - | 1 | - | - | **1** |
-| `Create Deployment` | - | 1 | - | - | **1** |
-| `Create or Update Virtual Machine` | - | 1 | - | - | **1** |
-| `List Storage Account Keys` | - | 1 | - | - | **1** |
-| `Sign-in activity` | - | 1 | - | - | **1** |
-| `!= Consent to application` | - | 1 | - | - | **1** |
-| `contains delet` | - | 1 | - | - | **1** |
-| `has_any Create` | - | 1 | - | - | **1** |
-| `has_any Update` | - | 1 | - | - | **1** |
-| `has_any Ip` | - | 1 | - | - | **1** |
-| `has_any Security Rule` | - | 1 | - | - | **1** |
 | `Disable Strong Authentication` | - | 1 | - | - | **1** |
 | `contains password` | - | 1 | - | - | **1** |
-| `AzureFirewallThreatIntelLog` | - | 1 | - | - | **1** |
 
 ### OperationNameValue
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `startswith Microsoft.Logic` | - | 3 | - | - | **3** |
-| `Microsoft.ADHybridHealthService/services/servicemembers/action` | - | 2 | - | - | **2** |
-| `!contains MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE` | - | 2 | - | - | **2** |
-| `contains write` | - | 2 | - | - | **2** |
-| `Microsoft.Storage/storageAccounts/listKeys/action` | - | 2 | - | - | **2** |
-| `endswith delete` | - | 2 | - | - | **2** |
+| `startswith Microsoft.Logic` | - | 5 | - | - | **5** |
+| `Microsoft.ADHybridHealthService/services/servicemembers/action` | - | 4 | - | - | **4** |
+| `!contains MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE` | - | 3 | - | - | **3** |
+| `contains write` | - | 3 | - | - | **3** |
+| `Microsoft.Storage/storageAccounts/listKeys/action` | - | 3 | - | - | **3** |
+| `endswith delete` | - | 3 | - | - | **3** |
+| `Microsoft.ADHybridHealthService/services/delete` | - | 2 | - | - | **2** |
+| `Microsoft.Storage/storageAccounts/write` | - | 2 | - | - | **2** |
+| `Microsoft.Subscription/updateTenant/action` | - | 2 | - | - | **2** |
 | `MICROSOFT.COMPUTE/VIRTUALMACHINES/RUNCOMMAND/ACTION` | - | 2 | - | - | **2** |
+| `contains Microsoft.SecurityInsights/dataConnectors/` | - | 2 | - | - | **2** |
+| `microsoft.resources/deployments/write` | - | 2 | - | - | **2** |
 | `Microsoft.Compute/virtualMachines/runCommand/action` | - | 2 | - | - | **2** |
-| `Microsoft.ADHybridHealthService/services/delete` | - | 1 | - | - | **1** |
-| `Microsoft.Storage/storageAccounts/write` | - | 1 | - | - | **1** |
-| `Microsoft.Subscription/updateTenant/action` | - | 1 | - | - | **1** |
-| `contains Microsoft.SecurityInsights/dataConnectors/` | - | 1 | - | - | **1** |
+| `contains Insights` | - | 2 | - | - | **2** |
+| `contains Microsoft.Network/loadBalancers/` | - | 2 | - | - | **2** |
+| `contains Network` | - | 2 | - | - | **2** |
+| `contains cluster` | - | 2 | - | - | **2** |
+| `contains insights` | - | 2 | - | - | **2** |
+| `contains storage` | - | 2 | - | - | **2** |
 | `MICROSOFT.INSIGHTS/DIAGNOSTICSETTINGS/DELETE` | - | 1 | - | - | **1** |
 | `!= MICROSOFT.INSIGHTS/DIAGNOSTICSETTINGS/DELETE` | - | 1 | - | - | **1** |
 | `endswith /DELETE` | - | 1 | - | - | **1** |
 | `has_any /workspaces/computes/delete` | - | 1 | - | - | **1** |
+| `microsoft.compute/virtualmachines/write` | - | 1 | - | - | **1** |
 | `microsoft.storage/storageaccounts/listkeys/action` | - | 1 | - | - | **1** |
 | `microsoft.compute/virtualMachines/write` | - | 1 | - | - | **1** |
-| `microsoft.resources/deployments/write` | - | 1 | - | - | **1** |
 | `endswith write` | - | 1 | - | - | **1** |
 | `has_any ipfilterrules` | - | 1 | - | - | **1** |
 | `!= Microsoft.Storage/storageAccounts/listKeys/action` | - | 1 | - | - | **1** |
 | `contains recovery` | - | 1 | - | - | **1** |
 | `startswith Microsoft.KeyVault` | - | 1 | - | - | **1** |
-| `contains Insights` | - | 1 | - | - | **1** |
 | `Microsoft.Authorization/roleAssignments/delete` | - | 1 | - | - | **1** |
 | `contains WebApplicationFirewall` | - | 1 | - | - | **1** |
 | `contains azureFirewall` | - | 1 | - | - | **1** |
@@ -730,40 +841,42 @@ References by type: 0 connectors, 48 content items, 1 ASIM parsers, 0 other pars
 | `contains routes/` | - | 1 | - | - | **1** |
 | `contains subnets` | - | 1 | - | - | **1** |
 | `contains virtualNetworkGateway` | - | 1 | - | - | **1** |
-| `contains Microsoft.Network/loadBalancers/` | - | 1 | - | - | **1** |
-| `contains Network` | - | 1 | - | - | **1** |
-| `contains cluster` | - | 1 | - | - | **1** |
-| `contains insights` | - | 1 | - | - | **1** |
-| `contains storage` | - | 1 | - | - | **1** |
+| `has_any write` | - | 1 | - | - | **1** |
 
 ### Properties
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has vmSize` | - | 2 | - | - | **2** |
+| `has vmSize` | - | 4 | - | - | **4** |
 | `contains publicipaddress` | - | 1 | - | - | **1** |
 
 ### ResourceGroup
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has cloud-shell` | - | 1 | - | - | **1** |
+| `has cloud-shell` | - | 2 | - | - | **2** |
 | `has cloud-shell-storage` | - | 1 | - | - | **1** |
+
+### ResourceId
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `has AdFederationService` | - | 1 | - | - | **1** |
 
 ### ResourceProviderValue
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Microsoft.ADHybridHealthService` | - | 4 | - | - | **4** |
-| `MICROSOFT.MACHINELEARNINGSERVICES` | - | 2 | - | - | **2** |
-| `MICROSOFT.CONTAINERSERVICE` | - | 1 | - | - | **1** |
-| `MICROSOFT.LOGIC` | - | 1 | - | - | **1** |
+| `Microsoft.ADHybridHealthService` | - | 8 | - | - | **8** |
+| `MICROSOFT.MACHINELEARNINGSERVICES` | - | 3 | - | - | **3** |
+| `MICROSOFT.CONTAINERSERVICE` | - | 2 | - | - | **2** |
+| `MICROSOFT.LOGIC` | - | 2 | - | - | **2** |
 
 ### _ResourceId
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has AdFederationService` | - | 4 | - | - | **4** |
+| `has AdFederationService` | - | 7 | - | - | **7** |
 
 ---
 

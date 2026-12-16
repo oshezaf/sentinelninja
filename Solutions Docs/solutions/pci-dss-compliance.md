@@ -37,15 +37,16 @@ This solution may contain other components such as analytics rules, workbooks, h
 
 ## Tables Used
 
-This solution queries **5 table(s)** from its content items:
+This solution queries **6 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Workbooks |
-| [`Event`](../tables/event.md) | Workbooks |
-| [`Heartbeat`](../tables/heartbeat.md) | Workbooks |
-| [`SecurityEvent`](../tables/securityevent.md) | Workbooks |
-| [`Syslog`](../tables/syslog.md) | Workbooks |
+| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Defender Workbook, Workbooks |
+| [`AzureMetrics`](../tables/azuremetrics.md) | Defender Workbook, Workbooks |
+| [`Event`](../tables/event.md) | Defender Workbook, Workbooks |
+| [`Heartbeat`](../tables/heartbeat.md) | Defender Workbook, Workbooks |
+| [`SecurityEvent`](../tables/securityevent.md) | Defender Workbook, Workbooks |
+| [`Syslog`](../tables/syslog.md) | Defender Workbook, Workbooks |
 
 ### Internal Tables
 
@@ -53,22 +54,29 @@ The following **2 table(s)** are used internally by this solution's content item
 
 | Table | Used By Content |
 |-------|----------------|
-| [`Anomalies`](../tables/anomalies.md) | Workbooks |
-| [`Watchlist`](../tables/watchlist.md) | Workbooks |
+| [`Anomalies`](../tables/anomalies.md) | Defender Workbook, Workbooks |
+| [`Watchlist`](../tables/watchlist.md) | Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **1 content item(s)**:
+This solution includes **2 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
-| [PCIDSSCompliance](../content/pci-dss-compliance-pcidsscompliance-b201eb3d.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`Event`](../tables/event.md)<br>[`Heartbeat`](../tables/heartbeat.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`Syslog`](../tables/syslog.md)<br>*Internal use:*<br>[`Anomalies`](../tables/anomalies.md)<br>[`Watchlist`](../tables/watchlist.md) |
+| [PCIDSSCompliance](../content/pci-dss-compliance-pcidsscompliance-b201eb3d.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`AzureMetrics`](../tables/azuremetrics.md)<br>[`Event`](../tables/event.md)<br>[`Heartbeat`](../tables/heartbeat.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`Syslog`](../tables/syslog.md)<br>*Internal use:*<br>[`Anomalies`](../tables/anomalies.md)<br>[`Watchlist`](../tables/watchlist.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [PCI DSS Compliance](../content/pci-dss-compliance-pci-dss-compliance-741b5044-a5e9-5460-b64c-697e2d9be3b0-bdc175fa.md) | - | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)*<br>[`AzureMetrics`](../tables/azuremetrics.md) *(read)*<br>[`Event`](../tables/event.md) *(read)*<br>[`Heartbeat`](../tables/heartbeat.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`Syslog`](../tables/syslog.md) *(read)*<br>*Internal use:*<br>[`Anomalies`](../tables/anomalies.md) *(read)*<br>[`Watchlist`](../tables/watchlist.md) *(read)* |
 
 ## Release Notes
 

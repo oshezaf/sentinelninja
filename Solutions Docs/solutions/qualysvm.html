@@ -108,17 +108,17 @@
 <tr>
   <td><a href="../tables/qualyshostdetectionv2-cl.html"><code>QualysHostDetectionV2_CL</code></a> 🔶</td>
   <td><a href="../connectors/qualysvulnerabilitymanagement.html">[DEPRECATED] Qualys Vulnerability Management</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/qualyshostdetectionv3-cl.html"><code>QualysHostDetectionV3_CL</code></a></td>
   <td><a href="../connectors/qualysvmlogsccpdefinition.html">Qualys Vulnerability Management (via Codeless Connector Framework)</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/qualyshostdetection-cl.html"><code>QualysHostDetection_CL</code></a> 🔶</td>
   <td><a href="../connectors/qualysvulnerabilitymanagement.html">[DEPRECATED] Qualys Vulnerability Management</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
 </tr>
 </tbody>
 </table>
@@ -126,7 +126,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>8 content item(s)</strong>:</p>
+<p>This solution includes <strong>11 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -144,7 +144,15 @@
   <td style="text-align:left">2</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">2</td>
+</tr>
+<tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -178,6 +186,28 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/qualysvm-high-number-of-urgent-vulnerabilities-detected-xdr-3edb7215-250b-40c0-8b46-79093949242d-be7d302a.html">High Number of Urgent Vulnerabilities Detected</a></td>
+  <td style="text-align:left">'This creates an incident when a host has a high number of urgent, severity 5, vulnerabilities detec...</td>
+  <td style="text-align:left"><a href="../tables/qualyshostdetectionv2-cl.html"><code>QualysHostDetectionV2_CL</code></a> <em>(read)</em><br><a href="../tables/qualyshostdetectionv3-cl.html"><code>QualysHostDetectionV3_CL</code></a> <em>(read)</em><br><a href="../tables/qualyshostdetection-cl.html"><code>QualysHostDetection_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/qualysvm-new-high-severity-vulnerability-detected-across-multiple-hosts-xdr-6116dc19-475a-4148-84b2-efe89c073e27-3437947c.html">New High Severity Vulnerability Detected Across Multiple Hosts</a></td>
+  <td style="text-align:left">'This creates an incident when a new high severity vulnerability is detected across multiple hosts'</td>
+  <td style="text-align:left"><a href="../tables/qualyshostdetectionv2-cl.html"><code>QualysHostDetectionV2_CL</code></a> <em>(read)</em><br><a href="../tables/qualyshostdetectionv3-cl.html"><code>QualysHostDetectionV3_CL</code></a> <em>(read)</em><br><a href="../tables/qualyshostdetection-cl.html"><code>QualysHostDetection_CL</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="workbooks">Workbooks</h3>
 <table>
 <thead>
@@ -190,6 +220,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/qualysvm-qualysvmv2-0981091b.html">QualysVMv2</a></td>
   <td style="text-align:left"><a href="../tables/qualyshostdetectionv2-cl.html"><code>QualysHostDetectionV2_CL</code></a><br><a href="../tables/qualyshostdetectionv3-cl.html"><code>QualysHostDetectionV3_CL</code></a><br><a href="../tables/qualyshostdetection-cl.html"><code>QualysHostDetection_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/qualysvm-qualys-vulnerability-management-79ea68a3-5281-5214-b75b-fa80030a85cb-486219c2.html">Qualys Vulnerability Management</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/qualyshostdetectionv2-cl.html"><code>QualysHostDetectionV2_CL</code></a> <em>(read)</em><br><a href="../tables/qualyshostdetectionv3-cl.html"><code>QualysHostDetectionV3_CL</code></a> <em>(read)</em><br><a href="../tables/qualyshostdetection-cl.html"><code>QualysHostDetection_CL</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

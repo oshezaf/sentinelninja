@@ -12,6 +12,17 @@
 | **Solution** | [PCI DSS Compliance](../solutions/pci-dss-compliance.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/PCI%20DSS%20Compliance/Workbooks/PCIDSSCompliance.json) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:
@@ -20,6 +31,7 @@ This content item queries data from the following tables:
 |:------|:-------------|:---------------:|:-------------:|:---------:|
 | [`Anomalies`](../tables/anomalies.md) |  | ✓ | ✓ | ✓ |
 | [`AzureDiagnostics`](../tables/azurediagnostics.md) 🔶 |  | ✗ | ✗ | ✗ |
+| [`AzureMetrics`](../tables/azuremetrics.md) | `MetricName == "DataProcessed"` | ✗ | ✗ | ✗ |
 | [`Event`](../tables/event.md) |  | ✓ | ✓ | ✗ |
 | [`Heartbeat`](../tables/heartbeat.md) |  | ✗ | ✗ | ✗ |
 | [`SecurityEvent`](../tables/securityevent.md) | `Activity has "privileged"`<br>`Activity has_any "An account failed to log on"`<br>`SubjectUserName !has "$"` | ✓ | ✓ | ✓ |

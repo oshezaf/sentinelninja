@@ -47,16 +47,17 @@ This solution uses **2 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`Event`](../tables/event.md) | - | Analytics |
-| [`WindowsEvent`](../tables/windowsevent.md) | [Windows Forwarded Events](../connectors/windowsforwardedevents.md) | Analytics |
+| [`Event`](../tables/event.md) | - | Analytics, Custom Detection |
+| [`WindowsEvent`](../tables/windowsevent.md) | [Windows Forwarded Events](../connectors/windowsforwardedevents.md) | Analytics, Custom Detection |
 
 ## Content Items
 
-This solution includes **4 content item(s)**:
+This solution includes **8 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 4 |
+| Custom Detection | 4 |
 
 ### Analytic Rules
 
@@ -66,6 +67,15 @@ This solution includes **4 content item(s)**:
 | [Chia_Crypto_Mining IOC - June 2021](../content/windows-forwarded-events-chia-crypto-mining-ioc-june-2021-4d173248-439b-4741-8b37-f63ad0c896ae-e48dccbd.md) | Low | Impact | [`WindowsEvent`](../tables/windowsevent.md) |
 | [Progress MOVEIt File transfer above threshold](../content/windows-forwarded-events-progress-moveit-file-transfer-above-threshold-9bd18b63-f1ca-4375-95db-39fda00bfe20-ab42fd6b.md) | Medium | Exfiltration | [`Event`](../tables/event.md) |
 | [Progress MOVEIt File transfer folder count above threshold](../content/windows-forwarded-events-progress-moveit-file-transfer-folder-count-above-threshold-26a993ca-0a96-45a0-8405-05a210fb98f8-c970d686.md) | Medium | Exfiltration | [`Event`](../tables/event.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Caramel Tsunami Actor IOC - July 2021](../content/windows-forwarded-events-caramel-tsunami-actor-ioc-july-2021-xdr-066395ac-ef91-4993-8bf6-25c61ab0ca5a-49cd4309.md) | 'Identifies a match across IOC's related to an actor tracked by Microsoft as Caramel Tsunami' | [`WindowsEvent`](../tables/windowsevent.md) *(read)* |
+| [Chia_Crypto_Mining IOC - June 2021](../content/windows-forwarded-events-chia-crypto-mining-ioc-june-2021-xdr-4d173248-439b-4741-8b37-f63ad0c896ae-b78373b8.md) | 'Identifies a match across IOC's related to Chia cryptocurrency farming/plotting activity' | [`WindowsEvent`](../tables/windowsevent.md) *(read)* |
+| [Progress MOVEIt File transfer above threshold](../content/windows-forwarded-events-progress-moveit-file-transfer-above-threshold-xdr-9bd18b63-f1ca-4375-95db-39fda00bfe20-ef2b446e.md) | 'Identifies Progress MOVEIt File Transfers above certain threshold in a 15min time period. Please no... | [`Event`](../tables/event.md) *(read)* |
+| [Progress MOVEIt File transfer folder count above threshold](../content/windows-forwarded-events-progress-moveit-file-transfer-folder-count-above-threshold-xdr-26a993ca-0a96-45a0-8405-05a210fb98f8-746396ed.md) | 'Identifies Progress MOVEIt File Transfers with distinct folder count above certain threshold in a 1... | [`Event`](../tables/event.md) *(read)* |
 
 ## Release Notes
 

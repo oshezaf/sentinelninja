@@ -13,10 +13,10 @@
 | **Parser Name** | `ASimAuditEvent` (parameter-less) · `imAuditEvent` (filtering) |
 | **Built-in Parser** | `_ASim_AuditEvent` (parameter-less) · `_Im_AuditEvent` (filtering) |
 | **Schema** | AuditEvent |
-| **Schema Version** | 0.1.0 |
+| **Schema Version** | 1.0.0 |
 | **Parser Type** | 📦 Union (schema-level) |
-| **Parser Version** | 0.1.14 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEvent.md)) |
-| **Last Updated** | Oct 30, 2026 |
+| **Parser Version** | 0.1.15 ([version history](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/ASimAuditEvent/CHANGELOG/ASimAuditEvent.md)) |
+| **Last Updated** | Dec 03, 2026 |
 | **Source File** | [Parsers\ASimAuditEvent\Parsers\ASimAuditEvent.yaml](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimAuditEvent/Parsers/ASimAuditEvent.yaml) |
 
 ## Description

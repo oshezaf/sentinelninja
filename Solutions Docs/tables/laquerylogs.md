@@ -83,7 +83,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (19)
+## Content Items Using This Table (21)
 
 ### Analytic Rules (1)
 
@@ -140,25 +140,39 @@ This table is used by the following solutions:
 | [WorkspaceAuditing](../content/github-only-workspaceauditing-b4e840dd.md) | `ResponseCode != "200"` |
 | [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) |  |
 
+### Defender Workbooks (2)
+
+**In solution [DPDP Compliance](../solutions/dpdp-compliance.md):** `RequestClientApp != "Sentinel-General"`
+
+| Content Item |
+|:-------------|
+| [Digital Personal Data Protection (DPDP) Compliance (Preview)](../content/dpdp-compliance-digital-personal-data-protection-dpdp-compliance-preview-0cdcebee-a4a4-5aa2-b643-48c9265b188c-80160709.md) |
+
+**In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):** `RequestClientApp != "Sentinel-General"`
+
+| Content Item |
+|:-------------|
+| [GDPR Compliance And Data Security (Preview)](../content/gdpr-compliance-&-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.md) |
+
 ## Resource Types
 
 This table collects data from the following Azure resource types:
 
 - `microsoft.operationalinsights/workspaces`
 
-## Selection Criteria Summary (6 criteria, 9 total references)
+## Selection Criteria Summary (6 criteria, 11 total references)
 
-References by type: 0 connectors, 9 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 11 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `RequestClientApp != "Sentinel-General"` | - | 3 | - | - | **3** |
+| `RequestClientApp != "Sentinel-General"` | - | 5 | - | - | **5** |
 | `QueryText has_any "_GetWatchlist("` | - | 2 | - | - | **2** |
 | `ResponseRowCount == "10001"` | - | 1 | - | - | **1** |
 | `ResponseCode == "200"` | - | 1 | - | - | **1** |
 | `AADEmail !contains "@"`<br>`RequestClientApp != "AppAnalytics"`<br>`ResponseCode == "200"` | - | 1 | - | - | **1** |
 | `ResponseCode != "200"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **9** | **0** | **0** | **9** |
+| **Total** | **0** | **11** | **0** | **0** | **11** |
 
 ### AADEmail
 
@@ -176,7 +190,7 @@ References by type: 0 connectors, 9 content items, 0 ASIM parsers, 0 other parse
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!= Sentinel-General` | - | 3 | - | - | **3** |
+| `!= Sentinel-General` | - | 5 | - | - | **5** |
 | `!= AppAnalytics` | - | 1 | - | - | **1** |
 
 ### ResponseCode

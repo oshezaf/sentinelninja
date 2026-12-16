@@ -380,7 +380,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (179)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (189)</h2>
 <h3 id="analytic-rules">Analytic Rules (25)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong> <code>ActionType == &quot;InboundConnectionAccepted&quot;</code></p>
 <table>
@@ -582,6 +582,62 @@
 </tr>
 </tbody>
 </table>
+<h3 id="defender-custom-detections">Defender Custom Detections (6)</h3>
+<p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong> <code>ActionType == &quot;InboundConnectionAccepted&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/apache-log4j-vulnerability-detection-log4j-vulnerability-exploit-aka-log4shell-ip-ioc-xdr-6e575295-a7e6-464c-8192-3e1d8fd6a990-b5d666e2.html">Log4j vulnerability exploit aka Log4Shell IP IOC</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/threat-intelligence-new.html">Threat Intelligence (NEW)</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/threat-intelligence-new-ti-map-domain-entity-to-devicenetworkevents-xdr-1546f3b3-de8a-4e62-bfea-815422154981-d8223856.html">TI Map Domain Entity to DeviceNetworkEvents</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/threat-intelligence-new-ti-map-ip-entity-to-devicenetworkevents-xdr-2474343c-9135-42ec-9c40-a1bace43da5c-bc26289e.html">TI Map IP Entity to DeviceNetworkEvents</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/threat-intelligence-new-ti-map-url-entity-to-devicenetworkevents-xdr-4f0356b2-d344-4c19-9375-31b9575d80cb-3851f63a.html">TI Map URL Entity to DeviceNetworkEvents</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/zinc-open-source.html">Zinc Open Source</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/zinc-open-source-zinc-actor-iocs-files-october-2022-xdr-9a7f6651-801b-491c-a548-8b454b356eaa-27ea97c7.html">Zinc Actor IOCs files - October 2022</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/zinc-open-source-%5Bdeprecated%5D-zinc-actor-iocs-domains-hashes-ips-and-useragent-october-2022-xdr-95543d6d-f00d-4193-a63f-4edeefb7ec36-12104365.html">[Deprecated] - Zinc Actor IOCs domains hashes IPs and useragent - October 2022</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries (143)</h3>
 <p><strong>In solution <a href="../solutions/apache-log4j-vulnerability-detection.html">Apache Log4j Vulnerability Detection</a>:</strong></p>
 <table>
@@ -750,7 +806,7 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-baseline-comparison-4d17ae75-87e8-4272-9aec-16448b1430bc-6e7e6931.html">Baseline Comparison</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;PowerShellCommand&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-cve-2022-22965-network-activity-98b496c6-da2e-4b03-8e38-c038b2e3062d-1a14d783.html">CVE-2022-22965 Network Activity</a></td>
@@ -814,7 +870,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-file-copy-and-execution-a27d5cb6-c533-4a81-9d11-d5c0ed257bc7-20375a6a.html">File Copy and Execution</a></td>
-  <td style="text-align:left"><code>LocalPort == &quot;445&quot;</code></td>
+  <td style="text-align:left"><code>ActionType in &quot;FileCreated,FileModified&quot;</code><br><code>LocalPort == &quot;445&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-file-footprint-1-1f80f1cf-97e1-4fb8-ad5a-e573fac7b9e3-599349e2.html">File footprint (1)</a></td>
@@ -1102,7 +1158,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-roasting-17a34f6c-b3ba-42a0-810a-1746281e672d-a36a08fa.html">Roasting</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType == &quot;LDAP query&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-rundll-suspicious-network-connection-d0831db3-009f-40bb-9f82-c66b1f9674cd-46ab6288.html">RunDLL Suspicious Network Connection</a></td>
@@ -1150,7 +1206,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-detect-impacket-dcomexec-3069ee4c-68a2-4512-9048-4751bc0fbac2-d07da8d4.html">detect-impacket-dcomexec</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType == &quot;InboundConnectionAccepted&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-detect-impacket-wmiexec-e5c65f1f-2bf8-4b42-af8b-1f6adfeda0cc-f0a94abb.html">detect-impacket-wmiexec</a></td>
@@ -1334,7 +1390,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-exchangecompromisehunting-4fe3c3f0.html">ExchangeCompromiseHunting</a></td>
-  <td style="text-align:left"><code>InitiatingProcessFileName has_any &quot;umworkerprocess.exe&quot;</code><br><code>InitiatingProcessSHA256 == &quot;256&quot;</code></td>
+  <td style="text-align:left"><code>ActionType == &quot;FileCreated&quot;</code><br><code>InitiatingProcessFileName has_any &quot;umworkerprocess.exe&quot;</code><br><code>InitiatingProcessSHA256 == &quot;256&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-microsoftdefenderforendpoint-ac005534.html">MicrosoftDefenderForEndPoint</a></td>
@@ -1346,6 +1402,65 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-solarwindspostcompromisehunting-09062974.html">SolarWindsPostCompromiseHunting</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbooks">Defender Workbooks (4)</h3>
+<p><strong>In solution <a href="../solutions/dora-compliance.html">DORA Compliance</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dora-compliance-dora-compliance-workbook-preview-ee40cbe9-c36a-5a73-80a2-5dadefae5d03-93d521be.html">DORA Compliance Workbook (Preview)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/hipaa-compliance.html">HIPAA Compliance</a>:</strong> <code>ActionType == &quot;ConnectionSuccess&quot;</code></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/hipaa-compliance-hipaa-compliance-workbook-preview-30cac020-0a57-5d5b-abeb-282bc1b66a9d-2108bec2.html">HIPAA Compliance Workbook (Preview)</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.html">MaturityModelForEventLogManagementM2131</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-defender-xdr-microsoft-defender-for-endpoint-05a7425a-fcda-5e24-823d-f8c9dd7a6215-c59c2033.html">Microsoft Defender For EndPoint</a></td>
   <td style="text-align:left"></td>
 </tr>
 </tbody>
@@ -1385,8 +1500,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (97 criteria, 114 total references)</h2>
-<p>References by type: 0 connectors, 113 content items, 1 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (98 criteria, 117 total references)</h2>
+<p>References by type: 0 connectors, 116 content items, 1 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -1416,6 +1531,22 @@
   <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>ActionType == &quot;InboundConnectionAccepted&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActionType == &quot;ConnectionSuccess&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>InitiatingProcessFileName has &quot;curl&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
@@ -1432,36 +1563,12 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType == &quot;ConnectionSuccess&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>InitiatingProcessCommandLine has &quot;rundll32.exe&quot;</code><br><code>InitiatingProcessFileName == &quot;rundll32.exe&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>LocalPort == &quot;445&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ActionType == &quot;InboundConnectionAccepted&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>InitiatingProcessCommandLine == &quot;\&quot;</code><br><code>InitiatingProcessFileName in &quot;InstallUtil.exe,RegAsm.exe,RegSvcs.exe&quot;</code><br><code>InitiatingProcessParentFileName endswith &quot;powershell.exe&quot;</code><br><code>InitiatingProcessParentFileName endswith &quot;powershell_ise.exe&quot;</code><br><code>InitiatingProcessParentFileName endswith &quot;pwsh.exe&quot;</code></td>
@@ -1584,7 +1691,23 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>ActionType == &quot;LDAP query&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>InitiatingProcessId !in &quot;0,4&quot;</code><br><code>RemotePort == &quot;445&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActionType in &quot;FileCreated,FileModified&quot;</code><br><code>LocalPort == &quot;445&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1608,7 +1731,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType == &quot;ConnectionSuccess&quot;</code><br><code>Protocol == &quot;Tcp&quot;</code><br><code>RemotePort == &quot;443&quot;</code></td>
+  <td style="text-align:left"><code>LocalPort == &quot;445&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1616,7 +1739,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType == &quot;PowerShellCommand&quot;</code></td>
+  <td style="text-align:left"><code>ActionType == &quot;ConnectionSuccess&quot;</code><br><code>Protocol == &quot;Tcp&quot;</code><br><code>RemotePort == &quot;443&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2178,10 +2301,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>113</strong></td>
+  <td style="text-align:center"><strong>116</strong></td>
   <td style="text-align:center"><strong>1</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>114</strong></td>
+  <td style="text-align:center"><strong>117</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2199,6 +2322,14 @@
 </thead>
 <tbody>
 <tr>
+  <td style="text-align:left"><code>ConnectionSuccess</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>!has ConnectionFailed</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">6</td>
@@ -2207,12 +2338,12 @@
   <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ConnectionSuccess</code></td>
+  <td style="text-align:left"><code>InboundConnectionAccepted</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>ConnectionFailed</code></td>
@@ -2221,14 +2352,6 @@
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>3</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>InboundConnectionAccepted</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>ExploitGuardNetworkProtectionBlocked</code></td>
@@ -2247,7 +2370,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>NetworkSignatureInspected</code></td>
+  <td style="text-align:left"><code>LDAP query</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2255,7 +2378,23 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>PowerShellCommand</code></td>
+  <td style="text-align:left"><code>FileCreated</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>FileModified</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>NetworkSignatureInspected</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

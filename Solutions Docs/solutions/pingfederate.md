@@ -63,17 +63,19 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md) (dependency), [Common Event Format (CEF) via AMA](../connectors/cefama.md) (dependency), [[Deprecated] PingFederate via AMA](../connectors/pingfederateama.md), [[Deprecated] PingFederate via Legacy Agent](../connectors/pingfederate.md) | Analytics, Hunting, Workbooks |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md) (dependency), [Common Event Format (CEF) via AMA](../connectors/cefama.md) (dependency), [[Deprecated] PingFederate via AMA](../connectors/pingfederateama.md), [[Deprecated] PingFederate via Legacy Agent](../connectors/pingfederate.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **23 content item(s)**:
+This solution includes **35 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 11 |
+| Custom Detection | 11 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -91,6 +93,22 @@ This solution includes **23 content item(s)**:
 | [Ping Federate - Unexpected authentication URL.](../content/pingfederate-ping-federate-unexpected-authentication-url.-9578ef7f-cbb4-4e9a-bd26-37c15c53b413-2e62ddab.md) | Medium | InitialAccess | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 | [Ping Federate - Unexpected country for user](../content/pingfederate-ping-federate-unexpected-country-for-user-64e65105-c4fc-4c28-a4e9-bb1a3ce7652d-6d3dc524.md) | Medium | InitialAccess | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 | [Ping Federate - Unusual mail domain.](../content/pingfederate-ping-federate-unusual-mail-domain.-dc79de7d-2590-4852-95fb-f8e02b34f4da-2fa89f0f.md) | Medium | InitialAccess | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Ping Federate - Abnormal password reset attempts](../content/pingfederate-ping-federate-abnormal-password-reset-attempts-xdr-e45a7334-2cb4-4690-8156-f02cac73d584-aa079b16.md) | 'Detects abnormal password reset attempts for user in short period of time.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Ping Federate - Abnormal password resets for user](../content/pingfederate-ping-federate-abnormal-password-resets-for-user-xdr-6145efdc-4724-42a6-9756-5bd1ba33982e-d63b3f31.md) | 'Detects multiple password reset for user.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Ping Federate - Authentication from new IP.](../content/pingfederate-ping-federate-authentication-from-new-ip.-xdr-30583ed4-d13c-43b8-baf2-d75fbe727210-55c3e643.md) | 'Detects authentication requests from new IP address.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Ping Federate - Forbidden country](../content/pingfederate-ping-federate-forbidden-country-xdr-14042f74-e50b-4c21-8a01-0faf4915ada4-7677a817.md) | 'Detects requests from forbidden countries.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Ping Federate - New user SSO success login](../content/pingfederate-ping-federate-new-user-sso-success-login-xdr-05282c91-7aaf-4d76-9a19-6dc582e6a411-d0d144d4.md) | 'Detects new user SSO success login.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Ping Federate - OAuth old version](../content/pingfederate-ping-federate-oauth-old-version-xdr-85f70197-4865-4635-a4b2-a9c57e8fea1b-158718ea.md) | 'Detects requests using not the latest version of OAuth protocol.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Ping Federate - Password reset request from unexpected source IP address..](../content/pingfederate-ping-federate-password-reset-request-from-unexpected-source-ip-address..-xdr-2d201d21-77b4-4d97-95f3-26b5c6bde09f-923878e9.md) | 'Detects password reset requests from unexpected source IP address.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Ping Federate - SAML old version](../content/pingfederate-ping-federate-saml-old-version-xdr-fddd3840-acd2-41ed-94d9-1474b0a7c8a6-b56091eb.md) | 'Detects requests using not the latest version of SAML protocol.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Ping Federate - Unexpected authentication URL.](../content/pingfederate-ping-federate-unexpected-authentication-url.-xdr-9578ef7f-cbb4-4e9a-bd26-37c15c53b413-5e467adc.md) | 'Detects unexpected authentication URL.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Ping Federate - Unexpected country for user](../content/pingfederate-ping-federate-unexpected-country-for-user-xdr-64e65105-c4fc-4c28-a4e9-bb1a3ce7652d-d72c2125.md) | 'Detects requests from different countries for user in shotr term.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Ping Federate - Unusual mail domain.](../content/pingfederate-ping-federate-unusual-mail-domain.-xdr-dc79de7d-2590-4852-95fb-f8e02b34f4da-4464b76e.md) | 'Detects unusual mail domain in authentication requests.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Hunting Queries
 
@@ -112,6 +130,12 @@ This solution includes **23 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [PingFederate](../content/pingfederate-pingfederate-c26986d3.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [PingFederate](../content/pingfederate-pingfederate-51ef83a0-3a00-5462-b4e9-701020492691-42549c49.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Parsers
 

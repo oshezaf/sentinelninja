@@ -44,7 +44,7 @@ This solution uses **2 table(s)**:
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
 | [`ADOAuditLogs_CL`](../tables/adoauditlogs-cl.md) | [Azure DevOps Audit Logs (via Codeless Connector Framework)](../connectors/azuredevopsauditlogs.md) | Analytics, Hunting |
-| [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) | - | Analytics, Hunting |
+| [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) | - | Analytics, Custom Detection, Hunting |
 
 ### Internal Tables
 
@@ -52,15 +52,16 @@ The following **1 table(s)** are used internally by this solution's content item
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics, Hunting |
+| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics, Custom Detection, Hunting |
 
 ## Content Items
 
-This solution includes **37 content item(s)**:
+This solution includes **55 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 19 |
+| Custom Detection | 18 |
 | Hunting Queries | 17 |
 | Parsers | 1 |
 
@@ -87,6 +88,29 @@ This solution includes **37 content item(s)**:
 | [NRT Azure DevOps Audit Stream Disabled](../content/azuredevopsauditing-nrt-azure-devops-audit-stream-disabled-74ed028d-e392-40b7-baef-e69627bf89d1-cfc3503c.md) | High | DefenseEvasion | [`ADOAuditLogs_CL`](../tables/adoauditlogs-cl.md)<br>[`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) |
 | [New Agent Added to Pool by New User or Added to a New OS Type](../content/azuredevopsauditing-new-agent-added-to-pool-by-new-user-or-added-to-a-new-os-type-4ce177b3-56b1-4f0e-b83e-27eed4cb0b16-f73a36a1.md) | Medium | Execution | [`ADOAuditLogs_CL`](../tables/adoauditlogs-cl.md)<br>[`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) |
 | [New PA, PCA, or PCAS added to Azure DevOps](../content/azuredevopsauditing-new-pa,-pca,-or-pcas-added-to-azure-devops-35ce9aff-1708-45b8-a295-5e9a307f5f17-639b0632.md) | Medium | InitialAccess | [`ADOAuditLogs_CL`](../tables/adoauditlogs-cl.md)<br>[`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Azure DevOps Administrator Group Monitoring](../content/azuredevopsauditing-azure-devops-administrator-group-monitoring-xdr-89e6adbd-612c-4fbe-bc3d-32f81baf3b6c-4cae6074.md) | 'This detection monitors for additions to projects or project collection administration groups in an... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [Azure DevOps Agent Pool Created Then Deleted](../content/azuredevopsauditing-azure-devops-agent-pool-created-then-deleted-xdr-acfdee3f-b794-404a-aeba-ef6a1fa08ad1-2f3e1995.md) | 'As well as adding build agents to an existing pool to execute malicious activity within a pipeline,... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [Azure DevOps Audit Detection for known malicious tooling](../content/azuredevopsauditing-azure-devops-audit-detection-for-known-malicious-tooling-xdr-bc71cf84-c02c-4c0a-a64c-306d84f9ff89-0bd94887.md) | 'Azure DevOps has been targeted over the years with a handful of toolkits. This detection will look ... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [Azure DevOps Audit Stream Disabled](../content/azuredevopsauditing-azure-devops-audit-stream-disabled-xdr-4e8238bd-ff4f-4126-a9f6-09b3b6801b3d-d0d6d67d.md) | 'Azure DevOps allow for audit logs to be streamed to external storage solutions such as SIEM solutio... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [Azure DevOps Build Variable Modified by New User](../content/azuredevopsauditing-azure-devops-build-variable-modified-by-new-user-xdr-3b9a44d7-c651-45ed-816c-eae583a6f2f1-d800f2e3.md) | 'Variables can be configured and used at any stage of the build process in Azure DevOps to inject va... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [Azure DevOps New Extension Added](../content/azuredevopsauditing-azure-devops-new-extension-added-xdr-bf07ca9c-e408-443a-8939-6860a45a929e-27f1d7e0.md) | 'Extensions add additional features to Azure DevOps. An attacker could use a malicious extension to ... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [Azure DevOps PAT used with Browser](../content/azuredevopsauditing-azure-devops-pat-used-with-browser-xdr-5f0d80db-3415-4265-9d52-8466b7372e3a-e85ec16c.md) | 'Personal Access Tokens (PATs) are used as an alternate password to authenticate into Azure DevOps. ... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [Azure DevOps Personal Access Token (PAT) misuse](../content/azuredevopsauditing-azure-devops-personal-access-token-pat-misuse-xdr-ac891683-53c3-4f86-86b4-c361708e2b2b-c618aa26.md) | 'This Alert detects whenever a PAT is used in ways that PATs are not normally used. May require an a... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [Azure DevOps Pipeline Created and Deleted on the Same Day](../content/azuredevopsauditing-azure-devops-pipeline-created-and-deleted-on-the-same-day-xdr-17f23fbe-bb73-4324-8ecf-a18545a5dc26-c0aef878.md) | 'An attacker with access to Azure DevOps could create a pipeline to inject artifacts used by other p... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [Azure DevOps Pipeline modified by a new user](../content/azuredevopsauditing-azure-devops-pipeline-modified-by-a-new-user-xdr-155e9134-d5ad-4a6f-88f3-99c220040b66-1f0a82ae.md) | 'There are several potential pipeline steps that could be modified by an attacker to inject maliciou... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)*<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)* |
+| [Azure DevOps Pull Request Policy Bypassing - Historic allow list](../content/azuredevopsauditing-azure-devops-pull-request-policy-bypassing-historic-allow-list-xdr-4d8de9e6-263e-4845-8618-cd23a4f58b70-f37987ff.md) | 'This detection builds an allow list of historic PR policy bypasses and compares to recent history, ... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [Azure DevOps Retention Reduced](../content/azuredevopsauditing-azure-devops-retention-reduced-xdr-71d374e0-1cf8-4e50-aecd-ab6c519795c2-9963e258.md) | 'AzureDevOps retains items such as run records and produced artifacts for a configurable amount of t... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [Azure DevOps Service Connection Abuse](../content/azuredevopsauditing-azure-devops-service-connection-abuse-xdr-d564ff12-8f53-41b8-8649-44f76b37b99f-55bda165.md) | 'Flags builds/releases that use a large number of service connections if they aren't manually in the... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [Azure DevOps Service Connection Addition/Abuse - Historic allow list](../content/azuredevopsauditing-azure-devops-service-connection-addition-abuse-historic-allow-list-xdr-5efb0cfd-063d-417a-803b-562eae5b0301-b137121c.md) | 'This detection builds an allow list of historic service connection use by Builds and Releases and c... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [Azure DevOps Variable Secret Not Secured](../content/azuredevopsauditing-azure-devops-variable-secret-not-secured-xdr-4ca74dc0-8352-4ac5-893c-73571cc78331-7b719211.md) | 'Credentials used in the build process may be stored as Azure DevOps variables. To secure these vari... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [External Upstream Source Added to Azure DevOps Feed](../content/azuredevopsauditing-external-upstream-source-added-to-azure-devops-feed-xdr-adc32a33-1cd6-46f5-8801-e3ed8337885f-c1999fe8.md) | 'The detection looks for new external sources added to an Azure DevOps feed. An allow list can be cu... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [New Agent Added to Pool by New User or Added to a New OS Type](../content/azuredevopsauditing-new-agent-added-to-pool-by-new-user-or-added-to-a-new-os-type-xdr-4ce177b3-56b1-4f0e-b83e-27eed4cb0b16-33f247d8.md) | 'As seen in attacks such as SolarWinds attackers can look to subvert a build process by controlling ... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
+| [New PA, PCA, or PCAS added to Azure DevOps](../content/azuredevopsauditing-new-pa,-pca,-or-pcas-added-to-azure-devops-xdr-35ce9aff-1708-45b8-a295-5e9a307f5f17-e270fcf7.md) | 'In order for an attacker to be able to conduct many potential attacks against Azure DevOps they wil... | [`AzureDevOpsAuditing`](../tables/azuredevopsauditing.md) *(read)* |
 
 ### Hunting Queries
 

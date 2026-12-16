@@ -126,12 +126,12 @@
 <tr>
   <td><a href="../tables/syslog.html"><code>Syslog</code></a></td>
   <td><a href="../connectors/syslogama.html">Syslog via AMA</a> (dependency), <a href="../connectors/syslog.html">Syslog via Legacy Agent</a> (dependency), <a href="../connectors/infobloxnios.html">[Deprecated] Infoblox NIOS</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>26 content item(s)</strong>:</p>
+<p>This solution includes <strong>29 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -149,7 +149,15 @@
   <td style="text-align:left">2</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">2</td>
+</tr>
+<tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -183,6 +191,28 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/infoblox-nios-excessive-nxdomain-dns-queries-xdr-b8266f81-2715-41a6-9062-42486cbc9c73-19a1b193.html">Excessive NXDOMAIN DNS Queries</a></td>
+  <td style="text-align:left">'This creates an incident in the event a client generates excessive amounts of DNS queries for non-e...</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/infoblox-nios-potential-dhcp-starvation-attack-xdr-57e56fc9-417a-4f41-a579-5475aea7b8ce-1b6fef02.html">Potential DHCP Starvation Attack</a></td>
+  <td style="text-align:left">'This creates an incident in the event that an excessive amount of DHCPREQUEST have been recieved by...</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="workbooks">Workbooks</h3>
 <table>
 <thead>
@@ -195,6 +225,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/infoblox-nios-infoblox-workbook-v2-a1f70727.html">Infoblox-Workbook-V2</a></td>
   <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/infoblox-nios-infoblox-nios-967bfc74-0327-5a79-9397-a47b47c34dc8-85b33eba.html">Infoblox NIOS</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

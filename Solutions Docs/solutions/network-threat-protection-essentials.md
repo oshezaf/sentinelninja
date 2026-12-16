@@ -73,21 +73,22 @@ This solution queries **6 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`AWSCloudTrail`](../tables/awscloudtrail.md) | Analytics, Hunting |
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | Analytics, Hunting |
-| [`OfficeActivity`](../tables/officeactivity.md) | Analytics, Hunting |
-| [`SecurityEvent`](../tables/securityevent.md) | Analytics |
-| [`W3CIISLog`](../tables/w3ciislog.md) | Analytics, Hunting |
-| [`WindowsEvent`](../tables/windowsevent.md) | Analytics |
+| [`AWSCloudTrail`](../tables/awscloudtrail.md) | Analytics, Custom Detection, Hunting |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | Analytics, Custom Detection, Hunting |
+| [`OfficeActivity`](../tables/officeactivity.md) | Analytics, Custom Detection, Hunting |
+| [`SecurityEvent`](../tables/securityevent.md) | Analytics, Custom Detection |
+| [`W3CIISLog`](../tables/w3ciislog.md) | Analytics, Custom Detection, Hunting |
+| [`WindowsEvent`](../tables/windowsevent.md) | Analytics, Custom Detection |
 
 ## Content Items
 
-This solution includes **5 content item(s)**:
+This solution includes **7 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Hunting Queries | 3 |
 | Analytic Rules | 2 |
+| Custom Detection | 2 |
 
 ### Analytic Rules
 
@@ -95,6 +96,13 @@ This solution includes **5 content item(s)**:
 |:-----|:---------|:--------|:------------|
 | [Network endpoint to host executable correlation](../content/network-threat-protection-essentials-network-endpoint-to-host-executable-correlation-01f64465-b1ef-41ea-a7f5-31553a11ad43-f4ed06da.md) | Medium | Execution | [`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`WindowsEvent`](../tables/windowsevent.md) |
 | [New UserAgent observed in last 24 hours](../content/network-threat-protection-essentials-new-useragent-observed-in-last-24-hours-b725d62c-eb77-42ff-96f6-bdc6745fc6e0-a94f1913.md) | Low | InitialAccess, CommandAndControl, Execution | [`AWSCloudTrail`](../tables/awscloudtrail.md)<br>[`OfficeActivity`](../tables/officeactivity.md)<br>[`W3CIISLog`](../tables/w3ciislog.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Network endpoint to host executable correlation](../content/network-threat-protection-essentials-network-endpoint-to-host-executable-correlation-xdr-01f64465-b1ef-41ea-a7f5-31553a11ad43-9a70365c.md) | 'Correlates blocked URLs hosting [malicious] executables with host endpoint data to identify potenti... | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`WindowsEvent`](../tables/windowsevent.md) *(read)* |
+| [New UserAgent observed in last 24 hours](../content/network-threat-protection-essentials-new-useragent-observed-in-last-24-hours-xdr-b725d62c-eb77-42ff-96f6-bdc6745fc6e0-414d0d97.md) | 'Identifies new UserAgents observed in the last 24 hours versus the previous 14 days. This detection... | [`AWSCloudTrail`](../tables/awscloudtrail.md) *(read)*<br>[`OfficeActivity`](../tables/officeactivity.md) *(read)*<br>[`W3CIISLog`](../tables/w3ciislog.md) *(read)* |
 
 ### Hunting Queries
 

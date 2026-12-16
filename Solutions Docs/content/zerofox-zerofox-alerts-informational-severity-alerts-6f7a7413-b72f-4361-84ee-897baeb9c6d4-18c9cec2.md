@@ -21,6 +21,17 @@ Detects informational severity alerts from ZeroFox
 | **Required Connectors** | [ZeroFox_Alert_Polling](../connectors/zerofox-alert-polling.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ZeroFox/Analytic%20Rules/ZF_Alerts_InformationalSeverityRule.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

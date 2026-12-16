@@ -75,7 +75,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (37)
+## Content Items Using This Table (55)
 
 ### Analytic Rules (19)
 
@@ -102,6 +102,31 @@ This table is used by the following solutions:
 | [NRT Azure DevOps Audit Stream Disabled](../content/azuredevopsauditing-nrt-azure-devops-audit-stream-disabled-74ed028d-e392-40b7-baef-e69627bf89d1-cfc3503c.md) |  |
 | [New Agent Added to Pool by New User or Added to a New OS Type](../content/azuredevopsauditing-new-agent-added-to-pool-by-new-user-or-added-to-a-new-os-type-4ce177b3-56b1-4f0e-b83e-27eed4cb0b16-f73a36a1.md) |  |
 | [New PA, PCA, or PCAS added to Azure DevOps](../content/azuredevopsauditing-new-pa,-pca,-or-pcas-added-to-azure-devops-35ce9aff-1708-45b8-a295-5e9a307f5f17-639b0632.md) |  |
+
+### Defender Custom Detections (18)
+
+**In solution [AzureDevOpsAuditing](../solutions/azuredevopsauditing.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Azure DevOps Administrator Group Monitoring](../content/azuredevopsauditing-azure-devops-administrator-group-monitoring-xdr-89e6adbd-612c-4fbe-bc3d-32f81baf3b6c-4cae6074.md) | `Area == "Group"`<br>`Details endswith "\\Project Administrators"`<br>`Details has "Administrators"`<br>`Details has "was added as a member of group"` |
+| [Azure DevOps Agent Pool Created Then Deleted](../content/azuredevopsauditing-azure-devops-agent-pool-created-then-deleted-xdr-acfdee3f-b794-404a-aeba-ef6a1fa08ad1-2f3e1995.md) |  |
+| [Azure DevOps Audit Detection for known malicious tooling](../content/azuredevopsauditing-azure-devops-audit-detection-for-known-malicious-tooling-xdr-bc71cf84-c02c-4c0a-a64c-306d84f9ff89-0bd94887.md) | `UserAgent has_any "ADOKit"` |
+| [Azure DevOps Audit Stream Disabled](../content/azuredevopsauditing-azure-devops-audit-stream-disabled-xdr-4e8238bd-ff4f-4126-a9f6-09b3b6801b3d-d0d6d67d.md) |  |
+| [Azure DevOps Build Variable Modified by New User](../content/azuredevopsauditing-azure-devops-build-variable-modified-by-new-user-xdr-3b9a44d7-c651-45ed-816c-eae583a6f2f1-d800f2e3.md) |  |
+| [Azure DevOps New Extension Added](../content/azuredevopsauditing-azure-devops-new-extension-added-xdr-bf07ca9c-e408-443a-8939-6860a45a929e-27f1d7e0.md) |  |
+| [Azure DevOps PAT used with Browser](../content/azuredevopsauditing-azure-devops-pat-used-with-browser-xdr-5f0d80db-3415-4265-9d52-8466b7372e3a-e85ec16c.md) | `AuthenticationMechanism startswith "PAT"`<br>`UserAgent has_any "Gecko"` |
+| [Azure DevOps Personal Access Token (PAT) misuse](../content/azuredevopsauditing-azure-devops-personal-access-token-pat-misuse-xdr-ac891683-53c3-4f86-86b4-c361708e2b2b-c618aa26.md) | `AuthenticationMechanism startswith "PAT"` |
+| [Azure DevOps Pipeline Created and Deleted on the Same Day](../content/azuredevopsauditing-azure-devops-pipeline-created-and-deleted-on-the-same-day-xdr-17f23fbe-bb73-4324-8ecf-a18545a5dc26-c0aef878.md) |  |
+| [Azure DevOps Pipeline modified by a new user](../content/azuredevopsauditing-azure-devops-pipeline-modified-by-a-new-user-xdr-155e9134-d5ad-4a6f-88f3-99c220040b66-1f0a82ae.md) |  |
+| [Azure DevOps Pull Request Policy Bypassing - Historic allow list](../content/azuredevopsauditing-azure-devops-pull-request-policy-bypassing-historic-allow-list-xdr-4d8de9e6-263e-4845-8618-cd23a4f58b70-f37987ff.md) |  |
+| [Azure DevOps Retention Reduced](../content/azuredevopsauditing-azure-devops-retention-reduced-xdr-71d374e0-1cf8-4e50-aecd-ab6c519795c2-9963e258.md) |  |
+| [Azure DevOps Service Connection Abuse](../content/azuredevopsauditing-azure-devops-service-connection-abuse-xdr-d564ff12-8f53-41b8-8649-44f76b37b99f-55bda165.md) |  |
+| [Azure DevOps Service Connection Addition/Abuse - Historic allow list](../content/azuredevopsauditing-azure-devops-service-connection-addition-abuse-historic-allow-list-xdr-5efb0cfd-063d-417a-803b-562eae5b0301-b137121c.md) |  |
+| [Azure DevOps Variable Secret Not Secured](../content/azuredevopsauditing-azure-devops-variable-secret-not-secured-xdr-4ca74dc0-8352-4ac5-893c-73571cc78331-7b719211.md) |  |
+| [External Upstream Source Added to Azure DevOps Feed](../content/azuredevopsauditing-external-upstream-source-added-to-azure-devops-feed-xdr-adc32a33-1cd6-46f5-8801-e3ed8337885f-c1999fe8.md) | `Details has "UpstreamSources, added"` |
+| [New Agent Added to Pool by New User or Added to a New OS Type](../content/azuredevopsauditing-new-agent-added-to-pool-by-new-user-or-added-to-a-new-os-type-xdr-4ce177b3-56b1-4f0e-b83e-27eed4cb0b16-33f247d8.md) |  |
+| [New PA, PCA, or PCAS added to Azure DevOps](../content/azuredevopsauditing-new-pa,-pca,-or-pcas-added-to-azure-devops-xdr-35ce9aff-1708-45b8-a295-5e9a307f5f17-e270fcf7.md) | `Details has_any "Project Administrators"` |
 
 ### Hunting Queries (17)
 
@@ -142,6 +167,49 @@ This table is used by the following solutions:
 | Parser | Solution | Selection Criteria |
 |:-------|:---------|:-------------------|
 | [ADOAuditLogs](../parsers/adoauditlogs.md) | [AzureDevOpsAuditing](../solutions/azuredevopsauditing.md) |  |
+
+## Selection Criteria Summary (6 criteria, 6 total references)
+
+References by type: 0 connectors, 6 content items, 0 ASIM parsers, 0 other parsers.
+
+| Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `UserAgent has_any "ADOKit"` | - | 1 | - | - | **1** |
+| `AuthenticationMechanism startswith "PAT"`<br>`UserAgent has_any "Gecko"` | - | 1 | - | - | **1** |
+| `Area == "Group"`<br>`Details endswith "\\Project Administrators"`<br>`Details has "Administrators"`<br>`Details has "was added as a member of group"` | - | 1 | - | - | **1** |
+| `AuthenticationMechanism startswith "PAT"` | - | 1 | - | - | **1** |
+| `Details has "UpstreamSources, added"` | - | 1 | - | - | **1** |
+| `Details has_any "Project Administrators"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **6** | **0** | **0** | **6** |
+
+### Area
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Group` | - | 1 | - | - | **1** |
+
+### AuthenticationMechanism
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `startswith PAT` | - | 2 | - | - | **2** |
+
+### Details
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `endswith \\Project Administrators` | - | 1 | - | - | **1** |
+| `has Administrators` | - | 1 | - | - | **1** |
+| `has was added as a member of group` | - | 1 | - | - | **1** |
+| `has UpstreamSources, added` | - | 1 | - | - | **1** |
+| `has_any Project Administrators` | - | 1 | - | - | **1** |
+
+### UserAgent
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `has_any ADOKit` | - | 1 | - | - | **1** |
+| `has_any Gecko` | - | 1 | - | - | **1** |
 
 ---
 

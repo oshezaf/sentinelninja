@@ -95,7 +95,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [AWSCloudTrail Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/awscloudtrail)
 
-## Solutions (15)
+## Solutions (16)
 
 This table is used by the following solutions:
 
@@ -113,6 +113,7 @@ This table is used by the following solutions:
 - [Standalone Content](../solutions/standalone-content.md)
 - [Threat Intelligence](../solutions/threat-intelligence.md)
 - [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md)
+- [ThreatAnalysis&Response](../solutions/threatanalysis&response.md)
 - [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md)
 
 ## Connectors (2)
@@ -126,7 +127,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (132)
+## Content Items Using This Table (210)
 
 ### Analytic Rules (75)
 
@@ -250,6 +251,108 @@ This table is ingested by the following connectors:
 | [Failed AzureAD logons but success logon to AWS Console](../content/standalone-content-failed-azuread-logons-but-success-logon-to-aws-console-643c2025-9604-47c5-833f-7b4b9378a1f5-4ca50ad1.md) | `EventName == "ConsoleLogin"` |
 | [Malformed user agent](../content/standalone-content-malformed-user-agent-a357535e-f722-4afe-b375-cff362b2b376-cf52b023.md) |  |
 
+### Defender Custom Detections (70)
+
+**In solution [Amazon Web Services](../solutions/amazon-web-services.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [AWSCloudTrail - AWS GuardDuty detector disabled or suspended](../content/amazon-web-services-awscloudtrail-aws-guardduty-detector-disabled-or-suspended-xdr-9da99021-d318-4711-a78a-6dea76129b3a-e4770a95.md) | `EventName in "DeleteDetector,UpdateDetector"` |
+| [AWSCloudTrail - Amazon ECR image scanning disabled](../content/amazon-web-services-awscloudtrail-amazon-ecr-image-scanning-disabled-xdr-19602494-94af-43c8-90ba-eb0e14999612-868e3fa0.md) | `EventName == "PutImageScanningConfiguration"` |
+| [AWSCloudTrail - Changes to AWS Elastic Load Balancer security groups](../content/amazon-web-services-awscloudtrail-changes-to-aws-elastic-load-balancer-security-groups-xdr-c7bfadd4-34a6-4fa5-82f8-3691a32261e8-fa4f1e0c.md) | `EventName in "ApplySecurityGroupsToLoadBalancer,SetSecurityGroups"` |
+| [AWSCloudTrail - Changes to AWS Security Group ingress and egress settings](../content/amazon-web-services-awscloudtrail-changes-to-aws-security-group-ingress-and-egress-settings-xdr-4f19d4e3-ec5f-4abc-9e61-819eb131758c-93366cff.md) | `EventName in "AuthorizeSecurityGroupEgress,AuthorizeSecurityGroupIngress,RevokeSecurityGroupEgress,RevokeSecurityGroupIngress"` |
+| [AWSCloudTrail - Changes to Amazon VPC settings](../content/amazon-web-services-awscloudtrail-changes-to-amazon-vpc-settings-xdr-65360bb0-8986-4ade-a89d-af3cf44d28aa-c32babc6.md) | `EventName in "CreateInternetGateway,CreateNatGateway,CreateNetworkAclEntry,CreateRoute,CreateRouteTable"`<br>`EventSource != "apigateway.amazonaws.com"` |
+| [AWSCloudTrail - Changes to internet facing AWS RDS Database instances](../content/amazon-web-services-awscloudtrail-changes-to-internet-facing-aws-rds-database-instances-xdr-8c2ef238-67a0-497d-b1dd-5c8a0f533e25-9e0b7e79.md) | `EventName in "AuthorizeDBSecurityGroupIngress,CreateDBSecurityGroup,DeleteDBSecurityGroup,RevokeDBSecurityGroupIngress"` |
+| [AWSCloudTrail - CloudFormation policy created then used for privilege escalation](../content/amazon-web-services-awscloudtrail-cloudformation-policy-created-then-used-for-privilege-escalation-xdr-efdc3cff-f006-426f-97fd-4657862f7b9a-589c121c.md) |  |
+| [AWSCloudTrail - Created CRUD S3 policy and then privilege escalation](../content/amazon-web-services-awscloudtrail-created-crud-s3-policy-and-then-privilege-escalation-xdr-467cbe7e-e6d4-4f4e-8e44-84dd01932c32-76129bce.md) |  |
+| [AWSCloudTrail - Creating keys with encrypt policy without MFA](../content/amazon-web-services-awscloudtrail-creating-keys-with-encrypt-policy-without-mfa-xdr-454133a7-5427-4a7c-bdc4-0adfa84dda16-35ea69d0.md) | `EventName in "CreateKey,PutKeyPolicy"` |
+| [AWSCloudTrail - Creation of Access Key for IAM User](../content/amazon-web-services-awscloudtrail-creation-of-access-key-for-iam-user-xdr-9a6554e6-63d9-4f94-9b32-64d1d40628f2-ee6d7185.md) | `EventName == "CreateAccessKey"` |
+| [AWSCloudTrail - Creation of CRUD DynamoDB policy and then privilege escalation](../content/amazon-web-services-awscloudtrail-creation-of-crud-dynamodb-policy-and-then-privilege-escalation-xdr-6f675c17-7a61-440c-abd1-c73ef4d748ec-28641b5f.md) |  |
+| [AWSCloudTrail - Creation of CRUD KMS policy and then privilege escalation](../content/amazon-web-services-awscloudtrail-creation-of-crud-kms-policy-and-then-privilege-escalation-xdr-8e15998e-1e32-4b6d-abd1-e8482e8f3def-e3be511c.md) |  |
+| [AWSCloudTrail - Creation of CRUD Lambda policy and then privilege escalation](../content/amazon-web-services-awscloudtrail-creation-of-crud-lambda-policy-and-then-privilege-escalation-xdr-22115d3c-e87c-485a-9130-33797d619124-ab2793f5.md) |  |
+| [AWSCloudTrail - Creation of DataPipeline policy and then privilege escalation](../content/amazon-web-services-awscloudtrail-creation-of-datapipeline-policy-and-then-privilege-escalation-xdr-6009c632-94e9-4ffb-a11a-b4b99f457f88-95f6b7a8.md) |  |
+| [AWSCloudTrail - Creation of EC2 policy and then privilege escalation](../content/amazon-web-services-awscloudtrail-creation-of-ec2-policy-and-then-privilege-escalation-xdr-a694e977-740c-4578-9f8f-5e39029f1d23-5288d616.md) |  |
+| [AWSCloudTrail - Creation of Glue policy and then privilege escalation](../content/amazon-web-services-awscloudtrail-creation-of-glue-policy-and-then-privilege-escalation-xdr-56626956-304f-4408-8ea6-7ba5746ce09e-e558e8b7.md) |  |
+| [AWSCloudTrail - Creation of Lambda policy and then privilege escalation](../content/amazon-web-services-awscloudtrail-creation-of-lambda-policy-and-then-privilege-escalation-xdr-796a45ee-220b-42be-8415-c8c933cf3b6d-4fce4af9.md) |  |
+| [AWSCloudTrail - Creation of SSM policy and then privilege escalation](../content/amazon-web-services-awscloudtrail-creation-of-ssm-policy-and-then-privilege-escalation-xdr-aaa2c05e-fdd4-4fa0-9072-6cffe3641b34-b95d615d.md) |  |
+| [AWSCloudTrail - Creation of new CRUD IAM policy and then privilege escalation](../content/amazon-web-services-awscloudtrail-creation-of-new-crud-iam-policy-and-then-privilege-escalation-xdr-8a607285-d95c-473d-8aab-59920de63af6-29f96791.md) |  |
+| [AWSCloudTrail - EC2 Startup Shell Script Changed](../content/amazon-web-services-awscloudtrail-ec2-startup-shell-script-changed-xdr-f8577e4d-8481-437b-a94e-06f615985668-5fb92d13.md) | `EventName in "CreateLaunchTemplate,ModifyInstanceAttribute"` |
+| [AWSCloudTrail - ECR image scan findings high or critical](../content/amazon-web-services-awscloudtrail-ecr-image-scan-findings-high-or-critical-xdr-f6928301-56da-4d2c-aabe-e1a552bc8892-53a52bfd.md) | `EventName == "DescribeImageScanFindings"` |
+| [AWSCloudTrail - Failed Attempts to Change AWS CloudTrail Logs](../content/amazon-web-services-awscloudtrail-failed-attempts-to-change-aws-cloudtrail-logs-xdr-610d3850-c26f-4f20-8d86-f10fdf2425f5-e82bfdad.md) | `EventName in "DeleteEventBus,DeleteFlowLogs,DeleteLogGroup,DeleteTrail,StopLogging,UpdateTrail"` |
+| [AWSCloudTrail - Full Admin policy created and then attached to Roles, Users or Groups](../content/amazon-web-services-awscloudtrail-full-admin-policy-created-and-then-attached-to-roles,-users-or-gro-xdr-826bb2f8-7894-4785-9a6b-a8a855d8366f-03a394ba.md) |  |
+| [AWSCloudTrail - Login to AWS Management Console without MFA](../content/amazon-web-services-awscloudtrail-login-to-aws-management-console-without-mfa-xdr-d25b1998-a592-4bc5-8a3a-92b39eedb1bc-87f1de5d.md) | `EventName == "ConsoleLogin"`<br>`SessionIssuerUserName !contains "AWSReservedSSO"` |
+| [AWSCloudTrail - Monitor AWS Credential abuse or hijacking](../content/amazon-web-services-awscloudtrail-monitor-aws-credential-abuse-or-hijacking-xdr-32555639-b639-4c2b-afda-c0ae0abefa55-e0384a62.md) | `EventName == "GetCallerIdentity"`<br>`UserIdentityType == "AssumedRole"` |
+| [AWSCloudTrail - NRT Login to AWS Management Console without MFA](../content/amazon-web-services-awscloudtrail-nrt-login-to-aws-management-console-without-mfa-xdr-0ee2aafb-4500-4e36-bcb1-e90eec2f0b9b-7fb6086d.md) | `EventName == "ConsoleLogin"`<br>`SessionIssuerUserName !contains "AWSReservedSSO"` |
+| [AWSCloudTrail - Network ACL with all the open ports to a specified CIDR](../content/amazon-web-services-awscloudtrail-network-acl-with-all-the-open-ports-to-a-specified-cidr-xdr-f8ea7d50-e33b-4b9d-9c3e-a59fcbcee281-0d79f029.md) | `EventName in "CreateNetworkAclEntry,ReplaceNetworkAclEntry"` |
+| [AWSCloudTrail - Policy version set to default](../content/amazon-web-services-awscloudtrail-policy-version-set-to-default-xdr-874a1762-3fd7-4489-b411-6d4a9e9e8a59-29be48a6.md) | `EventName == "SetDefaultPolicyVersion"` |
+| [AWSCloudTrail - Privilege escalation via CRUD DynamoDB policy](../content/amazon-web-services-awscloudtrail-privilege-escalation-via-crud-dynamodb-policy-xdr-b9be2aa6-911d-4131-8658-d2a537ed49f4-8264bdad.md) | `EventName in "PutGroupPolicy,PutRolePolicy,PutUserPolicy"` |
+| [AWSCloudTrail - Privilege escalation via CRUD IAM policy](../content/amazon-web-services-awscloudtrail-privilege-escalation-via-crud-iam-policy-xdr-e20d35a3-4fec-4c8b-81b1-fc33b41990b0-f25f0d88.md) | `EventName in "PutGroupPolicy,PutRolePolicy,PutUserPolicy"` |
+| [AWSCloudTrail - Privilege escalation via CRUD KMS policy](../content/amazon-web-services-awscloudtrail-privilege-escalation-via-crud-kms-policy-xdr-d7c39e15-997f-49e5-a782-73bf07db8aa5-8f650f09.md) | `EventName in "PutGroupPolicy,PutRolePolicy,PutUserPolicy"` |
+| [AWSCloudTrail - Privilege escalation via CRUD Lambda policy](../content/amazon-web-services-awscloudtrail-privilege-escalation-via-crud-lambda-policy-xdr-d0953d50-3dc1-4fa3-80fa-4d3e973a0959-4c2da90a.md) | `EventName in "PutGroupPolicy,PutRolePolicy,PutUserPolicy"` |
+| [AWSCloudTrail - Privilege escalation via CRUD S3 policy](../content/amazon-web-services-awscloudtrail-privilege-escalation-via-crud-s3-policy-xdr-fc3061bb-319c-4fe9-abe2-f59899a6d907-067340ad.md) | `EventName in "PutGroupPolicy,PutRolePolicy,PutUserPolicy"` |
+| [AWSCloudTrail - Privilege escalation via CloudFormation policy](../content/amazon-web-services-awscloudtrail-privilege-escalation-via-cloudformation-policy-xdr-719d5204-10ab-4b1f-aee1-da7326750260-baa2ba3e.md) | `EventName in "PutGroupPolicy,PutRolePolicy,PutUserPolicy"` |
+| [AWSCloudTrail - Privilege escalation via DataPipeline policy](../content/amazon-web-services-awscloudtrail-privilege-escalation-via-datapipeline-policy-xdr-48896551-1c28-4a09-8388-e51e5a927d23-a327ca0d.md) | `EventName in "PutGroupPolicy,PutRolePolicy,PutUserPolicy"` |
+| [AWSCloudTrail - Privilege escalation via EC2 policy](../content/amazon-web-services-awscloudtrail-privilege-escalation-via-ec2-policy-xdr-a2b2a984-c820-4d93-830e-139bffd81fa3-e867ac02.md) | `EventName in "PutGroupPolicy,PutRolePolicy,PutUserPolicy"` |
+| [AWSCloudTrail - Privilege escalation via Glue policy](../content/amazon-web-services-awscloudtrail-privilege-escalation-via-glue-policy-xdr-370f0e5e-da1d-4a14-8ced-d1d7ab66a8d7-b1252b3f.md) | `EventName in "PutGroupPolicy,PutRolePolicy,PutUserPolicy"` |
+| [AWSCloudTrail - Privilege escalation via Lambda policy](../content/amazon-web-services-awscloudtrail-privilege-escalation-via-lambda-policy-xdr-8e01c41d-bd4c-4bbe-aed5-18592735052d-908e14c8.md) | `EventName in "PutGroupPolicy,PutRolePolicy,PutUserPolicy"` |
+| [AWSCloudTrail - Privilege escalation via SSM policy](../content/amazon-web-services-awscloudtrail-privilege-escalation-via-ssm-policy-xdr-c668c09f-5a49-43f9-b249-6b89a31ec8fb-774259c6.md) | `EventName in "PutGroupPolicy,PutRolePolicy,PutUserPolicy"` |
+| [AWSCloudTrail - Privilege escalation with AdministratorAccess managed policy](../content/amazon-web-services-awscloudtrail-privilege-escalation-with-administratoraccess-managed-policy-xdr-139e7116-3884-4246-9978-c8f740770bdf-4e14c343.md) | `EventName in "AttachGroupPolicy,AttachRolePolicy,AttachUserPolicy"` |
+| [AWSCloudTrail - Privilege escalation with FullAccess managed policy](../content/amazon-web-services-awscloudtrail-privilege-escalation-with-fullaccess-managed-policy-xdr-afb4191b-a142-4065-a0da-f721ee3d006c-b44a1405.md) | `EventName in "AttachGroupPolicy,AttachRolePolicy,AttachUserPolicy"` |
+| [AWSCloudTrail - Privilege escalation with admin managed policy](../content/amazon-web-services-awscloudtrail-privilege-escalation-with-admin-managed-policy-xdr-49ce5322-60d7-4b02-ad79-99f650aa5790-3ec60460.md) | `EventName in "AttachGroupPolicy,AttachRolePolicy,AttachUserPolicy"` |
+| [AWSCloudTrail - RDS instance publicly exposed](../content/amazon-web-services-awscloudtrail-rds-instance-publicly-exposed-xdr-8f1630c2-2e45-4df2-be43-50fba90f601d-1cca988c.md) | `EventName in "CreateDBInstance,ModifyDBInstance"` |
+| [AWSCloudTrail - S3 Object Exfiltration from Anonymous User](../content/amazon-web-services-awscloudtrail-s3-object-exfiltration-from-anonymous-user-xdr-15d3bf4e-8708-41c8-a836-8b0aa5be730e-6459f91e.md) | `EventName == "GetObject"`<br>`UserIdentityPrincipalid == "Anonymous"` |
+| [AWSCloudTrail - S3 bucket access point publicly exposed](../content/amazon-web-services-awscloudtrail-s3-bucket-access-point-publicly-exposed-xdr-b7a44e0d-ae4c-4fb2-be1b-aa0e45f2327b-a254d52e.md) | `EventName == "PutAccessPointPolicy"` |
+| [AWSCloudTrail - S3 bucket exposed via ACL](../content/amazon-web-services-awscloudtrail-s3-bucket-exposed-via-acl-xdr-6b9b4ee6-f4c1-4b86-8c8c-beb0bb59ae44-87891693.md) | `EventName == "PutBucketAcl"` |
+| [AWSCloudTrail - S3 bucket exposed via policy](../content/amazon-web-services-awscloudtrail-s3-bucket-exposed-via-policy-xdr-44a5b65e-b0a9-4591-aabc-388fd92a28c4-39e7b5e8.md) | `EventName == "PutBucketPolicy"` |
+| [AWSCloudTrail - S3 bucket suspicious ransomware activity](../content/amazon-web-services-awscloudtrail-s3-bucket-suspicious-ransomware-activity-xdr-b442b9e2-5cc4-4129-a85b-a5ef38a9e5f0-03fb88e8.md) |  |
+| [AWSCloudTrail - S3 object publicly exposed](../content/amazon-web-services-awscloudtrail-s3-object-publicly-exposed-xdr-09f2a28b-3286-4268-9e2f-33805f104e5d-4ea39171.md) | `EventName == "PutObjectAcl"` |
+| [AWSCloudTrail - SAML update identity provider](../content/amazon-web-services-awscloudtrail-saml-update-identity-provider-xdr-bce1dcba-4948-414d-8838-6385afb9d496-859c0b50.md) | `EventName == "UpdateSAMLProvider"` |
+| [AWSCloudTrail - SSM document is publicly exposed](../content/amazon-web-services-awscloudtrail-ssm-document-is-publicly-exposed-xdr-75647b58-bcc8-4eb5-9658-46698d3fa153-66b454c2.md) | `EventName == "ModifyDocumentPermission"` |
+| [AWSCloudTrail - Successful API executed from a Tor exit node](../content/amazon-web-services-awscloudtrail-successful-api-executed-from-a-tor-exit-node-xdr-0adab960-5565-4978-ba6d-044553e4acc4-e9378304.md) |  |
+| [AWSCloudTrail - Successful Tampering with AWS CloudTrail Logs](../content/amazon-web-services-awscloudtrail-successful-tampering-with-aws-cloudtrail-logs-xdr-633a91df-d031-4b6e-a413-607a61540559-0362addb.md) | `EventName in "DeleteEventBus,DeleteFlowLogs,DeleteLogGroup,DeleteTrail,StopLogging,UpdateTrail"` |
+| [AWSCloudTrail - Successful brute force attack on S3 Bucket](../content/amazon-web-services-awscloudtrail-successful-brute-force-attack-on-s3-bucket-xdr-31b9e94b-0df6-4a3d-a297-3457b53c5d86-8f9ff755.md) |  |
+| [AWSCloudTrail - Suspicious AWS CLI Command Execution](../content/amazon-web-services-awscloudtrail-suspicious-aws-cli-command-execution-xdr-8c2dc344-9352-4ca1-8863-b1b7a5e09e59-5dc5a751.md) | `UserAgent startswith "aws-cli"` |
+| [AWSCloudTrail - Suspicious AWS EC2 Compute Resource Deployments](../content/amazon-web-services-awscloudtrail-suspicious-aws-ec2-compute-resource-deployments-xdr-9e457dc4-81f0-4d25-bc37-a5fa4a17946a-a137b32e.md) | `EventName == "RunInstances"` |
+| [AWSCloudTrail - Suspicious command sent to EC2](../content/amazon-web-services-awscloudtrail-suspicious-command-sent-to-ec2-xdr-21702832-aff3-4bd6-a8e1-663b6818503d-b99538dc.md) | `EventName in "CreateAssociation,PutObject,SendCommand"`<br>`Resources contains "accountId"` |
+| [AWSCloudTrail - Suspicious overly permissive KMS key policy created](../content/amazon-web-services-awscloudtrail-suspicious-overly-permissive-kms-key-policy-created-xdr-60dfc193-0f73-4279-b43c-110ade02b201-1e86c237.md) | `EventName in "CreateKey,PutKeyPolicy"` |
+| [AWSCloudTrail - Unauthorized EC2 Instance Setup Attempt](../content/amazon-web-services-awscloudtrail-unauthorized-ec2-instance-setup-attempt-xdr-f7210a45-12a4-4d02-b59e-f23476827a4b-17b4d82f.md) | `ErrorCode == "Client.UnauthorizedOperation"`<br>`EventName == "RunInstances"` |
+| [AWSCloudTrail - User IAM Enumeration](../content/amazon-web-services-awscloudtrail-user-iam-enumeration-xdr-cfaaf0bc-16d1-48df-ac8b-9d901bbd516a-185a1fe5.md) | `EventName in "ListAccessKeys,ListAttachedRolePolicies,ListAttachedUserPolicies,ListGroupsForUser,ListRoles,ListUsers"` |
+
+**In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Log4j vulnerability exploit aka Log4Shell IP IOC](../content/apache-log4j-vulnerability-detection-log4j-vulnerability-exploit-aka-log4shell-ip-ioc-xdr-6e575295-a7e6-464c-8192-3e1d8fd6a990-b5d666e2.md) |  |
+| [User agent search for log4j exploitation attempt](../content/apache-log4j-vulnerability-detection-user-agent-search-for-log4j-exploitation-attempt-xdr-29283b22-a1c0-4d16-b0a9-3460b655a46a-a9a3f5ff.md) |  |
+
+**In solution [Cloud Identity Threat Protection Essentials](../solutions/cloud-identity-threat-protection-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Multi-Factor Authentication Disabled for a User](../content/cloud-identity-threat-protection-essentials-multi-factor-authentication-disabled-for-a-user-xdr-65c78944-930b-4cae-bd79-c3664ae30ba7-e681ca96.md) |  |
+
+**In solution [Multi Cloud Attack Coverage Essentials - Resource Abuse](../solutions/multi-cloud-attack-coverage-essentials-resource-abuse.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Cross-Cloud Password Spray detection](../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-password-spray-detection-xdr-1f40ed57-f54b-462f-906a-ac3a89cc90d4-9f8438e2.md) | `EventName == "ConsoleLogin"` |
+| [High-Risk Cross-Cloud User Impersonation](../content/multi-cloud-attack-coverage-essentials-resource-abuse-high-risk-cross-cloud-user-impersonation-xdr-f4a28082-2808-4783-9736-33c1ae117475-285e0256.md) | `EventName in "AddUserToGroup,ChangePassword,CreateAccessKey,CreateGroup,CreateMailUser,CreateOrganization,CreateRole,CreateServiceSpecificCredential,CreateUser,CreateVirtualMFADevice,DeleteAccessKey,DeleteGroup,DeleteGroupPolicy,DeleteLoginProfile,DeleteRole,DeleteServiceSpecificCredential,DeleteUser,DisableMailUsers,EnableMailUsers,RegisterToWorkMail,RemoveUserFromGroup,ResetPassword,SetDefaultMailDomain,SetMailUserDetails,UpdateAccountEmailAddress,UploadServerCertificate"`<br>`EventSource in "iam.amazonaws.com,identitystore.amazonaws.com,workdocs.amazonaws.com,workmail.amazonaws.com"` |
+| [Successful AWS Console Login from IP Address Observed Conducting Password Spray](../content/multi-cloud-attack-coverage-essentials-resource-abuse-successful-aws-console-login-from-ip-address-o-xdr-188db479-d50a-4a9c-a041-644bae347d1f-99ebcf3c.md) | `EventName == "ConsoleLogin"` |
+| [Suspicious AWS console logins by credential access alerts](../content/multi-cloud-attack-coverage-essentials-resource-abuse-suspicious-aws-console-logins-by-credential-ac-xdr-b51fe620-62ad-4ed2-9d40-5c97c0a8231f-30595d8f.md) | `EventName == "ConsoleLogin"` |
+| [User impersonation by Identity Protection alerts](../content/multi-cloud-attack-coverage-essentials-resource-abuse-user-impersonation-by-identity-protection-aler-xdr-11c3d541-5fa5-49df-8218-d1c98584473b-f894383e.md) | `EventName in "AddUserToGroup,ChangePassword,CreateAccessKey,CreateGroup,CreateRole,CreateUser,CreateVirtualMFADevice,DeleteAccessKey,DeleteGroup,DeleteLoginProfile,DeleteRole,DeleteUser,RemoveUserFromGroup"` |
+
+**In solution [Network Threat Protection Essentials](../solutions/network-threat-protection-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [New UserAgent observed in last 24 hours](../content/network-threat-protection-essentials-new-useragent-observed-in-last-24-hours-xdr-b725d62c-eb77-42ff-96f6-bdc6745fc6e0-414d0d97.md) |  |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [TI Map IP entity to AWSCloudTrail](../content/threat-intelligence-new-ti-map-ip-entity-to-awscloudtrail-xdr-69f55be4-1b13-42d0-b975-a1e59c996dd2-09f5e693.md) |  |
+
 ### Hunting Queries (40)
 
 **In solution [Amazon Web Services](../solutions/amazon-web-services.md):**
@@ -312,7 +415,7 @@ This table is ingested by the following connectors:
 | [AWS - credentials used at machine speed from an outside address](../content/standalone-content-aws-credentials-used-at-machine-speed-from-an-outside-address-435cb2b6-8a98-5348-ae2c-152325ef07b0-7abd9fc5.md) |  |
 | [Tracking Privileged Account Rare Activity](../content/standalone-content-tracking-privileged-account-rare-activity-431cccd3-2dff-46ee-b34b-61933e45f556-2c02c0bd.md) |  |
 
-### Workbooks (17)
+### Workbooks (18)
 
 **In solution [Amazon Web Services](../solutions/amazon-web-services.md):**
 
@@ -351,6 +454,12 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [InvestigationInsights](../content/soc-handbook-investigationinsights-6227a80b.md) |  |
 
+**In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [DynamicThreatModeling&Response](../content/threatanalysis&response-dynamicthreatmodeling&response-54123c47.md) |  |
+
 **In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
 
 | Workbook | Selection Criteria |
@@ -370,6 +479,45 @@ This table is ingested by the following connectors:
 | [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) |  |
 | [Log4jPostCompromiseHunting](../content/github-only-log4jpostcompromisehunting-7193cd47.md) |  |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `EventName !contains "Image"`<br>`EventName !contains "KeyPair"`<br>`EventName !contains "LaunchTemplate"`<br>`EventName !contains "Tags"`<br>`EventName !contains "Volume"`<br>`EventName startswith "authorize"`<br>`EventName startswith "create"`<br>`EventName startswith "delete"`<br>`EventName startswith "replace"`<br>`EventName startswith "revoke"` |
+
+### Defender Workbooks (7)
+
+**In solution [Amazon Web Services](../solutions/amazon-web-services.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [AWS Network Activities](../content/amazon-web-services-aws-network-activities-c5021bdf-ce85-5891-8d20-38090dfd354a-711c76ac.md) | `EventName in "AllocateAddress,AssociateAddress,AuthorizeSecurityGroupEgress,AuthorizeSecurityGroupIngress,CreateNetworkAcl,CreateSecurityGroup,DeleteNetworkAcl,DeleteSecurityGroup,DisassociateAddress,ReleaseAddress,ReplaceNetworkAclEntry,RevokeSecurityGroupEgress,RevokeSecurityGroupIngress"`<br>`EventName !contains "Image"`<br>`EventName !contains "KeyPair"`<br>`EventName !contains "LaunchTemplate"`<br>`EventName !contains "Tags"`<br>`EventName !contains "Volume"`<br>`EventName startswith "authorize"`<br>`EventName startswith "create"`<br>`EventName startswith "delete"`<br>`EventName startswith "replace"`<br>`EventName startswith "revoke"`<br>`EventSource == "ec2.amazonaws.com"` |
+| [AWS User Activities](../content/amazon-web-services-aws-user-activities-695d936a-8f45-5ed4-97c2-e2e4c1cd8782-5363f5eb.md) | `EventName == "GetCallerIdentity"`<br>`EventName contains "Login"`<br>`EventName contains "login"`<br>`EventName contains "signin"`<br>`UserIdentityType in "AssumedRole,IAMUser"` |
+
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |  |
+
+**In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Dynamic Threat Modeling Response](../content/threatanalysis&response-dynamic-threat-modeling-response-10651302-bb47-53a9-a6d8-ad6134d83582-5ac6388b.md) |  |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
 
 ## Parsers Using This Table (19)
 
@@ -397,49 +545,51 @@ This table is ingested by the following connectors:
 | [ASimFileEventAWSCloudTrail](../asim/asimfileeventawscloudtrail.md) | FileEvent | AWS Cloud Trail | `EventSource == "s3.amazonaws.com"` |
 | [ASimUserManagementAWSCloudTrail](../asim/asimusermanagementawscloudtrail.md) | UserManagement | AWS Cloud Trail | `EventSource in "cognito-idp.amazonaws.com,iam.amazonaws.com"` |
 
-## Selection Criteria Summary (83 criteria, 117 total references)
+## Selection Criteria Summary (83 criteria, 169 total references)
 
-References by type: 1 connectors, 97 content items, 19 ASIM parsers, 0 other parsers.
+References by type: 1 connectors, 149 content items, 19 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `EventName in "PutGroupPolicy,PutRolePolicy,PutUserPolicy"` | - | 11 | - | - | **11** |
+| `EventName in "PutGroupPolicy,PutRolePolicy,PutUserPolicy"` | - | 22 | - | - | **22** |
 | `EventName in "AttachGroupPolicy,AttachRolePolicy,AttachUserPolicy,CreatePolicy,CreatePolicyVersion"` | - | 10 | - | - | **10** |
-| `EventName == "ConsoleLogin"` | - | 6 | 1 | - | **7** |
-| `EventName == "DescribeImageScanFindings"` | - | 3 | - | - | **3** |
-| `EventName in "AttachGroupPolicy,AttachRolePolicy,AttachUserPolicy"` | - | 3 | - | - | **3** |
-| `EventName == "CreateAccessKey"` | - | 3 | - | - | **3** |
-| `EventName in "DeleteEventBus,DeleteFlowLogs,DeleteLogGroup,DeleteTrail,StopLogging,UpdateTrail"` | - | 2 | - | - | **2** |
-| `EventName == "ConsoleLogin"`<br>`SessionIssuerUserName !contains "AWSReservedSSO"` | - | 2 | - | - | **2** |
-| `EventName in "CreateKey,PutKeyPolicy"` | - | 2 | - | - | **2** |
+| `EventName == "ConsoleLogin"` | - | 9 | 1 | - | **10** |
+| `EventName in "AttachGroupPolicy,AttachRolePolicy,AttachUserPolicy"` | - | 6 | - | - | **6** |
+| `EventName in "DeleteEventBus,DeleteFlowLogs,DeleteLogGroup,DeleteTrail,StopLogging,UpdateTrail"` | - | 4 | - | - | **4** |
+| `EventName == "ConsoleLogin"`<br>`SessionIssuerUserName !contains "AWSReservedSSO"` | - | 4 | - | - | **4** |
+| `EventName in "CreateKey,PutKeyPolicy"` | - | 4 | - | - | **4** |
+| `EventName == "DescribeImageScanFindings"` | - | 4 | - | - | **4** |
+| `EventName == "CreateAccessKey"` | - | 4 | - | - | **4** |
+| `EventName in "AuthorizeDBSecurityGroupIngress,CreateDBSecurityGroup,DeleteDBSecurityGroup,RevokeDBSecurityGroupIngress"` | - | 2 | - | - | **2** |
+| `EventName in "CreateInternetGateway,CreateNatGateway,CreateNetworkAclEntry,CreateRoute,CreateRouteTable"`<br>`EventSource != "apigateway.amazonaws.com"` | - | 2 | - | - | **2** |
+| `EventName == "GetCallerIdentity"`<br>`UserIdentityType == "AssumedRole"` | - | 2 | - | - | **2** |
+| `EventName in "CreateLaunchTemplate,ModifyInstanceAttribute"` | - | 2 | - | - | **2** |
+| `EventName == "PutImageScanningConfiguration"` | - | 2 | - | - | **2** |
+| `EventName in "DeleteDetector,UpdateDetector"` | - | 2 | - | - | **2** |
+| `EventName in "AuthorizeSecurityGroupEgress,AuthorizeSecurityGroupIngress,RevokeSecurityGroupEgress,RevokeSecurityGroupIngress"` | - | 2 | - | - | **2** |
+| `EventName in "ApplySecurityGroupsToLoadBalancer,SetSecurityGroups"` | - | 2 | - | - | **2** |
+| `EventName in "CreateNetworkAclEntry,ReplaceNetworkAclEntry"` | - | 2 | - | - | **2** |
+| `EventName in "CreateDBInstance,ModifyDBInstance"` | - | 2 | - | - | **2** |
+| `EventName == "PutAccessPointPolicy"` | - | 2 | - | - | **2** |
+| `EventName == "PutBucketAcl"` | - | 2 | - | - | **2** |
+| `EventName == "PutBucketPolicy"` | - | 2 | - | - | **2** |
+| `EventName == "GetObject"`<br>`UserIdentityPrincipalid == "Anonymous"` | - | 2 | - | - | **2** |
+| `EventName == "PutObjectAcl"` | - | 2 | - | - | **2** |
+| `EventName == "UpdateSAMLProvider"` | - | 2 | - | - | **2** |
+| `EventName == "SetDefaultPolicyVersion"` | - | 2 | - | - | **2** |
+| `EventName == "ModifyDocumentPermission"` | - | 2 | - | - | **2** |
+| `EventName in "CreateAssociation,PutObject,SendCommand"`<br>`Resources contains "accountId"` | - | 2 | - | - | **2** |
+| `ErrorCode == "Client.UnauthorizedOperation"`<br>`EventName == "RunInstances"` | - | 2 | - | - | **2** |
+| `EventName in "ListAccessKeys,ListAttachedRolePolicies,ListAttachedUserPolicies,ListGroupsForUser,ListRoles,ListUsers"` | - | 2 | - | - | **2** |
+| `UserAgent startswith "aws-cli"` | - | 2 | - | - | **2** |
+| `EventName == "RunInstances"` | - | 2 | - | - | **2** |
+| `EventName in "AddUserToGroup,ChangePassword,CreateAccessKey,CreateGroup,CreateRole,CreateUser,CreateVirtualMFADevice,DeleteAccessKey,DeleteGroup,DeleteLoginProfile,DeleteRole,DeleteUser,RemoveUserFromGroup"` | - | 2 | - | - | **2** |
+| `EventName in "AddUserToGroup,ChangePassword,CreateAccessKey,CreateGroup,CreateMailUser,CreateOrganization,CreateRole,CreateServiceSpecificCredential,CreateUser,CreateVirtualMFADevice,DeleteAccessKey,DeleteGroup,DeleteGroupPolicy,DeleteLoginProfile,DeleteRole,DeleteServiceSpecificCredential,DeleteUser,DisableMailUsers,EnableMailUsers,RegisterToWorkMail,RemoveUserFromGroup,ResetPassword,SetDefaultMailDomain,SetMailUserDetails,UpdateAccountEmailAddress,UploadServerCertificate"`<br>`EventSource in "iam.amazonaws.com,identitystore.amazonaws.com,workdocs.amazonaws.com,workmail.amazonaws.com"` | - | 2 | - | - | **2** |
+| `EventName in "AllocateAddress,AssociateAddress,AuthorizeSecurityGroupEgress,AuthorizeSecurityGroupIngress,CreateNetworkAcl,CreateSecurityGroup,DeleteNetworkAcl,DeleteSecurityGroup,DisassociateAddress,ReleaseAddress,ReplaceNetworkAclEntry,RevokeSecurityGroupEgress,RevokeSecurityGroupIngress"`<br>`EventName !contains "Image"`<br>`EventName !contains "KeyPair"`<br>`EventName !contains "LaunchTemplate"`<br>`EventName !contains "Tags"`<br>`EventName !contains "Volume"`<br>`EventName startswith "authorize"`<br>`EventName startswith "create"`<br>`EventName startswith "delete"`<br>`EventName startswith "replace"`<br>`EventName startswith "revoke"`<br>`EventSource == "ec2.amazonaws.com"` | - | 2 | - | - | **2** |
+| `EventName == "GetCallerIdentity"`<br>`EventName contains "Login"`<br>`EventName contains "login"`<br>`EventName contains "signin"`<br>`UserIdentityType in "AssumedRole,IAMUser"` | - | 2 | - | - | **2** |
 | `EventName == "CreateUser"` | 1 | - | - | - | **1** |
-| `EventName in "AuthorizeDBSecurityGroupIngress,CreateDBSecurityGroup,DeleteDBSecurityGroup,RevokeDBSecurityGroupIngress"` | - | 1 | - | - | **1** |
-| `EventName in "CreateInternetGateway,CreateNatGateway,CreateNetworkAclEntry,CreateRoute,CreateRouteTable"`<br>`EventSource != "apigateway.amazonaws.com"` | - | 1 | - | - | **1** |
-| `EventName == "GetCallerIdentity"`<br>`UserIdentityType == "AssumedRole"` | - | 1 | - | - | **1** |
-| `EventName in "CreateLaunchTemplate,ModifyInstanceAttribute"` | - | 1 | - | - | **1** |
-| `EventName == "PutImageScanningConfiguration"` | - | 1 | - | - | **1** |
-| `EventName in "DeleteDetector,UpdateDetector"` | - | 1 | - | - | **1** |
-| `EventName in "AuthorizeSecurityGroupEgress,AuthorizeSecurityGroupIngress,RevokeSecurityGroupEgress,RevokeSecurityGroupIngress"` | - | 1 | - | - | **1** |
-| `EventName in "ApplySecurityGroupsToLoadBalancer,SetSecurityGroups"` | - | 1 | - | - | **1** |
-| `EventName in "CreateNetworkAclEntry,ReplaceNetworkAclEntry"` | - | 1 | - | - | **1** |
-| `EventName in "CreateDBInstance,ModifyDBInstance"` | - | 1 | - | - | **1** |
 | `EventName == "GetObject"` | - | 1 | - | - | **1** |
-| `EventName == "PutAccessPointPolicy"` | - | 1 | - | - | **1** |
-| `EventName == "PutBucketAcl"` | - | 1 | - | - | **1** |
-| `EventName == "PutBucketPolicy"` | - | 1 | - | - | **1** |
-| `EventName == "GetObject"`<br>`UserIdentityPrincipalid == "Anonymous"` | - | 1 | - | - | **1** |
-| `EventName == "PutObjectAcl"` | - | 1 | - | - | **1** |
 | `EventName in "GetObject,PutObject"` | - | 1 | - | - | **1** |
-| `EventName == "UpdateSAMLProvider"` | - | 1 | - | - | **1** |
-| `EventName == "SetDefaultPolicyVersion"` | - | 1 | - | - | **1** |
-| `EventName == "ModifyDocumentPermission"` | - | 1 | - | - | **1** |
-| `EventName in "CreateAssociation,PutObject,SendCommand"`<br>`Resources contains "accountId"` | - | 1 | - | - | **1** |
-| `ErrorCode == "Client.UnauthorizedOperation"`<br>`EventName == "RunInstances"` | - | 1 | - | - | **1** |
-| `EventName in "ListAccessKeys,ListAttachedRolePolicies,ListAttachedUserPolicies,ListGroupsForUser,ListRoles,ListUsers"` | - | 1 | - | - | **1** |
-| `UserAgent startswith "aws-cli"` | - | 1 | - | - | **1** |
-| `EventName == "RunInstances"` | - | 1 | - | - | **1** |
-| `EventName in "AddUserToGroup,ChangePassword,CreateAccessKey,CreateGroup,CreateRole,CreateUser,CreateVirtualMFADevice,DeleteAccessKey,DeleteGroup,DeleteLoginProfile,DeleteRole,DeleteUser,RemoveUserFromGroup"` | - | 1 | - | - | **1** |
-| `EventName in "AddUserToGroup,ChangePassword,CreateAccessKey,CreateGroup,CreateMailUser,CreateOrganization,CreateRole,CreateServiceSpecificCredential,CreateUser,CreateVirtualMFADevice,DeleteAccessKey,DeleteGroup,DeleteGroupPolicy,DeleteLoginProfile,DeleteRole,DeleteServiceSpecificCredential,DeleteUser,DisableMailUsers,EnableMailUsers,RegisterToWorkMail,RemoveUserFromGroup,ResetPassword,SetDefaultMailDomain,SetMailUserDetails,UpdateAccountEmailAddress,UploadServerCertificate"`<br>`EventSource in "iam.amazonaws.com,identitystore.amazonaws.com,workdocs.amazonaws.com,workmail.amazonaws.com"` | - | 1 | - | - | **1** |
 | `ErrorMessage == "AccessDenied"`<br>`EventName == "AssumeRole"` | - | 1 | - | - | **1** |
 | `EventName == "PutBucketVersioning"` | - | 1 | - | - | **1** |
 | `EventName == "CreateLoginProfile"` | - | 1 | - | - | **1** |
@@ -466,8 +616,6 @@ References by type: 1 connectors, 97 content items, 19 ASIM parsers, 0 other par
 | `EventName in "DeleteBucketEncryption,PutBucketEncryption"` | - | 1 | - | - | **1** |
 | `EventName == "AssumeRole"` | - | 1 | - | - | **1** |
 | `EventName has_any "GetCallerIdentity,GetUser,ListAccountAliases,ListIdentities,ListRoles"` | - | 1 | - | - | **1** |
-| `EventName in "AllocateAddress,AssociateAddress,AuthorizeSecurityGroupEgress,AuthorizeSecurityGroupIngress,CreateNetworkAcl,CreateSecurityGroup,DeleteNetworkAcl,DeleteSecurityGroup,DisassociateAddress,ReleaseAddress,ReplaceNetworkAclEntry,RevokeSecurityGroupEgress,RevokeSecurityGroupIngress"`<br>`EventName !contains "Image"`<br>`EventName !contains "KeyPair"`<br>`EventName !contains "LaunchTemplate"`<br>`EventName !contains "Tags"`<br>`EventName !contains "Volume"`<br>`EventName startswith "authorize"`<br>`EventName startswith "create"`<br>`EventName startswith "delete"`<br>`EventName startswith "replace"`<br>`EventName startswith "revoke"`<br>`EventSource == "ec2.amazonaws.com"` | - | 1 | - | - | **1** |
-| `EventName == "GetCallerIdentity"`<br>`EventName contains "Login"`<br>`EventName contains "login"`<br>`EventName contains "signin"`<br>`UserIdentityType in "AssumedRole,IAMUser"` | - | 1 | - | - | **1** |
 | `EventName in "CancelDeclarativePoliciesReport,CreateCarrierGateway,CreateCoipCidr,CreateCoipPool,CreateLocalGatewayRoute,CreateLocalGatewayRouteTable,CreateLocalGatewayRouteTableVirtualInterfaceGroupAssociation,CreateLocalGatewayRouteTableVpcAssociation,CreateLocalGatewayVirtualInterface,CreateLocalGatewayVirtualInterfaceGroup,CreateManagedPrefixList,CreateSecondaryNetwork,CreateSecondarySubnet,CreateTags,DeleteCarrierGateway,DeleteCoipCidr,DeleteCoipPool,DeleteLocalGatewayRoute,DeleteLocalGatewayRouteTable,DeleteLocalGatewayRouteTableVirtualInterfaceGroupAssociation,DeleteLocalGatewayRouteTableVpcAssociation,DeleteLocalGatewayVirtualInterface,DeleteLocalGatewayVirtualInterfaceGroup,DeleteManagedPrefixList,DeleteSecondaryNetwork,DeleteSecondarySubnet,DeleteTags,DeregisterInstanceEventNotificationAttributes,DescribeAccountAttributes,DescribeAggregateIdFormat,DescribeAvailabilityZones,DescribeAwsNetworkPerformanceMetricSubscriptions,DescribeCarrierGateways,DescribeCoipPools,DescribeDeclarativePoliciesReports,DescribeElasticGpus,DescribeInstanceTopology,DescribeLocalGatewayRouteTableVirtualInterfaceGroupAssociations,DescribeLocalGatewayRouteTableVpcAssociations,DescribeLocalGatewayRouteTables,DescribeLocalGatewayVirtualInterfaceGroups,DescribeLocalGatewayVirtualInterfaces,DescribeLocalGateways,DescribeManagedPrefixLists,DescribeOutpostLags,DescribePrefixLists,DescribeSecondaryInterfaces,DescribeSecondaryNetworks,DescribeServiceLinkVirtualInterfaces,EnableAwsNetworkPerformanceMetricSubscription,GetCoipPoolUsage,GetDeclarativePoliciesReportSummary,GetManagedPrefixListAssociations,GetManagedPrefixListEntries,ModifyAvailabilityZoneGroup,ModifyLocalGatewayRoute,ModifyManagedPrefixList,ModifyManagedResourceVisibility,RestoreManagedPrefixListVersion,SearchLocalGatewayRoutes,StartDeclarativePoliciesReport"`<br>`EventSource == "ec2.amazonaws.com"` | - | - | 1 | - | **1** |
 | `EventName in "AcceptCapacityReservationBillingOwnership,AcceptReservedInstancesExchangeQuote,AllocateHosts,AssociateCapacityReservationBillingOwner,CancelCapacityReservation,CancelCapacityReservationFleets,CancelReservedInstancesListing,ConfirmProductInstance,CreateCapacityManagerDataExport,CreateCapacityReservation,CreateCapacityReservationBySplitting,CreateCapacityReservationCancellationQuote,CreateCapacityReservationDateChangeQuote,CreateCapacityReservationFleet,CreateInterruptibleCapacityReservationAllocation,CreateReservedInstancesListing,DeleteCapacityManagerDataExport,DeleteQueuedReservedInstances,DescribeCapacityBlockExtensionHistory,DescribeCapacityBlockExtensionOfferings,DescribeCapacityBlockStatus,DescribeCapacityBlocks,DescribeCapacityManagerDataExports,DescribeCapacityReservationBillingRequests,DescribeCapacityReservationFleets,DescribeCapacityReservationTopology,DescribeCapacityReservations,DescribeHostReservationOfferings,DescribeHostReservations,DescribeHosts,DescribeMacHosts,DescribeReservedInstances,DescribeReservedInstancesListings,DescribeReservedInstancesModifications,DescribeReservedInstancesOfferings,DescribeScheduledInstances,DisassociateCapacityReservationBillingOwner,EnableCapacityManager,GetCapacityReservationUsage,GetGroupsForCapacityReservation,GetHostReservationPurchasePreview,GetReservedInstancesExchangeQuote,ModifyCapacityReservation,ModifyCapacityReservationFleet,ModifyHosts,ModifyReservedInstances,MoveCapacityReservationInstances,PurchaseCapacityBlock,PurchaseCapacityBlockExtension,PurchaseHostReservation,PurchaseReservedInstancesOffering,PurchaseScheduledInstances,RejectCapacityReservationBillingOwnership,ReleaseHosts,RunScheduledInstances,UpdateCapacityManagerMonitoredTagKeys,UpdateInterruptibleCapacityReservationAllocation"`<br>`EventSource == "ec2.amazonaws.com"` | - | - | 1 | - | **1** |
 | `EventName in "AttachVolume,CopySnapshot,CopyVolumes,CreateReplaceRootVolumeTask,CreateSnapshot,CreateSnapshots,CreateVolume,DeleteSnapshot,DeleteVolume,DescribeLockedSnapshots,DescribeReplaceRootVolumeTasks,DescribeSnapshotAttribute,DescribeSnapshots,DescribeVolumeAttribute,DescribeVolumeStatus,DescribeVolumes,DescribeVolumesModifications,DetachVolume,DisableFastSnapshotRestores,EnableEbsEncryptionByDefault,EnableVolumeIO,GetEbsDefaultKmsKeyId,ListSnapshotsInRecycleBin,ListVolumesInRecycleBin,LockSnapshot,ModifyEbsDefaultKmsKeyId,ModifySnapshotAttribute,ModifySnapshotTier,ModifyVolume,ModifyVolumeAttribute,ResetEbsDefaultKmsKeyId,ResetSnapshotAttribute,RestoreSnapshotFromRecycleBin,RestoreSnapshotTier,RestoreVolumeFromRecycleBin,UnlockSnapshot"`<br>`EventSource == "ec2.amazonaws.com"` | - | - | 1 | - | **1** |
@@ -486,13 +634,13 @@ References by type: 1 connectors, 97 content items, 19 ASIM parsers, 0 other par
 | `EventName in "AcceptVpcPeeringConnection,AssignPrivateNatGatewayAddress,AssociateDhcpOptions,AssociateNatGatewayAddress,AssociateRouteServer,AssociateRouteTable,AssociateSubnetCidrBlock,AssociateVpcCidrBlock,AttachClassicLinkVpc,AttachInternetGateway,CreateDefaultSubnet,CreateDefaultVpc,CreateDhcpOptions,CreateEgressOnlyInternetGateway,CreateInternetGateway,CreateNatGateway,CreateRoute,CreateRouteServer,CreateRouteServerEndpoint,CreateRouteServerPeer,CreateRouteTable,CreateSubnet,CreateSubnetCidrReservation,CreateVpc,CreateVpcPeeringConnection,DeleteDhcpOptions,DeleteEgressOnlyInternetGateway,DeleteInternetGateway,DeleteNatGateway,DeleteRoute,DeleteRouteServer,DeleteRouteServerEndpoint,DeleteRouteServerPeer,DeleteRouteTable,DeleteSubnet,DeleteSubnetCidrReservation,DeleteVpc,DeleteVpcPeeringConnection,DescribeClassicLinkInstances,DescribeDhcpOptions,DescribeEgressOnlyInternetGateways,DescribeInternetGateways,DescribeNatGateways,DescribeRouteServerEndpoints,DescribeRouteServerPeers,DescribeRouteServers,DescribeRouteTables,DescribeSubnets,DescribeVpcAttribute,DescribeVpcClassicLink,DescribeVpcClassicLinkDnsSupport,DescribeVpcPeeringConnections,DescribeVpcs,DetachClassicLinkVpc,DetachInternetGateway,DisableRouteServerPropagation,DisableVgwRoutePropagation,DisableVpcClassicLink,DisableVpcClassicLinkDnsSupport,DisassociateNatGatewayAddress,DisassociateRouteServer,DisassociateRouteTable,DisassociateSubnetCidrBlock,DisassociateVpcCidrBlock,EnableRouteServerPropagation,EnableVgwRoutePropagation,EnableVpcClassicLink,EnableVpcClassicLinkDnsSupport,GetRouteServerAssociations,GetRouteServerPropagations,GetRouteServerRoutingDatabase,GetSubnetCidrReservations,GetVpcResourcesBlockingEncryptionEnforcement,ModifyRouteServer,ModifySubnetAttribute,ModifyVpcAttribute,ModifyVpcPeeringConnectionOptions,ModifyVpcTenancy,RejectVpcPeeringConnection,ReplaceRoute,ReplaceRouteTableAssociation,UnassignPrivateNatGatewayAddress"`<br>`EventSource == "ec2.amazonaws.com"` | - | - | 1 | - | **1** |
 | `EventSource == "s3.amazonaws.com"` | - | - | 1 | - | **1** |
 | `EventSource in "cognito-idp.amazonaws.com,iam.amazonaws.com"` | - | - | 1 | - | **1** |
-| **Total** | **1** | **97** | **19** | **0** | **117** |
+| **Total** | **1** | **149** | **19** | **0** | **169** |
 
 ### ErrorCode
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Client.UnauthorizedOperation` | - | 1 | - | - | **1** |
+| `Client.UnauthorizedOperation` | - | 2 | - | - | **2** |
 
 ### ErrorMessage
 
@@ -505,54 +653,100 @@ References by type: 1 connectors, 97 content items, 19 ASIM parsers, 0 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `AttachGroupPolicy` | - | 15 | - | - | **15** |
-| `AttachRolePolicy` | - | 15 | - | - | **15** |
-| `AttachUserPolicy` | - | 15 | - | - | **15** |
+| `PutGroupPolicy` | - | 23 | - | - | **23** |
+| `PutUserPolicy` | - | 23 | - | - | **23** |
+| `PutRolePolicy` | - | 22 | - | - | **22** |
+| `AttachGroupPolicy` | - | 18 | - | - | **18** |
+| `AttachRolePolicy` | - | 18 | - | - | **18** |
+| `AttachUserPolicy` | - | 18 | - | - | **18** |
+| `ConsoleLogin` | - | 13 | 1 | - | **14** |
 | `CreatePolicyVersion` | - | 12 | - | - | **12** |
-| `PutGroupPolicy` | - | 12 | - | - | **12** |
-| `PutUserPolicy` | - | 12 | - | - | **12** |
 | `CreatePolicy` | - | 11 | - | - | **11** |
-| `PutRolePolicy` | - | 11 | - | - | **11** |
-| `ConsoleLogin` | - | 8 | 1 | - | **9** |
-| `CreateAccessKey` | - | 5 | - | - | **5** |
-| `CreateUser` | 1 | 3 | - | - | **4** |
-| `GetObject` | - | 4 | - | - | **4** |
-| `RunInstances` | - | 3 | 1 | - | **4** |
-| `CreateNetworkAclEntry` | - | 2 | 1 | - | **3** |
-| `CreateRoute` | - | 2 | 1 | - | **3** |
-| `DeleteFlowLogs` | - | 2 | 1 | - | **3** |
-| `DescribeImageScanFindings` | - | 3 | - | - | **3** |
-| `AuthorizeSecurityGroupEgress` | - | 2 | 1 | - | **3** |
-| `AuthorizeSecurityGroupIngress` | - | 2 | 1 | - | **3** |
-| `RevokeSecurityGroupEgress` | - | 2 | 1 | - | **3** |
-| `RevokeSecurityGroupIngress` | - | 2 | 1 | - | **3** |
-| `ReplaceNetworkAclEntry` | - | 2 | 1 | - | **3** |
-| `CreateRole` | - | 3 | - | - | **3** |
-| `DeleteGroup` | - | 3 | - | - | **3** |
-| `DeleteUser` | - | 3 | - | - | **3** |
-| `CreateInternetGateway` | - | 1 | 1 | - | **2** |
-| `CreateNatGateway` | - | 1 | 1 | - | **2** |
-| `CreateRouteTable` | - | 1 | 1 | - | **2** |
-| `DeleteEventBus` | - | 2 | - | - | **2** |
-| `DeleteLogGroup` | - | 2 | - | - | **2** |
-| `DeleteTrail` | - | 2 | - | - | **2** |
-| `StopLogging` | - | 2 | - | - | **2** |
-| `UpdateTrail` | - | 2 | - | - | **2** |
-| `CreateKey` | - | 2 | - | - | **2** |
-| `PutKeyPolicy` | - | 2 | - | - | **2** |
-| `GetCallerIdentity` | - | 2 | - | - | **2** |
-| `CreateLaunchTemplate` | - | 1 | 1 | - | **2** |
-| `ModifyInstanceAttribute` | - | 1 | 1 | - | **2** |
-| `PutObject` | - | 2 | - | - | **2** |
-| `AddUserToGroup` | - | 2 | - | - | **2** |
-| `ChangePassword` | - | 2 | - | - | **2** |
-| `CreateGroup` | - | 2 | - | - | **2** |
-| `CreateVirtualMFADevice` | - | 2 | - | - | **2** |
-| `DeleteAccessKey` | - | 2 | - | - | **2** |
-| `DeleteLoginProfile` | - | 2 | - | - | **2** |
-| `DeleteRole` | - | 2 | - | - | **2** |
-| `RemoveUserFromGroup` | - | 2 | - | - | **2** |
-| `DeleteGroupPolicy` | - | 2 | - | - | **2** |
+| `CreateAccessKey` | - | 8 | - | - | **8** |
+| `CreateUser` | 1 | 5 | - | - | **6** |
+| `RunInstances` | - | 5 | 1 | - | **6** |
+| `CreateNetworkAclEntry` | - | 4 | 1 | - | **5** |
+| `DeleteFlowLogs` | - | 4 | 1 | - | **5** |
+| `AuthorizeSecurityGroupEgress` | - | 4 | 1 | - | **5** |
+| `AuthorizeSecurityGroupIngress` | - | 4 | 1 | - | **5** |
+| `RevokeSecurityGroupEgress` | - | 4 | 1 | - | **5** |
+| `RevokeSecurityGroupIngress` | - | 4 | 1 | - | **5** |
+| `ReplaceNetworkAclEntry` | - | 4 | 1 | - | **5** |
+| `GetObject` | - | 5 | - | - | **5** |
+| `CreateRole` | - | 5 | - | - | **5** |
+| `DeleteGroup` | - | 5 | - | - | **5** |
+| `DeleteUser` | - | 5 | - | - | **5** |
+| `CreateRoute` | - | 3 | 1 | - | **4** |
+| `DeleteEventBus` | - | 4 | - | - | **4** |
+| `DeleteLogGroup` | - | 4 | - | - | **4** |
+| `DeleteTrail` | - | 4 | - | - | **4** |
+| `StopLogging` | - | 4 | - | - | **4** |
+| `UpdateTrail` | - | 4 | - | - | **4** |
+| `CreateKey` | - | 4 | - | - | **4** |
+| `PutKeyPolicy` | - | 4 | - | - | **4** |
+| `GetCallerIdentity` | - | 4 | - | - | **4** |
+| `DescribeImageScanFindings` | - | 4 | - | - | **4** |
+| `AddUserToGroup` | - | 4 | - | - | **4** |
+| `ChangePassword` | - | 4 | - | - | **4** |
+| `CreateGroup` | - | 4 | - | - | **4** |
+| `CreateVirtualMFADevice` | - | 4 | - | - | **4** |
+| `DeleteAccessKey` | - | 4 | - | - | **4** |
+| `DeleteLoginProfile` | - | 4 | - | - | **4** |
+| `DeleteRole` | - | 4 | - | - | **4** |
+| `RemoveUserFromGroup` | - | 4 | - | - | **4** |
+| `CreateInternetGateway` | - | 2 | 1 | - | **3** |
+| `CreateNatGateway` | - | 2 | 1 | - | **3** |
+| `CreateRouteTable` | - | 2 | 1 | - | **3** |
+| `CreateLaunchTemplate` | - | 2 | 1 | - | **3** |
+| `ModifyInstanceAttribute` | - | 2 | 1 | - | **3** |
+| `PutObject` | - | 3 | - | - | **3** |
+| `DeleteGroupPolicy` | - | 3 | - | - | **3** |
+| `AllocateAddress` | - | 2 | 1 | - | **3** |
+| `AssociateAddress` | - | 2 | 1 | - | **3** |
+| `CreateNetworkAcl` | - | 2 | 1 | - | **3** |
+| `CreateSecurityGroup` | - | 2 | 1 | - | **3** |
+| `DeleteNetworkAcl` | - | 2 | 1 | - | **3** |
+| `DeleteSecurityGroup` | - | 2 | 1 | - | **3** |
+| `DisassociateAddress` | - | 2 | 1 | - | **3** |
+| `ReleaseAddress` | - | 2 | 1 | - | **3** |
+| `AuthorizeDBSecurityGroupIngress` | - | 2 | - | - | **2** |
+| `CreateDBSecurityGroup` | - | 2 | - | - | **2** |
+| `DeleteDBSecurityGroup` | - | 2 | - | - | **2** |
+| `RevokeDBSecurityGroupIngress` | - | 2 | - | - | **2** |
+| `PutImageScanningConfiguration` | - | 2 | - | - | **2** |
+| `DeleteDetector` | - | 2 | - | - | **2** |
+| `UpdateDetector` | - | 2 | - | - | **2** |
+| `ApplySecurityGroupsToLoadBalancer` | - | 2 | - | - | **2** |
+| `SetSecurityGroups` | - | 2 | - | - | **2** |
+| `CreateDBInstance` | - | 2 | - | - | **2** |
+| `ModifyDBInstance` | - | 2 | - | - | **2** |
+| `PutAccessPointPolicy` | - | 2 | - | - | **2** |
+| `PutBucketAcl` | - | 2 | - | - | **2** |
+| `PutBucketPolicy` | - | 2 | - | - | **2** |
+| `PutObjectAcl` | - | 2 | - | - | **2** |
+| `UpdateSAMLProvider` | - | 2 | - | - | **2** |
+| `SetDefaultPolicyVersion` | - | 2 | - | - | **2** |
+| `ModifyDocumentPermission` | - | 2 | - | - | **2** |
+| `CreateAssociation` | - | 2 | - | - | **2** |
+| `SendCommand` | - | 2 | - | - | **2** |
+| `ListAccessKeys` | - | 2 | - | - | **2** |
+| `ListAttachedRolePolicies` | - | 2 | - | - | **2** |
+| `ListAttachedUserPolicies` | - | 2 | - | - | **2** |
+| `ListGroupsForUser` | - | 2 | - | - | **2** |
+| `ListRoles` | - | 2 | - | - | **2** |
+| `ListUsers` | - | 2 | - | - | **2** |
+| `CreateMailUser` | - | 2 | - | - | **2** |
+| `CreateOrganization` | - | 2 | - | - | **2** |
+| `CreateServiceSpecificCredential` | - | 2 | - | - | **2** |
+| `DeleteServiceSpecificCredential` | - | 2 | - | - | **2** |
+| `DisableMailUsers` | - | 2 | - | - | **2** |
+| `EnableMailUsers` | - | 2 | - | - | **2** |
+| `RegisterToWorkMail` | - | 2 | - | - | **2** |
+| `ResetPassword` | - | 2 | - | - | **2** |
+| `SetDefaultMailDomain` | - | 2 | - | - | **2** |
+| `SetMailUserDetails` | - | 2 | - | - | **2** |
+| `UpdateAccountEmailAddress` | - | 2 | - | - | **2** |
+| `UploadServerCertificate` | - | 2 | - | - | **2** |
 | `AssumeRole` | - | 2 | - | - | **2** |
 | `AddRoleToInstanceProfile` | - | 2 | - | - | **2** |
 | `DeleteRoute` | - | 1 | 1 | - | **2** |
@@ -560,52 +754,19 @@ References by type: 1 connectors, 97 content items, 19 ASIM parsers, 0 other par
 | `ModifySubnetAttribute` | - | 1 | 1 | - | **2** |
 | `ModifyVpcAttribute` | - | 1 | 1 | - | **2** |
 | `DeleteNetworkAclEntry` | - | 1 | 1 | - | **2** |
-| `AllocateAddress` | - | 1 | 1 | - | **2** |
-| `AssociateAddress` | - | 1 | 1 | - | **2** |
-| `CreateNetworkAcl` | - | 1 | 1 | - | **2** |
-| `CreateSecurityGroup` | - | 1 | 1 | - | **2** |
-| `DeleteNetworkAcl` | - | 1 | 1 | - | **2** |
-| `DeleteSecurityGroup` | - | 1 | 1 | - | **2** |
-| `DisassociateAddress` | - | 1 | 1 | - | **2** |
-| `ReleaseAddress` | - | 1 | 1 | - | **2** |
-| `AuthorizeDBSecurityGroupIngress` | - | 1 | - | - | **1** |
-| `CreateDBSecurityGroup` | - | 1 | - | - | **1** |
-| `DeleteDBSecurityGroup` | - | 1 | - | - | **1** |
-| `RevokeDBSecurityGroupIngress` | - | 1 | - | - | **1** |
-| `PutImageScanningConfiguration` | - | 1 | - | - | **1** |
-| `DeleteDetector` | - | 1 | - | - | **1** |
-| `UpdateDetector` | - | 1 | - | - | **1** |
-| `ApplySecurityGroupsToLoadBalancer` | - | 1 | - | - | **1** |
-| `SetSecurityGroups` | - | 1 | - | - | **1** |
-| `CreateDBInstance` | - | 1 | - | - | **1** |
-| `ModifyDBInstance` | - | 1 | - | - | **1** |
-| `PutAccessPointPolicy` | - | 1 | - | - | **1** |
-| `PutBucketAcl` | - | 1 | - | - | **1** |
-| `PutBucketPolicy` | - | 1 | - | - | **1** |
-| `PutObjectAcl` | - | 1 | - | - | **1** |
-| `UpdateSAMLProvider` | - | 1 | - | - | **1** |
-| `SetDefaultPolicyVersion` | - | 1 | - | - | **1** |
-| `ModifyDocumentPermission` | - | 1 | - | - | **1** |
-| `CreateAssociation` | - | 1 | - | - | **1** |
-| `SendCommand` | - | 1 | - | - | **1** |
-| `ListAccessKeys` | - | 1 | - | - | **1** |
-| `ListAttachedRolePolicies` | - | 1 | - | - | **1** |
-| `ListAttachedUserPolicies` | - | 1 | - | - | **1** |
-| `ListGroupsForUser` | - | 1 | - | - | **1** |
-| `ListRoles` | - | 1 | - | - | **1** |
-| `ListUsers` | - | 1 | - | - | **1** |
-| `CreateMailUser` | - | 1 | - | - | **1** |
-| `CreateOrganization` | - | 1 | - | - | **1** |
-| `CreateServiceSpecificCredential` | - | 1 | - | - | **1** |
-| `DeleteServiceSpecificCredential` | - | 1 | - | - | **1** |
-| `DisableMailUsers` | - | 1 | - | - | **1** |
-| `EnableMailUsers` | - | 1 | - | - | **1** |
-| `RegisterToWorkMail` | - | 1 | - | - | **1** |
-| `ResetPassword` | - | 1 | - | - | **1** |
-| `SetDefaultMailDomain` | - | 1 | - | - | **1** |
-| `SetMailUserDetails` | - | 1 | - | - | **1** |
-| `UpdateAccountEmailAddress` | - | 1 | - | - | **1** |
-| `UploadServerCertificate` | - | 1 | - | - | **1** |
+| `!contains Image` | - | 2 | - | - | **2** |
+| `!contains KeyPair` | - | 2 | - | - | **2** |
+| `!contains LaunchTemplate` | - | 2 | - | - | **2** |
+| `!contains Tags` | - | 2 | - | - | **2** |
+| `!contains Volume` | - | 2 | - | - | **2** |
+| `startswith authorize` | - | 2 | - | - | **2** |
+| `startswith create` | - | 2 | - | - | **2** |
+| `startswith delete` | - | 2 | - | - | **2** |
+| `startswith replace` | - | 2 | - | - | **2** |
+| `startswith revoke` | - | 2 | - | - | **2** |
+| `contains Login` | - | 2 | - | - | **2** |
+| `contains login` | - | 2 | - | - | **2** |
+| `contains signin` | - | 2 | - | - | **2** |
 | `PutBucketVersioning` | - | 1 | - | - | **1** |
 | `CreateLoginProfile` | - | 1 | - | - | **1** |
 | `startswith Describe` | - | 1 | - | - | **1** |
@@ -632,19 +793,6 @@ References by type: 1 connectors, 97 content items, 19 ASIM parsers, 0 other par
 | `has_any ListAccountAliases` | - | 1 | - | - | **1** |
 | `has_any ListIdentities` | - | 1 | - | - | **1** |
 | `has_any ListRoles` | - | 1 | - | - | **1** |
-| `!contains Image` | - | 1 | - | - | **1** |
-| `!contains KeyPair` | - | 1 | - | - | **1** |
-| `!contains LaunchTemplate` | - | 1 | - | - | **1** |
-| `!contains Tags` | - | 1 | - | - | **1** |
-| `!contains Volume` | - | 1 | - | - | **1** |
-| `startswith authorize` | - | 1 | - | - | **1** |
-| `startswith create` | - | 1 | - | - | **1** |
-| `startswith delete` | - | 1 | - | - | **1** |
-| `startswith replace` | - | 1 | - | - | **1** |
-| `startswith revoke` | - | 1 | - | - | **1** |
-| `contains Login` | - | 1 | - | - | **1** |
-| `contains login` | - | 1 | - | - | **1** |
-| `contains signin` | - | 1 | - | - | **1** |
 | `CancelDeclarativePoliciesReport` | - | - | 1 | - | **1** |
 | `CreateCarrierGateway` | - | - | 1 | - | **1** |
 | `CreateCoipCidr` | - | - | 1 | - | **1** |
@@ -1366,12 +1514,12 @@ References by type: 1 connectors, 97 content items, 19 ASIM parsers, 0 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `ec2.amazonaws.com` | - | 1 | 16 | - | **17** |
-| `iam.amazonaws.com` | - | 1 | 1 | - | **2** |
-| `!= apigateway.amazonaws.com` | - | 1 | - | - | **1** |
-| `identitystore.amazonaws.com` | - | 1 | - | - | **1** |
-| `workdocs.amazonaws.com` | - | 1 | - | - | **1** |
-| `workmail.amazonaws.com` | - | 1 | - | - | **1** |
+| `ec2.amazonaws.com` | - | 2 | 16 | - | **18** |
+| `iam.amazonaws.com` | - | 2 | 1 | - | **3** |
+| `!= apigateway.amazonaws.com` | - | 2 | - | - | **2** |
+| `identitystore.amazonaws.com` | - | 2 | - | - | **2** |
+| `workdocs.amazonaws.com` | - | 2 | - | - | **2** |
+| `workmail.amazonaws.com` | - | 2 | - | - | **2** |
 | `lambda.amazonaws.com` | - | 1 | - | - | **1** |
 | `s3.amazonaws.com` | - | - | 1 | - | **1** |
 | `cognito-idp.amazonaws.com` | - | - | 1 | - | **1** |
@@ -1386,19 +1534,19 @@ References by type: 1 connectors, 97 content items, 19 ASIM parsers, 0 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `contains accountId` | - | 1 | - | - | **1** |
+| `contains accountId` | - | 2 | - | - | **2** |
 
 ### SessionIssuerUserName
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!contains AWSReservedSSO` | - | 2 | - | - | **2** |
+| `!contains AWSReservedSSO` | - | 4 | - | - | **4** |
 
 ### UserAgent
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `startswith aws-cli` | - | 1 | - | - | **1** |
+| `startswith aws-cli` | - | 2 | - | - | **2** |
 | `has aws-cli` | - | 1 | - | - | **1** |
 | `!endswith .amazonaws.com` | - | 1 | - | - | **1** |
 
@@ -1412,14 +1560,14 @@ References by type: 1 connectors, 97 content items, 19 ASIM parsers, 0 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Anonymous` | - | 1 | - | - | **1** |
+| `Anonymous` | - | 2 | - | - | **2** |
 
 ### UserIdentityType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `AssumedRole` | - | 2 | - | - | **2** |
-| `IAMUser` | - | 2 | - | - | **2** |
+| `AssumedRole` | - | 4 | - | - | **4** |
+| `IAMUser` | - | 3 | - | - | **3** |
 
 ---
 

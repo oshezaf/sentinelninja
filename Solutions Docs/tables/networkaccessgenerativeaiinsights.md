@@ -71,7 +71,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (2)
+## Content Items Using This Table (3)
 
 ### Workbooks (2)
 
@@ -87,20 +87,28 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [AIGovernance](../content/github-only-aigovernance-b2429b32.md) |  |
 
-## Selection Criteria Summary (1 criteria, 1 total references)
+### Defender Workbooks (1)
 
-References by type: 0 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
+**In solution [Global Secure Access](../solutions/global-secure-access.md):** `Activity == "Mcp"`
+
+| Content Item |
+|:-------------|
+| [MCP Servers Dashboard](../content/global-secure-access-mcp-servers-dashboard-ce30d61e-8240-56d5-9776-1d73427c12cd-8934b0e6.md) |
+
+## Selection Criteria Summary (1 criteria, 2 total references)
+
+References by type: 0 connectors, 2 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Activity == "Mcp"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **1** | **0** | **0** | **1** |
+| `Activity == "Mcp"` | - | 2 | - | - | **2** |
+| **Total** | **0** | **2** | **0** | **0** | **2** |
 
 ### Activity
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Mcp` | - | 1 | - | - | **1** |
+| `Mcp` | - | 2 | - | - | **2** |
 
 ---
 

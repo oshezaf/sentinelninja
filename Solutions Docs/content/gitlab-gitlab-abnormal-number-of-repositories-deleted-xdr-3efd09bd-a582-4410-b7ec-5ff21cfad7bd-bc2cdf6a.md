@@ -1,0 +1,61 @@
+# GitLab - Abnormal number of repositories deleted
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Content Index](../content/content-index.md)
+
+---
+
+This hunting queries identify an unusual increase of repo deletion activities adversaries may want to disrupt availability or compromise integrity by deleting business data.
+
+| Attribute | Value |
+|:----------|:------|
+| **Type** | Defender Custom Detection |
+| **Solution** | [GitLab](../solutions/gitlab.md) |
+| **ID** | `xdr-3efd09bd-a582-4410-b7ec-5ff21cfad7bd` |
+| **Content Version** | `3.2.2` |
+| **Schema Version** | `1.0.0` |
+| **Resource Type** | `Microsoft.Security/detectionRules` |
+| **API Version** | `2026-06-01-preview` |
+| **Deployment Scope** | tenant |
+| **Query Surface** | advanced_hunting |
+| **Severity** | medium |
+| **Status** | disabled |
+| **Kind** | CustomDetection |
+| **Tactics** | Impact |
+| **Techniques** | T1485 |
+| **Required Connectors** | [SyslogAma](../connectors/syslogama.md) |
+| **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/GitLab/XDR%20Detections/GitLab_Repo_Deletion.yaml) |
+
+## Content Provenance
+
+| Evidence | Value |
+|:---------|:------|
+| **Provenance** | converted |
+| **Source Content** | `Analytic Rules/GitLab_Repo_Deletion.yaml` (AnalyticsRule) — ID `3efd09bd-a582-4410-b7ec-5ff21cfad7bd` |
+
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `payload_and_registration` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
+|:------|:-------------|:---------------:|:-------------:|:---------:|
+| [`Syslog`](../tables/syslog.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` | ✓ | ✓ | ✓ |
+
+---
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Defender Custom Detections](defender-custom-detections.md) · [Back to GitLab](../solutions/gitlab.md)
+

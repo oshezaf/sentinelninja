@@ -89,7 +89,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (12)
+## Content Items Using This Table (21)
 
 ### Analytic Rules (8)
 
@@ -105,6 +105,21 @@ This table is ingested by the following connectors:
 | [AWS Security Hub - Detect SQS Queue policy allowing public access](../content/aws-security-hub-aws-security-hub-detect-sqs-queue-policy-allowing-public-access-4f0f3c2a-8d44-43f8-9d9a-5b1e0d5f2c11-e5c6f3b7.md) |
 | [AWS Security Hub - Detect SSM documents public sharing enabled](../content/aws-security-hub-aws-security-hub-detect-ssm-documents-public-sharing-enabled-0aa20f8c-b8e4-4a34-a5b8-8b2d9dd7d1c2-2776d00c.md) |
 | [AWS Security Hub - Detect root user lacking MFA](../content/aws-security-hub-aws-security-hub-detect-root-user-lacking-mfa-6b3b9b1d-0d5d-4d4a-9f0f-8d1e2c7a5f44-e099b5c2.md) |
+
+### Defender Custom Detections (8)
+
+**In solution [AWS Security Hub](../solutions/aws-security-hub.md):** `ComplianceStatus == "FAILED"`<br>`RecordState == "ACTIVE"`
+
+| Content Item |
+|:-------------|
+| [AWS Security Hub - Detect CloudTrail trails lacking KMS encryption](../content/aws-security-hub-aws-security-hub-detect-cloudtrail-trails-lacking-kms-encryption-xdr-9c2f6c3b-7fd8-4c5a-9d9d-3c4f9e6a7b21-9c6c8dfb.md) |
+| [AWS Security Hub - Detect EC2 Security groups allowing unrestricted high-risk ports](../content/aws-security-hub-aws-security-hub-detect-ec2-security-groups-allowing-unrestricted-high-risk-ports-xdr-d2b6fa0f-6a4c-4c48-8c64-5e2e1ac4e7b9-8a72d0f0.md) |
+| [AWS Security Hub - Detect IAM Policies allowing full administrative privileges](../content/aws-security-hub-aws-security-hub-detect-iam-policies-allowing-full-administrative-privileges-xdr-de1f71d2-d127-439d-a8a2-e64d3187298a-b42d31de.md) |
+| [AWS Security Hub - Detect IAM root user Access Key existence](../content/aws-security-hub-aws-security-hub-detect-iam-root-user-access-key-existence-xdr-171cbece-be87-4467-8754-63d82b3d3dfb-9b3538f9.md) |
+| [AWS Security Hub - Detect SQS Queue lacking encryption at rest](../content/aws-security-hub-aws-security-hub-detect-sqs-queue-lacking-encryption-at-rest-xdr-7b8c5e2d-6f1c-4a1f-9e2a-3c5f7a8b9c10-793146f6.md) |
+| [AWS Security Hub - Detect SQS Queue policy allowing public access](../content/aws-security-hub-aws-security-hub-detect-sqs-queue-policy-allowing-public-access-xdr-4f0f3c2a-8d44-43f8-9d9a-5b1e0d5f2c11-55eb36cf.md) |
+| [AWS Security Hub - Detect SSM documents public sharing enabled](../content/aws-security-hub-aws-security-hub-detect-ssm-documents-public-sharing-enabled-xdr-0aa20f8c-b8e4-4a34-a5b8-8b2d9dd7d1c2-4b8202d4.md) |
+| [AWS Security Hub - Detect root user lacking MFA](../content/aws-security-hub-aws-security-hub-detect-root-user-lacking-mfa-xdr-6b3b9b1d-0d5d-4d4a-9f0f-8d1e2c7a5f44-8d30b576.md) |
 
 ### Hunting Queries (3)
 
@@ -124,18 +139,26 @@ This table is ingested by the following connectors:
 |:-------------|
 | [AWSSecurityHubComplianceWorkbook](../content/aws-security-hub-awssecurityhubcomplianceworkbook-1ae5d23d.md) |
 
-## Selection Criteria Summary (5 criteria, 12 total references)
+### Defender Workbooks (1)
 
-References by type: 0 connectors, 12 content items, 0 ASIM parsers, 0 other parsers.
+**In solution [AWS Security Hub](../solutions/aws-security-hub.md):** `ComplianceStatus in "FAILED,PASSED"`<br>`RecordState == "ACTIVE"`
+
+| Content Item |
+|:-------------|
+| [AWS Security Hub Compliance Workbook](../content/aws-security-hub-aws-security-hub-compliance-workbook-6a45db48-7a49-58eb-9128-2e089477d21f-ab595a40.md) |
+
+## Selection Criteria Summary (5 criteria, 21 total references)
+
+References by type: 0 connectors, 21 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `ComplianceStatus == "FAILED"`<br>`RecordState == "ACTIVE"` | - | 8 | - | - | **8** |
+| `ComplianceStatus == "FAILED"`<br>`RecordState == "ACTIVE"` | - | 16 | - | - | **16** |
+| `ComplianceStatus in "FAILED,PASSED"`<br>`RecordState == "ACTIVE"` | - | 2 | - | - | **2** |
 | `AwsSecurityFindingGeneratorId == "security-control/CloudTrail.4"`<br>`ComplianceSecurityControlId == "CloudTrail.4"`<br>`ComplianceStatus == "FAILED"`<br>`RecordState == "ACTIVE"` | - | 1 | - | - | **1** |
 | `AwsSecurityFindingGeneratorId == "security-control/EC2.9"`<br>`ComplianceSecurityControlId == "EC2.9"`<br>`ComplianceStatus == "FAILED"`<br>`RecordState == "ACTIVE"` | - | 1 | - | - | **1** |
 | `AwsSecurityFindingGeneratorId == "security-control/IAM.5"`<br>`ComplianceSecurityControlId == "IAM.5"`<br>`ComplianceStatus == "FAILED"`<br>`RecordState == "ACTIVE"` | - | 1 | - | - | **1** |
-| `ComplianceStatus in "FAILED,PASSED"`<br>`RecordState == "ACTIVE"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **12** | **0** | **0** | **12** |
+| **Total** | **0** | **21** | **0** | **0** | **21** |
 
 ### AwsSecurityFindingGeneratorId
 
@@ -157,14 +180,14 @@ References by type: 0 connectors, 12 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `FAILED` | - | 12 | - | - | **12** |
-| `PASSED` | - | 1 | - | - | **1** |
+| `FAILED` | - | 21 | - | - | **21** |
+| `PASSED` | - | 2 | - | - | **2** |
 
 ### RecordState
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `ACTIVE` | - | 12 | - | - | **12** |
+| `ACTIVE` | - | 21 | - | - | **21** |
 
 ---
 

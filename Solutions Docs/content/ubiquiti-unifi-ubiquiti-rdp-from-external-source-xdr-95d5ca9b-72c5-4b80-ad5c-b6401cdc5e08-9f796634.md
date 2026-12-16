@@ -1,0 +1,61 @@
+# Ubiquiti - RDP from external source
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Content Index](../content/content-index.md)
+
+---
+
+Detects remote to local (R2L) RDP connection.
+
+| Attribute | Value |
+|:----------|:------|
+| **Type** | Defender Custom Detection |
+| **Solution** | [Ubiquiti UniFi](../solutions/ubiquiti-unifi.md) |
+| **ID** | `xdr-95d5ca9b-72c5-4b80-ad5c-b6401cdc5e08` |
+| **Content Version** | `3.2.2` |
+| **Schema Version** | `1.0.0` |
+| **Resource Type** | `Microsoft.Security/detectionRules` |
+| **API Version** | `2026-06-01-preview` |
+| **Deployment Scope** | tenant |
+| **Query Surface** | advanced_hunting |
+| **Severity** | medium |
+| **Status** | disabled |
+| **Kind** | CustomDetection |
+| **Tactics** | InitialAccess |
+| **Techniques** | T1133 |
+| **Required Connectors** | [CustomLogsAma](../connectors/customlogsama.md) |
+| **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Ubiquiti%20UniFi/XDR%20Detections/UbiquitiR2LRDP.yaml) |
+
+## Content Provenance
+
+| Evidence | Value |
+|:---------|:------|
+| **Provenance** | converted |
+| **Source Content** | `Analytic Rules/UbiquitiR2LRDP.yaml` (AnalyticsRule) — ID `95d5ca9b-72c5-4b80-ad5c-b6401cdc5e08` |
+
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `payload_and_registration` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Transformations | Ingestion API | Lake-Only |
+|:------|:---------------:|:-------------:|:---------:|
+| [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) | ✓ | ✓ | ✓ |
+
+---
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Defender Custom Detections](defender-custom-detections.md) · [Back to Ubiquiti UniFi](../solutions/ubiquiti-unifi.md)
+

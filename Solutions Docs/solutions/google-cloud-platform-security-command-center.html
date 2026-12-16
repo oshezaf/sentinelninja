@@ -99,12 +99,12 @@
 <tr>
   <td><a href="../tables/googlecloudscc.html"><code>GoogleCloudSCC</code></a></td>
   <td><a href="../connectors/googlesccdefinition.html">Google Security Command Center</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>11 content item(s)</strong>:</p>
+<p>This solution includes <strong>17 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -118,11 +118,19 @@
   <td style="text-align:left">5</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">5</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">5</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 </tbody>
@@ -167,6 +175,43 @@
   <td style="text-align:left">Medium</td>
   <td style="text-align:left">CredentialAccess</td>
   <td style="text-align:left"><a href="../tables/googlecloudscc.html"><code>GoogleCloudSCC</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/google-cloud-platform-security-command-center-gcp-security-command-center-detect-dnssec-disabled-for-xdr-a9c7a4be-b7e7-4045-8028-0d1ffaa049af-396fdc99.html">GCP Security Command Center - Detect DNSSEC disabled for DNS zones</a></td>
+  <td style="text-align:left">Detects Google Cloud DNS zones where DNSSEC is disabled using Security Command Center findings (DNSS...</td>
+  <td style="text-align:left"><a href="../tables/googlecloudscc.html"><code>GoogleCloudSCC</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/google-cloud-platform-security-command-center-gcp-security-command-center-detect-firewall-rules-allo-xdr-f4f92ca4-6ebe-4f2a-90e5-b0d04b709651-a50f2658.html">GCP Security Command Center - Detect Firewall rules allowing unrestricted high-risk ports</a></td>
+  <td style="text-align:left">This query detects GCP Firewall rules that allow unrestricted (0.0.0.0/0) ingress to high-risk ports...</td>
+  <td style="text-align:left"><a href="../tables/googlecloudscc.html"><code>GoogleCloudSCC</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/google-cloud-platform-security-command-center-gcp-security-command-center-detect-open-unrestricted-a-xdr-d8e30113-373a-4f49-a0ad-1a5d8b95b729-ade9eb12.html">GCP Security Command Center - Detect Open/Unrestricted API Keys</a></td>
+  <td style="text-align:left">Detects Google Cloud projects that have API keys with unrestricted API access using Security Command...</td>
+  <td style="text-align:left"><a href="../tables/googlecloudscc.html"><code>GoogleCloudSCC</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/google-cloud-platform-security-command-center-gcp-security-command-center-detect-resources-with-logg-xdr-d1fe8d30-4852-463a-b6ee-3b459788b75d-44e30b06.html">GCP Security Command Center - Detect Resources with Logging Disabled</a></td>
+  <td style="text-align:left">Detects Google Cloud resources where logging is disabled for services like (Cloud Storage buckets, F...</td>
+  <td style="text-align:left"><a href="../tables/googlecloudscc.html"><code>GoogleCloudSCC</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/google-cloud-platform-security-command-center-gcp-security-command-center-detect-projects-with-api-k-xdr-395f3ced-3923-4b83-b05d-8d077fd48c1e-a256754b.html">GCP Security Command Center - Detect projects with API Keys present</a></td>
+  <td style="text-align:left">Detects Google Cloud projects that have API Keys present using Security Command Center API_KEY_EXIST...</td>
+  <td style="text-align:left"><a href="../tables/googlecloudscc.html"><code>GoogleCloudSCC</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>
@@ -219,6 +264,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/google-cloud-platform-security-command-center-gcpsecuritycommandcenter-9721ba4c.html">GCPSecurityCommandCenter</a></td>
   <td style="text-align:left"><a href="../tables/googlecloudscc.html"><code>GoogleCloudSCC</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/google-cloud-platform-security-command-center-google-cloud-platform-security-command-center-f6aa23b8-caad-539b-897c-2cc9789f03ed-5717ec97.html">Google Cloud Platform Security Command Center</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/googlecloudscc.html"><code>GoogleCloudSCC</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

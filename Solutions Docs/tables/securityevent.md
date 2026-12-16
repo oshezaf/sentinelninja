@@ -326,7 +326,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (270)
+## Content Items Using This Table (343)
 
 ### Analytic Rules (109)
 
@@ -519,6 +519,115 @@ This table is ingested by the following connectors:
 | [User account created and deleted within 10 mins](../content/standalone-content-user-account-created-and-deleted-within-10-mins-4b93c5af-d20b-4236-b696-a28b8c51407f-630c51ec.md) |  |
 | [User account enabled and disabled within 10 mins](../content/standalone-content-user-account-enabled-and-disabled-within-10-mins-3d023f64-8225-41a2-9570-2bd7c2c4535e-4f6dcffb.md) |  |
 
+### Defender Custom Detections (57)
+
+**In solution [Attacker Tools Threat Protection Essentials](../solutions/attacker-tools-threat-protection-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [PowerShell Encoded Command Execution (Living off the Land)](../content/attacker-tools-threat-protection-essentials-powershell-encoded-command-execution-living-off-the-land-xdr-7b2f4d1a-9c3e-4f72-8b1d-3e6a9f2c4b8d-ae0e5a12.md) | `EventID == "4688"` |
+| [Powershell Empire Cmdlets Executed in Command Line](../content/attacker-tools-threat-protection-essentials-powershell-empire-cmdlets-executed-in-command-line-xdr-ef88eb96-861c-43a0-ab16-f3835a97c928-8c4d141c.md) |  |
+
+**In solution [Dev 0270 Detection and Hunting](../solutions/dev-0270-detection-and-hunting.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [DEV-0270 New User Creation](../content/dev-0270-detection-and-hunting-dev-0270-new-user-creation-xdr-7965f0be-c039-4d18-8ee8-9a6add8aecf3-658437c0.md) |  |
+| [Dev-0270 Malicious Powershell usage](../content/dev-0270-detection-and-hunting-dev-0270-malicious-powershell-usage-xdr-422ca2bf-598b-4872-82bb-5f7e8fa731e7-165e8881.md) |  |
+| [Dev-0270 Registry IOC - September 2022](../content/dev-0270-detection-and-hunting-dev-0270-registry-ioc-september-2022-xdr-2566e99f-ad0f-472a-b9ac-d3899c9283e6-30bdaebb.md) |  |
+| [Dev-0270 WMIC  Discovery](../content/dev-0270-detection-and-hunting-dev-0270-wmic-discovery-xdr-6b652b4f-9810-4eec-9027-7aa88ce4db23-4fad5c0b.md) |  |
+
+**In solution [EatonForeseer](../solutions/eatonforeseer.md):** `AccountType == "User"`<br>`EventID in "4624,4625,4634,4647,4648,4675"`
+
+| Content Item |
+|:-------------|
+| [EatonForeseer - Unauthorized Logins](../content/eatonforeseer-eatonforeseer-unauthorized-logins-xdr-5a7fccb8-3ed0-44f2-8477-540af3ef4d92-ec381961.md) |
+
+**In solution [Endpoint Threat Protection Essentials](../solutions/endpoint-threat-protection-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Base64 encoded Windows process command-lines](../content/endpoint-threat-protection-essentials-base64-encoded-windows-process-command-lines-xdr-ca67c83e-7fff-4127-a3e3-1af66d6d4cad-7a962da2.md) |  |
+| [CertUtil Used for File Download (Living off the Land)](../content/endpoint-threat-protection-essentials-certutil-used-for-file-download-living-off-the-land-xdr-4a9d3c2e-7f1b-4e58-9a0c-2d5b8e3f1a7c-58441a40.md) | `EventID == "4688"` |
+| [Malware in the recycle bin](../content/endpoint-threat-protection-essentials-malware-in-the-recycle-bin-xdr-75bf9902-0789-47c1-a5d8-f57046aa72df-54588325.md) |  |
+| [Potential Remote Desktop Tunneling](../content/endpoint-threat-protection-essentials-potential-remote-desktop-tunneling-xdr-d2e8fd50-8d66-11ec-b909-0242ac120002-7517f46a.md) | `EventID in "4624,4625"`<br>`LogonType == "10"` |
+| [Process executed from binary hidden in Base64 encoded file](../content/endpoint-threat-protection-essentials-process-executed-from-binary-hidden-in-base64-encoded-file-xdr-d6190dde-8fd2-456a-ac5b-0a32400b0464-f660b296.md) |  |
+| [Security Event log cleared](../content/endpoint-threat-protection-essentials-security-event-log-cleared-xdr-80da0a8f-cfe1-4cd0-a895-8bc1771a720e-6cbfa475.md) | `EventSourceName == "Microsoft-Windows-Eventlog"` |
+| [Windows Binaries Executed from Non-Default Directory](../content/endpoint-threat-protection-essentials-windows-binaries-executed-from-non-default-directory-xdr-15049017-527f-4d3b-b011-b0e99e68ef45-6e6bd06c.md) | `EventID == "4688"`<br>`NewProcessName has "C:\\Windows\\"` |
+
+**In solution [Microsoft Active Directory Tier Model](../solutions/microsoft-active-directory-tier-model.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [PROD (TM001.1) - GROUP - Added to Group Outside the Object Tier Level](../content/microsoft-active-directory-tier-model-prod-tm001.1-group-added-to-group-outside-the-object-tier-leve-xdr-b300c7f8-dc5e-4fc6-879b-63f0013358ce-c149e9f2.md) | `Activity has "modified"`<br>`EventData has "OperationType"`<br>`EventID == "5136"` |
+| [PROD (TM002.1) - OBJECT - Created or Deleted a Tier Level Object](../content/microsoft-active-directory-tier-model-prod-tm002.1-object-created-or-deleted-a-tier-level-object-xdr-b58adf25-fb44-4296-9b6c-0e6b97139dad-91ae01cb.md) | `EventID in "5137,5141"` |
+| [PROD (TM003.1) - OBJECT - Moved or Recovered a Tier Level Account](../content/microsoft-active-directory-tier-model-prod-tm003.1-object-moved-or-recovered-a-tier-level-account-xdr-1d858e12-777d-4156-b0af-b5ef410739e6-19514c16.md) | `EventID in "5138,5139"` |
+| [PROD (TM004.1) - OBJECT - Enabled, Disabled, Unlocked, or Password Reset of a Tier Level Object](../content/microsoft-active-directory-tier-model-prod-tm004.1-object-enabled,-disabled,-unlocked,-or-password-r-xdr-1da0cf44-c927-4b6f-9b43-91871b2391b3-59dfde64.md) | `EventData has "AttributeLDAPDisplayName"`<br>`EventData has "AttributeValue"`<br>`EventData has "OperationType"`<br>`EventID == "5136"` |
+| [PROD (TM005.1) - GPO - Linked, Unlinked, or Enforced at Tier Level OU](../content/microsoft-active-directory-tier-model-prod-tm005.1-gpo-linked,-unlinked,-or-enforced-at-tier-level-o-xdr-02cf2172-0eb7-4a4a-bce7-7251cdd3e233-212fbf2d.md) | `Activity has "modified"`<br>`EventData has ";0]"`<br>`EventData has ";1]"`<br>`EventData has ";2]"`<br>`EventData has "<Data Name="`<br>`EventID == "5136"` |
+| [PROD (TM006.1) - ACL - Modified at Tier Level OU](../content/microsoft-active-directory-tier-model-prod-tm006.1-acl-modified-at-tier-level-ou-xdr-f3e2433b-6456-4009-a1cb-0d4eb3a36125-b9c27158.md) | `Activity has "modified"`<br>`EventData has "<Data Name="`<br>`EventID == "5136"` |
+| [PROD (TM007.1) - OU - Created or Deleted at Tier Level](../content/microsoft-active-directory-tier-model-prod-tm007.1-ou-created-or-deleted-at-tier-level-xdr-4e027b5f-fc4a-4de6-be24-3eb9324e2fc8-e00735a8.md) | `EventID in "5137,5141"` |
+| [PROD (TM008.1) - GPO - Linked, Unlinked, or Enforced at Root of Domain](../content/microsoft-active-directory-tier-model-prod-tm008.1-gpo-linked,-unlinked,-or-enforced-at-root-of-doma-xdr-fe468726-b1dc-4e76-adad-3480de4a2c56-445b2a10.md) | `Activity has "modified"`<br>`EventData has ";0]"`<br>`EventData has ";1]"`<br>`EventData has ";2]"`<br>`EventData has "<Data Name="`<br>`EventID == "5136"` |
+| [PROD (TM009.1) - ACL - Modified at Root of the Domain](../content/microsoft-active-directory-tier-model-prod-tm009.1-acl-modified-at-root-of-the-domain-xdr-7437402c-800b-4cf3-90d9-0c1f12204375-cd3371b6.md) | `Activity has "modified"`<br>`EventData has "<Data Name="`<br>`EventID == "5136"` |
+| [PROD (TM010.1) - BITLOCKER - Stored Bitlocker Recovery Key to Tier Level Computer Object](../content/microsoft-active-directory-tier-model-prod-tm010.1-bitlocker-stored-bitlocker-recovery-key-to-tier-l-xdr-eea9c640-afe0-4ce4-9a41-c409d4c2c924-93df026e.md) | `EventID == "5137"` |
+| [PROD (TM011.1) - LAPS - Tier Level Computer Object LAPS Password Expiration Time Set Manually](../content/microsoft-active-directory-tier-model-prod-tm011.1-laps-tier-level-computer-object-laps-password-exp-xdr-daf2b9f7-dcf2-4b45-831a-d7142318c7e9-defa796a.md) | `AccountType == "User"`<br>`EventID == "5136"` |
+| [PROD (TM012.1) - GPO - Enforced Outside of Tier Model](../content/microsoft-active-directory-tier-model-prod-tm012.1-gpo-enforced-outside-of-tier-model-xdr-05846968-15cc-4309-bddc-eaa296f84af1-618a2380.md) | `Activity has "modified"`<br>`EventData has ";0]"`<br>`EventData has ";1]"`<br>`EventData has ";2]"`<br>`EventData has "<Data Name="`<br>`EventID == "5136"` |
+| [PROD (TM013.1) - OU - Block Inheritance was Enabled on an OU](../content/microsoft-active-directory-tier-model-prod-tm013.1-ou-block-inheritance-was-enabled-on-an-ou-xdr-17371300-904a-4af5-9550-cf57ee727bb7-44205206.md) | `Activity has "modified"`<br>`EventData has "<Data Name="`<br>`EventID == "5136"` |
+| [PROD (TM014.1) - GPO - Linked, Unlinked, or Enforced at the AD Site Level](../content/microsoft-active-directory-tier-model-prod-tm014.1-gpo-linked,-unlinked,-or-enforced-at-the-ad-site--xdr-38f2f6f4-2869-401c-8341-e3a5c11018a5-6f2d0b3b.md) | `Activity has "modified"`<br>`EventData has ";0]"`<br>`EventData has ";1]"`<br>`EventData has ";2]"`<br>`EventData has "<Data Name="`<br>`EventID == "5136"` |
+| [PROD (TM015.1) - ACL - Modified at KRBTGT or AdminSDHolder Object Level](../content/microsoft-active-directory-tier-model-prod-tm015.1-acl-modified-at-krbtgt-or-adminsdholder-object-le-xdr-a9f94bf1-856e-40ff-a176-24f967da1e27-070089d9.md) | `Activity has "modified"`<br>`EventData has "<Data Name="`<br>`EventID == "5136"` |
+| [PROD (TM016.1) - GROUP - Added to Well-Known or Tier Model Group](../content/microsoft-active-directory-tier-model-prod-tm016.1-group-added-to-well-known-or-tier-model-group-xdr-763fc00b-4971-43c2-9cd1-f12b58a542bd-93659759.md) | `EventID == "5136"` |
+| [PROD (TM017.1) - GROUP - Tier 0 Added to Allow RODC Password Replication Group](../content/microsoft-active-directory-tier-model-prod-tm017.1-group-tier-0-added-to-allow-rodc-password-replica-xdr-634a69b4-0e46-4349-8463-af1c8d191620-7d615565.md) | `Activity has "modified"`<br>`EventData has "OperationType"`<br>`EventData matchesregex "(?i)CN=Allowed RODC Password Replication Group,CN=Users"`<br>`EventID == "5136"` |
+| [PROD (TM018.1) - DOMAIN - Child Domain promoted within the Forest](../content/microsoft-active-directory-tier-model-prod-tm018.1-domain-child-domain-promoted-within-the-forest-xdr-ff1bec81-e241-44bf-98ed-c6e37805a2e3-824ab2c5.md) | `EventData has "CN=Partitions,CN=Configuration"`<br>`EventID == "5137"` |
+| [PROD (TM019.1) - TRUST - A new AD Trust has been established](../content/microsoft-active-directory-tier-model-prod-tm019.1-trust-a-new-ad-trust-has-been-established-xdr-891315d2-e080-4ac8-af5a-50bae17f2d4d-df674988.md) | `EventData has "CN=System"`<br>`EventID == "5137"` |
+
+**In solution [Network Threat Protection Essentials](../solutions/network-threat-protection-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Network endpoint to host executable correlation](../content/network-threat-protection-essentials-network-endpoint-to-host-executable-correlation-xdr-01f64465-b1ef-41ea-a7f5-31553a11ad43-9a70365c.md) |  |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [TI Map Email entity to SecurityEvent](../content/threat-intelligence-new-ti-map-email-entity-to-securityevent-xdr-0a59051d-aed4-4fb6-bf84-bc80534482b2-805460d6.md) |  |
+| [TI Map File Hash to Security Event](../content/threat-intelligence-new-ti-map-file-hash-to-security-event-xdr-9f7dc779-1e51-4925-ae4a-db1db933077f-909acb2e.md) |  |
+
+**In solution [Web Shells Threat Protection](../solutions/web-shells-threat-protection.md):** `AccessMask in "0x10,0x100,0x2,0x4"`<br>`CommandLine has "SysAidServer"`<br>`EventID in "4663,4688"`<br>`ObjectName endswith ".jsp"`<br>`Process has_any "java.exe"`
+
+| Content Item |
+|:-------------|
+| [Identify SysAid Server web shell creation](../content/web-shells-threat-protection-identify-sysaid-server-web-shell-creation-xdr-50eb4cbd-188f-44f4-b964-bab84dcdec10-f418b9f3.md) |
+
+**In solution [Windows Security Events](../solutions/windows-security-events.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [AD FS Remote Auth Sync Connection](../content/windows-security-events-ad-fs-remote-auth-sync-connection-xdr-2f4165a6-c4fb-4e94-861e-37f1b4d6c0e6-772906a9.md) | `EventID in "412,501,5156"` |
+| [AD user enabled and password not set within 48 hours](../content/windows-security-events-ad-user-enabled-and-password-not-set-within-48-hours-xdr-62085097-d113-459f-9ea7-30216f2ee6af-73927d1c.md) |  |
+| [Excessive Windows Logon Failures](../content/windows-security-events-excessive-windows-logon-failures-xdr-2391ce61-8c8d-41ac-9723-d945b2e90720-a5c195ad.md) | `AccountType == "User"`<br>`EventID == "4625"` |
+| [Exchange OAB Virtual Directory Attribute Containing Potential Webshell](../content/windows-security-events-exchange-oab-virtual-directory-attribute-containing-potential-webshell-xdr-faf1a6ff-53b5-4f92-8c55-4b20e9957594-d4413877.md) | `EventID == "5136"` |
+| [Gain Code Execution on ADFS Server via SMB + Remote Service or Scheduled Task](../content/windows-security-events-gain-code-execution-on-adfs-server-via-smb-+-remote-service-or-scheduled-tas-xdr-12dcea64-bec2-41c9-9df2-9f28461b1295-7bd0c35c.md) | `Account !endswith "$"`<br>`EventID in "4624,4688,4697,4698,4699,4700,4701,4702,5145"`<br>`LogonType == "3"`<br>`RelativeTargetName in "atsvc,svcctl"` |
+| [Microsoft Entra ID Local Device Join Information and Transport Key Registry Keys Access](../content/windows-security-events-microsoft-entra-id-local-device-join-information-and-transport-key-registry--xdr-a356c8bd-c81d-428b-aa36-83be706be034-373dca3f.md) | `EventID in "4656,4663"` |
+| [NRT Base64 Encoded Windows Process Command-lines](../content/windows-security-events-nrt-base64-encoded-windows-process-command-lines-xdr-c3e5dbaa-a540-408c-8b36-68bdfb3df088-c5a4492c.md) | `CommandLine contains "TVqQAAMAAAAEAAA"`<br>`EventID == "4688"` |
+| [NRT Process executed from binary hidden in Base64 encoded file](../content/windows-security-events-nrt-process-executed-from-binary-hidden-in-base64-encoded-file-xdr-7ad4c32b-d0d2-411c-a0e8-b557afa12fce-056c0e83.md) | `CommandLine contains ".decode("`<br>`CommandLine contains ".decode64("`<br>`CommandLine contains "base64 --decode"`<br>`EventID == "4688"` |
+| [NRT Security Event log cleared](../content/windows-security-events-nrt-security-event-log-cleared-xdr-508cef41-2cd8-4d40-a519-b04826a9085f-329fd6d8.md) | `EventID == "1102"`<br>`EventSourceName == "Microsoft-Windows-Eventlog"` |
+| [New EXE deployed via Default Domain or Default Domain Controller Policies](../content/windows-security-events-new-exe-deployed-via-default-domain-or-default-domain-controller-policies-xdr-05b4bccd-dd12-423d-8de4-5a6fb526bb4f-e4c09a47.md) | `EventID == "4688"`<br>`NewProcessName has_any "Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}"` |
+| [Non Domain Controller Active Directory Replication](../content/windows-security-events-non-domain-controller-active-directory-replication-xdr-b9d2eebc-5dcb-4888-8165-900db44443ab-c7667e59.md) | `AccountType != "Machine"`<br>`EventID in "4624,4662"`<br>`LogonType == "3"`<br>`ObjectServer == "DS"`<br>`Properties has "1131f6aa-9c07-11d1-f79f-00c04fc2dcd2"`<br>`Properties has "1131f6ad-9c07-11d1-f79f-00c04fc2dcd2"`<br>`Properties has "89e95b76-444d-4c62-991a-0facbeda640c"` |
+| [Potential Fodhelper UAC Bypass](../content/windows-security-events-potential-fodhelper-uac-bypass-xdr-56f3f35c-3aca-4437-a1fb-b7a84dc4af00-c942af44.md) | `EventID in "4657,4688"`<br>`ParentProcessName endswith "cmd.exe"`<br>`ParentProcessName endswith "powershell.exe"`<br>`ParentProcessName endswith "powershell_ise.exe"`<br>`Process == "fodhelper.exe"` |
+| [Potential re-named sdelete usage](../content/windows-security-events-potential-re-named-sdelete-usage-xdr-720d12c6-a08c-44c4-b18f-2236412d59b0-e46c04f0.md) | `CommandLine !has "sdelete"`<br>`CommandLine has_all "accepteula"`<br>`EventID == "4688"`<br>`Process != "sdelete.exe"` |
+| [Process Execution Frequency Anomaly](../content/windows-security-events-process-execution-frequency-anomaly-xdr-2c55fe7a-b06f-4029-a5b9-c54a2320d7b8-b48b8f81.md) | `EventID == "4688"` |
+| [Scheduled Task Hide](../content/windows-security-events-scheduled-task-hide-xdr-6dd2629c-534b-4275-8201-d7968b4fa77e-fbf484cc.md) | `EventID == "4657"` |
+| [Sdelete deployed via GPO and run recursively](../content/windows-security-events-sdelete-deployed-via-gpo-and-run-recursively-xdr-d9f28fdf-abc8-4f1a-a7e7-1aaec87a2fc5-9e324817.md) | `CommandLine has "-k GPSvcGroup"`<br>`CommandLine has "-s gpsvc"`<br>`CommandLine has "sdelete"`<br>`CommandLine has_all "-s"`<br>`EventID == "4688"`<br>`ParentProcessName endswith "svchost.exe"`<br>`Process in "sdelete.exe,svchost.exe"` |
+| [SecurityEvent - Multiple authentication failures followed by a success](../content/windows-security-events-securityevent-multiple-authentication-failures-followed-by-a-success-xdr-cf3ede88-a429-493b-9108-3e46d3c741f7-eb789546.md) | `EventID in "4624,4625"` |
+| [Starting or Stopping HealthService to Avoid Detection](../content/windows-security-events-starting-or-stopping-healthservice-to-avoid-detection-xdr-2bc7b4ae-eeaa-4538-ba15-ef298ec1ffae-dee6e8d7.md) | `EventID in "4624,4656"` |
+| [WMI Spawning Suspicious Child Process (Living off the Land)](../content/windows-security-events-wmi-spawning-suspicious-child-process-living-off-the-land-xdr-3c8e5f0b-1d4a-4b69-9c2e-7f0d3a5e8b1f-e02df510.md) | `EventID == "4688"` |
+
+**In solution [Zinc Open Source](../solutions/zinc-open-source.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Zinc Actor IOCs files - October 2022](../content/zinc-open-source-zinc-actor-iocs-files-october-2022-xdr-9a7f6651-801b-491c-a548-8b454b356eaa-27ea97c7.md) |  |
+
 ### Hunting Queries (117)
 
 **In solution [Attacker Tools Threat Protection Essentials](../solutions/attacker-tools-threat-protection-essentials.md):**
@@ -693,7 +802,7 @@ This table is ingested by the following connectors:
 | [Suspicious command line tokens in LolBins or LolScripts](../content/github-only-suspicious-command-line-tokens-in-lolbins-or-lolscripts-4a6030de-c11c-4206-b4ea-cd005ebf80a2-42ab652c.md) | `EventID == "4688"`<br>`SubjectUserName != "SYSTEM"`<br>`SubjectUserName !endswith "$"` |
 | [Users Opening and Reading the Local Device Identity Key](../content/github-only-users-opening-and-reading-the-local-device-identity-key-9feddda0-6f46-43b4-a54f-5921e2b136b8-8ee3fb2f.md) | `Activity == "5058 - Key file operation."` |
 
-### Workbooks (44)
+### Workbooks (45)
 
 **In solution [AzureSecurityBenchmark](../solutions/azuresecuritybenchmark.md):** `Account !contains "ANONYMOUS LOGON"`<br>`AuthenticationPackageName == "NTLM"`<br>`EventID in "2889,3000,4624,4768,4769,4776"`<br>`LmPackageName == "NTLM V1"`<br>`PackageName contains "WDigest"`
 
@@ -736,6 +845,12 @@ This table is ingested by the following connectors:
 | Workbook |
 |:-------------|
 | [HIPAACompliance](../content/hipaa-compliance-hipaacompliance-3850f8c8.md) |
+
+**In solution [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md):** `EventID == "4769"`
+
+| Workbook |
+|:-------------|
+| [HybridAttack-Cloud&Identity](../content/hybrid-attack-cloud-&-identity-hybridattack-cloud&identity-847f4a4f.md) |
 
 **In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
@@ -835,6 +950,93 @@ etsetupsvc.dll"`<br>`NewProcessName has "SolarWinds"`<br>`ObjectName contains "<
 | [WorkspaceUsage](../content/github-only-workspaceusage-97e7cfa7.md) | `NewUacValue != "-"` |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
 
+### Defender Workbooks (15)
+
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
+
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |  |
+
+**In solution [DPDP Compliance](../solutions/dpdp-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Digital Personal Data Protection (DPDP) Compliance (Preview)](../content/dpdp-compliance-digital-personal-data-protection-dpdp-compliance-preview-0cdcebee-a4a4-5aa2-b643-48c9265b188c-80160709.md) |  |
+
+**In solution [EatonForeseer](../solutions/eatonforeseer.md):** `AccountType == "User"`<br>`EventID in "4624,4625,4634,4647,4648,4675"`<br>`Process != "-"`
+
+| Content Item |
+|:-------------|
+| [EatonForeseerHealthAndAccess](../content/eatonforeseer-eatonforeseerhealthandaccess-1634cf9e-79b7-524c-bbed-3a2620e0b449-344557f7.md) |
+
+**In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [GDPR Compliance And Data Security (Preview)](../content/gdpr-compliance-&-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.md) |  |
+
+**In solution [HIPAA Compliance](../solutions/hipaa-compliance.md):** `EventID in "4624,4625"`
+
+| Content Item |
+|:-------------|
+| [HIPAA Compliance Workbook (Preview)](../content/hipaa-compliance-hipaa-compliance-workbook-preview-30cac020-0a57-5d5b-abeb-282bc1b66a9d-2108bec2.md) |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
+
+**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):** `ErrorCode == "50126"`<br>`EventID in "4723,4724"`
+
+| Content Item |
+|:-------------|
+| [Insider Risk Management](../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.md) |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |  |
+
+**In solution [PCI DSS Compliance](../solutions/pci-dss-compliance.md):** `Activity has "privileged"`<br>`Activity has_any "An account failed to log on"`<br>`SubjectUserName !has "$"`
+
+| Content Item |
+|:-------------|
+| [PCI DSS Compliance](../content/pci-dss-compliance-pci-dss-compliance-741b5044-a5e9-5460-b64c-697e2d9be3b0-bdc175fa.md) |
+
+**In solution [SOX IT Compliance](../solutions/sox-it-compliance.md):** `EventID in "1100,1102,1104,1240,1241,1242,4656,4657,4660,4663,4670,4688,4719,4720,4726,4732,4739,4754,4907"`<br>`ObjectName has_any "xlsx"`
+
+| Content Item |
+|:-------------|
+| [SOXITCompliance](../content/sox-it-compliance-soxitcompliance-92992aac-b0c0-5748-9d46-9439c3d9a2b7-2062b30a.md) |
+
+**In solution [Windows Firewall](../solutions/windows-firewall.md):** `AccountType == "User"`<br>`EventID in "4624,4625"`<br>`LogonType == "10"`
+
+| Content Item |
+|:-------------|
+| [Windows Firewall](../content/windows-firewall-windows-firewall-80c9fb2b-e992-5547-a029-b7d28fd287b3-c3ec5aaa.md) |
+
+**In solution [Windows Security Events](../solutions/windows-security-events.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [EventAnalyzer](../content/windows-security-events-eventanalyzer-82d884a4-f72d-542e-ad9e-53c6db81345e-28420d04.md) | `EventID in "4656,4657,4658,4660,4661,4663,4664,4670,4671,4673,4674,4690,4691,4698,4699,4700,4701,4702,4715,4719,4817,4902,4904,4905,4906,4907,4908,4912,4985,5031,5039,5051,5140,5142,5143,5144,5148,5149,5150,5151,5154,5155,5156,5157,5158,5159,5168,5888,5889,5890"` |
+| [IdentityAndAccess](../content/windows-security-events-identityandaccess-58f6d420-d02b-5778-902a-c5c6bbd77cda-07a55433.md) | `Process != "-"` |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
+
 ## Parsers Using This Table (7)
 
 ### ASIM Parsers (6)
@@ -865,59 +1067,67 @@ This table collects data from the following Azure resource types:
 - `microsoft.scvmm/virtualmachines`
 - `microsoft.compute/virtualmachinescalesets`
 
-## Selection Criteria Summary (133 criteria, 185 total references)
+## Selection Criteria Summary (133 criteria, 238 total references)
 
-References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other parsers.
+References by type: 1 connectors, 231 content items, 5 ASIM parsers, 1 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `EventID == "4688"` | - | 21 | 1 | - | **22** |
+| `EventID == "4688"` | - | 25 | 1 | - | **26** |
 | `EventID in "9208,9211,9212"`<br>`EventSourceName == "Semperis-DSP-Security"` | 1 | 7 | - | 1 | **9** |
-| `EventID in "4624,4625"` | - | 5 | - | - | **5** |
-| `Activity has "modified"`<br>`EventData has ";0]"`<br>`EventData has ";1]"`<br>`EventData has ";2]"`<br>`EventData has "<Data Name="`<br>`EventID == "5136"` | - | 4 | - | - | **4** |
-| `Activity has "modified"`<br>`EventData has "<Data Name="`<br>`EventID == "5136"` | - | 4 | - | - | **4** |
-| `EventID == "5136"` | - | 4 | - | - | **4** |
+| `Activity has "modified"`<br>`EventData has ";0]"`<br>`EventData has ";1]"`<br>`EventData has ";2]"`<br>`EventData has "<Data Name="`<br>`EventID == "5136"` | - | 8 | - | - | **8** |
+| `Activity has "modified"`<br>`EventData has "<Data Name="`<br>`EventID == "5136"` | - | 8 | - | - | **8** |
+| `EventID in "4624,4625"` | - | 7 | - | - | **7** |
+| `EventID == "5136"` | - | 6 | - | - | **6** |
+| `EventID in "5137,5141"` | - | 4 | - | - | **4** |
+| `AccountType == "User"`<br>`EventID == "4625"` | - | 3 | - | - | **3** |
+| `EventID == "4657"` | - | 3 | - | - | **3** |
 | `EventID == "4740"` | - | 3 | - | - | **3** |
-| `EventID in "5137,5141"` | - | 2 | - | - | **2** |
-| `AccountType == "User"`<br>`EventID == "4625"` | - | 2 | - | - | **2** |
-| `EventID == "4657"` | - | 2 | - | - | **2** |
+| `AccountType == "User"`<br>`EventID in "4624,4625,4634,4647,4648,4675"` | - | 2 | - | - | **2** |
+| `EventID in "4624,4625"`<br>`LogonType == "10"` | - | 2 | - | - | **2** |
+| `EventSourceName == "Microsoft-Windows-Eventlog"` | - | 2 | - | - | **2** |
+| `EventID == "4688"`<br>`NewProcessName has "C:\\Windows\\"` | - | 2 | - | - | **2** |
+| `Activity has "modified"`<br>`EventData has "OperationType"`<br>`EventID == "5136"` | - | 2 | - | - | **2** |
+| `EventID in "5138,5139"` | - | 2 | - | - | **2** |
+| `EventData has "AttributeLDAPDisplayName"`<br>`EventData has "AttributeValue"`<br>`EventData has "OperationType"`<br>`EventID == "5136"` | - | 2 | - | - | **2** |
+| `EventID == "5137"` | - | 2 | - | - | **2** |
+| `AccountType == "User"`<br>`EventID == "5136"` | - | 2 | - | - | **2** |
+| `Activity has "modified"`<br>`EventData has "OperationType"`<br>`EventData matchesregex "(?i)CN=Allowed RODC Password Replication Group,CN=Users"`<br>`EventID == "5136"` | - | 2 | - | - | **2** |
+| `EventData has "CN=Partitions,CN=Configuration"`<br>`EventID == "5137"` | - | 2 | - | - | **2** |
+| `EventData has "CN=System"`<br>`EventID == "5137"` | - | 2 | - | - | **2** |
+| `AccessMask in "0x10,0x100,0x2,0x4"`<br>`CommandLine has "SysAidServer"`<br>`EventID in "4663,4688"`<br>`ObjectName endswith ".jsp"`<br>`Process has_any "java.exe"` | - | 2 | - | - | **2** |
+| `EventID in "412,501,5156"` | - | 2 | - | - | **2** |
+| `Account !endswith "$"`<br>`EventID in "4624,4688,4697,4698,4699,4700,4701,4702,5145"`<br>`LogonType == "3"`<br>`RelativeTargetName in "atsvc,svcctl"` | - | 2 | - | - | **2** |
+| `EventID in "4656,4663"` | - | 2 | - | - | **2** |
+| `EventID == "4688"`<br>`NewProcessName has_any "Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}"` | - | 2 | - | - | **2** |
+| `AccountType != "Machine"`<br>`EventID in "4624,4662"`<br>`LogonType == "3"`<br>`ObjectServer == "DS"`<br>`Properties has "1131f6aa-9c07-11d1-f79f-00c04fc2dcd2"`<br>`Properties has "1131f6ad-9c07-11d1-f79f-00c04fc2dcd2"`<br>`Properties has "89e95b76-444d-4c62-991a-0facbeda640c"` | - | 2 | - | - | **2** |
+| `CommandLine contains "TVqQAAMAAAAEAAA"`<br>`EventID == "4688"` | - | 2 | - | - | **2** |
+| `CommandLine contains ".decode("`<br>`CommandLine contains ".decode64("`<br>`CommandLine contains "base64 --decode"`<br>`EventID == "4688"` | - | 2 | - | - | **2** |
+| `EventID == "1102"`<br>`EventSourceName == "Microsoft-Windows-Eventlog"` | - | 2 | - | - | **2** |
+| `EventID in "4657,4688"`<br>`ParentProcessName endswith "cmd.exe"`<br>`ParentProcessName endswith "powershell.exe"`<br>`ParentProcessName endswith "powershell_ise.exe"`<br>`Process == "fodhelper.exe"` | - | 2 | - | - | **2** |
+| `CommandLine !has "sdelete"`<br>`CommandLine has_all "accepteula"`<br>`EventID == "4688"`<br>`Process != "sdelete.exe"` | - | 2 | - | - | **2** |
+| `CommandLine has "-k GPSvcGroup"`<br>`CommandLine has "-s gpsvc"`<br>`CommandLine has "sdelete"`<br>`CommandLine has_all "-s"`<br>`EventID == "4688"`<br>`ParentProcessName endswith "svchost.exe"`<br>`Process in "sdelete.exe,svchost.exe"` | - | 2 | - | - | **2** |
+| `EventID in "4624,4656"` | - | 2 | - | - | **2** |
 | `AccountType != "Machine"`<br>`CommandLine has_all "advfirewall"`<br>`EventID == "1"`<br>`Process == "netsh.exe"` | - | 2 | - | - | **2** |
+| `EventID == "4769"` | - | 2 | - | - | **2** |
 | `EventID in "4648,4673,4688,8002"` | - | 2 | - | - | **2** |
 | `CommandLine has "/s"`<br>`EventID == "4688"`<br>`NewProcessName == "C:\\Windows\\System32\\schtasks.exe"` | - | 2 | - | - | **2** |
 | `EventID == "4688"`<br>`SubjectUserName != "SYSTEM"`<br>`SubjectUserName !endswith "$"` | - | 2 | - | - | **2** |
 | `EventID in "4624,4625"`<br>`TargetDomainName !in "Window Manager,Font Driver Host"` | - | 2 | - | - | **2** |
-| `AccountType == "User"`<br>`EventID in "4624,4625,4634,4647,4648,4675"` | - | 1 | - | - | **1** |
-| `EventID in "4624,4625"`<br>`LogonType == "10"` | - | 1 | - | - | **1** |
-| `EventSourceName == "Microsoft-Windows-Eventlog"` | - | 1 | - | - | **1** |
-| `EventID == "4688"`<br>`NewProcessName has "C:\\Windows\\"` | - | 1 | - | - | **1** |
+| `AccountType == "User"`<br>`EventID in "4624,4625,4634,4647,4648,4675"`<br>`Process != "-"` | - | 2 | - | - | **2** |
+| `ErrorCode == "50126"`<br>`EventID in "4723,4724"` | - | 2 | - | - | **2** |
+| `Activity has "privileged"`<br>`Activity has_any "An account failed to log on"`<br>`SubjectUserName !has "$"` | - | 2 | - | - | **2** |
+| `EventID in "1100,1102,1104,1240,1241,1242,4656,4657,4660,4663,4670,4688,4719,4720,4726,4732,4739,4754,4907"`<br>`ObjectName has_any "xlsx"` | - | 2 | - | - | **2** |
+| `AccountType == "User"`<br>`EventID in "4624,4625"`<br>`LogonType == "10"` | - | 2 | - | - | **2** |
+| `EventID in "4656,4657,4658,4660,4661,4663,4664,4670,4671,4673,4674,4690,4691,4698,4699,4700,4701,4702,4715,4719,4817,4902,4904,4905,4906,4907,4908,4912,4985,5031,5039,5051,5140,5142,5143,5144,5148,5149,5150,5151,5154,5155,5156,5157,5158,5159,5168,5888,5889,5890"` | - | 2 | - | - | **2** |
+| `Process != "-"` | - | 2 | - | - | **2** |
 | `Computer contains "<YOUR CA MACHINE NAME>"`<br>`EventID == "5058"` | - | 1 | - | - | **1** |
 | `Computer contains "<YOUR CA MACHINE NAME>"`<br>`EventID == "5059"` | - | 1 | - | - | **1** |
 | `EventID == "4768"` | - | 1 | - | - | **1** |
 | `EventID == "5143"` | - | 1 | - | - | **1** |
-| `Activity has "modified"`<br>`EventData has "OperationType"`<br>`EventID == "5136"` | - | 1 | - | - | **1** |
-| `EventID in "5138,5139"` | - | 1 | - | - | **1** |
-| `EventData has "AttributeLDAPDisplayName"`<br>`EventData has "AttributeValue"`<br>`EventData has "OperationType"`<br>`EventID == "5136"` | - | 1 | - | - | **1** |
-| `EventID == "5137"` | - | 1 | - | - | **1** |
-| `AccountType == "User"`<br>`EventID == "5136"` | - | 1 | - | - | **1** |
-| `Activity has "modified"`<br>`EventData has "OperationType"`<br>`EventData matchesregex "(?i)CN=Allowed RODC Password Replication Group,CN=Users"`<br>`EventID == "5136"` | - | 1 | - | - | **1** |
-| `EventData has "CN=Partitions,CN=Configuration"`<br>`EventID == "5137"` | - | 1 | - | - | **1** |
-| `EventData has "CN=System"`<br>`EventID == "5137"` | - | 1 | - | - | **1** |
 | `EventID == "20002"`<br>`EventSourceName == "Semperis-Operation-Log"` | - | 1 | - | - | **1** |
 | `EventID == "30001"`<br>`EventSourceName == "Semperis-DSP-Notifications"` | - | 1 | - | - | **1** |
 | `EventID == "20012"`<br>`EventSourceName == "Semperis-Operation-Log"` | - | 1 | - | - | **1** |
-| `AccessMask in "0x10,0x100,0x2,0x4"`<br>`CommandLine has "SysAidServer"`<br>`EventID in "4663,4688"`<br>`ObjectName endswith ".jsp"`<br>`Process has_any "java.exe"` | - | 1 | - | - | **1** |
-| `EventID in "412,501,5156"` | - | 1 | - | - | **1** |
-| `Account !endswith "$"`<br>`EventID in "4624,4688,4697,4698,4699,4700,4701,4702,5145"`<br>`LogonType == "3"`<br>`RelativeTargetName in "atsvc,svcctl"` | - | 1 | - | - | **1** |
-| `EventID in "4656,4663"` | - | 1 | - | - | **1** |
-| `EventID == "4688"`<br>`NewProcessName has_any "Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}"` | - | 1 | - | - | **1** |
-| `AccountType != "Machine"`<br>`EventID in "4624,4662"`<br>`LogonType == "3"`<br>`ObjectServer == "DS"`<br>`Properties has "1131f6aa-9c07-11d1-f79f-00c04fc2dcd2"`<br>`Properties has "1131f6ad-9c07-11d1-f79f-00c04fc2dcd2"`<br>`Properties has "89e95b76-444d-4c62-991a-0facbeda640c"` | - | 1 | - | - | **1** |
-| `CommandLine contains "TVqQAAMAAAAEAAA"`<br>`EventID == "4688"` | - | 1 | - | - | **1** |
-| `CommandLine contains ".decode("`<br>`CommandLine contains ".decode64("`<br>`CommandLine contains "base64 --decode"`<br>`EventID == "4688"` | - | 1 | - | - | **1** |
-| `EventID == "1102"`<br>`EventSourceName == "Microsoft-Windows-Eventlog"` | - | 1 | - | - | **1** |
-| `EventID in "4657,4688"`<br>`ParentProcessName endswith "cmd.exe"`<br>`ParentProcessName endswith "powershell.exe"`<br>`ParentProcessName endswith "powershell_ise.exe"`<br>`Process == "fodhelper.exe"` | - | 1 | - | - | **1** |
-| `CommandLine !has "sdelete"`<br>`CommandLine has_all "accepteula"`<br>`EventID == "4688"`<br>`Process != "sdelete.exe"` | - | 1 | - | - | **1** |
-| `CommandLine has "-k GPSvcGroup"`<br>`CommandLine has "-s gpsvc"`<br>`CommandLine has "sdelete"`<br>`CommandLine has_all "-s"`<br>`EventID == "4688"`<br>`ParentProcessName endswith "svchost.exe"`<br>`Process in "sdelete.exe,svchost.exe"` | - | 1 | - | - | **1** |
-| `EventID in "4624,4656"` | - | 1 | - | - | **1** |
 | `AccountType != "Machine"`<br>`EventID == "1"`<br>`Process == "auditpol.exe"` | - | 1 | - | - | **1** |
 | `EventID in "1,4688"` | - | 1 | - | - | **1** |
 | `AccountType != "Machine"` | - | 1 | - | - | **1** |
@@ -937,7 +1147,6 @@ References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other par
 | `CommandLine has "cmd.exe"`<br>`CommandLine has_any ",.dll"`<br>`CommandLine has_any "explorer"`<br>`CommandLine matchesregex "\\/[Cc] +[Ss][Tt][Aa][Rr][Tt].*\\.exe"`<br>`ParentProcessName has "explorer.exe"`<br>`Process has_any "wscript.exe"` | - | 1 | - | - | **1** |
 | `EventID == "5145"`<br>`RelativeTargetName == "atsvc"` | - | 1 | - | - | **1** |
 | `EventID in "4698,4702"` | - | 1 | - | - | **1** |
-| `EventID == "4769"` | - | 1 | - | - | **1** |
 | `Activity has "Process"`<br>`NewProcessName endswith "AnyDesk.exe"`<br>`NewProcessName has_any "\\AppData\\"` | - | 1 | - | - | **1** |
 | `NewValue contains "\\ProgramData\\Package Cache\\"`<br>`NewValue has_any "\\Windows\\System32\\ctfmon.exe"`<br>`ObjectName has_any "\\software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\User Shell Folders"`<br>`ObjectName has_any "\\software\\Microsoft\\Windows\\CurrentVersion\\Run"`<br>`ObjectValueName has_any "\\Microsoft Visual Studio\\Installer\\"`<br>`ParentProcessName has_any "Program Files (x86)\\Microsoft\\Edge\\Application"`<br>`ParentProcessName has_any "vc_redist.x86.exe"` | - | 1 | - | - | **1** |
 | `NewProcessName has_any "\\cmd.exe"`<br>`ParentProcessName has_any "\\chrome.exe"` | - | 1 | - | - | **1** |
@@ -990,55 +1199,48 @@ References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other par
 | `EventID in "4624,4625"`<br>`TargetUserSid endswith "-500"` | - | 1 | - | - | **1** |
 | `Activity == "5058 - Key file operation."` | - | 1 | - | - | **1** |
 | `Account !contains "ANONYMOUS LOGON"`<br>`AuthenticationPackageName == "NTLM"`<br>`EventID in "2889,3000,4624,4768,4769,4776"`<br>`LmPackageName == "NTLM V1"`<br>`PackageName contains "WDigest"` | - | 1 | - | - | **1** |
-| `AccountType == "User"`<br>`EventID in "4624,4625,4634,4647,4648,4675"`<br>`Process != "-"` | - | 1 | - | - | **1** |
 | `EventID in "4624,4720,4722,4724,4725,4726,7036"` | - | 1 | - | - | **1** |
-| `ErrorCode == "50126"`<br>`EventID in "4723,4724"` | - | 1 | - | - | **1** |
-| `Activity has "privileged"`<br>`Activity has_any "An account failed to log on"`<br>`SubjectUserName !has "$"` | - | 1 | - | - | **1** |
 | `ClassName == "group"`<br>`ClassName != "dnsNode"`<br>`EventID in "20000,20002,20012,9208,9211,9212"`<br>`EventSourceName in "Semperis-DSP-Notifications,Semperis-DSP-Security,Semperis-Operation-Log"` | - | 1 | - | - | **1** |
 | `AccountType != "Computer"`<br>`AccountType != "Machine"`<br>`ErrorCode == "500121"`<br>`EventID in "1102,4624,4625,4688,4719,4720,4723,4724,4768,4771,4776"`<br>`TargetAccount !contains "NT AUTHORITY"`<br>`TargetAccount !endswith "$"` | - | 1 | - | - | **1** |
-| `EventID in "1100,1102,1104,1240,1241,1242,4656,4657,4660,4663,4670,4688,4719,4720,4726,4732,4739,4754,4907"`<br>`ObjectName has_any "xlsx"` | - | 1 | - | - | **1** |
-| `AccountType == "User"`<br>`EventID in "4624,4625"`<br>`LogonType == "10"` | - | 1 | - | - | **1** |
-| `EventID in "4656,4657,4658,4660,4661,4663,4664,4670,4671,4673,4674,4690,4691,4698,4699,4700,4701,4702,4715,4719,4817,4902,4904,4905,4906,4907,4908,4912,4985,5031,5039,5051,5140,5142,5143,5144,5148,5149,5150,5151,5154,5155,5156,5157,5158,5159,5168,5888,5889,5890"` | - | 1 | - | - | **1** |
-| `Process != "-"` | - | 1 | - | - | **1** |
 | `EventID == "4663"`<br>`ObjectType == "File"` | - | - | 1 | - | **1** |
 | `EventID == "4689"` | - | - | 1 | - | **1** |
 | `EventID in "4657,4663"`<br>`ObjectType == "Key"` | - | - | 1 | - | **1** |
 | `EventID in "4744,4748,4749,4753,4759,4763"` | - | - | 1 | - | **1** |
-| **Total** | **1** | **178** | **5** | **1** | **185** |
+| **Total** | **1** | **231** | **5** | **1** | **238** |
 
 ### AccessMask
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `0x10` | - | 1 | - | - | **1** |
-| `0x100` | - | 1 | - | - | **1** |
-| `0x2` | - | 1 | - | - | **1** |
-| `0x4` | - | 1 | - | - | **1** |
+| `0x10` | - | 2 | - | - | **2** |
+| `0x100` | - | 2 | - | - | **2** |
+| `0x2` | - | 2 | - | - | **2** |
+| `0x4` | - | 2 | - | - | **2** |
 
 ### Account
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!endswith $` | - | 1 | - | - | **1** |
+| `!endswith $` | - | 2 | - | - | **2** |
 | `!contains ANONYMOUS LOGON` | - | 1 | - | - | **1** |
 
 ### AccountType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `User` | - | 12 | - | - | **12** |
-| `!= Machine` | - | 7 | - | - | **7** |
+| `User` | - | 17 | - | - | **17** |
+| `!= Machine` | - | 8 | - | - | **8** |
 | `!= Computer` | - | 1 | - | - | **1** |
 
 ### Activity
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has modified` | - | 10 | - | - | **10** |
+| `has modified` | - | 20 | - | - | **20** |
+| `has privileged` | - | 2 | - | - | **2** |
+| `has_any An account failed to log on` | - | 2 | - | - | **2** |
 | `has Process` | - | 1 | - | - | **1** |
 | `5058 - Key file operation.` | - | 1 | - | - | **1** |
-| `has privileged` | - | 1 | - | - | **1** |
-| `has_any An account failed to log on` | - | 1 | - | - | **1** |
 
 ### AuthenticationPackageName
 
@@ -1057,20 +1259,20 @@ References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `has SysAidServer` | - | 2 | - | - | **2** |
+| `contains TVqQAAMAAAAEAAA` | - | 2 | - | - | **2** |
+| `contains .decode(` | - | 2 | - | - | **2** |
+| `contains .decode64(` | - | 2 | - | - | **2** |
+| `contains base64 --decode` | - | 2 | - | - | **2** |
+| `!has sdelete` | - | 2 | - | - | **2** |
+| `has_all accepteula` | - | 2 | - | - | **2** |
+| `has -k GPSvcGroup` | - | 2 | - | - | **2** |
+| `has -s gpsvc` | - | 2 | - | - | **2** |
+| `has sdelete` | - | 2 | - | - | **2** |
+| `has_all -s` | - | 2 | - | - | **2** |
 | `has_all advfirewall` | - | 2 | - | - | **2** |
 | `contains shadow` | - | 2 | - | - | **2** |
 | `has /s` | - | 2 | - | - | **2** |
-| `has SysAidServer` | - | 1 | - | - | **1** |
-| `contains TVqQAAMAAAAEAAA` | - | 1 | - | - | **1** |
-| `contains .decode(` | - | 1 | - | - | **1** |
-| `contains .decode64(` | - | 1 | - | - | **1** |
-| `contains base64 --decode` | - | 1 | - | - | **1** |
-| `!has sdelete` | - | 1 | - | - | **1** |
-| `has_all accepteula` | - | 1 | - | - | **1** |
-| `has -k GPSvcGroup` | - | 1 | - | - | **1** |
-| `has -s gpsvc` | - | 1 | - | - | **1** |
-| `has sdelete` | - | 1 | - | - | **1** |
-| `has_all -s` | - | 1 | - | - | **1** |
 | `contains .onion` | - | 1 | - | - | **1** |
 | `contains http` | - | 1 | - | - | **1** |
 | `contains paste.` | - | 1 | - | - | **1** |
@@ -1118,22 +1320,22 @@ References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `50126` | - | 1 | - | - | **1** |
+| `50126` | - | 2 | - | - | **2** |
 | `500121` | - | 1 | - | - | **1** |
 
 ### EventData
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has <Data Name=` | - | 8 | - | - | **8** |
-| `has ;0]` | - | 4 | - | - | **4** |
-| `has ;1]` | - | 4 | - | - | **4** |
-| `has ;2]` | - | 4 | - | - | **4** |
-| `has OperationType` | - | 3 | - | - | **3** |
-| `has AttributeLDAPDisplayName` | - | 1 | - | - | **1** |
-| `has AttributeValue` | - | 1 | - | - | **1** |
-| `has CN=Partitions,CN=Configuration` | - | 1 | - | - | **1** |
-| `has CN=System` | - | 1 | - | - | **1** |
+| `has <Data Name=` | - | 16 | - | - | **16** |
+| `has ;0]` | - | 8 | - | - | **8** |
+| `has ;1]` | - | 8 | - | - | **8** |
+| `has ;2]` | - | 8 | - | - | **8** |
+| `has OperationType` | - | 6 | - | - | **6** |
+| `has AttributeLDAPDisplayName` | - | 2 | - | - | **2** |
+| `has AttributeValue` | - | 2 | - | - | **2** |
+| `has CN=Partitions,CN=Configuration` | - | 2 | - | - | **2** |
+| `has CN=System` | - | 2 | - | - | **2** |
 | `contains <Data Name=\` | - | 1 | - | - | **1** |
 | `has_any 0x2` | - | 1 | - | - | **1** |
 
@@ -1141,62 +1343,102 @@ References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `4688` | - | 51 | 1 | - | **52** |
-| `4624` | - | 23 | - | - | **23** |
-| `4625` | - | 20 | - | - | **20** |
-| `5136` | - | 17 | - | - | **17** |
+| `4688` | - | 65 | 1 | - | **66** |
+| `4624` | - | 32 | - | - | **32** |
+| `5136` | - | 31 | - | - | **31** |
+| `4625` | - | 27 | - | - | **27** |
+| `4663` | - | 10 | 2 | - | **12** |
+| `4657` | - | 10 | 1 | - | **11** |
 | `9208` | 1 | 8 | - | 1 | **10** |
 | `9211` | 1 | 8 | - | 1 | **10** |
 | `9212` | 1 | 8 | - | 1 | **10** |
-| `4663` | - | 6 | 2 | - | **8** |
-| `4657` | - | 6 | 1 | - | **7** |
-| `4720` | - | 7 | - | - | **7** |
-| `4648` | - | 5 | - | - | **5** |
-| `5137` | - | 5 | - | - | **5** |
-| `4656` | - | 5 | - | - | **5** |
-| `4732` | - | 5 | - | - | **5** |
-| `4698` | - | 4 | - | - | **4** |
-| `5145` | - | 4 | - | - | **4** |
+| `5137` | - | 10 | - | - | **10** |
+| `4656` | - | 9 | - | - | **9** |
+| `4720` | - | 8 | - | - | **8** |
+| `4648` | - | 7 | - | - | **7** |
+| `4698` | - | 6 | - | - | **6** |
+| `4732` | - | 6 | - | - | **6** |
+| `4702` | - | 5 | - | - | **5** |
+| `5145` | - | 5 | - | - | **5** |
+| `1102` | - | 5 | - | - | **5** |
+| `4726` | - | 5 | - | - | **5** |
+| `4719` | - | 5 | - | - | **5** |
+| `4634` | - | 4 | - | - | **4** |
+| `4647` | - | 4 | - | - | **4** |
+| `4675` | - | 4 | - | - | **4** |
+| `5141` | - | 4 | - | - | **4** |
+| `5156` | - | 4 | - | - | **4** |
+| `4699` | - | 4 | - | - | **4** |
+| `4700` | - | 4 | - | - | **4** |
+| `4701` | - | 4 | - | - | **4** |
 | `1` | - | 4 | - | - | **4** |
+| `4769` | - | 4 | - | - | **4** |
+| `4673` | - | 4 | - | - | **4** |
 | `4728` | - | 4 | - | - | **4** |
 | `4756` | - | 4 | - | - | **4** |
-| `4726` | - | 4 | - | - | **4** |
+| `4724` | - | 4 | - | - | **4** |
+| `4660` | - | 4 | - | - | **4** |
+| `4670` | - | 4 | - | - | **4** |
+| `4907` | - | 4 | - | - | **4** |
 | `4768` | - | 3 | - | - | **3** |
-| `4702` | - | 3 | - | - | **3** |
-| `1102` | - | 3 | - | - | **3** |
-| `4769` | - | 3 | - | - | **3** |
-| `4673` | - | 3 | - | - | **3** |
+| `5143` | - | 3 | - | - | **3** |
+| `501` | - | 3 | - | - | **3** |
 | `4740` | - | 3 | - | - | **3** |
+| `4754` | - | 3 | - | - | **3** |
 | `4776` | - | 3 | - | - | **3** |
-| `4724` | - | 3 | - | - | **3** |
-| `4719` | - | 3 | - | - | **3** |
-| `4634` | - | 2 | - | - | **2** |
-| `4647` | - | 2 | - | - | **2** |
-| `4675` | - | 2 | - | - | **2** |
-| `5143` | - | 2 | - | - | **2** |
-| `5141` | - | 2 | - | - | **2** |
+| `4985` | - | 3 | - | - | **3** |
+| `4723` | - | 3 | - | - | **3** |
+| `5138` | - | 2 | - | - | **2** |
+| `5139` | - | 2 | - | - | **2** |
 | `20002` | - | 2 | - | - | **2** |
 | `20012` | - | 2 | - | - | **2** |
-| `501` | - | 2 | - | - | **2** |
-| `5156` | - | 2 | - | - | **2** |
-| `4699` | - | 2 | - | - | **2** |
-| `4700` | - | 2 | - | - | **2** |
-| `4701` | - | 2 | - | - | **2** |
+| `412` | - | 2 | - | - | **2** |
+| `4697` | - | 2 | - | - | **2** |
+| `4662` | - | 2 | - | - | **2** |
 | `8002` | - | 2 | - | - | **2** |
-| `4754` | - | 2 | - | - | **2** |
-| `4985` | - | 2 | - | - | **2** |
-| `4723` | - | 2 | - | - | **2** |
-| `4660` | - | 2 | - | - | **2** |
-| `4670` | - | 2 | - | - | **2** |
-| `4907` | - | 2 | - | - | **2** |
+| `1100` | - | 2 | - | - | **2** |
+| `1104` | - | 2 | - | - | **2** |
+| `1240` | - | 2 | - | - | **2** |
+| `1241` | - | 2 | - | - | **2** |
+| `1242` | - | 2 | - | - | **2** |
+| `4739` | - | 2 | - | - | **2** |
+| `4658` | - | 2 | - | - | **2** |
+| `4661` | - | 2 | - | - | **2** |
+| `4664` | - | 2 | - | - | **2** |
+| `4671` | - | 2 | - | - | **2** |
+| `4674` | - | 2 | - | - | **2** |
+| `4690` | - | 2 | - | - | **2** |
+| `4691` | - | 2 | - | - | **2** |
+| `4715` | - | 2 | - | - | **2** |
+| `4817` | - | 2 | - | - | **2** |
+| `4902` | - | 2 | - | - | **2** |
+| `4904` | - | 2 | - | - | **2** |
+| `4905` | - | 2 | - | - | **2** |
+| `4906` | - | 2 | - | - | **2** |
+| `4908` | - | 2 | - | - | **2** |
+| `4912` | - | 2 | - | - | **2** |
+| `5031` | - | 2 | - | - | **2** |
+| `5039` | - | 2 | - | - | **2** |
+| `5051` | - | 2 | - | - | **2** |
+| `5140` | - | 2 | - | - | **2** |
+| `5142` | - | 2 | - | - | **2** |
+| `5144` | - | 2 | - | - | **2** |
+| `5148` | - | 2 | - | - | **2** |
+| `5149` | - | 2 | - | - | **2** |
+| `5150` | - | 2 | - | - | **2** |
+| `5151` | - | 2 | - | - | **2** |
+| `5154` | - | 2 | - | - | **2** |
+| `5155` | - | 2 | - | - | **2** |
+| `5157` | - | 2 | - | - | **2** |
+| `5158` | - | 2 | - | - | **2** |
+| `5159` | - | 2 | - | - | **2** |
+| `5168` | - | 2 | - | - | **2** |
+| `5888` | - | 2 | - | - | **2** |
+| `5889` | - | 2 | - | - | **2** |
+| `5890` | - | 2 | - | - | **2** |
 | `5058` | - | 1 | - | - | **1** |
 | `5059` | - | 1 | - | - | **1** |
-| `5138` | - | 1 | - | - | **1** |
-| `5139` | - | 1 | - | - | **1** |
 | `30001` | - | 1 | - | - | **1** |
-| `412` | - | 1 | - | - | **1** |
-| `4697` | - | 1 | - | - | **1** |
-| `4662` | - | 1 | - | - | **1** |
 | `4610` | - | 1 | - | - | **1** |
 | `4614` | - | 1 | - | - | **1** |
 | `4622` | - | 1 | - | - | **1** |
@@ -1220,46 +1462,6 @@ References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other par
 | `7036` | - | 1 | - | - | **1** |
 | `20000` | - | 1 | - | - | **1** |
 | `4771` | - | 1 | - | - | **1** |
-| `1100` | - | 1 | - | - | **1** |
-| `1104` | - | 1 | - | - | **1** |
-| `1240` | - | 1 | - | - | **1** |
-| `1241` | - | 1 | - | - | **1** |
-| `1242` | - | 1 | - | - | **1** |
-| `4739` | - | 1 | - | - | **1** |
-| `4658` | - | 1 | - | - | **1** |
-| `4661` | - | 1 | - | - | **1** |
-| `4664` | - | 1 | - | - | **1** |
-| `4671` | - | 1 | - | - | **1** |
-| `4674` | - | 1 | - | - | **1** |
-| `4690` | - | 1 | - | - | **1** |
-| `4691` | - | 1 | - | - | **1** |
-| `4715` | - | 1 | - | - | **1** |
-| `4817` | - | 1 | - | - | **1** |
-| `4902` | - | 1 | - | - | **1** |
-| `4904` | - | 1 | - | - | **1** |
-| `4905` | - | 1 | - | - | **1** |
-| `4906` | - | 1 | - | - | **1** |
-| `4908` | - | 1 | - | - | **1** |
-| `4912` | - | 1 | - | - | **1** |
-| `5031` | - | 1 | - | - | **1** |
-| `5039` | - | 1 | - | - | **1** |
-| `5051` | - | 1 | - | - | **1** |
-| `5140` | - | 1 | - | - | **1** |
-| `5142` | - | 1 | - | - | **1** |
-| `5144` | - | 1 | - | - | **1** |
-| `5148` | - | 1 | - | - | **1** |
-| `5149` | - | 1 | - | - | **1** |
-| `5150` | - | 1 | - | - | **1** |
-| `5151` | - | 1 | - | - | **1** |
-| `5154` | - | 1 | - | - | **1** |
-| `5155` | - | 1 | - | - | **1** |
-| `5157` | - | 1 | - | - | **1** |
-| `5158` | - | 1 | - | - | **1** |
-| `5159` | - | 1 | - | - | **1** |
-| `5168` | - | 1 | - | - | **1** |
-| `5888` | - | 1 | - | - | **1** |
-| `5889` | - | 1 | - | - | **1** |
-| `5890` | - | 1 | - | - | **1** |
 | `4689` | - | - | 1 | - | **1** |
 | `4744` | - | - | 1 | - | **1** |
 | `4748` | - | - | 1 | - | **1** |
@@ -1273,8 +1475,8 @@ References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other par
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `Semperis-DSP-Security` | 1 | 8 | - | 1 | **10** |
+| `Microsoft-Windows-Eventlog` | - | 4 | - | - | **4** |
 | `Semperis-Operation-Log` | - | 3 | - | - | **3** |
-| `Microsoft-Windows-Eventlog` | - | 2 | - | - | **2** |
 | `Semperis-DSP-Notifications` | - | 2 | - | - | **2** |
 
 ### LmPackageName
@@ -1287,8 +1489,8 @@ References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `10` | - | 3 | - | - | **3** |
-| `3` | - | 3 | - | - | **3** |
+| `10` | - | 5 | - | - | **5** |
+| `3` | - | 5 | - | - | **5** |
 | `2` | - | 1 | - | - | **1** |
 
 ### LogonTypeName
@@ -1304,10 +1506,10 @@ References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other par
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `has_any cmd.exe` | - | 3 | - | - | **3** |
+| `has C:\\Windows\\` | - | 2 | - | - | **2** |
+| `has_any Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}` | - | 2 | - | - | **2** |
 | `has_any powershell.exe` | - | 2 | - | - | **2** |
 | `C:\\Windows\\System32\\schtasks.exe` | - | 2 | - | - | **2** |
-| `has C:\\Windows\\` | - | 1 | - | - | **1** |
-| `has_any Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}` | - | 1 | - | - | **1** |
 | `has_any arp.exe` | - | 1 | - | - | **1** |
 | `endswith werfault.exe` | - | 1 | - | - | **1** |
 | `endswith powershell.exe` | - | 1 | - | - | **1** |
@@ -1345,19 +1547,19 @@ References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `endswith .jsp` | - | 1 | - | - | **1** |
+| `endswith .jsp` | - | 2 | - | - | **2** |
+| `has_any xlsx` | - | 2 | - | - | **2** |
 | `!has \\Run` | - | 1 | - | - | **1** |
 | `has \\CurrentVersion` | - | 1 | - | - | **1** |
 | `endswith lsass.exe` | - | 1 | - | - | **1** |
 | `has_any \\software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\User Shell Folders` | - | 1 | - | - | **1** |
 | `has_any \\software\\Microsoft\\Windows\\CurrentVersion\\Run` | - | 1 | - | - | **1** |
-| `has_any xlsx` | - | 1 | - | - | **1** |
 
 ### ObjectServer
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `DS` | - | 1 | - | - | **1** |
+| `DS` | - | 2 | - | - | **2** |
 
 ### ObjectType
 
@@ -1383,10 +1585,10 @@ References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `endswith cmd.exe` | - | 1 | - | - | **1** |
-| `endswith powershell.exe` | - | 1 | - | - | **1** |
-| `endswith powershell_ise.exe` | - | 1 | - | - | **1** |
-| `endswith svchost.exe` | - | 1 | - | - | **1** |
+| `endswith cmd.exe` | - | 2 | - | - | **2** |
+| `endswith powershell.exe` | - | 2 | - | - | **2** |
+| `endswith powershell_ise.exe` | - | 2 | - | - | **2** |
+| `endswith svchost.exe` | - | 2 | - | - | **2** |
 | `has services.exe` | - | 1 | - | - | **1** |
 | `has explorer.exe` | - | 1 | - | - | **1** |
 | `has_any Program Files (x86)\\Microsoft\\Edge\\Application` | - | 1 | - | - | **1** |
@@ -1404,16 +1606,16 @@ References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `!= -` | - | 4 | - | - | **4** |
 | `has_any cmd.exe` | - | 3 | - | - | **3** |
+| `has_any java.exe` | - | 2 | - | - | **2** |
+| `fodhelper.exe` | - | 2 | - | - | **2** |
+| `!= sdelete.exe` | - | 2 | - | - | **2** |
+| `sdelete.exe` | - | 2 | - | - | **2** |
+| `svchost.exe` | - | 2 | - | - | **2** |
 | `netsh.exe` | - | 2 | - | - | **2** |
 | `has_any powershell.exe` | - | 2 | - | - | **2** |
 | `powershell.exe` | - | 2 | - | - | **2** |
-| `!= -` | - | 2 | - | - | **2** |
-| `has_any java.exe` | - | 1 | - | - | **1** |
-| `fodhelper.exe` | - | 1 | - | - | **1** |
-| `!= sdelete.exe` | - | 1 | - | - | **1** |
-| `sdelete.exe` | - | 1 | - | - | **1** |
-| `svchost.exe` | - | 1 | - | - | **1** |
 | `auditpol.exe` | - | 1 | - | - | **1** |
 | `has powershell.exe` | - | 1 | - | - | **1** |
 | `has_any wscript.exe` | - | 1 | - | - | **1** |
@@ -1426,16 +1628,16 @@ References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has 1131f6aa-9c07-11d1-f79f-00c04fc2dcd2` | - | 1 | - | - | **1** |
-| `has 1131f6ad-9c07-11d1-f79f-00c04fc2dcd2` | - | 1 | - | - | **1** |
-| `has 89e95b76-444d-4c62-991a-0facbeda640c` | - | 1 | - | - | **1** |
+| `has 1131f6aa-9c07-11d1-f79f-00c04fc2dcd2` | - | 2 | - | - | **2** |
+| `has 1131f6ad-9c07-11d1-f79f-00c04fc2dcd2` | - | 2 | - | - | **2** |
+| `has 89e95b76-444d-4c62-991a-0facbeda640c` | - | 2 | - | - | **2** |
 
 ### RelativeTargetName
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `atsvc` | - | 2 | - | - | **2** |
-| `svcctl` | - | 1 | - | - | **1** |
+| `atsvc` | - | 3 | - | - | **3** |
+| `svcctl` | - | 2 | - | - | **2** |
 | `spoolss` | - | 1 | - | - | **1** |
 | `endswith ScheduledTasks.xml` | - | 1 | - | - | **1** |
 
@@ -1452,7 +1654,7 @@ References by type: 1 connectors, 178 content items, 5 ASIM parsers, 1 other par
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `!endswith $` | - | 3 | - | - | **3** |
 | `!= SYSTEM` | - | 2 | - | - | **2** |
-| `!has $` | - | 1 | - | - | **1** |
+| `!has $` | - | 2 | - | - | **2** |
 
 ### SubjectUserSid
 

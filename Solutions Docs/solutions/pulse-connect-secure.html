@@ -126,12 +126,12 @@
 <tr>
   <td><a href="../tables/syslog.html"><code>Syslog</code></a></td>
   <td><a href="../connectors/syslogama.html">Syslog via AMA</a> (dependency), <a href="../connectors/syslog.html">Syslog via Legacy Agent</a> (dependency), <a href="../connectors/pulseconnectsecure.html">[Deprecated] Pulse Connect Secure</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>4 content item(s)</strong>:</p>
+<p>This solution includes <strong>7 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -145,7 +145,15 @@
   <td style="text-align:left">2</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">2</td>
+</tr>
+<tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -179,6 +187,28 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/pulse-connect-secure-pulseconnectsecure-large-number-of-distinct-failed-user-logins-xdr-1fa1528e-f746-4794-8a41-14827f4cb798-a4cf4125.html">PulseConnectSecure - Large Number of Distinct Failed User Logins</a></td>
+  <td style="text-align:left">'This query identifies evidence of failed login attempts from a large number of distinct users on a ...</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/pulse-connect-secure-pulseconnectsecure-potential-brute-force-attempts-xdr-34663177-8abf-4db1-b0a4-5683ab273f44-89bb16d4.html">PulseConnectSecure - Potential Brute Force Attempts</a></td>
+  <td style="text-align:left">'This query identifies evidence of potential brute force attack by looking at multiple failed attemp...</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="workbooks">Workbooks</h3>
 <table>
 <thead>
@@ -191,6 +221,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/pulse-connect-secure-pulseconnectsecure-56477077.html">PulseConnectSecure</a></td>
   <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/pulse-connect-secure-pulse-connect-secure-03203837-d842-5113-9698-eba2fe945f2b-c7360e26.html">Pulse Connect Secure</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

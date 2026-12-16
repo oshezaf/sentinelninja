@@ -124,7 +124,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (21)
+## Content Items Using This Table (32)
 
 ### Analytic Rules (10)
 
@@ -142,6 +142,23 @@ This table is ingested by the following connectors:
 | [Snowflake - Query on sensitive or restricted table](../content/snowflake-snowflake-query-on-sensitive-or-restricted-table-f258fa0c-e26c-4e2b-94fb-88b6cef0ca6e-4abe0d65.md) |  |
 | [Snowflake - Unusual query](../content/snowflake-snowflake-unusual-query-1dd1d9e5-3ebf-43cb-be07-6082d5eabe79-ce037070.md) |  |
 | [Snowflake - User granted admin privileges](../content/snowflake-snowflake-user-granted-admin-privileges-5ed33eee-0ab6-4bf5-9e9b-6100db83d39a-6efd7f60.md) |  |
+
+### Defender Custom Detections (10)
+
+**In solution [Snowflake](../solutions/snowflake.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Snowflake - Abnormal query process time](../content/snowflake-snowflake-abnormal-query-process-time-xdr-1376f5e5-855a-4f88-8591-19eba4575a0f-b04a6c9d.md) |  |
+| [Snowflake - Multiple failed queries](../content/snowflake-snowflake-multiple-failed-queries-xdr-5f8a81d9-7d27-4ff5-a0ce-4285ee02c2c8-7a7535b1.md) |  |
+| [Snowflake - Multiple login failures by user](../content/snowflake-snowflake-multiple-login-failures-by-user-xdr-e05cc333-d499-430f-907c-7f28a9e4d1b5-a91163d4.md) |  |
+| [Snowflake - Multiple login failures from single IP](../content/snowflake-snowflake-multiple-login-failures-from-single-ip-xdr-b7d22407-1391-4256-b09a-414a9719443c-edfd10c3.md) |  |
+| [Snowflake - Possible data destraction](../content/snowflake-snowflake-possible-data-destraction-xdr-c2f93727-e4b0-4cb9-8f80-f52ebbd96ece-91ab5675.md) |  |
+| [Snowflake - Possible discovery activity](../content/snowflake-snowflake-possible-discovery-activity-xdr-09b8dfc7-87b0-4215-b34b-bab363d685cb-1083af92.md) |  |
+| [Snowflake - Possible privileges discovery activity](../content/snowflake-snowflake-possible-privileges-discovery-activity-xdr-627a4ff1-036b-4375-a9f9-288d5e1d7d37-7d8d8449.md) |  |
+| [Snowflake - Query on sensitive or restricted table](../content/snowflake-snowflake-query-on-sensitive-or-restricted-table-xdr-f258fa0c-e26c-4e2b-94fb-88b6cef0ca6e-02574b5a.md) |  |
+| [Snowflake - Unusual query](../content/snowflake-snowflake-unusual-query-xdr-1dd1d9e5-3ebf-43cb-be07-6082d5eabe79-26f7d080.md) |  |
+| [Snowflake - User granted admin privileges](../content/snowflake-snowflake-user-granted-admin-privileges-xdr-5ed33eee-0ab6-4bf5-9e9b-6100db83d39a-7886a2d9.md) |  |
 
 ### Hunting Queries (10)
 
@@ -167,6 +184,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [Snowflake](../content/snowflake-snowflake-757ff347.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Snowflake](../solutions/snowflake.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Snowflake](../content/snowflake-snowflake-0655465e-3100-5b02-a522-c05654cca0a6-0e200cd6.md) |  |
 
 ## Parsers Using This Table (1)
 

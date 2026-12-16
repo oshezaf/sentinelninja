@@ -18,6 +18,17 @@ Identify potential new registry key name that is a non-autorun and non-run key i
 | **Required Connectors** | [SecurityEvent](../connectors/securityevent.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Cyborg%20Security%20HUNTER/Hunting%20Queries/Attempted%20VBScript%20Stored%20in%20Non-Run%20CurrentVersion%20Registry%20Key%20Value.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

@@ -26,10 +26,10 @@ This content item queries data from the following tables:
 | [`AlertInfo`](../tables/alertinfo.md) |  | ✓ | ✗ | ✓ |
 | [`DeviceEvents`](../tables/deviceevents.md) |  | ✓ | ✗ | ✓ |
 | [`DeviceFileEvents`](../tables/devicefileevents.md) |  | ✓ | ✗ | ✓ |
-| [`DeviceImageLoadEvents`](../tables/deviceimageloadevents.md) |  | ✓ | ✗ | ✓ |
+| [`DeviceImageLoadEvents`](../tables/deviceimageloadevents.md) | `ActionType == "PowerShellCommand"` | ✓ | ✗ | ✓ |
 | [`DeviceInfo`](../tables/deviceinfo.md) |  | ✓ | ✗ | ✓ |
 | [`DeviceLogonEvents`](../tables/devicelogonevents.md) |  | ✓ | ✗ | ✓ |
-| [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) | `ActionType == "PowerShellCommand"` | ✓ | ✗ | ✓ |
+| [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) |  | ✓ | ✗ | ✓ |
 | [`DeviceNetworkInfo`](../tables/devicenetworkinfo.md) |  | ✓ | ✗ | ✓ |
 | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) |  | ✓ | ✗ | ✓ |
 | [`DeviceRegistryEvents`](../tables/deviceregistryevents.md) |  | ✓ | ✗ | ✓ |

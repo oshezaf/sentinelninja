@@ -84,7 +84,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (2)
+## Content Items Using This Table (3)
 
 ### Workbooks (2)
 
@@ -99,6 +99,14 @@ This table is used by the following solutions:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [AzureKeyVaultWorkbook](../content/github-only-azurekeyvaultworkbook-81485e59.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Azure Key Vault](../solutions/azure-key-vault.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Azure Key Vault Security](../content/azure-key-vault-azure-key-vault-security-ee5fd11b-dc37-50a1-a63d-5a9428fc20f0-31d125e6.md) |  |
 
 ---
 

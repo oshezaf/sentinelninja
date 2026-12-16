@@ -73,7 +73,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (2)
+## Content Items Using This Table (4)
 
 ### Analytic Rules (1)
 
@@ -83,6 +83,14 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Multiple Sources Affected by the Same TI Destination](../content/azure-firewall-multiple-sources-affected-by-the-same-ti-destination-4644baf7-3464-45dd-bd9d-e07687e25f81-c5003c22.md) |  |
 
+### Defender Custom Detections (1)
+
+**In solution [Azure Firewall](../solutions/azure-firewall.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Multiple Sources Affected by the Same TI Destination](../content/azure-firewall-multiple-sources-affected-by-the-same-ti-destination-xdr-4644baf7-3464-45dd-bd9d-e07687e25f81-15c64fd1.md) |  |
+
 ### Workbooks (1)
 
 **In solution [Azure Firewall](../solutions/azure-firewall.md):**
@@ -90,6 +98,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [AzureFirewallWorkbook-StructuredLogs](../content/azure-firewall-azurefirewallworkbook-structuredlogs-e125f99e.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Azure Firewall](../solutions/azure-firewall.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Azure Firewall Structured Logs](../content/azure-firewall-azure-firewall-structured-logs-c52afa7e-b977-51b7-ae2f-6f1e83df7f41-e557c0f9.md) |  |
 
 ## Resource Types
 

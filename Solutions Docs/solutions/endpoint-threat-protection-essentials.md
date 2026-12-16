@@ -60,20 +60,21 @@ This solution queries **6 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`DeviceEvents`](../tables/deviceevents.md) | Analytics, Hunting |
+| [`DeviceEvents`](../tables/deviceevents.md) | Analytics, Custom Detection, Hunting |
 | [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) | Hunting |
-| [`DeviceProcessEvents`](../tables/deviceprocessevents.md) | Analytics, Hunting |
-| [`Event`](../tables/event.md) | Analytics, Hunting |
-| [`SecurityEvent`](../tables/securityevent.md) | Analytics, Hunting |
-| [`WindowsEvent`](../tables/windowsevent.md) | Analytics, Hunting |
+| [`DeviceProcessEvents`](../tables/deviceprocessevents.md) | Analytics, Custom Detection, Hunting |
+| [`Event`](../tables/event.md) | Analytics, Custom Detection, Hunting |
+| [`SecurityEvent`](../tables/securityevent.md) | Analytics, Custom Detection, Hunting |
+| [`WindowsEvent`](../tables/windowsevent.md) | Analytics, Custom Detection, Hunting |
 
 ## Content Items
 
-This solution includes **30 content item(s)**:
+This solution includes **45 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 15 |
+| Custom Detection | 15 |
 | Hunting Queries | 15 |
 
 ### Analytic Rules
@@ -95,6 +96,26 @@ This solution includes **30 content item(s)**:
 | [WDigest downgrade attack](../content/endpoint-threat-protection-essentials-wdigest-downgrade-attack-f6502545-ae3a-4232-a8b0-79d87e5c98d7-c50de150.md) | Medium | CredentialAccess | [`Event`](../tables/event.md) |
 | [Windows Binaries Executed from Non-Default Directory](../content/endpoint-threat-protection-essentials-windows-binaries-executed-from-non-default-directory-15049017-527f-4d3b-b011-b0e99e68ef45-75e820c5.md) | Medium | Execution | [`SecurityEvent`](../tables/securityevent.md) |
 | [Windows Binaries Lolbins Renamed](../content/endpoint-threat-protection-essentials-windows-binaries-lolbins-renamed-cbf6ad48-fa5c-4bf7-b205-28dbadb91255-7714bcc6.md) | Medium | Execution | [`Event`](../tables/event.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Base64 encoded Windows process command-lines](../content/endpoint-threat-protection-essentials-base64-encoded-windows-process-command-lines-xdr-ca67c83e-7fff-4127-a3e3-1af66d6d4cad-7a962da2.md) | 'Identifies instances of a base64-encoded PE file header seen in the process command line parameter.... | [`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`WindowsEvent`](../tables/windowsevent.md) *(read)* |
+| [CertUtil Used for File Download (Living off the Land)](../content/endpoint-threat-protection-essentials-certutil-used-for-file-download-living-off-the-land-xdr-4a9d3c2e-7f1b-4e58-9a0c-2d5b8e3f1a7c-58441a40.md) | Detects certutil.exe being used to download files from remote URLs via the -urlcache or -verifyctl f... | [`DeviceProcessEvents`](../tables/deviceprocessevents.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Detecting Macro Invoking ShellBrowserWindow COM Objects](../content/endpoint-threat-protection-essentials-detecting-macro-invoking-shellbrowserwindow-com-objects-xdr-e7470b35-0128-4508-bfc9-e01cfb3c2eb7-991801f3.md) | 'This query detects a macro invoking ShellBrowserWindow COM Objects evade naive parent/child Office ... | [`Event`](../tables/event.md) *(read)* |
+| [Dumping LSASS Process Into a File](../content/endpoint-threat-protection-essentials-dumping-lsass-process-into-a-file-xdr-a7b9df32-1367-402d-b385-882daf6e3020-3b81dbea.md) | 'Adversaries may attempt to access credential material stored in the process memory of the Local Sec... | [`Event`](../tables/event.md) *(read)* |
+| [Lateral Movement via DCOM](../content/endpoint-threat-protection-essentials-lateral-movement-via-dcom-xdr-50cbf34a-4cdd-45d7-b3f5-8b53a1d0d14f-fb30766e.md) | 'This query detects a fairly uncommon attack technique using the Windows Distributed Component Objec... | [`Event`](../tables/event.md) *(read)* |
+| [Malware in the recycle bin](../content/endpoint-threat-protection-essentials-malware-in-the-recycle-bin-xdr-75bf9902-0789-47c1-a5d8-f57046aa72df-54588325.md) | 'The query detects Windows binaries that can be used for executing malware and have been hidden in t... | [`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`WindowsEvent`](../tables/windowsevent.md) *(read)* |
+| [Potential Remote Desktop Tunneling](../content/endpoint-threat-protection-essentials-potential-remote-desktop-tunneling-xdr-d2e8fd50-8d66-11ec-b909-0242ac120002-7517f46a.md) | 'This query detects remote desktop authentication attempts with a localhost source address, which ca... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Process executed from binary hidden in Base64 encoded file](../content/endpoint-threat-protection-essentials-process-executed-from-binary-hidden-in-base64-encoded-file-xdr-d6190dde-8fd2-456a-ac5b-0a32400b0464-f660b296.md) | 'Encoding malicious software is a technique used to obfuscate files from detection. The first Comman... | [`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`WindowsEvent`](../tables/windowsevent.md) *(read)* |
+| [Registry Persistence via AppCert DLL Modification](../content/endpoint-threat-protection-essentials-registry-persistence-via-appcert-dll-modification-xdr-c61ad0ac-ad68-4ebb-b41a-74296d3e0044-a44bac68.md) | 'Adversaries may establish persistence and/or elevate privileges by executing malicious content trig... | [`Event`](../tables/event.md) *(read)* |
+| [Registry Persistence via AppInit DLLs Modification](../content/endpoint-threat-protection-essentials-registry-persistence-via-appinit-dlls-modification-xdr-9367dff0-941d-44e2-8875-cb48570c7add-09808bf8.md) | 'Adversaries may establish persistence and/or elevate privileges by executing malicious content trig... | [`Event`](../tables/event.md) *(read)* |
+| [Security Event log cleared](../content/endpoint-threat-protection-essentials-security-event-log-cleared-xdr-80da0a8f-cfe1-4cd0-a895-8bc1771a720e-6cbfa475.md) | 'Checks for event id 1102 which indicates the security event log was cleared. It uses Event Source N... | [`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`WindowsEvent`](../tables/windowsevent.md) *(read)* |
+| [Suspicious Powershell Commandlet Executed](../content/endpoint-threat-protection-essentials-suspicious-powershell-commandlet-executed-xdr-b5153fb3-ada9-4ce4-9131-79c771efb50d-407f3d6c.md) | This analytic rule detects when a suspicious PowerShell commandlet is executed on a host. Threat act... | [`DeviceEvents`](../tables/deviceevents.md) *(read)* |
+| [WDigest downgrade attack](../content/endpoint-threat-protection-essentials-wdigest-downgrade-attack-xdr-f6502545-ae3a-4232-a8b0-79d87e5c98d7-bcb35af1.md) | 'When the WDigest Authentication protocol is enabled, plain text passwords are stored in the Local S... | [`Event`](../tables/event.md) *(read)* |
+| [Windows Binaries Executed from Non-Default Directory](../content/endpoint-threat-protection-essentials-windows-binaries-executed-from-non-default-directory-xdr-15049017-527f-4d3b-b011-b0e99e68ef45-6e6bd06c.md) | 'The query detects Windows binaries, that can be executed from a non-default directory (e.g. C:\Wind... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [Windows Binaries Lolbins Renamed](../content/endpoint-threat-protection-essentials-windows-binaries-lolbins-renamed-xdr-cbf6ad48-fa5c-4bf7-b205-28dbadb91255-8e6b8143.md) | 'This query detects the execution of renamed Windows binaries (Lolbins). This is a common technique ... | [`Event`](../tables/event.md) *(read)* |
 
 ### Hunting Queries
 

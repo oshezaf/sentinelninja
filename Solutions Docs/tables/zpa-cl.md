@@ -60,7 +60,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (21)
+## Content Items Using This Table (32)
 
 ### Analytic Rules (10)
 
@@ -78,6 +78,23 @@ This table is ingested by the following connectors:
 | [Zscaler - ZPA connections from new IP](../content/zscaler-private-access-zpa-zscaler-zpa-connections-from-new-ip-24f0779d-3927-403a-aac1-cc8791653606-b6a233fe.md) |  |
 | [Zscaler - ZPA connections from new country](../content/zscaler-private-access-zpa-zscaler-zpa-connections-from-new-country-c4902121-7a7e-44d1-810b-88d26db622ff-6623ecbd.md) |  |
 | [Zscaler - ZPA connections outside operational hours](../content/zscaler-private-access-zpa-zscaler-zpa-connections-outside-operational-hours-2859ad22-46c8-4cc7-ad7b-80ce0cba0af3-55a9e7fc.md) |  |
+
+### Defender Custom Detections (10)
+
+**In solution [Zscaler Private Access (ZPA)](../solutions/zscaler-private-access-zpa.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Zscaler - Connections by dormant user](../content/zscaler-private-access-zpa-zscaler-connections-by-dormant-user-xdr-66bc77ee-3e45-11ec-9bbc-0242ac130002-b1da6fbd.md) |  |
+| [Zscaler - Forbidden countries](../content/zscaler-private-access-zpa-zscaler-forbidden-countries-xdr-b3d112b4-3e1e-11ec-9bbc-0242ac130002-b0b4fe89.md) |  |
+| [Zscaler - Shared ZPA session](../content/zscaler-private-access-zpa-zscaler-shared-zpa-session-xdr-40a98355-0e52-479f-8c91-4ab659cba878-6c0dc361.md) |  |
+| [Zscaler - Unexpected ZPA session duration](../content/zscaler-private-access-zpa-zscaler-unexpected-zpa-session-duration-xdr-e07846e0-43ad-11ec-81d3-0242ac130003-9c5e009c.md) |  |
+| [Zscaler - Unexpected event count of rejects by policy](../content/zscaler-private-access-zpa-zscaler-unexpected-event-count-of-rejects-by-policy-xdr-593e3e2a-43ce-11ec-81d3-0242ac130003-61fcd403.md) |  |
+| [Zscaler - Unexpected update operation](../content/zscaler-private-access-zpa-zscaler-unexpected-update-operation-xdr-672e2846-4226-11ec-81d3-0242ac130003-ab107fcf.md) |  |
+| [Zscaler - ZPA connections by new user](../content/zscaler-private-access-zpa-zscaler-zpa-connections-by-new-user-xdr-236a7ec1-0120-40f2-a157-c1a72dde8bcb-17057932.md) |  |
+| [Zscaler - ZPA connections from new IP](../content/zscaler-private-access-zpa-zscaler-zpa-connections-from-new-ip-xdr-24f0779d-3927-403a-aac1-cc8791653606-432c1b45.md) |  |
+| [Zscaler - ZPA connections from new country](../content/zscaler-private-access-zpa-zscaler-zpa-connections-from-new-country-xdr-c4902121-7a7e-44d1-810b-88d26db622ff-a97b9b0c.md) |  |
+| [Zscaler - ZPA connections outside operational hours](../content/zscaler-private-access-zpa-zscaler-zpa-connections-outside-operational-hours-xdr-2859ad22-46c8-4cc7-ad7b-80ce0cba0af3-c3ae89a9.md) |  |
 
 ### Hunting Queries (10)
 
@@ -103,6 +120,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [ZscalerZPA](../content/zscaler-private-access-zpa-zscalerzpa-0c8a39a9.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Zscaler Private Access (ZPA)](../solutions/zscaler-private-access-zpa.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Zscaler Private Access (ZPA)](../content/zscaler-private-access-zpa-zscaler-private-access-zpa-2e550322-63c4-5a6e-8547-980aad2b23e0-e8c00a49.md) |  |
 
 ## Parsers Using This Table (3)
 

@@ -183,7 +183,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [OfficeActivity Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/officeactivity)
 
-## Solutions (26)
+## Solutions (27)
 
 This table is used by the following solutions:
 
@@ -210,6 +210,7 @@ This table is used by the following solutions:
 - [Teams](../solutions/teams.md)
 - [Threat Intelligence](../solutions/threat-intelligence.md)
 - [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md)
+- [ThreatAnalysis&Response](../solutions/threatanalysis&response.md)
 - [ThreatConnect](../solutions/threatconnect.md)
 - [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md)
 - [Zinc Open Source](../solutions/zinc-open-source.md)
@@ -226,7 +227,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (107)
+## Content Items Using This Table (150)
 
 ### Analytic Rules (42)
 
@@ -337,6 +338,75 @@ This table is ingested by the following connectors:
 | [NRT Malicious Inbox Rule](../content/standalone-content-nrt-malicious-inbox-rule-b79f6190-d104-4691-b7db-823e05980895-a7d65038.md) | `OfficeWorkload == "Exchange"`<br>`Parameters has "DeleteMessage"`<br>`Parameters has "Deleted Items"`<br>`Parameters has "Junk Email"` |
 | [NRT Multiple users email forwarded to same destination](../content/standalone-content-nrt-multiple-users-email-forwarded-to-same-destination-3b05727d-a8d1-477d-bbdd-d957da96ac7b-d149a49e.md) | `OfficeWorkload == "Exchange"`<br>`Parameters has_any "ForwardTo"` |
 
+### Defender Custom Detections (27)
+
+**In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Log4j vulnerability exploit aka Log4Shell IP IOC](../content/apache-log4j-vulnerability-detection-log4j-vulnerability-exploit-aka-log4shell-ip-ioc-xdr-6e575295-a7e6-464c-8192-3e1d8fd6a990-b5d666e2.md) |  |
+| [User agent search for log4j exploitation attempt](../content/apache-log4j-vulnerability-detection-user-agent-search-for-log4j-exploitation-attempt-xdr-29283b22-a1c0-4d16-b0a9-3460b655a46a-a9a3f5ff.md) |  |
+
+**In solution [Business Email Compromise - Financial Fraud](../solutions/business-email-compromise-financial-fraud.md):** `Operation == "New-InboxRule"`<br>`Parameters has "DeleteMessage"`<br>`Parameters has "Deleted Items"`<br>`Parameters has "Junk Email"`
+
+| Content Item |
+|:-------------|
+| [Malicious BEC Inbox Rule](../content/business-email-compromise-financial-fraud-malicious-bec-inbox-rule-xdr-8ac77493-3cae-4840-8634-15fb23f8fb68-542f1ae6.md) |
+
+**In solution [Microsoft 365](../solutions/microsoft-365.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Accessed files shared by temporary external user](../content/microsoft-365-accessed-files-shared-by-temporary-external-user-xdr-bff058b2-500e-4ae5-bb49-a5b1423cbd5b-60a69b87.md) | `OfficeWorkload == "MicrosoftTeams"`<br>`Operation in "FileAccessed,FileUploaded"`<br>`Operation in "MemberAdded,MemberRemoved"`<br>`RecordType == "SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"` |
+| [Exchange AuditLog Disabled](../content/microsoft-365-exchange-auditlog-disabled-xdr-194dd92e-d6e7-4249-85a5-273350a7f5ce-5c217363.md) | `OfficeWorkload == "Exchange"`<br>`Operation == "Set-AdminAuditLogConfig"`<br>`UserType in "Admin,DcAdmin"` |
+| [Exchange workflow MailItemsAccessed operation anomaly](../content/microsoft-365-exchange-workflow-mailitemsaccessed-operation-anomaly-xdr-b4ceb583-4c44-4555-8ecf-39f572e827ba-ab5a0b90.md) | `OfficeWorkload == "Exchange"`<br>`Operation == "MailItemsAccessed"`<br>`ResultStatus == "Succeeded"` |
+| [External user added and removed in short timeframe](../content/microsoft-365-external-user-added-and-removed-in-short-timeframe-xdr-bff093b2-500e-4ae5-bb49-a5b1423cbd5b-00d198af.md) | `OfficeWorkload == "MicrosoftTeams"` |
+| [Mail redirect via ExO transport rule](../content/microsoft-365-mail-redirect-via-exo-transport-rule-xdr-500415fb-bba7-4227-a08a-9857fb61b6a7-f09fcdd1.md) | `OfficeWorkload == "Exchange"` |
+| [Malicious Inbox Rule](../content/microsoft-365-malicious-inbox-rule-xdr-7b907bf7-77d4-41d0-a208-5643ff75bf9a-0504f4e3.md) | `OfficeWorkload == "Exchange"`<br>`Operation == "New-InboxRule"`<br>`Parameters has "DeleteMessage"`<br>`Parameters has "Deleted Items"`<br>`Parameters has "Junk Email"`<br>`ResultStatus in "Succeeded,True"` |
+| [Multiple Teams deleted by a single user](../content/microsoft-365-multiple-teams-deleted-by-a-single-user-xdr-173f8699-6af5-484a-8b06-8c47ba89b380-09706141.md) | `OfficeWorkload == "MicrosoftTeams"`<br>`Operation == "TeamDeleted"` |
+| [Multiple users email forwarded to same destination](../content/microsoft-365-multiple-users-email-forwarded-to-same-destination-xdr-871ba14c-88ef-48aa-ad38-810f26760ca3-5b006369.md) | `OfficeWorkload == "Exchange"`<br>`Operation in "New-InboxRule,Set-InboxRule,Set-Mailbox"`<br>`Parameters has_any "ForwardTo"` |
+| [New executable via Office FileUploaded Operation](../content/microsoft-365-new-executable-via-office-fileuploaded-operation-xdr-d722831e-88f5-4e25-b106-4ef6e29f8c13-9f9855b1.md) | `Operation contains "download"`<br>`Operation contains "upload"` |
+| [Office Policy Tampering](../content/microsoft-365-office-policy-tampering-xdr-fbd72eb8-087e-466b-bd54-1ca6ea08c6d3-bdb6a5bb.md) | `ClientIP has "."`<br>`ClientIP has "["`<br>`RecordType == "ExchangeAdmin"`<br>`UserType in "Admin,DcAdmin"` |
+| [Office365 Sharepoint File transfer Folders above threshold](../content/microsoft-365-office365-sharepoint-file-transfer-folders-above-threshold-xdr-8a547285-801c-4290-aa2e-5e7e20ca157d-877b37b9.md) | `EventSource == "SharePoint"`<br>`OfficeWorkload has_any "OneDrive,SharePoint"`<br>`Operation has_any "FileDownloaded"` |
+| [Office365 Sharepoint File transfer above threshold](../content/microsoft-365-office365-sharepoint-file-transfer-above-threshold-xdr-8b4f03e7-3460-4401-824d-e65a8dd464f0-136b931a.md) | `EventSource == "SharePoint"`<br>`OfficeWorkload has_any "OneDrive,SharePoint"`<br>`Operation has_any "FileDownloaded"` |
+| [Rare and potentially high-risk Office operations](../content/microsoft-365-rare-and-potentially-high-risk-office-operations-xdr-957cb240-f45d-4491-9ba5-93430a3c08be-2c2a5ded.md) | `Operation in "Add-MailboxFolderPermission,Add-MailboxPermission,New-InboxRule,New-ManagementRoleAssignment,Set-InboxRule,Set-Mailbox,Set-TransportRule"` |
+| [SharePointFileOperation via devices with previously unseen user agents](../content/microsoft-365-sharepointfileoperation-via-devices-with-previously-unseen-user-agents-xdr-5dd76a87-9f87-4576-bab3-268b0e2b338b-16fd927c.md) |  |
+| [SharePointFileOperation via previously unseen IPs](../content/microsoft-365-sharepointfileoperation-via-previously-unseen-ips-xdr-4b11568b-3f5f-4ba1-80c8-7f1dc8390eb7-380a86d4.md) |  |
+
+**In solution [Microsoft Business Applications](../solutions/microsoft-business-applications.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Dataverse - Executable uploaded to SharePoint document management site](../content/microsoft-business-applications-dataverse-executable-uploaded-to-sharepoint-document-management-site-xdr-ba5e608f-7879-4927-8b0d-a9948b4fe6f3-fdeb1c4c.md) | `OfficeWorkload == "SharePoint"`<br>`Operation == "FileUploaded"` |
+| [Dataverse - Malware found in SharePoint document management site](../content/microsoft-business-applications-dataverse-malware-found-in-sharepoint-document-management-site-xdr-2e3878bb-d519-43aa-9992-ea069df099e4-4b5c0032.md) |  |
+| [Dataverse - Mass download from SharePoint document management](../content/microsoft-business-applications-dataverse-mass-download-from-sharepoint-document-management-xdr-95e02f1b-5886-4043-8f0e-a42e6e23330f-96993c75.md) | `OfficeWorkload == "SharePoint"`<br>`Operation == "FileDownloaded"` |
+| [Dataverse - New user agent type that was not used with Office 365](../content/microsoft-business-applications-dataverse-new-user-agent-type-that-was-not-used-with-office-365-xdr-094b3c0a-1f63-42f7-9535-c8c7b7198328-9758614e.md) |  |
+
+**In solution [Network Threat Protection Essentials](../solutions/network-threat-protection-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [New UserAgent observed in last 24 hours](../content/network-threat-protection-essentials-new-useragent-observed-in-last-24-hours-xdr-b725d62c-eb77-42ff-96f6-bdc6745fc6e0-414d0d97.md) |  |
+
+**In solution [SecurityThreatEssentialSolution](../solutions/securitythreatessentialsolution.md):** `OfficeWorkload == "Exchange"`
+
+| Content Item |
+|:-------------|
+| [Threat Essentials - Mail redirect via ExO transport rule](../content/securitythreatessentialsolution-threat-essentials-mail-redirect-via-exo-transport-rule-xdr-d7c575b2-84f5-48cb-92c5-70d7e8246284-63c8cec8.md) |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [TI Map Email entity to OfficeActivity](../content/threat-intelligence-new-ti-map-email-entity-to-officeactivity-xdr-795d43a3-6edc-4c99-971f-00d05841e5ac-0adf4c22.md) |  |
+| [TI Map IP entity to OfficeActivity](../content/threat-intelligence-new-ti-map-ip-entity-to-officeactivity-xdr-f50280e5-5eb1-4e95-99fd-9d584a987bdd-10eb7ada.md) |  |
+
+**In solution [Zinc Open Source](../solutions/zinc-open-source.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [[Deprecated] - Zinc Actor IOCs domains hashes IPs and useragent - October 2022](../content/zinc-open-source-[deprecated]-zinc-actor-iocs-domains-hashes-ips-and-useragent-october-2022-xdr-95543d6d-f00d-4193-a63f-4edeefb7ec36-12104365.md) |  |
+
 ### Hunting Queries (31)
 
 **In solution [Business Email Compromise - Financial Fraud](../solutions/business-email-compromise-financial-fraud.md):**
@@ -405,7 +475,7 @@ This table is ingested by the following connectors:
 |:-------------|
 | [New Location Sign in with Mail forwarding activity](../content/github-only-new-location-sign-in-with-mail-forwarding-activity-a689a21c-9369-47e6-b5fa-e1f65045c1cf-7ac74009.md) |
 
-### Workbooks (34)
+### Workbooks (35)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
 
@@ -500,6 +570,12 @@ This table is ingested by the following connectors:
 |:-------------|
 | [MicrosoftTeams](../content/teams-microsoftteams-d6922450.md) |
 
+**In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [DynamicThreatModeling&Response](../content/threatanalysis&response-dynamicthreatmodeling&response-54123c47.md) |  |
+
 **In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):** `RecordType == "MicrosoftTeams"`
 
 | Workbook |
@@ -527,6 +603,88 @@ This table is ingested by the following connectors:
 | [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) | `OfficeWorkload == "Exchange"`<br>`Operation == "MailItemsAccessed"`<br>`ResultStatus == "Succeeded"` |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
 
+### Defender Workbooks (15)
+
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
+
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):** `RecordType == "MicrosoftTeams"`
+
+| Content Item |
+|:-------------|
+| [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |
+
+**In solution [DPDP Compliance](../solutions/dpdp-compliance.md):** `ClientInfoString == "Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client"`<br>`ExternalAccess == "True"`<br>`Logon_Type != "Owner"`<br>`OfficeObjectId has ".exe."`<br>`OfficeWorkload == "Exchange"`<br>`OfficeWorkload in "AzureActiveDirectory,MicrosoftTeams"`<br>`OfficeWorkload has_any "Exchange,OneDrive"`<br>`OfficeWorkload has_any "OneDrive,SharePoint"`<br>`Parameters contains "ForwardTo"`<br>`Parameters has "Deleted Items"`<br>`Parameters has "Junk Email"`<br>`RecordType in "ExchangeAdmin,SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"`
+
+| Content Item |
+|:-------------|
+| [Digital Personal Data Protection (DPDP) Compliance (Preview)](../content/dpdp-compliance-digital-personal-data-protection-dpdp-compliance-preview-0cdcebee-a4a4-5aa2-b643-48c9265b188c-80160709.md) |
+
+**In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):** `ClientInfoString == "Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client"`<br>`ExternalAccess == "True"`<br>`Logon_Type != "Owner"`<br>`OfficeObjectId has ".exe."`<br>`OfficeWorkload == "Exchange"`<br>`OfficeWorkload in "AzureActiveDirectory,MicrosoftTeams"`<br>`OfficeWorkload has_any "Exchange,OneDrive"`<br>`OfficeWorkload has_any "OneDrive,SharePoint"`<br>`Parameters contains "ForwardTo"`<br>`Parameters has "Deleted Items"`<br>`Parameters has "Junk Email"`<br>`RecordType in "ExchangeAdmin,SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"`
+
+| Content Item |
+|:-------------|
+| [GDPR Compliance And Data Security (Preview)](../content/gdpr-compliance-&-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.md) |
+
+**In solution [Global Secure Access](../solutions/global-secure-access.md):** `OfficeWorkload in "Exchange,OneDrive,SPO/OneDrive,SharePoint,Teams"`
+
+| Content Item |
+|:-------------|
+| [Enriched Microsoft 365 logs Workbook](../content/global-secure-access-enriched-microsoft-365-logs-workbook-9644d19f-1564-5c13-aa58-e18154a34367-d4d4eb8e.md) |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `OfficeWorkload == "Exchange"`<br>`RecordType == "ExchangeAdmin"`
+
+| Content Item |
+|:-------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
+
+**In solution [Microsoft 365](../solutions/microsoft-365.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Exchange Online](../content/microsoft-365-exchange-online-3fc2088e-d456-51f5-a736-1eec5e9d9ec0-740677c8.md) | `ExternalAccess == "True"`<br>`OfficeWorkload == "Exchange"`<br>`Operation in "Add-MailboxPermission,MailboxLogin,Remove-MailboxPermission,Set-Mailbox,UpdateFolderPermissions"`<br>`Operation contains "HardDelete"`<br>`UserType == "Admin"` |
+| [Office 365](../content/microsoft-365-office-365-12cdd514-b80a-5b86-84be-96d1770503e4-134cb1d2.md) | `ExternalAccess == "True"`<br>`OfficeWorkload in "Exchange,OneDrive,SharePoint"`<br>`Operation in "FileDownloaded,FileUploaded,MailboxLogin"`<br>`Operation contains "File"`<br>`Operation contains "Folder"`<br>`Operation contains "add"`<br>`Operation contains "create"`<br>`Operation contains "delete"`<br>`Operation contains "group"`<br>`Operation contains "update"`<br>`Operation contains "user"`<br>`UserType == "Admin"` |
+| [SharePoint & OneDrive](../content/microsoft-365-sharepoint-&-onedrive-db284054-834a-5f59-bebf-e4e0cde1758d-c38c1d9b.md) | `OfficeWorkload in "OneDrive,SharePoint"` |
+
+**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):** `ClientIP has "-"`<br>`ClientIP has "."`<br>`ClientIP has ":"`<br>`ClientIP has "["`<br>`ClientInfoString == "Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client"`<br>`Logon_Type != "Owner"`<br>`OfficeObjectId has ".exe."`<br>`OfficeWorkload == "Exchange"`<br>`OfficeWorkload in "AzureActiveDirectory,MicrosoftTeams"`<br>`OfficeWorkload has_any "Exchange,OneDrive"`<br>`Operation in "MailboxLogin,MemberAdded"`<br>`Operation in "BotAddedToTeam,FileAccessed,FileDownloaded,FileUploaded,MemberRoleChanged,New-InboxRule,Set-AdminAuditLogConfig,TeamDeleted"`<br>`Operation contains "file"`<br>`Parameters contains "ForwardTo"`<br>`Parameters contains "ForwardingSmtpAddress"`<br>`Parameters has "Deleted Items"`<br>`Parameters has "Junk Email"`<br>`RecordType in "ExchangeAdmin,SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"`
+
+| Content Item |
+|:-------------|
+| [Insider Risk Management](../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.md) |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |  |
+
+**In solution [SOX IT Compliance](../solutions/sox-it-compliance.md):** `Operation in "AddFolderPermissions,AddedToGroup,GroupAdded,MemberAdded,MemberRemoved,MemberRoleChanged,ModifyFolderPermissions,PermissionLevelAdded,Remove-ConditionalAccessPolicy,Set-ConditionalAccessPolicy,SharingSet"`
+
+| Content Item |
+|:-------------|
+| [SOXITCompliance](../content/sox-it-compliance-soxitcompliance-92992aac-b0c0-5748-9d46-9439c3d9a2b7-2062b30a.md) |
+
+**In solution [Teams](../solutions/teams.md):** `CommunicationType == "Team"`<br>`OfficeWorkload == "MicrosoftTeams"`<br>`Operation in "AppInstalled,BotAddedToTeam,FileUploaded,MemberAdded,MemberRemoved,MemberRoleChanged,TeamDeleted,TeamsAdminAction"`<br>`Operation contains "Added"`<br>`Operation contains "Created"`<br>`Operation contains "Deleted"`<br>`Operation contains "Removed"`<br>`RecordType == "SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"`
+
+| Content Item |
+|:-------------|
+| [Microsoft Teams](../content/teams-microsoft-teams-847ddd82-4cda-55f4-949f-7b7dd3069496-774e116a.md) |
+
+**In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Dynamic Threat Modeling Response](../content/threatanalysis&response-dynamic-threat-modeling-response-10651302-bb47-53a9-a6d8-ad6134d83582-5ac6388b.md) |  |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):** `RecordType == "MicrosoftTeams"`
+
+| Content Item |
+|:-------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |
+
 ## Parsers Using This Table (2)
 
 ### ASIM Parsers (1) — Selection Criteria: `RecordType == "ExchangeAdmin"`
@@ -541,34 +699,42 @@ This table is ingested by the following connectors:
 |:-------|:---------|
 | [MESOfficeActivityLogs](../parsers/mesofficeactivitylogs.md) | [Microsoft Exchange Security - Exchange Online](../solutions/microsoft-exchange-security-exchange-online.md) |
 
-## Selection Criteria Summary (50 criteria, 65 total references)
+## Selection Criteria Summary (50 criteria, 94 total references)
 
-References by type: 1 connectors, 62 content items, 1 ASIM parsers, 1 other parsers.
+References by type: 1 connectors, 91 content items, 1 ASIM parsers, 1 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `OfficeWorkload == "Exchange"` | - | 4 | - | - | **4** |
+| `OfficeWorkload == "Exchange"` | - | 6 | - | - | **6** |
+| `EventSource == "SharePoint"`<br>`OfficeWorkload has_any "OneDrive,SharePoint"`<br>`Operation has_any "FileDownloaded"` | - | 4 | - | - | **4** |
+| `RecordType == "MicrosoftTeams"` | - | 4 | - | - | **4** |
+| `ClientInfoString == "Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client"`<br>`ExternalAccess == "True"`<br>`Logon_Type != "Owner"`<br>`OfficeObjectId has ".exe."`<br>`OfficeWorkload == "Exchange"`<br>`OfficeWorkload in "AzureActiveDirectory,MicrosoftTeams"`<br>`OfficeWorkload has_any "Exchange,OneDrive"`<br>`OfficeWorkload has_any "OneDrive,SharePoint"`<br>`Parameters contains "ForwardTo"`<br>`Parameters has "Deleted Items"`<br>`Parameters has "Junk Email"`<br>`RecordType in "ExchangeAdmin,SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"` | - | 4 | - | - | **4** |
 | `RecordType == "ExchangeAdmin"` | - | 2 | 1 | 1 | **4** |
-| `OfficeWorkload == "MicrosoftTeams"` | - | 2 | - | - | **2** |
-| `OfficeWorkload == "MicrosoftTeams"`<br>`Operation == "TeamDeleted"` | - | 2 | - | - | **2** |
-| `OfficeWorkload == "Exchange"`<br>`Operation in "New-InboxRule,Set-InboxRule,Set-Mailbox"`<br>`Parameters has_any "ForwardTo"` | - | 2 | - | - | **2** |
-| `Operation in "Add-MailboxFolderPermission,Add-MailboxPermission,New-InboxRule,New-ManagementRoleAssignment,Set-InboxRule,Set-Mailbox,Set-TransportRule"` | - | 2 | - | - | **2** |
-| `EventSource == "SharePoint"`<br>`OfficeWorkload has_any "OneDrive,SharePoint"`<br>`Operation has_any "FileDownloaded"` | - | 2 | - | - | **2** |
+| `OfficeWorkload == "MicrosoftTeams"` | - | 3 | - | - | **3** |
+| `OfficeWorkload == "MicrosoftTeams"`<br>`Operation == "TeamDeleted"` | - | 3 | - | - | **3** |
+| `OfficeWorkload == "Exchange"`<br>`Operation in "New-InboxRule,Set-InboxRule,Set-Mailbox"`<br>`Parameters has_any "ForwardTo"` | - | 3 | - | - | **3** |
+| `Operation in "Add-MailboxFolderPermission,Add-MailboxPermission,New-InboxRule,New-ManagementRoleAssignment,Set-InboxRule,Set-Mailbox,Set-TransportRule"` | - | 3 | - | - | **3** |
+| `Operation == "New-InboxRule"`<br>`Parameters has "DeleteMessage"`<br>`Parameters has "Deleted Items"`<br>`Parameters has "Junk Email"` | - | 2 | - | - | **2** |
+| `OfficeWorkload == "Exchange"`<br>`Operation == "Set-AdminAuditLogConfig"`<br>`UserType in "Admin,DcAdmin"` | - | 2 | - | - | **2** |
+| `OfficeWorkload == "MicrosoftTeams"`<br>`Operation in "FileAccessed,FileUploaded"`<br>`Operation in "MemberAdded,MemberRemoved"`<br>`RecordType == "SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"` | - | 2 | - | - | **2** |
+| `OfficeWorkload == "Exchange"`<br>`Operation == "MailItemsAccessed"`<br>`ResultStatus == "Succeeded"` | - | 2 | - | - | **2** |
+| `OfficeWorkload == "Exchange"`<br>`Operation == "New-InboxRule"`<br>`Parameters has "DeleteMessage"`<br>`Parameters has "Deleted Items"`<br>`Parameters has "Junk Email"`<br>`ResultStatus in "Succeeded,True"` | - | 2 | - | - | **2** |
+| `ClientIP has "."`<br>`ClientIP has "["`<br>`RecordType == "ExchangeAdmin"`<br>`UserType in "Admin,DcAdmin"` | - | 2 | - | - | **2** |
+| `Operation contains "download"`<br>`Operation contains "upload"` | - | 2 | - | - | **2** |
+| `OfficeWorkload == "SharePoint"`<br>`Operation == "FileUploaded"` | - | 2 | - | - | **2** |
+| `OfficeWorkload == "SharePoint"`<br>`Operation == "FileDownloaded"` | - | 2 | - | - | **2** |
 | `Operation in "FileDownloaded,FileUploaded"`<br>`RecordType == "SharePointFileOperation"` | - | 2 | - | - | **2** |
 | `UserAgent !has "Mac OS"` | - | 2 | - | - | **2** |
-| `RecordType == "MicrosoftTeams"` | - | 2 | - | - | **2** |
-| `ClientInfoString == "Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client"`<br>`ExternalAccess == "True"`<br>`Logon_Type != "Owner"`<br>`OfficeObjectId has ".exe."`<br>`OfficeWorkload == "Exchange"`<br>`OfficeWorkload in "AzureActiveDirectory,MicrosoftTeams"`<br>`OfficeWorkload has_any "Exchange,OneDrive"`<br>`OfficeWorkload has_any "OneDrive,SharePoint"`<br>`Parameters contains "ForwardTo"`<br>`Parameters has "Deleted Items"`<br>`Parameters has "Junk Email"`<br>`RecordType in "ExchangeAdmin,SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"` | - | 2 | - | - | **2** |
+| `OfficeWorkload in "Exchange,OneDrive,SPO/OneDrive,SharePoint,Teams"` | - | 2 | - | - | **2** |
+| `OfficeWorkload == "Exchange"`<br>`RecordType == "ExchangeAdmin"` | - | 2 | - | - | **2** |
+| `ExternalAccess == "True"`<br>`OfficeWorkload == "Exchange"`<br>`Operation in "Add-MailboxPermission,MailboxLogin,Remove-MailboxPermission,Set-Mailbox,UpdateFolderPermissions"`<br>`Operation contains "HardDelete"`<br>`UserType == "Admin"` | - | 2 | - | - | **2** |
+| `ExternalAccess == "True"`<br>`OfficeWorkload in "Exchange,OneDrive,SharePoint"`<br>`Operation in "FileDownloaded,FileUploaded,MailboxLogin"`<br>`Operation contains "File"`<br>`Operation contains "Folder"`<br>`Operation contains "add"`<br>`Operation contains "create"`<br>`Operation contains "delete"`<br>`Operation contains "group"`<br>`Operation contains "update"`<br>`Operation contains "user"`<br>`UserType == "Admin"` | - | 2 | - | - | **2** |
+| `OfficeWorkload in "OneDrive,SharePoint"` | - | 2 | - | - | **2** |
+| `ClientIP has "-"`<br>`ClientIP has "."`<br>`ClientIP has ":"`<br>`ClientIP has "["`<br>`ClientInfoString == "Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client"`<br>`Logon_Type != "Owner"`<br>`OfficeObjectId has ".exe."`<br>`OfficeWorkload == "Exchange"`<br>`OfficeWorkload in "AzureActiveDirectory,MicrosoftTeams"`<br>`OfficeWorkload has_any "Exchange,OneDrive"`<br>`Operation in "MailboxLogin,MemberAdded"`<br>`Operation in "BotAddedToTeam,FileAccessed,FileDownloaded,FileUploaded,MemberRoleChanged,New-InboxRule,Set-AdminAuditLogConfig,TeamDeleted"`<br>`Operation contains "file"`<br>`Parameters contains "ForwardTo"`<br>`Parameters contains "ForwardingSmtpAddress"`<br>`Parameters has "Deleted Items"`<br>`Parameters has "Junk Email"`<br>`RecordType in "ExchangeAdmin,SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"` | - | 2 | - | - | **2** |
+| `Operation in "AddFolderPermissions,AddedToGroup,GroupAdded,MemberAdded,MemberRemoved,MemberRoleChanged,ModifyFolderPermissions,PermissionLevelAdded,Remove-ConditionalAccessPolicy,Set-ConditionalAccessPolicy,SharingSet"` | - | 2 | - | - | **2** |
+| `CommunicationType == "Team"`<br>`OfficeWorkload == "MicrosoftTeams"`<br>`Operation in "AppInstalled,BotAddedToTeam,FileUploaded,MemberAdded,MemberRemoved,MemberRoleChanged,TeamDeleted,TeamsAdminAction"`<br>`Operation contains "Added"`<br>`Operation contains "Created"`<br>`Operation contains "Deleted"`<br>`Operation contains "Removed"`<br>`RecordType == "SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"` | - | 2 | - | - | **2** |
 | `OfficeWorkload in "Exchange,MicrosoftTeams,OneDrive,SharePoint"` | 1 | - | - | - | **1** |
-| `Operation == "New-InboxRule"`<br>`Parameters has "DeleteMessage"`<br>`Parameters has "Deleted Items"`<br>`Parameters has "Junk Email"` | - | 1 | - | - | **1** |
-| `OfficeWorkload == "Exchange"`<br>`Operation == "Set-AdminAuditLogConfig"`<br>`UserType in "Admin,DcAdmin"` | - | 1 | - | - | **1** |
-| `OfficeWorkload == "MicrosoftTeams"`<br>`Operation in "FileAccessed,FileUploaded"`<br>`Operation in "MemberAdded,MemberRemoved"`<br>`RecordType == "SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"` | - | 1 | - | - | **1** |
-| `OfficeWorkload == "Exchange"`<br>`Operation == "MailItemsAccessed"`<br>`ResultStatus == "Succeeded"` | - | 1 | - | - | **1** |
-| `OfficeWorkload == "Exchange"`<br>`Operation == "New-InboxRule"`<br>`Parameters has "DeleteMessage"`<br>`Parameters has "Deleted Items"`<br>`Parameters has "Junk Email"`<br>`ResultStatus in "Succeeded,True"` | - | 1 | - | - | **1** |
-| `ClientIP has "."`<br>`ClientIP has "["`<br>`RecordType == "ExchangeAdmin"`<br>`UserType in "Admin,DcAdmin"` | - | 1 | - | - | **1** |
-| `Operation contains "download"`<br>`Operation contains "upload"` | - | 1 | - | - | **1** |
-| `OfficeWorkload == "SharePoint"`<br>`Operation == "FileUploaded"` | - | 1 | - | - | **1** |
 | `OfficeWorkload == "SharePoint"` | - | 1 | - | - | **1** |
-| `OfficeWorkload == "SharePoint"`<br>`Operation == "FileDownloaded"` | - | 1 | - | - | **1** |
 | `CommunicationType in "GroupChat,OneonOne"`<br>`Operation in "AppInstalled,BotAddedToTeam,MemberAdded,MemberRemoved,MemberRoleChanged,TeamsAdminAction"` | - | 1 | - | - | **1** |
 | `Operation == "Add-MailboxPermission"`<br>`ResultStatus == "True"` | - | 1 | - | - | **1** |
 | `OfficeWorkload == "AzureActiveDirectory"` | - | 1 | - | - | **1** |
@@ -588,163 +754,155 @@ References by type: 1 connectors, 62 content items, 1 ASIM parsers, 1 other pars
 | `Operation in "FileAccessed,FileDownloaded,FileUploaded"`<br>`RecordType == "SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"` | - | 1 | - | - | **1** |
 | `OfficeWorkload == "MicrosoftTeams"`<br>`Operation in "FileUploaded,MemberAdded"`<br>`RecordType == "SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"` | - | 1 | - | - | **1** |
 | `Parameters contains "ForwardTo"`<br>`Parameters contains "ForwardingSmtpAddress"`<br>`Parameters contains "RedirectTo"` | - | 1 | - | - | **1** |
-| `OfficeWorkload in "Exchange,OneDrive,SPO/OneDrive,SharePoint,Teams"` | - | 1 | - | - | **1** |
-| `OfficeWorkload == "Exchange"`<br>`RecordType == "ExchangeAdmin"` | - | 1 | - | - | **1** |
-| `ExternalAccess == "True"`<br>`OfficeWorkload == "Exchange"`<br>`Operation in "Add-MailboxPermission,MailboxLogin,Remove-MailboxPermission,Set-Mailbox,UpdateFolderPermissions"`<br>`Operation contains "HardDelete"`<br>`UserType == "Admin"` | - | 1 | - | - | **1** |
-| `ExternalAccess == "True"`<br>`OfficeWorkload in "Exchange,OneDrive,SharePoint"`<br>`Operation in "FileDownloaded,FileUploaded,MailboxLogin"`<br>`Operation contains "File"`<br>`Operation contains "Folder"`<br>`Operation contains "add"`<br>`Operation contains "create"`<br>`Operation contains "delete"`<br>`Operation contains "group"`<br>`Operation contains "update"`<br>`Operation contains "user"`<br>`UserType == "Admin"` | - | 1 | - | - | **1** |
-| `OfficeWorkload in "OneDrive,SharePoint"` | - | 1 | - | - | **1** |
-| `ClientIP has "-"`<br>`ClientIP has "."`<br>`ClientIP has ":"`<br>`ClientIP has "["`<br>`ClientInfoString == "Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client"`<br>`Logon_Type != "Owner"`<br>`OfficeObjectId has ".exe."`<br>`OfficeWorkload == "Exchange"`<br>`OfficeWorkload in "AzureActiveDirectory,MicrosoftTeams"`<br>`OfficeWorkload has_any "Exchange,OneDrive"`<br>`Operation in "MailboxLogin,MemberAdded"`<br>`Operation in "BotAddedToTeam,FileAccessed,FileDownloaded,FileUploaded,MemberRoleChanged,New-InboxRule,Set-AdminAuditLogConfig,TeamDeleted"`<br>`Operation contains "file"`<br>`Parameters contains "ForwardTo"`<br>`Parameters contains "ForwardingSmtpAddress"`<br>`Parameters has "Deleted Items"`<br>`Parameters has "Junk Email"`<br>`RecordType in "ExchangeAdmin,SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"` | - | 1 | - | - | **1** |
 | `Operation in "New-InboxRule,Set-Mailbox"` | - | 1 | - | - | **1** |
-| `Operation in "AddFolderPermissions,AddedToGroup,GroupAdded,MemberAdded,MemberRemoved,MemberRoleChanged,ModifyFolderPermissions,PermissionLevelAdded,Remove-ConditionalAccessPolicy,Set-ConditionalAccessPolicy,SharingSet"` | - | 1 | - | - | **1** |
-| `CommunicationType == "Team"`<br>`OfficeWorkload == "MicrosoftTeams"`<br>`Operation in "AppInstalled,BotAddedToTeam,FileUploaded,MemberAdded,MemberRemoved,MemberRoleChanged,TeamDeleted,TeamsAdminAction"`<br>`Operation contains "Added"`<br>`Operation contains "Created"`<br>`Operation contains "Deleted"`<br>`Operation contains "Removed"`<br>`RecordType == "SharePointFileOperation"`<br>`SourceRelativeUrl has "Microsoft Teams Chat Files"` | - | 1 | - | - | **1** |
-| **Total** | **1** | **62** | **1** | **1** | **65** |
+| **Total** | **1** | **91** | **1** | **1** | **94** |
 
 ### ClientIP
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has .` | - | 3 | - | - | **3** |
-| `has [` | - | 3 | - | - | **3** |
-| `has -` | - | 1 | - | - | **1** |
-| `has :` | - | 1 | - | - | **1** |
+| `has .` | - | 5 | - | - | **5** |
+| `has [` | - | 5 | - | - | **5** |
+| `has -` | - | 2 | - | - | **2** |
+| `has :` | - | 2 | - | - | **2** |
 
 ### ClientInfoString
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client` | - | 4 | - | - | **4** |
+| `Client=Microsoft.Exchange.Powershell; Microsoft WinRM Client` | - | 7 | - | - | **7** |
 
 ### CommunicationType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Team` | - | 2 | - | - | **2** |
 | `GroupChat` | - | 1 | - | - | **1** |
 | `OneonOne` | - | 1 | - | - | **1** |
-| `Team` | - | 1 | - | - | **1** |
 
 ### EventSource
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `SharePoint` | - | 2 | - | - | **2** |
+| `SharePoint` | - | 4 | - | - | **4** |
 
 ### ExternalAccess
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `True` | - | 4 | - | - | **4** |
+| `True` | - | 8 | - | - | **8** |
 
 ### Logon_Type
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!= Owner` | - | 4 | - | - | **4** |
+| `!= Owner` | - | 7 | - | - | **7** |
 
 ### OfficeObjectId
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has .exe.` | - | 4 | - | - | **4** |
+| `has .exe.` | - | 7 | - | - | **7** |
 
 ### OfficeWorkload
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Exchange` | 1 | 21 | - | - | **22** |
-| `MicrosoftTeams` | 1 | 14 | - | - | **15** |
-| `SharePoint` | 1 | 6 | - | - | **7** |
-| `has_any OneDrive` | - | 7 | - | - | **7** |
-| `OneDrive` | 1 | 3 | - | - | **4** |
-| `has_any SharePoint` | - | 4 | - | - | **4** |
-| `AzureActiveDirectory` | - | 4 | - | - | **4** |
-| `has_any Exchange` | - | 3 | - | - | **3** |
-| `SPO/OneDrive` | - | 1 | - | - | **1** |
-| `Teams` | - | 1 | - | - | **1** |
+| `Exchange` | 1 | 34 | - | - | **35** |
+| `MicrosoftTeams` | 1 | 21 | - | - | **22** |
+| `has_any OneDrive` | - | 14 | - | - | **14** |
+| `SharePoint` | 1 | 11 | - | - | **12** |
+| `has_any SharePoint` | - | 8 | - | - | **8** |
+| `OneDrive` | 1 | 6 | - | - | **7** |
+| `AzureActiveDirectory` | - | 7 | - | - | **7** |
+| `has_any Exchange` | - | 6 | - | - | **6** |
+| `SPO/OneDrive` | - | 2 | - | - | **2** |
+| `Teams` | - | 2 | - | - | **2** |
 
 ### Operation
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `FileUploaded` | - | 9 | - | - | **9** |
-| `New-InboxRule` | - | 8 | - | - | **8** |
-| `MemberAdded` | - | 8 | - | - | **8** |
-| `FileDownloaded` | - | 7 | - | - | **7** |
-| `Set-Mailbox` | - | 6 | - | - | **6** |
-| `MemberRemoved` | - | 5 | - | - | **5** |
-| `MemberRoleChanged` | - | 5 | - | - | **5** |
-| `MailboxLogin` | - | 5 | - | - | **5** |
-| `FileAccessed` | - | 4 | - | - | **4** |
-| `TeamDeleted` | - | 4 | - | - | **4** |
-| `Set-InboxRule` | - | 4 | - | - | **4** |
-| `Add-MailboxPermission` | - | 4 | - | - | **4** |
-| `BotAddedToTeam` | - | 4 | - | - | **4** |
-| `Set-AdminAuditLogConfig` | - | 2 | - | - | **2** |
-| `MailItemsAccessed` | - | 2 | - | - | **2** |
-| `Add-MailboxFolderPermission` | - | 2 | - | - | **2** |
-| `New-ManagementRoleAssignment` | - | 2 | - | - | **2** |
-| `Set-TransportRule` | - | 2 | - | - | **2** |
-| `has_any FileDownloaded` | - | 2 | - | - | **2** |
-| `AppInstalled` | - | 2 | - | - | **2** |
-| `TeamsAdminAction` | - | 2 | - | - | **2** |
-| `contains download` | - | 1 | - | - | **1** |
-| `contains upload` | - | 1 | - | - | **1** |
-| `Remove-MailboxPermission` | - | 1 | - | - | **1** |
-| `UpdateFolderPermissions` | - | 1 | - | - | **1** |
-| `contains HardDelete` | - | 1 | - | - | **1** |
-| `contains File` | - | 1 | - | - | **1** |
-| `contains Folder` | - | 1 | - | - | **1** |
-| `contains add` | - | 1 | - | - | **1** |
-| `contains create` | - | 1 | - | - | **1** |
-| `contains delete` | - | 1 | - | - | **1** |
-| `contains group` | - | 1 | - | - | **1** |
-| `contains update` | - | 1 | - | - | **1** |
-| `contains user` | - | 1 | - | - | **1** |
-| `contains file` | - | 1 | - | - | **1** |
-| `AddFolderPermissions` | - | 1 | - | - | **1** |
-| `AddedToGroup` | - | 1 | - | - | **1** |
-| `GroupAdded` | - | 1 | - | - | **1** |
-| `ModifyFolderPermissions` | - | 1 | - | - | **1** |
-| `PermissionLevelAdded` | - | 1 | - | - | **1** |
-| `Remove-ConditionalAccessPolicy` | - | 1 | - | - | **1** |
-| `Set-ConditionalAccessPolicy` | - | 1 | - | - | **1** |
-| `SharingSet` | - | 1 | - | - | **1** |
-| `contains Added` | - | 1 | - | - | **1** |
-| `contains Created` | - | 1 | - | - | **1** |
-| `contains Deleted` | - | 1 | - | - | **1** |
-| `contains Removed` | - | 1 | - | - | **1** |
+| `FileUploaded` | - | 14 | - | - | **14** |
+| `New-InboxRule` | - | 13 | - | - | **13** |
+| `MemberAdded` | - | 12 | - | - | **12** |
+| `FileDownloaded` | - | 10 | - | - | **10** |
+| `Set-Mailbox` | - | 9 | - | - | **9** |
+| `MemberRemoved` | - | 8 | - | - | **8** |
+| `MemberRoleChanged` | - | 8 | - | - | **8** |
+| `MailboxLogin` | - | 8 | - | - | **8** |
+| `TeamDeleted` | - | 7 | - | - | **7** |
+| `FileAccessed` | - | 6 | - | - | **6** |
+| `Set-InboxRule` | - | 6 | - | - | **6** |
+| `Add-MailboxPermission` | - | 6 | - | - | **6** |
+| `BotAddedToTeam` | - | 6 | - | - | **6** |
+| `Set-AdminAuditLogConfig` | - | 4 | - | - | **4** |
+| `has_any FileDownloaded` | - | 4 | - | - | **4** |
+| `MailItemsAccessed` | - | 3 | - | - | **3** |
+| `Add-MailboxFolderPermission` | - | 3 | - | - | **3** |
+| `New-ManagementRoleAssignment` | - | 3 | - | - | **3** |
+| `Set-TransportRule` | - | 3 | - | - | **3** |
+| `AppInstalled` | - | 3 | - | - | **3** |
+| `TeamsAdminAction` | - | 3 | - | - | **3** |
+| `contains download` | - | 2 | - | - | **2** |
+| `contains upload` | - | 2 | - | - | **2** |
+| `Remove-MailboxPermission` | - | 2 | - | - | **2** |
+| `UpdateFolderPermissions` | - | 2 | - | - | **2** |
+| `contains HardDelete` | - | 2 | - | - | **2** |
+| `contains File` | - | 2 | - | - | **2** |
+| `contains Folder` | - | 2 | - | - | **2** |
+| `contains add` | - | 2 | - | - | **2** |
+| `contains create` | - | 2 | - | - | **2** |
+| `contains delete` | - | 2 | - | - | **2** |
+| `contains group` | - | 2 | - | - | **2** |
+| `contains update` | - | 2 | - | - | **2** |
+| `contains user` | - | 2 | - | - | **2** |
+| `contains file` | - | 2 | - | - | **2** |
+| `AddFolderPermissions` | - | 2 | - | - | **2** |
+| `AddedToGroup` | - | 2 | - | - | **2** |
+| `GroupAdded` | - | 2 | - | - | **2** |
+| `ModifyFolderPermissions` | - | 2 | - | - | **2** |
+| `PermissionLevelAdded` | - | 2 | - | - | **2** |
+| `Remove-ConditionalAccessPolicy` | - | 2 | - | - | **2** |
+| `Set-ConditionalAccessPolicy` | - | 2 | - | - | **2** |
+| `SharingSet` | - | 2 | - | - | **2** |
+| `contains Added` | - | 2 | - | - | **2** |
+| `contains Created` | - | 2 | - | - | **2** |
+| `contains Deleted` | - | 2 | - | - | **2** |
+| `contains Removed` | - | 2 | - | - | **2** |
 
 ### Parameters
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has Deleted Items` | - | 6 | - | - | **6** |
-| `has Junk Email` | - | 6 | - | - | **6** |
-| `contains ForwardTo` | - | 5 | - | - | **5** |
-| `has DeleteMessage` | - | 3 | - | - | **3** |
-| `has_any ForwardTo` | - | 3 | - | - | **3** |
-| `contains ForwardingSmtpAddress` | - | 3 | - | - | **3** |
+| `has Deleted Items` | - | 11 | - | - | **11** |
+| `has Junk Email` | - | 11 | - | - | **11** |
+| `contains ForwardTo` | - | 8 | - | - | **8** |
+| `has DeleteMessage` | - | 5 | - | - | **5** |
+| `has_any ForwardTo` | - | 4 | - | - | **4** |
+| `contains ForwardingSmtpAddress` | - | 4 | - | - | **4** |
 | `contains RedirectTo` | - | 2 | - | - | **2** |
 
 ### RecordType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `SharePointFileOperation` | - | 11 | - | - | **11** |
-| `ExchangeAdmin` | - | 8 | 1 | 1 | **10** |
-| `MicrosoftTeams` | - | 2 | - | - | **2** |
+| `SharePointFileOperation` | - | 16 | - | - | **16** |
+| `ExchangeAdmin` | - | 13 | 1 | 1 | **15** |
+| `MicrosoftTeams` | - | 4 | - | - | **4** |
 
 ### ResultStatus
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Succeeded` | - | 3 | - | - | **3** |
-| `True` | - | 2 | - | - | **2** |
+| `Succeeded` | - | 5 | - | - | **5** |
+| `True` | - | 3 | - | - | **3** |
 
 ### SourceRelativeUrl
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has Microsoft Teams Chat Files` | - | 7 | - | - | **7** |
+| `has Microsoft Teams Chat Files` | - | 12 | - | - | **12** |
 
 ### UserAgent
 
@@ -756,8 +914,8 @@ References by type: 1 connectors, 62 content items, 1 ASIM parsers, 1 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Admin` | - | 5 | - | - | **5** |
-| `DcAdmin` | - | 3 | - | - | **3** |
+| `Admin` | - | 9 | - | - | **9** |
+| `DcAdmin` | - | 5 | - | - | **5** |
 
 ---
 

@@ -56,34 +56,34 @@ This solution uses **29 table(s)**:
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
 | [`AADSignInEventsBeta`](../tables/aadsignineventsbeta.md) | - | Hunting |
-| [`CloudAppEvents`](../tables/cloudappevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Hunting, Workbooks |
+| [`CloudAppEvents`](../tables/cloudappevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Defender Workbook, Hunting, Workbooks |
 | [`CommonSecurityLog`](../tables/commonsecuritylog.md) | - | Analytics |
-| [`DeviceEvents`](../tables/deviceevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Hunting, Workbooks |
-| [`DeviceFileCertificateInfo`](../tables/devicefilecertificateinfo.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Workbooks |
-| [`DeviceFileEvents`](../tables/devicefileevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Hunting, Workbooks |
-| [`DeviceImageLoadEvents`](../tables/deviceimageloadevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Hunting, Workbooks |
-| [`DeviceInfo`](../tables/deviceinfo.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Workbooks |
-| [`DeviceLogonEvents`](../tables/devicelogonevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Hunting, Workbooks |
-| [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Hunting, Workbooks |
-| [`DeviceNetworkInfo`](../tables/devicenetworkinfo.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Workbooks |
-| [`DeviceProcessEvents`](../tables/deviceprocessevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Hunting, Workbooks |
-| [`DeviceRegistryEvents`](../tables/deviceregistryevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Hunting, Workbooks |
+| [`DeviceEvents`](../tables/deviceevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Defender Workbook, Hunting, Workbooks |
+| [`DeviceFileCertificateInfo`](../tables/devicefilecertificateinfo.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Defender Workbook, Workbooks |
+| [`DeviceFileEvents`](../tables/devicefileevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Defender Workbook, Hunting, Workbooks |
+| [`DeviceImageLoadEvents`](../tables/deviceimageloadevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Defender Workbook, Hunting, Workbooks |
+| [`DeviceInfo`](../tables/deviceinfo.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Defender Workbook, Workbooks |
+| [`DeviceLogonEvents`](../tables/devicelogonevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Defender Workbook, Hunting, Workbooks |
+| [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Defender Workbook, Hunting, Workbooks |
+| [`DeviceNetworkInfo`](../tables/devicenetworkinfo.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Defender Workbook, Workbooks |
+| [`DeviceProcessEvents`](../tables/deviceprocessevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Defender Workbook, Hunting, Workbooks |
+| [`DeviceRegistryEvents`](../tables/deviceregistryevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Defender Workbook, Hunting, Workbooks |
 | [`DeviceTvmSoftwareVulnerabilities`](../tables/devicetvmsoftwarevulnerabilities.md) | - | Analytics |
 | [`DeviceTvmSoftwareVulnerabilitiesKB`](../tables/devicetvmsoftwarevulnerabilitieskb.md) | - | Hunting |
 | [`EmailAttachmentInfo`](../tables/emailattachmentinfo.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Hunting |
-| [`EmailEvents`](../tables/emailevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Hunting, Workbooks |
-| [`EmailPostDeliveryEvents`](../tables/emailpostdeliveryevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Hunting, Workbooks |
-| [`EmailUrlInfo`](../tables/emailurlinfo.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Hunting, Workbooks |
+| [`EmailEvents`](../tables/emailevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Defender Workbook, Hunting, Workbooks |
+| [`EmailPostDeliveryEvents`](../tables/emailpostdeliveryevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Defender Workbook, Hunting, Workbooks |
+| [`EmailUrlInfo`](../tables/emailurlinfo.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Defender Workbook, Hunting, Workbooks |
 | [`Event`](../tables/event.md) | - | Hunting |
-| [`FileMaliciousContentInfo`](../tables/filemaliciouscontentinfo.md) | - | Hunting, Workbooks |
-| [`IdentityDirectoryEvents`](../tables/identitydirectoryevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Hunting, Workbooks |
-| [`IdentityLogonEvents`](../tables/identitylogonevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Hunting, Workbooks |
-| [`IdentityQueryEvents`](../tables/identityqueryevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Workbooks |
-| [`MessageEvents`](../tables/messageevents.md) | - | Hunting, Workbooks |
-| [`MessagePostDeliveryEvents`](../tables/messagepostdeliveryevents.md) | - | Hunting, Workbooks |
-| [`MessageUrlInfo`](../tables/messageurlinfo.md) | - | Hunting, Workbooks |
+| [`FileMaliciousContentInfo`](../tables/filemaliciouscontentinfo.md) | - | Defender Workbook, Hunting, Workbooks |
+| [`IdentityDirectoryEvents`](../tables/identitydirectoryevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Defender Workbook, Hunting, Workbooks |
+| [`IdentityLogonEvents`](../tables/identitylogonevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Analytics, Defender Workbook, Hunting, Workbooks |
+| [`IdentityQueryEvents`](../tables/identityqueryevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Defender Workbook, Workbooks |
+| [`MessageEvents`](../tables/messageevents.md) | - | Defender Workbook, Hunting, Workbooks |
+| [`MessagePostDeliveryEvents`](../tables/messagepostdeliveryevents.md) | - | Defender Workbook, Hunting, Workbooks |
+| [`MessageUrlInfo`](../tables/messageurlinfo.md) | - | Defender Workbook, Hunting, Workbooks |
 | [`SigninLogs`](../tables/signinlogs.md) | - | Analytics, Hunting |
-| [`UrlClickEvents`](../tables/urlclickevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Hunting, Workbooks |
+| [`UrlClickEvents`](../tables/urlclickevents.md) | [Microsoft Defender XDR](../connectors/microsoftthreatprotection.md) | Defender Workbook, Hunting, Workbooks |
 
 ### Internal Tables
 
@@ -91,21 +91,22 @@ The following **5 table(s)** are used internally by this solution's content item
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`AlertEvidence`](../tables/alertevidence.md) | - | Analytics, Hunting, Workbooks |
+| [`AlertEvidence`](../tables/alertevidence.md) | - | Analytics, Defender Workbook, Hunting, Workbooks |
 | [`AlertInfo`](../tables/alertinfo.md) | - | Analytics, Hunting |
 | [`IdentityInfo`](../tables/identityinfo.md) | - | Analytics, Hunting |
-| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics, Workbooks |
-| [`SecurityIncident`](../tables/securityincident.md) | - | Workbooks |
+| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics, Defender Workbook, Workbooks |
+| [`SecurityIncident`](../tables/securityincident.md) | - | Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **450 content item(s)** (432 in solution, 18 discovered 🔍):
+This solution includes **453 content item(s)** (435 in solution, 18 discovered 🔍):
 
 | Content Type | Total | In Solution | Discovered |
 |:-------------|------:|------------:|-----------:|
 | Hunting Queries | 406 | 389 | 17 |
 | Analytic Rules | 40 | 40 | - |
 | Workbooks | 3 | 3 | - |
+| Defender Workbook | 3 | 3 | - |
 | Playbooks | 1 | 0 | 1 |
 
 ### Analytic Rules
@@ -571,6 +572,14 @@ This solution includes **450 content item(s)** (432 in solution, 18 discovered �
 | [MicrosoftDefenderForEndPoint](../content/microsoft-defender-xdr-microsoftdefenderforendpoint-1735d964.md) | [`DeviceEvents`](../tables/deviceevents.md)<br>[`DeviceFileCertificateInfo`](../tables/devicefilecertificateinfo.md)<br>[`DeviceFileEvents`](../tables/devicefileevents.md)<br>[`DeviceImageLoadEvents`](../tables/deviceimageloadevents.md)<br>[`DeviceInfo`](../tables/deviceinfo.md)<br>[`DeviceLogonEvents`](../tables/devicelogonevents.md)<br>[`DeviceNetworkEvents`](../tables/devicenetworkevents.md)<br>[`DeviceNetworkInfo`](../tables/devicenetworkinfo.md)<br>[`DeviceProcessEvents`](../tables/deviceprocessevents.md)<br>[`DeviceRegistryEvents`](../tables/deviceregistryevents.md) |
 | [MicrosoftDefenderForIdentity](../content/microsoft-defender-xdr-microsoftdefenderforidentity-19dcc30d.md) | [`IdentityDirectoryEvents`](../tables/identitydirectoryevents.md)<br>[`IdentityLogonEvents`](../tables/identitylogonevents.md)<br>[`IdentityQueryEvents`](../tables/identityqueryevents.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) |
 | [MicrosoftDefenderForOffice365detectionsandinsights](../content/microsoft-defender-xdr-microsoftdefenderforoffice365detectionsandinsights-c34bc8fb.md) | [`CloudAppEvents`](../tables/cloudappevents.md)<br>[`EmailEvents`](../tables/emailevents.md)<br>[`EmailPostDeliveryEvents`](../tables/emailpostdeliveryevents.md)<br>[`EmailUrlInfo`](../tables/emailurlinfo.md)<br>[`FileMaliciousContentInfo`](../tables/filemaliciouscontentinfo.md)<br>[`MessageEvents`](../tables/messageevents.md)<br>[`MessagePostDeliveryEvents`](../tables/messagepostdeliveryevents.md)<br>[`MessageUrlInfo`](../tables/messageurlinfo.md)<br>[`UrlClickEvents`](../tables/urlclickevents.md)<br>*Internal use:*<br>[`AlertEvidence`](../tables/alertevidence.md)<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Microsoft Defender For EndPoint](../content/microsoft-defender-xdr-microsoft-defender-for-endpoint-05a7425a-fcda-5e24-823d-f8c9dd7a6215-c59c2033.md) | - | [`DeviceEvents`](../tables/deviceevents.md) *(read)*<br>[`DeviceFileCertificateInfo`](../tables/devicefilecertificateinfo.md) *(read)*<br>[`DeviceFileEvents`](../tables/devicefileevents.md) *(read)*<br>[`DeviceImageLoadEvents`](../tables/deviceimageloadevents.md) *(read)*<br>[`DeviceInfo`](../tables/deviceinfo.md) *(read)*<br>[`DeviceLogonEvents`](../tables/devicelogonevents.md) *(read)*<br>[`DeviceNetworkEvents`](../tables/devicenetworkevents.md) *(read)*<br>[`DeviceNetworkInfo`](../tables/devicenetworkinfo.md) *(read)*<br>[`DeviceProcessEvents`](../tables/deviceprocessevents.md) *(read)*<br>[`DeviceRegistryEvents`](../tables/deviceregistryevents.md) *(read)* |
+| [Microsoft Defender For Identity](../content/microsoft-defender-xdr-microsoft-defender-for-identity-200c5dd2-9786-5619-8425-4508a238d76a-5d1e0dd6.md) | - | [`IdentityDirectoryEvents`](../tables/identitydirectoryevents.md) *(read)*<br>[`IdentityLogonEvents`](../tables/identitylogonevents.md) *(read)*<br>[`IdentityQueryEvents`](../tables/identityqueryevents.md) *(read)*<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)* |
+| [Microsoft Defender for Office 365 Detections and Insights](../content/microsoft-defender-xdr-microsoft-defender-for-office-365-detections-and-insights-e39952df-ba60-50cf-80f6-76f7a2ebf57c-6e21dedc.md) | - | [`CloudAppEvents`](../tables/cloudappevents.md) *(read)*<br>[`EmailEvents`](../tables/emailevents.md) *(read)*<br>[`EmailPostDeliveryEvents`](../tables/emailpostdeliveryevents.md) *(read)*<br>[`EmailUrlInfo`](../tables/emailurlinfo.md) *(read)*<br>[`FileMaliciousContentInfo`](../tables/filemaliciouscontentinfo.md) *(read)*<br>[`MessageEvents`](../tables/messageevents.md) *(read)*<br>[`MessagePostDeliveryEvents`](../tables/messagepostdeliveryevents.md) *(read)*<br>[`MessageUrlInfo`](../tables/messageurlinfo.md) *(read)*<br>[`UrlClickEvents`](../tables/urlclickevents.md) *(read)*<br>*Internal use:*<br>[`AlertEvidence`](../tables/alertevidence.md) *(read)*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)*<br>[`SecurityIncident`](../tables/securityincident.md) *(read)* |
 
 ### Playbooks
 

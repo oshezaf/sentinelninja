@@ -86,7 +86,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (16)
+## Content Items Using This Table (25)
 
 ### Analytic Rules (10)
 
@@ -115,6 +115,27 @@ This table is ingested by the following connectors:
 |:-------------|
 | [Suspicious VM Instance Creation Activity Detected](../content/github-only-suspicious-vm-instance-creation-activity-detected-1cc0ba27-c5ca-411a-a779-fbc89e26be83-597f094d.md) |
 
+### Defender Custom Detections (9)
+
+**In solution [Google Cloud Platform Audit Logs](../solutions/google-cloud-platform-audit-logs.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [GCP Audit Logs - DNSSEC Disabled on Managed DNS Zone](../content/google-cloud-platform-audit-logs-gcp-audit-logs-dnssec-disabled-on-managed-dns-zone-xdr-9129a43e-e204-4a9a-969e-d8861ce3437c-a924cf15.md) | `GCPResourceType == "dns_managed_zone"`<br>`MethodName in "dns.managedZones.patch,dns.managedZones.update"`<br>`ServiceName == "dns.googleapis.com"`<br>`Severity == "NOTICE"` |
+| [GCP Audit Logs - Data Access Logging Exemption Added for Principal](../content/google-cloud-platform-audit-logs-gcp-audit-logs-data-access-logging-exemption-added-for-principal-xdr-b7da45ce-fcc8-43c7-a37c-c08454579d26-3056ddfa.md) | `GCPResourceType == "project"`<br>`MethodName == "SetIamPolicy"`<br>`ServiceName == "cloudresourcemanager.googleapis.com"` |
+| [GCP Audit Logs - Detect Bulk VM Snapshot Deletion](../content/google-cloud-platform-audit-logs-gcp-audit-logs-detect-bulk-vm-snapshot-deletion-xdr-dfdffdc7-929f-4c7e-8f48-30e5ffddb067-e6fa965a.md) | `GCPResourceType == "gce_snapshot"`<br>`MethodName has "compute.snapshots.delete"`<br>`ServiceName == "compute.googleapis.com"`<br>`Severity == "NOTICE"` |
+| [GCP Audit Logs - Detect Organization Policy Deletion or Updation](../content/google-cloud-platform-audit-logs-gcp-audit-logs-detect-organization-policy-deletion-or-updation-xdr-205e1c9f-faee-43f1-b3b8-1952ffbbeea4-09fa9917.md) | `MethodName has_any "OrgPolicy.DeletePolicy"`<br>`ServiceName == "orgpolicy.googleapis.com"` |
+| [GCP Audit Logs - Open Firewall Rule Created or Modified](../content/google-cloud-platform-audit-logs-gcp-audit-logs-open-firewall-rule-created-or-modified-xdr-8061c611-55f1-4ee5-a8f8-8f19f2c7aab2-69879fd2.md) | `GCPResourceType == "gce_firewall_rule"`<br>`MethodName has "insert"`<br>`MethodName has "patch"`<br>`MethodName has_any "firewalls.insert"`<br>`ServiceName == "compute.googleapis.com"`<br>`Severity == "NOTICE"` |
+| [GCP Audit Logs - Storage Bucket Made Public](../content/google-cloud-platform-audit-logs-gcp-audit-logs-storage-bucket-made-public-xdr-3a8d7f9e-4b2c-4e5d-8c6b-9f1a3d5e8c7b-0e681755.md) | `GCPResourceType == "gcs_bucket"`<br>`MethodName == "storage.setIamPermissions"`<br>`ServiceName == "storage.googleapis.com"` |
+| [GCP Audit Logs - VPC Flow Logs Disabled](../content/google-cloud-platform-audit-logs-gcp-audit-logs-vpc-flow-logs-disabled-xdr-8f3e9c2d-5b4a-4d6e-9a7c-2f8b5e1d3c9a-adb1ae4b.md) | `MethodName has "DeleteVpcFlowLogsConfig"`<br>`MethodName has_any "VpcFlowLogsService.UpdateVpcFlowLogsConfig"`<br>`ServiceName == "networkmanagement.googleapis.com"` |
+
+**In solution [Multi Cloud Attack Coverage Essentials - Resource Abuse](../solutions/multi-cloud-attack-coverage-essentials-resource-abuse.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Cross-Cloud Suspicious Compute resource creation in GCP](../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-suspicious-compute-resource-creati-xdr-5c847e47-0a07-4c01-ab99-5817ad6cb11e-4b6cd784.md) |  |
+| [Cross-Cloud Suspicious user activity observed in GCP Environment](../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-suspicious-user-activity-observed--xdr-58e306fe-1c49-4b8f-9b0e-15f25e8f0cd7-2db7ae55.md) | `AuthenticationInfo !has "system:"`<br>`PrincipalEmail !endswith "gserviceaccount.com"` |
+
 ### Hunting Queries (5)
 
 **In solution [Google Cloud Platform Audit Logs](../solutions/google-cloud-platform-audit-logs.md):**
@@ -135,59 +156,59 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [GCPAuditLogs](../content/google-cloud-platform-audit-logs-gcpauditlogs-72261135.md) |  |
 
-## Selection Criteria Summary (13 criteria, 14 total references)
+## Selection Criteria Summary (13 criteria, 22 total references)
 
-References by type: 0 connectors, 14 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 22 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `GCPResourceType == "project"`<br>`MethodName == "SetIamPolicy"`<br>`ServiceName == "cloudresourcemanager.googleapis.com"` | - | 2 | - | - | **2** |
-| `GCPResourceType == "gce_snapshot"`<br>`MethodName has "compute.snapshots.delete"`<br>`ServiceName == "compute.googleapis.com"`<br>`Severity == "NOTICE"` | - | 1 | - | - | **1** |
-| `GCPResourceType == "dns_managed_zone"`<br>`MethodName in "dns.managedZones.patch,dns.managedZones.update"`<br>`ServiceName == "dns.googleapis.com"`<br>`Severity == "NOTICE"` | - | 1 | - | - | **1** |
-| `GCPResourceType == "gce_firewall_rule"`<br>`MethodName has "insert"`<br>`MethodName has "patch"`<br>`MethodName has_any "firewalls.insert"`<br>`ServiceName == "compute.googleapis.com"`<br>`Severity == "NOTICE"` | - | 1 | - | - | **1** |
-| `MethodName has_any "OrgPolicy.DeletePolicy"`<br>`ServiceName == "orgpolicy.googleapis.com"` | - | 1 | - | - | **1** |
-| `GCPResourceType == "gcs_bucket"`<br>`MethodName == "storage.setIamPermissions"`<br>`ServiceName == "storage.googleapis.com"` | - | 1 | - | - | **1** |
-| `MethodName has "DeleteVpcFlowLogsConfig"`<br>`MethodName has_any "VpcFlowLogsService.UpdateVpcFlowLogsConfig"`<br>`ServiceName == "networkmanagement.googleapis.com"` | - | 1 | - | - | **1** |
-| `AuthenticationInfo !has "system:"`<br>`PrincipalEmail !endswith "gserviceaccount.com"` | - | 1 | - | - | **1** |
+| `GCPResourceType == "project"`<br>`MethodName == "SetIamPolicy"`<br>`ServiceName == "cloudresourcemanager.googleapis.com"` | - | 3 | - | - | **3** |
+| `GCPResourceType == "gce_snapshot"`<br>`MethodName has "compute.snapshots.delete"`<br>`ServiceName == "compute.googleapis.com"`<br>`Severity == "NOTICE"` | - | 2 | - | - | **2** |
+| `GCPResourceType == "dns_managed_zone"`<br>`MethodName in "dns.managedZones.patch,dns.managedZones.update"`<br>`ServiceName == "dns.googleapis.com"`<br>`Severity == "NOTICE"` | - | 2 | - | - | **2** |
+| `GCPResourceType == "gce_firewall_rule"`<br>`MethodName has "insert"`<br>`MethodName has "patch"`<br>`MethodName has_any "firewalls.insert"`<br>`ServiceName == "compute.googleapis.com"`<br>`Severity == "NOTICE"` | - | 2 | - | - | **2** |
+| `MethodName has_any "OrgPolicy.DeletePolicy"`<br>`ServiceName == "orgpolicy.googleapis.com"` | - | 2 | - | - | **2** |
+| `GCPResourceType == "gcs_bucket"`<br>`MethodName == "storage.setIamPermissions"`<br>`ServiceName == "storage.googleapis.com"` | - | 2 | - | - | **2** |
+| `MethodName has "DeleteVpcFlowLogsConfig"`<br>`MethodName has_any "VpcFlowLogsService.UpdateVpcFlowLogsConfig"`<br>`ServiceName == "networkmanagement.googleapis.com"` | - | 2 | - | - | **2** |
+| `AuthenticationInfo !has "system:"`<br>`PrincipalEmail !endswith "gserviceaccount.com"` | - | 2 | - | - | **2** |
 | `MethodName endswith "instances.insert"`<br>`ServiceName == "compute.googleapis.com"` | - | 1 | - | - | **1** |
 | `GCPResourceType == "gce_firewall_rule"`<br>`MethodName has "delete"`<br>`MethodName has "insert"`<br>`MethodName has "patch"`<br>`MethodName has "update"`<br>`MethodName has_any "compute.firewalls.insert"`<br>`ServiceName == "compute.googleapis.com"` | - | 1 | - | - | **1** |
 | `MethodName has "DeletePolicy"`<br>`MethodName has "UpdatePolicy"`<br>`MethodName has_any "OrgPolicy.DeletePolicy"`<br>`ServiceName == "orgpolicy.googleapis.com"` | - | 1 | - | - | **1** |
 | `GCPResourceType == "vpn_tunnel"`<br>`MethodName has "compute.vpnTunnels.insert"`<br>`ServiceName == "compute.googleapis.com"`<br>`Severity == "NOTICE"` | - | 1 | - | - | **1** |
 | `GCPResourceType == "vpn_tunnel"`<br>`MethodName has "compute.vpnTunnels.delete"`<br>`ServiceName == "compute.googleapis.com"`<br>`Severity == "NOTICE"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **14** | **0** | **0** | **14** |
+| **Total** | **0** | **22** | **0** | **0** | **22** |
 
 ### AuthenticationInfo
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!has system:` | - | 1 | - | - | **1** |
+| `!has system:` | - | 2 | - | - | **2** |
 
 ### GCPResourceType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `project` | - | 2 | - | - | **2** |
-| `gce_firewall_rule` | - | 2 | - | - | **2** |
+| `project` | - | 3 | - | - | **3** |
+| `gce_firewall_rule` | - | 3 | - | - | **3** |
+| `gce_snapshot` | - | 2 | - | - | **2** |
+| `dns_managed_zone` | - | 2 | - | - | **2** |
+| `gcs_bucket` | - | 2 | - | - | **2** |
 | `vpn_tunnel` | - | 2 | - | - | **2** |
-| `gce_snapshot` | - | 1 | - | - | **1** |
-| `dns_managed_zone` | - | 1 | - | - | **1** |
-| `gcs_bucket` | - | 1 | - | - | **1** |
 
 ### MethodName
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `SetIamPolicy` | - | 2 | - | - | **2** |
-| `has insert` | - | 2 | - | - | **2** |
-| `has patch` | - | 2 | - | - | **2** |
-| `has_any OrgPolicy.DeletePolicy` | - | 2 | - | - | **2** |
-| `has compute.snapshots.delete` | - | 1 | - | - | **1** |
-| `dns.managedZones.patch` | - | 1 | - | - | **1** |
-| `dns.managedZones.update` | - | 1 | - | - | **1** |
-| `has_any firewalls.insert` | - | 1 | - | - | **1** |
-| `storage.setIamPermissions` | - | 1 | - | - | **1** |
-| `has DeleteVpcFlowLogsConfig` | - | 1 | - | - | **1** |
-| `has_any VpcFlowLogsService.UpdateVpcFlowLogsConfig` | - | 1 | - | - | **1** |
+| `SetIamPolicy` | - | 3 | - | - | **3** |
+| `has insert` | - | 3 | - | - | **3** |
+| `has patch` | - | 3 | - | - | **3** |
+| `has_any OrgPolicy.DeletePolicy` | - | 3 | - | - | **3** |
+| `has compute.snapshots.delete` | - | 2 | - | - | **2** |
+| `dns.managedZones.patch` | - | 2 | - | - | **2** |
+| `dns.managedZones.update` | - | 2 | - | - | **2** |
+| `has_any firewalls.insert` | - | 2 | - | - | **2** |
+| `storage.setIamPermissions` | - | 2 | - | - | **2** |
+| `has DeleteVpcFlowLogsConfig` | - | 2 | - | - | **2** |
+| `has_any VpcFlowLogsService.UpdateVpcFlowLogsConfig` | - | 2 | - | - | **2** |
 | `endswith instances.insert` | - | 1 | - | - | **1** |
 | `has delete` | - | 1 | - | - | **1** |
 | `has update` | - | 1 | - | - | **1** |
@@ -201,24 +222,24 @@ References by type: 0 connectors, 14 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!endswith gserviceaccount.com` | - | 1 | - | - | **1** |
+| `!endswith gserviceaccount.com` | - | 2 | - | - | **2** |
 
 ### ServiceName
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `compute.googleapis.com` | - | 6 | - | - | **6** |
-| `cloudresourcemanager.googleapis.com` | - | 2 | - | - | **2** |
-| `orgpolicy.googleapis.com` | - | 2 | - | - | **2** |
-| `dns.googleapis.com` | - | 1 | - | - | **1** |
-| `storage.googleapis.com` | - | 1 | - | - | **1** |
-| `networkmanagement.googleapis.com` | - | 1 | - | - | **1** |
+| `compute.googleapis.com` | - | 8 | - | - | **8** |
+| `cloudresourcemanager.googleapis.com` | - | 3 | - | - | **3** |
+| `orgpolicy.googleapis.com` | - | 3 | - | - | **3** |
+| `dns.googleapis.com` | - | 2 | - | - | **2** |
+| `storage.googleapis.com` | - | 2 | - | - | **2** |
+| `networkmanagement.googleapis.com` | - | 2 | - | - | **2** |
 
 ### Severity
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `NOTICE` | - | 5 | - | - | **5** |
+| `NOTICE` | - | 8 | - | - | **8** |
 
 ---
 

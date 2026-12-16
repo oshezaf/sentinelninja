@@ -58,7 +58,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (4)
+## Content Items Using This Table (6)
 
 ### Analytic Rules (2)
 
@@ -68,6 +68,15 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [Detect presence of uncommon user agents in web requests (ASIM Web Session)](../content/web-session-essentials-detect-presence-of-uncommon-user-agents-in-web-requests-asim-web-session-2d50d937-d7f2-4c05-b151-9af7f9ec747e-f39e98ed.md) |  |
 | [Detect unauthorized data transfers using timeseries anomaly (ASIM Web Session)](../content/web-session-essentials-detect-unauthorized-data-transfers-using-timeseries-anomaly-asim-web-session-5965d3e7-8ed0-477c-9b42-e75d9237fab0-8fc606c8.md) |  |
+
+### Defender Custom Detections (2)
+
+**In solution [Web Session Essentials](../solutions/web-session-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Detect presence of uncommon user agents in web requests (ASIM Web Session)](../content/web-session-essentials-detect-presence-of-uncommon-user-agents-in-web-requests-asim-web-session-xdr-2d50d937-d7f2-4c05-b151-9af7f9ec747e-91070791.md) |  |
+| [Detect unauthorized data transfers using timeseries anomaly (ASIM Web Session)](../content/web-session-essentials-detect-unauthorized-data-transfers-using-timeseries-anomaly-asim-web-session-xdr-5965d3e7-8ed0-477c-9b42-e75d9237fab0-0e99c7e0.md) |  |
 
 ### Workbooks (1)
 

@@ -64,17 +64,19 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] VMware ESXi](../connectors/vmwareesxi.md) | Analytics, Hunting, Workbooks |
+| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] VMware ESXi](../connectors/vmwareesxi.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **26 content item(s)**:
+This solution includes **41 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 14 |
+| Custom Detection | 14 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -96,6 +98,25 @@ This solution includes **26 content item(s)**:
 | [VMware ESXi - Unexpected disk image](../content/vmwareesxi-vmware-esxi-unexpected-disk-image-395c5560-ddc2-45b2-aafe-2e3f64528d3d-a62a6484.md) | Medium | Impact | [`Syslog`](../tables/syslog.md) |
 | [VMware ESXi - VM stopped](../content/vmwareesxi-vmware-esxi-vm-stopped-43889f30-7bce-4d8a-93bb-29c9615ca8dd-fefd1315.md) | Medium | Impact | [`Syslog`](../tables/syslog.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [VMware ESXi - Dormant VM started](../content/vmwareesxi-vmware-esxi-dormant-vm-started-xdr-4cdcd5d8-89df-4076-a917-bc50abb9f2ab-4d6c9f36.md) | 'Detects when dormant VM was started.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [VMware ESXi - Low patch disk space](../content/vmwareesxi-vmware-esxi-low-patch-disk-space-xdr-48d992ba-d404-4159-a8c6-46f51d1325c7-464661b4.md) | 'This rule is triggered when low patch disk store space is detected.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [VMware ESXi - Low temp directory space](../content/vmwareesxi-vmware-esxi-low-temp-directory-space-xdr-2ee727f7-b7c2-4034-b6c9-d245d5a29343-a4815b96.md) | 'This rule is triggered when temp directory space is detected.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [VMware ESXi - Multiple Failed Shell Login via SSH](../content/vmwareesxi-vmware-esxi-multiple-failed-shell-login-via-ssh-xdr-22d177d5-588c-4f1a-a332-2695f52079bb-f8b53044.md) | Identifies a failed ESXi Shell login via SSH in a short TimeFrame. This could be suspicious activity... | [`Syslog`](../tables/syslog.md) *(read)* |
+| [VMware ESXi - Multiple VMs stopped](../content/vmwareesxi-vmware-esxi-multiple-vms-stopped-xdr-5fe1af14-cd40-48ff-b581-3a12a1f90785-1a15bb38.md) | 'Detects when multiple VMs were stopped by user.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [VMware ESXi - Multiple new VMs started](../content/vmwareesxi-vmware-esxi-multiple-new-vms-started-xdr-bdea247f-7d17-498c-ac0e-c7e764cbdbbe-9883930d.md) | 'Detects when multiple new VMs were started.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [VMware ESXi - New VM started](../content/vmwareesxi-vmware-esxi-new-vm-started-xdr-0f4a80de-344f-47c0-bc19-cb120c59b6f0-17e4ef21.md) | 'Detects when new VM was started.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [VMware ESXi - Root impersonation](../content/vmwareesxi-vmware-esxi-root-impersonation-xdr-23a3cf72-9497-408e-8144-87958a60d31a-31853188.md) | 'Detects when root impersonation occurs.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [VMware ESXi - Root login](../content/vmwareesxi-vmware-esxi-root-login-xdr-deb448a8-6a9d-4f8c-8a95-679a0a2cd62c-7c86fec3.md) | 'Detects when root user login from uncommon IP address.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [VMware ESXi - Root password changed](../content/vmwareesxi-vmware-esxi-root-password-changed-xdr-17b0ea43-5aeb-4dc4-ac3a-be84acb8d5b7-9d93de44.md) | 'Detects when root user password is changed.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [VMware ESXi - SSH Enable on ESXi Host](../content/vmwareesxi-vmware-esxi-ssh-enable-on-esxi-host-xdr-4f5b5d79-ff4e-4edd-ae3e-9e1187f0b924-6dc3527f.md) | 'Detects when vim-cmd is used to enable SSH on an ESXi host' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [VMware ESXi - Shared or stolen root account](../content/vmwareesxi-vmware-esxi-shared-or-stolen-root-account-xdr-9c496d6c-42a3-4896-9b6c-00254386928f-231a0c47.md) | 'Detects when shared or stolen root account.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [VMware ESXi - Unexpected disk image](../content/vmwareesxi-vmware-esxi-unexpected-disk-image-xdr-395c5560-ddc2-45b2-aafe-2e3f64528d3d-799b4b07.md) | 'Detects unexpected disk image for VM.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [VMware ESXi - VM stopped](../content/vmwareesxi-vmware-esxi-vm-stopped-xdr-43889f30-7bce-4d8a-93bb-29c9615ca8dd-172d8e63.md) | 'Detects when VM was stopped.' | [`Syslog`](../tables/syslog.md) *(read)* |
+
 ### Hunting Queries
 
 | Name | Tactics | Tables Used |
@@ -116,6 +137,12 @@ This solution includes **26 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [VMWareESXi](../content/vmwareesxi-vmwareesxi-a632a286.md) | [`Syslog`](../tables/syslog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [VMware ESXi](../content/vmwareesxi-vmware-esxi-98b5cf63-b549-5223-822e-9981b56934a0-8f455c47.md) | - | [`Syslog`](../tables/syslog.md) *(read)* |
 
 ### Parsers
 

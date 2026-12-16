@@ -74,9 +74,9 @@ This solution uses **17 table(s)**:
 | [`PostgreSQL_CL`](../tables/postgresql-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`SecurityBridgeLogs_CL`](../tables/securitybridgelogs-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`SquidProxy_CL`](../tables/squidproxy-cl.md) 🔶 | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
-| [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) | - | Analytics |
+| [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) | - | Analytics, Custom Detection |
 | [`Tomcat_CL`](../tables/tomcat-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
-| [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency), [[Deprecated] Ubiquiti UniFi](../connectors/ubiquitiunifi.md) | Analytics, Hunting, Workbooks |
+| [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency), [[Deprecated] Ubiquiti UniFi](../connectors/ubiquitiunifi.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 | [`VectraStream_CL`](../tables/vectrastream-cl.md) 🔶 | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`ZPA_CL`](../tables/zpa-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
 | [`meraki_CL`](../tables/meraki-cl.md) | [Custom logs via AMA](../connectors/customlogsviaama.md) (dependency) | - |
@@ -87,13 +87,15 @@ This solution uses **17 table(s)**:
 
 ## Content Items
 
-This solution includes **22 content item(s)**:
+This solution includes **33 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -110,6 +112,21 @@ This solution includes **22 content item(s)**:
 | [Ubiquiti - Unusual FTP connection to external server](../content/ubiquiti-unifi-ubiquiti-unusual-ftp-connection-to-external-server-fd200125-9d57-4838-85ca-6430c63e4e5d-50cb0928.md) | Medium | Exfiltration, CommandAndControl | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) |
 | [Ubiquiti - Unusual traffic](../content/ubiquiti-unifi-ubiquiti-unusual-traffic-31e868c0-91d3-40eb-accc-3fa73aa96f8e-8875bc63.md) | Medium | CommandAndControl | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) |
 | [Ubiquiti - connection to non-corporate DNS server](../content/ubiquiti-unifi-ubiquiti-connection-to-non-corporate-dns-server-fe232837-9bdc-4e2b-8c08-cdac2610eed3-fc9a2479.md) | Medium | CommandAndControl, Exfiltration | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Ubiquiti - Connection to known malicious IP or C2](../content/ubiquiti-unifi-ubiquiti-connection-to-known-malicious-ip-or-c2-xdr-db60ca0b-b668-439b-b889-b63b57ef20fb-2d5b5d84.md) | 'Detects allowed connections to IP addresses which are in TI list and are known to be malicious.' | [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) *(read)*<br>[`Ubiquiti_CL`](../tables/ubiquiti-cl.md) *(read)* |
+| [Ubiquiti - Large ICMP to external server](../content/ubiquiti-unifi-ubiquiti-large-icmp-to-external-server-xdr-6df85d74-e32f-4b71-80e5-bfe2af00be1c-01918905.md) | 'Detects large ICMP packets to external host.' | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) *(read)* |
+| [Ubiquiti - Possible connection to cryptomining pool](../content/ubiquiti-unifi-ubiquiti-possible-connection-to-cryptomining-pool-xdr-7feb3c32-2a11-4eb8-a2d7-e3792b31cb80-85101619.md) | 'Detects connections which may indicate that device is infected with cryptominer.' | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) *(read)* |
+| [Ubiquiti - RDP from external source](../content/ubiquiti-unifi-ubiquiti-rdp-from-external-source-xdr-95d5ca9b-72c5-4b80-ad5c-b6401cdc5e08-9f796634.md) | 'Detects remote to local (R2L) RDP connection.' | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) *(read)* |
+| [Ubiquiti - SSH from external source](../content/ubiquiti-unifi-ubiquiti-ssh-from-external-source-xdr-0998a19d-8451-4cdd-8493-fc342816a197-526aa4d2.md) | 'Detects remote to local (R2L) SSH connection to internal host.' | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) *(read)* |
+| [Ubiquiti - Unknown MAC Joined AP](../content/ubiquiti-unifi-ubiquiti-unknown-mac-joined-ap-xdr-9757cee3-1a6c-4d8e-a968-3b7e48ded690-826eaee7.md) | 'Detects when device with unseen MAC Address joined AP.' | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) *(read)* |
+| [Ubiquiti - Unusual DNS connection](../content/ubiquiti-unifi-ubiquiti-unusual-dns-connection-xdr-14a23ded-7fb9-48ee-ba39-859517a49b51-b051481b.md) | 'Detects unusual remote to local (R2L) DNS connections.' | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) *(read)* |
+| [Ubiquiti - Unusual FTP connection to external server](../content/ubiquiti-unifi-ubiquiti-unusual-ftp-connection-to-external-server-xdr-fd200125-9d57-4838-85ca-6430c63e4e5d-f0665a4f.md) | 'Detects local to remote (L2R) FTP connections.' | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) *(read)* |
+| [Ubiquiti - Unusual traffic](../content/ubiquiti-unifi-ubiquiti-unusual-traffic-xdr-31e868c0-91d3-40eb-accc-3fa73aa96f8e-541a0c7f.md) | 'Detects unusual traffic masking as HTTP(S).' | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) *(read)* |
+| [Ubiquiti - connection to non-corporate DNS server](../content/ubiquiti-unifi-ubiquiti-connection-to-non-corporate-dns-server-xdr-fe232837-9bdc-4e2b-8c08-cdac2610eed3-6920882b.md) | 'Detects connections to non-corporate DNS servers.' | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) *(read)* |
 
 ### Hunting Queries
 
@@ -131,6 +148,12 @@ This solution includes **22 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [Ubiquiti](../content/ubiquiti-unifi-ubiquiti-d31b17b9.md) | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Ubiquiti UniFi](../content/ubiquiti-unifi-ubiquiti-unifi-f7028067-0d56-5b9b-b4ce-a85311a700fb-59611379.md) | - | [`Ubiquiti_CL`](../tables/ubiquiti-cl.md) *(read)* |
 
 ### Parsers
 

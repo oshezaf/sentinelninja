@@ -60,7 +60,7 @@ This solution provides **3 data connector(s)** (plus 1 discovered⚠️):
 
 ## Tables Used
 
-This solution uses **5 table(s)**:
+This solution uses **4 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
@@ -68,7 +68,6 @@ This solution uses **5 table(s)**:
 | [`AirlockDigitalFileActivitySummary_CL`](../tables/airlockdigitalfileactivitysummary-cl.md) | [Airlock Digital connector (via Codeless Connector Framework)](../connectors/airlockdigitalconnector.md) | - |
 | [`AirlockDigitalPolicyChanges_CL`](../tables/airlockdigitalpolicychanges-cl.md) | [Airlock Digital (Push)](../connectors/airlockdigitalpush.md) | - |
 | [`AirlockDigitalServerActivities_CL`](../tables/airlockdigitalserveractivities-cl.md) | [Airlock Digital (Poll - SaaS)](../connectors/airlockdigitalsaas.md), [Airlock Digital (Poll)](../connectors/airlockdigitalpoll.md), [Airlock Digital (Push)](../connectors/airlockdigitalpush.md), [Airlock Digital connector (via Codeless Connector Framework)](../connectors/airlockdigitalconnector.md) | - |
-| [`Operation`](../tables/operation.md) | - | Workbooks |
 
 ## Content Items
 
@@ -83,7 +82,7 @@ This solution includes **4 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [AirlockDigital](../content/airlockdigital-airlockdigital-f4806f05.md) | [`Operation`](../tables/operation.md) |
+| [AirlockDigital](../content/airlockdigital-airlockdigital-f4806f05.md) | - |
 
 ### Parsers
 

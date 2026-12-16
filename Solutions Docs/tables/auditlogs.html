@@ -282,7 +282,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="content-items-using-this-table">Content Items Using This Table (209)</h2>
+<h2 id="content-items-using-this-table">Content Items Using This Table (286)</h2>
 <h3 id="analytic-rules">Analytic Rules (102)</h3>
 <p><strong>In solution <a href="../solutions/business-email-compromise-financial-fraud.html">Business Email Compromise - Financial Fraud</a>:</strong></p>
 <table>
@@ -532,7 +532,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-entra-id-possible-signin-from-azure-backdoor-fa00014c-c5f4-4715-8f5b-ba567e19e41e-dd1ac846.html">Possible SignIn from Azure Backdoor</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName == &quot;Add unverified domain&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-entra-id-privileged-role-assigned-outside-pim-269435e3-1db8-4423-9dfc-9bf59997da1c-d87cbe19.html">Privileged Role Assigned Outside PIM</a></td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-entra-id-suspicious-service-principal-creation-activity-6852d9da-8015-4b95-8ecf-d9572ee0395d-57b7f81f.html">Suspicious Service Principal creation activity</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName == &quot;Remove service principal&quot;</code><br><code>OperationName has_all &quot;Update application&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-entra-id-suspicious-sign-in-followed-by-mfa-modification-aec77100-25c5-4254-a20a-8027ed92c46c-8c458768.html">Suspicious Sign In Followed by MFA Modification</a></td>
@@ -763,7 +763,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-suspicious-login-from-deleted-guest-account-defe4855-0d33-4362-9557-009237623976-9a77037a.html">Suspicious Login from deleted guest account</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName == &quot;Delete user&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-suspicious-linking-of-existing-user-to-external-user-22a320c2-e1e5-4c74-a35b-39fc9cdcf859-f26ac9ac.html">Suspicious linking of existing user to external User</a></td>
@@ -775,7 +775,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-url-added-to-application-from-unknown-domain-017e095a-94d8-430c-a047-e51a11fb737b-9b989540.html">URL Added to Application from Unknown Domain</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName == &quot;Update Application&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-user-account-created-using-incorrect-naming-format-ee55dc85-d2da-48c1-a6c0-3eaee62a8d56-8145293f.html">User Account Created Using Incorrect Naming Format</a></td>
@@ -788,6 +788,341 @@
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-user-account-created-without-expected-attributes-defined-dc99e38c-f4e9-4837-94d7-353ac0b01a77-87fc0fdf.html">User account created without expected attributes defined</a></td>
   <td style="text-align:left"><code>OperationName == &quot;Add user&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-custom-detections">Defender Custom Detections (67)</h3>
+<p><strong>In solution <a href="../solutions/business-email-compromise-financial-fraud.html">Business Email Compromise - Financial Fraud</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/business-email-compromise-financial-fraud-account-elevated-to-new-role-xdr-c1c66f0b-5531-4a3e-a619-9d2f770ef730-076585f0.html">Account Elevated to New Role</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Add member to role completed (PIM activation)&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/business-email-compromise-financial-fraud-authentication-method-changed-for-privileged-account-xdr-feb0a2fb-ae75-4343-8cbc-ed545f1da289-cc093a8c.html">Authentication Method Changed for Privileged Account</a></td>
+  <td style="text-align:left"><code>ActivityDisplayName == &quot;User registered security info&quot;</code><br><code>LoggedByService == &quot;Authentication Methods&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/business-email-compromise-financial-fraud-privileged-account-permissions-changed-xdr-0433c8a3-9aa6-4577-beef-2ea23be41137-6203dd8f.html">Privileged Account Permissions Changed</a></td>
+  <td style="text-align:left"><code>OperationName has &quot;Add eligible member&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/business-email-compromise-financial-fraud-user-added-to-admin-role-xdr-2a09f8cb-deb7-4c40-b08b-9137667f1c0b-09a73c8c.html">User Added to Admin Role</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/cloud-identity-threat-protection-essentials.html">Cloud Identity Threat Protection Essentials</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/cloud-identity-threat-protection-essentials-multi-factor-authentication-disabled-for-a-user-xdr-65c78944-930b-4cae-bd79-c3664ae30ba7-e681ca96.html">Multi-Factor Authentication Disabled for a User</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/cloud-identity-threat-protection-essentials-new-external-user-granted-admin-role-xdr-d7424fd9-abb3-4ded-a723-eebe023aaa0b-5e776cea.html">New External User Granted Admin Role</a></td>
+  <td style="text-align:left"><code>AADOperationType in &quot;Assign,AssignEligibleRole&quot;</code><br><code>ActivityDisplayName has_any &quot;Add eligible member to role&quot;</code><br><code>OperationName in &quot;Invite external user,Redeem external user invite&quot;</code><br><code>OperationName has &quot;Invite external user&quot;</code><br><code>OperationName has &quot;Redeem external user invite&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoft-business-applications.html">Microsoft Business Applications</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-dataverse-guest-user-exfiltration-following-power-platform-defense-i-xdr-39efbf4b-b347-4cc7-895e-99a868bf29ea-b5e627a7.html">Dataverse - Guest user exfiltration following Power Platform defense impairment</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Update user&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-dataverse-new-non-interactive-identity-granted-access-xdr-682e230c-e5da-4085-8666-701d1f1be7de-68dc2003.html">Dataverse - New non-interactive identity granted access</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-power-apps-bulk-sharing-of-power-apps-to-newly-created-guest-users-xdr-943acfa0-9285-4eb0-a9c0-42e36177ef19-21919154.html">Power Apps - Bulk sharing of Power Apps to newly created guest users</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Invite external user&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-business-applications-power-platform-account-added-to-privileged-microsoft-entra-roles-xdr-71d829d6-eb50-4a17-8a64-655fae8d71e1-0329a812.html">Power Platform - Account added to privileged Microsoft Entra roles</a></td>
+  <td style="text-align:left"><code>Identity != &quot;MS-PIM&quot;</code><br><code>Identity != &quot;MS-PIM-Fairfax&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoft-entra-id.html">Microsoft Entra ID</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-account-created-and-deleted-in-short-timeframe-xdr-bb616d82-108f-47d3-9dec-9652ea0d3bf6-a9d3e9eb.html">Account Created and Deleted in Short Timeframe</a></td>
+  <td style="text-align:left"><code>OperationName in &quot;Add user,Delete user&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-account-created-or-deleted-by-non-approved-user-xdr-6d63efa6-7c25-4bd4-a486-aa6bf50fde8a-03c1df01.html">Account created or deleted by non-approved user</a></td>
+  <td style="text-align:left"><code>OperationName in &quot;Add user,Delete user&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-admin-promotion-after-role-management-application-permission-grant-xdr-f80d951a-eddc-4171-b9d0-d616bb83efdc-56ac41bf.html">Admin promotion after Role Management Application Permission Grant</a></td>
+  <td style="text-align:left"><code>AADOperationType == &quot;Assign&quot;</code><br><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName == &quot;Add app role assignment to service principal&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-authentication-methods-changed-for-privileged-account-xdr-694c91ee-d606-4ba9-928e-405a2dd0ff0f-1c21c897.html">Authentication Methods Changed for Privileged Account</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-azure-rbac-elevate-access-xdr-132fdff4-c044-4855-a390-c1b71e0f833b-7d8443e3.html">Azure RBAC (Elevate Access)</a></td>
+  <td style="text-align:left"><code>ActivityDisplayName == &quot;User has elevated their access to User Access Administrator for their Azure Resources&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-bulk-changes-to-privileged-account-permissions-xdr-218f60de-c269-457a-b882-9966632b9dc6-6deabf97.html">Bulk Changes to Privileged Account Permissions</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-conditional-access-device-platforms-condition-has-changed-th-xdr-e3368079-a2c0-4f1c-9fb7-287e907393ef-a676254b.html">Conditional Access - A Conditional Access Device platforms condition has changed (the Device platforms condition can be </a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Update conditional access policy&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-conditional-access-app-exclusion-has-changed-xdr-0990a481-3bc8-4682-838c-313918dd858c-b2d68bc5.html">Conditional Access - A Conditional Access app exclusion has changed</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Update conditional access policy&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-conditional-access-policy-was-deleted-xdr-2e96fa64-ac4d-4c92-b79e-e9c54b5d8230-5cace6d2.html">Conditional Access - A Conditional Access policy was deleted</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Delete conditional access policy&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-conditional-access-policy-was-disabled-xdr-40702da1-ae8a-4e46-ac1f-9327ca6ef588-8a459a41.html">Conditional Access - A Conditional Access policy was disabled</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Update conditional access policy&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-conditional-access-policy-was-put-into-report-only-mode-xdr-5588de32-73b1-40b9-bddc-4d9e74051859-99e99515.html">Conditional Access - A Conditional Access policy was put into report-only mode</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Update conditional access policy&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-conditional-access-policy-was-updated-xdr-ccca6b88-a7b6-41c9-9be2-fc3daeb65b26-ea86ea98.html">Conditional Access - A Conditional Access policy was updated</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Update conditional access policy&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-conditional-access-user-group-role-exclusion-has-changed-xdr-2ce7f00d-3b3c-41b9-ae9a-b79c19d2394e-cf5337e7.html">Conditional Access - A Conditional Access user/group/role exclusion has changed</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Update conditional access policy&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-a-new-conditional-access-policy-was-created-xdr-0459a1b5-909d-4783-9e27-24536b05a47f-2654447b.html">Conditional Access - A new Conditional Access policy was created</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Add conditional access policy&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-conditional-access-dynamic-group-exclusion-changes-xdr-c385944b-17b9-4b2b-921e-0e8d0341a675-75181c64.html">Conditional Access - Dynamic Group Exclusion Changes</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Update group&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-credential-added-after-admin-consented-to-application-xdr-707494a5-8e44-486b-90f8-155d1797a8eb-7297445d.html">Credential added after admin consented to Application</a></td>
+  <td style="text-align:left"><code>OperationName in &quot;Add service principal credentials,Consent to application&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-cross-tenant-access-settings-organization-added-xdr-757e6a79-6d23-4ae6-9845-4dac170656b5-08070775.html">Cross-tenant Access Settings Organization Added</a></td>
+  <td style="text-align:left"><code>OperationName has &quot;Add a partner to cross-tenant access setting&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-cross-tenant-access-settings-organization-deleted-xdr-eb8a9c1c-f532-4630-817c-1ecd8a60ed80-bdfe3463.html">Cross-tenant Access Settings Organization Deleted</a></td>
+  <td style="text-align:left"><code>OperationName has &quot;Delete partner specific cross-tenant access setting&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-cross-tenant-access-settings-organization-inbound-collaboration-settings-changed-xdr-c895c5b9-0fc6-40ce-9830-e8818862f2d5-5d088886.html">Cross-tenant Access Settings Organization Inbound Collaboration Settings Changed</a></td>
+  <td style="text-align:left"><code>OperationName has &quot;Update a partner cross-tenant access setting&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-cross-tenant-access-settings-organization-inbound-direct-settings-changed-xdr-276d5190-38de-4eb2-9933-b3b72f4a5737-6c3296b5.html">Cross-tenant Access Settings Organization Inbound Direct Settings Changed</a></td>
+  <td style="text-align:left"><code>OperationName has &quot;Update a partner cross-tenant access setting&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-cross-tenant-access-settings-organization-outbound-collaboration-settings-changed-xdr-229f71ba-d83b-42a5-b83b-11a641049ed1-57eae916.html">Cross-tenant Access Settings Organization Outbound Collaboration Settings Changed</a></td>
+  <td style="text-align:left"><code>OperationName has &quot;Update a partner cross-tenant access setting&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-cross-tenant-access-settings-organization-outbound-direct-settings-changed-xdr-0101e08d-99cd-4a97-a9e0-27649c4369ad-a86cafd7.html">Cross-tenant Access Settings Organization Outbound Direct Settings Changed</a></td>
+  <td style="text-align:left"><code>OperationName has &quot;Update a partner cross-tenant access setting&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-end-user-consent-to-app-with-mailbox-and-offline-access-delegated-scopes-xdr-43df1e4c-61f8-4ab8-bc86-65eca7ecab9a-6608db3c.html">End-user consent to app with mailbox and offline access delegated scopes</a></td>
+  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName == &quot;Consent to application&quot;</code><br><code>TargetResources has &quot;offline_access&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-external-guest-invitation-followed-by-microsoft-entra-id-powershell-signin-xdr-acc4c247-aaf7-494b-b5da-17f18863878a-eaaa3e5c.html">External guest invitation followed by Microsoft Entra ID PowerShell signin</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Invite external user&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-first-access-credential-added-to-application-or-service-principal-where-no-creden-xdr-2cfc3c6e-f424-4b88-9cc9-c89f482d016a-3f2988ac.html">First access credential added to Application or Service Principal where no credential was present</a></td>
+  <td style="text-align:left"><code>OperationName has &quot;Certificates</code><br><code>secrets management&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-guest-accounts-added-in-entra-id-groups-other-than-the-ones-specified-xdr-6ab1f7b2-61b8-442f-bc81-96afe7ad8c53-8ad1beca.html">Guest accounts added in Entra ID Groups other than the ones specified</a></td>
+  <td style="text-align:left"><code>InitiatedBy has_any &quot;CUSTOM DOMAIN NAME#&quot;</code><br><code>OperationName in &quot;Add member to group,Add owner to group&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-mail.read-permissions-granted-to-application-xdr-2560515c-07d1-434e-87fb-ebe3af267760-50f1d7aa.html">Mail.Read Permissions Granted to Application</a></td>
+  <td style="text-align:left"><code>ActivityDisplayName has &quot;Consent to application&quot;</code><br><code>ActivityDisplayName has_any &quot;Add delegated permission grant&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-microsoft-entra-id-role-management-permission-grant-xdr-1ff56009-db01-4615-8211-d4fda21da02d-f98a96e6.html">Microsoft Entra ID Role Management Permission Grant</a></td>
+  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName in &quot;Add app role assignment to service principal,Add delegated permission grant&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-modified-domain-federation-trust-settings-xdr-95dc4ae3-e0f2-48bd-b996-cdd22b90f9af-b619f2df.html">Modified domain federation trust settings</a></td>
+  <td style="text-align:left"><code>OperationName in &quot;Set domain authentication,Set federation settings on domain&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-multiple-admin-membership-removals-from-newly-created-admin.-xdr-cda5928c-2c1e-4575-9dfa-07568bc27a4f-6864daed.html">Multiple admin membership removals from newly created admin.</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-nrt-authentication-methods-changed-for-vip-users-xdr-29e99017-e28d-47be-8b9a-c8c711f8a903-e92fa408.html">NRT Authentication Methods Changed for VIP Users</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-nrt-first-access-credential-added-to-application-or-service-principal-where-no-cr-xdr-b6988c32-4f3b-4a45-8313-b46b33061a74-ea5431af.html">NRT First access credential added to Application or Service Principal where no credential was present</a></td>
+  <td style="text-align:left"><code>OperationName has_any &quot;Add service principal,Certificates</code><br><code>secrets management&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-nrt-modified-domain-federation-trust-settings-xdr-8540c842-5bbc-4a24-9fb2-a836c0e55a51-f72973d4.html">NRT Modified domain federation trust settings</a></td>
+  <td style="text-align:left"><code>OperationName in &quot;Set domain authentication,Set federation settings on domain&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-nrt-new-access-credential-added-to-application-or-service-principal-xdr-e42e889a-caaf-4dbb-aec6-371b37d64298-d0d96e0d.html">NRT New access credential added to Application or Service Principal</a></td>
+  <td style="text-align:left"><code>OperationName has_any &quot;Add service principal,Certificates</code><br><code>secrets management&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-nrt-pim-elevation-request-rejected-xdr-5db427b2-f406-4274-b413-e9fcb29412f8-52998d0d.html">NRT PIM Elevation Request Rejected</a></td>
+  <td style="text-align:left"><code>ActivityDisplayName == &quot;Add member to role request denied (PIM activation)&quot;</code><br><code>ResultReason != &quot;RoleAssignmentExists&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-nrt-privileged-role-assigned-outside-pim-xdr-14f6da04-2f96-44ee-9210-9ccc1be6401e-e67b6506.html">NRT Privileged Role Assigned Outside PIM</a></td>
+  <td style="text-align:left"><code>Identity != &quot;MS-PIM&quot;</code><br><code>Identity != &quot;MS-PIM-Fairfax&quot;</code><br><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName == &quot;Add member to role&quot;</code><br><code>OperationName has &quot;Add member to role outside of PIM&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-nrt-user-added-to-microsoft-entra-id-privileged-groups-xdr-70fc7201-f28e-4ba7-b9ea-c04b96701f13-0b3301ab.html">NRT User added to Microsoft Entra ID Privileged Groups</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-new-user-assigned-to-privileged-role-xdr-050b9b3d-53d0-4364-a3da-1b678b8211ec-6b9210f0.html">New User Assigned to Privileged Role</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-new-access-credential-added-to-application-or-service-principal-xdr-79566f41-df67-4e10-a703-c38a6213afd8-b5b19619.html">New access credential added to Application or Service Principal</a></td>
+  <td style="text-align:left"><code>OperationName has_any &quot;Add service principal,Certificates</code><br><code>secrets management&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-new-onmicrosoft-domain-added-to-tenant-xdr-4f42b94f-b210-42d1-a023-7fa1c51d969f-8b0bcf75.html">New onmicrosoft domain added to tenant</a></td>
+  <td style="text-align:left"><code>AADOperationType == &quot;Add&quot;</code><br><code>OperationName in &quot;Add unverified domain,Add verified domain&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-pim-elevation-request-rejected-xdr-7d7e20f8-3384-4b71-811c-f5e950e8306c-5d2f250c.html">PIM Elevation Request Rejected</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-possible-signin-from-azure-backdoor-xdr-fa00014c-c5f4-4715-8f5b-ba567e19e41e-99803778.html">Possible SignIn from Azure Backdoor</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Add unverified domain&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-privileged-role-assigned-outside-pim-xdr-269435e3-1db8-4423-9dfc-9bf59997da1c-b171611d.html">Privileged Role Assigned Outside PIM</a></td>
+  <td style="text-align:left"><code>Identity != &quot;MS-PIM&quot;</code><br><code>Identity != &quot;MS-PIM-Fairfax&quot;</code><br><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName == &quot;Add member to role&quot;</code><br><code>OperationName has &quot;Add member to role outside of PIM&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-rare-application-consent-xdr-83ba3057-9ea3-4759-bf6a-933f2e5bc7ee-f5aa4c87.html">Rare application consent</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-suspicious-entra-id-joined-device-update-xdr-3a3c6835-0086-40ca-b033-a93bf26d878f-4b468cb7.html">Suspicious Entra ID Joined Device Update</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Update device&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-suspicious-service-principal-creation-activity-xdr-6852d9da-8015-4b95-8ecf-d9572ee0395d-9c5bf0c0.html">Suspicious Service Principal creation activity</a></td>
+  <td style="text-align:left"><code>OperationName == &quot;Remove service principal&quot;</code><br><code>OperationName has_all &quot;Update application&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-suspicious-sign-in-followed-by-mfa-modification-xdr-aec77100-25c5-4254-a20a-8027ed92c46c-e11bf560.html">Suspicious Sign In Followed by MFA Modification</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-suspicious-application-consent-for-offline-access-xdr-3533f74c-9207-4047-96e2-0eb9383be587-36546dd2.html">Suspicious application consent for offline access</a></td>
+  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName in &quot;Add OAuth2PermissionGrant,Add delegated permission grant,Add service principal,Consent to application&quot;</code><br><code>TargetResources has &quot;offline&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-suspicious-application-consent-similar-to-o365-attack-toolkit-xdr-f948a32f-226c-4116-bddd-d95e91d97eb9-d2c3c56a.html">Suspicious application consent similar to O365 Attack Toolkit</a></td>
+  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName in &quot;Add OAuth2PermissionGrant,Add delegated permission grant,Add service principal,Consent to application&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-suspicious-application-consent-similar-to-pwnauth-xdr-39198934-62a0-4781-8416-a81265c03fd6-c4d68933.html">Suspicious application consent similar to PwnAuth</a></td>
+  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName in &quot;Add OAuth2PermissionGrant,Add delegated permission grant,Add service principal,Consent to application&quot;</code><br><code>TargetResources has &quot;offline&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-user-assigned-new-privileged-role-xdr-746ddb63-f51b-4563-b449-a8b13cf302ec-c267b9d7.html">User Assigned New Privileged Role</a></td>
+  <td style="text-align:left"><code>AADOperationType in &quot;Assign,AssignEligibleRole,CreateRequestGrantedRole,CreateRequestPermanentEligibleRole,CreateRequestPermanentGrantedRole&quot;</code><br><code>ActivityDisplayName has_any &quot;Add eligible member to role&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-user-added-to-microsoft-entra-id-privileged-groups-xdr-4d94d4a9-dc96-410a-8dea-4d4d4584188b-51234c54.html">User added to Microsoft Entra ID Privileged Groups</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-full-access-as-app-granted-to-application-xdr-54e22fed-0ec6-4fb2-8312-2a3809a93f63-2c40a351.html">full_access_as_app Granted To Application</a></td>
+  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName == &quot;Consent to application&quot;</code><br><code>TargetResources has &quot;full_access_as_app&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/securitythreatessentialsolution.html">SecurityThreatEssentialSolution</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/securitythreatessentialsolution-threat-essentials-multiple-admin-membership-removals-from-newly-crea-xdr-199978c5-cd6d-4194-b505-8ef5800739df-4dccddbd.html">Threat Essentials - Multiple admin membership removals from newly created admin.</a></td>
+  <td style="text-align:left"></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/securitythreatessentialsolution-threat-essentials-nrt-user-added-to-microsoft-entra-id-privileged-gr-xdr-0a627f29-f0dd-4924-be92-c3d6dac84367-58b5664f.html">Threat Essentials - NRT User added to Microsoft Entra ID Privileged Groups</a></td>
+  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/securitythreatessentialsolution-threat-essentials-user-assigned-privileged-role-xdr-b09795c9-8dce-47ab-8f75-5a4afb78ef0c-562da041.html">Threat Essentials - User Assigned Privileged Role</a></td>
+  <td style="text-align:left"><code>AADOperationType in &quot;Assign,AssignEligibleRole&quot;</code><br><code>ActivityDisplayName has_any &quot;Add eligible member to role&quot;</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/threat-intelligence-new.html">Threat Intelligence (NEW)</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/threat-intelligence-new-ti-map-url-entity-to-auditlogs-xdr-9991c277-e0a1-4079-8c40-fbfca2705615-85157a07.html">TI Map URL Entity to AuditLogs</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -845,15 +1180,15 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/hybrid-attack-cloud-&amp;-identity-federated-identity-provider-added-to-tenant-f15d8548-1af1-43d3-a726-1ffefb87b303-577b7ffc.html">Federated Identity Provider Added to Tenant</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName in &quot;Set domain authentication,Set federation settings on domain&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/hybrid-attack-cloud-&amp;-identity-mfa-method-added-on-risky-account-d99ec2df-bcaf-4195-be29-9dd92e8d5e93-90d79d47.html">MFA Method Added on Risky Account</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName in &quot;Admin deleted security info,Admin registered security info,Admin updated security info,User changed default security info,User deleted security info,User registered security info,User updated security info&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/hybrid-attack-cloud-&amp;-identity-secret-added-to-dormant-service-principal-e2294d1a-ae7d-4212-94c8-6ceff148993a-229ee773.html">Secret Added to Dormant Service Principal</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName == &quot;Add service principal credentials&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/hybrid-attack-cloud-&amp;-identity-service-principal-credential-change-followed-by-novel-sp-sign-in-872ac8db-7642-4907-bcb2-d7822ae6be9c-d99cf1bb.html">Service principal credential change followed by novel SP sign-in</a></td>
@@ -1026,7 +1361,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-privileged-entra-id-account-sign-in-via-legacy-authentication-protocol-57579898-8421-42a9-a7a1-bf7c777bd355-4f0eb826.html">Privileged Entra ID account sign-in via legacy authentication protocol</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName in &quot;Add member to role,Add member to role.&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-privileged-directory-role-assigned-outside-pim-workflow-2df6ff4f-f90f-4158-ac4a-98c1b23d9e18-e097cfc4.html">Privileged directory role assigned outside PIM workflow</a></td>
@@ -1062,7 +1397,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-service-principal-credential-addition-followed-by-immediate-sign-in-02a6931e-0a49-4f78-b535-1947273c5384-957de483.html">Service principal credential addition followed by immediate sign-in</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName == &quot;Add service principal credentials&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-service-principal-or-application-credential-addition-by-a-rarely-observed-actor-138381e3-95d5-4d21-ab0b-13f941b82acc-e4e5a87e.html">Service principal or application credential addition by a rarely observed actor</a></td>
@@ -1070,7 +1405,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-sign-in-from-unseen-ip-within-60-minutes-of-mfa-disabled-for-account-3140d3e9-f87c-48aa-8d81-1b78b6c5d7bf-214ee023.html">Sign-in from unseen IP within 60 minutes of MFA disabled for account</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName in &quot;Disable Strong Authentication,User deleted security info&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-temporary-access-pass-created-for-user-account-a9d39b89-25ed-4233-a825-9640ec77d83d-aeebb76a.html">Temporary Access Pass created for user account</a></td>
@@ -1098,7 +1433,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/standalone-content-user-granted-access-and-created-resources-b6baa3bb-a231-4e50-8ad1-4e28a958a0d3-539e3d9e.html">User Granted Access and created resources</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName has &quot;Create&quot;</code></td>
 </tr>
 </tbody>
 </table>
@@ -1133,7 +1468,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-dormant-user-update-mfa-and-logs-in-a67834b0-3359-40be-bf11-71faac93b509-e1f0ddc9.html">Dormant User Update MFA and Logs In</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName == &quot;User registered security info&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-dormant-user-update-mfa-and-logs-in-ueba-6adc74fb-37f9-4187-ba7c-84269b09a485-ad8c1897.html">Dormant User Update MFA and Logs In - UEBA</a></td>
@@ -1141,7 +1476,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-high-risk-sign-in-around-authentication-method-added-or-device-registration-d61c3213-77ba-4998-8818-1da2f85dacdf-af95e228.html">High Risk Sign In Around Authentication Method Added or Device Registration</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName in &quot;Register device,User registered security info&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-invited-guest-user-but-not-redeemed-invite-for-longer-period.-1ad620f0-fee4-4bb7-a2b3-62af7f18332b-ed65f3d1.html">Invited Guest User but not redeemed Invite for longer period.</a></td>
@@ -1161,7 +1496,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-risky-sign-in-with-device-registration-f9f8b17c-52ed-4fd1-8edd-6278b6e2669f-6359d664.html">Risky Sign-in with Device Registration</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName == &quot;Add registered owner to device&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-sql-alert-correlation-with-commonsecuritylogs-and-auditlogs-dc5adcc9-70ab-4fba-8690-f57767e8ca02-cdd2aa29.html">SQL Alert Correlation with CommonSecurityLogs and AuditLogs</a></td>
@@ -1177,7 +1512,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-successful-sign-in-from-non-compliant-device-with-bulk-download-activity-a5bb38e3-5ee2-47fe-a65d-c3c9341112ef-2c20eff5.html">Successful Sign-In From Non-Compliant Device with bulk download activity</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>OperationName has_any &quot;Download group members,Download groups,Download user registration details,Download users&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-unfamiliar-signin-correlation-with-azureportal-signin-attempts-and-auditlogs-6962473c-bcb8-421d-a0db-826078cad280-15192c3c.html">Unfamiliar Signin Correlation with AzurePortal Signin Attempts and AuditLogs</a></td>
@@ -1231,29 +1566,33 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/dpdp-compliance.html">DPDP Compliance</a>:</strong> <code>OperationName in &quot;Add member to role,Add user,Consent to application,Reset user password,Update user&quot;</code><br><code>OperationName == &quot;Sign-in activity&quot;</code><br><code>OperationName != &quot;Consent to application&quot;</code></p>
+<p><strong>In solution <a href="../solutions/dpdp-compliance.html">DPDP Compliance</a>:</strong></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/dpdp-compliance-dpdpcompliance-18571e87.html">DPDPCompliance</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/gdpr-compliance-&amp;-data-security.html">GDPR Compliance &amp; Data Security</a>:</strong> <code>OperationName in &quot;Add member to role,Add user,Consent to application,Reset user password,Update user&quot;</code><br><code>OperationName == &quot;Sign-in activity&quot;</code><br><code>OperationName != &quot;Consent to application&quot;</code></p>
+<p><strong>In solution <a href="../solutions/gdpr-compliance-&amp;-data-security.html">GDPR Compliance &amp; Data Security</a>:</strong></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/gdpr-compliance-&amp;-data-security-gdprcomplianceanddatasecurity-a0958a9a.html">GDPRComplianceAndDataSecurity</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -1417,7 +1756,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-azurethreatresearchmatrixworkbook-50f10e78.html">AzureThreatResearchMatrixWorkbook</a></td>
-  <td style="text-align:left"><code>ActivityDisplayName == &quot;User has elevated their access to User Access Administrator for their Azure Resources&quot;</code><br><code>TargetResources has_any &quot;Guest&quot;</code></td>
+  <td style="text-align:left"><code>ActivityDisplayName == &quot;User has elevated their access to User Access Administrator for their Azure Resources&quot;</code><br><code>OperationName in &quot;Add application,Add conditional access policy,Delete conditional access policy,Invite external user,Redeem external user invite,Update application – Certificates</code><br><code>secrets management,Update conditional access policy&quot;</code><br><code>OperationName in &quot;Add service principal,Add user,Admin deleted security info,Admin registered security info,Admin updated security info,Register device,Unregister device,User changed default security info,User deleted security info,User registered security info&quot;</code><br><code>OperationName has &quot;Add app role assignment to service principal&quot;</code><br><code>OperationName has &quot;Add delegated permission grant&quot;</code><br><code>OperationName has &quot;Consent to application&quot;</code><br><code>OperationName has_any &quot;Update user&quot;</code><br><code>TargetResources has_any &quot;Guest&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-conditionalaccesstrendsandchanges-114c89ab.html">ConditionalAccessTrendsandChanges</a></td>
@@ -1457,14 +1796,165 @@
 </tr>
 </tbody>
 </table>
+<h3 id="defender-workbooks">Defender Workbooks (10)</h3>
+<p><strong>In solution <a href="../solutions/continuousdiagnostics&amp;mitigation.html">ContinuousDiagnostics&amp;Mitigation</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/continuousdiagnostics&amp;mitigation-continuousdiagnostics&amp;mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.html">ContinuousDiagnostics&amp;Mitigation</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.html">CybersecurityMaturityModelCertification(CMMC)2.0</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/dpdp-compliance.html">DPDP Compliance</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dpdp-compliance-digital-personal-data-protection-dpdp-compliance-preview-0cdcebee-a4a4-5aa2-b643-48c9265b188c-80160709.html">Digital Personal Data Protection (DPDP) Compliance (Preview)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/gdpr-compliance-&amp;-data-security.html">GDPR Compliance &amp; Data Security</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/gdpr-compliance-&amp;-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.html">GDPR Compliance And Data Security (Preview)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/maturitymodelforeventlogmanagementm2131.html">MaturityModelForEventLogManagementM2131</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.html">MaturityModelForEventLogManagementM2131</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoft-entra-id.html">Microsoft Entra ID</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-entra-id-microsoft-entra-id-audit-logs-e10c840c-9ead-500e-959a-db267f2edfa4-600524ea.html">Microsoft Entra ID Audit logs</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/microsoftpurviewinsiderriskmanagement.html">MicrosoftPurviewInsiderRiskManagement</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.html">Insider Risk Management</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/nistsp80053.html">NISTSP80053</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.html">NISTSP80053workbook</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/sox-it-compliance.html">SOX IT Compliance</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/sox-it-compliance-soxitcompliance-92992aac-b0c0-5748-9d46-9439c3d9a2b7-2062b30a.html">SOXITCompliance</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In solution <a href="../solutions/zerotrust-tic3.0.html">ZeroTrust(TIC3.0)</a>:</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.html">ZeroTrust(TIC3.0)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
 <h2 id="resource-types">Resource Types</h2>
 <p>This table collects data from the following Azure resource types:</p>
 <ul>
 <li><code>microsoft.azureadgraph/tenants</code></li>
 <li><code>microsoft.graph/tenants</code></li>
 </ul>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (93 criteria, 133 total references)</h2>
-<p>References by type: 0 connectors, 133 content items, 0 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (104 criteria, 198 total references)</h2>
+<p>References by type: 0 connectors, 198 content items, 0 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -1480,13 +1970,29 @@
 <tr>
   <td style="text-align:left"><code>OperationName == &quot;Update conditional access policy&quot;</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">13</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>13</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName has &quot;Update a partner cross-tenant access setting&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">8</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>8</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName == &quot;Update user&quot;</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>OperationName == &quot;Update user&quot;</code></td>
+  <td style="text-align:left"><code>OperationName in &quot;Set domain authentication,Set federation settings on domain&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
@@ -1494,39 +2000,79 @@
   <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>OperationName has &quot;Update a partner cross-tenant access setting&quot;</code></td>
+  <td style="text-align:left"><code>OperationName has_any &quot;Add service principal,Certificates</code><br><code>secrets management&quot;</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OperationName in &quot;Set domain authentication,Set federation settings on domain&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>OperationName == &quot;Invite external user&quot;</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName in &quot;Add user,Delete user&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName in &quot;Add OAuth2PermissionGrant,Add delegated permission grant,Add service principal,Consent to application&quot;</code><br><code>TargetResources has &quot;offline&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Identity != &quot;MS-PIM&quot;</code><br><code>Identity != &quot;MS-PIM-Fairfax&quot;</code><br><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName == &quot;Add member to role&quot;</code><br><code>OperationName has &quot;Add member to role outside of PIM&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>AADOperationType == &quot;Assign&quot;</code><br><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName == &quot;Add app role assignment to service principal&quot;</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>OperationName has_any &quot;Add service principal,Certificates</code><br><code>secrets management&quot;</code></td>
+  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName in &quot;Add app role assignment to service principal,Add delegated permission grant&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActivityDisplayName == &quot;Add member to role request denied (PIM activation)&quot;</code><br><code>ResultReason != &quot;RoleAssignmentExists&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>AADOperationType in &quot;Assign,AssignEligibleRole,CreateRequestGrantedRole,CreateRequestPermanentEligibleRole,CreateRequestPermanentGrantedRole&quot;</code><br><code>ActivityDisplayName has_any &quot;Add eligible member to role&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
@@ -1542,7 +2088,15 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>AADOperationType == &quot;Assign&quot;</code><br><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName == &quot;Add app role assignment to service principal&quot;</code></td>
+  <td style="text-align:left"><code>OperationName in &quot;Add member to role,Add member to role.&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName == &quot;Add member to role completed (PIM activation)&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1550,7 +2104,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName in &quot;Add app role assignment to service principal,Add delegated permission grant&quot;</code></td>
+  <td style="text-align:left"><code>ActivityDisplayName == &quot;User registered security info&quot;</code><br><code>LoggedByService == &quot;Authentication Methods&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1558,7 +2112,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActivityDisplayName == &quot;Add member to role request denied (PIM activation)&quot;</code><br><code>ResultReason != &quot;RoleAssignmentExists&quot;</code></td>
+  <td style="text-align:left"><code>OperationName has &quot;Add eligible member&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1566,7 +2120,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>AADOperationType in &quot;Assign,AssignEligibleRole,CreateRequestGrantedRole,CreateRequestPermanentEligibleRole,CreateRequestPermanentGrantedRole&quot;</code><br><code>ActivityDisplayName has_any &quot;Add eligible member to role&quot;</code></td>
+  <td style="text-align:left"><code>AADOperationType in &quot;Assign,AssignEligibleRole&quot;</code><br><code>ActivityDisplayName has_any &quot;Add eligible member to role&quot;</code><br><code>OperationName in &quot;Invite external user,Redeem external user invite&quot;</code><br><code>OperationName has &quot;Invite external user&quot;</code><br><code>OperationName has &quot;Redeem external user invite&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1582,7 +2136,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>OperationName in &quot;Add user,Delete user&quot;</code></td>
+  <td style="text-align:left"><code>Identity != &quot;MS-PIM&quot;</code><br><code>Identity != &quot;MS-PIM-Fairfax&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1590,7 +2144,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName in &quot;Add OAuth2PermissionGrant,Add delegated permission grant,Add service principal,Consent to application&quot;</code><br><code>TargetResources has &quot;offline&quot;</code></td>
+  <td style="text-align:left"><code>ActivityDisplayName == &quot;User has elevated their access to User Access Administrator for their Azure Resources&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1598,7 +2152,111 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Identity != &quot;MS-PIM&quot;</code><br><code>Identity != &quot;MS-PIM-Fairfax&quot;</code><br><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName == &quot;Add member to role&quot;</code><br><code>OperationName has &quot;Add member to role outside of PIM&quot;</code></td>
+  <td style="text-align:left"><code>OperationName == &quot;Delete conditional access policy&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName == &quot;Add conditional access policy&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName == &quot;Update group&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName in &quot;Add service principal credentials,Consent to application&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName has &quot;Add a partner to cross-tenant access setting&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName has &quot;Delete partner specific cross-tenant access setting&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName == &quot;Consent to application&quot;</code><br><code>TargetResources has &quot;offline_access&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName == &quot;Consent to application&quot;</code><br><code>TargetResources has &quot;full_access_as_app&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName has &quot;Certificates</code><br><code>secrets management&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>InitiatedBy has_any &quot;CUSTOM DOMAIN NAME#&quot;</code><br><code>OperationName in &quot;Add member to group,Add owner to group&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActivityDisplayName has &quot;Consent to application&quot;</code><br><code>ActivityDisplayName has_any &quot;Add delegated permission grant&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName in &quot;Add OAuth2PermissionGrant,Add delegated permission grant,Add service principal,Consent to application&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>AADOperationType == &quot;Add&quot;</code><br><code>OperationName in &quot;Add unverified domain,Add verified domain&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName == &quot;Add unverified domain&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1607,6 +2265,30 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>OperationName has &quot;Consent to application&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName == &quot;Update device&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName == &quot;Remove service principal&quot;</code><br><code>OperationName has_all &quot;Update application&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>AADOperationType in &quot;Assign,AssignEligibleRole&quot;</code><br><code>ActivityDisplayName has_any &quot;Add eligible member to role&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1638,6 +2320,14 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>OperationName == &quot;Add service principal credentials&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>OperationName == &quot;Consent to application&quot;</code><br><code>OperationName != &quot;Consent to application&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
@@ -1646,191 +2336,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>OperationName in &quot;Add member to role,Add member to role.&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OperationName in &quot;Add member to role,Add user,Consent to application,Reset user password,Update user&quot;</code><br><code>OperationName == &quot;Sign-in activity&quot;</code><br><code>OperationName != &quot;Consent to application&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OperationName == &quot;Add member to role completed (PIM activation)&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ActivityDisplayName == &quot;User registered security info&quot;</code><br><code>LoggedByService == &quot;Authentication Methods&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OperationName has &quot;Add eligible member&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>AADOperationType in &quot;Assign,AssignEligibleRole&quot;</code><br><code>ActivityDisplayName has_any &quot;Add eligible member to role&quot;</code><br><code>OperationName in &quot;Invite external user,Redeem external user invite&quot;</code><br><code>OperationName has &quot;Invite external user&quot;</code><br><code>OperationName has &quot;Redeem external user invite&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>ActivityDisplayName has_any &quot;Add eligible member to role&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Identity != &quot;MS-PIM&quot;</code><br><code>Identity != &quot;MS-PIM-Fairfax&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ActivityDisplayName == &quot;User has elevated their access to User Access Administrator for their Azure Resources&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OperationName == &quot;Delete conditional access policy&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OperationName == &quot;Add conditional access policy&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OperationName == &quot;Update group&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OperationName in &quot;Add service principal credentials,Consent to application&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OperationName has &quot;Add a partner to cross-tenant access setting&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OperationName has &quot;Delete partner specific cross-tenant access setting&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName == &quot;Consent to application&quot;</code><br><code>TargetResources has &quot;offline_access&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName == &quot;Consent to application&quot;</code><br><code>TargetResources has &quot;full_access_as_app&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OperationName has &quot;Certificates</code><br><code>secrets management&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>InitiatedBy has_any &quot;CUSTOM DOMAIN NAME#&quot;</code><br><code>OperationName in &quot;Add member to group,Add owner to group&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ActivityDisplayName has &quot;Consent to application&quot;</code><br><code>ActivityDisplayName has_any &quot;Add delegated permission grant&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>LoggedByService == &quot;Core Directory&quot;</code><br><code>OperationName in &quot;Add OAuth2PermissionGrant,Add delegated permission grant,Add service principal,Consent to application&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>AADOperationType == &quot;Add&quot;</code><br><code>OperationName in &quot;Add unverified domain,Add verified domain&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>OperationName == &quot;Update device&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>AADOperationType in &quot;Assign,AssignEligibleRole&quot;</code><br><code>ActivityDisplayName has_any &quot;Add eligible member to role&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1934,7 +2440,23 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>OperationName == &quot;Update Application&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>OperationName == &quot;Add User&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName == &quot;Delete user&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1975,6 +2497,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>OperationName in &quot;Add app role assignment to service principal,Add delegated permission grant,Consent to application&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName in &quot;Admin deleted security info,Admin registered security info,Admin updated security info,User changed default security info,User deleted security info,User registered security info,User updated security info&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2190,6 +2720,38 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>OperationName == &quot;User registered security info&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName in &quot;Register device,User registered security info&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName in &quot;Disable Strong Authentication,User deleted security info&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName has_any &quot;Download group members,Download groups,Download user registration details,Download users&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>OperationName has_any &quot;password,security info&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -2206,7 +2768,23 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>OperationName has &quot;Create&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>Identity !has &quot;MS-PIM&quot;</code><br><code>OperationName in &quot;Remove eligible member from role,Remove member from role&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>OperationName == &quot;Add registered owner to device&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2224,10 +2802,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>133</strong></td>
+  <td style="text-align:center"><strong>198</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>133</strong></td>
+  <td style="text-align:center"><strong>198</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2247,37 +2825,45 @@
 <tr>
   <td style="text-align:left"><code>Assign</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">6</td>
+  <td style="text-align:center">10</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
+  <td style="text-align:center"><strong>10</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>AssignEligibleRole</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>CreateRequestGrantedRole</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>CreateRequestPermanentEligibleRole</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>CreateRequestPermanentGrantedRole</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Add</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2291,14 +2877,6 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Add</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2318,13 +2896,45 @@
 <tr>
   <td style="text-align:left"><code>has_any Add eligible member to role</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">6</td>
+  <td style="text-align:center">9</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>6</strong></td>
+  <td style="text-align:center"><strong>9</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Add member to role request denied (PIM activation)</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>User registered security info</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>User has elevated their access to User Access Administrator for their Azure Resources</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Consent to application</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any Add delegated permission grant</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2338,38 +2948,6 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>User registered security info</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>User has elevated their access to User Access Administrator for their Azure Resources</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has Consent to application</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any Add delegated permission grant</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has Disable PIM Alert</code></td>
@@ -2428,18 +3006,18 @@
 <tr>
   <td style="text-align:left"><code>!= MS-PIM</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!= MS-PIM-Fairfax</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>!has MS-PIM</code></td>
@@ -2467,10 +3045,10 @@
 <tr>
   <td style="text-align:left"><code>has_any CUSTOM DOMAIN NAME#</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
+  <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2490,10 +3068,18 @@
 <tr>
   <td style="text-align:left"><code>Core Directory</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">16</td>
+  <td style="text-align:center">26</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>16</strong></td>
+  <td style="text-align:center"><strong>26</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Authentication Methods</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>PIM</code></td>
@@ -2502,14 +3088,6 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Authentication Methods</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2529,13 +3107,29 @@
 <tr>
   <td style="text-align:left"><code>Consent to application</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">15</td>
+  <td style="text-align:center">19</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>15</strong></td>
+  <td style="text-align:center"><strong>19</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Update conditional access policy</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">14</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>14</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Add member to role</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">11</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>11</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Add app role assignment to service principal</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">10</td>
   <td style="text-align:center">-</td>
@@ -2543,15 +3137,31 @@
   <td style="text-align:center"><strong>10</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>Add delegated permission grant</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">10</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>10</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Invite external user</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">8</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>8</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>Update user</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">9</td>
+  <td style="text-align:center">8</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>9</strong></td>
+  <td style="text-align:center"><strong>8</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Add app role assignment to service principal</code></td>
+  <td style="text-align:left"><code>has Update a partner cross-tenant access setting</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">8</td>
   <td style="text-align:center">-</td>
@@ -2559,12 +3169,12 @@
   <td style="text-align:center"><strong>8</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Update conditional access policy</code></td>
+  <td style="text-align:left"><code>Set domain authentication</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">8</td>
+  <td style="text-align:center">7</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>8</strong></td>
+  <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Add user</code></td>
@@ -2575,7 +3185,15 @@
   <td style="text-align:center"><strong>7</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Add delegated permission grant</code></td>
+  <td style="text-align:left"><code>Add service principal</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">7</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>7</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Set federation settings on domain</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
@@ -2583,28 +3201,68 @@
   <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Invite external user</code></td>
+  <td style="text-align:left"><code>Add service principal credentials</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">5</td>
+  <td style="text-align:center">6</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>5</strong></td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Add OAuth2PermissionGrant</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any Add service principal</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any Certificates</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Add member to role.</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">6</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>6</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Delete user</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Set domain authentication</code></td>
+  <td style="text-align:left"><code>Admin registered security info</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
+  <td style="text-align:center">5</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
+  <td style="text-align:center"><strong>5</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>User registered security info</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">5</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>5</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Update application</code></td>
@@ -2615,127 +3273,135 @@
   <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>has Update a partner cross-tenant access setting</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Add service principal</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Admin registered security info</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>!= Consent to application</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">4</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Set federation settings on domain</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Add service principal credentials</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>Add member to group</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Add owner to group</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Add OAuth2PermissionGrant</code></td>
+  <td style="text-align:left"><code>Add unverified domain</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>has_any Add service principal</code></td>
+  <td style="text-align:left"><code>has Add member to role outside of PIM</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has_any Certificates</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
+  <td style="text-align:center">4</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Reset user password</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
+  <td style="text-align:center"><strong>4</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Redeem external user invite</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Delete user</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Delete conditional access policy</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>User deleted security info</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Add member to role completed (PIM activation)</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>has Add member to role outside of PIM</code></td>
+  <td style="text-align:left"><code>has Add eligible member</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Invite external user</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Redeem external user invite</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Add conditional access policy</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Update group</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Add a partner to cross-tenant access setting</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Delete partner specific cross-tenant access setting</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has Certificates</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Add verified domain</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2744,6 +3410,30 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>has Consent to application</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Update device</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Remove service principal</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_all Update application</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2775,7 +3465,31 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>User registered security info</code></td>
+  <td style="text-align:left"><code>Update Application</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Admin deleted security info</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Admin updated security info</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>User changed default security info</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2784,6 +3498,14 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>Remove member from role</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>!= Consent to application</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -2807,119 +3529,7 @@
   <td style="text-align:center"><strong>2</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Sign-in activity</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Add member to role completed (PIM activation)</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has Add eligible member</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has Invite external user</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has Redeem external user invite</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Add conditional access policy</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Update group</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has Add a partner to cross-tenant access setting</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has Delete partner specific cross-tenant access setting</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has Certificates</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Add unverified domain</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Add verified domain</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Update device</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>Add user sponsor</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Update Application</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -3015,31 +3625,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>Admin deleted security info</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Admin updated security info</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>User changed default security info</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>User deleted security info</code></td>
+  <td style="text-align:left"><code>User updated security info</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -3175,6 +3761,14 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>Reset user password</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>Reset user password.</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -3215,6 +3809,54 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>Register device</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Disable Strong Authentication</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any Download group members</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any Download groups</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any Download user registration details</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has_any Download users</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>has_any password</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
@@ -3247,7 +3889,23 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>has Create</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>Remove eligible member from role</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>Add registered owner to device</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -3272,10 +3930,10 @@
 <tr>
   <td style="text-align:left"><code>!= RoleAssignmentExists</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>Admin registered temporary access pass method for user</code></td>
@@ -3334,6 +3992,22 @@
 <tr>
   <td style="text-align:left"><code>has offline</code></td>
   <td style="text-align:center">-</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>4</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has offline_access</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>has full_access_as_app</code></td>
+  <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
@@ -3346,22 +4020,6 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has offline_access</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>has full_access_as_app</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>has AppIdentifierUri</code></td>

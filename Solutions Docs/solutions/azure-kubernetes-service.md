@@ -52,16 +52,18 @@ This solution uses **3 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`AzureDiagnostics`](../tables/azurediagnostics.md) 🔶 | [Azure Kubernetes Service (AKS)](../connectors/azurekubernetes.md) | Hunting, Workbooks |
+| [`AzureDiagnostics`](../tables/azurediagnostics.md) 🔶 | [Azure Kubernetes Service (AKS)](../connectors/azurekubernetes.md) | Defender Workbook, Hunting, Workbooks |
 | [`ContainerInventory`](../tables/containerinventory.md) | [Azure Kubernetes Service (AKS)](../connectors/azurekubernetes.md) | - |
 | [`KubeEvents`](../tables/kubeevents.md) | [Azure Kubernetes Service (AKS)](../connectors/azurekubernetes.md) | - |
 
 ### Internal Tables
 
-The following **1 table(s)** are used internally by this solution's content items:
+The following **3 table(s)** are used internally by this solution's content items:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
+| [`AlertEvidence`](../tables/alertevidence.md) | - | Defender Workbook |
+| [`AlertInfo`](../tables/alertinfo.md) | - | Defender Workbook |
 | [`SecurityAlert`](../tables/securityalert.md) | - | Workbooks |
 
 
@@ -69,12 +71,13 @@ The following **1 table(s)** are used internally by this solution's content item
 
 ## Content Items
 
-This solution includes **3 content item(s)**:
+This solution includes **4 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Hunting Queries | 2 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Hunting Queries
 
@@ -88,6 +91,12 @@ This solution includes **3 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [AksSecurity](../content/azure-kubernetes-service-akssecurity-51e44b54.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md)<br>*Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Azure Kubernetes Service (AKS) Security](../content/azure-kubernetes-service-azure-kubernetes-service-aks-security-4aff05e1-468f-510c-b59c-bf92d239534b-998377bb.md) | - | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)*<br>*Internal use:*<br>[`AlertEvidence`](../tables/alertevidence.md) *(read)*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)* |
 
 ## Release Notes
 

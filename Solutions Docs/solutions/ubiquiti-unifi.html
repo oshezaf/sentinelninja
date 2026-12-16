@@ -178,7 +178,7 @@
 <tr>
   <td><a href="../tables/threatintelligenceindicator.html"><code>ThreatIntelligenceIndicator</code></a></td>
   <td>-</td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/tomcat-cl.html"><code>Tomcat_CL</code></a></td>
@@ -188,7 +188,7 @@
 <tr>
   <td><a href="../tables/ubiquiti-cl.html"><code>Ubiquiti_CL</code></a></td>
   <td><a href="../connectors/customlogsviaama.html">Custom logs via AMA</a> (dependency), <a href="../connectors/ubiquitiunifi.html">[Deprecated] Ubiquiti UniFi</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/vectrastream-cl.html"><code>VectraStream_CL</code></a> 🔶</td>
@@ -216,7 +216,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>22 content item(s)</strong>:</p>
+<p>This solution includes <strong>33 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -230,11 +230,19 @@
   <td style="text-align:left">10</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">10</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -316,6 +324,68 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/ubiquiti-unifi-ubiquiti-connection-to-known-malicious-ip-or-c2-xdr-db60ca0b-b668-439b-b889-b63b57ef20fb-2d5b5d84.html">Ubiquiti - Connection to known malicious IP or C2</a></td>
+  <td style="text-align:left">'Detects allowed connections to IP addresses which are in TI list and are known to be malicious.'</td>
+  <td style="text-align:left"><a href="../tables/threatintelligenceindicator.html"><code>ThreatIntelligenceIndicator</code></a> <em>(read)</em><br><a href="../tables/ubiquiti-cl.html"><code>Ubiquiti_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ubiquiti-unifi-ubiquiti-large-icmp-to-external-server-xdr-6df85d74-e32f-4b71-80e5-bfe2af00be1c-01918905.html">Ubiquiti - Large ICMP to external server</a></td>
+  <td style="text-align:left">'Detects large ICMP packets to external host.'</td>
+  <td style="text-align:left"><a href="../tables/ubiquiti-cl.html"><code>Ubiquiti_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ubiquiti-unifi-ubiquiti-possible-connection-to-cryptomining-pool-xdr-7feb3c32-2a11-4eb8-a2d7-e3792b31cb80-85101619.html">Ubiquiti - Possible connection to cryptomining pool</a></td>
+  <td style="text-align:left">'Detects connections which may indicate that device is infected with cryptominer.'</td>
+  <td style="text-align:left"><a href="../tables/ubiquiti-cl.html"><code>Ubiquiti_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ubiquiti-unifi-ubiquiti-rdp-from-external-source-xdr-95d5ca9b-72c5-4b80-ad5c-b6401cdc5e08-9f796634.html">Ubiquiti - RDP from external source</a></td>
+  <td style="text-align:left">'Detects remote to local (R2L) RDP connection.'</td>
+  <td style="text-align:left"><a href="../tables/ubiquiti-cl.html"><code>Ubiquiti_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ubiquiti-unifi-ubiquiti-ssh-from-external-source-xdr-0998a19d-8451-4cdd-8493-fc342816a197-526aa4d2.html">Ubiquiti - SSH from external source</a></td>
+  <td style="text-align:left">'Detects remote to local (R2L) SSH connection to internal host.'</td>
+  <td style="text-align:left"><a href="../tables/ubiquiti-cl.html"><code>Ubiquiti_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ubiquiti-unifi-ubiquiti-unknown-mac-joined-ap-xdr-9757cee3-1a6c-4d8e-a968-3b7e48ded690-826eaee7.html">Ubiquiti - Unknown MAC Joined AP</a></td>
+  <td style="text-align:left">'Detects when device with unseen MAC Address joined AP.'</td>
+  <td style="text-align:left"><a href="../tables/ubiquiti-cl.html"><code>Ubiquiti_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ubiquiti-unifi-ubiquiti-unusual-dns-connection-xdr-14a23ded-7fb9-48ee-ba39-859517a49b51-b051481b.html">Ubiquiti - Unusual DNS connection</a></td>
+  <td style="text-align:left">'Detects unusual remote to local (R2L) DNS connections.'</td>
+  <td style="text-align:left"><a href="../tables/ubiquiti-cl.html"><code>Ubiquiti_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ubiquiti-unifi-ubiquiti-unusual-ftp-connection-to-external-server-xdr-fd200125-9d57-4838-85ca-6430c63e4e5d-f0665a4f.html">Ubiquiti - Unusual FTP connection to external server</a></td>
+  <td style="text-align:left">'Detects local to remote (L2R) FTP connections.'</td>
+  <td style="text-align:left"><a href="../tables/ubiquiti-cl.html"><code>Ubiquiti_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ubiquiti-unifi-ubiquiti-unusual-traffic-xdr-31e868c0-91d3-40eb-accc-3fa73aa96f8e-541a0c7f.html">Ubiquiti - Unusual traffic</a></td>
+  <td style="text-align:left">'Detects unusual traffic masking as HTTP(S).'</td>
+  <td style="text-align:left"><a href="../tables/ubiquiti-cl.html"><code>Ubiquiti_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/ubiquiti-unifi-ubiquiti-connection-to-non-corporate-dns-server-xdr-fe232837-9bdc-4e2b-8c08-cdac2610eed3-6920882b.html">Ubiquiti - connection to non-corporate DNS server</a></td>
+  <td style="text-align:left">'Detects connections to non-corporate DNS servers.'</td>
+  <td style="text-align:left"><a href="../tables/ubiquiti-cl.html"><code>Ubiquiti_CL</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -390,6 +460,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/ubiquiti-unifi-ubiquiti-d31b17b9.html">Ubiquiti</a></td>
   <td style="text-align:left"><a href="../tables/ubiquiti-cl.html"><code>Ubiquiti_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/ubiquiti-unifi-ubiquiti-unifi-f7028067-0d56-5b9b-b4ce-a85311a700fb-59611379.html">Ubiquiti UniFi</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/ubiquiti-cl.html"><code>Ubiquiti_CL</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

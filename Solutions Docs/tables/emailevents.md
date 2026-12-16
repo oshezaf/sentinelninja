@@ -128,7 +128,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (370)
+## Content Items Using This Table (382)
 
 ### Analytic Rules (13)
 
@@ -180,6 +180,23 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Star Blizzard C2 Domains August 2022](../content/standalone-content-star-blizzard-c2-domains-august-2022-2149d9bb-8298-444c-8f99-f7bf0274dd05-bf017854.md) |  |
 
+### Defender Custom Detections (5)
+
+**In solution [Microsoft Business Applications](../solutions/microsoft-business-applications.md):** `EmailDirection == "Outbound"`
+
+| Content Item |
+|:-------------|
+| [Dataverse - Terminated employee exfiltration over email](../content/microsoft-business-applications-dataverse-terminated-employee-exfiltration-over-email-xdr-de039242-47e0-43fa-84d7-b6be24305349-8a90f37b.md) |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [TI Map Domain entity to EmailEvents](../content/threat-intelligence-new-ti-map-domain-entity-to-emailevents-xdr-bc3bb047-70b8-4a4b-ac21-e3b1172881a4-1fc29667.md) |  |
+| [TI Map Domain entity to EmailUrlInfo](../content/threat-intelligence-new-ti-map-domain-entity-to-emailurlinfo-xdr-b56e2290-c65b-45a5-9636-3651e85bbe5d-f7fc7397.md) |  |
+| [TI Map Email entity to EmailEvents](../content/threat-intelligence-new-ti-map-email-entity-to-emailevents-xdr-18b61c3f-55fa-4eb9-8721-72dabd1eb3cb-d97d9116.md) |  |
+| [TI Map URL Entity to EmailUrlInfo](../content/threat-intelligence-new-ti-map-url-entity-to-emailurlinfo-xdr-9e32e545-e60c-47de-9941-f9ca1ada0a42-e92a84b3.md) |  |
+
 ### Hunting Queries (347)
 
 **In solution [Business Email Compromise - Financial Fraud](../solutions/business-email-compromise-financial-fraud.md):**
@@ -197,7 +214,7 @@ This table is ingested by the following connectors:
 | [Automatic External Email Forwarding Overview by Type (Mailbox Rule and SMTP)](../content/microsoft-defender-xdr-automatic-external-email-forwarding-overview-by-type-mailbox-rule-and-smtp-cb7629af-4872-427a-9042-ce848c2f49e7-1444eb9c.md) | `EmailDirection == "Outbound"` |
 | [Bad email percentage of Inbound emails](../content/microsoft-defender-xdr-bad-email-percentage-of-inbound-emails-242561f3-568a-4864-be15-fbc85b2e77f9-3b521ce0.md) | `EmailDirection == "Inbound"` |
 | [Bulk Emails by Sender Bulk Complaint level](../content/microsoft-defender-xdr-bulk-emails-by-sender-bulk-complaint-level-2e903da3-32fe-46b0-8df7-5f39e55db17e-a6bce306.md) | `EmailDirection == "Inbound"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"` |
-| [Calculate overall MDO efficacy](../content/microsoft-defender-xdr-calculate-overall-mdo-efficacy-ff56a21d-fc95-4c11-8f9d-cc59c48cd4e6-2e8ef8fb.md) | `ActionType in "AdminSubmissionSubmitted,Malware ZAP,Phish ZAP,Redelivery"` |
+| [Calculate overall MDO efficacy](../content/microsoft-defender-xdr-calculate-overall-mdo-efficacy-ff56a21d-fc95-4c11-8f9d-cc59c48cd4e6-2e8ef8fb.md) |  |
 | [CompAuth Failure Trend](../content/microsoft-defender-xdr-compauth-failure-trend-eb560458-d96f-4c68-acbb-14b3c706ebe7-1841f166.md) |  |
 | [DKIM Failure Trend](../content/microsoft-defender-xdr-dkim-failure-trend-14d47b2a-62b3-4c7b-819c-699e264c581d-01837526.md) |  |
 | [DMARC Failure Trend](../content/microsoft-defender-xdr-dmarc-failure-trend-62d6a2e6-4583-4538-a476-a5b3c672657b-ff4453e5.md) |  |
@@ -322,7 +339,7 @@ This table is ingested by the following connectors:
 | [Bad email percentage of Inbound emails](../content/github-only-bad-email-percentage-of-inbound-emails-2a662ac9-81de-4073-9374-45e3ebd5ae90-4e51cebe.md) | `EmailDirection == "Inbound"` |
 | [Bazacall Emails](../content/github-only-bazacall-emails-54f12c74-fb8e-4871-a13f-4da835b319a7-e43dc686.md) |  |
 | [Bulk Emails by Sender Bulk Complaint level](../content/github-only-bulk-emails-by-sender-bulk-complaint-level-46837704-62cb-4e37-ae25-eecced47c0f4-a91c459c.md) | `EmailDirection == "Inbound"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"` |
-| [Calculate overall MDO efficacy](../content/github-only-calculate-overall-mdo-efficacy-f2206cb7-62ca-4596-9d3a-544b61963799-36a197b0.md) | `ActionType in "AdminSubmissionSubmitted,Malware ZAP,Phish ZAP,Redelivery"` |
+| [Calculate overall MDO efficacy](../content/github-only-calculate-overall-mdo-efficacy-f2206cb7-62ca-4596-9d3a-544b61963799-36a197b0.md) |  |
 | [Campaign with suspicious keywords](../content/microsoft-defender-xdr-campaign-with-suspicious-keywords-9b086a51-e396-4718-90d7-f7b3646e6581-cc3c8c2c.md) | `DeliveryAction == "Delivered"`<br>`EmailDirection == "Inbound"` |
 | [Campaign with suspicious keywords](../content/github-only-campaign-with-suspicious-keywords-9b086a51-e396-4718-90d7-f7b3646e6581-52297bd3.md) | `DeliveryAction == "Delivered"`<br>`EmailDirection == "Inbound"` |
 | [CompAuth Failure Trend](../content/github-only-compauth-failure-trend-9d5d0ba9-e1b3-4dbb-9beb-e0f4c7fb6524-191fcbde.md) |  |
@@ -551,13 +568,13 @@ This table is ingested by the following connectors:
 
 ### Workbooks (10)
 
-**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"`<br>`DeliveryAction == "Junked"`<br>`DetectionMethods contains "spam"`
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `DeliveryAction == "Junked"`<br>`DetectionMethods contains "spam"`
 
 | Workbook |
 |:-------------|
 | [MaturityModelForEventLogManagement_M2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagement-m2131-12ca6fed.md) |
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,TeamsImpersonationDetected,UserSubmission"`<br>`ActionType == "Automated Remediation"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "ZAP"`<br>`ActionType has "ClickAllowed"`<br>`ActionType has "ClickBlocked"`<br>`ActionType has "Malware ZAP"`<br>`ActionType has "Phish ZAP"`<br>`ActionType has "Spam ZAP"`<br>`ActionType has "ZAP"`<br>`ActionType has_any "ClickAllowed"`<br>`ActionType has_any "ClickBlocked"`<br>`ActionType has_any "UrlErrorPage"`<br>`ActionType has_any "UrlScanInProgress"`<br>`OrgLevelAction in "Allow,Block"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"`<br>`UserLevelAction in "Allow,Block"`
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AdminSubmissionSubmitted,Spam ZAP,UserSubmission"`<br>`OrgLevelAction in "Allow,Block"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"`<br>`UserLevelAction in "Allow,Block"`
 
 | Workbook |
 |:-------------|
@@ -569,11 +586,11 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [MicrosoftDefenderForOffice365](../content/microsoft-defender-for-office-365-microsoftdefenderforoffice365-cc793056.md) |  |
 
-**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):** `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"`
+**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):**
 
-| Workbook |
-|:-------------|
-| [InsiderRiskManagement](../content/microsoftpurviewinsiderriskmanagement-insiderriskmanagement-37830b82.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [InsiderRiskManagement](../content/microsoftpurviewinsiderriskmanagement-insiderriskmanagement-37830b82.md) |  |
 
 **In solution [NISTSP80053](../solutions/nistsp80053.md):**
 
@@ -581,11 +598,11 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [NISTSP80053](../content/nistsp80053-nistsp80053-1f654213.md) |  |
 
-**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):** `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"`
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
 
-| Workbook |
-|:-------------|
-| [ZeroTrustTIC3](../content/zerotrust-tic3.0-zerotrusttic3-75b06a8b.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [ZeroTrustTIC3](../content/zerotrust-tic3.0-zerotrusttic3-75b06a8b.md) |  |
 
 **GitHub Only:**
 
@@ -596,6 +613,45 @@ This table is ingested by the following connectors:
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
 | [PhishingAnalysis](../content/github-only-phishinganalysis-8b6323cf.md) |  |
 
+### Defender Workbooks (7)
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `DeliveryAction == "Junked"`<br>`DetectionMethods contains "spam"`
+
+| Content Item |
+|:-------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
+
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AdminSubmissionSubmitted,Spam ZAP,UserSubmission"`<br>`OrgLevelAction in "Allow,Block"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"`<br>`UserLevelAction in "Allow,Block"`
+
+| Content Item |
+|:-------------|
+| [Microsoft Defender for Office 365 Detections and Insights](../content/microsoft-defender-xdr-microsoft-defender-for-office-365-detections-and-insights-e39952df-ba60-50cf-80f6-76f7a2ebf57c-6e21dedc.md) |
+
+**In solution [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Defender For Office 365](../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-3b0f3eee-3047-526b-aae0-e259182d264d-6c3510c0.md) |  |
+| [Microsoft Defender for Office 365 Detections and Insights - ISOC](../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-detections-and-insights-isoc-55a394cc-f0af-55c1-8ff2-ec483e3e68a3-128f10ae.md) | `ActionType in "AdminSubmissionSubmitted,Spam ZAP,UserSubmission"`<br>`OrgLevelAction in "Allow,Block"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"`<br>`UserLevelAction in "Allow,Block"` |
+
+**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Insider Risk Management](../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.md) |  |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |  |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
+
 ## Parsers Using This Table (1)
 
 ### ASIM Parsers (1)
@@ -604,7 +660,7 @@ This table is ingested by the following connectors:
 |:-------|:-------|:--------|:-------------------|
 | [ASimEmailEventMicrosoftDefenderOffice365](../asim/asimemaileventmicrosoftdefenderoffice365.md) | EmailEvent | Microsoft Defender for Office 365 |  |
 
-## Selection Criteria Summary (73 criteria, 273 total references)
+## Selection Criteria Summary (71 criteria, 273 total references)
 
 References by type: 0 connectors, 273 content items, 0 ASIM parsers, 0 other parsers.
 
@@ -612,9 +668,9 @@ References by type: 0 connectors, 273 content items, 0 ASIM parsers, 0 other par
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `EmailDirection == "Inbound"` | - | 28 | - | - | **28** |
 | `DeliveryAction == "Delivered"`<br>`EmailDirection == "Inbound"` | - | 11 | - | - | **11** |
+| `EmailDirection == "Outbound"` | - | 10 | - | - | **10** |
 | `OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`ThreatTypes has "Malware"` | - | 10 | - | - | **10** |
 | `OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`ThreatTypes has "Phish"` | - | 10 | - | - | **10** |
-| `EmailDirection == "Outbound"` | - | 9 | - | - | **9** |
 | `DetectionMethods has "Malware"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"` | - | 8 | - | - | **8** |
 | `EmailDirection == "Inbound"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"` | - | 8 | - | - | **8** |
 | `DetectionMethods has "Phish"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"` | - | 8 | - | - | **8** |
@@ -643,9 +699,9 @@ References by type: 0 connectors, 273 content items, 0 ASIM parsers, 0 other par
 | `DetectionMethods contains "impersonation"`<br>`DetectionMethods contains "spoof"` | - | 4 | - | - | **4** |
 | `DetectionMethods has "Spoof"` | - | 4 | - | - | **4** |
 | `ActionType == "UserSubmission"`<br>`EmailDirection == "Inbound"` | - | 4 | - | - | **4** |
+| `ActionType in "AdminSubmissionSubmitted,Spam ZAP,UserSubmission"`<br>`OrgLevelAction in "Allow,Block"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"`<br>`UserLevelAction in "Allow,Block"` | - | 3 | - | - | **3** |
 | `DeliveryAction !has "Blocked"` | - | 2 | - | - | **2** |
 | `DetectionMethods contains "spoof"` | - | 2 | - | - | **2** |
-| `ActionType in "AdminSubmissionSubmitted,Malware ZAP,Phish ZAP,Redelivery"` | - | 2 | - | - | **2** |
 | `DeliveryAction == "Delivered"`<br>`LatestDeliveryLocation == "Quarantine"` | - | 2 | - | - | **2** |
 | `LatestDeliveryLocation == "Inbox/folder"` | - | 2 | - | - | **2** |
 | `EmailDirection == "Inbound"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`SenderFromDomain !contains ".yourdomain.com"`<br>`ThreatTypes has_any "Malware"` | - | 2 | - | - | **2** |
@@ -671,7 +727,7 @@ References by type: 0 connectors, 273 content items, 0 ASIM parsers, 0 other par
 | `ActionType == "UserSubmission"`<br>`DetectionMethods has "Spam"`<br>`EmailDirection == "Inbound"` | - | 2 | - | - | **2** |
 | `DetectionMethods has "Url"`<br>`EmailDirection == "Inbound"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"` | - | 2 | - | - | **2** |
 | `ActionType == "ClickAllowed"`<br>`EmailDirection == "Inbound"`<br>`ThreatTypes has_any "Malware"` | - | 2 | - | - | **2** |
-| `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` | - | 2 | - | - | **2** |
+| `DeliveryAction == "Junked"`<br>`DetectionMethods contains "spam"` | - | 2 | - | - | **2** |
 | `DetectionMethods has "spoof"` | - | 1 | - | - | **1** |
 | `DeliveryAction == "Delivered"`<br>`ThreatTypes has "Malware"`<br>`ThreatTypes has "Phish"` | - | 1 | - | - | **1** |
 | `DeliveryLocation in "Inbox/folder,Junk folder"` | - | 1 | - | - | **1** |
@@ -681,51 +737,21 @@ References by type: 0 connectors, 273 content items, 0 ASIM parsers, 0 other par
 | `AttachmentCount == "1"`<br>`EmailDirection == "Inbound"` | - | 1 | - | - | **1** |
 | `DeliveryAction != "Blocked"`<br>`EmailDirection == "Inbound"`<br>`SenderIPv4 startswith "27.121.5."`<br>`SenderMailFromAddress == "<>"` | - | 1 | - | - | **1** |
 | `Subject in "COVID-19 nCov Special info WHO,HALTH ADVISORY:CORONA VIRUS,The Truth of COVID-19,This is your order?,WTF,What the fcuk,broken file,farewell letter,good bye"` | - | 1 | - | - | **1** |
-| `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"`<br>`DeliveryAction == "Junked"`<br>`DetectionMethods contains "spam"` | - | 1 | - | - | **1** |
-| `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,TeamsImpersonationDetected,UserSubmission"`<br>`ActionType == "Automated Remediation"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "ZAP"`<br>`ActionType has "ClickAllowed"`<br>`ActionType has "ClickBlocked"`<br>`ActionType has "Malware ZAP"`<br>`ActionType has "Phish ZAP"`<br>`ActionType has "Spam ZAP"`<br>`ActionType has "ZAP"`<br>`ActionType has_any "ClickAllowed"`<br>`ActionType has_any "ClickBlocked"`<br>`ActionType has_any "UrlErrorPage"`<br>`ActionType has_any "UrlScanInProgress"`<br>`OrgLevelAction in "Allow,Block"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"`<br>`UserLevelAction in "Allow,Block"` | - | 1 | - | - | **1** |
 | **Total** | **0** | **273** | **0** | **0** | **273** |
 
 ### ActionType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `UserSubmission` | - | 15 | - | - | **15** |
-| `Malware ZAP` | - | 7 | - | - | **7** |
-| `Phish ZAP` | - | 7 | - | - | **7** |
+| `UserSubmission` | - | 17 | - | - | **17** |
 | `AdminSubmissionSubmitted` | - | 5 | - | - | **5** |
-| `AdminSubmission` | - | 5 | - | - | **5** |
+| `AdminSubmission` | - | 4 | - | - | **4** |
+| `Malware ZAP` | - | 4 | - | - | **4** |
+| `Phish ZAP` | - | 4 | - | - | **4** |
 | `QuarantineReleaseMessage` | - | 4 | - | - | **4** |
-| `Automated Remediation` | - | 3 | - | - | **3** |
-| `ClickAllowed` | - | 3 | - | - | **3** |
-| `Add member to role` | - | 3 | - | - | **3** |
-| `Add user` | - | 3 | - | - | **3** |
-| `InteractiveLogon` | - | 3 | - | - | **3** |
-| `RemoteInteractiveLogon` | - | 3 | - | - | **3** |
-| `Reset user password` | - | 3 | - | - | **3** |
-| `ResourceAccess` | - | 3 | - | - | **3** |
-| `Sign-in` | - | 3 | - | - | **3** |
-| `Update user` | - | 3 | - | - | **3** |
-| `Redelivery` | - | 2 | - | - | **2** |
-| `AttackSimUserSubmission` | - | 1 | - | - | **1** |
-| `CallParticipantDetail` | - | 1 | - | - | **1** |
-| `CallReported` | - | 1 | - | - | **1** |
-| `ClickBlocked` | - | 1 | - | - | **1** |
-| `ClickBlockedByTenantPolicy` | - | 1 | - | - | **1** |
-| `Spam ZAP` | - | 1 | - | - | **1** |
-| `TeamsImpersonationDetected` | - | 1 | - | - | **1** |
-| `contains Submission` | - | 1 | - | - | **1** |
-| `contains UserSubmission` | - | 1 | - | - | **1** |
-| `contains ZAP` | - | 1 | - | - | **1** |
-| `has ClickAllowed` | - | 1 | - | - | **1** |
-| `has ClickBlocked` | - | 1 | - | - | **1** |
-| `has Malware ZAP` | - | 1 | - | - | **1** |
-| `has Phish ZAP` | - | 1 | - | - | **1** |
-| `has Spam ZAP` | - | 1 | - | - | **1** |
-| `has ZAP` | - | 1 | - | - | **1** |
-| `has_any ClickAllowed` | - | 1 | - | - | **1** |
-| `has_any ClickBlocked` | - | 1 | - | - | **1** |
-| `has_any UrlErrorPage` | - | 1 | - | - | **1** |
-| `has_any UrlScanInProgress` | - | 1 | - | - | **1** |
+| `Spam ZAP` | - | 3 | - | - | **3** |
+| `Automated Remediation` | - | 2 | - | - | **2** |
+| `ClickAllowed` | - | 2 | - | - | **2** |
 
 ### AttachmentCount
 
@@ -745,8 +771,8 @@ References by type: 0 connectors, 273 content items, 0 ASIM parsers, 0 other par
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `Delivered` | - | 22 | - | - | **22** |
 | `!has Blocked` | - | 2 | - | - | **2** |
+| `Junked` | - | 2 | - | - | **2** |
 | `!= Blocked` | - | 1 | - | - | **1** |
-| `Junked` | - | 1 | - | - | **1** |
 
 ### DeliveryLocation
 
@@ -774,15 +800,15 @@ References by type: 0 connectors, 273 content items, 0 ASIM parsers, 0 other par
 | `has File Detonation` | - | 2 | - | - | **2** |
 | `has URL Detonation` | - | 2 | - | - | **2** |
 | `has Url` | - | 2 | - | - | **2** |
+| `contains spam` | - | 2 | - | - | **2** |
 | `has spoof` | - | 1 | - | - | **1** |
-| `contains spam` | - | 1 | - | - | **1** |
 
 ### EmailDirection
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `Inbound` | - | 131 | - | - | **131** |
-| `Outbound` | - | 15 | - | - | **15** |
+| `Outbound` | - | 16 | - | - | **16** |
 | `Intra-org` | - | 4 | - | - | **4** |
 
 ### LatestDeliveryAction
@@ -805,16 +831,16 @@ References by type: 0 connectors, 273 content items, 0 ASIM parsers, 0 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Allow` | - | 9 | - | - | **9** |
+| `Allow` | - | 11 | - | - | **11** |
 | `!= Block` | - | 8 | - | - | **8** |
-| `Block` | - | 3 | - | - | **3** |
+| `Block` | - | 5 | - | - | **5** |
 
 ### OrgLevelPolicy
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!= Phishing simulation` | - | 108 | - | - | **108** |
-| `!= SecOps Mailbox` | - | 108 | - | - | **108** |
+| `!= Phishing simulation` | - | 112 | - | - | **112** |
+| `!= SecOps Mailbox` | - | 112 | - | - | **112** |
 | `SecOps Mailbox` | - | 4 | - | - | **4** |
 
 ### SenderDisplayName
@@ -881,8 +907,8 @@ References by type: 0 connectors, 273 content items, 0 ASIM parsers, 0 other par
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `!= Block` | - | 8 | - | - | **8** |
-| `Allow` | - | 5 | - | - | **5** |
-| `Block` | - | 3 | - | - | **3** |
+| `Allow` | - | 7 | - | - | **7** |
+| `Block` | - | 5 | - | - | **5** |
 
 ---
 

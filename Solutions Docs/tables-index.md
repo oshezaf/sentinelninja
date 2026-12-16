@@ -6,7 +6,7 @@ Tables in Microsoft Sentinel store the security data ingested by data connectors
 
 ---
 
-**2571 tables** documented (1320 ingested by connectors, 289 referenced by content only). See [📊 Statistics](statistics.md) for detailed breakdowns.
+**2572 tables** documented (1321 ingested by connectors, 291 referenced by content only). See [📊 Statistics](statistics.md) for detailed breakdowns.
 
 The **Discovered Via** column shows how each table was identified. When a table appears in multiple sources, the highest-priority source is shown:
 
@@ -46,18 +46,18 @@ Browse tables alphabetically:
 | [AADDomainServicesPrivilegeUse](tables/aaddomainservicesprivilegeuse.md) 📖 | Docs | - | - | - |
 | [AADDomainServicesSystemSecurity](tables/aaddomainservicessystemsecurity.md) 📖 | Docs | - | - | - |
 | [AADGraphActivityLogs](tables/aadgraphactivitylogs.md) 📖 | Docs | - | - | - |
-| [AADManagedIdentitySignInLogs](tables/aadmanagedidentitysigninlogs.md) 📖 | Connector | [4](tables/aadmanagedidentitysigninlogs.md) | [1](tables/aadmanagedidentitysigninlogs.md) | Analytics, Workbooks |
-| [AADNonInteractiveUserSignInLogs](tables/aadnoninteractiveusersigninlogs.md) 📖 | Connector | [16](tables/aadnoninteractiveusersigninlogs.md) | [1](tables/aadnoninteractiveusersigninlogs.md) | Analytics, Hunting, Workbooks |
+| [AADManagedIdentitySignInLogs](tables/aadmanagedidentitysigninlogs.md) 📖 | Connector | [4](tables/aadmanagedidentitysigninlogs.md) | [1](tables/aadmanagedidentitysigninlogs.md) | Analytics, Workbooks (2) |
+| [AADNonInteractiveUserSignInLogs](tables/aadnoninteractiveusersigninlogs.md) 📖 | Connector | [16](tables/aadnoninteractiveusersigninlogs.md) | [1](tables/aadnoninteractiveusersigninlogs.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [AADProvisioningLogs](tables/aadprovisioninglogs.md) 📖 | Connector | [1](tables/aadprovisioninglogs.md) | [1](tables/aadprovisioninglogs.md) | Workbooks |
 | [AADRiskyAgents](tables/aadriskyagents.md) 📖 | Docs | - | - | - |
 | [AADRiskyServicePrincipals](tables/aadriskyserviceprincipals.md) 📖 | Connector | [1](tables/aadriskyserviceprincipals.md) | [1](tables/aadriskyserviceprincipals.md) | Workbooks |
 | [AADRiskyUsers](tables/aadriskyusers.md) 📖 | Connector | [1](tables/aadriskyusers.md) | [1](tables/aadriskyusers.md) | Workbooks |
 | [AADServicePrincipalRiskEvents](tables/aadserviceprincipalriskevents.md) 📖 | Connector | [1](tables/aadserviceprincipalriskevents.md) | [1](tables/aadserviceprincipalriskevents.md) | Workbooks |
-| [AADServicePrincipalSignInLogs](tables/aadserviceprincipalsigninlogs.md) 📖 | Connector | [7](tables/aadserviceprincipalsigninlogs.md) | [1](tables/aadserviceprincipalsigninlogs.md) | Analytics, Hunting, Workbooks |
+| [AADServicePrincipalSignInLogs](tables/aadserviceprincipalsigninlogs.md) 📖 | Connector | [7](tables/aadserviceprincipalsigninlogs.md) | [1](tables/aadserviceprincipalsigninlogs.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [AADSignInEventsBeta](tables/aadsignineventsbeta.md) 📖 | Content | [1](tables/aadsignineventsbeta.md) | - | Hunting |
 | [AADSpnSignInEventsBeta](tables/aadspnsignineventsbeta.md) 📖 | Docs | - | - | - |
 | [AADUserInfo_CL](tables/aaduserinfo-cl.md) 📖 | Schema | - | - | - |
-| [AADUserRiskEvents](tables/aaduserriskevents.md) 📖 | Connector | [7](tables/aaduserriskevents.md) | [1](tables/aaduserriskevents.md) | Hunting, Workbooks |
+| [AADUserRiskEvents](tables/aaduserriskevents.md) 📖 | Connector | [7](tables/aaduserriskevents.md) | [1](tables/aaduserriskevents.md) | Hunting, Workbooks (2) |
 | [ABAPAuditLog](tables/abapauditlog.md) 📖 | Connector | [6](tables/abapauditlog.md) | [6](tables/abapauditlog.md) | - |
 | [ABAPAuditLog_CL](tables/abapauditlog-cl.md) ➕ 🔶 | Connector | [1](tables/abapauditlog-cl.md) | [1](tables/abapauditlog-cl.md) | - |
 | [ABAPAuthorizationDetails](tables/abapauthorizationdetails.md) 📖 | Connector | [1](tables/abapauthorizationdetails.md) | [1](tables/abapauthorizationdetails.md) | - |
@@ -124,7 +124,7 @@ Browse tables alphabetically:
 | [ADFPipelineRun](tables/adfpipelinerun.md) 📖 | Docs | - | - | - |
 | [ADFSandboxActivityRun](tables/adfsandboxactivityrun.md) 📖 | Docs | - | - | - |
 | [ADFSandboxPipelineRun](tables/adfsandboxpipelinerun.md) 📖 | Docs | - | - | - |
-| [ADFSSignInLogs](tables/adfssigninlogs.md) 📖 | Connector | [2](tables/adfssigninlogs.md) | [1](tables/adfssigninlogs.md) | Analytics, Workbooks |
+| [ADFSSignInLogs](tables/adfssigninlogs.md) 📖 | Connector | [2](tables/adfssigninlogs.md) | [1](tables/adfssigninlogs.md) | Analytics, Workbooks, custom_detection |
 | [ADFSSISIntegrationRuntimeLogs](tables/adfssisintegrationruntimelogs.md) 📖 | Docs | - | - | - |
 | [ADFSSISPackageEventMessageContext](tables/adfssispackageeventmessagecontext.md) 📖 | Docs | - | - | - |
 | [ADFSSISPackageEventMessages](tables/adfssispackageeventmessages.md) 📖 | Docs | - | - | - |
@@ -183,8 +183,8 @@ Browse tables alphabetically:
 | [AGSGrafanaLoginEvents](tables/agsgrafanaloginevents.md) 📖 | Docs | - | - | - |
 | [AGSGrafanaUsageInsightsEvents](tables/agsgrafanausageinsightsevents.md) 📖 | Docs | - | - | - |
 | [AGSUpdateEvents](tables/agsupdateevents.md) 📖 | Docs | - | - | - |
-| [AGWAccessLogs](tables/agwaccesslogs.md) 📖 | Content | [1](tables/agwaccesslogs.md) | - | Analytics |
-| [AGWFirewallLogs](tables/agwfirewalllogs.md) 📖 | Content | [1](tables/agwfirewalllogs.md) | - | Analytics |
+| [AGWAccessLogs](tables/agwaccesslogs.md) 📖 | Content | [1](tables/agwaccesslogs.md) | - | Analytics, custom_detection |
+| [AGWFirewallLogs](tables/agwfirewalllogs.md) 📖 | Content | [1](tables/agwfirewalllogs.md) | - | Analytics, custom_detection |
 | [AGWPerformanceLogs](tables/agwperformancelogs.md) 📖 | Docs | - | - | - |
 | [AHCIDiagnosticLogs](tables/ahcidiagnosticlogs.md) 📖 | Docs | - | - | - |
 | [AHDSDeidAuditLogs](tables/ahdsdeidauditlogs.md) 📖 | Docs | - | - | - |
@@ -207,9 +207,9 @@ Browse tables alphabetically:
 | [AKSControlPlane](tables/akscontrolplane.md) 📖 | Docs | - | - | - |
 | [ALBHealthEvent](tables/albhealthevent.md) 📖 | Docs | - | - | - |
 | [Alert](tables/alert.md) 📖 | Docs | - | - | - |
-| [AlertEvidence](tables/alertevidence.md) 📖 | Content | [7](tables/alertevidence.md) | - | Analytics, Hunting, Workbooks |
+| [AlertEvidence](tables/alertevidence.md) 📖 | Content | [14](tables/alertevidence.md) | - | Analytics, Hunting, Workbooks (2), custom_detection |
 | [AlertHistory](tables/alerthistory.md) 📖 | Docs | - | - | - |
-| [AlertInfo](tables/alertinfo.md) 📖 | Content | [1](tables/alertinfo.md) | - | Analytics, Hunting, Workbooks |
+| [AlertInfo](tables/alertinfo.md) 📖 | Content | [13](tables/alertinfo.md) | - | Analytics, Hunting, Workbooks (2), custom_detection |
 | [Alerts_data_CL](tables/alerts-data-cl.md) 📖 | Schema | - | - | - |
 | [alertscompromisedcredentialdata_CL](tables/alertscompromisedcredentialdata-cl.md) 📖 🔶 | Connector | [1](tables/alertscompromisedcredentialdata-cl.md) | [1](tables/alertscompromisedcredentialdata-cl.md) | Workbooks |
 | [alertsctepdata_CL](tables/alertsctepdata-cl.md) 📖 🔶 | Connector | [1](tables/alertsctepdata-cl.md) | [1](tables/alertsctepdata-cl.md) | Workbooks |
@@ -226,7 +226,7 @@ Browse tables alphabetically:
 | [AlibabaCloudWAFLogs](tables/alibabacloudwaflogs.md) | Connector | [1](tables/alibabacloudwaflogs.md) | [1](tables/alibabacloudwaflogs.md) | - |
 | [AliCloud_CL](tables/alicloud-cl.md) 📖 | Connector | [1](tables/alicloud-cl.md) | [1](tables/alicloud-cl.md) | Workbooks |
 | [AliCloudActionTrailLogs_CL](tables/alicloudactiontraillogs-cl.md) 📖 | Connector | [1](tables/alicloudactiontraillogs-cl.md) | [1](tables/alicloudactiontraillogs-cl.md) | - |
-| [AlsidForADLog_CL](tables/alsidforadlog-cl.md) 📖 | Connector | [3](tables/alsidforadlog-cl.md) | [3](tables/alsidforadlog-cl.md) | Analytics, Workbooks |
+| [AlsidForADLog_CL](tables/alsidforadlog-cl.md) 📖 | Connector | [1](tables/alsidforadlog-cl.md) | [1](tables/alsidforadlog-cl.md) | - |
 | [AMAHealth](tables/amahealth.md) 📖 | Docs | - | - | - |
 | [AmlComputeClusterEvent](tables/amlcomputeclusterevent.md) 📖 | Docs | - | - | - |
 | [AmlComputeClusterNodeEvent](tables/amlcomputeclusternodeevent.md) 📖 | Docs | - | - | - |
@@ -258,12 +258,12 @@ Browse tables alphabetically:
 | [ANFTopClientWriteIOPS](tables/anftopclientwriteiops.md) 📖 | Docs | - | - | - |
 | [ANFTopFileReadIOPS](tables/anftopfilereadiops.md) 📖 | Docs | - | - | - |
 | [ANFTopFileWriteIOPS](tables/anftopfilewriteiops.md) 📖 | Docs | - | - | - |
-| [Anomalies](tables/anomalies.md) 📖 | Content | [11](tables/anomalies.md) | - | Analytics, Hunting, Workbooks |
+| [Anomalies](tables/anomalies.md) 📖 | Content | [9](tables/anomalies.md) | - | Analytics, Hunting, Workbooks (2), custom_detection |
 | [Anvilogic_Alerts_CL](tables/anvilogic-alerts-cl.md) 📖 | Connector | [1](tables/anvilogic-alerts-cl.md) | [1](tables/anvilogic-alerts-cl.md) | Analytics |
 | [AOIDatabaseQuery](tables/aoidatabasequery.md) 📖 | Docs | - | - | - |
 | [AOIDigestion](tables/aoidigestion.md) 📖 | Docs | - | - | - |
 | [AOIStorage](tables/aoistorage.md) 📖 | Docs | - | - | - |
-| [ApacheHTTPServer_CL](tables/apachehttpserver-cl.md) 📖 | Connector | [2](tables/apachehttpserver-cl.md) | [2](tables/apachehttpserver-cl.md) | Analytics, Hunting, Workbooks |
+| [ApacheHTTPServer_CL](tables/apachehttpserver-cl.md) 📖 | Connector | [2](tables/apachehttpserver-cl.md) | [2](tables/apachehttpserver-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [apifirewall_log_1_CL](tables/apifirewall-log-1-cl.md) 📖 🔶 | Connector | [1](tables/apifirewall-log-1-cl.md) | [1](tables/apifirewall-log-1-cl.md) | Analytics, Workbooks |
 | [ApigeeX_CL](tables/apigeex-cl.md) 📖 🔶 | Connector | [1](tables/apigeex-cl.md) | [1](tables/apigeex-cl.md) | - |
 | [ApigeeXV2_CL](tables/apigeexv2-cl.md) 📖 | Schema | - | - | - |
@@ -292,7 +292,7 @@ Browse tables alphabetically:
 | [AppPlatformIngressLogs](tables/appplatformingresslogs.md) 📖 | Docs | - | - | - |
 | [AppPlatformLogsforSpring](tables/appplatformlogsforspring.md) 📖 | Docs | - | - | - |
 | [AppPlatformSystemLogs](tables/appplatformsystemlogs.md) 📖 | Docs | - | - | - |
-| [AppRequests](tables/apprequests.md) 📖 | Docs | - | - | - |
+| [AppRequests](tables/apprequests.md) 📖 | Content | [1](tables/apprequests.md) | - | Workbooks |
 | [AppServiceAntivirusScanAuditLogs](tables/appserviceantivirusscanauditlogs.md) 📖 | Content | [1](tables/appserviceantivirusscanauditlogs.md) | - | Analytics |
 | [AppServiceAppLogs](tables/appserviceapplogs.md) 📖 | Content | - | - | Workbooks |
 | [AppServiceAuditLogs](tables/appserviceauditlogs.md) 📖 | Content | - | - | Workbooks |
@@ -300,7 +300,7 @@ Browse tables alphabetically:
 | [AppServiceConsoleLogs](tables/appserviceconsolelogs.md) 📖 | Content | - | - | Workbooks |
 | [AppServiceEnvironmentPlatformLogs](tables/appserviceenvironmentplatformlogs.md) 📖 | Docs | - | - | - |
 | [AppServiceFileAuditLogs](tables/appservicefileauditlogs.md) 📖 | Docs | - | - | - |
-| [AppServiceHTTPLogs](tables/appservicehttplogs.md) 📖 | Content | [2](tables/appservicehttplogs.md) | - | Analytics, Workbooks |
+| [AppServiceHTTPLogs](tables/appservicehttplogs.md) 📖 | Content | [2](tables/appservicehttplogs.md) | - | Analytics, Workbooks, custom_detection |
 | [AppServiceIPSecAuditLogs](tables/appserviceipsecauditlogs.md) 📖 | Content | - | - | Workbooks |
 | [AppServicePlatformLogs](tables/appserviceplatformlogs.md) 📖 | Content | - | - | Workbooks |
 | [AppServiceServerlessSecurityPluginData](tables/appserviceserverlesssecurityplugindata.md) 📖 | Docs | - | - | - |
@@ -321,22 +321,22 @@ Browse tables alphabetically:
 | [ASimAgentEventLogs](tables/asimagenteventlogs.md) 📖 | Connector | [2](tables/asimagenteventlogs.md) | [2](tables/asimagenteventlogs.md) | - |
 | [ASimAlertEventLogs](tables/asimalerteventlogs.md) 📖 | Connector | [1](tables/asimalerteventlogs.md) | [1](tables/asimalerteventlogs.md) | Analytics |
 | [ASimAssetEntityLogs](tables/asimassetentitylogs.md) 📖 | Connector | [1](tables/asimassetentitylogs.md) | [1](tables/asimassetentitylogs.md) | - |
-| [ASimAuditEventLogs](tables/asimauditeventlogs.md) 📖 | Connector | [6](tables/asimauditeventlogs.md) | [4](tables/asimauditeventlogs.md) | Analytics |
+| [ASimAuditEventLogs](tables/asimauditeventlogs.md) 📖 | Connector | [6](tables/asimauditeventlogs.md) | [4](tables/asimauditeventlogs.md) | Analytics, custom_detection |
 | [ASimAuthenticationEventLogs](tables/asimauthenticationeventlogs.md) 📖 | Connector | [4](tables/asimauthenticationeventlogs.md) | [3](tables/asimauthenticationeventlogs.md) | Workbooks |
 | [ASimAuthenticationEventLogs_CL](tables/asimauthenticationeventlogs-cl.md) 📖 | Connector | [1](tables/asimauthenticationeventlogs-cl.md) | [1](tables/asimauthenticationeventlogs-cl.md) | - |
 | [ASimDhcpEventLogs](tables/asimdhcpeventlogs.md) 📖 | Connector | [1](tables/asimdhcpeventlogs.md) | [1](tables/asimdhcpeventlogs.md) | - |
-| [ASimDnsActivityLogs](tables/asimdnsactivitylogs.md) 📖 ➕ | Connector | [5](tables/asimdnsactivitylogs.md) | [4](tables/asimdnsactivitylogs.md) | Workbooks |
+| [ASimDnsActivityLogs](tables/asimdnsactivitylogs.md) 📖 ➕ | Connector | [7](tables/asimdnsactivitylogs.md) | [4](tables/asimdnsactivitylogs.md) | Workbooks (2) |
 | [ASimEmailEventLogs](tables/asimemaileventlogs.md) 📖 | Docs | - | - | - |
 | [ASimFileEventLogs](tables/asimfileeventlogs.md) 📖 | Connector | [4](tables/asimfileeventlogs.md) | [3](tables/asimfileeventlogs.md) | Workbooks |
 | [ASimFileEventLogs_CL](tables/asimfileeventlogs-cl.md) 📖 | Connector | [1](tables/asimfileeventlogs-cl.md) | [1](tables/asimfileeventlogs-cl.md) | - |
-| [ASimNetworkSessionLogs](tables/asimnetworksessionlogs.md) 📖 | Connector | [8](tables/asimnetworksessionlogs.md) | [6](tables/asimnetworksessionlogs.md) | Hunting, Workbooks |
+| [ASimNetworkSessionLogs](tables/asimnetworksessionlogs.md) 📖 | Connector | [9](tables/asimnetworksessionlogs.md) | [6](tables/asimnetworksessionlogs.md) | Hunting, Workbooks (2) |
 | [ASimProcessEventLogs](tables/asimprocesseventlogs.md) 📖 | Connector | [4](tables/asimprocesseventlogs.md) | [3](tables/asimprocesseventlogs.md) | Workbooks |
 | [ASimProcessEventLogs_CL](tables/asimprocesseventlogs-cl.md) 📖 | Connector | [1](tables/asimprocesseventlogs-cl.md) | [1](tables/asimprocesseventlogs-cl.md) | - |
 | [ASimRegistryEventLogs](tables/asimregistryeventlogs.md) 📖 | Connector | [3](tables/asimregistryeventlogs.md) | [3](tables/asimregistryeventlogs.md) | - |
 | [ASimRegistryEventLogs_CL](tables/asimregistryeventlogs-cl.md) 📖 | Connector | [1](tables/asimregistryeventlogs-cl.md) | [1](tables/asimregistryeventlogs-cl.md) | - |
 | [ASimUserManagementActivityLogs](tables/asimusermanagementactivitylogs.md) 📖 | Connector | [2](tables/asimusermanagementactivitylogs.md) | [2](tables/asimusermanagementactivitylogs.md) | - |
 | [ASimUserManagementLogs_CL](tables/asimusermanagementlogs-cl.md) 📖 | Connector | [1](tables/asimusermanagementlogs-cl.md) | [1](tables/asimusermanagementlogs-cl.md) | - |
-| [ASimWebSessionLogs](tables/asimwebsessionlogs.md) 📖 | Connector | [4](tables/asimwebsessionlogs.md) | [3](tables/asimwebsessionlogs.md) | Workbooks |
+| [ASimWebSessionLogs](tables/asimwebsessionlogs.md) 📖 | Connector | [6](tables/asimwebsessionlogs.md) | [3](tables/asimwebsessionlogs.md) | Workbooks (2) |
 | [ASRJobs](tables/asrjobs.md) 📖 | Docs | - | - | - |
 | [ASRReplicatedItems](tables/asrreplicateditems.md) 📖 | Docs | - | - | - |
 | [ASRv2HealthEvents](tables/asrv2healthevents.md) 📖 | Docs | - | - | - |
@@ -353,7 +353,7 @@ Browse tables alphabetically:
 | [AtlassianAuditEvents_CL](tables/atlassianauditevents-cl.md) 📖 | Connector | [1](tables/atlassianauditevents-cl.md) | [1](tables/atlassianauditevents-cl.md) | - |
 | [AtlassianConfluenceNativePoller_CL](tables/atlassianconfluencenativepoller-cl.md) | Connector | [1](tables/atlassianconfluencenativepoller-cl.md) | [1](tables/atlassianconfluencenativepoller-cl.md) | - |
 | [Audit_CL](tables/audit-cl.md) 📖 | Connector | [1](tables/audit-cl.md) | [1](tables/audit-cl.md) | Analytics, Workbooks |
-| [AuditLogs](tables/auditlogs.md) 📖 | Connector | [23](tables/auditlogs.md) | [1](tables/auditlogs.md) | Analytics, Hunting, Workbooks |
+| [AuditLogs](tables/auditlogs.md) 📖 | Connector | [23](tables/auditlogs.md) | [1](tables/auditlogs.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [Audits_Data_CL](tables/audits-data-cl.md) 📖 🔶 | Connector | [1](tables/audits-data-cl.md) | [1](tables/audits-data-cl.md) | Workbooks |
 | [Auth0AM_CL](tables/auth0am-cl.md) 📖 🔶 | Connector | [1](tables/auth0am-cl.md) | [1](tables/auth0am-cl.md) | - |
 | [Auth0Logs_CL](tables/auth0logs-cl.md) 📖 | Connector | [1](tables/auth0logs-cl.md) | [1](tables/auth0logs-cl.md) | Workbooks |
@@ -371,7 +371,7 @@ Browse tables alphabetically:
 | [AVSNsxManagerSyslog](tables/avsnsxmanagersyslog.md) 📖 | Docs | - | - | - |
 | [AVSSyslog](tables/avssyslog.md) 📖 | Docs | - | - | - |
 | [AVSVcSyslog](tables/avsvcsyslog.md) 📖 | Docs | - | - | - |
-| [Awareness_Performance_Details_CL](tables/awareness-performance-details-cl.md) 📖 | Connector | [1](tables/awareness-performance-details-cl.md) | [1](tables/awareness-performance-details-cl.md) | - |
+| [Awareness_Performance_Details_CL](tables/awareness-performance-details-cl.md) 📖 | Connector | [1](tables/awareness-performance-details-cl.md) | [1](tables/awareness-performance-details-cl.md) | Workbooks |
 | [Awareness_SafeScore_Details_CL](tables/awareness-safescore-details-cl.md) 📖 | Connector | [1](tables/awareness-safescore-details-cl.md) | [1](tables/awareness-safescore-details-cl.md) | Workbooks |
 | [Awareness_User_Data_CL](tables/awareness-user-data-cl.md) 📖 | Connector | [1](tables/awareness-user-data-cl.md) | [1](tables/awareness-user-data-cl.md) | Workbooks |
 | [Awareness_Watchlist_Details_CL](tables/awareness-watchlist-details-cl.md) 📖 | Connector | [1](tables/awareness-watchlist-details-cl.md) | [1](tables/awareness-watchlist-details-cl.md) | Workbooks |
@@ -379,7 +379,7 @@ Browse tables alphabetically:
 | [AWSALBAccessLogs_CL](tables/awsalbaccesslogs-cl.md) 📖 | Schema | - | - | - |
 | [AwsBucketAPILogs_CL](tables/awsbucketapilogs-cl.md) | Content | [1](tables/awsbucketapilogs-cl.md) | - | Hunting |
 | [AWSCloudFront_AccessLog_CL](tables/awscloudfront-accesslog-cl.md) | Connector | [1](tables/awscloudfront-accesslog-cl.md) | [1](tables/awscloudfront-accesslog-cl.md) | - |
-| [AWSCloudTrail](tables/awscloudtrail.md) 📖 | Connector | [15](tables/awscloudtrail.md) | [2](tables/awscloudtrail.md) | Analytics, Hunting, Workbooks |
+| [AWSCloudTrail](tables/awscloudtrail.md) 📖 | Connector | [16](tables/awscloudtrail.md) | [2](tables/awscloudtrail.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [AWSCloudWatch](tables/awscloudwatch.md) 📖 | Connector | [1](tables/awscloudwatch.md) | [1](tables/awscloudwatch.md) | Workbooks |
 | [AWSConfig_CL](tables/awsconfig-cl.md) 📖 | Schema | - | - | - |
 | [AWSEKSLogs](tables/awsekslogs.md) 📖 | Docs | - | - | - |
@@ -387,7 +387,7 @@ Browse tables alphabetically:
 | [AWSELBFlowLogs](tables/awselbflowlogs.md) 📖 | Docs | - | - | - |
 | [AWSELBFlowLogs_CL](tables/awselbflowlogs-cl.md) 📖 | Schema | - | - | - |
 | [AWSGLBFlowLogsStream](tables/awsglbflowlogsstream.md) | Connector | [1](tables/awsglbflowlogsstream.md) | [1](tables/awsglbflowlogsstream.md) | - |
-| [AWSGuardDuty](tables/awsguardduty.md) 📖 | Connector | [3](tables/awsguardduty.md) | [1](tables/awsguardduty.md) | Analytics, Hunting, Workbooks |
+| [AWSGuardDuty](tables/awsguardduty.md) 📖 | Connector | [3](tables/awsguardduty.md) | [1](tables/awsguardduty.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [AWSNetworkFirewall_AlertLog_CL](tables/awsnetworkfirewall-alertlog-cl.md) 📖 | Schema | - | - | - |
 | [AWSNetworkFirewall_FlowLog_CL](tables/awsnetworkfirewall-flowlog-cl.md) 📖 | Schema | - | - | - |
 | [AWSNetworkFirewall_TlsLog_CL](tables/awsnetworkfirewall-tlslog-cl.md) 📖 | Schema | - | - | - |
@@ -399,22 +399,22 @@ Browse tables alphabetically:
 | [AWSNLBFlowLogsStream](tables/awsnlbflowlogsstream.md) | Connector | [1](tables/awsnlbflowlogsstream.md) | [1](tables/awsnlbflowlogsstream.md) | - |
 | [AWSRoute53Resolver](tables/awsroute53resolver.md) 📖 | Connector | [1](tables/awsroute53resolver.md) | [1](tables/awsroute53resolver.md) | - |
 | [AWSS3ServerAccess](tables/awss3serveraccess.md) 📖 | Connector | [1](tables/awss3serveraccess.md) | [1](tables/awss3serveraccess.md) | - |
-| [AWSSecurityHubFindings](tables/awssecurityhubfindings.md) 📖 | Connector | [1](tables/awssecurityhubfindings.md) | [1](tables/awssecurityhubfindings.md) | Analytics, Hunting, Workbooks |
-| [AWSVPCFlow](tables/awsvpcflow.md) 📖 | Connector | [6](tables/awsvpcflow.md) | [2](tables/awsvpcflow.md) | Workbooks |
+| [AWSSecurityHubFindings](tables/awssecurityhubfindings.md) 📖 | Connector | [1](tables/awssecurityhubfindings.md) | [1](tables/awssecurityhubfindings.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [AWSVPCFlow](tables/awsvpcflow.md) 📖 | Connector | [6](tables/awsvpcflow.md) | [2](tables/awsvpcflow.md) | Workbooks (2) |
 | [AWSWAF](tables/awswaf.md) 📖 | Connector | [1](tables/awswaf.md) | [1](tables/awswaf.md) | - |
-| [AZFWApplicationRule](tables/azfwapplicationrule.md) 📖 | Connector | [3](tables/azfwapplicationrule.md) | [1](tables/azfwapplicationrule.md) | Analytics, Hunting, Workbooks |
+| [AZFWApplicationRule](tables/azfwapplicationrule.md) 📖 | Connector | [3](tables/azfwapplicationrule.md) | [1](tables/azfwapplicationrule.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [AZFWApplicationRuleAggregation](tables/azfwapplicationruleaggregation.md) 📖 | Docs | - | - | - |
 | [AZFWDnsFlowTrace](tables/azfwdnsflowtrace.md) 📖 | Docs | - | - | - |
-| [AZFWDnsQuery](tables/azfwdnsquery.md) 📖 | Connector | [2](tables/azfwdnsquery.md) | [1](tables/azfwdnsquery.md) | Analytics, Workbooks |
+| [AZFWDnsQuery](tables/azfwdnsquery.md) 📖 | Connector | [2](tables/azfwdnsquery.md) | [1](tables/azfwdnsquery.md) | Analytics, Workbooks (2) |
 | [AZFWFatFlow](tables/azfwfatflow.md) 📖 | Connector | [1](tables/azfwfatflow.md) | [1](tables/azfwfatflow.md) | - |
-| [AZFWFlowTrace](tables/azfwflowtrace.md) 📖 | Connector | [1](tables/azfwflowtrace.md) | [1](tables/azfwflowtrace.md) | Analytics |
-| [AZFWIdpsSignature](tables/azfwidpssignature.md) 📖 | Connector | [1](tables/azfwidpssignature.md) | [1](tables/azfwidpssignature.md) | Analytics, Workbooks |
+| [AZFWFlowTrace](tables/azfwflowtrace.md) 📖 | Connector | [1](tables/azfwflowtrace.md) | [1](tables/azfwflowtrace.md) | Analytics, custom_detection |
+| [AZFWIdpsSignature](tables/azfwidpssignature.md) 📖 | Connector | [1](tables/azfwidpssignature.md) | [1](tables/azfwidpssignature.md) | Analytics, Workbooks (2), custom_detection |
 | [AZFWInternalFqdnResolutionFailure](tables/azfwinternalfqdnresolutionfailure.md) 📖 | Connector | [1](tables/azfwinternalfqdnresolutionfailure.md) | [1](tables/azfwinternalfqdnresolutionfailure.md) | - |
-| [AZFWNatRule](tables/azfwnatrule.md) 📖 | Connector | [1](tables/azfwnatrule.md) | [1](tables/azfwnatrule.md) | Workbooks |
+| [AZFWNatRule](tables/azfwnatrule.md) 📖 | Connector | [1](tables/azfwnatrule.md) | [1](tables/azfwnatrule.md) | Workbooks (2) |
 | [AZFWNatRuleAggregation](tables/azfwnatruleaggregation.md) 📖 | Docs | - | - | - |
-| [AZFWNetworkRule](tables/azfwnetworkrule.md) 📖 | Connector | [3](tables/azfwnetworkrule.md) | [1](tables/azfwnetworkrule.md) | Analytics, Hunting, Workbooks |
+| [AZFWNetworkRule](tables/azfwnetworkrule.md) 📖 | Connector | [3](tables/azfwnetworkrule.md) | [1](tables/azfwnetworkrule.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [AZFWNetworkRuleAggregation](tables/azfwnetworkruleaggregation.md) 📖 | Docs | - | - | - |
-| [AZFWThreatIntel](tables/azfwthreatintel.md) 📖 | Connector | [1](tables/azfwthreatintel.md) | [1](tables/azfwthreatintel.md) | Analytics, Workbooks |
+| [AZFWThreatIntel](tables/azfwthreatintel.md) 📖 | Connector | [1](tables/azfwthreatintel.md) | [1](tables/azfwthreatintel.md) | Analytics, Workbooks (2), custom_detection |
 | [AZKVAuditLogs](tables/azkvauditlogs.md) 📖 | Docs | - | - | - |
 | [AZKVPolicyEvaluationDetailsLogs](tables/azkvpolicyevaluationdetailslogs.md) 📖 | Docs | - | - | - |
 | [AZMSApplicationMetricLogs](tables/azmsapplicationmetriclogs.md) 📖 | Docs | - | - | - |
@@ -428,18 +428,18 @@ Browse tables alphabetically:
 | [AZMSOperationalLogs](tables/azmsoperationallogs.md) 📖 | Docs | - | - | - |
 | [AZMSRunTimeAuditLogs](tables/azmsruntimeauditlogs.md) 📖 | Docs | - | - | - |
 | [AZMSVnetConnectionEvents](tables/azmsvnetconnectionevents.md) 📖 | Docs | - | - | - |
-| [AzureActivity](tables/azureactivity.md) 📖 | Connector | [21](tables/azureactivity.md) | [1](tables/azureactivity.md) | Analytics, Hunting, Playbooks, Workbooks |
+| [AzureActivity](tables/azureactivity.md) 📖 | Connector | [21](tables/azureactivity.md) | [1](tables/azureactivity.md) | Analytics, Hunting, Playbooks, Workbooks (2), custom_detection |
 | [AzureAssessmentRecommendation](tables/azureassessmentrecommendation.md) 📖 | Docs | - | - | - |
 | [AzureAttestationDiagnostics](tables/azureattestationdiagnostics.md) 📖 | Docs | - | - | - |
 | [AzureBackupOperations](tables/azurebackupoperations.md) 📖 | Docs | - | - | - |
-| [AzureDevOpsAuditing](tables/azuredevopsauditing.md) 📖 | Content | [2](tables/azuredevopsauditing.md) | - | Analytics, Hunting, Workbooks |
-| [AzureDevOpsAuditing_CL](tables/azuredevopsauditing-cl.md) | Content | [1](tables/azuredevopsauditing-cl.md) | - | Workbooks |
-| [AzureDiagnostics](tables/azurediagnostics.md) 📖 🔶 | Connector | [37](tables/azurediagnostics.md) | [14](tables/azurediagnostics.md) | Analytics, Hunting, Workbooks |
+| [AzureDevOpsAuditing](tables/azuredevopsauditing.md) 📖 | Content | [2](tables/azuredevopsauditing.md) | - | Analytics, Hunting, Workbooks, custom_detection |
+| [AzureDevOpsAuditing_CL](tables/azuredevopsauditing-cl.md) | Content | [1](tables/azuredevopsauditing-cl.md) | - | Workbooks (2) |
+| [AzureDiagnostics](tables/azurediagnostics.md) 📖 🔶 | Connector | [38](tables/azurediagnostics.md) | [14](tables/azurediagnostics.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [AzureLoadTestingOperation](tables/azureloadtestingoperation.md) 📖 | Docs | - | - | - |
-| [AzureMetrics](tables/azuremetrics.md) 📖 | Connector | [1](tables/azuremetrics.md) | [1](tables/azuremetrics.md) | - |
+| [AzureMetrics](tables/azuremetrics.md) 📖 | Connector | [2](tables/azuremetrics.md) | [1](tables/azuremetrics.md) | Workbooks (2) |
 | [AzureMetricsV2](tables/azuremetricsv2.md) 📖 | Docs | - | - | - |
 | [AzureMonitorPipelineLogErrors](tables/azuremonitorpipelinelogerrors.md) 📖 | Docs | - | - | - |
-| [AzureNetworkAnalytics_CL](tables/azurenetworkanalytics-cl.md) 📖 ➕ 🔶 | Content | [5](tables/azurenetworkanalytics-cl.md) | - | Analytics, Hunting, Workbooks |
+| [AzureNetworkAnalytics_CL](tables/azurenetworkanalytics-cl.md) 📖 ➕ 🔶 | Content | [5](tables/azurenetworkanalytics-cl.md) | - | Analytics, Hunting, Workbooks, custom_detection |
 | [AzureSQLAutomaticTuning](tables/azuresqlautomatictuning.md) 📖 | Docs | - | - | - |
 | [AzureSQLBlocks](tables/azuresqlblocks.md) 📖 | Docs | - | - | - |
 | [AzureSQLDatabaseWaitStatistics](tables/azuresqldatabasewaitstatistics.md) 📖 | Docs | - | - | - |
@@ -456,9 +456,9 @@ Browse tables alphabetically:
 |-------|:---------------|:---------:|:----------:|:--------|
 | [Barracuda_CL](tables/barracuda-cl.md) 🔶 | Connector | [1](tables/barracuda-cl.md) | [1](tables/barracuda-cl.md) | - |
 | [barracuda_CL](tables/barracuda-cl.md) 📖 🔶 | Connector | [1](tables/barracuda-cl.md) | [1](tables/barracuda-cl.md) | - |
-| [BehaviorAnalytics](tables/behavioranalytics.md) 📖 | Content | [15](tables/behavioranalytics.md) | - | Analytics, Hunting, Workbooks |
+| [BehaviorAnalytics](tables/behavioranalytics.md) 📖 | Content | [16](tables/behavioranalytics.md) | - | Analytics, Hunting, Workbooks (2) |
 | [BehaviorEntities](tables/behaviorentities.md) 📖 | Docs | - | - | - |
-| [BehaviorInfo](tables/behaviorinfo.md) 📖 | Docs | - | - | - |
+| [BehaviorInfo](tables/behaviorinfo.md) 📖 | Content | [1](tables/behaviorinfo.md) | - | custom_detection |
 | [beSECURE_Audit_CL](tables/besecure-audit-cl.md) 📖 🔶 | Connector | [1](tables/besecure-audit-cl.md) | [1](tables/besecure-audit-cl.md) | - |
 | [beSECURE_ScanEvent_CL](tables/besecure-scanevent-cl.md) 📖 🔶 | Connector | [1](tables/besecure-scanevent-cl.md) | [1](tables/besecure-scanevent-cl.md) | - |
 | [beSECURE_ScanResults_CL](tables/besecure-scanresults-cl.md) 📖 🔶 | Connector | [1](tables/besecure-scanresults-cl.md) | [1](tables/besecure-scanresults-cl.md) | - |
@@ -479,7 +479,7 @@ Browse tables alphabetically:
 | [BigIDDSPMCases_CL](tables/bigiddspmcases-cl.md) 📖 | Connector | [1](tables/bigiddspmcases-cl.md) | [1](tables/bigiddspmcases-cl.md) | Workbooks |
 | [BigIDDSPMCatalog_CL](tables/bigiddspmcatalog-cl.md) | Docs | - | - | - |
 | [BigIDDSPMEvidence_CL](tables/bigiddspmevidence-cl.md) 📖 | Connector | [1](tables/bigiddspmevidence-cl.md) | [1](tables/bigiddspmevidence-cl.md) | Workbooks |
-| [BitglassLogs_CL](tables/bitglasslogs-cl.md) 📖 🔶 | Connector | [1](tables/bitglasslogs-cl.md) | [1](tables/bitglasslogs-cl.md) | Analytics, Hunting, Workbooks |
+| [BitglassLogs_CL](tables/bitglasslogs-cl.md) 📖 🔶 | Connector | [1](tables/bitglasslogs-cl.md) | [1](tables/bitglasslogs-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [BitSightAlerts_CL](tables/bitsightalerts-cl.md) 📖 | Connector | [1](tables/bitsightalerts-cl.md) | [1](tables/bitsightalerts-cl.md) | Analytics |
 | [BitsightAlerts_data_CL](tables/bitsightalerts-data-cl.md) 📖 | Connector | [1](tables/bitsightalerts-data-cl.md) | [1](tables/bitsightalerts-data-cl.md) | Analytics |
 | [BitSightBreaches_CL](tables/bitsightbreaches-cl.md) 📖 | Connector | [1](tables/bitsightbreaches-cl.md) | [1](tables/bitsightbreaches-cl.md) | Analytics |
@@ -522,11 +522,11 @@ Browse tables alphabetically:
 | [CallActivityEvents](tables/callactivityevents.md) 📖 | Docs | - | - | - |
 | [CampaignInfo](tables/campaigninfo.md) 📖 | Docs | - | - | - |
 | [CanaryTokens_CL](tables/canarytokens-cl.md) | Content | [1](tables/canarytokens-cl.md) | - | Playbooks |
-| [CarbonBlack_Alerts_CL](tables/carbonblack-alerts-cl.md) 📖 | Connector | [5](tables/carbonblack-alerts-cl.md) | [1](tables/carbonblack-alerts-cl.md) | Workbooks |
+| [CarbonBlack_Alerts_CL](tables/carbonblack-alerts-cl.md) 📖 | Connector | [5](tables/carbonblack-alerts-cl.md) | [1](tables/carbonblack-alerts-cl.md) | Workbooks (2) |
 | [CarbonBlack_Watchlist_CL](tables/carbonblack-watchlist-cl.md) 📖 | Connector | [1](tables/carbonblack-watchlist-cl.md) | [1](tables/carbonblack-watchlist-cl.md) | - |
 | [CarbonBlackAuditLogs_CL](tables/carbonblackauditlogs-cl.md) 📖 🔶 | Connector | [1](tables/carbonblackauditlogs-cl.md) | [1](tables/carbonblackauditlogs-cl.md) | - |
-| [CarbonBlackEvents_CL](tables/carbonblackevents-cl.md) 📖 🔶 | Connector | [1](tables/carbonblackevents-cl.md) | [1](tables/carbonblackevents-cl.md) | Analytics, Workbooks |
-| [CarbonBlackNotifications_CL](tables/carbonblacknotifications-cl.md) 📖 🔶 | Connector | [1](tables/carbonblacknotifications-cl.md) | [1](tables/carbonblacknotifications-cl.md) | Analytics |
+| [CarbonBlackEvents_CL](tables/carbonblackevents-cl.md) 📖 🔶 | Connector | [1](tables/carbonblackevents-cl.md) | [1](tables/carbonblackevents-cl.md) | Analytics, Workbooks (2), custom_detection |
+| [CarbonBlackNotifications_CL](tables/carbonblacknotifications-cl.md) 📖 🔶 | Connector | [1](tables/carbonblacknotifications-cl.md) | [1](tables/carbonblacknotifications-cl.md) | Analytics, custom_detection |
 | [CassandraAudit](tables/cassandraaudit.md) 📖 | Docs | - | - | - |
 | [CassandraLogs](tables/cassandralogs.md) 📖 | Docs | - | - | - |
 | [CatoNetworksEvents_CL](tables/catonetworksevents-cl.md) 📖 | Connector | [1](tables/catonetworksevents-cl.md) | [1](tables/catonetworksevents-cl.md) | - |
@@ -586,41 +586,41 @@ Browse tables alphabetically:
 | [CheckpointHEC_CL](tables/checkpointhec-cl.md) 📖 | Connector | [1](tables/checkpointhec-cl.md) | [1](tables/checkpointhec-cl.md) | Analytics, Hunting |
 | [CIEventsAudit](tables/cieventsaudit.md) 📖 | Docs | - | - | - |
 | [CIEventsOperational](tables/cieventsoperational.md) 📖 | Docs | - | - | - |
-| [Cisco_Umbrella_audit_CL](tables/cisco-umbrella-audit-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-audit-cl.md) | [2](tables/cisco-umbrella-audit-cl.md) | Analytics, Hunting, Workbooks |
-| [Cisco_Umbrella_cloudfirewall_CL](tables/cisco-umbrella-cloudfirewall-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-cloudfirewall-cl.md) | [2](tables/cisco-umbrella-cloudfirewall-cl.md) | Analytics, Hunting, Workbooks |
-| [Cisco_Umbrella_dlp_CL](tables/cisco-umbrella-dlp-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-dlp-cl.md) | [2](tables/cisco-umbrella-dlp-cl.md) | Analytics, Hunting, Workbooks |
-| [Cisco_Umbrella_dns_CL](tables/cisco-umbrella-dns-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-dns-cl.md) | [2](tables/cisco-umbrella-dns-cl.md) | Analytics, Hunting, Workbooks |
-| [Cisco_Umbrella_fileevent_CL](tables/cisco-umbrella-fileevent-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-fileevent-cl.md) | [2](tables/cisco-umbrella-fileevent-cl.md) | Analytics, Hunting, Workbooks |
+| [Cisco_Umbrella_audit_CL](tables/cisco-umbrella-audit-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-audit-cl.md) | [2](tables/cisco-umbrella-audit-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [Cisco_Umbrella_cloudfirewall_CL](tables/cisco-umbrella-cloudfirewall-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-cloudfirewall-cl.md) | [2](tables/cisco-umbrella-cloudfirewall-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [Cisco_Umbrella_dlp_CL](tables/cisco-umbrella-dlp-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-dlp-cl.md) | [2](tables/cisco-umbrella-dlp-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [Cisco_Umbrella_dns_CL](tables/cisco-umbrella-dns-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-dns-cl.md) | [2](tables/cisco-umbrella-dns-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [Cisco_Umbrella_fileevent_CL](tables/cisco-umbrella-fileevent-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-fileevent-cl.md) | [2](tables/cisco-umbrella-fileevent-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [Cisco_Umbrella_firewall_CL](tables/cisco-umbrella-firewall-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-firewall-cl.md) | [2](tables/cisco-umbrella-firewall-cl.md) | - |
-| [Cisco_Umbrella_intrusion_CL](tables/cisco-umbrella-intrusion-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-intrusion-cl.md) | [2](tables/cisco-umbrella-intrusion-cl.md) | Analytics, Hunting, Workbooks |
-| [Cisco_Umbrella_ip_CL](tables/cisco-umbrella-ip-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-ip-cl.md) | [2](tables/cisco-umbrella-ip-cl.md) | Analytics, Hunting, Workbooks |
-| [Cisco_Umbrella_proxy_CL](tables/cisco-umbrella-proxy-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-proxy-cl.md) | [2](tables/cisco-umbrella-proxy-cl.md) | Analytics, Hunting, Workbooks |
-| [Cisco_Umbrella_ravpnlogs_CL](tables/cisco-umbrella-ravpnlogs-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-ravpnlogs-cl.md) | [2](tables/cisco-umbrella-ravpnlogs-cl.md) | Analytics, Hunting, Workbooks |
-| [Cisco_Umbrella_ztaflow_CL](tables/cisco-umbrella-ztaflow-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-ztaflow-cl.md) | [2](tables/cisco-umbrella-ztaflow-cl.md) | Analytics, Hunting, Workbooks |
-| [Cisco_Umbrella_ztna_CL](tables/cisco-umbrella-ztna-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-ztna-cl.md) | [2](tables/cisco-umbrella-ztna-cl.md) | Analytics, Hunting, Workbooks |
-| [CiscoDuo_CL](tables/ciscoduo-cl.md) 📖 🔶 | Connector | [2](tables/ciscoduo-cl.md) | [1](tables/ciscoduo-cl.md) | Analytics |
+| [Cisco_Umbrella_intrusion_CL](tables/cisco-umbrella-intrusion-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-intrusion-cl.md) | [2](tables/cisco-umbrella-intrusion-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [Cisco_Umbrella_ip_CL](tables/cisco-umbrella-ip-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-ip-cl.md) | [2](tables/cisco-umbrella-ip-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [Cisco_Umbrella_proxy_CL](tables/cisco-umbrella-proxy-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-proxy-cl.md) | [2](tables/cisco-umbrella-proxy-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [Cisco_Umbrella_ravpnlogs_CL](tables/cisco-umbrella-ravpnlogs-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-ravpnlogs-cl.md) | [2](tables/cisco-umbrella-ravpnlogs-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [Cisco_Umbrella_ztaflow_CL](tables/cisco-umbrella-ztaflow-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-ztaflow-cl.md) | [2](tables/cisco-umbrella-ztaflow-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [Cisco_Umbrella_ztna_CL](tables/cisco-umbrella-ztna-cl.md) 📖 🔶 | Connector | [1](tables/cisco-umbrella-ztna-cl.md) | [2](tables/cisco-umbrella-ztna-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [CiscoDuo_CL](tables/ciscoduo-cl.md) 📖 🔶 | Connector | [2](tables/ciscoduo-cl.md) | [1](tables/ciscoduo-cl.md) | Analytics, custom_detection |
 | [CiscoETD_CL](tables/ciscoetd-cl.md) 📖 🔶 | Connector | [1](tables/ciscoetd-cl.md) | [1](tables/ciscoetd-cl.md) | - |
 | [CiscoETDv2_CL](tables/ciscoetdv2-cl.md) | Connector | [1](tables/ciscoetdv2-cl.md) | [1](tables/ciscoetdv2-cl.md) | Workbooks |
 | [CiscoMerakiAirMarshalEvents_CL](tables/ciscomerakiairmarshalevents-cl.md) 📖 | Connector | [1](tables/ciscomerakiairmarshalevents-cl.md) | [1](tables/ciscomerakiairmarshalevents-cl.md) | - |
 | [CiscoMerakiFileScannedEvents_CL](tables/ciscomerakifilescannedevents-cl.md) 📖 | Connector | [1](tables/ciscomerakifilescannedevents-cl.md) | [1](tables/ciscomerakifilescannedevents-cl.md) | - |
-| [CiscoMerakiNativePoller_CL](tables/ciscomerakinativepoller-cl.md) 📖 | Connector | [1](tables/ciscomerakinativepoller-cl.md) | [2](tables/ciscomerakinativepoller-cl.md) | Workbooks |
+| [CiscoMerakiNativePoller_CL](tables/ciscomerakinativepoller-cl.md) 📖 | Connector | [1](tables/ciscomerakinativepoller-cl.md) | [2](tables/ciscomerakinativepoller-cl.md) | Workbooks (2) |
 | [CiscoMerakiNetworkClients_CL](tables/ciscomerakinetworkclients-cl.md) 📖 | Connector | [1](tables/ciscomerakinetworkclients-cl.md) | [1](tables/ciscomerakinetworkclients-cl.md) | - |
 | [CiscoMerakiOrganizationNetworks_CL](tables/ciscomerakiorganizationnetworks-cl.md) 📖 | Connector | [1](tables/ciscomerakiorganizationnetworks-cl.md) | [1](tables/ciscomerakiorganizationnetworks-cl.md) | - |
 | [CiscoMerakiOrganizations_CL](tables/ciscomerakiorganizations-cl.md) 📖 | Connector | [1](tables/ciscomerakiorganizations-cl.md) | [1](tables/ciscomerakiorganizations-cl.md) | - |
 | [CiscoSDWANNetflow_CL](tables/ciscosdwannetflow-cl.md) 📖 🔶 | Connector | [1](tables/ciscosdwannetflow-cl.md) | [1](tables/ciscosdwannetflow-cl.md) | Analytics, Workbooks |
-| [CiscoSecureEndpoint_CL](tables/ciscosecureendpoint-cl.md) 📖 🔶 | Connector | [1](tables/ciscosecureendpoint-cl.md) | [1](tables/ciscosecureendpoint-cl.md) | Analytics, Hunting, Workbooks |
-| [CiscoSecureEndpointAuditLogsV2_CL](tables/ciscosecureendpointauditlogsv2-cl.md) 📖 | Connector | [1](tables/ciscosecureendpointauditlogsv2-cl.md) | [1](tables/ciscosecureendpointauditlogsv2-cl.md) | Analytics, Hunting, Workbooks |
-| [CiscoSecureEndpointEventsV2_CL](tables/ciscosecureendpointeventsv2-cl.md) 📖 | Connector | [1](tables/ciscosecureendpointeventsv2-cl.md) | [1](tables/ciscosecureendpointeventsv2-cl.md) | Analytics, Hunting, Workbooks |
-| [CiscoUmbrellaAdminAudit_CL](tables/ciscoumbrellaadminaudit-cl.md) 📖 | Connector | [1](tables/ciscoumbrellaadminaudit-cl.md) | [3](tables/ciscoumbrellaadminaudit-cl.md) | Analytics, Hunting, Workbooks |
-| [CiscoUmbrellaCloudFirewall_CL](tables/ciscoumbrellacloudfirewall-cl.md) 📖 | Connector | [1](tables/ciscoumbrellacloudfirewall-cl.md) | [3](tables/ciscoumbrellacloudfirewall-cl.md) | Analytics, Hunting, Workbooks |
-| [CiscoUmbrellaDLP_CL](tables/ciscoumbrelladlp-cl.md) 📖 | Connector | [1](tables/ciscoumbrelladlp-cl.md) | [3](tables/ciscoumbrelladlp-cl.md) | Analytics, Hunting, Workbooks |
-| [CiscoUmbrellaDNS_CL](tables/ciscoumbrelladns-cl.md) 📖 | Connector | [1](tables/ciscoumbrelladns-cl.md) | [3](tables/ciscoumbrelladns-cl.md) | Analytics, Hunting, Workbooks |
-| [CiscoUmbrellaFileEvent_CL](tables/ciscoumbrellafileevent-cl.md) 📖 | Connector | [1](tables/ciscoumbrellafileevent-cl.md) | [3](tables/ciscoumbrellafileevent-cl.md) | Analytics, Hunting, Workbooks |
-| [CiscoUmbrellaIPS_CL](tables/ciscoumbrellaips-cl.md) 📖 | Connector | [1](tables/ciscoumbrellaips-cl.md) | [3](tables/ciscoumbrellaips-cl.md) | Analytics, Hunting, Workbooks |
-| [CiscoUmbrellaRemoteAccessVPN_CL](tables/ciscoumbrellaremoteaccessvpn-cl.md) 📖 | Connector | [1](tables/ciscoumbrellaremoteaccessvpn-cl.md) | [3](tables/ciscoumbrellaremoteaccessvpn-cl.md) | Analytics, Hunting, Workbooks |
-| [CiscoUmbrellaWebTraffic_CL](tables/ciscoumbrellawebtraffic-cl.md) 📖 | Connector | [1](tables/ciscoumbrellawebtraffic-cl.md) | [3](tables/ciscoumbrellawebtraffic-cl.md) | Analytics, Hunting, Workbooks |
-| [CiscoUmbrellaZeroTrustAccess_CL](tables/ciscoumbrellazerotrustaccess-cl.md) 📖 | Connector | [1](tables/ciscoumbrellazerotrustaccess-cl.md) | [3](tables/ciscoumbrellazerotrustaccess-cl.md) | Analytics, Hunting, Workbooks |
-| [CiscoUmbrellaZeroTrustAccessFlow_CL](tables/ciscoumbrellazerotrustaccessflow-cl.md) 📖 | Connector | [1](tables/ciscoumbrellazerotrustaccessflow-cl.md) | [3](tables/ciscoumbrellazerotrustaccessflow-cl.md) | Analytics, Hunting, Workbooks |
+| [CiscoSecureEndpoint_CL](tables/ciscosecureendpoint-cl.md) 📖 🔶 | Connector | [1](tables/ciscosecureendpoint-cl.md) | [1](tables/ciscosecureendpoint-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [CiscoSecureEndpointAuditLogsV2_CL](tables/ciscosecureendpointauditlogsv2-cl.md) 📖 | Connector | [1](tables/ciscosecureendpointauditlogsv2-cl.md) | [1](tables/ciscosecureendpointauditlogsv2-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [CiscoSecureEndpointEventsV2_CL](tables/ciscosecureendpointeventsv2-cl.md) 📖 | Connector | [1](tables/ciscosecureendpointeventsv2-cl.md) | [1](tables/ciscosecureendpointeventsv2-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [CiscoUmbrellaAdminAudit_CL](tables/ciscoumbrellaadminaudit-cl.md) 📖 | Connector | [1](tables/ciscoumbrellaadminaudit-cl.md) | [3](tables/ciscoumbrellaadminaudit-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [CiscoUmbrellaCloudFirewall_CL](tables/ciscoumbrellacloudfirewall-cl.md) 📖 | Connector | [1](tables/ciscoumbrellacloudfirewall-cl.md) | [3](tables/ciscoumbrellacloudfirewall-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [CiscoUmbrellaDLP_CL](tables/ciscoumbrelladlp-cl.md) 📖 | Connector | [1](tables/ciscoumbrelladlp-cl.md) | [3](tables/ciscoumbrelladlp-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [CiscoUmbrellaDNS_CL](tables/ciscoumbrelladns-cl.md) 📖 | Connector | [1](tables/ciscoumbrelladns-cl.md) | [3](tables/ciscoumbrelladns-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [CiscoUmbrellaFileEvent_CL](tables/ciscoumbrellafileevent-cl.md) 📖 | Connector | [1](tables/ciscoumbrellafileevent-cl.md) | [3](tables/ciscoumbrellafileevent-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [CiscoUmbrellaIPS_CL](tables/ciscoumbrellaips-cl.md) 📖 | Connector | [1](tables/ciscoumbrellaips-cl.md) | [3](tables/ciscoumbrellaips-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [CiscoUmbrellaRemoteAccessVPN_CL](tables/ciscoumbrellaremoteaccessvpn-cl.md) 📖 | Connector | [1](tables/ciscoumbrellaremoteaccessvpn-cl.md) | [3](tables/ciscoumbrellaremoteaccessvpn-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [CiscoUmbrellaWebTraffic_CL](tables/ciscoumbrellawebtraffic-cl.md) 📖 | Connector | [1](tables/ciscoumbrellawebtraffic-cl.md) | [3](tables/ciscoumbrellawebtraffic-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [CiscoUmbrellaZeroTrustAccess_CL](tables/ciscoumbrellazerotrustaccess-cl.md) 📖 | Connector | [1](tables/ciscoumbrellazerotrustaccess-cl.md) | [3](tables/ciscoumbrellazerotrustaccess-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [CiscoUmbrellaZeroTrustAccessFlow_CL](tables/ciscoumbrellazerotrustaccessflow-cl.md) 📖 | Connector | [1](tables/ciscoumbrellazerotrustaccessflow-cl.md) | [3](tables/ciscoumbrellazerotrustaccessflow-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [CitrixAnalytics_CVAD_Events_V1_CL](tables/citrixanalytics-cvad-events-v1-cl.md) 📖 | Connector | [1](tables/citrixanalytics-cvad-events-v1-cl.md) | [1](tables/citrixanalytics-cvad-events-v1-cl.md) | Workbooks |
 | [CitrixAnalytics_indicatorEventDetails_CL](tables/citrixanalytics-indicatoreventdetails-cl.md) 📖 🔶 | Connector | [1](tables/citrixanalytics-indicatoreventdetails-cl.md) | [1](tables/citrixanalytics-indicatoreventdetails-cl.md) | Workbooks |
 | [CitrixAnalytics_indicatorEventDetails_V1_CL](tables/citrixanalytics-indicatoreventdetails-v1-cl.md) 📖 | Connector | [1](tables/citrixanalytics-indicatoreventdetails-v1-cl.md) | [1](tables/citrixanalytics-indicatoreventdetails-v1-cl.md) | Workbooks |
@@ -634,7 +634,7 @@ Browse tables alphabetically:
 | [CitrixDaaSConfigOps_CL](tables/citrixdaasconfigops-cl.md) 📖 | Connector | [1](tables/citrixdaasconfigops-cl.md) | [1](tables/citrixdaasconfigops-cl.md) | - |
 | [CitrixDaaSSessions_CL](tables/citrixdaassessions-cl.md) 📖 | Connector | [1](tables/citrixdaassessions-cl.md) | [1](tables/citrixdaassessions-cl.md) | - |
 | [Cloud_Integrated_CL](tables/cloud-integrated-cl.md) 📖 | Connector | [1](tables/cloud-integrated-cl.md) | [1](tables/cloud-integrated-cl.md) | Workbooks |
-| [CloudAppEvents](tables/cloudappevents.md) 📖 | Connector | [7](tables/cloudappevents.md) | [1](tables/cloudappevents.md) | Analytics, Hunting, Workbooks |
+| [CloudAppEvents](tables/cloudappevents.md) 📖 | Connector | [8](tables/cloudappevents.md) | [1](tables/cloudappevents.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [CloudAuditEvents](tables/cloudauditevents.md) 📖 | Content | [1](tables/cloudauditevents.md) | - | Hunting, Workbooks |
 | [CloudDnsEvents](tables/clouddnsevents.md) 📖 | Docs | - | - | - |
 | [Cloudflare_CL](tables/cloudflare-cl.md) 📖 🔶 | Connector | [2](tables/cloudflare-cl.md) | [1](tables/cloudflare-cl.md) | Analytics, Hunting, Workbooks |
@@ -649,15 +649,15 @@ Browse tables alphabetically:
 | [Cofense_Triage_failed_indicators_CL](tables/cofense-triage-failed-indicators-cl.md) 📖 🔶 | Connector | [1](tables/cofense-triage-failed-indicators-cl.md) | [1](tables/cofense-triage-failed-indicators-cl.md) | - |
 | [CognniIncidents_CL](tables/cognniincidents-cl.md) 📖 🔶 | Connector | [1](tables/cognniincidents-cl.md) | [1](tables/cognniincidents-cl.md) | Analytics, Workbooks |
 | [Cohesity_CL](tables/cohesity-cl.md) 📖 | Connector | [1](tables/cohesity-cl.md) | [1](tables/cohesity-cl.md) | - |
-| [CommonSecurityLog](tables/commonsecuritylog.md) 📖 ➕ | Connector | [92](tables/commonsecuritylog.md) | [116](tables/commonsecuritylog.md) | Analytics (2), Hunting, Playbooks, Workbooks |
+| [CommonSecurityLog](tables/commonsecuritylog.md) 📖 ➕ | Connector | [92](tables/commonsecuritylog.md) | [116](tables/commonsecuritylog.md) | Analytics (2), Hunting, Playbooks, Workbooks (2), custom_detection |
 | [Communication_Data_CL](tables/communication-data-cl.md) 📖 🔶 | Content | [1](tables/communication-data-cl.md) | - | Workbooks |
 | [CommunicationComplianceActivity](tables/communicationcomplianceactivity.md) 📖 | Docs | - | - | - |
 | [CommvaultAlerts_CL](tables/commvaultalerts-cl.md) 📖 | Connector | [1](tables/commvaultalerts-cl.md) | [1](tables/commvaultalerts-cl.md) | - |
 | [CommvaultAlertsCCF_CL](tables/commvaultalertsccf-cl.md) 📖 | Connector | [1](tables/commvaultalertsccf-cl.md) | [1](tables/commvaultalertsccf-cl.md) | Analytics |
 | [ComputerGroup](tables/computergroup.md) 📖 | Docs | - | - | - |
 | [ConfidentialWatchlist](tables/confidentialwatchlist.md) 📖 | Docs | - | - | - |
-| [ConfigurationChange](tables/configurationchange.md) 📖 | Content | [3](tables/configurationchange.md) | - | Workbooks |
-| [ConfigurationData](tables/configurationdata.md) 📖 | Content | [2](tables/configurationdata.md) | - | Workbooks |
+| [ConfigurationChange](tables/configurationchange.md) 📖 | Content | [3](tables/configurationchange.md) | - | Workbooks (2) |
+| [ConfigurationData](tables/configurationdata.md) 📖 | Content | [2](tables/configurationdata.md) | - | Workbooks (2) |
 | [Confluence_Audit_CL](tables/confluence-audit-cl.md) 📖 | Connector | [1](tables/confluence-audit-cl.md) | [1](tables/confluence-audit-cl.md) | - |
 | [Confluence_Audit_v2_CL](tables/confluence-audit-v2-cl.md) 📖 | Schema | - | - | - |
 | [ConfluenceAuditLogs](tables/confluenceauditlogs.md) | Docs | - | - | - |
@@ -681,8 +681,8 @@ Browse tables alphabetically:
 | [ContrastADRAttackEvents_CL](tables/contrastadrattackevents-cl.md) 📖 | Connector | [1](tables/contrastadrattackevents-cl.md) | [1](tables/contrastadrattackevents-cl.md) | Analytics, Workbooks |
 | [ContrastADRIncident_CL](tables/contrastadrincident-cl.md) 🔶 | Connector | [1](tables/contrastadrincident-cl.md) | [1](tables/contrastadrincident-cl.md) | - |
 | [ContrastADRIncidents_CL](tables/contrastadrincidents-cl.md) 📖 | Connector | [1](tables/contrastadrincidents-cl.md) | [1](tables/contrastadrincidents-cl.md) | Analytics |
-| [CopilotActivity](tables/copilotactivity.md) 📖 | Connector | [2](tables/copilotactivity.md) | [1](tables/copilotactivity.md) | Analytics, Hunting, Workbooks |
-| [CoreAzureBackup](tables/coreazurebackup.md) 📖 | Content | [1](tables/coreazurebackup.md) | - | Analytics |
+| [CopilotActivity](tables/copilotactivity.md) 📖 | Connector | [2](tables/copilotactivity.md) | [1](tables/copilotactivity.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [CoreAzureBackup](tables/coreazurebackup.md) 📖 | Content | [1](tables/coreazurebackup.md) | - | Analytics, custom_detection |
 | [Corelight_CL](tables/corelight-cl.md) 📖 | Schema | - | - | - |
 | [Corelight_v2_anomaly_CL](tables/corelight-v2-anomaly-cl.md) 📖 | Schema | - | - | - |
 | [Corelight_v2_asset_classification_CL](tables/corelight-v2-asset-classification-cl.md) 📖 | Schema | - | - | - |
@@ -1086,7 +1086,7 @@ Browse tables alphabetically:
 | [CrowdStrikeVulnerabilities](tables/crowdstrikevulnerabilities.md) 📖 | Docs | - | - | - |
 | [CrowdStrikeVulnerabilitiesV2_CL](tables/crowdstrikevulnerabilitiesv2-cl.md) 📖 | Connector | [1](tables/crowdstrikevulnerabilitiesv2-cl.md) | [1](tables/crowdstrikevulnerabilitiesv2-cl.md) | - |
 | [CSEEvents_CL](tables/cseevents-cl.md) 📖 | Connector | [1](tables/cseevents-cl.md) | [1](tables/cseevents-cl.md) | Analytics, Hunting, Workbooks |
-| [CyberArk_AuditEvents_CL](tables/cyberark-auditevents-cl.md) 📖 | Connector | [1](tables/cyberark-auditevents-cl.md) | [2](tables/cyberark-auditevents-cl.md) | Analytics |
+| [CyberArk_AuditEvents_CL](tables/cyberark-auditevents-cl.md) 📖 | Connector | [1](tables/cyberark-auditevents-cl.md) | [2](tables/cyberark-auditevents-cl.md) | Analytics, custom_detection |
 | [CyberArkEPM_CL](tables/cyberarkepm-cl.md) 📖 | Schema | - | - | - |
 | [CyberArkEPM_Events_CL](tables/cyberarkepm-events-cl.md) 📖 | Connector | [1](tables/cyberarkepm-events-cl.md) | [2](tables/cyberarkepm-events-cl.md) | Analytics, Hunting, Workbooks |
 | [CybereinforceCTE_CL](tables/cybereinforcecte-cl.md) 📖 | Connector | [1](tables/cybereinforcecte-cl.md) | [1](tables/cybereinforcecte-cl.md) | Analytics, Workbooks |
@@ -1228,7 +1228,7 @@ Browse tables alphabetically:
 | [DataSetOutput](tables/datasetoutput.md) 📖 | Docs | - | - | - |
 | [DataSetRuns](tables/datasetruns.md) 📖 | Docs | - | - | - |
 | [DataTransferOperations](tables/datatransferoperations.md) 📖 | Docs | - | - | - |
-| [DataverseActivity](tables/dataverseactivity.md) 📖 ➕ | Connector | [1](tables/dataverseactivity.md) | [1](tables/dataverseactivity.md) | Analytics, Hunting, Workbooks |
+| [DataverseActivity](tables/dataverseactivity.md) 📖 ➕ | Connector | [1](tables/dataverseactivity.md) | [1](tables/dataverseactivity.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [datawizaserveraccess_CL](tables/datawizaserveraccess-cl.md) 📖 🔶 | Connector | [1](tables/datawizaserveraccess-cl.md) | [1](tables/datawizaserveraccess-cl.md) | Analytics, Workbooks |
 | [DCRLogErrors](tables/dcrlogerrors.md) 📖 | Docs | - | - | - |
 | [DCRLogTroubleshooting](tables/dcrlogtroubleshooting.md) 📖 | Docs | - | - | - |
@@ -1270,19 +1270,19 @@ Browse tables alphabetically:
 | [DeviceCustomRegistryEvents](tables/devicecustomregistryevents.md) 📖 | Docs | - | - | - |
 | [DeviceCustomScriptEvents](tables/devicecustomscriptevents.md) 📖 | Docs | - | - | - |
 | [DeviceEtw](tables/deviceetw.md) 📖 | Docs | - | - | - |
-| [DeviceEvents](tables/deviceevents.md) 📖 | Connector | [11](tables/deviceevents.md) | [1](tables/deviceevents.md) | Analytics, Hunting, Workbooks |
-| [DeviceFileCertificateInfo](tables/devicefilecertificateinfo.md) 📖 | Connector | [2](tables/devicefilecertificateinfo.md) | [1](tables/devicefilecertificateinfo.md) | Hunting, Workbooks |
-| [DeviceFileEvents](tables/devicefileevents.md) 📖 | Connector | [20](tables/devicefileevents.md) | [1](tables/devicefileevents.md) | Analytics, Hunting, Playbooks, Workbooks |
+| [DeviceEvents](tables/deviceevents.md) 📖 | Connector | [11](tables/deviceevents.md) | [1](tables/deviceevents.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [DeviceFileCertificateInfo](tables/devicefilecertificateinfo.md) 📖 | Connector | [2](tables/devicefilecertificateinfo.md) | [1](tables/devicefilecertificateinfo.md) | Hunting, Workbooks (2) |
+| [DeviceFileEvents](tables/devicefileevents.md) 📖 | Connector | [20](tables/devicefileevents.md) | [1](tables/devicefileevents.md) | Analytics, Hunting, Playbooks, Workbooks (2), custom_detection |
 | [DeviceHardwareHealth](tables/devicehardwarehealth.md) 📖 | Docs | - | - | - |
 | [DeviceHealth](tables/devicehealth.md) 📖 | Docs | - | - | - |
 | [DeviceHeartbeat](tables/deviceheartbeat.md) 📖 | Docs | - | - | - |
-| [DeviceImageLoadEvents](tables/deviceimageloadevents.md) 📖 | Connector | [4](tables/deviceimageloadevents.md) | [1](tables/deviceimageloadevents.md) | Analytics, Hunting, Workbooks |
-| [DeviceInfo](tables/deviceinfo.md) 📖 | Connector | [7](tables/deviceinfo.md) | [1](tables/deviceinfo.md) | Analytics, Hunting, Workbooks |
-| [DeviceLogonEvents](tables/devicelogonevents.md) 📖 | Connector | [5](tables/devicelogonevents.md) | [1](tables/devicelogonevents.md) | Analytics, Hunting, Workbooks |
-| [DeviceNetworkEvents](tables/devicenetworkevents.md) 📖 | Connector | [16](tables/devicenetworkevents.md) | [1](tables/devicenetworkevents.md) | Analytics, Hunting, Workbooks |
-| [DeviceNetworkInfo](tables/devicenetworkinfo.md) 📖 | Connector | [4](tables/devicenetworkinfo.md) | [1](tables/devicenetworkinfo.md) | Analytics, Hunting, Workbooks |
-| [DeviceProcessEvents](tables/deviceprocessevents.md) 📖 | Connector | [16](tables/deviceprocessevents.md) | [1](tables/deviceprocessevents.md) | Analytics, Hunting, Workbooks |
-| [DeviceRegistryEvents](tables/deviceregistryevents.md) 📖 | Connector | [5](tables/deviceregistryevents.md) | [1](tables/deviceregistryevents.md) | Analytics, Hunting, Workbooks |
+| [DeviceImageLoadEvents](tables/deviceimageloadevents.md) 📖 | Connector | [4](tables/deviceimageloadevents.md) | [1](tables/deviceimageloadevents.md) | Analytics, Hunting, Workbooks (2) |
+| [DeviceInfo](tables/deviceinfo.md) 📖 | Connector | [7](tables/deviceinfo.md) | [1](tables/deviceinfo.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [DeviceLogonEvents](tables/devicelogonevents.md) 📖 | Connector | [5](tables/devicelogonevents.md) | [1](tables/devicelogonevents.md) | Analytics, Hunting, Workbooks (2) |
+| [DeviceNetworkEvents](tables/devicenetworkevents.md) 📖 | Connector | [16](tables/devicenetworkevents.md) | [1](tables/devicenetworkevents.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [DeviceNetworkInfo](tables/devicenetworkinfo.md) 📖 | Connector | [4](tables/devicenetworkinfo.md) | [1](tables/devicenetworkinfo.md) | Analytics, Hunting, Workbooks (2) |
+| [DeviceProcessEvents](tables/deviceprocessevents.md) 📖 | Connector | [16](tables/deviceprocessevents.md) | [1](tables/deviceprocessevents.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [DeviceRegistryEvents](tables/deviceregistryevents.md) 📖 | Connector | [5](tables/deviceregistryevents.md) | [1](tables/deviceregistryevents.md) | Analytics, Hunting, Workbooks (2) |
 | [DeviceSkypeHeartbeat](tables/deviceskypeheartbeat.md) 📖 | Docs | - | - | - |
 | [DeviceSkypeSignIn](tables/deviceskypesignin.md) 📖 | Docs | - | - | - |
 | [DeviceTvmBrowserExtensions](tables/devicetvmbrowserextensions.md) 📖 | Docs | - | - | - |
@@ -1291,7 +1291,7 @@ Browse tables alphabetically:
 | [DeviceTvmHardwareFirmware](tables/devicetvmhardwarefirmware.md) 📖 | Docs | - | - | - |
 | [DeviceTvmInfoGathering](tables/devicetvminfogathering.md) 📖 | Content | - | - | Hunting |
 | [DeviceTvmInfoGatheringKB](tables/devicetvminfogatheringkb.md) 📖 | Docs | - | - | - |
-| [DeviceTvmSecureConfigurationAssessment](tables/devicetvmsecureconfigurationassessment.md) 📖 | Content | [3](tables/devicetvmsecureconfigurationassessment.md) | - | Hunting, Workbooks |
+| [DeviceTvmSecureConfigurationAssessment](tables/devicetvmsecureconfigurationassessment.md) 📖 | Content | [3](tables/devicetvmsecureconfigurationassessment.md) | - | Hunting, Workbooks (2) |
 | [DeviceTvmSecureConfigurationAssessmentKB](tables/devicetvmsecureconfigurationassessmentkb.md) 📖 | Docs | - | - | - |
 | [DeviceTvmSoftwareEvidenceBeta](tables/devicetvmsoftwareevidencebeta.md) 📖 | Docs | - | - | - |
 | [DeviceTvmSoftwareInventory](tables/devicetvmsoftwareinventory.md) 📖 | Content | [1](tables/devicetvmsoftwareinventory.md) | - | Hunting |
@@ -1311,12 +1311,12 @@ Browse tables alphabetically:
 | [DiscoverySupercomputerAuditLogs](tables/discoverysupercomputerauditlogs.md) 📖 | Docs | - | - | - |
 | [DiscoveryWorkspaceAuditLogs](tables/discoveryworkspaceauditlogs.md) 📖 | Docs | - | - | - |
 | [DisruptionAndResponseEvents](tables/disruptionandresponseevents.md) 📖 | Docs | - | - | - |
-| [DNS_Summarized_Logs_ip_CL](tables/dns-summarized-logs-ip-cl.md) 📖 🔶 | Content | [1](tables/dns-summarized-logs-ip-cl.md) | - | Analytics, Hunting, Playbooks, Workbooks |
-| [DNS_Summarized_Logs_ipV1_CL](tables/dns-summarized-logs-ipv1-cl.md) 📖 🔶 | Content | [1](tables/dns-summarized-logs-ipv1-cl.md) | - | Analytics, Hunting, Playbooks, Workbooks |
-| [DNS_Summarized_Logs_sourceInfo_CL](tables/dns-summarized-logs-sourceinfo-cl.md) 📖 🔶 | Content | [1](tables/dns-summarized-logs-sourceinfo-cl.md) | - | Analytics, Hunting, Playbooks, Workbooks |
-| [DNS_Summarized_Logs_sourceInfoV1_CL](tables/dns-summarized-logs-sourceinfov1-cl.md) 📖 🔶 | Content | [1](tables/dns-summarized-logs-sourceinfov1-cl.md) | - | Analytics, Hunting, Playbooks, Workbooks |
+| [DNS_Summarized_Logs_ip_CL](tables/dns-summarized-logs-ip-cl.md) 📖 🔶 | Content | [1](tables/dns-summarized-logs-ip-cl.md) | - | Analytics, Hunting, Playbooks, Workbooks (2), custom_detection |
+| [DNS_Summarized_Logs_ipV1_CL](tables/dns-summarized-logs-ipv1-cl.md) 📖 🔶 | Content | [1](tables/dns-summarized-logs-ipv1-cl.md) | - | Analytics, Hunting, Playbooks, Workbooks (2), custom_detection |
+| [DNS_Summarized_Logs_sourceInfo_CL](tables/dns-summarized-logs-sourceinfo-cl.md) 📖 🔶 | Content | [1](tables/dns-summarized-logs-sourceinfo-cl.md) | - | Analytics, Hunting, Playbooks, Workbooks (2), custom_detection |
+| [DNS_Summarized_Logs_sourceInfoV1_CL](tables/dns-summarized-logs-sourceinfov1-cl.md) 📖 🔶 | Content | [1](tables/dns-summarized-logs-sourceinfov1-cl.md) | - | Analytics, Hunting, Playbooks, Workbooks (2), custom_detection |
 | [DnsAuditEvents](tables/dnsauditevents.md) 📖 | Docs | - | - | - |
-| [DnsEvents](tables/dnsevents.md) 📖 | Connector | [16](tables/dnsevents.md) | [1](tables/dnsevents.md) | Analytics, Hunting, Workbooks |
+| [DnsEvents](tables/dnsevents.md) 📖 | Connector | [16](tables/dnsevents.md) | [1](tables/dnsevents.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [DnsInventory](tables/dnsinventory.md) 📖 | Connector | [1](tables/dnsinventory.md) | [1](tables/dnsinventory.md) | Workbooks |
 | [DNSQueryLogs](tables/dnsquerylogs.md) 📖 | Docs | - | - | - |
 | [Domain_Data_CL](tables/domain-data-cl.md) 📖 🔶 | Content | [1](tables/domain-data-cl.md) | - | Workbooks |
@@ -1358,7 +1358,7 @@ Browse tables alphabetically:
 | [DuoTelephony_CL](tables/duotelephony-cl.md) 📖 | Connector | [1](tables/duotelephony-cl.md) | [1](tables/duotelephony-cl.md) | Workbooks |
 | [DurableTaskSchedulerLogs](tables/durabletaskschedulerlogs.md) 📖 | Docs | - | - | - |
 | [DynamicEventCollection](tables/dynamiceventcollection.md) 📖 | Docs | - | - | - |
-| [Dynamics365Activity](tables/dynamics365activity.md) 📖 | Connector | [5](tables/dynamics365activity.md) | [1](tables/dynamics365activity.md) | Workbooks |
+| [Dynamics365Activity](tables/dynamics365activity.md) 📖 | Connector | [5](tables/dynamics365activity.md) | [1](tables/dynamics365activity.md) | Workbooks (2) |
 | [DynamicSummary](tables/dynamicsummary.md) 📖 | Docs | - | - | - |
 | [DynatraceAttacks_CL](tables/dynatraceattacks-cl.md) | Connector | [1](tables/dynatraceattacks-cl.md) | [1](tables/dynatraceattacks-cl.md) | Analytics, Workbooks |
 | [DynatraceAttacksV2_CL](tables/dynatraceattacksv2-cl.md) 📖 | Connector | [1](tables/dynatraceattacksv2-cl.md) | [2](tables/dynatraceattacksv2-cl.md) | Analytics, Workbooks |
@@ -1393,12 +1393,12 @@ Browse tables alphabetically:
 | [EgressEvents_CL](tables/egressevents-cl.md) | Connector | [1](tables/egressevents-cl.md) | [1](tables/egressevents-cl.md) | Workbooks |
 | [ElasticAgentLogs_CL](tables/elasticagentlogs-cl.md) | Connector | [1](tables/elasticagentlogs-cl.md) | [1](tables/elasticagentlogs-cl.md) | - |
 | [ElasticAgentLogsV2_CL](tables/elasticagentlogsv2-cl.md) 📖 | Connector | [1](tables/elasticagentlogsv2-cl.md) | [1](tables/elasticagentlogsv2-cl.md) | - |
-| [EmailAttachmentInfo](tables/emailattachmentinfo.md) 📖 | Connector | [5](tables/emailattachmentinfo.md) | [1](tables/emailattachmentinfo.md) | Analytics, Hunting, Workbooks |
-| [EmailEvents](tables/emailevents.md) 📖 | Connector | [14](tables/emailevents.md) | [1](tables/emailevents.md) | Analytics, Hunting, Workbooks |
-| [EmailPostDeliveryEvents](tables/emailpostdeliveryevents.md) 📖 | Connector | [1](tables/emailpostdeliveryevents.md) | [1](tables/emailpostdeliveryevents.md) | Hunting, Workbooks |
-| [EmailUrlInfo](tables/emailurlinfo.md) 📖 | Connector | [11](tables/emailurlinfo.md) | [1](tables/emailurlinfo.md) | Analytics, Hunting, Workbooks |
+| [EmailAttachmentInfo](tables/emailattachmentinfo.md) 📖 | Connector | [4](tables/emailattachmentinfo.md) | [1](tables/emailattachmentinfo.md) | Analytics, Hunting, Workbooks (2) |
+| [EmailEvents](tables/emailevents.md) 📖 | Connector | [14](tables/emailevents.md) | [1](tables/emailevents.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [EmailPostDeliveryEvents](tables/emailpostdeliveryevents.md) 📖 | Connector | [2](tables/emailpostdeliveryevents.md) | [1](tables/emailpostdeliveryevents.md) | Hunting, Workbooks (2) |
+| [EmailUrlInfo](tables/emailurlinfo.md) 📖 | Connector | [9](tables/emailurlinfo.md) | [1](tables/emailurlinfo.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [emiocintel_CL](tables/emiocintel-cl.md) | Connector | [1](tables/emiocintel-cl.md) | [1](tables/emiocintel-cl.md) | - |
-| [EnrichedMicrosoft365AuditLogs](tables/enrichedmicrosoft365auditlogs.md) 📖 | Content | [1](tables/enrichedmicrosoft365auditlogs.md) | - | Workbooks |
+| [EnrichedMicrosoft365AuditLogs](tables/enrichedmicrosoft365auditlogs.md) 📖 | Content | [1](tables/enrichedmicrosoft365auditlogs.md) | - | Workbooks (2) |
 | [Entities_Data_CCF_CL](tables/entities-data-ccf-cl.md) 📖 | Connector | [1](tables/entities-data-ccf-cl.md) | [1](tables/entities-data-ccf-cl.md) | Workbooks |
 | [Entities_Data_CL](tables/entities-data-cl.md) 📖 | Connector | [1](tables/entities-data-cl.md) | [1](tables/entities-data-cl.md) | Analytics, Workbooks |
 | [Entity_Scoring_Data_CL](tables/entity-scoring-data-cl.md) 📖 | Connector | [1](tables/entity-scoring-data-cl.md) | [1](tables/entity-scoring-data-cl.md) | Workbooks |
@@ -1408,12 +1408,12 @@ Browse tables alphabetically:
 | [eset_CL](tables/eset-cl.md) 📖 🔶 | Connector | [1](tables/eset-cl.md) | [1](tables/eset-cl.md) | Analytics, Workbooks |
 | [ESETInspect_CL](tables/esetinspect-cl.md) 📖 🔶 | Connector | [1](tables/esetinspect-cl.md) | [1](tables/esetinspect-cl.md) | - |
 | [ESETInspectV2_CL](tables/esetinspectv2-cl.md) 📖 | Connector | [1](tables/esetinspectv2-cl.md) | [1](tables/esetinspectv2-cl.md) | - |
-| [ESIAPIExchangeOnlineConfig_CL](tables/esiapiexchangeonlineconfig-cl.md) 📖 🔶 | Connector | [2](tables/esiapiexchangeonlineconfig-cl.md) | [1](tables/esiapiexchangeonlineconfig-cl.md) | Workbooks |
+| [ESIAPIExchangeOnlineConfig_CL](tables/esiapiexchangeonlineconfig-cl.md) 📖 🔶 | Connector | [1](tables/esiapiexchangeonlineconfig-cl.md) | [1](tables/esiapiexchangeonlineconfig-cl.md) | Workbooks |
 | [ESIAPIExchangeOnPremisesConfig_CL](tables/esiapiexchangeonpremisesconfig-cl.md) 📖 🔶 | Connector | [2](tables/esiapiexchangeonpremisesconfig-cl.md) | [1](tables/esiapiexchangeonpremisesconfig-cl.md) | Workbooks |
 | [ESIExchangeConfig_CL](tables/esiexchangeconfig-cl.md) 📖 🔶 | Connector | [2](tables/esiexchangeconfig-cl.md) | [1](tables/esiexchangeconfig-cl.md) | Workbooks |
-| [ESIExchangeOnlineConfig_CL](tables/esiexchangeonlineconfig-cl.md) 📖 🔶 | Connector | [2](tables/esiexchangeonlineconfig-cl.md) | [1](tables/esiexchangeonlineconfig-cl.md) | Workbooks |
+| [ESIExchangeOnlineConfig_CL](tables/esiexchangeonlineconfig-cl.md) 📖 🔶 | Connector | [1](tables/esiexchangeonlineconfig-cl.md) | [1](tables/esiexchangeonlineconfig-cl.md) | Workbooks |
 | [ETWEvent](tables/etwevent.md) 📖 | Docs | - | - | - |
-| [Event](tables/event.md) 📖 | Connector | [22](tables/event.md) | [4](tables/event.md) | Analytics, Hunting, Workbooks |
+| [Event](tables/event.md) 📖 | Connector | [21](tables/event.md) | [4](tables/event.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [eventsapplicationdata_CL](tables/eventsapplicationdata-cl.md) 📖 🔶 | Connector | [1](tables/eventsapplicationdata-cl.md) | [1](tables/eventsapplicationdata-cl.md) | Workbooks |
 | [eventsauditdata_CL](tables/eventsauditdata-cl.md) 📖 🔶 | Connector | [1](tables/eventsauditdata-cl.md) | [1](tables/eventsauditdata-cl.md) | - |
 | [eventsconnectiondata_CL](tables/eventsconnectiondata-cl.md) 📖 🔶 | Connector | [1](tables/eventsconnectiondata-cl.md) | [1](tables/eventsconnectiondata-cl.md) | - |
@@ -1442,10 +1442,10 @@ Browse tables alphabetically:
 | [FCRisks_CL](tables/fcrisks-cl.md) 📖 | Connector | [1](tables/fcrisks-cl.md) | [1](tables/fcrisks-cl.md) | - |
 | [feedly_indicators_CL](tables/feedly-indicators-cl.md) 📖 | Schema | - | - | - |
 | [FieldEffectAROAlerts_CL](tables/fieldeffectaroalerts-cl.md) 📖 | Connector | [1](tables/fieldeffectaroalerts-cl.md) | [1](tables/fieldeffectaroalerts-cl.md) | Analytics |
-| [FileMaliciousContentInfo](tables/filemaliciouscontentinfo.md) 📖 | Content | [1](tables/filemaliciouscontentinfo.md) | - | Hunting, Workbooks |
+| [FileMaliciousContentInfo](tables/filemaliciouscontentinfo.md) 📖 | Content | [2](tables/filemaliciouscontentinfo.md) | - | Hunting, Workbooks (2) |
 | [FilewallExchange_CL](tables/filewallexchange-cl.md) 📖 | Connector | [1](tables/filewallexchange-cl.md) | [1](tables/filewallexchange-cl.md) | Analytics, Hunting, Workbooks |
 | [FilewallFile_CL](tables/filewallfile-cl.md) 📖 | Connector | [1](tables/filewallfile-cl.md) | [1](tables/filewallfile-cl.md) | Analytics, Workbooks |
-| [FinanceOperationsActivity_CL](tables/financeoperationsactivity-cl.md) 📖 | Connector | [1](tables/financeoperationsactivity-cl.md) | [1](tables/financeoperationsactivity-cl.md) | Analytics |
+| [FinanceOperationsActivity_CL](tables/financeoperationsactivity-cl.md) 📖 | Connector | [1](tables/financeoperationsactivity-cl.md) | [1](tables/financeoperationsactivity-cl.md) | Analytics, custom_detection |
 | [Fingerprints_Data_CL](tables/fingerprints-data-cl.md) 📖 🔶 | Content | [1](tables/fingerprints-data-cl.md) | - | Workbooks |
 | [Firework_CL](tables/firework-cl.md) 📖 | Schema | - | - | - |
 | [FireworkV2_CL](tables/fireworkv2-cl.md) 📖 | Connector | [1](tables/fireworkv2-cl.md) | [1](tables/fireworkv2-cl.md) | Analytics, Workbooks |
@@ -1475,19 +1475,19 @@ Browse tables alphabetically:
 | [GCIncidents_CL](tables/gcincidents-cl.md) | Content | [1](tables/gcincidents-cl.md) | - | Playbooks |
 | [GCP_CDNV2_CL](tables/gcp-cdnv2-cl.md) 📖 | Schema | - | - | - |
 | [GCP_CLOUDIDSV2_CL](tables/gcp-cloudidsv2-cl.md) 📖 | Schema | - | - | - |
-| [GCP_DNS_CL](tables/gcp-dns-cl.md) 📖 🔶 | Connector | [1](tables/gcp-dns-cl.md) | [1](tables/gcp-dns-cl.md) | Analytics, Hunting, Workbooks |
-| [GCP_IAM_CL](tables/gcp-iam-cl.md) 📖 🔶 | Connector | [6](tables/gcp-iam-cl.md) | [1](tables/gcp-iam-cl.md) | Analytics, Hunting, Workbooks |
+| [GCP_DNS_CL](tables/gcp-dns-cl.md) 📖 🔶 | Connector | [1](tables/gcp-dns-cl.md) | [1](tables/gcp-dns-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [GCP_IAM_CL](tables/gcp-iam-cl.md) 📖 🔶 | Connector | [6](tables/gcp-iam-cl.md) | [1](tables/gcp-iam-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [GCP_MONITORING_CL](tables/gcp-monitoring-cl.md) 📖 🔶 | Connector | [1](tables/gcp-monitoring-cl.md) | [1](tables/gcp-monitoring-cl.md) | - |
 | [GCP_MONITORINGV2_CL](tables/gcp-monitoringv2-cl.md) 📖 | Schema | - | - | - |
 | [GCPApigee](tables/gcpapigee.md) 📖 | Connector | [1](tables/gcpapigee.md) | [1](tables/gcpapigee.md) | - |
-| [GCPAuditLogs](tables/gcpauditlogs.md) 📖 | Connector | [2](tables/gcpauditlogs.md) | [2](tables/gcpauditlogs.md) | Analytics, Hunting, Workbooks |
+| [GCPAuditLogs](tables/gcpauditlogs.md) 📖 | Connector | [2](tables/gcpauditlogs.md) | [2](tables/gcpauditlogs.md) | Analytics, Hunting, Workbooks, custom_detection |
 | [GCPCDN](tables/gcpcdn.md) 📖 | Connector | [1](tables/gcpcdn.md) | [1](tables/gcpcdn.md) | - |
 | [GCPCloudRun](tables/gcpcloudrun.md) 📖 | Connector | [1](tables/gcpcloudrun.md) | [1](tables/gcpcloudrun.md) | - |
 | [GCPCloudSQL](tables/gcpcloudsql.md) 📖 | Connector | [1](tables/gcpcloudsql.md) | [1](tables/gcpcloudsql.md) | - |
 | [GCPComputeEngine](tables/gcpcomputeengine.md) 📖 | Connector | [1](tables/gcpcomputeengine.md) | [1](tables/gcpcomputeengine.md) | - |
-| [GCPDNS](tables/gcpdns.md) 📖 | Connector | [1](tables/gcpdns.md) | [1](tables/gcpdns.md) | Analytics, Hunting, Workbooks |
+| [GCPDNS](tables/gcpdns.md) 📖 | Connector | [1](tables/gcpdns.md) | [1](tables/gcpdns.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [GCPFirewallLogs](tables/gcpfirewalllogs.md) 📖 | Connector | [1](tables/gcpfirewalllogs.md) | [1](tables/gcpfirewalllogs.md) | - |
-| [GCPIAM](tables/gcpiam.md) 📖 | Connector | [1](tables/gcpiam.md) | [1](tables/gcpiam.md) | Analytics, Hunting |
+| [GCPIAM](tables/gcpiam.md) 📖 | Connector | [1](tables/gcpiam.md) | [1](tables/gcpiam.md) | Analytics, Hunting, custom_detection |
 | [GCPIDS](tables/gcpids.md) 📖 | Connector | [1](tables/gcpids.md) | [1](tables/gcpids.md) | - |
 | [GCPLoadBalancer](tables/gcploadbalancer.md) 📖 | Docs | - | - | - |
 | [GCPLoadBalancerLogs_CL](tables/gcploadbalancerlogs-cl.md) | Connector | [1](tables/gcploadbalancerlogs-cl.md) | [1](tables/gcploadbalancerlogs-cl.md) | - |
@@ -1498,11 +1498,11 @@ Browse tables alphabetically:
 | [GCPVPCFlow](tables/gcpvpcflow.md) 📖 | Connector | [1](tables/gcpvpcflow.md) | [1](tables/gcpvpcflow.md) | - |
 | [Gigamon_CL](tables/gigamon-cl.md) 📖 | Schema | - | - | - |
 | [GigamonV2_CL](tables/gigamonv2-cl.md) 📖 | Connector | [1](tables/gigamonv2-cl.md) | [1](tables/gigamonv2-cl.md) | Workbooks |
-| [GitHub_CL](tables/github-cl.md) | Content | [2](tables/github-cl.md) | - | Analytics, Hunting, Workbooks |
+| [GitHub_CL](tables/github-cl.md) | Content | [2](tables/github-cl.md) | - | Analytics, Hunting, Workbooks, custom_detection |
 | [GitHubAdvancedSecurityAlerts_CL](tables/githubadvancedsecurityalerts-cl.md) 📖 🔶 | Connector | [1](tables/githubadvancedsecurityalerts-cl.md) | [1](tables/githubadvancedsecurityalerts-cl.md) | Workbooks |
-| [GitHubAuditLogPolling_CL](tables/githubauditlogpolling-cl.md) | Connector | [3](tables/githubauditlogpolling-cl.md) | [1](tables/githubauditlogpolling-cl.md) | Analytics, Hunting, Workbooks |
-| [GitHubAuditLogsV2_CL](tables/githubauditlogsv2-cl.md) 📖 | Connector | [1](tables/githubauditlogsv2-cl.md) | [2](tables/githubauditlogsv2-cl.md) | Analytics, Hunting |
-| [GitHubAuditLogsV3_CL](tables/githubauditlogsv3-cl.md) 📖 | Connector | [1](tables/githubauditlogsv3-cl.md) | [2](tables/githubauditlogsv3-cl.md) | Analytics, Hunting |
+| [GitHubAuditLogPolling_CL](tables/githubauditlogpolling-cl.md) | Connector | [3](tables/githubauditlogpolling-cl.md) | [1](tables/githubauditlogpolling-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [GitHubAuditLogsV2_CL](tables/githubauditlogsv2-cl.md) 📖 | Connector | [1](tables/githubauditlogsv2-cl.md) | [2](tables/githubauditlogsv2-cl.md) | Analytics, Hunting, custom_detection |
+| [GitHubAuditLogsV3_CL](tables/githubauditlogsv3-cl.md) 📖 | Connector | [1](tables/githubauditlogsv3-cl.md) | [2](tables/githubauditlogsv3-cl.md) | Analytics, Hunting, custom_detection |
 | [GitHubRepoLogs_CL](tables/githubrepologs-cl.md) | Content | [2](tables/githubrepologs-cl.md) | - | Analytics, Hunting |
 | [githubscanaudit_CL](tables/githubscanaudit-cl.md) 📖 | Connector | [1](tables/githubscanaudit-cl.md) | [2](tables/githubscanaudit-cl.md) | Workbooks |
 | [GKEAPIServer](tables/gkeapiserver.md) 📖 | Connector | [1](tables/gkeapiserver.md) | [1](tables/gkeapiserver.md) | - |
@@ -1511,9 +1511,9 @@ Browse tables alphabetically:
 | [GKEControllerManager](tables/gkecontrollermanager.md) 📖 | Connector | [1](tables/gkecontrollermanager.md) | [1](tables/gkecontrollermanager.md) | - |
 | [GKEHPADecision](tables/gkehpadecision.md) 📖 | Connector | [1](tables/gkehpadecision.md) | [1](tables/gkehpadecision.md) | - |
 | [GKEScheduler](tables/gkescheduler.md) 📖 | Connector | [1](tables/gkescheduler.md) | [1](tables/gkescheduler.md) | - |
-| [GoogleCloudSCC](tables/googlecloudscc.md) 📖 | Connector | [1](tables/googlecloudscc.md) | [1](tables/googlecloudscc.md) | Analytics, Hunting, Workbooks |
-| [GoogleWorkspaceReports](tables/googleworkspacereports.md) 📖 | Connector | [1](tables/googleworkspacereports.md) | [2](tables/googleworkspacereports.md) | Analytics, Hunting, Workbooks |
-| [GoogleWorkspaceReports_CL](tables/googleworkspacereports-cl.md) 🔶 | Connector | [1](tables/googleworkspacereports-cl.md) | [1](tables/googleworkspacereports-cl.md) | Analytics, Hunting, Workbooks |
+| [GoogleCloudSCC](tables/googlecloudscc.md) 📖 | Connector | [1](tables/googlecloudscc.md) | [1](tables/googlecloudscc.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [GoogleWorkspaceReports](tables/googleworkspacereports.md) 📖 | Connector | [1](tables/googleworkspacereports.md) | [2](tables/googleworkspacereports.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GoogleWorkspaceReports_CL](tables/googleworkspacereports-cl.md) 🔶 | Connector | [1](tables/googleworkspacereports-cl.md) | [1](tables/googleworkspacereports-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
 | [GraphAPIAuditEvents](tables/graphapiauditevents.md) 📖 | Docs | - | - | - |
 | [GraphNotificationsActivityLogs](tables/graphnotificationsactivitylogs.md) 📖 | Docs | - | - | - |
 | [GreyNoiseIPCommunity_CL](tables/greynoiseipcommunity-cl.md) | Content | [1](tables/greynoiseipcommunity-cl.md) | - | Playbooks |
@@ -1529,27 +1529,27 @@ Browse tables alphabetically:
 | [GuardicoreEnrichingConnections_CL](tables/guardicoreenrichingconnections-cl.md) 📖 | Content | [1](tables/guardicoreenrichingconnections-cl.md) | - | Workbooks |
 | [GuardicorePolicyRules_CL](tables/guardicorepolicyrules-cl.md) 📖 | Connector | [1](tables/guardicorepolicyrules-cl.md) | [1](tables/guardicorepolicyrules-cl.md) | Workbooks |
 | [GuardicoreProcessedIncidents_CL](tables/guardicoreprocessedincidents-cl.md) 📖 | Content | [1](tables/guardicoreprocessedincidents-cl.md) | - | Workbooks |
-| [GWorkspace_ReportsAPI_access_transparency_CL](tables/gworkspace-reportsapi-access-transparency-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-access-transparency-cl.md) | [1](tables/gworkspace-reportsapi-access-transparency-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_admin_CL](tables/gworkspace-reportsapi-admin-cl.md) 📖 🔶 | Connector | [1](tables/gworkspace-reportsapi-admin-cl.md) | [1](tables/gworkspace-reportsapi-admin-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_calendar_CL](tables/gworkspace-reportsapi-calendar-cl.md) 📖 🔶 | Connector | [1](tables/gworkspace-reportsapi-calendar-cl.md) | [1](tables/gworkspace-reportsapi-calendar-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_chat_CL](tables/gworkspace-reportsapi-chat-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-chat-cl.md) | [1](tables/gworkspace-reportsapi-chat-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_chrome_CL](tables/gworkspace-reportsapi-chrome-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-chrome-cl.md) | [1](tables/gworkspace-reportsapi-chrome-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_context_aware_access_CL](tables/gworkspace-reportsapi-context-aware-access-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-context-aware-access-cl.md) | [1](tables/gworkspace-reportsapi-context-aware-access-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_data_studio_CL](tables/gworkspace-reportsapi-data-studio-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-data-studio-cl.md) | [1](tables/gworkspace-reportsapi-data-studio-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_drive_CL](tables/gworkspace-reportsapi-drive-cl.md) 📖 🔶 | Connector | [1](tables/gworkspace-reportsapi-drive-cl.md) | [1](tables/gworkspace-reportsapi-drive-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_gcp_CL](tables/gworkspace-reportsapi-gcp-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-gcp-cl.md) | [1](tables/gworkspace-reportsapi-gcp-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_gplus_CL](tables/gworkspace-reportsapi-gplus-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-gplus-cl.md) | [1](tables/gworkspace-reportsapi-gplus-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_groups_CL](tables/gworkspace-reportsapi-groups-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-groups-cl.md) | [1](tables/gworkspace-reportsapi-groups-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_groups_enterprise_CL](tables/gworkspace-reportsapi-groups-enterprise-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-groups-enterprise-cl.md) | [1](tables/gworkspace-reportsapi-groups-enterprise-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_jamboard_CL](tables/gworkspace-reportsapi-jamboard-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-jamboard-cl.md) | [1](tables/gworkspace-reportsapi-jamboard-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_keep_CL](tables/gworkspace-reportsapi-keep-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-keep-cl.md) | [1](tables/gworkspace-reportsapi-keep-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_login_CL](tables/gworkspace-reportsapi-login-cl.md) 📖 🔶 | Connector | [1](tables/gworkspace-reportsapi-login-cl.md) | [1](tables/gworkspace-reportsapi-login-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_meet_CL](tables/gworkspace-reportsapi-meet-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-meet-cl.md) | [1](tables/gworkspace-reportsapi-meet-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_mobile_CL](tables/gworkspace-reportsapi-mobile-cl.md) 📖 🔶 | Connector | [1](tables/gworkspace-reportsapi-mobile-cl.md) | [1](tables/gworkspace-reportsapi-mobile-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_rules_CL](tables/gworkspace-reportsapi-rules-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-rules-cl.md) | [1](tables/gworkspace-reportsapi-rules-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_saml_CL](tables/gworkspace-reportsapi-saml-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-saml-cl.md) | [1](tables/gworkspace-reportsapi-saml-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_token_CL](tables/gworkspace-reportsapi-token-cl.md) 📖 🔶 | Connector | [1](tables/gworkspace-reportsapi-token-cl.md) | [1](tables/gworkspace-reportsapi-token-cl.md) | Analytics, Hunting, Workbooks |
-| [GWorkspace_ReportsAPI_user_accounts_CL](tables/gworkspace-reportsapi-user-accounts-cl.md) 📖 🔶 | Connector | [1](tables/gworkspace-reportsapi-user-accounts-cl.md) | [1](tables/gworkspace-reportsapi-user-accounts-cl.md) | Analytics, Hunting, Workbooks |
+| [GWorkspace_ReportsAPI_access_transparency_CL](tables/gworkspace-reportsapi-access-transparency-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-access-transparency-cl.md) | [1](tables/gworkspace-reportsapi-access-transparency-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_admin_CL](tables/gworkspace-reportsapi-admin-cl.md) 📖 🔶 | Connector | [1](tables/gworkspace-reportsapi-admin-cl.md) | [1](tables/gworkspace-reportsapi-admin-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_calendar_CL](tables/gworkspace-reportsapi-calendar-cl.md) 📖 🔶 | Connector | [1](tables/gworkspace-reportsapi-calendar-cl.md) | [1](tables/gworkspace-reportsapi-calendar-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_chat_CL](tables/gworkspace-reportsapi-chat-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-chat-cl.md) | [1](tables/gworkspace-reportsapi-chat-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_chrome_CL](tables/gworkspace-reportsapi-chrome-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-chrome-cl.md) | [1](tables/gworkspace-reportsapi-chrome-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_context_aware_access_CL](tables/gworkspace-reportsapi-context-aware-access-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-context-aware-access-cl.md) | [1](tables/gworkspace-reportsapi-context-aware-access-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_data_studio_CL](tables/gworkspace-reportsapi-data-studio-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-data-studio-cl.md) | [1](tables/gworkspace-reportsapi-data-studio-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_drive_CL](tables/gworkspace-reportsapi-drive-cl.md) 📖 🔶 | Connector | [1](tables/gworkspace-reportsapi-drive-cl.md) | [1](tables/gworkspace-reportsapi-drive-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_gcp_CL](tables/gworkspace-reportsapi-gcp-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-gcp-cl.md) | [1](tables/gworkspace-reportsapi-gcp-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_gplus_CL](tables/gworkspace-reportsapi-gplus-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-gplus-cl.md) | [1](tables/gworkspace-reportsapi-gplus-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_groups_CL](tables/gworkspace-reportsapi-groups-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-groups-cl.md) | [1](tables/gworkspace-reportsapi-groups-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_groups_enterprise_CL](tables/gworkspace-reportsapi-groups-enterprise-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-groups-enterprise-cl.md) | [1](tables/gworkspace-reportsapi-groups-enterprise-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_jamboard_CL](tables/gworkspace-reportsapi-jamboard-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-jamboard-cl.md) | [1](tables/gworkspace-reportsapi-jamboard-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_keep_CL](tables/gworkspace-reportsapi-keep-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-keep-cl.md) | [1](tables/gworkspace-reportsapi-keep-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_login_CL](tables/gworkspace-reportsapi-login-cl.md) 📖 🔶 | Connector | [1](tables/gworkspace-reportsapi-login-cl.md) | [1](tables/gworkspace-reportsapi-login-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_meet_CL](tables/gworkspace-reportsapi-meet-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-meet-cl.md) | [1](tables/gworkspace-reportsapi-meet-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_mobile_CL](tables/gworkspace-reportsapi-mobile-cl.md) 📖 🔶 | Connector | [1](tables/gworkspace-reportsapi-mobile-cl.md) | [1](tables/gworkspace-reportsapi-mobile-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_rules_CL](tables/gworkspace-reportsapi-rules-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-rules-cl.md) | [1](tables/gworkspace-reportsapi-rules-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_saml_CL](tables/gworkspace-reportsapi-saml-cl.md) 🔶 | Connector | [1](tables/gworkspace-reportsapi-saml-cl.md) | [1](tables/gworkspace-reportsapi-saml-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_token_CL](tables/gworkspace-reportsapi-token-cl.md) 📖 🔶 | Connector | [1](tables/gworkspace-reportsapi-token-cl.md) | [1](tables/gworkspace-reportsapi-token-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [GWorkspace_ReportsAPI_user_accounts_CL](tables/gworkspace-reportsapi-user-accounts-cl.md) 📖 🔶 | Connector | [1](tables/gworkspace-reportsapi-user-accounts-cl.md) | [1](tables/gworkspace-reportsapi-user-accounts-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
 | [GzSecurityEvents_CL](tables/gzsecurityevents-cl.md) 📖 | Connector | [1](tables/gzsecurityevents-cl.md) | [1](tables/gzsecurityevents-cl.md) | - |
 
 ## H
@@ -1595,7 +1595,7 @@ Browse tables alphabetically:
 | [HDInsightStormTopologyMetrics](tables/hdinsightstormtopologymetrics.md) 📖 | Docs | - | - | - |
 | [Health_Data_CL](tables/health-data-cl.md) 📖 | Connector | [1](tables/health-data-cl.md) | [1](tables/health-data-cl.md) | Workbooks |
 | [HealthStateChangeEvent](tables/healthstatechangeevent.md) 📖 | Docs | - | - | - |
-| [Heartbeat](tables/heartbeat.md) 📖 | Connector | [12](tables/heartbeat.md) | [1](tables/heartbeat.md) | Analytics, Workbooks |
+| [Heartbeat](tables/heartbeat.md) 📖 | Connector | [12](tables/heartbeat.md) | [1](tables/heartbeat.md) | Analytics, Workbooks (2), custom_detection |
 | [HorizonDBAutovacuumStats](tables/horizondbautovacuumstats.md) 📖 | Docs | - | - | - |
 | [HorizonDBPgStatActivitySessions](tables/horizondbpgstatactivitysessions.md) 📖 | Docs | - | - | - |
 | [HorizonDBQueryStoreQueryText](tables/horizondbquerystorequerytext.md) 📖 | Docs | - | - | - |
@@ -1616,11 +1616,11 @@ Browse tables alphabetically:
 |-------|:---------------|:---------:|:----------:|:--------|
 | [Identity_Data_CL](tables/identity-data-cl.md) 📖 🔶 | Content | [1](tables/identity-data-cl.md) | - | Workbooks |
 | [IdentityAccountInfo](tables/identityaccountinfo.md) 📖 | Content | - | - | Workbooks |
-| [IdentityDirectoryEvents](tables/identitydirectoryevents.md) 📖 | Connector | [3](tables/identitydirectoryevents.md) | [1](tables/identitydirectoryevents.md) | Hunting, Workbooks |
+| [IdentityDirectoryEvents](tables/identitydirectoryevents.md) 📖 | Connector | [3](tables/identitydirectoryevents.md) | [1](tables/identitydirectoryevents.md) | Hunting, Workbooks (2) |
 | [IdentityEvents](tables/identityevents.md) 📖 | Docs | - | - | - |
-| [IdentityInfo](tables/identityinfo.md) 📖 | Content | [20](tables/identityinfo.md) | - | Analytics, Hunting, Workbooks |
-| [IdentityLogonEvents](tables/identitylogonevents.md) 📖 | Connector | [2](tables/identitylogonevents.md) | [1](tables/identitylogonevents.md) | Analytics, Hunting, Workbooks |
-| [IdentityQueryEvents](tables/identityqueryevents.md) 📖 | Connector | [1](tables/identityqueryevents.md) | [1](tables/identityqueryevents.md) | Hunting, Workbooks |
+| [IdentityInfo](tables/identityinfo.md) 📖 | Content | [20](tables/identityinfo.md) | - | Analytics, Hunting, Workbooks (2), custom_detection |
+| [IdentityLogonEvents](tables/identitylogonevents.md) 📖 | Connector | [2](tables/identitylogonevents.md) | [1](tables/identitylogonevents.md) | Analytics, Hunting, Workbooks (2) |
+| [IdentityQueryEvents](tables/identityqueryevents.md) 📖 | Connector | [1](tables/identityqueryevents.md) | [1](tables/identityqueryevents.md) | Hunting, Workbooks (2) |
 | [Illumio_Auditable_Events_CL](tables/illumio-auditable-events-cl.md) 📖 | Connector | [1](tables/illumio-auditable-events-cl.md) | [1](tables/illumio-auditable-events-cl.md) | Analytics, Workbooks |
 | [Illumio_Flow_Events_CL](tables/illumio-flow-events-cl.md) 📖 | Connector | [1](tables/illumio-flow-events-cl.md) | [1](tables/illumio-flow-events-cl.md) | Workbooks |
 | [Illumio_Workloads_Summarized_API_CL](tables/illumio-workloads-summarized-api-cl.md) 📖 | Content | [1](tables/illumio-workloads-summarized-api-cl.md) | - | Workbooks |
@@ -1644,17 +1644,17 @@ Browse tables alphabetically:
 | [InfobloxInsightComments_CL](tables/infobloxinsightcomments-cl.md) | Content | [1](tables/infobloxinsightcomments-cl.md) | - | Playbooks, Workbooks |
 | [InfobloxInsightEvents_CL](tables/infobloxinsightevents-cl.md) 📖 | Content | [2](tables/infobloxinsightevents-cl.md) | - | Playbooks, Workbooks |
 | [InfobloxInsightIndicators_CL](tables/infobloxinsightindicators-cl.md) 📖 | Content | [2](tables/infobloxinsightindicators-cl.md) | - | Playbooks, Workbooks |
-| [InformationProtectionLogs_CL](tables/informationprotectionlogs-cl.md) 📖 🔶 | Content | [5](tables/informationprotectionlogs-cl.md) | - | Analytics, Hunting, Workbooks |
+| [InformationProtectionLogs_CL](tables/informationprotectionlogs-cl.md) 📖 🔶 | Content | [5](tables/informationprotectionlogs-cl.md) | - | Analytics, Hunting, Workbooks (2), custom_detection |
 | [InfoSecAnalytics_CL](tables/infosecanalytics-cl.md) 📖 🔶 | Connector | [1](tables/infosecanalytics-cl.md) | [1](tables/infosecanalytics-cl.md) | Workbooks |
-| [InsightsMetrics](tables/insightsmetrics.md) 📖 | Content | [1](tables/insightsmetrics.md) | - | Workbooks |
+| [InsightsMetrics](tables/insightsmetrics.md) 📖 | Content | [2](tables/insightsmetrics.md) | - | Workbooks (2) |
 | [IntegrationTable_CL](tables/integrationtable-cl.md) 📖 | Connector | [1](tables/integrationtable-cl.md) | [1](tables/integrationtable-cl.md) | - |
 | [IntegrationTableIncidents_CL](tables/integrationtableincidents-cl.md) 📖 | Connector | [1](tables/integrationtableincidents-cl.md) | [1](tables/integrationtableincidents-cl.md) | - |
 | [IntegrationTableIncidentsV2_CL](tables/integrationtableincidentsv2-cl.md) 📖 | Connector | [1](tables/integrationtableincidentsv2-cl.md) | [1](tables/integrationtableincidentsv2-cl.md) | - |
 | [IntegrationTableV2_CL](tables/integrationtablev2-cl.md) 📖 | Connector | [1](tables/integrationtablev2-cl.md) | [1](tables/integrationtablev2-cl.md) | - |
-| [IntuneAuditLogs](tables/intuneauditlogs.md) 📖 | Content | [1](tables/intuneauditlogs.md) | - | Workbooks |
+| [IntuneAuditLogs](tables/intuneauditlogs.md) 📖 | Content | [1](tables/intuneauditlogs.md) | - | Workbooks (2) |
 | [IntuneDeviceComplianceOrg](tables/intunedevicecomplianceorg.md) 📖 | Content | - | - | Workbooks |
-| [IntuneDevices](tables/intunedevices.md) 📖 | Content | [2](tables/intunedevices.md) | - | Analytics, Workbooks |
-| [IntuneOperationalLogs](tables/intuneoperationallogs.md) 📖 | Content | [1](tables/intuneoperationallogs.md) | - | Workbooks |
+| [IntuneDevices](tables/intunedevices.md) 📖 | Content | [2](tables/intunedevices.md) | - | Analytics, Workbooks (2) |
+| [IntuneOperationalLogs](tables/intuneoperationallogs.md) 📖 | Content | [1](tables/intuneoperationallogs.md) | - | Workbooks (2) |
 | [iocsent_CL](tables/iocsent-cl.md) | Connector | [1](tables/iocsent-cl.md) | [1](tables/iocsent-cl.md) | - |
 | [IP_Space_Info_CL](tables/ip-space-info-cl.md) 📖 🔶 | Content | [1](tables/ip-space-info-cl.md) | - | Workbooks |
 | [Ipinfo_Abuse_CL](tables/ipinfo-abuse-cl.md) 📖 | Connector | [1](tables/ipinfo-abuse-cl.md) | [1](tables/ipinfo-abuse-cl.md) | - |
@@ -1694,8 +1694,8 @@ Browse tables alphabetically:
 | [jamfprotectunifiedlogs_CL](tables/jamfprotectunifiedlogs-cl.md) 📖 | Connector | [1](tables/jamfprotectunifiedlogs-cl.md) | [1](tables/jamfprotectunifiedlogs-cl.md) | Analytics, Workbooks |
 | [JBossEvent_CL](tables/jbossevent-cl.md) | Connector | [1](tables/jbossevent-cl.md) | [1](tables/jbossevent-cl.md) | - |
 | [JBossLogs_CL](tables/jbosslogs-cl.md) | Connector | [1](tables/jbosslogs-cl.md) | [1](tables/jbosslogs-cl.md) | - |
-| [Jira_Audit_CL](tables/jira-audit-cl.md) 📖 🔶 | Connector | [1](tables/jira-audit-cl.md) | [1](tables/jira-audit-cl.md) | Analytics, Hunting, Workbooks |
-| [Jira_Audit_v2_CL](tables/jira-audit-v2-cl.md) 📖 | Connector | [1](tables/jira-audit-v2-cl.md) | [2](tables/jira-audit-v2-cl.md) | Analytics, Hunting, Workbooks |
+| [Jira_Audit_CL](tables/jira-audit-cl.md) 📖 🔶 | Connector | [1](tables/jira-audit-cl.md) | [1](tables/jira-audit-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [Jira_Audit_v2_CL](tables/jira-audit-v2-cl.md) 📖 | Connector | [1](tables/jira-audit-v2-cl.md) | [2](tables/jira-audit-v2-cl.md) | Analytics, Hunting, Workbooks, custom_detection |
 | [JuniperIDP_CL](tables/juniperidp-cl.md) | Connector | [2](tables/juniperidp-cl.md) | [2](tables/juniperidp-cl.md) | - |
 
 ## K
@@ -1706,10 +1706,10 @@ Browse tables alphabetically:
 | [KELA_BrandControl_Incidents_CL](tables/kela-brandcontrol-incidents-cl.md) 📖 | Connector | [1](tables/kela-brandcontrol-incidents-cl.md) | [1](tables/kela-brandcontrol-incidents-cl.md) | Analytics |
 | [KELA_IdentityGuard_Incidents_CL](tables/kela-identityguard-incidents-cl.md) 📖 | Connector | [1](tables/kela-identityguard-incidents-cl.md) | [1](tables/kela-identityguard-incidents-cl.md) | Analytics |
 | [KELA_Monitor_Incidents_CL](tables/kela-monitor-incidents-cl.md) 📖 | Connector | [1](tables/kela-monitor-incidents-cl.md) | [1](tables/kela-monitor-incidents-cl.md) | Analytics |
-| [KeyVaults](tables/keyvaults.md) 📖 | Content | [1](tables/keyvaults.md) | - | Workbooks |
+| [KeyVaults](tables/keyvaults.md) 📖 | Content | [1](tables/keyvaults.md) | - | Workbooks (2) |
 | [KnowBe4Defend_CL](tables/knowbe4defend-cl.md) 📖 🔶 | Connector | [3](tables/knowbe4defend-cl.md) | [3](tables/knowbe4defend-cl.md) | Analytics, Hunting, Workbooks |
 | [KubeEvents](tables/kubeevents.md) 📖 | Connector | [1](tables/kubeevents.md) | [1](tables/kubeevents.md) | - |
-| [KubeEvents_CL](tables/kubeevents-cl.md) | Content | [1](tables/kubeevents-cl.md) | - | Workbooks |
+| [KubeEvents_CL](tables/kubeevents-cl.md) | Content | [1](tables/kubeevents-cl.md) | - | Workbooks (2) |
 | [KubeHealth](tables/kubehealth.md) 📖 | Docs | - | - | - |
 | [KubeMonAgentEvents](tables/kubemonagentevents.md) 📖 | Docs | - | - | - |
 | [KubeNodeInventory](tables/kubenodeinventory.md) 📖 | Docs | - | - | - |
@@ -1722,7 +1722,7 @@ Browse tables alphabetically:
 | Table | Discovered Via | Solutions | Connectors | Content |
 |-------|:---------------|:---------:|:----------:|:--------|
 | [LAJobLogs](tables/lajoblogs.md) 📖 | Docs | - | - | - |
-| [LAQueryLogs](tables/laquerylogs.md) 📖 | Content | [3](tables/laquerylogs.md) | - | Analytics, Hunting, Workbooks |
+| [LAQueryLogs](tables/laquerylogs.md) 📖 | Content | [3](tables/laquerylogs.md) | - | Analytics, Hunting, Workbooks (2) |
 | [LastPassNativePoller_CL](tables/lastpassnativepoller-cl.md) 📖 🔶 | Connector | [1](tables/lastpassnativepoller-cl.md) | [1](tables/lastpassnativepoller-cl.md) | Analytics, Hunting, Workbooks |
 | [LASummaryLogs](tables/lasummarylogs.md) 📖 | Content | - | - | Workbooks |
 | [LedgerTransactionLogs](tables/ledgertransactionlogs.md) 📖 | Docs | - | - | - |
@@ -1757,8 +1757,8 @@ Browse tables alphabetically:
 | Table | Discovered Via | Solutions | Connectors | Content |
 |-------|:---------------|:---------:|:----------:|:--------|
 | [M365AuditGeneral_CL](tables/m365auditgeneral-cl.md) 📖 | Connector | [1](tables/m365auditgeneral-cl.md) | [2](tables/m365auditgeneral-cl.md) | - |
-| [M365SecureScore_CL](tables/m365securescore-cl.md) | Content | - | - | Playbooks |
-| [M365SecureScoreControls_CL](tables/m365securescorecontrols-cl.md) | Content | [1](tables/m365securescorecontrols-cl.md) | - | Playbooks, Workbooks |
+| [M365SecureScore_CL](tables/m365securescore-cl.md) | Content | [1](tables/m365securescore-cl.md) | - | Playbooks, Workbooks (2) |
+| [M365SecureScoreControls_CL](tables/m365securescorecontrols-cl.md) | Content | [1](tables/m365securescorecontrols-cl.md) | - | Playbooks, Workbooks (2) |
 | [MAApplication](tables/maapplication.md) 📖 | Docs | - | - | - |
 | [MAApplicationHealth](tables/maapplicationhealth.md) 📖 | Docs | - | - | - |
 | [MAApplicationHealthAlternativeVersions](tables/maapplicationhealthalternativeversions.md) 📖 | Docs | - | - | - |
@@ -1778,7 +1778,7 @@ Browse tables alphabetically:
 | [MailRiskEmails_CL](tables/mailriskemails-cl.md) 📖 | Schema | - | - | - |
 | [MailRiskEventEmails_CL](tables/mailriskeventemails-cl.md) 📖 | Connector | [1](tables/mailriskeventemails-cl.md) | [1](tables/mailriskeventemails-cl.md) | - |
 | [MalantaPlaybookAudit_CL](tables/malantaplaybookaudit-cl.md) 📖 | Content | [1](tables/malantaplaybookaudit-cl.md) | - | Analytics, Workbooks |
-| [Malware_Data_CL](tables/malware-data-cl.md) 📖 | Connector | [1](tables/malware-data-cl.md) | [1](tables/malware-data-cl.md) | Workbooks |
+| [Malware_Data_CL](tables/malware-data-cl.md) 📖 | Connector | [1](tables/malware-data-cl.md) | [1](tables/malware-data-cl.md) | - |
 | [Malware_data_CL](tables/malware-data-cl.md) 📖 | Schema | - | - | - |
 | [MAOfficeAddin](tables/maofficeaddin.md) 📖 | Docs | - | - | - |
 | [MAOfficeAddinHealthEventNRT](tables/maofficeaddinhealtheventnrt.md) 📖 | Docs | - | - | - |
@@ -1795,7 +1795,7 @@ Browse tables alphabetically:
 | [MAWindowsCurrencyAssessment](tables/mawindowscurrencyassessment.md) 📖 | Docs | - | - | - |
 | [MAWindowsCurrencyAssessmentDailyCounts](tables/mawindowscurrencyassessmentdailycounts.md) 📖 | Docs | - | - | - |
 | [MAWindowsDeploymentStatus](tables/mawindowsdeploymentstatus.md) 📖 | Docs | - | - | - |
-| [McasShadowItReporting](tables/mcasshadowitreporting.md) 📖 | Connector | [1](tables/mcasshadowitreporting.md) | [1](tables/mcasshadowitreporting.md) | Workbooks |
+| [McasShadowItReporting](tables/mcasshadowitreporting.md) 📖 | Connector | [1](tables/mcasshadowitreporting.md) | [1](tables/mcasshadowitreporting.md) | Workbooks (2) |
 | [MCCEventLogs](tables/mcceventlogs.md) 📖 | Docs | - | - | - |
 | [MCVPAuditLogs](tables/mcvpauditlogs.md) 📖 | Docs | - | - | - |
 | [MCVPOperationLogs](tables/mcvpoperationlogs.md) 📖 | Docs | - | - | - |
@@ -1806,25 +1806,25 @@ Browse tables alphabetically:
 | [MDCDetectionK8SApiEvents](tables/mdcdetectionk8sapievents.md) 📖 | Docs | - | - | - |
 | [MDCDetectionProcessV2Events](tables/mdcdetectionprocessv2events.md) 📖 | Docs | - | - | - |
 | [MDCFileIntegrityMonitoringEvents](tables/mdcfileintegritymonitoringevents.md) 📖 | Docs | - | - | - |
-| [MDfEExposureScore_CL](tables/mdfeexposurescore-cl.md) | Content | [1](tables/mdfeexposurescore-cl.md) | - | Playbooks, Workbooks |
-| [MDfERecommendations_CL](tables/mdferecommendations-cl.md) | Content | [1](tables/mdferecommendations-cl.md) | - | Playbooks, Workbooks |
-| [MDfESecureScore_CL](tables/mdfesecurescore-cl.md) | Content | - | - | Playbooks |
-| [MDfEVulnerabilitiesList_CL](tables/mdfevulnerabilitieslist-cl.md) | Content | [1](tables/mdfevulnerabilitieslist-cl.md) | - | Playbooks, Workbooks |
+| [MDfEExposureScore_CL](tables/mdfeexposurescore-cl.md) | Content | [1](tables/mdfeexposurescore-cl.md) | - | Playbooks, Workbooks (2) |
+| [MDfERecommendations_CL](tables/mdferecommendations-cl.md) | Content | [1](tables/mdferecommendations-cl.md) | - | Playbooks, Workbooks (2) |
+| [MDfESecureScore_CL](tables/mdfesecurescore-cl.md) | Content | [1](tables/mdfesecurescore-cl.md) | - | Playbooks, Workbooks (2) |
+| [MDfEVulnerabilitiesList_CL](tables/mdfevulnerabilitieslist-cl.md) | Content | [1](tables/mdfevulnerabilitieslist-cl.md) | - | Playbooks, Workbooks (2) |
 | [MDPResourceLog](tables/mdpresourcelog.md) 📖 | Docs | - | - | - |
 | [MenloAudit_CL](tables/menloaudit-cl.md) 📖 | Connector | [1](tables/menloaudit-cl.md) | [1](tables/menloaudit-cl.md) | - |
 | [MenloBandwidth_CL](tables/menlobandwidth-cl.md) 📖 | Connector | [1](tables/menlobandwidth-cl.md) | [1](tables/menlobandwidth-cl.md) | - |
 | [MenloWeb_CL](tables/menloweb-cl.md) 📖 | Connector | [1](tables/menloweb-cl.md) | [1](tables/menloweb-cl.md) | - |
-| [meraki_CL](tables/meraki-cl.md) 📖 | Connector | [2](tables/meraki-cl.md) | [3](tables/meraki-cl.md) | Workbooks |
+| [meraki_CL](tables/meraki-cl.md) 📖 | Connector | [2](tables/meraki-cl.md) | [3](tables/meraki-cl.md) | Workbooks (2) |
 | [MerakiConfigurationChanges_CL](tables/merakiconfigurationchanges-cl.md) | Content | [1](tables/merakiconfigurationchanges-cl.md) | - | Playbooks, Workbooks |
 | [MerakiSecurityEvents_CL](tables/merakisecurityevents-cl.md) | Content | [1](tables/merakisecurityevents-cl.md) | - | Playbooks, Workbooks |
 | [MeshControlPlane](tables/meshcontrolplane.md) 📖 | Docs | - | - | - |
 | [meshStackEventLogs_CL](tables/meshstackeventlogs-cl.md) | Connector | [1](tables/meshstackeventlogs-cl.md) | [1](tables/meshstackeventlogs-cl.md) | - |
 | [message_CL](tables/message-cl.md) 🔶 | Connector | [1](tables/message-cl.md) | [1](tables/message-cl.md) | Analytics, Hunting, Workbooks |
 | [MessageContents](tables/messagecontents.md) 📖 | Docs | - | - | - |
-| [MessageEvents](tables/messageevents.md) 📖 | Content | [1](tables/messageevents.md) | - | Hunting, Workbooks |
-| [MessagePostDeliveryEvents](tables/messagepostdeliveryevents.md) 📖 | Content | [1](tables/messagepostdeliveryevents.md) | - | Hunting, Workbooks |
+| [MessageEvents](tables/messageevents.md) 📖 | Content | [2](tables/messageevents.md) | - | Hunting, Workbooks (2) |
+| [MessagePostDeliveryEvents](tables/messagepostdeliveryevents.md) 📖 | Content | [2](tables/messagepostdeliveryevents.md) | - | Hunting, Workbooks (2) |
 | [MessageTrackingLog_CL](tables/messagetrackinglog-cl.md) 📖 🔶 | Connector | [1](tables/messagetrackinglog-cl.md) | [2](tables/messagetrackinglog-cl.md) | - |
-| [MessageUrlInfo](tables/messageurlinfo.md) 📖 | Content | [1](tables/messageurlinfo.md) | - | Hunting, Workbooks |
+| [MessageUrlInfo](tables/messageurlinfo.md) 📖 | Content | [2](tables/messageurlinfo.md) | - | Hunting, Workbooks (2) |
 | [MG365ThreatData_CL](tables/mg365threatdata-cl.md) 📖 | Connector | [1](tables/mg365threatdata-cl.md) | [1](tables/mg365threatdata-cl.md) | Hunting, Workbooks |
 | [MicrosoftAzureBastionAuditLogs](tables/microsoftazurebastionauditlogs.md) 📖 | Content | - | - | Workbooks |
 | [MicrosoftDataShareReceivedSnapshotLog](tables/microsoftdatasharereceivedsnapshotlog.md) 📖 | Docs | - | - | - |
@@ -1833,10 +1833,10 @@ Browse tables alphabetically:
 | [MicrosoftGraphActivityLogs](tables/microsoftgraphactivitylogs.md) 📖 | Content | - | - | Workbooks |
 | [MicrosoftGraphPolicyLogs](tables/microsoftgraphpolicylogs.md) 📖 | Docs | - | - | - |
 | [MicrosoftHealthcareApisAuditLogs](tables/microsofthealthcareapisauditlogs.md) 📖 | Docs | - | - | - |
-| [MicrosoftPurviewInformationProtection](tables/microsoftpurviewinformationprotection.md) 📖 | Connector | [5](tables/microsoftpurviewinformationprotection.md) | [1](tables/microsoftpurviewinformationprotection.md) | Workbooks |
+| [MicrosoftPurviewInformationProtection](tables/microsoftpurviewinformationprotection.md) 📖 | Connector | [7](tables/microsoftpurviewinformationprotection.md) | [1](tables/microsoftpurviewinformationprotection.md) | Workbooks (2) |
 | [MicrosoftServicePrincipalSignInLogs](tables/microsoftserviceprincipalsigninlogs.md) 📖 | Docs | - | - | - |
 | [MimecastAudit_CL](tables/mimecastaudit-cl.md) 📖 🔶 | Content | [1](tables/mimecastaudit-cl.md) | - | Analytics, Workbooks |
-| [MimecastDLP_CL](tables/mimecastdlp-cl.md) 📖 🔶 | Connector | [1](tables/mimecastdlp-cl.md) | [1](tables/mimecastdlp-cl.md) | Analytics |
+| [MimecastDLP_CL](tables/mimecastdlp-cl.md) 📖 🔶 | Connector | [1](tables/mimecastdlp-cl.md) | [1](tables/mimecastdlp-cl.md) | Analytics, Workbooks |
 | [MimecastEvents_CL](tables/mimecastevents-cl.md) 📖 | Connector | [2](tables/mimecastevents-cl.md) | [1](tables/mimecastevents-cl.md) | Analytics, Workbooks |
 | [MimecastHumanRisk_Attacks_CL](tables/mimecasthumanrisk-attacks-cl.md) 📖 | Connector | [1](tables/mimecasthumanrisk-attacks-cl.md) | [1](tables/mimecasthumanrisk-attacks-cl.md) | Workbooks |
 | [MimecastHumanRisk_Behaviors_CL](tables/mimecasthumanrisk-behaviors-cl.md) 📖 | Connector | [1](tables/mimecasthumanrisk-behaviors-cl.md) | [1](tables/mimecasthumanrisk-behaviors-cl.md) | Workbooks |
@@ -1914,8 +1914,8 @@ Browse tables alphabetically:
 | [NetskopeWebtxErrors_CL](tables/netskopewebtxerrors-cl.md) 📖 🔶 | Connector | [1](tables/netskopewebtxerrors-cl.md) | [1](tables/netskopewebtxerrors-cl.md) | Analytics |
 | [NetworkAccessAlerts](tables/networkaccessalerts.md) 📖 | Content | - | - | Workbooks |
 | [NetworkAccessConnectionEvents](tables/networkaccessconnectionevents.md) 📖 | Content | - | - | Workbooks |
-| [NetworkAccessGenerativeAIInsights](tables/networkaccessgenerativeaiinsights.md) 📖 | Content | [1](tables/networkaccessgenerativeaiinsights.md) | - | Workbooks |
-| [NetworkAccessTraffic](tables/networkaccesstraffic.md) 📖 | Connector | [2](tables/networkaccesstraffic.md) | [1](tables/networkaccesstraffic.md) | Analytics, Workbooks |
+| [NetworkAccessGenerativeAIInsights](tables/networkaccessgenerativeaiinsights.md) 📖 | Content | [1](tables/networkaccessgenerativeaiinsights.md) | - | Workbooks (2) |
+| [NetworkAccessTraffic](tables/networkaccesstraffic.md) 📖 | Connector | [2](tables/networkaccesstraffic.md) | [1](tables/networkaccesstraffic.md) | Analytics, Workbooks (2), custom_detection |
 | [NetworkCustomAnalytics_CL](tables/networkcustomanalytics-cl.md) 📖 🔶 | Content | [1](tables/networkcustomanalytics-cl.md) | - | Analytics, Hunting, Playbooks, Workbooks |
 | [NetworkCustomAnalytics_country_CL](tables/networkcustomanalytics-country-cl.md) 📖 🔶 | Content | [1](tables/networkcustomanalytics-country-cl.md) | - | Analytics, Hunting, Playbooks, Workbooks |
 | [NetworkCustomAnalytics_countryV1_CL](tables/networkcustomanalytics-countryv1-cl.md) 📖 🔶 | Content | [1](tables/networkcustomanalytics-countryv1-cl.md) | - | Analytics, Hunting, Playbooks, Workbooks |
@@ -1947,7 +1947,7 @@ Browse tables alphabetically:
 | [NetworkSummary_Threat_IOC_CL](tables/networksummary-threat-ioc-cl.md) | Content | [1](tables/networksummary-threat-ioc-cl.md) | - | Workbooks |
 | [NexposeInsightVMCloud_assets_CL](tables/nexposeinsightvmcloud-assets-cl.md) 📖 🔶 | Connector | [1](tables/nexposeinsightvmcloud-assets-cl.md) | [1](tables/nexposeinsightvmcloud-assets-cl.md) | - |
 | [NexposeInsightVMCloud_vulnerabilities_CL](tables/nexposeinsightvmcloud-vulnerabilities-cl.md) 📖 🔶 | Connector | [1](tables/nexposeinsightvmcloud-vulnerabilities-cl.md) | [1](tables/nexposeinsightvmcloud-vulnerabilities-cl.md) | - |
-| [NGINX_CL](tables/nginx-cl.md) 📖 | Connector | [2](tables/nginx-cl.md) | [2](tables/nginx-cl.md) | Analytics, Hunting, Workbooks |
+| [NGINX_CL](tables/nginx-cl.md) 📖 | Connector | [2](tables/nginx-cl.md) | [2](tables/nginx-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [NginxUpstreamUpdateLogs](tables/nginxupstreamupdatelogs.md) 📖 | Docs | - | - | - |
 | [NGXOperationLogs](tables/ngxoperationlogs.md) 📖 | Docs | - | - | - |
 | [NGXSecurityLogs](tables/ngxsecuritylogs.md) 📖 | Docs | - | - | - |
@@ -1980,8 +1980,8 @@ Browse tables alphabetically:
 | [OAuthAppInfo](tables/oauthappinfo.md) 📖 | Docs | - | - | - |
 | [ObsidianActivity_CL](tables/obsidianactivity-cl.md) 📖 | Connector | [1](tables/obsidianactivity-cl.md) | [1](tables/obsidianactivity-cl.md) | - |
 | [ObsidianThreat_CL](tables/obsidianthreat-cl.md) 📖 | Connector | [1](tables/obsidianthreat-cl.md) | [1](tables/obsidianthreat-cl.md) | - |
-| [OCI_Logs_CL](tables/oci-logs-cl.md) 📖 🔶 | Connector | [1](tables/oci-logs-cl.md) | [1](tables/oci-logs-cl.md) | Analytics, Hunting, Workbooks |
-| [OCI_LogsV2_CL](tables/oci-logsv2-cl.md) 📖 🔶 | Connector | [1](tables/oci-logsv2-cl.md) | [1](tables/oci-logsv2-cl.md) | Analytics, Hunting, Workbooks |
+| [OCI_Logs_CL](tables/oci-logs-cl.md) 📖 🔶 | Connector | [1](tables/oci-logs-cl.md) | [1](tables/oci-logs-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [OCI_LogsV2_CL](tables/oci-logsv2-cl.md) 📖 🔶 | Connector | [1](tables/oci-logsv2-cl.md) | [1](tables/oci-logsv2-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [ODSPFiles](tables/odspfiles.md) 📖 | Docs | - | - | - |
 | [OEPAirFlowTask](tables/oepairflowtask.md) 📖 | Docs | - | - | - |
 | [OEPAuditLogs](tables/oepauditlogs.md) 📖 | Docs | - | - | - |
@@ -1992,12 +1992,12 @@ Browse tables alphabetically:
 | [OEWExperimentAssignmentSummary](tables/oewexperimentassignmentsummary.md) 📖 | Docs | - | - | - |
 | [OEWExperimentScorecardMetricPairs](tables/oewexperimentscorecardmetricpairs.md) 📖 | Docs | - | - | - |
 | [OEWExperimentScorecards](tables/oewexperimentscorecards.md) 📖 | Docs | - | - | - |
-| [OfficeActivity](tables/officeactivity.md) 📖 | Connector | [26](tables/officeactivity.md) | [1](tables/officeactivity.md) | Analytics, Hunting, Workbooks |
-| [Okta_CL](tables/okta-cl.md) 📖 🔶 | Connector | [1](tables/okta-cl.md) | [1](tables/okta-cl.md) | Analytics, Hunting, Workbooks |
+| [OfficeActivity](tables/officeactivity.md) 📖 | Connector | [27](tables/officeactivity.md) | [1](tables/officeactivity.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [Okta_CL](tables/okta-cl.md) 📖 🔶 | Connector | [1](tables/okta-cl.md) | [1](tables/okta-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [Okta_Events_CL](tables/okta-events-cl.md) | Content | [1](tables/okta-events-cl.md) | - | Playbooks |
 | [OktaNativePoller_CL](tables/oktanativepoller-cl.md) | Connector | [1](tables/oktanativepoller-cl.md) | [1](tables/oktanativepoller-cl.md) | - |
 | [OktaSystemLogs](tables/oktasystemlogs.md) 📖 | Docs | - | - | - |
-| [OktaV2_CL](tables/oktav2-cl.md) 📖 | Connector | [1](tables/oktav2-cl.md) | [1](tables/oktav2-cl.md) | Analytics, Hunting, Workbooks |
+| [OktaV2_CL](tables/oktav2-cl.md) 📖 | Connector | [1](tables/oktav2-cl.md) | [1](tables/oktav2-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [OLPSupplyChainEntityOperations](tables/olpsupplychainentityoperations.md) 📖 | Docs | - | - | - |
 | [OLPSupplyChainEvents](tables/olpsupplychainevents.md) 📖 | Docs | - | - | - |
 | [Onapsis_Defend_CL](tables/onapsis-defend-cl.md) 📖 | Connector | [1](tables/onapsis-defend-cl.md) | [2](tables/onapsis-defend-cl.md) | - |
@@ -2015,9 +2015,9 @@ Browse tables alphabetically:
 | [Open_Ports_Data_CL](tables/open-ports-data-cl.md) 📖 🔶 | Content | [1](tables/open-ports-data-cl.md) | - | Workbooks |
 | [OpenAIAuditLogs](tables/openaiauditlogs.md) | Docs | - | - | - |
 | [OpenAIAuditLogs_CL](tables/openaiauditlogs-cl.md) 📖 | Connector | [1](tables/openaiauditlogs-cl.md) | [1](tables/openaiauditlogs-cl.md) | - |
-| [Operation](tables/operation.md) 📖 | Content | [14](tables/operation.md) | - | Analytics, Hunting, Workbooks |
+| [Operation](tables/operation.md) 📖 | Content | [7](tables/operation.md) | - | Analytics, Hunting, Workbooks (2) |
 | [OracleCloudDatabase](tables/oracleclouddatabase.md) 📖 | Docs | - | - | - |
-| [OracleWebLogicServer_CL](tables/oracleweblogicserver-cl.md) 📖 | Connector | [2](tables/oracleweblogicserver-cl.md) | [2](tables/oracleweblogicserver-cl.md) | Analytics, Hunting, Workbooks |
+| [OracleWebLogicServer_CL](tables/oracleweblogicserver-cl.md) 📖 | Connector | [2](tables/oracleweblogicserver-cl.md) | [2](tables/oracleweblogicserver-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [OrcaAlerts_CL](tables/orcaalerts-cl.md) 📖 | Connector | [1](tables/orcaalerts-cl.md) | [2](tables/orcaalerts-cl.md) | Workbooks |
 | [OTelEvents](tables/otelevents.md) 📖 | Docs | - | - | - |
 | [OTelLogs](tables/otellogs.md) 📖 | Docs | - | - | - |
@@ -2035,10 +2035,10 @@ Browse tables alphabetically:
 | [PaloAltoCortexXDR_Audit_Management_CL](tables/paloaltocortexxdr-audit-management-cl.md) 📖 | Connector | [1](tables/paloaltocortexxdr-audit-management-cl.md) | [1](tables/paloaltocortexxdr-audit-management-cl.md) | - |
 | [PaloAltoCortexXDR_Endpoints_CL](tables/paloaltocortexxdr-endpoints-cl.md) 📖 | Connector | [1](tables/paloaltocortexxdr-endpoints-cl.md) | [1](tables/paloaltocortexxdr-endpoints-cl.md) | - |
 | [PaloAltoCortexXDR_Incidents_CL](tables/paloaltocortexxdr-incidents-cl.md) 📖 | Connector | [1](tables/paloaltocortexxdr-incidents-cl.md) | [1](tables/paloaltocortexxdr-incidents-cl.md) | Analytics |
-| [PaloAltoPrismaCloudAlert_CL](tables/paloaltoprismacloudalert-cl.md) 📖 🔶 | Connector | [1](tables/paloaltoprismacloudalert-cl.md) | [1](tables/paloaltoprismacloudalert-cl.md) | Analytics, Hunting, Workbooks |
-| [PaloAltoPrismaCloudAlertV2_CL](tables/paloaltoprismacloudalertv2-cl.md) 📖 | Connector | [1](tables/paloaltoprismacloudalertv2-cl.md) | [1](tables/paloaltoprismacloudalertv2-cl.md) | Analytics, Hunting, Workbooks |
-| [PaloAltoPrismaCloudAudit_CL](tables/paloaltoprismacloudaudit-cl.md) 📖 🔶 | Connector | [1](tables/paloaltoprismacloudaudit-cl.md) | [1](tables/paloaltoprismacloudaudit-cl.md) | Analytics, Hunting, Workbooks |
-| [PaloAltoPrismaCloudAuditV2_CL](tables/paloaltoprismacloudauditv2-cl.md) 📖 | Connector | [1](tables/paloaltoprismacloudauditv2-cl.md) | [1](tables/paloaltoprismacloudauditv2-cl.md) | Analytics, Hunting, Workbooks |
+| [PaloAltoPrismaCloudAlert_CL](tables/paloaltoprismacloudalert-cl.md) 📖 🔶 | Connector | [1](tables/paloaltoprismacloudalert-cl.md) | [1](tables/paloaltoprismacloudalert-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [PaloAltoPrismaCloudAlertV2_CL](tables/paloaltoprismacloudalertv2-cl.md) 📖 | Connector | [1](tables/paloaltoprismacloudalertv2-cl.md) | [1](tables/paloaltoprismacloudalertv2-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [PaloAltoPrismaCloudAudit_CL](tables/paloaltoprismacloudaudit-cl.md) 📖 🔶 | Connector | [1](tables/paloaltoprismacloudaudit-cl.md) | [1](tables/paloaltoprismacloudaudit-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [PaloAltoPrismaCloudAuditV2_CL](tables/paloaltoprismacloudauditv2-cl.md) 📖 | Connector | [1](tables/paloaltoprismacloudauditv2-cl.md) | [1](tables/paloaltoprismacloudauditv2-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [PanoraysCompanyFindingPOC_CL](tables/panorayscompanyfindingpoc-cl.md) 📖 | Connector | [1](tables/panorayscompanyfindingpoc-cl.md) | [2](tables/panorayscompanyfindingpoc-cl.md) | - |
 | [PartnerRiskEvents](tables/partnerriskevents.md) 📖 | Connector | [1](tables/partnerriskevents.md) | [1](tables/partnerriskevents.md) | - |
 | [Pathlock_TDnR_CL](tables/pathlock-tdnr-cl.md) 📖 | Connector | [1](tables/pathlock-tdnr-cl.md) | [2](tables/pathlock-tdnr-cl.md) | Analytics |
@@ -2050,6 +2050,7 @@ Browse tables alphabetically:
 | [PerfInsightsImpactedResources](tables/perfinsightsimpactedresources.md) 📖 | Docs | - | - | - |
 | [PerfInsightsRun](tables/perfinsightsrun.md) 📖 | Docs | - | - | - |
 | [Perimeter81_CL](tables/perimeter81-cl.md) 📖 🔶 | Connector | [1](tables/perimeter81-cl.md) | [1](tables/perimeter81-cl.md) | Workbooks |
+| [Perimeter81ActivityLogsV2_CL](tables/perimeter81activitylogsv2-cl.md) 📖 | Connector | [1](tables/perimeter81activitylogsv2-cl.md) | [1](tables/perimeter81activitylogsv2-cl.md) | - |
 | [PFTitleAuditLogs](tables/pftitleauditlogs.md) 📖 | Docs | - | - | - |
 | [PGSQLAutovacuumStats](tables/pgsqlautovacuumstats.md) 📖 | Docs | - | - | - |
 | [PGSQLDbTransactionsStats](tables/pgsqldbtransactionsstats.md) 📖 | Docs | - | - | - |
@@ -2064,11 +2065,11 @@ Browse tables alphabetically:
 | [PolySwarmSandbox_CL](tables/polyswarmsandbox-cl.md) 📖 | Content | [1](tables/polyswarmsandbox-cl.md) | - | Analytics, Workbooks |
 | [PostgreSQL_CL](tables/postgresql-cl.md) 📖 | Connector | [2](tables/postgresql-cl.md) | [2](tables/postgresql-cl.md) | - |
 | [PowerAppsActivity](tables/powerappsactivity.md) 📖 | Docs | - | - | - |
-| [PowerAutomateActivity](tables/powerautomateactivity.md) 📖 ➕ | Connector | [1](tables/powerautomateactivity.md) | [1](tables/powerautomateactivity.md) | Analytics |
-| [PowerBIActivity](tables/powerbiactivity.md) 📖 | Connector | [1](tables/powerbiactivity.md) | [1](tables/powerbiactivity.md) | Workbooks |
+| [PowerAutomateActivity](tables/powerautomateactivity.md) 📖 ➕ | Connector | [1](tables/powerautomateactivity.md) | [1](tables/powerautomateactivity.md) | Analytics, custom_detection |
+| [PowerBIActivity](tables/powerbiactivity.md) 📖 | Connector | [1](tables/powerbiactivity.md) | [1](tables/powerbiactivity.md) | Workbooks (2) |
 | [PowerBIDatasetsTenant](tables/powerbidatasetstenant.md) 📖 | Docs | - | - | - |
 | [PowerBIDatasetsWorkspace](tables/powerbidatasetsworkspace.md) 📖 | Docs | - | - | - |
-| [PowerPlatformAdminActivity](tables/powerplatformadminactivity.md) 📖 ➕ | Connector | [1](tables/powerplatformadminactivity.md) | [1](tables/powerplatformadminactivity.md) | Analytics, Hunting |
+| [PowerPlatformAdminActivity](tables/powerplatformadminactivity.md) 📖 ➕ | Connector | [1](tables/powerplatformadminactivity.md) | [1](tables/powerplatformadminactivity.md) | Analytics, Hunting, custom_detection |
 | [PowerPlatformConnectorActivity](tables/powerplatformconnectoractivity.md) 📖 | Docs | - | - | - |
 | [PowerPlatformDlpActivity](tables/powerplatformdlpactivity.md) 📖 | Docs | - | - | - |
 | [PQCEngine_CL](tables/pqcengine-cl.md) 📖 | Connector | [1](tables/pqcengine-cl.md) | [1](tables/pqcengine-cl.md) | Analytics, Workbooks |
@@ -2099,7 +2100,7 @@ Browse tables alphabetically:
 | [ProtectionStatus](tables/protectionstatus.md) 📖 | Content | [2](tables/protectionstatus.md) | - | Workbooks |
 | [Proto_By_IP_Data_CL](tables/proto-by-ip-data-cl.md) 📖 🔶 | Content | [1](tables/proto-by-ip-data-cl.md) | - | Workbooks |
 | [PulumiAuditLogs_CL](tables/pulumiauditlogs-cl.md) 📖 🔶 | Connector | [1](tables/pulumiauditlogs-cl.md) | [1](tables/pulumiauditlogs-cl.md) | Analytics |
-| [PurviewDataSensitivityLogs](tables/purviewdatasensitivitylogs.md) 📖 | Connector | [3](tables/purviewdatasensitivitylogs.md) | [1](tables/purviewdatasensitivitylogs.md) | Analytics, Workbooks |
+| [PurviewDataSensitivityLogs](tables/purviewdatasensitivitylogs.md) 📖 | Connector | [3](tables/purviewdatasensitivitylogs.md) | [1](tables/purviewdatasensitivitylogs.md) | Analytics, Workbooks (2), custom_detection |
 | [PurviewScanStatusLogs](tables/purviewscanstatuslogs.md) 📖 | Docs | - | - | - |
 | [PurviewSecurityLogs](tables/purviewsecuritylogs.md) 📖 | Docs | - | - | - |
 
@@ -2108,9 +2109,9 @@ Browse tables alphabetically:
 | Table | Discovered Via | Solutions | Connectors | Content |
 |-------|:---------------|:---------:|:----------:|:--------|
 | [QscoutAppEvents_CL](tables/qscoutappevents-cl.md) 📖 | Connector | [1](tables/qscoutappevents-cl.md) | [1](tables/qscoutappevents-cl.md) | Analytics, Workbooks |
-| [QualysHostDetection_CL](tables/qualyshostdetection-cl.md) 📖 🔶 | Connector | [1](tables/qualyshostdetection-cl.md) | [1](tables/qualyshostdetection-cl.md) | Analytics, Workbooks |
-| [QualysHostDetectionV2_CL](tables/qualyshostdetectionv2-cl.md) 📖 🔶 | Connector | [1](tables/qualyshostdetectionv2-cl.md) | [1](tables/qualyshostdetectionv2-cl.md) | Analytics, Workbooks |
-| [QualysHostDetectionV3_CL](tables/qualyshostdetectionv3-cl.md) 📖 | Connector | [5](tables/qualyshostdetectionv3-cl.md) | [1](tables/qualyshostdetectionv3-cl.md) | Analytics, Workbooks |
+| [QualysHostDetection_CL](tables/qualyshostdetection-cl.md) 📖 🔶 | Connector | [1](tables/qualyshostdetection-cl.md) | [1](tables/qualyshostdetection-cl.md) | Analytics, Workbooks (2), custom_detection |
+| [QualysHostDetectionV2_CL](tables/qualyshostdetectionv2-cl.md) 📖 🔶 | Connector | [1](tables/qualyshostdetectionv2-cl.md) | [1](tables/qualyshostdetectionv2-cl.md) | Analytics, Workbooks (2), custom_detection |
+| [QualysHostDetectionV3_CL](tables/qualyshostdetectionv3-cl.md) 📖 | Connector | [5](tables/qualyshostdetectionv3-cl.md) | [1](tables/qualyshostdetectionv3-cl.md) | Analytics, Workbooks (2), custom_detection |
 | [QualysKB_CL](tables/qualyskb-cl.md) 📖 🔶 | Connector | [1](tables/qualyskb-cl.md) | [1](tables/qualyskb-cl.md) | - |
 | [QualysKnowledgeBase](tables/qualysknowledgebase.md) 📖 | Connector | [1](tables/qualysknowledgebase.md) | [2](tables/qualysknowledgebase.md) | - |
 | [QuantumProviderAccountDeviceOperationLogs](tables/quantumprovideraccountdeviceoperationlogs.md) 📖 | Docs | - | - | - |
@@ -2152,7 +2153,7 @@ Browse tables alphabetically:
 | [RedSiftSourceFail_CL](tables/redsiftsourcefail-cl.md) 📖 | Connector | [1](tables/redsiftsourcefail-cl.md) | [1](tables/redsiftsourcefail-cl.md) | - |
 | [RelevanceSystemAlerts_CL](tables/relevancesystemalerts-cl.md) 📖 | Connector | [1](tables/relevancesystemalerts-cl.md) | [1](tables/relevancesystemalerts-cl.md) | Analytics |
 | [RemoteNetworkHealthLogs](tables/remotenetworkhealthlogs.md) 📖 | Docs | - | - | - |
-| [Report_links_data_CL](tables/report-links-data-cl.md) 📖 🔶 | Connector | [1](tables/report-links-data-cl.md) | [1](tables/report-links-data-cl.md) | Workbooks |
+| [Report_links_data_CL](tables/report-links-data-cl.md) 📖 🔶 | Connector | [1](tables/report-links-data-cl.md) | [1](tables/report-links-data-cl.md) | - |
 | [ResourceManagementPublicAccessLogs](tables/resourcemanagementpublicaccesslogs.md) 📖 | Docs | - | - | - |
 | [RetinaNetworkFlowLogs](tables/retinanetworkflowlogs.md) 📖 | Docs | - | - | - |
 | [RFI_CredentialDumps_V2_CL](tables/rfi-credentialdumps-v2-cl.md) | Connector | [1](tables/rfi-credentialdumps-v2-cl.md) | [1](tables/rfi-credentialdumps-v2-cl.md) | Playbooks |
@@ -2184,17 +2185,17 @@ Browse tables alphabetically:
 | [SalesforceMarketingCloudAuditEvents_CL](tables/salesforcemarketingcloudauditevents-cl.md) 📖 | Connector | [1](tables/salesforcemarketingcloudauditevents-cl.md) | [1](tables/salesforcemarketingcloudauditevents-cl.md) | - |
 | [SalesforceMarketingCloudSecurityEvents_CL](tables/salesforcemarketingcloudsecurityevents-cl.md) 📖 | Connector | [1](tables/salesforcemarketingcloudsecurityevents-cl.md) | [1](tables/salesforcemarketingcloudsecurityevents-cl.md) | - |
 | [SalesForceRealTimeEventMonitoring_CL](tables/salesforcerealtimeeventmonitoring-cl.md) 📖 | Connector | [1](tables/salesforcerealtimeeventmonitoring-cl.md) | [1](tables/salesforcerealtimeeventmonitoring-cl.md) | - |
-| [SalesforceServiceCloud_CL](tables/salesforceservicecloud-cl.md) 📖 🔶 | Connector | [1](tables/salesforceservicecloud-cl.md) | [1](tables/salesforceservicecloud-cl.md) | Analytics, Workbooks |
-| [SalesforceServiceCloudV2_CL](tables/salesforceservicecloudv2-cl.md) 📖 | Connector | [1](tables/salesforceservicecloudv2-cl.md) | [1](tables/salesforceservicecloudv2-cl.md) | Analytics, Workbooks |
-| [SalesforceServiceCloudV3_CL](tables/salesforceservicecloudv3-cl.md) 📖 | Connector | [1](tables/salesforceservicecloudv3-cl.md) | [2](tables/salesforceservicecloudv3-cl.md) | Analytics, Workbooks |
+| [SalesforceServiceCloud_CL](tables/salesforceservicecloud-cl.md) 📖 🔶 | Connector | [1](tables/salesforceservicecloud-cl.md) | [1](tables/salesforceservicecloud-cl.md) | Analytics, Workbooks (2), custom_detection |
+| [SalesforceServiceCloudV2_CL](tables/salesforceservicecloudv2-cl.md) 📖 | Connector | [1](tables/salesforceservicecloudv2-cl.md) | [1](tables/salesforceservicecloudv2-cl.md) | Analytics, Workbooks (2), custom_detection |
+| [SalesforceServiceCloudV3_CL](tables/salesforceservicecloudv3-cl.md) 📖 | Connector | [1](tables/salesforceservicecloudv3-cl.md) | [2](tables/salesforceservicecloudv3-cl.md) | Analytics, Workbooks (2), custom_detection |
 | [Samsung_Knox_Application_CL](tables/samsung-knox-application-cl.md) 📖 | Connector | [1](tables/samsung-knox-application-cl.md) | [1](tables/samsung-knox-application-cl.md) | Analytics, Workbooks |
 | [Samsung_Knox_Audit_CL](tables/samsung-knox-audit-cl.md) 📖 | Connector | [1](tables/samsung-knox-audit-cl.md) | [1](tables/samsung-knox-audit-cl.md) | Analytics, Workbooks |
 | [Samsung_Knox_Network_CL](tables/samsung-knox-network-cl.md) 📖 | Connector | [1](tables/samsung-knox-network-cl.md) | [1](tables/samsung-knox-network-cl.md) | Workbooks |
 | [Samsung_Knox_Process_CL](tables/samsung-knox-process-cl.md) 📖 | Connector | [1](tables/samsung-knox-process-cl.md) | [1](tables/samsung-knox-process-cl.md) | Analytics, Workbooks |
 | [Samsung_Knox_System_CL](tables/samsung-knox-system-cl.md) 📖 | Connector | [1](tables/samsung-knox-system-cl.md) | [1](tables/samsung-knox-system-cl.md) | Analytics, Workbooks |
 | [Samsung_Knox_User_CL](tables/samsung-knox-user-cl.md) 📖 | Connector | [1](tables/samsung-knox-user-cl.md) | [1](tables/samsung-knox-user-cl.md) | Analytics, Workbooks |
-| [SAPBTPAuditLog_CL](tables/sapbtpauditlog-cl.md) 📖 | Connector | [1](tables/sapbtpauditlog-cl.md) | [1](tables/sapbtpauditlog-cl.md) | Analytics, Workbooks |
-| [SAPBTPAVL_CL](tables/sapbtpavl-cl.md) 📖 | Connector | [1](tables/sapbtpavl-cl.md) | [1](tables/sapbtpavl-cl.md) | Analytics, Workbooks |
+| [SAPBTPAuditLog_CL](tables/sapbtpauditlog-cl.md) 📖 | Connector | [1](tables/sapbtpauditlog-cl.md) | [1](tables/sapbtpauditlog-cl.md) | Analytics, Workbooks (2), custom_detection |
+| [SAPBTPAVL_CL](tables/sapbtpavl-cl.md) 📖 | Connector | [1](tables/sapbtpavl-cl.md) | [1](tables/sapbtpavl-cl.md) | Analytics, Workbooks (2), custom_detection |
 | [SAPETDAlerts_CL](tables/sapetdalerts-cl.md) 📖 | Connector | [1](tables/sapetdalerts-cl.md) | [1](tables/sapetdalerts-cl.md) | Analytics |
 | [SAPETDInvestigations_CL](tables/sapetdinvestigations-cl.md) 📖 | Connector | [1](tables/sapetdinvestigations-cl.md) | [1](tables/sapetdinvestigations-cl.md) | Analytics |
 | [SAPLogServ_CL](tables/saplogserv-cl.md) 📖 | Connector | [1](tables/saplogserv-cl.md) | [1](tables/saplogserv-cl.md) | Workbooks |
@@ -2204,21 +2205,21 @@ Browse tables alphabetically:
 | [SCOMAssessmentRecommendation](tables/scomassessmentrecommendation.md) 📖 | Docs | - | - | - |
 | [secRMM_CL](tables/secrmm-cl.md) 📖 🔶 | Connector | [1](tables/secrmm-cl.md) | [2](tables/secrmm-cl.md) | Analytics, Workbooks |
 | [SecureScoreControls](tables/securescorecontrols.md) 📖 | Docs | - | - | - |
-| [SecureScores](tables/securescores.md) 📖 | Content | [1](tables/securescores.md) | - | Workbooks |
-| [SecurityAlert](tables/securityalert.md) 📖 ➕ | Content | [55](tables/securityalert.md) | - | Analytics, Hunting, Playbooks, Workbooks |
+| [SecureScores](tables/securescores.md) 📖 | Content | [1](tables/securescores.md) | - | Workbooks (2) |
+| [SecurityAlert](tables/securityalert.md) 📖 ➕ | Content | [56](tables/securityalert.md) | - | Analytics, Hunting, Playbooks, Workbooks (2), custom_detection |
 | [SecurityAttackPathData](tables/securityattackpathdata.md) 📖 | Docs | - | - | - |
-| [SecurityBaseline](tables/securitybaseline.md) 📖 | Content | [5](tables/securitybaseline.md) | - | Workbooks |
+| [SecurityBaseline](tables/securitybaseline.md) 📖 | Content | [5](tables/securitybaseline.md) | - | Workbooks (2) |
 | [SecurityBaselineSummary](tables/securitybaselinesummary.md) 📖 | Content | [1](tables/securitybaselinesummary.md) | - | Workbooks |
 | [SecurityBridge_CL](tables/securitybridge-cl.md) 📖 | Connector | [1](tables/securitybridge-cl.md) | [1](tables/securitybridge-cl.md) | - |
 | [SecurityBridgeLogs_CL](tables/securitybridgelogs-cl.md) 📖 | Connector | [2](tables/securitybridgelogs-cl.md) | [2](tables/securitybridgelogs-cl.md) | - |
 | [SecurityCaseEvent](tables/securitycaseevent.md) 📖 | Docs | - | - | - |
 | [SecurityDetection](tables/securitydetection.md) 📖 | Docs | - | - | - |
-| [SecurityEvent](tables/securityevent.md) 📖 | Connector | [36](tables/securityevent.md) | [7](tables/securityevent.md) | Analytics, Hunting, Workbooks |
-| [SecurityIncident](tables/securityincident.md) 📖 | Content | [39](tables/securityincident.md) | - | Analytics, Hunting, Playbooks, Workbooks |
+| [SecurityEvent](tables/securityevent.md) 📖 | Connector | [36](tables/securityevent.md) | [7](tables/securityevent.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [SecurityIncident](tables/securityincident.md) 📖 | Content | [40](tables/securityincident.md) | - | Analytics, Hunting, Playbooks, Workbooks (2) |
 | [SecurityIoTRawEvent](tables/securityiotrawevent.md) 📖 | Docs | - | - | - |
-| [SecurityNestedRecommendation](tables/securitynestedrecommendation.md) 📖 | Content | [4](tables/securitynestedrecommendation.md) | - | Analytics, Workbooks |
-| [SecurityRecommendation](tables/securityrecommendation.md) 📖 | Content | [5](tables/securityrecommendation.md) | - | Analytics, Hunting, Workbooks |
-| [SecurityRegulatoryCompliance](tables/securityregulatorycompliance.md) 📖 | Content | [4](tables/securityregulatorycompliance.md) | - | Analytics, Workbooks |
+| [SecurityNestedRecommendation](tables/securitynestedrecommendation.md) 📖 | Content | [4](tables/securitynestedrecommendation.md) | - | Analytics, Workbooks (2), custom_detection |
+| [SecurityRecommendation](tables/securityrecommendation.md) 📖 | Content | [5](tables/securityrecommendation.md) | - | Analytics, Hunting, Workbooks (2), custom_detection |
+| [SecurityRegulatoryCompliance](tables/securityregulatorycompliance.md) 📖 | Content | [4](tables/securityregulatorycompliance.md) | - | Analytics, Workbooks (2), custom_detection |
 | [SecurityScorecardFactor_CL](tables/securityscorecardfactor-cl.md) 📖 🔶 | Connector | [1](tables/securityscorecardfactor-cl.md) | [1](tables/securityscorecardfactor-cl.md) | Workbooks |
 | [SecurityScorecardFactorHistory_CL](tables/securityscorecardfactorhistory-cl.md) 📖 | Connector | [1](tables/securityscorecardfactorhistory-cl.md) | [1](tables/securityscorecardfactorhistory-cl.md) | Workbooks |
 | [SecurityScorecardIssues_CL](tables/securityscorecardissues-cl.md) 📖 🔶 | Connector | [1](tables/securityscorecardissues-cl.md) | [1](tables/securityscorecardissues-cl.md) | Workbooks |
@@ -2231,18 +2232,18 @@ Browse tables alphabetically:
 | [SentinelAlibabaCloudAPIGatewayLogs](tables/sentinelalibabacloudapigatewaylogs.md) 📖 | Docs | - | - | - |
 | [SentinelAlibabaCloudVPCFlowLogs](tables/sentinelalibabacloudvpcflowlogs.md) 📖 | Docs | - | - | - |
 | [SentinelAlibabaCloudWAFLogs](tables/sentinelalibabacloudwaflogs.md) 📖 | Docs | - | - | - |
-| [SentinelAudit](tables/sentinelaudit.md) 📖 | Content | [1](tables/sentinelaudit.md) | - | Workbooks |
-| [SentinelBehaviorEntities](tables/sentinelbehaviorentities.md) 📖 | Content | [1](tables/sentinelbehaviorentities.md) | - | Workbooks |
-| [SentinelBehaviorInfo](tables/sentinelbehaviorinfo.md) 📖 | Content | [2](tables/sentinelbehaviorinfo.md) | - | Workbooks |
-| [SentinelHealth](tables/sentinelhealth.md) 📖 | Content | [4](tables/sentinelhealth.md) | - | Analytics, Workbooks |
+| [SentinelAudit](tables/sentinelaudit.md) 📖 | Content | [1](tables/sentinelaudit.md) | - | Workbooks (2) |
+| [SentinelBehaviorEntities](tables/sentinelbehaviorentities.md) 📖 | Content | [1](tables/sentinelbehaviorentities.md) | - | Workbooks (2) |
+| [SentinelBehaviorInfo](tables/sentinelbehaviorinfo.md) 📖 | Content | [2](tables/sentinelbehaviorinfo.md) | - | Workbooks (2) |
+| [SentinelHealth](tables/sentinelhealth.md) 📖 | Content | [4](tables/sentinelhealth.md) | - | Analytics, Workbooks (2) |
 | [SentinelImpervaWAFCloudV2Logs](tables/sentinelimpervawafcloudv2logs.md) 📖 | Connector | [1](tables/sentinelimpervawafcloudv2logs.md) | [1](tables/sentinelimpervawafcloudv2logs.md) | Analytics, Hunting, Workbooks |
-| [SentinelOne_CL](tables/sentinelone-cl.md) 📖 🔶 | Connector | [1](tables/sentinelone-cl.md) | [1](tables/sentinelone-cl.md) | Analytics, Hunting, Workbooks |
-| [SentinelOneActivities_CL](tables/sentineloneactivities-cl.md) 📖 | Connector | [1](tables/sentineloneactivities-cl.md) | [1](tables/sentineloneactivities-cl.md) | Analytics, Hunting, Workbooks |
-| [SentinelOneAgents_CL](tables/sentineloneagents-cl.md) 📖 | Connector | [1](tables/sentineloneagents-cl.md) | [1](tables/sentineloneagents-cl.md) | Analytics, Hunting, Workbooks |
-| [SentinelOneAlerts_CL](tables/sentinelonealerts-cl.md) 📖 | Connector | [1](tables/sentinelonealerts-cl.md) | [1](tables/sentinelonealerts-cl.md) | Analytics, Hunting, Workbooks |
-| [SentinelOneAlertsV2_CL](tables/sentinelonealertsv2-cl.md) 📖 | Connector | [1](tables/sentinelonealertsv2-cl.md) | [1](tables/sentinelonealertsv2-cl.md) | Analytics, Hunting, Workbooks |
-| [SentinelOneGroups_CL](tables/sentinelonegroups-cl.md) 📖 | Connector | [1](tables/sentinelonegroups-cl.md) | [1](tables/sentinelonegroups-cl.md) | Analytics, Hunting, Workbooks |
-| [SentinelOneThreats_CL](tables/sentinelonethreats-cl.md) 📖 | Connector | [1](tables/sentinelonethreats-cl.md) | [1](tables/sentinelonethreats-cl.md) | Analytics, Hunting, Workbooks |
+| [SentinelOne_CL](tables/sentinelone-cl.md) 📖 🔶 | Connector | [1](tables/sentinelone-cl.md) | [1](tables/sentinelone-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [SentinelOneActivities_CL](tables/sentineloneactivities-cl.md) 📖 | Connector | [1](tables/sentineloneactivities-cl.md) | [1](tables/sentineloneactivities-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [SentinelOneAgents_CL](tables/sentineloneagents-cl.md) 📖 | Connector | [1](tables/sentineloneagents-cl.md) | [1](tables/sentineloneagents-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [SentinelOneAlerts_CL](tables/sentinelonealerts-cl.md) 📖 | Connector | [1](tables/sentinelonealerts-cl.md) | [1](tables/sentinelonealerts-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [SentinelOneAlertsV2_CL](tables/sentinelonealertsv2-cl.md) 📖 | Connector | [1](tables/sentinelonealertsv2-cl.md) | [1](tables/sentinelonealertsv2-cl.md) | Analytics, Hunting, Workbooks (2) |
+| [SentinelOneGroups_CL](tables/sentinelonegroups-cl.md) 📖 | Connector | [1](tables/sentinelonegroups-cl.md) | [1](tables/sentinelonegroups-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [SentinelOneThreats_CL](tables/sentinelonethreats-cl.md) 📖 | Connector | [1](tables/sentinelonethreats-cl.md) | [1](tables/sentinelonethreats-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [SeraphicWebSecurity_CL](tables/seraphicwebsecurity-cl.md) | Connector | [1](tables/seraphicwebsecurity-cl.md) | [1](tables/seraphicwebsecurity-cl.md) | - |
 | [Service_Name_Info_CL](tables/service-name-info-cl.md) 📖 🔶 | Content | [1](tables/service-name-info-cl.md) | - | Workbooks |
 | [ServiceFabricOperationalEvent](tables/servicefabricoperationalevent.md) 📖 | Docs | - | - | - |
@@ -2264,45 +2265,45 @@ Browse tables alphabetically:
 | [ShadowByteAriaForums_CL](tables/shadowbyteariaforums-cl.md) | Content | [1](tables/shadowbyteariaforums-cl.md) | - | Playbooks |
 | [SharePointOnlineAssessmentRecommendation](tables/sharepointonlineassessmentrecommendation.md) 📖 | Docs | - | - | - |
 | [SignalRServiceDiagnosticLogs](tables/signalrservicediagnosticlogs.md) 📖 | Docs | - | - | - |
-| [SigninLogs](tables/signinlogs.md) 📖 | Connector | [41](tables/signinlogs.md) | [1](tables/signinlogs.md) | Analytics, Hunting, Workbooks |
+| [SigninLogs](tables/signinlogs.md) 📖 | Connector | [41](tables/signinlogs.md) | [1](tables/signinlogs.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [SIGNL4_CL](tables/signl4-cl.md) 🔶 | Connector | [1](tables/signl4-cl.md) | [1](tables/signl4-cl.md) | - |
 | [SINECSecurityGuard_CL](tables/sinecsecurityguard-cl.md) 📖 | Connector | [1](tables/sinecsecurityguard-cl.md) | [1](tables/sinecsecurityguard-cl.md) | Analytics |
-| [SlackAudit_CL](tables/slackaudit-cl.md) 📖 🔶 | Connector | [1](tables/slackaudit-cl.md) | [1](tables/slackaudit-cl.md) | Analytics, Hunting, Workbooks |
-| [SlackAuditNativePoller_CL](tables/slackauditnativepoller-cl.md) 🔶 | Connector | [1](tables/slackauditnativepoller-cl.md) | [2](tables/slackauditnativepoller-cl.md) | Analytics, Hunting, Workbooks |
-| [SlackAuditV2_CL](tables/slackauditv2-cl.md) 📖 | Connector | [1](tables/slackauditv2-cl.md) | [2](tables/slackauditv2-cl.md) | Analytics, Hunting, Workbooks |
+| [SlackAudit_CL](tables/slackaudit-cl.md) 📖 🔶 | Connector | [1](tables/slackaudit-cl.md) | [1](tables/slackaudit-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [SlackAuditNativePoller_CL](tables/slackauditnativepoller-cl.md) 🔶 | Connector | [1](tables/slackauditnativepoller-cl.md) | [2](tables/slackauditnativepoller-cl.md) | Analytics, Hunting, Workbooks (2) |
+| [SlackAuditV2_CL](tables/slackauditv2-cl.md) 📖 | Connector | [1](tables/slackauditv2-cl.md) | [2](tables/slackauditv2-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [SlashNext_CL](tables/slashnext-cl.md) | Content | [1](tables/slashnext-cl.md) | - | Playbooks |
 | [SLP_Feeds_CL](tables/slp-feeds-cl.md) 📖 | Connector | [1](tables/slp-feeds-cl.md) | [1](tables/slp-feeds-cl.md) | - |
-| [Snowflake_CL](tables/snowflake-cl.md) 📖 🔶 | Connector | [1](tables/snowflake-cl.md) | [1](tables/snowflake-cl.md) | Analytics, Hunting, Workbooks |
+| [Snowflake_CL](tables/snowflake-cl.md) 📖 🔶 | Connector | [1](tables/snowflake-cl.md) | [1](tables/snowflake-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [SnowflakeLoad_CL](tables/snowflakeload-cl.md) 📖 | Content | [1](tables/snowflakeload-cl.md) | - | Analytics, Hunting, Workbooks |
 | [SnowflakeLoadV2_CL](tables/snowflakeloadv2-cl.md) 📖 | Content | [1](tables/snowflakeloadv2-cl.md) | - | Analytics, Hunting, Workbooks |
-| [SnowflakeLoadV3_CL](tables/snowflakeloadv3-cl.md) 📖 | Connector | [1](tables/snowflakeloadv3-cl.md) | [1](tables/snowflakeloadv3-cl.md) | Analytics, Hunting, Workbooks |
+| [SnowflakeLoadV3_CL](tables/snowflakeloadv3-cl.md) 📖 | Connector | [1](tables/snowflakeloadv3-cl.md) | [1](tables/snowflakeloadv3-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [SnowflakeLogin_CL](tables/snowflakelogin-cl.md) 📖 | Content | [1](tables/snowflakelogin-cl.md) | - | Analytics, Hunting, Workbooks |
 | [SnowflakeLoginV2_CL](tables/snowflakeloginv2-cl.md) 📖 | Content | [1](tables/snowflakeloginv2-cl.md) | - | Analytics, Hunting, Workbooks |
-| [SnowflakeLoginV3_CL](tables/snowflakeloginv3-cl.md) 📖 | Connector | [1](tables/snowflakeloginv3-cl.md) | [1](tables/snowflakeloginv3-cl.md) | Analytics, Hunting, Workbooks |
+| [SnowflakeLoginV3_CL](tables/snowflakeloginv3-cl.md) 📖 | Connector | [1](tables/snowflakeloginv3-cl.md) | [1](tables/snowflakeloginv3-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [SnowflakeMaterializedView_CL](tables/snowflakematerializedview-cl.md) 📖 | Content | [1](tables/snowflakematerializedview-cl.md) | - | Analytics, Hunting, Workbooks |
 | [SnowflakeMaterializedViewV2_CL](tables/snowflakematerializedviewv2-cl.md) 📖 | Content | [1](tables/snowflakematerializedviewv2-cl.md) | - | Analytics, Hunting, Workbooks |
-| [SnowflakeMaterializedViewV3_CL](tables/snowflakematerializedviewv3-cl.md) 📖 | Connector | [1](tables/snowflakematerializedviewv3-cl.md) | [1](tables/snowflakematerializedviewv3-cl.md) | Analytics, Hunting, Workbooks |
+| [SnowflakeMaterializedViewV3_CL](tables/snowflakematerializedviewv3-cl.md) 📖 | Connector | [1](tables/snowflakematerializedviewv3-cl.md) | [1](tables/snowflakematerializedviewv3-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [SnowflakeQuery_CL](tables/snowflakequery-cl.md) 📖 | Content | [1](tables/snowflakequery-cl.md) | - | Analytics, Hunting, Workbooks |
 | [SnowflakeQueryV2_CL](tables/snowflakequeryv2-cl.md) 📖 | Content | [1](tables/snowflakequeryv2-cl.md) | - | Analytics, Hunting, Workbooks |
-| [SnowflakeQueryV3_CL](tables/snowflakequeryv3-cl.md) 📖 | Connector | [1](tables/snowflakequeryv3-cl.md) | [1](tables/snowflakequeryv3-cl.md) | Analytics, Hunting, Workbooks |
+| [SnowflakeQueryV3_CL](tables/snowflakequeryv3-cl.md) 📖 | Connector | [1](tables/snowflakequeryv3-cl.md) | [1](tables/snowflakequeryv3-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [SnowflakeRoleGrant_CL](tables/snowflakerolegrant-cl.md) 📖 | Content | [1](tables/snowflakerolegrant-cl.md) | - | Analytics, Hunting, Workbooks |
 | [SnowflakeRoleGrantV2_CL](tables/snowflakerolegrantv2-cl.md) 📖 | Content | [1](tables/snowflakerolegrantv2-cl.md) | - | Analytics, Hunting, Workbooks |
-| [SnowflakeRoleGrantV3_CL](tables/snowflakerolegrantv3-cl.md) 📖 | Connector | [1](tables/snowflakerolegrantv3-cl.md) | [1](tables/snowflakerolegrantv3-cl.md) | Analytics, Hunting, Workbooks |
+| [SnowflakeRoleGrantV3_CL](tables/snowflakerolegrantv3-cl.md) 📖 | Connector | [1](tables/snowflakerolegrantv3-cl.md) | [1](tables/snowflakerolegrantv3-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [SnowflakeRoles_CL](tables/snowflakeroles-cl.md) 📖 | Content | [1](tables/snowflakeroles-cl.md) | - | Analytics, Hunting, Workbooks |
 | [SnowflakeRolesV2_CL](tables/snowflakerolesv2-cl.md) 📖 | Content | [1](tables/snowflakerolesv2-cl.md) | - | Analytics, Hunting, Workbooks |
-| [SnowflakeRolesV3_CL](tables/snowflakerolesv3-cl.md) 📖 | Connector | [1](tables/snowflakerolesv3-cl.md) | [1](tables/snowflakerolesv3-cl.md) | Analytics, Hunting, Workbooks |
+| [SnowflakeRolesV3_CL](tables/snowflakerolesv3-cl.md) 📖 | Connector | [1](tables/snowflakerolesv3-cl.md) | [1](tables/snowflakerolesv3-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [SnowflakeTables_CL](tables/snowflaketables-cl.md) 📖 | Content | [1](tables/snowflaketables-cl.md) | - | Analytics, Hunting, Workbooks |
 | [SnowflakeTableStorageMetrics_CL](tables/snowflaketablestoragemetrics-cl.md) 📖 | Content | [1](tables/snowflaketablestoragemetrics-cl.md) | - | Analytics, Hunting, Workbooks |
 | [SnowflakeTableStorageMetricsV2_CL](tables/snowflaketablestoragemetricsv2-cl.md) 📖 | Content | [1](tables/snowflaketablestoragemetricsv2-cl.md) | - | Analytics, Hunting, Workbooks |
-| [SnowflakeTableStorageMetricsV3_CL](tables/snowflaketablestoragemetricsv3-cl.md) 📖 | Connector | [1](tables/snowflaketablestoragemetricsv3-cl.md) | [1](tables/snowflaketablestoragemetricsv3-cl.md) | Analytics, Hunting, Workbooks |
+| [SnowflakeTableStorageMetricsV3_CL](tables/snowflaketablestoragemetricsv3-cl.md) 📖 | Connector | [1](tables/snowflaketablestoragemetricsv3-cl.md) | [1](tables/snowflaketablestoragemetricsv3-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [SnowflakeTablesV2_CL](tables/snowflaketablesv2-cl.md) 📖 | Content | [1](tables/snowflaketablesv2-cl.md) | - | Analytics, Hunting, Workbooks |
-| [SnowflakeTablesV3_CL](tables/snowflaketablesv3-cl.md) 📖 | Connector | [1](tables/snowflaketablesv3-cl.md) | [1](tables/snowflaketablesv3-cl.md) | Analytics, Hunting, Workbooks |
+| [SnowflakeTablesV3_CL](tables/snowflaketablesv3-cl.md) 📖 | Connector | [1](tables/snowflaketablesv3-cl.md) | [1](tables/snowflaketablesv3-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [SnowflakeUserGrant_CL](tables/snowflakeusergrant-cl.md) 📖 | Content | [1](tables/snowflakeusergrant-cl.md) | - | Analytics, Hunting, Workbooks |
 | [SnowflakeUserGrantV2_CL](tables/snowflakeusergrantv2-cl.md) 📖 | Content | [1](tables/snowflakeusergrantv2-cl.md) | - | Analytics, Hunting, Workbooks |
-| [SnowflakeUserGrantV3_CL](tables/snowflakeusergrantv3-cl.md) 📖 | Connector | [1](tables/snowflakeusergrantv3-cl.md) | [1](tables/snowflakeusergrantv3-cl.md) | Analytics, Hunting, Workbooks |
+| [SnowflakeUserGrantV3_CL](tables/snowflakeusergrantv3-cl.md) 📖 | Connector | [1](tables/snowflakeusergrantv3-cl.md) | [1](tables/snowflakeusergrantv3-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [SnowflakeUsers_CL](tables/snowflakeusers-cl.md) 📖 | Content | [1](tables/snowflakeusers-cl.md) | - | Analytics, Hunting, Workbooks |
 | [SnowflakeUsersV2_CL](tables/snowflakeusersv2-cl.md) 📖 | Content | [1](tables/snowflakeusersv2-cl.md) | - | Analytics, Hunting, Workbooks |
-| [SnowflakeUsersV3_CL](tables/snowflakeusersv3-cl.md) 📖 | Connector | [1](tables/snowflakeusersv3-cl.md) | [1](tables/snowflakeusersv3-cl.md) | Analytics, Hunting, Workbooks |
+| [SnowflakeUsersV3_CL](tables/snowflakeusersv3-cl.md) 📖 | Connector | [1](tables/snowflakeusersv3-cl.md) | [1](tables/snowflakeusersv3-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [SOCPrimeAuditLogs_CL](tables/socprimeauditlogs-cl.md) 📖 | Connector | [1](tables/socprimeauditlogs-cl.md) | [1](tables/socprimeauditlogs-cl.md) | Analytics |
 | [SOCRadar_Alarms_CL](tables/socradar-alarms-cl.md) 📖 | Content | [1](tables/socradar-alarms-cl.md) | - | Analytics, Hunting, Workbooks |
 | [SOCRadarAuditLog_CL](tables/socradarauditlog-cl.md) 📖 | Content | [1](tables/socradarauditlog-cl.md) | - | Hunting, Workbooks |
@@ -2326,18 +2327,18 @@ Browse tables alphabetically:
 | [SqlVulnerabilityAssessmentScanStatus](tables/sqlvulnerabilityassessmentscanstatus.md) 📖 | Docs | - | - | - |
 | [SquidProxy_CL](tables/squidproxy-cl.md) 📖 🔶 | Connector | [2](tables/squidproxy-cl.md) | [2](tables/squidproxy-cl.md) | - |
 | [StealthTalkAnomalousAuth_CL](tables/stealthtalkanomalousauth-cl.md) 📖 | Connector | [1](tables/stealthtalkanomalousauth-cl.md) | [1](tables/stealthtalkanomalousauth-cl.md) | Analytics, Hunting, Workbooks |
-| [StorageBlobLogs](tables/storagebloblogs.md) 📖 | Connector | [6](tables/storagebloblogs.md) | [1](tables/storagebloblogs.md) | Analytics, Hunting, Workbooks |
+| [StorageBlobLogs](tables/storagebloblogs.md) 📖 | Connector | [6](tables/storagebloblogs.md) | [1](tables/storagebloblogs.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [StorageCacheOperationEvents](tables/storagecacheoperationevents.md) 📖 | Docs | - | - | - |
 | [StorageCacheUpgradeEvents](tables/storagecacheupgradeevents.md) 📖 | Docs | - | - | - |
 | [StorageCacheWarningEvents](tables/storagecachewarningevents.md) 📖 | Docs | - | - | - |
-| [StorageFileLogs](tables/storagefilelogs.md) 📖 | Connector | [3](tables/storagefilelogs.md) | [1](tables/storagefilelogs.md) | Analytics, Hunting, Workbooks |
+| [StorageFileLogs](tables/storagefilelogs.md) 📖 | Connector | [3](tables/storagefilelogs.md) | [1](tables/storagefilelogs.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [StorageMalwareScanningResults](tables/storagemalwarescanningresults.md) 📖 | Docs | - | - | - |
 | [StorageMoverAuditLogs](tables/storagemoverauditlogs.md) 📖 | Docs | - | - | - |
 | [StorageMoverCopyLogsFailed](tables/storagemovercopylogsfailed.md) 📖 | Docs | - | - | - |
 | [StorageMoverCopyLogsTransferred](tables/storagemovercopylogstransferred.md) 📖 | Docs | - | - | - |
 | [StorageMoverJobRunLogs](tables/storagemoverjobrunlogs.md) 📖 | Docs | - | - | - |
 | [StorageQueueLogs](tables/storagequeuelogs.md) 📖 | Connector | [1](tables/storagequeuelogs.md) | [1](tables/storagequeuelogs.md) | - |
-| [StorageTableLogs](tables/storagetablelogs.md) 📖 | Connector | [2](tables/storagetablelogs.md) | [1](tables/storagetablelogs.md) | Workbooks |
+| [StorageTableLogs](tables/storagetablelogs.md) 📖 | Connector | [2](tables/storagetablelogs.md) | [1](tables/storagetablelogs.md) | Workbooks (2) |
 | [StratoSecure_ApiInventory_CL](tables/stratosecure-apiinventory-cl.md) 📖 | Connector | [1](tables/stratosecure-apiinventory-cl.md) | [1](tables/stratosecure-apiinventory-cl.md) | Analytics, Workbooks |
 | [StratoSecure_Exception_CL](tables/stratosecure-exception-cl.md) 📖 | Connector | [1](tables/stratosecure-exception-cl.md) | [1](tables/stratosecure-exception-cl.md) | - |
 | [StratoSecure_Findings_CL](tables/stratosecure-findings-cl.md) 📖 | Connector | [1](tables/stratosecure-findings-cl.md) | [1](tables/stratosecure-findings-cl.md) | Analytics, Workbooks |
@@ -2381,7 +2382,7 @@ Browse tables alphabetically:
 | [SynapseSqlPoolRequestSteps](tables/synapsesqlpoolrequeststeps.md) 📖 | Docs | - | - | - |
 | [SynapseSqlPoolSqlRequests](tables/synapsesqlpoolsqlrequests.md) 📖 | Docs | - | - | - |
 | [SynapseSqlPoolWaits](tables/synapsesqlpoolwaits.md) 📖 | Docs | - | - | - |
-| [Syslog](tables/syslog.md) 📖 | Connector | [58](tables/syslog.md) | [38](tables/syslog.md) | Analytics, Hunting, Workbooks |
+| [Syslog](tables/syslog.md) 📖 | Connector | [58](tables/syslog.md) | [38](tables/syslog.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 
 ## T
 
@@ -2411,8 +2412,8 @@ Browse tables alphabetically:
 | [TaniumPatchListCompliance_CL](tables/taniumpatchlistcompliance-cl.md) 📖 🔶 | Connector | [1](tables/taniumpatchlistcompliance-cl.md) | [1](tables/taniumpatchlistcompliance-cl.md) | Workbooks |
 | [TaniumSCCMClientHealth_CL](tables/taniumsccmclienthealth-cl.md) 📖 🔶 | Connector | [1](tables/taniumsccmclienthealth-cl.md) | [1](tables/taniumsccmclienthealth-cl.md) | Workbooks |
 | [TaniumThreatResponse_CL](tables/taniumthreatresponse-cl.md) 📖 🔶 | Connector | [1](tables/taniumthreatresponse-cl.md) | [1](tables/taniumthreatresponse-cl.md) | Analytics, Workbooks |
-| [Tenable_ad_CL](tables/tenable-ad-cl.md) 📖 | Connector | [1](tables/tenable-ad-cl.md) | [1](tables/tenable-ad-cl.md) | - |
-| [Tenable_IE_CL](tables/tenable-ie-cl.md) 📖 | Connector | [1](tables/tenable-ie-cl.md) | [1](tables/tenable-ie-cl.md) | - |
+| [Tenable_ad_CL](tables/tenable-ad-cl.md) 📖 | Connector | [3](tables/tenable-ad-cl.md) | [3](tables/tenable-ad-cl.md) | Analytics, Workbooks |
+| [Tenable_IE_CL](tables/tenable-ie-cl.md) 📖 | Connector | [3](tables/tenable-ie-cl.md) | [3](tables/tenable-ie-cl.md) | Analytics, Workbooks |
 | [Tenable_IO_Assets_CL](tables/tenable-io-assets-cl.md) 📖 🔶 | Connector | [1](tables/tenable-io-assets-cl.md) | [1](tables/tenable-io-assets-cl.md) | Playbooks |
 | [Tenable_IO_Vuln_CL](tables/tenable-io-vuln-cl.md) 📖 🔶 | Connector | [1](tables/tenable-io-vuln-cl.md) | [1](tables/tenable-io-vuln-cl.md) | Playbooks |
 | [Tenable_VM_Asset_CL](tables/tenable-vm-asset-cl.md) 📖 | Connector | [1](tables/tenable-vm-asset-cl.md) | [1](tables/tenable-vm-asset-cl.md) | Playbooks |
@@ -2428,8 +2429,8 @@ Browse tables alphabetically:
 | [Thinkst_Canary_CL](tables/thinkst-canary-cl.md) | Content | [1](tables/thinkst-canary-cl.md) | - | Playbooks |
 | [ThinkstCanaryIncidents_CL](tables/thinkstcanaryincidents-cl.md) 📖 | Connector | [1](tables/thinkstcanaryincidents-cl.md) | [1](tables/thinkstcanaryincidents-cl.md) | Analytics |
 | [ThreatIntelExportOperation](tables/threatintelexportoperation.md) 📖 | Connector | [1](tables/threatintelexportoperation.md) | [1](tables/threatintelexportoperation.md) | - |
-| [ThreatIntelIndicators](tables/threatintelindicators.md) 📖 | Connector | [34](tables/threatintelindicators.md) | [21](tables/threatintelindicators.md) | Analytics, Hunting, Playbooks, Workbooks |
-| [ThreatIntelligenceIndicator](tables/threatintelligenceindicator.md) 📖 | Connector | [22](tables/threatintelligenceindicator.md) | [4](tables/threatintelligenceindicator.md) | Analytics, Hunting, Workbooks |
+| [ThreatIntelIndicators](tables/threatintelindicators.md) 📖 | Connector | [34](tables/threatintelindicators.md) | [21](tables/threatintelindicators.md) | Analytics, Hunting, Playbooks, Workbooks (2), custom_detection |
+| [ThreatIntelligenceIndicator](tables/threatintelligenceindicator.md) 📖 | Connector | [22](tables/threatintelligenceindicator.md) | [4](tables/threatintelligenceindicator.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [ThreatIntelObjects](tables/threatintelobjects.md) 📖 | Connector | [14](tables/threatintelobjects.md) | [16](tables/threatintelobjects.md) | Analytics, Hunting, Workbooks |
 | [tide_lookup_data_CL](tables/tide-lookup-data-cl.md) 📖 🔶 | Content | [1](tables/tide-lookup-data-cl.md) | - | Playbooks, Workbooks |
 | [Tomcat_CL](tables/tomcat-cl.md) 📖 | Connector | [2](tables/tomcat-cl.md) | [2](tables/tomcat-cl.md) | Analytics, Hunting, Workbooks |
@@ -2451,9 +2452,9 @@ Browse tables alphabetically:
 | [TrendMicro_XDR_OAT_Health_Check_CL](tables/trendmicro-xdr-oat-health-check-cl.md) | Content | - | - | Workbooks |
 | [TrendMicro_XDR_RCA_Result_CL](tables/trendmicro-xdr-rca-result-cl.md) 📖 🔶 | Connector | [1](tables/trendmicro-xdr-rca-result-cl.md) | [1](tables/trendmicro-xdr-rca-result-cl.md) | - |
 | [TrendMicro_XDR_RCA_Task_CL](tables/trendmicro-xdr-rca-task-cl.md) 📖 🔶 | Connector | [1](tables/trendmicro-xdr-rca-task-cl.md) | [1](tables/trendmicro-xdr-rca-task-cl.md) | - |
-| [TrendMicro_XDR_WORKBENCH_CL](tables/trendmicro-xdr-workbench-cl.md) 📖 🔶 | Connector | [1](tables/trendmicro-xdr-workbench-cl.md) | [1](tables/trendmicro-xdr-workbench-cl.md) | Analytics, Workbooks |
-| [TrendMicroCAS_CL](tables/trendmicrocas-cl.md) 📖 🔶 | Connector | [1](tables/trendmicrocas-cl.md) | [1](tables/trendmicrocas-cl.md) | - |
-| [TrendMicroCASV2_CL](tables/trendmicrocasv2-cl.md) 📖 | Connector | [1](tables/trendmicrocasv2-cl.md) | [1](tables/trendmicrocasv2-cl.md) | - |
+| [TrendMicro_XDR_WORKBENCH_CL](tables/trendmicro-xdr-workbench-cl.md) 📖 🔶 | Connector | [1](tables/trendmicro-xdr-workbench-cl.md) | [1](tables/trendmicro-xdr-workbench-cl.md) | Analytics, Workbooks (2), custom_detection |
+| [TrendMicroCAS_CL](tables/trendmicrocas-cl.md) 📖 🔶 | Connector | [1](tables/trendmicrocas-cl.md) | [1](tables/trendmicrocas-cl.md) | custom_detection |
+| [TrendMicroCASV2_CL](tables/trendmicrocasv2-cl.md) 📖 | Connector | [1](tables/trendmicrocasv2-cl.md) | [1](tables/trendmicrocasv2-cl.md) | custom_detection |
 | [Tropico_Alerts_CL](tables/tropico-alerts-cl.md) 📖 | Connector | [1](tables/tropico-alerts-cl.md) | [1](tables/tropico-alerts-cl.md) | - |
 | [Tropico_Events_CL](tables/tropico-events-cl.md) 📖 | Connector | [1](tables/tropico-events-cl.md) | [1](tables/tropico-events-cl.md) | - |
 | [Tropico_Incidents_CL](tables/tropico-incidents-cl.md) 📖 | Connector | [1](tables/tropico-incidents-cl.md) | [1](tables/tropico-incidents-cl.md) | - |
@@ -2477,7 +2478,7 @@ Browse tables alphabetically:
 | [UAProposedActionPlan](tables/uaproposedactionplan.md) 📖 | Docs | - | - | - |
 | [UASysReqIssue](tables/uasysreqissue.md) 📖 | Docs | - | - | - |
 | [UAUpgradedComputer](tables/uaupgradedcomputer.md) 📖 | Docs | - | - | - |
-| [Ubiquiti_CL](tables/ubiquiti-cl.md) | Connector | [2](tables/ubiquiti-cl.md) | [2](tables/ubiquiti-cl.md) | Analytics, Hunting, Workbooks |
+| [Ubiquiti_CL](tables/ubiquiti-cl.md) | Connector | [2](tables/ubiquiti-cl.md) | [2](tables/ubiquiti-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [UCClient](tables/ucclient.md) 📖 | Docs | - | - | - |
 | [UCClientReadinessStatus](tables/ucclientreadinessstatus.md) 📖 | Docs | - | - | - |
 | [UCClientUpdateStatus](tables/ucclientupdatestatus.md) 📖 | Docs | - | - | - |
@@ -2491,13 +2492,13 @@ Browse tables alphabetically:
 | [Unifi_SiteManager_ISPMetrics_CL](tables/unifi-sitemanager-ispmetrics-cl.md) 📖 | Connector | [1](tables/unifi-sitemanager-ispmetrics-cl.md) | [1](tables/unifi-sitemanager-ispmetrics-cl.md) | Analytics, Hunting, Workbooks |
 | [Unifi_SiteManager_Sites_CL](tables/unifi-sitemanager-sites-cl.md) 📖 | Connector | [1](tables/unifi-sitemanager-sites-cl.md) | [1](tables/unifi-sitemanager-sites-cl.md) | Analytics, Hunting, Workbooks |
 | [UniqkeyEvents_CL](tables/uniqkeyevents-cl.md) 📖 | Connector | [1](tables/uniqkeyevents-cl.md) | [1](tables/uniqkeyevents-cl.md) | Analytics, Workbooks |
-| [Update](tables/update.md) 📖 | Content | [4](tables/update.md) | - | Workbooks |
+| [Update](tables/update.md) 📖 | Content | [2](tables/update.md) | - | Workbooks (2) |
 | [UpdateRunProgress](tables/updaterunprogress.md) 📖 | Docs | - | - | - |
 | [UpdateSummary](tables/updatesummary.md) 📖 | Content | [1](tables/updatesummary.md) | - | Workbooks |
 | [UpwindCatalogAssets_CL](tables/upwindcatalogassets-cl.md) 📖 | Connector | [1](tables/upwindcatalogassets-cl.md) | [1](tables/upwindcatalogassets-cl.md) | - |
 | [UpwindLogsAssets_CL](tables/upwindlogsassets-cl.md) 📖 | Schema | - | - | - |
-| [UrlClickEvents](tables/urlclickevents.md) 📖 | Connector | [6](tables/urlclickevents.md) | [1](tables/urlclickevents.md) | Analytics, Hunting, Workbooks |
-| [Usage](tables/usage.md) 📖 | Content | [10](tables/usage.md) | - | Analytics, Hunting, Playbooks, Workbooks |
+| [UrlClickEvents](tables/urlclickevents.md) 📖 | Connector | [7](tables/urlclickevents.md) | [1](tables/urlclickevents.md) | Analytics, Hunting, Workbooks (2), custom_detection |
+| [Usage](tables/usage.md) 📖 | Content | [9](tables/usage.md) | - | Analytics, Hunting, Playbooks, Workbooks (2), custom_detection |
 | [UserAccessAnalytics](tables/useraccessanalytics.md) 📖 | Content | - | - | Workbooks |
 | [UserPeerAnalytics](tables/userpeeranalytics.md) 📖 | Content | - | - | Workbooks |
 | [Users_CL](tables/users-cl.md) | Content | - | - | Playbooks |
@@ -2517,7 +2518,7 @@ Browse tables alphabetically:
 | [VaronisAlerts_CL](tables/varonisalerts-cl.md) 📖 🔶 | Connector | [1](tables/varonisalerts-cl.md) | [1](tables/varonisalerts-cl.md) | - |
 | [VaronisAlertsV2_CL](tables/varonisalertsv2-cl.md) 📖 🔶 | Connector | [1](tables/varonisalertsv2-cl.md) | [1](tables/varonisalertsv2-cl.md) | Analytics, Workbooks |
 | [VaronisResources_CL](tables/varonisresources-cl.md) 📖 | Connector | [1](tables/varonisresources-cl.md) | [1](tables/varonisresources-cl.md) | - |
-| [vcenter_CL](tables/vcenter-cl.md) 📖 | Connector | [2](tables/vcenter-cl.md) | [2](tables/vcenter-cl.md) | Analytics, Workbooks |
+| [vcenter_CL](tables/vcenter-cl.md) 📖 | Connector | [2](tables/vcenter-cl.md) | [2](tables/vcenter-cl.md) | Analytics, Workbooks (2), custom_detection |
 | [VCoreMongoRequests](tables/vcoremongorequests.md) 📖 | Docs | - | - | - |
 | [vectra_beacon_CL](tables/vectra-beacon-cl.md) 📖 | Connector | [1](tables/vectra-beacon-cl.md) | [1](tables/vectra-beacon-cl.md) | - |
 | [vectra_dcerpc_CL](tables/vectra-dcerpc-cl.md) 📖 | Connector | [1](tables/vectra-dcerpc-cl.md) | [1](tables/vectra-dcerpc-cl.md) | - |
@@ -2551,9 +2552,9 @@ Browse tables alphabetically:
 | [VisaThreatIntelligenceIOC_CL](tables/visathreatintelligenceioc-cl.md) 📖 | Connector | [1](tables/visathreatintelligenceioc-cl.md) | [1](tables/visathreatintelligenceioc-cl.md) | Analytics, Workbooks |
 | [VisionEvidence_CL](tables/visionevidence-cl.md) | Content | [1](tables/visionevidence-cl.md) | - | Workbooks |
 | [VMBoundPort](tables/vmboundport.md) 📖 | Docs | - | - | - |
-| [VMComputer](tables/vmcomputer.md) 📖 | Content | [1](tables/vmcomputer.md) | - | Workbooks |
-| [VMConnection](tables/vmconnection.md) 📖 | Content | [10](tables/vmconnection.md) | - | Analytics, Hunting, Workbooks |
-| [VMProcess](tables/vmprocess.md) 📖 | Content | [1](tables/vmprocess.md) | - | Workbooks |
+| [VMComputer](tables/vmcomputer.md) 📖 | Content | [1](tables/vmcomputer.md) | - | Workbooks (2) |
+| [VMConnection](tables/vmconnection.md) 📖 | Content | [10](tables/vmconnection.md) | - | Analytics, Hunting, Workbooks (2), custom_detection |
+| [VMProcess](tables/vmprocess.md) 📖 | Content | [1](tables/vmprocess.md) | - | Workbooks (2) |
 | [vmray_emails_CL](tables/vmray-emails-cl.md) 📖 | Schema | - | - | - |
 | [VMRaySubmissions_CL](tables/vmraysubmissions-cl.md) 📖 | Schema | - | - | - |
 | [VMware_CWS_DLPLogs_CL](tables/vmware-cws-dlplogs-cl.md) 📖 | Connector | [1](tables/vmware-cws-dlplogs-cl.md) | [1](tables/vmware-cws-dlplogs-cl.md) | Analytics |
@@ -2577,25 +2578,25 @@ Browse tables alphabetically:
 
 | Table | Discovered Via | Solutions | Connectors | Content |
 |-------|:---------------|:---------:|:----------:|:--------|
-| [W3CIISLog](tables/w3ciislog.md) 📖 | Connector | [9](tables/w3ciislog.md) | [2](tables/w3ciislog.md) | Analytics, Hunting, Workbooks |
+| [W3CIISLog](tables/w3ciislog.md) 📖 | Connector | [9](tables/w3ciislog.md) | [2](tables/w3ciislog.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [WaaSDeploymentStatus](tables/waasdeploymentstatus.md) 📖 | Docs | - | - | - |
 | [WaaSInsiderStatus](tables/waasinsiderstatus.md) 📖 | Docs | - | - | - |
 | [WaaSUpdateStatus](tables/waasupdatestatus.md) 📖 | Docs | - | - | - |
-| [Watchlist](tables/watchlist.md) 📖 | Content | [5](tables/watchlist.md) | - | Analytics, Hunting, Workbooks |
+| [Watchlist](tables/watchlist.md) 📖 | Content | [5](tables/watchlist.md) | - | Analytics, Hunting, Workbooks (2), custom_detection |
 | [WDAVStatus](tables/wdavstatus.md) 📖 | Docs | - | - | - |
 | [WDAVThreat](tables/wdavthreat.md) 📖 | Docs | - | - | - |
 | [web_assets_CL](tables/web-assets-cl.md) 📖 🔶 | Connector | [1](tables/web-assets-cl.md) | [2](tables/web-assets-cl.md) | - |
 | [WebPubSubConnectivity](tables/webpubsubconnectivity.md) 📖 | Docs | - | - | - |
 | [WebPubSubHttpRequest](tables/webpubsubhttprequest.md) 📖 | Docs | - | - | - |
 | [WebPubSubMessaging](tables/webpubsubmessaging.md) 📖 | Docs | - | - | - |
-| [WebSession_Summarized_DstIP_CL](tables/websession-summarized-dstip-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-dstip-cl.md) | - | Analytics, Playbooks, Workbooks |
-| [WebSession_Summarized_DstIPV1_CL](tables/websession-summarized-dstipv1-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-dstipv1-cl.md) | - | Analytics, Playbooks, Workbooks |
-| [WebSession_Summarized_SrcInfo_CL](tables/websession-summarized-srcinfo-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-srcinfo-cl.md) | - | Analytics, Playbooks, Workbooks |
-| [WebSession_Summarized_SrcInfoV1_CL](tables/websession-summarized-srcinfov1-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-srcinfov1-cl.md) | - | Analytics, Playbooks, Workbooks |
-| [WebSession_Summarized_SrcIP_CL](tables/websession-summarized-srcip-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-srcip-cl.md) | - | Analytics, Playbooks, Workbooks |
-| [WebSession_Summarized_SrcIPV1_CL](tables/websession-summarized-srcipv1-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-srcipv1-cl.md) | - | Analytics, Playbooks, Workbooks |
-| [WebSession_Summarized_ThreatInfo_CL](tables/websession-summarized-threatinfo-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-threatinfo-cl.md) | - | Analytics, Playbooks, Workbooks |
-| [WebSession_Summarized_ThreatInfoV1_CL](tables/websession-summarized-threatinfov1-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-threatinfov1-cl.md) | - | Analytics, Playbooks, Workbooks |
+| [WebSession_Summarized_DstIP_CL](tables/websession-summarized-dstip-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-dstip-cl.md) | - | Analytics, Playbooks, Workbooks, custom_detection |
+| [WebSession_Summarized_DstIPV1_CL](tables/websession-summarized-dstipv1-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-dstipv1-cl.md) | - | Analytics, Playbooks, Workbooks, custom_detection |
+| [WebSession_Summarized_SrcInfo_CL](tables/websession-summarized-srcinfo-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-srcinfo-cl.md) | - | Analytics, Playbooks, Workbooks, custom_detection |
+| [WebSession_Summarized_SrcInfoV1_CL](tables/websession-summarized-srcinfov1-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-srcinfov1-cl.md) | - | Analytics, Playbooks, Workbooks, custom_detection |
+| [WebSession_Summarized_SrcIP_CL](tables/websession-summarized-srcip-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-srcip-cl.md) | - | Analytics, Playbooks, Workbooks, custom_detection |
+| [WebSession_Summarized_SrcIPV1_CL](tables/websession-summarized-srcipv1-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-srcipv1-cl.md) | - | Analytics, Playbooks, Workbooks, custom_detection |
+| [WebSession_Summarized_ThreatInfo_CL](tables/websession-summarized-threatinfo-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-threatinfo-cl.md) | - | Analytics, Playbooks, Workbooks, custom_detection |
+| [WebSession_Summarized_ThreatInfoV1_CL](tables/websession-summarized-threatinfov1-cl.md) 📖 🔶 | Content | [1](tables/websession-summarized-threatinfov1-cl.md) | - | Analytics, Playbooks, Workbooks, custom_detection |
 | [WhisperASNReputation_CL](tables/whisperasnreputation-cl.md) 📖 | Content | [1](tables/whisperasnreputation-cl.md) | - | Analytics, Hunting, Workbooks |
 | [WhisperHistory_CL](tables/whisperhistory-cl.md) 📖 | Content | [1](tables/whisperhistory-cl.md) | - | Analytics, Workbooks |
 | [WhisperInfraContext_CL](tables/whisperinfracontext-cl.md) 📖 | Content | [1](tables/whisperinfracontext-cl.md) | - | Analytics, Hunting, Workbooks |
@@ -2613,15 +2614,15 @@ Browse tables alphabetically:
 | [Windows365ConnectionLogs](tables/windows365connectionlogs.md) 📖 | Docs | - | - | - |
 | [Windows365NetworkLogs](tables/windows365networklogs.md) 📖 | Docs | - | - | - |
 | [WindowsClientAssessmentRecommendation](tables/windowsclientassessmentrecommendation.md) 📖 | Docs | - | - | - |
-| [WindowsEvent](tables/windowsevent.md) 📖 | Connector | [11](tables/windowsevent.md) | [2](tables/windowsevent.md) | Analytics, Hunting, Workbooks |
-| [WindowsFirewall](tables/windowsfirewall.md) 📖 | Connector | [7](tables/windowsfirewall.md) | [1](tables/windowsfirewall.md) | Analytics, Workbooks |
+| [WindowsEvent](tables/windowsevent.md) 📖 | Connector | [11](tables/windowsevent.md) | [2](tables/windowsevent.md) | Analytics, Hunting, Workbooks, custom_detection |
+| [WindowsFirewall](tables/windowsfirewall.md) 📖 | Connector | [7](tables/windowsfirewall.md) | [1](tables/windowsfirewall.md) | Analytics, Workbooks (2) |
 | [WindowsServerAssessmentRecommendation](tables/windowsserverassessmentrecommendation.md) 📖 | Docs | - | - | - |
 | [WireData](tables/wiredata.md) 📖 | Content | [3](tables/wiredata.md) | - | Hunting, Workbooks |
 | [WizAuditLogs_CL](tables/wizauditlogs-cl.md) 📖 🔶 | Connector | [1](tables/wizauditlogs-cl.md) | [1](tables/wizauditlogs-cl.md) | - |
 | [WizAuditLogsV2_CL](tables/wizauditlogsv2-cl.md) 📖 🔶 | Connector | [1](tables/wizauditlogsv2-cl.md) | [1](tables/wizauditlogsv2-cl.md) | - |
-| [WizAuditLogsV3_CL](tables/wizauditlogsv3-cl.md) | Connector | [1](tables/wizauditlogsv3-cl.md) | [1](tables/wizauditlogsv3-cl.md) | - |
+| [WizAuditLogsV3_CL](tables/wizauditlogsv3-cl.md) | Connector | [1](tables/wizauditlogsv3-cl.md) | [1](tables/wizauditlogsv3-cl.md) | Workbooks |
 | [WizAuditlogsV3_CL](tables/wizauditlogsv3-cl.md) 📖 | Schema | - | - | - |
-| [WizDetectionsV3_CL](tables/wizdetectionsv3-cl.md) 📖 | Connector | [1](tables/wizdetectionsv3-cl.md) | [1](tables/wizdetectionsv3-cl.md) | - |
+| [WizDetectionsV3_CL](tables/wizdetectionsv3-cl.md) 📖 | Connector | [1](tables/wizdetectionsv3-cl.md) | [1](tables/wizdetectionsv3-cl.md) | Workbooks |
 | [WizIssues_CL](tables/wizissues-cl.md) 📖 🔶 | Connector | [1](tables/wizissues-cl.md) | [1](tables/wizissues-cl.md) | - |
 | [WizIssuesV2_CL](tables/wizissuesv2-cl.md) 📖 🔶 | Connector | [1](tables/wizissuesv2-cl.md) | [1](tables/wizissuesv2-cl.md) | - |
 | [WizIssuesV3_CL](tables/wizissuesv3-cl.md) 📖 | Connector | [1](tables/wizissuesv3-cl.md) | [1](tables/wizissuesv3-cl.md) | Workbooks |
@@ -2717,7 +2718,7 @@ Browse tables alphabetically:
 | [ZNSegmentAuditNativePoller_CL](tables/znsegmentauditnativepoller-cl.md) | Connector | [1](tables/znsegmentauditnativepoller-cl.md) | [2](tables/znsegmentauditnativepoller-cl.md) | Analytics, Hunting, Workbooks |
 | [Zoom_CL](tables/zoom-cl.md) 📖 | Connector | [1](tables/zoom-cl.md) | [1](tables/zoom-cl.md) | Workbooks |
 | [ZoomV2_CL](tables/zoomv2-cl.md) 📖 | Connector | [1](tables/zoomv2-cl.md) | [1](tables/zoomv2-cl.md) | Workbooks |
-| [ZPA_CL](tables/zpa-cl.md) 📖 | Connector | [2](tables/zpa-cl.md) | [2](tables/zpa-cl.md) | Analytics, Hunting, Workbooks |
+| [ZPA_CL](tables/zpa-cl.md) 📖 | Connector | [2](tables/zpa-cl.md) | [2](tables/zpa-cl.md) | Analytics, Hunting, Workbooks (2), custom_detection |
 | [ZTSGraph](tables/ztsgraph.md) 📖 | Docs | - | - | - |
 | [ZTSJobStatus](tables/ztsjobstatus.md) 📖 | Docs | - | - | - |
 | [ZTSMetadata](tables/ztsmetadata.md) 📖 | Docs | - | - | - |

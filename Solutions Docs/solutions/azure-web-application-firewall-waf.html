@@ -101,22 +101,22 @@
 <tr>
   <td><a href="../tables/agwaccesslogs.html"><code>AGWAccessLogs</code></a></td>
   <td>-</td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/agwfirewalllogs.html"><code>AGWFirewallLogs</code></a></td>
   <td>-</td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> 🔶</td>
   <td><a href="../connectors/waf.html">Azure Web Application Firewall (WAF)</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/event.html"><code>Event</code></a></td>
   <td>-</td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 </tbody>
 </table>
@@ -124,7 +124,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>14 content item(s)</strong>:</p>
+<p>This solution includes <strong>28 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -138,7 +138,15 @@
   <td style="text-align:left">10</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">10</td>
+</tr>
+<tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">4</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">4</td>
 </tr>
 </tbody>
@@ -216,6 +224,68 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-a-potentially-malicious-web-request-was-executed-against-a-web-se-xdr-46ac55ae-47b8-414a-8f94-89ccd1962178-28a7c86d.html">A potentially malicious web request was executed against a web server</a></td>
+  <td style="text-align:left">'Detects unobstructed Web Application Firewall (WAF) activity in sessions where the WAF blocked inco...</td>
+  <td style="text-align:left"><a href="../tables/agwaccesslogs.html"><code>AGWAccessLogs</code></a> <em>(read)</em><br><a href="../tables/agwfirewalllogs.html"><code>AGWFirewallLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-afd-waf-code-injection-xdr-ded8168e-c806-4772-af30-10576e0a7529-6cfe05b2.html">AFD WAF - Code Injection</a></td>
+  <td style="text-align:left">'Identifies a Code Injection or File Inclusion match on a request blocked by the managed anomaly-sco...</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-afd-waf-path-traversal-attack-xdr-a4d99328-e4e6-493d-b0d5-57e6f9ddae77-56d6c0b6.html">AFD WAF - Path Traversal Attack</a></td>
+  <td style="text-align:left">'Identifies a Path Traversal match on a request blocked by the managed anomaly-score threshold rule ...</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-app-gw-waf-code-injection-xdr-912a18fc-6165-446b-8740-81ae6c3f75ee-0de5846a.html">App GW WAF - Code Injection</a></td>
+  <td style="text-align:left">'Identifies a match for a Code Injection based attack in the App Gateway WAF logs. The threshold val...</td>
+  <td style="text-align:left"><a href="../tables/agwfirewalllogs.html"><code>AGWFirewallLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-app-gw-waf-path-traversal-attack-xdr-b6c3a8a6-d22c-4882-9c57-abc01690938b-dafbf528.html">App GW WAF - Path Traversal Attack</a></td>
+  <td style="text-align:left">'Identifies a Path Traversal match on a request blocked by the managed anomaly-score threshold rule....</td>
+  <td style="text-align:left"><a href="../tables/agwfirewalllogs.html"><code>AGWFirewallLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-app-gateway-waf-sqli-detection-xdr-bdb2cd63-99f2-472e-b1b9-acba473b6744-8c9ebf12.html">App Gateway WAF - SQLi Detection</a></td>
+  <td style="text-align:left">'Identifies a match for a SQL Injection attack in the App Gateway WAF logs. The threshold value in t...</td>
+  <td style="text-align:left"><a href="../tables/agwfirewalllogs.html"><code>AGWFirewallLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-app-gateway-waf-scanner-detection-xdr-9b8dd8fd-f192-42eb-84f6-541920400a7a-937854f7.html">App Gateway WAF - Scanner Detection</a></td>
+  <td style="text-align:left">'Identifies a match for a Scanner detection user agent based attack in the App Gateway WAF logs. The...</td>
+  <td style="text-align:left"><a href="../tables/agwfirewalllogs.html"><code>AGWFirewallLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-app-gateway-waf-xss-detection-xdr-1c7ff502-2ad4-4970-9d29-9210c6753138-4b956bcd.html">App Gateway WAF - XSS Detection</a></td>
+  <td style="text-align:left">'Identifies a match for an XSS attack in the App Gateway WAF logs. The threshold value in the query ...</td>
+  <td style="text-align:left"><a href="../tables/agwfirewalllogs.html"><code>AGWFirewallLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-front-door-premium-waf-sqli-detection-xdr-16da3a2a-af29-48a0-8606-d467c180fe18-58391f46.html">Front Door Premium WAF - SQLi Detection</a></td>
+  <td style="text-align:left">'Identifies a SQL Injection match on a request blocked by the managed anomaly-score threshold rule i...</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-front-door-premium-waf-xss-detection-xdr-b7643904-5081-4920-917e-a559ddc3448f-c6acf62a.html">Front Door Premium WAF - XSS Detection</a></td>
+  <td style="text-align:left">'Identifies an XSS match on a request blocked by the managed anomaly-score threshold rule in Prevent...</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="workbooks">Workbooks</h3>
 <table>
 <thead>
@@ -240,6 +310,38 @@
 <tr>
   <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-webapplicationfirewallwaftypeevents-bc7c447b.html">WebApplicationFirewallWAFTypeEvents</a></td>
   <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a><br><a href="../tables/event.html"><code>Event</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-azure-waf-a374c3f4-babb-5520-8832-366fe8bd6071-3ef66539.html">Microsoft Web Application Firewall (WAF) - Azure WAF</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em><br><a href="../tables/event.html"><code>Event</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-firewall-events-da2b058d-fac5-5924-9e7f-da781ce9aa5b-60ee3825.html">Microsoft Web Application Firewall (WAF) - firewall events</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-gateway-access-events-8d7aabc2-f97c-5cfe-bd53-4f9478e1b4e8-05947172.html">Microsoft Web Application Firewall (WAF) - gateway access events</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-overview-b6b63aa4-e7c8-557a-b87a-2566588ed8cf-f67d59fa.html">Microsoft Web Application Firewall (WAF) - overview</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

@@ -73,7 +73,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (4)
+## Content Items Using This Table (6)
 
 ### Analytic Rules (1)
 
@@ -82,6 +82,14 @@ This table is ingested by the following connectors:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [Create Incident for XDR Alerts](../content/trend-micro-vision-one-create-incident-for-xdr-alerts-0febd8cc-1b8d-45ed-87b3-e1e8a57d14cd-cbe34215.md) |  |
+
+### Defender Custom Detections (1)
+
+**In solution [Trend Micro Vision One](../solutions/trend-micro-vision-one.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Create Incident for XDR Alerts](../content/trend-micro-vision-one-create-incident-for-xdr-alerts-xdr-0febd8cc-1b8d-45ed-87b3-e1e8a57d14cd-b177ef57.md) |  |
 
 ### Workbooks (3)
 
@@ -97,6 +105,14 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Data_Latency_Workbook](../content/github-only-data-latency-workbook-6c04e6e6.md) |  |
 | [TrendMicroXDROverview](../content/github-only-trendmicroxdroverview-fd0efed8.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Trend Micro Vision One](../solutions/trend-micro-vision-one.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Trend Vision One Alert Overview](../content/trend-micro-vision-one-trend-vision-one-alert-overview-627d33a2-57d6-54ef-8e8d-0289ff73d46c-19747fa4.md) |  |
 
 ## Parsers Using This Table (1)
 

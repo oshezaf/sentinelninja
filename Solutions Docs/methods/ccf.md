@@ -19,9 +19,9 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | Metric | Count |
 |:-------|------:|
 | Total Connectors | **274** |
-| Active | 233 |
+| Active | 232 |
 | Deprecated 🚫 | 5 |
-| Unpublished ⚠️ | 36 |
+| Unpublished ⚠️ | 37 |
 
 ## Connectors Using This Method
 
@@ -163,7 +163,7 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | [KELA - Brand Control Connector](../connectors/kelabrandcontrolccfconnector.md) ⚠️ | KELA Cyber | 1 | [KELABrandControl](../solutions/kelabrandcontrol.md) |
 | [KELA - Identity Guard Connector](../connectors/kelaidentityguardccfconnector.md) ⚠️ | KELA Cyber | 1 | [KELAIdentityGuard](../solutions/kelaidentityguard.md) |
 | [KELA - Monitor Connector](../connectors/kelamonitorccfconnector.md) ⚠️ | KELA Cyber | 1 | [KELAMonitor](../solutions/kelamonitor.md) |
-| [KnowBe4 Defend](../connectors/knowbe4defendpolling.md) 🔶 | KnowBe4 | 2 | [KnowBe4 Defend](../solutions/knowbe4-defend.md) |
+| [KnowBe4 Defend](../connectors/knowbe4defendpolling.md) ⚠️ 🔶 | KnowBe4 | 2 | [KnowBe4 Defend](../solutions/knowbe4-defend.md) |
 | [LastPass Enterprise - Reporting (Polling CCP)](../connectors/lastpass-polling.md) 🔶 | The Collective Consulting BV | 1 | [Lastpass Enterprise Activity Monitoring](../solutions/lastpass-enterprise-activity-monitoring.md) |
 | [Lookout Mobile Threat Detection Connector (via Codeless Connector Framework)](../connectors/lookoutstreaming-definition.md) | Lookout | 1 | [Lookout](../solutions/lookout.md) |
 | [MailRisk by Secure Practice](../connectors/securepracticemailriskconnector.md) | Secure Practice | 1 | [MailRisk](../solutions/mailrisk.md) |

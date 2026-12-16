@@ -110,7 +110,7 @@
 <p><strong>This solution does not include data connectors.</strong></p>
 <p>This solution may contain other components such as analytics rules, workbooks, hunting queries, or playbooks.</p>
 <h2 id="tables-used">Tables Used</h2>
-<p>This solution queries <strong>2 table(s)</strong> from its content items:</p>
+<p>This solution queries <strong>3 table(s)</strong> from its content items:</p>
 <table>
 <thead>
 <tr>
@@ -120,17 +120,21 @@
 </thead>
 <tbody>
 <tr>
+  <td><a href="../tables/asimdnsactivitylogs.html"><code>ASimDnsActivityLogs</code></a></td>
+  <td>Defender Workbook</td>
+</tr>
+<tr>
   <td><a href="../tables/dns-summarized-logs-ipv1-cl.html"><code>DNS_Summarized_Logs_ipV1_CL</code></a></td>
-  <td>Analytics, Hunting, Playbooks, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Playbooks, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/dns-summarized-logs-sourceinfov1-cl.html"><code>DNS_Summarized_Logs_sourceInfoV1_CL</code></a></td>
-  <td>Analytics, Hunting, Playbooks, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Playbooks, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h3 id="internal-tables">Internal Tables</h3>
-<p>The following <strong>5 table(s)</strong> are used internally by this solution's content items:</p>
+<p>The following <strong>6 table(s)</strong> are used internally by this solution's content items:</p>
 <table>
 <thead>
 <tr>
@@ -140,16 +144,20 @@
 </thead>
 <tbody>
 <tr>
+  <td><a href="../tables/alertinfo.html"><code>AlertInfo</code></a></td>
+  <td>Defender Workbook</td>
+</tr>
+<tr>
   <td><a href="../tables/anomalies.html"><code>Anomalies</code></a></td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 <tr>
   <td><a href="../tables/dns-summarized-logs-ip-cl.html"><code>DNS_Summarized_Logs_ip_CL</code></a></td>
-  <td>Analytics, Hunting, Playbooks (writes), Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Playbooks (writes), Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/dns-summarized-logs-sourceinfo-cl.html"><code>DNS_Summarized_Logs_sourceInfo_CL</code></a></td>
-  <td>Analytics, Hunting, Playbooks (writes), Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Playbooks (writes), Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
@@ -157,12 +165,12 @@
 </tr>
 <tr>
   <td><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>23 content item(s)</strong>:</p>
+<p>This solution includes <strong>33 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -180,11 +188,19 @@
   <td style="text-align:left">9</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">9</td>
+</tr>
+<tr>
   <td style="text-align:left">Playbooks</td>
   <td style="text-align:left">2</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -256,6 +272,63 @@
   <td style="text-align:left"><a href="../content/dns-essentials-rare-client-observed-with-high-reverse-dns-lookup-count-static-threshold-based-asim-dns-s-77b7c820-5f60-4779-8bdb-f06e21add5f1-4a01cdd0.html">Rare client observed with high reverse DNS lookup count - Static threshold based (ASIM DNS Solution)</a></td>
   <td style="text-align:left">Medium</td>
   <td style="text-align:left">Reconnaissance</td>
+  <td style="text-align:left">-</td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dns-essentials-detect-dns-queries-reporting-multiple-errors-from-different-clients-anomaly-based-asi-xdr-cf687598-5a2c-46f8-81c8-06b15ed489b1-6295c9da.html">Detect DNS queries reporting multiple errors from different clients - Anomaly Based (ASIM DNS Solution)</a></td>
+  <td style="text-align:left">'This rule makes use of the series decompose anomaly method to generate an alert when multiple clien...</td>
+  <td style="text-align:left"><a href="../tables/dns-summarized-logs-ipv1-cl.html"><code>DNS_Summarized_Logs_ipV1_CL</code></a> <em>(read)</em><br><a href="../tables/dns-summarized-logs-sourceinfov1-cl.html"><code>DNS_Summarized_Logs_sourceInfoV1_CL</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/anomalies.html"><code>Anomalies</code></a> <em>(read)</em><br><a href="../tables/dns-summarized-logs-ip-cl.html"><code>DNS_Summarized_Logs_ip_CL</code></a> <em>(read)</em><br><a href="../tables/dns-summarized-logs-sourceinfo-cl.html"><code>DNS_Summarized_Logs_sourceInfo_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dns-essentials-detect-dns-queries-reporting-multiple-errors-from-different-clients-static-threshold--xdr-5b8344eb-fa28-4ac3-bcff-bc19d5d63089-d573d00d.html">Detect DNS queries reporting multiple errors from different clients - Static threshold based (ASIM DNS Solution)</a></td>
+  <td style="text-align:left">'This rule creates an alert when multiple clients report errors for the same DNS query. This helps i...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dns-essentials-detect-excessive-nxdomain-dns-queries-anomaly-based-asim-dns-solution-xdr-02f23312-1a33-4390-8b80-f7cd4df4dea0-a7a30213.html">Detect excessive NXDOMAIN DNS queries - Anomaly based (ASIM DNS Solution)</a></td>
+  <td style="text-align:left">'This rule makes use of the series decompose anomaly method to generate an alert when client request...</td>
+  <td style="text-align:left"><a href="../tables/dns-summarized-logs-ipv1-cl.html"><code>DNS_Summarized_Logs_ipV1_CL</code></a> <em>(read)</em><br><a href="../tables/dns-summarized-logs-sourceinfov1-cl.html"><code>DNS_Summarized_Logs_sourceInfoV1_CL</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/anomalies.html"><code>Anomalies</code></a> <em>(read)</em><br><a href="../tables/dns-summarized-logs-ip-cl.html"><code>DNS_Summarized_Logs_ip_CL</code></a> <em>(read)</em><br><a href="../tables/dns-summarized-logs-sourceinfo-cl.html"><code>DNS_Summarized_Logs_sourceInfo_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dns-essentials-detect-excessive-nxdomain-dns-queries-static-threshold-based-asim-dns-solution-xdr-4ab8b09e-3c23-4974-afbe-7e653779eb2b-b1478387.html">Detect excessive NXDOMAIN DNS queries - Static threshold based (ASIM DNS Solution)</a></td>
+  <td style="text-align:left">'This rule generates an alert when the configured threshold for DNS queries to non-existent domains ...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dns-essentials-ngrok-reverse-proxy-on-network-asim-dns-solution-xdr-50b0dfb7-2c94-4eaf-a332-a5936d78c263-d343e6a6.html">Ngrok Reverse Proxy on Network (ASIM DNS Solution)</a></td>
+  <td style="text-align:left">'This detection identifies the top four Ngrok domains from DNS resolution. Ngrok reverse proxy can b...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dns-essentials-potential-dga-domain-generation-algorithm-detected-via-repetitive-failures-anomaly-ba-xdr-01191239-274e-43c9-b154-3a042692af06-7d6f6da7.html">Potential DGA(Domain Generation Algorithm) detected via Repetitive Failures - Anomaly based (ASIM DNS Solution)</a></td>
+  <td style="text-align:left">'This rule makes use of the series decompose anomaly method to detect clients with a high NXDomain r...</td>
+  <td style="text-align:left"><a href="../tables/dns-summarized-logs-ipv1-cl.html"><code>DNS_Summarized_Logs_ipV1_CL</code></a> <em>(read)</em><br><a href="../tables/dns-summarized-logs-sourceinfov1-cl.html"><code>DNS_Summarized_Logs_sourceInfoV1_CL</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/anomalies.html"><code>Anomalies</code></a> <em>(read)</em><br><a href="../tables/dns-summarized-logs-ip-cl.html"><code>DNS_Summarized_Logs_ip_CL</code></a> <em>(read)</em><br><a href="../tables/dns-summarized-logs-sourceinfo-cl.html"><code>DNS_Summarized_Logs_sourceInfo_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dns-essentials-potential-dga-domain-generation-algorithm-detected-via-repetitive-failures-static-thr-xdr-89ba52fa-96a7-4653-829a-ca49bb13336c-af64196f.html">Potential DGA(Domain Generation Algorithm) detected via Repetitive Failures - Static threshold based (ASIM DNS Solution)</a></td>
+  <td style="text-align:left">'This rule identifies clients with a high NXDomain count, which could be indicative of a DGA (cyclin...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dns-essentials-rare-client-observed-with-high-reverse-dns-lookup-count-anomaly-based-asim-dns-soluti-xdr-0fe6bde4-b215-480c-99b4-84a96edcdbd7-9504e314.html">Rare client observed with high reverse DNS lookup count - Anomaly based (ASIM DNS Solution)</a></td>
+  <td style="text-align:left">'This rule makes use of the series decompose anomaly method to identify clients with high reverse DN...</td>
+  <td style="text-align:left">-</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dns-essentials-rare-client-observed-with-high-reverse-dns-lookup-count-static-threshold-based-asim-d-xdr-77b7c820-5f60-4779-8bdb-f06e21add5f1-8695aaef.html">Rare client observed with high reverse DNS lookup count - Static threshold based (ASIM DNS Solution)</a></td>
+  <td style="text-align:left">'This rule identifies clients with high reverse DNS counts, which could be carrying out reconnaissan...</td>
   <td style="text-align:left">-</td>
 </tr>
 </tbody>
@@ -334,6 +407,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/dns-essentials-dnssolutionworkbook-9b8ac8e7.html">DNSSolutionWorkbook</a></td>
   <td style="text-align:left"><a href="../tables/dns-summarized-logs-ipv1-cl.html"><code>DNS_Summarized_Logs_ipV1_CL</code></a><br><a href="../tables/dns-summarized-logs-sourceinfov1-cl.html"><code>DNS_Summarized_Logs_sourceInfoV1_CL</code></a><br><em>Internal use:</em><br><a href="../tables/dns-summarized-logs-ip-cl.html"><code>DNS_Summarized_Logs_ip_CL</code></a><br><a href="../tables/dns-summarized-logs-sourceinfo-cl.html"><code>DNS_Summarized_Logs_sourceInfo_CL</code></a><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dns-essentials-dns-essentials-workbook-3723d634-8e30-59ff-af78-28d5c00ced0d-a073f454.html">DNS Essentials Workbook</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/asimdnsactivitylogs.html"><code>ASimDnsActivityLogs</code></a> <em>(read)</em><br><a href="../tables/dns-summarized-logs-ipv1-cl.html"><code>DNS_Summarized_Logs_ipV1_CL</code></a> <em>(read)</em><br><a href="../tables/dns-summarized-logs-sourceinfov1-cl.html"><code>DNS_Summarized_Logs_sourceInfoV1_CL</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em><br><a href="../tables/dns-summarized-logs-ip-cl.html"><code>DNS_Summarized_Logs_ip_CL</code></a> <em>(read)</em><br><a href="../tables/dns-summarized-logs-sourceinfo-cl.html"><code>DNS_Summarized_Logs_sourceInfo_CL</code></a> <em>(read)</em><br><a href="../tables/threatintelindicators.html"><code>ThreatIntelIndicators</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

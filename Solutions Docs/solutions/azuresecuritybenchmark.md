@@ -59,8 +59,8 @@ This solution queries **18 table(s)** from its content items:
 | [`SecurityBaseline`](../tables/securitybaseline.md) | Workbooks |
 | [`SecurityEvent`](../tables/securityevent.md) | Workbooks |
 | [`SecurityNestedRecommendation`](../tables/securitynestedrecommendation.md) | Workbooks |
-| [`SecurityRecommendation`](../tables/securityrecommendation.md) | Analytics |
-| [`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) | Analytics, Workbooks |
+| [`SecurityRecommendation`](../tables/securityrecommendation.md) | Analytics, Custom Detection |
+| [`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) | Analytics, Custom Detection, Workbooks |
 | [`SigninLogs`](../tables/signinlogs.md) | Workbooks |
 
 ### Internal Tables
@@ -76,12 +76,13 @@ The following **4 table(s)** are used internally by this solution's content item
 
 ## Content Items
 
-This solution includes **5 content item(s)**:
+This solution includes **6 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Playbooks | 3 |
 | Analytic Rules | 1 |
+| Custom Detection | 1 |
 | Workbooks | 1 |
 
 ### Analytic Rules
@@ -89,6 +90,12 @@ This solution includes **5 content item(s)**:
 | Name | Severity | Tactics | Tables Used |
 |:-----|:---------|:--------|:------------|
 | [Azure Security Benchmark Posture Changed](../content/azuresecuritybenchmark-azure-security-benchmark-posture-changed-0610e72f-ceaf-42d1-879e-952a1bd8d07a-131c2b8a.md) | Medium | Discovery | [`SecurityRecommendation`](../tables/securityrecommendation.md)<br>[`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Azure Security Benchmark Posture Changed](../content/azuresecuritybenchmark-azure-security-benchmark-posture-changed-xdr-0610e72f-ceaf-42d1-879e-952a1bd8d07a-fb738d49.md) | This rule monitors Azure policies aligned with the Azure Security Benchmark regulatory compliance in... | [`SecurityRecommendation`](../tables/securityrecommendation.md) *(read)*<br>[`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) *(read)* |
 
 ### Workbooks
 

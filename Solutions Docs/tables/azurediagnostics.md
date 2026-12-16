@@ -208,7 +208,7 @@ Official Microsoft Learn documentation for field/column information:
 
 - [AzureDiagnostics Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/azurediagnostics)
 
-## Solutions (37)
+## Solutions (38)
 
 This table is used by the following solutions:
 
@@ -240,6 +240,7 @@ This table is used by the following solutions:
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [NISTSP80053](../solutions/nistsp80053.md)
 - [PCI DSS Compliance](../solutions/pci-dss-compliance.md)
+- [SOC Handbook](../solutions/soc-handbook.md)
 - [SentinelSOARessentials](../solutions/sentinelsoaressentials.md)
 - [Standalone Content](../solutions/standalone-content.md)
 - [Threat Intelligence](../solutions/threat-intelligence.md)
@@ -273,7 +274,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (112)
+## Content Items Using This Table (165)
 
 ### Analytic Rules (42)
 
@@ -368,6 +369,81 @@ This table is ingested by the following connectors:
 | [Malformed user agent](../content/standalone-content-malformed-user-agent-a357535e-f722-4afe-b375-cff362b2b376-cf52b023.md) |  |
 | [Mercury - Domain, Hash and IP IOCs - August 2022](../content/standalone-content-mercury-domain,-hash-and-ip-iocs-august-2022-ae10c588-7ff7-486c-9920-ab8b0bdb6ede-8b4a9fab.md) |  |
 | [Star Blizzard C2 Domains August 2022](../content/standalone-content-star-blizzard-c2-domains-august-2022-2149d9bb-8298-444c-8f99-f7bf0274dd05-bf017854.md) |  |
+
+### Defender Custom Detections (33)
+
+**In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Azure WAF matching for Log4j vuln(CVE-2021-44228)](../content/apache-log4j-vulnerability-detection-azure-waf-matching-for-log4j-vuln-cve-2021-44228-xdr-2de8abd6-a613-450e-95ed-08e503369fb3-fcf853d8.md) | `Category in "ApplicationGatewayFirewallLog,FrontdoorWebApplicationFirewallLog"`<br>`ResourceProvider == "MICROSOFT.NETWORK"` |
+| [Log4j vulnerability exploit aka Log4Shell IP IOC](../content/apache-log4j-vulnerability-detection-log4j-vulnerability-exploit-aka-log4shell-ip-ioc-xdr-6e575295-a7e6-464c-8192-3e1d8fd6a990-b5d666e2.md) | `Category in "AzureFirewallApplicationRule,AzureFirewallNetworkRule"`<br>`ResourceType == "AZUREFIREWALLS"` |
+| [User agent search for log4j exploitation attempt](../content/apache-log4j-vulnerability-detection-user-agent-search-for-log4j-exploitation-attempt-xdr-29283b22-a1c0-4d16-b0a9-3460b655a46a-a9a3f5ff.md) |  |
+
+**In solution [Azure DDoS Protection](../solutions/azure-ddos-protection.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [DDoS Attack IP Addresses - PPS Threshold](../content/azure-ddos-protection-ddos-attack-ip-addresses-pps-threshold-xdr-6e76fd9d-8104-41eb-bad3-26054a3ad5f0-8d7c967a.md) | `Category == "DDoSMitigationFlowLogs"`<br>`ResourceType == "PUBLICIPADDRESSES"` |
+| [DDoS Attack IP Addresses - Percent Threshold](../content/azure-ddos-protection-ddos-attack-ip-addresses-percent-threshold-xdr-402a42ad-f31c-48d1-8f80-0200846b7f25-903a9f03.md) |  |
+
+**In solution [Azure Firewall](../solutions/azure-firewall.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Abnormal Deny Rate for Source IP](../content/azure-firewall-abnormal-deny-rate-for-source-ip-xdr-d36bb1e3-5abc-4037-ad9a-24ba3469819e-8be57d1a.md) |  |
+| [Abnormal Port to Protocol](../content/azure-firewall-abnormal-port-to-protocol-xdr-826f930c-2f25-4508-8e75-a95b809a4e15-9a056689.md) |  |
+| [Multiple Sources Affected by the Same TI Destination](../content/azure-firewall-multiple-sources-affected-by-the-same-ti-destination-xdr-4644baf7-3464-45dd-bd9d-e07687e25f81-15c64fd1.md) |  |
+| [Port Scan](../content/azure-firewall-port-scan-xdr-b2c5907b-1040-4692-9802-9946031017e8-6c7e6bc7.md) |  |
+| [Port Sweep](../content/azure-firewall-port-sweep-xdr-720335f4-ee8c-4270-9424-d0859222168c-877f211b.md) |  |
+| [Several deny actions registered](../content/azure-firewall-several-deny-actions-registered-xdr-f8dad4e9-3f19-4d70-ab7f-8f19ccd43a3e-ab8fe09b.md) |  |
+
+**In solution [Azure Key Vault](../solutions/azure-key-vault.md):** `ResourceType == "VAULTS"`
+
+| Content Item |
+|:-------------|
+| [Azure Key Vault access TimeSeries anomaly](../content/azure-key-vault-azure-key-vault-access-timeseries-anomaly-xdr-0914adab-90b5-47a3-a79f-7cdcac843aa7-23bd8f0a.md) |
+| [Mass secret retrieval from Azure Key Vault](../content/azure-key-vault-mass-secret-retrieval-from-azure-key-vault-xdr-24f8c234-d1ff-40ec-8b73-96b17a3a9c1c-811a8cd7.md) |
+| [NRT Sensitive Azure Key Vault operations](../content/azure-key-vault-nrt-sensitive-azure-key-vault-operations-xdr-884ead54-cb3f-4676-a1eb-b26532d6cbfd-d2a5d8d6.md) |
+| [Sensitive Azure Key Vault operations](../content/azure-key-vault-sensitive-azure-key-vault-operations-xdr-d6491be0-ab2d-439d-95d6-ad8ea39277c5-c2f6529e.md) |
+
+**In solution [Azure SQL Database solution for sentinel](../solutions/azure-sql-database-solution-for-sentinel.md):** `Category == "SQLSecurityAuditEvents"`
+
+| Content Item |
+|:-------------|
+| [Affected rows stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-affected-rows-stateful-anomaly-on-database-xdr-2a632013-379d-4993-956f-615063d31e10-fa503721.md) |
+| [Credential errors stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-credential-errors-stateful-anomaly-on-database-xdr-daa32afa-b5b6-427d-93e9-e32f3f359dd7-4ceabae5.md) |
+| [Drop attempts stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-drop-attempts-stateful-anomaly-on-database-xdr-237c3855-138c-4588-a68f-b870abd3bfc9-a7f18b0f.md) |
+| [Execution attempts stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-execution-attempts-stateful-anomaly-on-database-xdr-3367fd5e-44b3-4746-a9a5-dc15c8202490-5bc3e825.md) |
+| [Firewall errors stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-firewall-errors-stateful-anomaly-on-database-xdr-20f87813-3de0-4a9f-a8c0-6aaa3187be08-d6fa2b27.md) |
+| [Firewall rule manipulation attempts stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-firewall-rule-manipulation-attempts-stateful-anomaly-on-dat-xdr-05030ca6-ef66-42ca-b672-2e84d4aaf5d7-ce4878e3.md) |
+| [OLE object manipulation attempts stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-ole-object-manipulation-attempts-stateful-anomaly-on-databa-xdr-dabd7284-004b-4237-b5ee-a22acab19eb2-b2a46c2f.md) |
+| [Outgoing connection attempts stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-outgoing-connection-attempts-stateful-anomaly-on-database-xdr-c105513d-e398-4a02-bd91-54b9b2d6fa7d-400a4272.md) |
+| [Response rows stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-response-rows-stateful-anomaly-on-database-xdr-9851c360-5fd5-4bae-a117-b66d8476bf5e-908929a0.md) |
+| [Syntax errors stateful anomaly on database](../content/azure-sql-database-solution-for-sentinel-syntax-errors-stateful-anomaly-on-database-xdr-c815008d-f4d1-4645-b13b-8b4bc188d5de-3ec9d848.md) |
+
+**In solution [Azure Web Application Firewall (WAF)](../solutions/azure-web-application-firewall-waf.md):** `Category == "FrontDoorWebApplicationFirewallLog"`
+
+| Content Item |
+|:-------------|
+| [AFD WAF - Code Injection](../content/azure-web-application-firewall-waf-afd-waf-code-injection-xdr-ded8168e-c806-4772-af30-10576e0a7529-6cfe05b2.md) |
+| [AFD WAF - Path Traversal Attack](../content/azure-web-application-firewall-waf-afd-waf-path-traversal-attack-xdr-a4d99328-e4e6-493d-b0d5-57e6f9ddae77-56d6c0b6.md) |
+| [Front Door Premium WAF - SQLi Detection](../content/azure-web-application-firewall-waf-front-door-premium-waf-sqli-detection-xdr-16da3a2a-af29-48a0-8606-d467c180fe18-58391f46.md) |
+| [Front Door Premium WAF - XSS Detection](../content/azure-web-application-firewall-waf-front-door-premium-waf-xss-detection-xdr-b7643904-5081-4920-917e-a559ddc3448f-c6acf62a.md) |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [TI Map IP Entity to Azure SQL Security Audit Events](../content/threat-intelligence-new-ti-map-ip-entity-to-azure-sql-security-audit-events-xdr-239d987e-ee1b-4c49-b146-e88d682930a4-9dc658bc.md) | `Category == "SQLSecurityAuditEvents"`<br>`ResourceProvider == "MICROSOFT.SQL"` |
+| [TI Map IP entity to Azure Key Vault logs](../content/threat-intelligence-new-ti-map-ip-entity-to-azure-key-vault-logs-xdr-7c8051a7-3d29-4c0d-a340-893423f7b0a5-6c37c983.md) | `ResourceType == "VAULTS"` |
+| [TI Map IP entity to AzureFirewall](../content/threat-intelligence-new-ti-map-ip-entity-to-azurefirewall-xdr-4992d2f3-d6c0-4271-adac-b23532ba4492-c8ac32fc.md) |  |
+
+**In solution [Zinc Open Source](../solutions/zinc-open-source.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [[Deprecated] - Zinc Actor IOCs domains hashes IPs and useragent - October 2022](../content/zinc-open-source-[deprecated]-zinc-actor-iocs-domains-hashes-ips-and-useragent-october-2022-xdr-95543d6d-f00d-4193-a63f-4edeefb7ec36-12104365.md) |  |
 
 ### Hunting Queries (24)
 
@@ -608,6 +684,113 @@ This table is ingested by the following connectors:
 | [WebApplicationFirewallWAFTypeEvents](../content/github-only-webapplicationfirewallwaftypeevents-96b07e7c.md) | `Message contains "attack"` |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `Category in "Device,NetworkSecurityGroupEvent,kube-audit"`<br>`Category contains "Device"`<br>`Category contains "SQL"`<br>`ResourceProvider == "MICROSOFT.KEYVAULT"`<br>`ResourceType in "APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES"` |
 
+### Defender Workbooks (20)
+
+**In solution [Azure DDoS Protection](../solutions/azure-ddos-protection.md):** `Category in "DDoSMitigationFlowLogs,DDoSMitigationReports,DDoSProtectionNotifications"`<br>`Message == "Packet was forwarded to service"`<br>`Message startswith "Protocol violation"`<br>`Resource in ",{Resource:label}"`
+
+| Content Item |
+|:-------------|
+| [Azure DDoS Protection Workbook](../content/azure-ddos-protection-azure-ddos-protection-workbook-84ac055c-4250-51b1-b4f6-1bb654d1add0-f8d186a9.md) |
+
+**In solution [Azure Firewall](../solutions/azure-firewall.md):** `Category in "AzureFirewallApplicationRule,AzureFirewallDnsProxy,AzureFirewallNetworkRule"`<br>`Resource in ",{Resource:label}"`<br>`ResourceType == "AZUREFIREWALLS"`<br>`msg_s !has ". Rule Collection:"`<br>`msg_s !has ". Url"`<br>`msg_s !has "DNAT"`<br>`msg_s !has "No rule matched"`<br>`msg_s !has "Policy:"`<br>`msg_s !has "Reason:"`<br>`msg_s !has "Rule Collection"`<br>`msg_s !has "Rule Collection:"`<br>`msg_s !has "TLS extension was missing"`<br>`msg_s !has "Type="`<br>`msg_s !has "Url"`<br>`msg_s !has "Web Category:"`<br>`msg_s has ". No rule matched"`<br>`msg_s has ". Rule Collection:"`<br>`msg_s has ". Url"`<br>`msg_s has "DNAT"`<br>`msg_s has "Policy:"`<br>`msg_s has "Reason:"`<br>`msg_s has "Rule Collection Group"`<br>`msg_s has "Rule Collection:"`<br>`msg_s has "Type="`<br>`msg_s has "Url"`<br>`msg_s has "Web Category:"`
+
+| Content Item |
+|:-------------|
+| [Azure Firewall](../content/azure-firewall-azure-firewall-edd695e8-570e-5cff-b78f-41250efbe9f7-a4751fdc.md) |
+
+**In solution [Azure Key Vault](../solutions/azure-key-vault.md):** `Category == "AuditEvent"`<br>`ResourceType == "VAULTS"`
+
+| Content Item |
+|:-------------|
+| [Azure Key Vault Security](../content/azure-key-vault-azure-key-vault-security-ee5fd11b-dc37-50a1-a63d-5a9428fc20f0-31d125e6.md) |
+
+**In solution [Azure Web Application Firewall (WAF)](../solutions/azure-web-application-firewall-waf.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Web Application Firewall (WAF) - Azure WAF](../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-azure-waf-a374c3f4-babb-5520-8832-366fe8bd6071-3ef66539.md) | `Message has "attack"` |
+| [Microsoft Web Application Firewall (WAF) - firewall events](../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-firewall-events-da2b058d-fac5-5924-9e7f-da781ce9aa5b-60ee3825.md) | `Message == "*"`<br>`Message has "SQL Injection"`<br>`Message has "attack"`<br>`ResourceType == "APPLICATIONGATEWAYS"`<br>`action_s in "Blocked,Detected"`<br>`instanceId_s has "role"` |
+| [Microsoft Web Application Firewall (WAF) - gateway access events](../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-gateway-access-events-8d7aabc2-f97c-5cfe-bd53-4f9478e1b4e8-05947172.md) | `ResourceType == "APPLICATIONGATEWAYS"` |
+| [Microsoft Web Application Firewall (WAF) - overview](../content/azure-web-application-firewall-waf-microsoft-web-application-firewall-waf-overview-b6b63aa4-e7c8-557a-b87a-2566588ed8cf-f67d59fa.md) | `ResourceType == "APPLICATIONGATEWAYS"` |
+
+**In solution [Azure kubernetes Service](../solutions/azure-kubernetes-service.md):** `Category == "kube-audit"`<br>`Resource in "clusterrolebindings,events,pods,secrets"`
+
+| Content Item |
+|:-------------|
+| [Azure Kubernetes Service (AKS) Security](../content/azure-kubernetes-service-azure-kubernetes-service-aks-security-4aff05e1-468f-510c-b59c-bf92d239534b-998377bb.md) |
+
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):** `Category in "NetworkSecurityGroupEvent,kube-audit"`<br>`Category contains "SQL"`<br>`ResourceProvider == "MICROSOFT.KEYVAULT"`<br>`ResourceType in "APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES"`
+
+| Content Item |
+|:-------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |
+
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):** `Category == "AzureFirewallApplicationRule"`
+
+| Content Item |
+|:-------------|
+| [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |
+
+**In solution [DPDP Compliance](../solutions/dpdp-compliance.md):** `Category == "SQLSecurityAuditEvents"`<br>`ResourceType == "SERVERS/DATABASES"`
+
+| Content Item |
+|:-------------|
+| [Digital Personal Data Protection (DPDP) Compliance (Preview)](../content/dpdp-compliance-digital-personal-data-protection-dpdp-compliance-preview-0cdcebee-a4a4-5aa2-b643-48c9265b188c-80160709.md) |
+
+**In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):** `Category == "SQLSecurityAuditEvents"`<br>`ResourceType == "SERVERS/DATABASES"`
+
+| Content Item |
+|:-------------|
+| [GDPR Compliance And Data Security (Preview)](../content/gdpr-compliance-&-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.md) |
+
+**In solution [HIPAA Compliance](../solutions/hipaa-compliance.md):** `Category == "AzureFirewallNetworkRule"`<br>`Category == "SQLSecurityAuditEvents"`
+
+| Content Item |
+|:-------------|
+| [HIPAA Compliance Workbook (Preview)](../content/hipaa-compliance-hipaa-compliance-workbook-preview-30cac020-0a57-5d5b-abeb-282bc1b66a9d-2108bec2.md) |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `Category in "AzureFirewallApplicationRule,AzureFirewallNetworkRule,EntitlementManagement,FrontdoorWebApplicationFirewallLog,GatewayDiagnosticLog,GroupManagement,IKEDiagnosticLog,NetworkSecurityGroupEvent,RouteDiagnosticLog,TunnelDiagnosticLog,UserManagement,WebApplicationFirewallLogs,kube-audit"`<br>`Category contains "SQL"`<br>`Resource == "SOC-NS-AG-WAFV2"`<br>`ResourceProvider in "MICROSOFT.CONTAINERSERVICE,MICROSOFT.KEYVAULT"`<br>`ResourceType in "APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES,SERVERS/DATABASES"`<br>`msg_s !has ". Url"`<br>`msg_s !has "No rule matched"`<br>`msg_s !has "Reason:"`<br>`msg_s !has "Rule Collection"`<br>`msg_s !has "TLS extension was missing"`<br>`msg_s !has "Web Category:"`<br>`msg_s has ". No rule matched"`<br>`msg_s has ". Url"`<br>`msg_s has "Reason:"`<br>`msg_s has "Rule Collection Group"`<br>`msg_s has "Web Category:"`
+
+| Content Item |
+|:-------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):** `Category in "NetworkSecurityGroupEvent,kube-audit"`<br>`Category contains "SQL"`<br>`ResourceProvider == "MICROSOFT.KEYVAULT"`<br>`ResourceType in "APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES"`
+
+| Content Item |
+|:-------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |
+
+**In solution [PCI DSS Compliance](../solutions/pci-dss-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [PCI DSS Compliance](../content/pci-dss-compliance-pci-dss-compliance-741b5044-a5e9-5460-b64c-697e2d9be3b0-bdc175fa.md) |  |
+
+**In solution [SOC Handbook](../solutions/soc-handbook.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Sentinel Cost](../content/soc-handbook-microsoft-sentinel-cost-dafd4964-dd34-5c98-880a-5181d81f39b5-faae680a.md) |  |
+
+**In solution [SentinelSOARessentials](../solutions/sentinelsoaressentials.md):** `ResourceProvider == "MICROSOFT.LOGIC"`
+
+| Content Item |
+|:-------------|
+| [Automation health](../content/sentinelsoaressentials-automation-health-08ca7ffc-dcee-5754-9257-0f267d99ff02-7b24e03a.md) |
+
+**In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):** `ResourceType == "PUBLICIPADDRESSES"`
+
+| Content Item |
+|:-------------|
+| [Dynamic Threat Modeling Response](../content/threatanalysis&response-dynamic-threat-modeling-response-10651302-bb47-53a9-a6d8-ad6134d83582-5ac6388b.md) |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):** `Category in "ApplicationGatewayFirewallLog,AzureFirewallApplicationRule,AzureFirewallDnsProxy,AzureFirewallNetworkRule,DDoSMitigationReports,FrontdoorWebApplicationFirewallLog,NetworkSecurityGroupEvent,WebApplicationFirewallLogs,kube-audit"`<br>`Category contains "SQL"`<br>`Resource == "SOC-NS-AG-WAFV2"`<br>`ResourceProvider == "MICROSOFT.KEYVAULT"`<br>`ResourceType in "APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES"`<br>`msg_s !has ". Url"`<br>`msg_s !has "No rule matched"`<br>`msg_s !has "Reason:"`<br>`msg_s !has "Rule Collection"`<br>`msg_s !has "TLS extension was missing"`<br>`msg_s !has "Url"`<br>`msg_s !has "Web Category:"`<br>`msg_s has ". No rule matched"`<br>`msg_s has ". Url"`<br>`msg_s has "Reason:"`<br>`msg_s has "Rule Collection Group"`<br>`msg_s has "Url"`<br>`msg_s has "Web Category:"`
+
+| Content Item |
+|:-------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |
+
 ## Parsers Using This Table (2)
 
 ### Other Parsers (2)
@@ -617,80 +800,90 @@ This table is ingested by the following connectors:
 | [AzureFirewallApplicationRule](../parsers/azurefirewallapplicationrule.md) | *(Legacy)* |  |
 | [AzureFirewallNetworkRule](../parsers/azurefirewallnetworkrule.md) | *(Legacy)* | `Category == "AzureFirewallNetworkRule"` |
 
-## Selection Criteria Summary (45 criteria, 85 total references)
+## Selection Criteria Summary (46 criteria, 126 total references)
 
-References by type: 14 connectors, 70 content items, 0 ASIM parsers, 1 other parsers.
+References by type: 14 connectors, 111 content items, 0 ASIM parsers, 1 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Category == "SQLSecurityAuditEvents"` | - | 18 | - | - | **18** |
-| `ResourceType == "VAULTS"` | - | 6 | - | - | **6** |
+| `Category == "SQLSecurityAuditEvents"` | - | 28 | - | - | **28** |
+| `ResourceType == "VAULTS"` | - | 11 | - | - | **11** |
+| `Category == "SQLSecurityAuditEvents"`<br>`ResourceType == "SERVERS/DATABASES"` | - | 5 | - | - | **5** |
+| `ResourceProvider == "MICROSOFT.LOGIC"` | 1 | 3 | - | - | **4** |
 | `Category == "FrontDoorWebApplicationFirewallLog"`<br>`action_s in "AnomalyScoring,Block"`<br>`policyMode_s == "Prevention"`<br>`ruleName_s contains "949110"` | - | 4 | - | - | **4** |
+| `Category == "FrontDoorWebApplicationFirewallLog"` | - | 4 | - | - | **4** |
 | `Category in "ApplicationGatewayAccessLog,ApplicationGatewayFirewallLog,FrontdoorAccessLog,FrontdoorWebApplicationFirewallLog"` | - | 4 | - | - | **4** |
-| `ResourceProvider == "MICROSOFT.LOGIC"` | 1 | 2 | - | - | **3** |
-| `Category == "SQLSecurityAuditEvents"`<br>`ResourceType == "SERVERS/DATABASES"` | - | 3 | - | - | **3** |
-| `Category == "DDoSMitigationFlowLogs"`<br>`ResourceType == "PUBLICIPADDRESSES"` | - | 2 | - | - | **2** |
-| `Category == "SQLSecurityAuditEvents"`<br>`ResourceProvider == "MICROSOFT.SQL"` | - | 2 | - | - | **2** |
+| `ResourceType == "APPLICATIONGATEWAYS"` | - | 4 | - | - | **4** |
+| `Category in "NetworkSecurityGroupEvent,kube-audit"`<br>`Category contains "SQL"`<br>`ResourceProvider == "MICROSOFT.KEYVAULT"`<br>`ResourceType in "APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES"` | - | 4 | - | - | **4** |
+| `Category == "DDoSMitigationFlowLogs"`<br>`ResourceType == "PUBLICIPADDRESSES"` | - | 3 | - | - | **3** |
+| `Category == "SQLSecurityAuditEvents"`<br>`ResourceProvider == "MICROSOFT.SQL"` | - | 3 | - | - | **3** |
+| `Category in "ApplicationGatewayFirewallLog,FrontdoorWebApplicationFirewallLog"`<br>`ResourceProvider == "MICROSOFT.NETWORK"` | - | 2 | - | - | **2** |
+| `Category in "AzureFirewallApplicationRule,AzureFirewallNetworkRule"`<br>`ResourceType == "AZUREFIREWALLS"` | - | 2 | - | - | **2** |
 | `Category == "ApplicationGatewayFirewallLog"`<br>`action_s in "Blocked,Matched"` | - | 2 | - | - | **2** |
 | `Category == "kube-audit"` | - | 2 | - | - | **2** |
 | `Category has "kube-audit"` | - | 2 | - | - | **2** |
 | `Category == "AzureFirewallNetworkRule"` | - | 1 | - | 1 | **2** |
-| `ResourceType == "APPLICATIONGATEWAYS"` | - | 2 | - | - | **2** |
-| `Category in "NetworkSecurityGroupEvent,kube-audit"`<br>`Category contains "SQL"`<br>`ResourceProvider == "MICROSOFT.KEYVAULT"`<br>`ResourceType in "APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES"` | - | 2 | - | - | **2** |
-| `Category == "DDoSMitigationReports"`<br>`ResourceType == "PUBLICIPADDRESSES"` | 1 | - | - | - | **1** |
-| `ResourceType == "AZUREFIREWALLS"` | 1 | - | - | - | **1** |
+| `Category in "DDoSMitigationFlowLogs,DDoSMitigationReports,DDoSProtectionNotifications"`<br>`Message == "Packet was forwarded to service"`<br>`Message startswith "Protocol violation"`<br>`Resource in ",{Resource:label}"` | - | 2 | - | - | **2** |
+| `Category in "AzureFirewallApplicationRule,AzureFirewallDnsProxy,AzureFirewallNetworkRule"`<br>`Resource in ",{Resource:label}"`<br>`ResourceType == "AZUREFIREWALLS"`<br>`msg_s !has ". Rule Collection:"`<br>`msg_s !has ". Url"`<br>`msg_s !has "DNAT"`<br>`msg_s !has "No rule matched"`<br>`msg_s !has "Policy:"`<br>`msg_s !has "Reason:"`<br>`msg_s !has "Rule Collection"`<br>`msg_s !has "Rule Collection:"`<br>`msg_s !has "TLS extension was missing"`<br>`msg_s !has "Type="`<br>`msg_s !has "Url"`<br>`msg_s !has "Web Category:"`<br>`msg_s has ". No rule matched"`<br>`msg_s has ". Rule Collection:"`<br>`msg_s has ". Url"`<br>`msg_s has "DNAT"`<br>`msg_s has "Policy:"`<br>`msg_s has "Reason:"`<br>`msg_s has "Rule Collection Group"`<br>`msg_s has "Rule Collection:"`<br>`msg_s has "Type="`<br>`msg_s has "Url"`<br>`msg_s has "Web Category:"` | - | 2 | - | - | **2** |
+| `Category == "AuditEvent"`<br>`ResourceType == "VAULTS"` | - | 2 | - | - | **2** |
+| `Category == "kube-audit"`<br>`Resource in "clusterrolebindings,events,pods,secrets"` | - | 2 | - | - | **2** |
+| `Message == "*"`<br>`Message has "SQL Injection"`<br>`Message has "attack"`<br>`ResourceType == "APPLICATIONGATEWAYS"`<br>`action_s in "Blocked,Detected"`<br>`instanceId_s has "role"` | - | 2 | - | - | **2** |
+| `Message has "attack"` | - | 2 | - | - | **2** |
+| `Category == "AzureFirewallApplicationRule"` | - | 2 | - | - | **2** |
+| `Category == "AzureFirewallNetworkRule"`<br>`Category == "SQLSecurityAuditEvents"` | - | 2 | - | - | **2** |
+| `Category in "AzureFirewallApplicationRule,AzureFirewallNetworkRule,EntitlementManagement,FrontdoorWebApplicationFirewallLog,GatewayDiagnosticLog,GroupManagement,IKEDiagnosticLog,NetworkSecurityGroupEvent,RouteDiagnosticLog,TunnelDiagnosticLog,UserManagement,WebApplicationFirewallLogs,kube-audit"`<br>`Category contains "SQL"`<br>`Resource == "SOC-NS-AG-WAFV2"`<br>`ResourceProvider in "MICROSOFT.CONTAINERSERVICE,MICROSOFT.KEYVAULT"`<br>`ResourceType in "APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES,SERVERS/DATABASES"`<br>`msg_s !has ". Url"`<br>`msg_s !has "No rule matched"`<br>`msg_s !has "Reason:"`<br>`msg_s !has "Rule Collection"`<br>`msg_s !has "TLS extension was missing"`<br>`msg_s !has "Web Category:"`<br>`msg_s has ". No rule matched"`<br>`msg_s has ". Url"`<br>`msg_s has "Reason:"`<br>`msg_s has "Rule Collection Group"`<br>`msg_s has "Web Category:"` | - | 2 | - | - | **2** |
+| `ResourceType == "PUBLICIPADDRESSES"` | - | 2 | - | - | **2** |
+| `Category in "ApplicationGatewayFirewallLog,AzureFirewallApplicationRule,AzureFirewallDnsProxy,AzureFirewallNetworkRule,DDoSMitigationReports,FrontdoorWebApplicationFirewallLog,NetworkSecurityGroupEvent,WebApplicationFirewallLogs,kube-audit"`<br>`Category contains "SQL"`<br>`Resource == "SOC-NS-AG-WAFV2"`<br>`ResourceProvider == "MICROSOFT.KEYVAULT"`<br>`ResourceType in "APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES"`<br>`msg_s !has ". Url"`<br>`msg_s !has "No rule matched"`<br>`msg_s !has "Reason:"`<br>`msg_s !has "Rule Collection"`<br>`msg_s !has "TLS extension was missing"`<br>`msg_s !has "Url"`<br>`msg_s !has "Web Category:"`<br>`msg_s has ". No rule matched"`<br>`msg_s has ". Url"`<br>`msg_s has "Reason:"`<br>`msg_s has "Rule Collection Group"`<br>`msg_s has "Url"`<br>`msg_s has "Web Category:"` | - | 2 | - | - | **2** |
+| `ResourceProvider == "MICROSOFT.KEYVAULT"` | 1 | - | - | - | **1** |
 | `ResourceProvider == "MICROSOFT.STREAMANALYTICS"` | 1 | - | - | - | **1** |
 | `ResourceProvider == "MICROSOFT.SERVICEBUS"` | 1 | - | - | - | **1** |
-| `ResourceProvider == "MICROSOFT.KEYVAULT"` | 1 | - | - | - | **1** |
 | `Category in "cluster-autoscaler,guard,kube-apiserver,kube-audit,kube-audit-admin,kube-controller-manager,kube-scheduler"` | 1 | - | - | - | **1** |
-| `ResourceProvider == "MICROSOFT.SEARCH"` | 1 | - | - | - | **1** |
-| `ResourceProvider == "MICROSOFT.DATALAKESTORE"` | 1 | - | - | - | **1** |
 | `ResourceType in "APPLICATIONGATEWAYS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS"`<br>`action_s == "Blocked"` | 1 | - | - | - | **1** |
-| `Category in "AutomaticTuning,Basic,Blocks,DatabaseWaitStatistics,Deadlocks,DevOpsOperationsAudit,Errors,InstanceAndAppAdvanced,QueryStoreWaitStatistics,SQLInsights,SQLSecurityAuditEvents,Timeouts,WorkloadManagement"`<br>`Category contains "SQLSecurityAuditEvents"`<br>`ResourceProvider == "MICROSOFT.SQL"`<br>`ResourceType == "SERVERS/DATABASES"` | 1 | - | - | - | **1** |
-| `ResourceProvider == "MICROSOFT.BATCH"` | 1 | - | - | - | **1** |
+| `Category == "DDoSMitigationReports"`<br>`ResourceType == "PUBLICIPADDRESSES"` | 1 | - | - | - | **1** |
 | `Category in "NetworkSecurityGroupEvent,NetworkSecurityGroupRuleCounter"` | 1 | - | - | - | **1** |
 | `ResourceProvider == "MICROSOFT.EVENTHUB"` | 1 | - | - | - | **1** |
-| `Category in "ApplicationGatewayFirewallLog,FrontdoorWebApplicationFirewallLog"`<br>`ResourceProvider == "MICROSOFT.NETWORK"` | - | 1 | - | - | **1** |
-| `Category in "AzureFirewallApplicationRule,AzureFirewallNetworkRule"`<br>`ResourceType == "AZUREFIREWALLS"` | - | 1 | - | - | **1** |
+| `Category in "AutomaticTuning,Basic,Blocks,DatabaseWaitStatistics,Deadlocks,DevOpsOperationsAudit,Errors,InstanceAndAppAdvanced,QueryStoreWaitStatistics,SQLInsights,SQLSecurityAuditEvents,Timeouts,WorkloadManagement"`<br>`Category contains "SQLSecurityAuditEvents"`<br>`ResourceProvider == "MICROSOFT.SQL"`<br>`ResourceType == "SERVERS/DATABASES"` | 1 | - | - | - | **1** |
+| `ResourceType == "AZUREFIREWALLS"` | 1 | - | - | - | **1** |
+| `ResourceProvider == "MICROSOFT.SEARCH"` | 1 | - | - | - | **1** |
+| `ResourceProvider == "MICROSOFT.BATCH"` | 1 | - | - | - | **1** |
+| `ResourceProvider == "MICROSOFT.DATALAKESTORE"` | 1 | - | - | - | **1** |
 | `Category == "kube-audit"`<br>`Resource == "ClusterRoleBinding"` | - | 1 | - | - | **1** |
 | `ResourceType == "VAULTS"`<br>`ResultType == "Success"` | - | 1 | - | - | **1** |
 | `Category == "NetworkSecurityGroupEvent"`<br>`conditions_destinationPortRange_s in "0-65535,137,137-137,138,138-138,139,139-139,1521,1521-1521,161,161-161,20,20-20,21,21-21,22,22-22,2483,2483-2483,25,25-25,27017,27017-27017,3020,3020-3020,3306,3306-3306,3389,3389-3389,389,389-389,445,445-445,53,53-53,5432,5432-5432"`<br>`conditions_sourceIP_s in "0.0.0.0/0,0.0.0.0/0,0.0.0.0/0"`<br>`conditions_sourcePortRange_s == "0-65535"`<br>`direction_s == "In"` | - | 1 | - | - | **1** |
-| `Category in "DDoSMitigationFlowLogs,DDoSMitigationReports,DDoSProtectionNotifications"`<br>`Message == "Packet was forwarded to service"`<br>`Message startswith "Protocol violation"`<br>`Resource in ",{Resource:label}"` | - | 1 | - | - | **1** |
-| `Category in "AzureFirewallApplicationRule,AzureFirewallDnsProxy,AzureFirewallNetworkRule"`<br>`Resource in ",{Resource:label}"`<br>`ResourceType == "AZUREFIREWALLS"`<br>`msg_s !has ". Rule Collection:"`<br>`msg_s !has ". Url"`<br>`msg_s !has "DNAT"`<br>`msg_s !has "No rule matched"`<br>`msg_s !has "Policy:"`<br>`msg_s !has "Reason:"`<br>`msg_s !has "Rule Collection"`<br>`msg_s !has "Rule Collection:"`<br>`msg_s !has "TLS extension was missing"`<br>`msg_s !has "Type="`<br>`msg_s !has "Url"`<br>`msg_s !has "Web Category:"`<br>`msg_s has ". No rule matched"`<br>`msg_s has ". Rule Collection:"`<br>`msg_s has ". Url"`<br>`msg_s has "DNAT"`<br>`msg_s has "Policy:"`<br>`msg_s has "Reason:"`<br>`msg_s has "Rule Collection Group"`<br>`msg_s has "Rule Collection:"`<br>`msg_s has "Type="`<br>`msg_s has "Url"`<br>`msg_s has "Web Category:"` | - | 1 | - | - | **1** |
-| `Category == "AuditEvent"`<br>`ResourceType == "VAULTS"` | - | 1 | - | - | **1** |
-| `Category == "kube-audit"`<br>`Resource in "clusterrolebindings,events,pods,secrets"` | - | 1 | - | - | **1** |
-| `Message == "*"`<br>`Message has "SQL Injection"`<br>`Message has "attack"`<br>`ResourceType == "APPLICATIONGATEWAYS"`<br>`action_s in "Blocked,Detected"`<br>`instanceId_s has "role"` | - | 1 | - | - | **1** |
-| `Message has "attack"` | - | 1 | - | - | **1** |
 | `Category in "All,AzureFirewallNetworkRule,NetworkSecurityGroupRuleCounter"`<br>`ResourceProvider == "MICROSOFT.KEYVAULT"`<br>`ResourceType == "AZUREFIREWALLS"`<br>`msg_s !has ". Rule Collection:"`<br>`msg_s !has "DNAT"`<br>`msg_s !has "Policy:"`<br>`msg_s !has "Rule Collection:"`<br>`msg_s !has "Type="`<br>`msg_s has ". Rule Collection:"`<br>`msg_s has "DNAT"`<br>`msg_s has "Policy:"`<br>`msg_s has "Rule Collection:"`<br>`msg_s has "Type="` | - | 1 | - | - | **1** |
-| `Category == "AzureFirewallApplicationRule"` | - | 1 | - | - | **1** |
-| `Category == "AzureFirewallNetworkRule"`<br>`Category == "SQLSecurityAuditEvents"` | - | 1 | - | - | **1** |
 | `Category == "kube-audit"`<br>`Category has "kube-audit"` | - | 1 | - | - | **1** |
-| `Category in "AzureFirewallApplicationRule,AzureFirewallNetworkRule,EntitlementManagement,FrontdoorWebApplicationFirewallLog,GatewayDiagnosticLog,GroupManagement,IKEDiagnosticLog,NetworkSecurityGroupEvent,RouteDiagnosticLog,TunnelDiagnosticLog,UserManagement,WebApplicationFirewallLogs,kube-audit"`<br>`Category contains "SQL"`<br>`Resource == "SOC-NS-AG-WAFV2"`<br>`ResourceProvider in "MICROSOFT.CONTAINERSERVICE,MICROSOFT.KEYVAULT"`<br>`ResourceType in "APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES,SERVERS/DATABASES"`<br>`msg_s !has ". Url"`<br>`msg_s !has "No rule matched"`<br>`msg_s !has "Reason:"`<br>`msg_s !has "Rule Collection"`<br>`msg_s !has "TLS extension was missing"`<br>`msg_s !has "Web Category:"`<br>`msg_s has ". No rule matched"`<br>`msg_s has ". Url"`<br>`msg_s has "Reason:"`<br>`msg_s has "Rule Collection Group"`<br>`msg_s has "Web Category:"` | - | 1 | - | - | **1** |
-| `ResourceType == "PUBLICIPADDRESSES"` | - | 1 | - | - | **1** |
-| `Category in "ApplicationGatewayFirewallLog,AzureFirewallApplicationRule,AzureFirewallDnsProxy,AzureFirewallNetworkRule,DDoSMitigationReports,FrontdoorWebApplicationFirewallLog,NetworkSecurityGroupEvent,WebApplicationFirewallLogs,kube-audit"`<br>`Category contains "SQL"`<br>`Resource == "SOC-NS-AG-WAFV2"`<br>`ResourceProvider == "MICROSOFT.KEYVAULT"`<br>`ResourceType in "APPLICATIONGATEWAYS,AZUREFIREWALLS,CDNWEBAPPLICATIONFIREWALLPOLICIES,FRONTDOORS,PROFILES,PUBLICIPADDRESSES"`<br>`msg_s !has ". Url"`<br>`msg_s !has "No rule matched"`<br>`msg_s !has "Reason:"`<br>`msg_s !has "Rule Collection"`<br>`msg_s !has "TLS extension was missing"`<br>`msg_s !has "Url"`<br>`msg_s !has "Web Category:"`<br>`msg_s has ". No rule matched"`<br>`msg_s has ". Url"`<br>`msg_s has "Reason:"`<br>`msg_s has "Rule Collection Group"`<br>`msg_s has "Url"`<br>`msg_s has "Web Category:"` | - | 1 | - | - | **1** |
-| **Total** | **14** | **70** | **0** | **1** | **85** |
+| **Total** | **14** | **111** | **0** | **1** | **126** |
 
 ### Category
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `SQLSecurityAuditEvents` | 1 | 24 | - | - | **25** |
-| `kube-audit` | 1 | 9 | - | - | **10** |
-| `ApplicationGatewayFirewallLog` | - | 8 | - | - | **8** |
-| `AzureFirewallNetworkRule` | - | 7 | - | 1 | **8** |
-| `FrontdoorWebApplicationFirewallLog` | - | 7 | - | - | **7** |
-| `NetworkSecurityGroupEvent` | 1 | 5 | - | - | **6** |
-| `AzureFirewallApplicationRule` | - | 5 | - | - | **5** |
-| `FrontDoorWebApplicationFirewallLog` | - | 4 | - | - | **4** |
+| `SQLSecurityAuditEvents` | 1 | 38 | - | - | **39** |
+| `kube-audit` | 1 | 14 | - | - | **15** |
+| `AzureFirewallNetworkRule` | - | 12 | - | 1 | **13** |
+| `NetworkSecurityGroupEvent` | 1 | 9 | - | - | **10** |
+| `ApplicationGatewayFirewallLog` | - | 10 | - | - | **10** |
+| `FrontdoorWebApplicationFirewallLog` | - | 10 | - | - | **10** |
+| `AzureFirewallApplicationRule` | - | 10 | - | - | **10** |
+| `FrontDoorWebApplicationFirewallLog` | - | 8 | - | - | **8** |
+| `contains SQL` | - | 8 | - | - | **8** |
+| `DDoSMitigationReports` | 1 | 4 | - | - | **5** |
+| `DDoSMitigationFlowLogs` | - | 5 | - | - | **5** |
 | `ApplicationGatewayAccessLog` | - | 4 | - | - | **4** |
 | `FrontdoorAccessLog` | - | 4 | - | - | **4** |
-| `contains SQL` | - | 4 | - | - | **4** |
-| `DDoSMitigationReports` | 1 | 2 | - | - | **3** |
-| `DDoSMitigationFlowLogs` | - | 3 | - | - | **3** |
+| `AzureFirewallDnsProxy` | - | 4 | - | - | **4** |
+| `WebApplicationFirewallLogs` | - | 4 | - | - | **4** |
 | `has kube-audit` | - | 3 | - | - | **3** |
 | `NetworkSecurityGroupRuleCounter` | 1 | 1 | - | - | **2** |
-| `AzureFirewallDnsProxy` | - | 2 | - | - | **2** |
-| `WebApplicationFirewallLogs` | - | 2 | - | - | **2** |
+| `DDoSProtectionNotifications` | - | 2 | - | - | **2** |
+| `AuditEvent` | - | 2 | - | - | **2** |
+| `EntitlementManagement` | - | 2 | - | - | **2** |
+| `GatewayDiagnosticLog` | - | 2 | - | - | **2** |
+| `GroupManagement` | - | 2 | - | - | **2** |
+| `IKEDiagnosticLog` | - | 2 | - | - | **2** |
+| `RouteDiagnosticLog` | - | 2 | - | - | **2** |
+| `TunnelDiagnosticLog` | - | 2 | - | - | **2** |
+| `UserManagement` | - | 2 | - | - | **2** |
 | `cluster-autoscaler` | 1 | - | - | - | **1** |
 | `guard` | 1 | - | - | - | **1** |
 | `kube-apiserver` | 1 | - | - | - | **1** |
@@ -710,67 +903,58 @@ References by type: 14 connectors, 70 content items, 0 ASIM parsers, 1 other par
 | `Timeouts` | 1 | - | - | - | **1** |
 | `WorkloadManagement` | 1 | - | - | - | **1** |
 | `contains SQLSecurityAuditEvents` | 1 | - | - | - | **1** |
-| `DDoSProtectionNotifications` | - | 1 | - | - | **1** |
-| `AuditEvent` | - | 1 | - | - | **1** |
 | `All` | - | 1 | - | - | **1** |
-| `EntitlementManagement` | - | 1 | - | - | **1** |
-| `GatewayDiagnosticLog` | - | 1 | - | - | **1** |
-| `GroupManagement` | - | 1 | - | - | **1** |
-| `IKEDiagnosticLog` | - | 1 | - | - | **1** |
-| `RouteDiagnosticLog` | - | 1 | - | - | **1** |
-| `TunnelDiagnosticLog` | - | 1 | - | - | **1** |
-| `UserManagement` | - | 1 | - | - | **1** |
 
 ### Message
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has attack` | - | 2 | - | - | **2** |
-| `Packet was forwarded to service` | - | 1 | - | - | **1** |
-| `startswith Protocol violation` | - | 1 | - | - | **1** |
-| `*` | - | 1 | - | - | **1** |
-| `has SQL Injection` | - | 1 | - | - | **1** |
+| `has attack` | - | 4 | - | - | **4** |
+| `Packet was forwarded to service` | - | 2 | - | - | **2** |
+| `startswith Protocol violation` | - | 2 | - | - | **2** |
+| `*` | - | 2 | - | - | **2** |
+| `has SQL Injection` | - | 2 | - | - | **2** |
 
 ### Resource
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `{Resource:label}` | - | 2 | - | - | **2** |
-| `SOC-NS-AG-WAFV2` | - | 2 | - | - | **2** |
+| `{Resource:label}` | - | 4 | - | - | **4** |
+| `SOC-NS-AG-WAFV2` | - | 4 | - | - | **4** |
+| `clusterrolebindings` | - | 2 | - | - | **2** |
+| `events` | - | 2 | - | - | **2** |
+| `pods` | - | 2 | - | - | **2** |
+| `secrets` | - | 2 | - | - | **2** |
 | `ClusterRoleBinding` | - | 1 | - | - | **1** |
-| `clusterrolebindings` | - | 1 | - | - | **1** |
-| `events` | - | 1 | - | - | **1** |
-| `pods` | - | 1 | - | - | **1** |
-| `secrets` | - | 1 | - | - | **1** |
 
 ### ResourceProvider
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `MICROSOFT.KEYVAULT` | 1 | 5 | - | - | **6** |
-| `MICROSOFT.LOGIC` | 1 | 2 | - | - | **3** |
-| `MICROSOFT.SQL` | 1 | 2 | - | - | **3** |
+| `MICROSOFT.KEYVAULT` | 1 | 9 | - | - | **10** |
+| `MICROSOFT.SQL` | 1 | 3 | - | - | **4** |
+| `MICROSOFT.LOGIC` | 1 | 3 | - | - | **4** |
+| `MICROSOFT.NETWORK` | - | 2 | - | - | **2** |
+| `MICROSOFT.CONTAINERSERVICE` | - | 2 | - | - | **2** |
 | `MICROSOFT.STREAMANALYTICS` | 1 | - | - | - | **1** |
 | `MICROSOFT.SERVICEBUS` | 1 | - | - | - | **1** |
-| `MICROSOFT.SEARCH` | 1 | - | - | - | **1** |
-| `MICROSOFT.DATALAKESTORE` | 1 | - | - | - | **1** |
-| `MICROSOFT.BATCH` | 1 | - | - | - | **1** |
 | `MICROSOFT.EVENTHUB` | 1 | - | - | - | **1** |
-| `MICROSOFT.NETWORK` | - | 1 | - | - | **1** |
-| `MICROSOFT.CONTAINERSERVICE` | - | 1 | - | - | **1** |
+| `MICROSOFT.SEARCH` | 1 | - | - | - | **1** |
+| `MICROSOFT.BATCH` | 1 | - | - | - | **1** |
+| `MICROSOFT.DATALAKESTORE` | 1 | - | - | - | **1** |
 
 ### ResourceType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `PUBLICIPADDRESSES` | 1 | 7 | - | - | **8** |
-| `AZUREFIREWALLS` | 1 | 7 | - | - | **8** |
-| `APPLICATIONGATEWAYS` | 1 | 7 | - | - | **8** |
-| `VAULTS` | - | 8 | - | - | **8** |
-| `CDNWEBAPPLICATIONFIREWALLPOLICIES` | 1 | 4 | - | - | **5** |
-| `FRONTDOORS` | 1 | 4 | - | - | **5** |
-| `SERVERS/DATABASES` | 1 | 4 | - | - | **5** |
-| `PROFILES` | - | 4 | - | - | **4** |
+| `APPLICATIONGATEWAYS` | 1 | 14 | - | - | **15** |
+| `PUBLICIPADDRESSES` | 1 | 13 | - | - | **14** |
+| `AZUREFIREWALLS` | 1 | 13 | - | - | **14** |
+| `VAULTS` | - | 14 | - | - | **14** |
+| `CDNWEBAPPLICATIONFIREWALLPOLICIES` | 1 | 8 | - | - | **9** |
+| `FRONTDOORS` | 1 | 8 | - | - | **9** |
+| `SERVERS/DATABASES` | 1 | 7 | - | - | **8** |
+| `PROFILES` | - | 8 | - | - | **8** |
 
 ### ResultType
 
@@ -782,11 +966,11 @@ References by type: 14 connectors, 70 content items, 0 ASIM parsers, 1 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Blocked` | 1 | 3 | - | - | **4** |
+| `Blocked` | 1 | 4 | - | - | **5** |
 | `AnomalyScoring` | - | 4 | - | - | **4** |
 | `Block` | - | 4 | - | - | **4** |
 | `Matched` | - | 2 | - | - | **2** |
-| `Detected` | - | 1 | - | - | **1** |
+| `Detected` | - | 2 | - | - | **2** |
 
 ### conditions_destinationPortRange_s
 
@@ -852,35 +1036,35 @@ References by type: 14 connectors, 70 content items, 0 ASIM parsers, 1 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has role` | - | 1 | - | - | **1** |
+| `has role` | - | 2 | - | - | **2** |
 
 ### msg_s
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!has . Url` | - | 3 | - | - | **3** |
-| `!has No rule matched` | - | 3 | - | - | **3** |
-| `!has Reason:` | - | 3 | - | - | **3** |
-| `!has Rule Collection` | - | 3 | - | - | **3** |
-| `!has TLS extension was missing` | - | 3 | - | - | **3** |
-| `!has Web Category:` | - | 3 | - | - | **3** |
-| `has . No rule matched` | - | 3 | - | - | **3** |
-| `has . Url` | - | 3 | - | - | **3** |
-| `has Reason:` | - | 3 | - | - | **3** |
-| `has Rule Collection Group` | - | 3 | - | - | **3** |
-| `has Web Category:` | - | 3 | - | - | **3** |
-| `!has . Rule Collection:` | - | 2 | - | - | **2** |
-| `!has DNAT` | - | 2 | - | - | **2** |
-| `!has Policy:` | - | 2 | - | - | **2** |
-| `!has Rule Collection:` | - | 2 | - | - | **2** |
-| `!has Type=` | - | 2 | - | - | **2** |
-| `!has Url` | - | 2 | - | - | **2** |
-| `has . Rule Collection:` | - | 2 | - | - | **2** |
-| `has DNAT` | - | 2 | - | - | **2** |
-| `has Policy:` | - | 2 | - | - | **2** |
-| `has Rule Collection:` | - | 2 | - | - | **2** |
-| `has Type=` | - | 2 | - | - | **2** |
-| `has Url` | - | 2 | - | - | **2** |
+| `!has . Url` | - | 6 | - | - | **6** |
+| `!has No rule matched` | - | 6 | - | - | **6** |
+| `!has Reason:` | - | 6 | - | - | **6** |
+| `!has Rule Collection` | - | 6 | - | - | **6** |
+| `!has TLS extension was missing` | - | 6 | - | - | **6** |
+| `!has Web Category:` | - | 6 | - | - | **6** |
+| `has . No rule matched` | - | 6 | - | - | **6** |
+| `has . Url` | - | 6 | - | - | **6** |
+| `has Reason:` | - | 6 | - | - | **6** |
+| `has Rule Collection Group` | - | 6 | - | - | **6** |
+| `has Web Category:` | - | 6 | - | - | **6** |
+| `!has Url` | - | 4 | - | - | **4** |
+| `has Url` | - | 4 | - | - | **4** |
+| `!has . Rule Collection:` | - | 3 | - | - | **3** |
+| `!has DNAT` | - | 3 | - | - | **3** |
+| `!has Policy:` | - | 3 | - | - | **3** |
+| `!has Rule Collection:` | - | 3 | - | - | **3** |
+| `!has Type=` | - | 3 | - | - | **3** |
+| `has . Rule Collection:` | - | 3 | - | - | **3** |
+| `has DNAT` | - | 3 | - | - | **3** |
+| `has Policy:` | - | 3 | - | - | **3** |
+| `has Rule Collection:` | - | 3 | - | - | **3** |
+| `has Type=` | - | 3 | - | - | **3** |
 
 ### policyMode_s
 

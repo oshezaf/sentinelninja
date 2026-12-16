@@ -84,38 +84,24 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Update Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/update)
 
-## Solutions (4)
+## Solutions (2)
 
 This table is used by the following solutions:
 
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
-- [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md)
-- [SAP BTP](../solutions/sap-btp.md)
 - [SOC Handbook](../solutions/soc-handbook.md)
 
 ---
 
-## Content Items Using This Table (7)
+## Content Items Using This Table (6)
 
-### Workbooks (7)
+### Workbooks (5)
 
 **In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [MaturityModelForEventLogManagement_M2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagement-m2131-12ca6fed.md) |  |
-
-**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [InsiderRiskManagement](../content/microsoftpurviewinsiderriskmanagement-insiderriskmanagement-37830b82.md) |  |
-
-**In solution [SAP BTP](../solutions/sap-btp.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [SAPBTPActivity](../content/sap-btp-sapbtpactivity-8f5b3a2b.md) |  |
 
 **In solution [SOC Handbook](../solutions/soc-handbook.md):** `UpdateState != "Installed"`
 
@@ -130,6 +116,14 @@ This table is used by the following solutions:
 | [ASC-ComplianceandProtection](../content/github-only-asc-complianceandprotection-70588a9c.md) | `UpdateState != "Installed"` |
 | [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) | `UpdateState != "Installed"` |
 | [SentinelWorkspaceReconTools](../content/github-only-sentinelworkspacerecontools-74b07e4a.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
 
 ## Resource Types
 

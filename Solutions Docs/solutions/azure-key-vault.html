@@ -101,12 +101,12 @@
 <tr>
   <td><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> 🔶</td>
   <td><a href="../connectors/azurekeyvault.html">Azure Key Vault</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/keyvaults.html"><code>KeyVaults</code></a></td>
   <td>-</td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 </tbody>
 </table>
@@ -124,12 +124,12 @@
 <tr>
   <td><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
   <td>-</td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
   <td>-</td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 </tbody>
 </table>
@@ -137,7 +137,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>5 content item(s)</strong>:</p>
+<p>This solution includes <strong>10 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -151,7 +151,15 @@
   <td style="text-align:left">4</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">4</td>
+</tr>
+<tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 </tbody>
@@ -193,6 +201,38 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-key-vault-azure-key-vault-access-timeseries-anomaly-xdr-0914adab-90b5-47a3-a79f-7cdcac843aa7-23bd8f0a.html">Azure Key Vault access TimeSeries anomaly</a></td>
+  <td style="text-align:left">'Identifies a sudden increase in count of Azure Key Vault secret or vault access operations by Calle...</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-key-vault-mass-secret-retrieval-from-azure-key-vault-xdr-24f8c234-d1ff-40ec-8b73-96b17a3a9c1c-811a8cd7.html">Mass secret retrieval from Azure Key Vault</a></td>
+  <td style="text-align:left">'Identifies mass secret retrieval from Azure Key Vault observed by a single user. Mass secret retriv...</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-key-vault-nrt-sensitive-azure-key-vault-operations-xdr-884ead54-cb3f-4676-a1eb-b26532d6cbfd-d2a5d8d6.html">NRT Sensitive Azure Key Vault operations</a></td>
+  <td style="text-align:left">'Identifies when sensitive Azure Key Vault operations are used. This includes: VaultDelete, KeyDelet...</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-key-vault-sensitive-azure-key-vault-operations-xdr-d6491be0-ab2d-439d-95d6-ad8ea39277c5-c2f6529e.html">Sensitive Azure Key Vault operations</a></td>
+  <td style="text-align:left">'Identifies when sensitive Azure Key Vault operations are used. This includes: VaultDelete, KeyDelet...</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="workbooks">Workbooks</h3>
 <table>
 <thead>
@@ -205,6 +245,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/azure-key-vault-azurekeyvaultworkbook-72b1692d.html">AzureKeyVaultWorkbook</a></td>
   <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a><br><a href="../tables/keyvaults.html"><code>KeyVaults</code></a><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azure-key-vault-azure-key-vault-security-ee5fd11b-dc37-50a1-a63d-5a9428fc20f0-31d125e6.html">Azure Key Vault Security</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em><br><a href="../tables/keyvaults.html"><code>KeyVaults</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a> <em>(read)</em><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

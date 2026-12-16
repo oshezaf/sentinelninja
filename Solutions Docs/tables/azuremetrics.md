@@ -23,6 +23,7 @@ Reference for AzureMetrics table in Azure Monitor Logs.
 - [Schema References](#schema-references)
 - [Solutions](#solutions)
 - [Connectors](#connectors)
+- [Content Items](#content-items-using-this-table)
 - [Resource Types](#resource-types)
 
 ## Schema (41 columns)
@@ -79,11 +80,12 @@ Official Microsoft Learn documentation for field/column information:
 
 - [AzureMetrics Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/azuremetrics)
 
-## Solutions (1)
+## Solutions (2)
 
 This table is used by the following solutions:
 
 - [Azure Storage](../solutions/azure-storage.md)
+- [PCI DSS Compliance](../solutions/pci-dss-compliance.md)
 
 ## Connectors (1)
 
@@ -94,6 +96,24 @@ This table is ingested by the following connectors:
 | [Azure Storage Account](../connectors/azurestorageaccount.md) |  |
 
 ---
+
+## Content Items Using This Table (2)
+
+### Workbooks (1)
+
+**In solution [PCI DSS Compliance](../solutions/pci-dss-compliance.md):** `MetricName == "DataProcessed"`
+
+| Workbook |
+|:-------------|
+| [PCIDSSCompliance](../content/pci-dss-compliance-pcidsscompliance-b201eb3d.md) |
+
+### Defender Workbooks (1)
+
+**In solution [PCI DSS Compliance](../solutions/pci-dss-compliance.md):** `MetricName == "DataProcessed"`
+
+| Content Item |
+|:-------------|
+| [PCI DSS Compliance](../content/pci-dss-compliance-pci-dss-compliance-741b5044-a5e9-5460-b64c-697e2d9be3b0-bdc175fa.md) |
 
 ## Resource Types
 
@@ -198,6 +218,21 @@ This table collects data from the following Azure resource types:
 - `microsoft.streamanalytics/streamingjobs`
 - `microsoft.network/bastionhosts`
 - `microsoft.healthcareapis/services`
+
+## Selection Criteria Summary (1 criteria, 2 total references)
+
+References by type: 0 connectors, 2 content items, 0 ASIM parsers, 0 other parsers.
+
+| Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `MetricName == "DataProcessed"` | - | 2 | - | - | **2** |
+| **Total** | **0** | **2** | **0** | **0** | **2** |
+
+### MetricName
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `DataProcessed` | - | 2 | - | - | **2** |
 
 ---
 

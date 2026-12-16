@@ -50,7 +50,7 @@ This solution uses **2 table(s)**:
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
 | [`CSEEvents_CL`](../tables/cseevents-cl.md) | [SonicWall Cloud Secure Edge Events](../connectors/sonicwallcseevents.md) | Analytics, Hunting, Workbooks |
-| [`SentinelHealth`](../tables/sentinelhealth.md) | - | Analytics |
+| [`SentinelHealth`](../tables/sentinelhealth.md) | - | Analytics, Workbooks |
 
 ## Content Items
 
@@ -91,7 +91,7 @@ This solution includes **16 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [SonicWallCSEEvents](../content/sonicwall-cloud-secure-edge-sonicwallcseevents-8dfda6af.md) | [`CSEEvents_CL`](../tables/cseevents-cl.md) |
+| [SonicWallCSEEvents](../content/sonicwall-cloud-secure-edge-sonicwallcseevents-8dfda6af.md) | [`CSEEvents_CL`](../tables/cseevents-cl.md)<br>[`SentinelHealth`](../tables/sentinelhealth.md) |
 
 ### Parsers
 

@@ -52,30 +52,32 @@ This solution uses **10 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`AZFWApplicationRule`](../tables/azfwapplicationrule.md) | [Azure Firewall](../connectors/azurefirewall.md) | Analytics, Hunting, Workbooks |
-| [`AZFWDnsQuery`](../tables/azfwdnsquery.md) | [Azure Firewall](../connectors/azurefirewall.md) | Workbooks |
+| [`AZFWApplicationRule`](../tables/azfwapplicationrule.md) | [Azure Firewall](../connectors/azurefirewall.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`AZFWDnsQuery`](../tables/azfwdnsquery.md) | [Azure Firewall](../connectors/azurefirewall.md) | Defender Workbook, Workbooks |
 | [`AZFWFatFlow`](../tables/azfwfatflow.md) | [Azure Firewall](../connectors/azurefirewall.md) | - |
-| [`AZFWFlowTrace`](../tables/azfwflowtrace.md) | [Azure Firewall](../connectors/azurefirewall.md) | Analytics |
-| [`AZFWIdpsSignature`](../tables/azfwidpssignature.md) | [Azure Firewall](../connectors/azurefirewall.md) | Analytics, Workbooks |
+| [`AZFWFlowTrace`](../tables/azfwflowtrace.md) | [Azure Firewall](../connectors/azurefirewall.md) | Analytics, Custom Detection |
+| [`AZFWIdpsSignature`](../tables/azfwidpssignature.md) | [Azure Firewall](../connectors/azurefirewall.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
 | [`AZFWInternalFqdnResolutionFailure`](../tables/azfwinternalfqdnresolutionfailure.md) | [Azure Firewall](../connectors/azurefirewall.md) | - |
-| [`AZFWNatRule`](../tables/azfwnatrule.md) | [Azure Firewall](../connectors/azurefirewall.md) | Workbooks |
-| [`AZFWNetworkRule`](../tables/azfwnetworkrule.md) | [Azure Firewall](../connectors/azurefirewall.md) | Analytics, Hunting, Workbooks |
-| [`AZFWThreatIntel`](../tables/azfwthreatintel.md) | [Azure Firewall](../connectors/azurefirewall.md) | Analytics, Workbooks |
-| [`AzureDiagnostics`](../tables/azurediagnostics.md) 🔶 | [Azure Firewall](../connectors/azurefirewall.md) | Analytics, Hunting, Workbooks |
+| [`AZFWNatRule`](../tables/azfwnatrule.md) | [Azure Firewall](../connectors/azurefirewall.md) | Defender Workbook, Workbooks |
+| [`AZFWNetworkRule`](../tables/azfwnetworkrule.md) | [Azure Firewall](../connectors/azurefirewall.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`AZFWThreatIntel`](../tables/azfwthreatintel.md) | [Azure Firewall](../connectors/azurefirewall.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
+| [`AzureDiagnostics`](../tables/azurediagnostics.md) 🔶 | [Azure Firewall](../connectors/azurefirewall.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **23 content item(s)**:
+This solution includes **36 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 11 |
+| Custom Detection | 11 |
 | Hunting Queries | 5 |
 | Playbooks | 5 |
 | Workbooks | 2 |
+| Defender Workbook | 2 |
 
 ### Analytic Rules
 
@@ -93,6 +95,22 @@ This solution includes **23 content item(s)**:
 | [Several deny actions registered](../content/azure-firewall-several-deny-actions-registered-f8dad4e9-3f19-4d70-ab7f-8f19ccd43a3e-e192f460.md) | Medium | Discovery, LateralMovement, CommandAndControl | [`AZFWApplicationRule`](../tables/azfwapplicationrule.md)<br>[`AZFWFlowTrace`](../tables/azfwflowtrace.md)<br>[`AZFWIdpsSignature`](../tables/azfwidpssignature.md)<br>[`AZFWNetworkRule`](../tables/azfwnetworkrule.md)<br>[`AzureDiagnostics`](../tables/azurediagnostics.md) |
 | [Web Application attack detected](../content/azure-firewall-web-application-attack-detected-8159a8d2-13a5-49af-847b-e062c45ab92b-0ae6b75d.md) | High | InitialAccess | [`AZFWIdpsSignature`](../tables/azfwidpssignature.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Abnormal Deny Rate for Source IP](../content/azure-firewall-abnormal-deny-rate-for-source-ip-xdr-d36bb1e3-5abc-4037-ad9a-24ba3469819e-8be57d1a.md) | 'Identifies abnormal deny rate for specific source IP to destination IP based on the normal average ... | [`AZFWApplicationRule`](../tables/azfwapplicationrule.md) *(read)*<br>[`AZFWFlowTrace`](../tables/azfwflowtrace.md) *(read)*<br>[`AZFWIdpsSignature`](../tables/azfwidpssignature.md) *(read)*<br>[`AZFWNetworkRule`](../tables/azfwnetworkrule.md) *(read)*<br>[`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Abnormal Port to Protocol](../content/azure-firewall-abnormal-port-to-protocol-xdr-826f930c-2f25-4508-8e75-a95b809a4e15-9a056689.md) | 'Identifies communication for well known protocol over a non-standard port based on learning period ... | [`AZFWApplicationRule`](../tables/azfwapplicationrule.md) *(read)*<br>[`AZFWNetworkRule`](../tables/azfwnetworkrule.md) *(read)*<br>[`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [DDoS attack detected](../content/azure-firewall-ddos-attack-detected-xdr-c3ffdbe6-2e62-4984-9e80-933ed90b2f6a-c2f64e86.md) | Identifies DDoS attack in Azure Firewall IDPS logs. | [`AZFWIdpsSignature`](../tables/azfwidpssignature.md) *(read)* |
+| [Elevation of Privilege attempt detected](../content/azure-firewall-elevation-of-privilege-attempt-detected-xdr-7a0f78b3-9a55-4ad0-a56d-b6616fdbff6a-c0950709.md) | Identifies Elevation of Privilege attempt Azure Firewall IDPS logs. | [`AZFWIdpsSignature`](../tables/azfwidpssignature.md) *(read)* |
+| [High severity malicious activity detected](../content/azure-firewall-high-severity-malicious-activity-detected-xdr-504257c1-81e2-4609-8d40-b395e62f11c7-fada82f9.md) | Identifies high severity malicious activity in Azure Firewall IDPS logs. | [`AZFWIdpsSignature`](../tables/azfwidpssignature.md) *(read)* |
+| [Medium severity malicious activity detected](../content/azure-firewall-medium-severity-malicious-activity-detected-xdr-dfbe3963-42fb-4ebe-a00c-1cc44e2aa9f0-55dd30f8.md) | Identifies medium severity malicious activity in Azure Firewall IDPS logs. | [`AZFWIdpsSignature`](../tables/azfwidpssignature.md) *(read)* |
+| [Multiple Sources Affected by the Same TI Destination](../content/azure-firewall-multiple-sources-affected-by-the-same-ti-destination-xdr-4644baf7-3464-45dd-bd9d-e07687e25f81-15c64fd1.md) | 'Identifies multiple machines trying to reach out to the same destination blocked by TI in Azure Fir... | [`AZFWThreatIntel`](../tables/azfwthreatintel.md) *(read)*<br>[`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Port Scan](../content/azure-firewall-port-scan-xdr-b2c5907b-1040-4692-9802-9946031017e8-6c7e6bc7.md) | 'Identifies a source IP scanning multiple open ports on Azure Firewall. This can indicate malicious ... | [`AZFWApplicationRule`](../tables/azfwapplicationrule.md) *(read)*<br>[`AZFWNetworkRule`](../tables/azfwnetworkrule.md) *(read)*<br>[`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Port Sweep](../content/azure-firewall-port-sweep-xdr-720335f4-ee8c-4270-9424-d0859222168c-877f211b.md) | 'Identifies a source IP scanning same open ports on the Azure Firewall IPs. This can indicate malici... | [`AZFWApplicationRule`](../tables/azfwapplicationrule.md) *(read)*<br>[`AZFWNetworkRule`](../tables/azfwnetworkrule.md) *(read)*<br>[`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Several deny actions registered](../content/azure-firewall-several-deny-actions-registered-xdr-f8dad4e9-3f19-4d70-ab7f-8f19ccd43a3e-ab8fe09b.md) | 'Identifies attack pattern when attacker tries to move, or scan, from resource to resource on the ne... | [`AZFWApplicationRule`](../tables/azfwapplicationrule.md) *(read)*<br>[`AZFWFlowTrace`](../tables/azfwflowtrace.md) *(read)*<br>[`AZFWIdpsSignature`](../tables/azfwidpssignature.md) *(read)*<br>[`AZFWNetworkRule`](../tables/azfwnetworkrule.md) *(read)*<br>[`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Web Application attack detected](../content/azure-firewall-web-application-attack-detected-xdr-8159a8d2-13a5-49af-847b-e062c45ab92b-3833fc7e.md) | Identifies Web application attack in Azure Firewall IDPS logs. | [`AZFWIdpsSignature`](../tables/azfwidpssignature.md) *(read)* |
+
 ### Hunting Queries
 
 | Name | Tactics | Tables Used |
@@ -109,6 +127,13 @@ This solution includes **23 content item(s)**:
 |:-----|:------------|
 | [AzureFirewallWorkbook](../content/azure-firewall-azurefirewallworkbook-b4bb528f.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
 | [AzureFirewallWorkbook-StructuredLogs](../content/azure-firewall-azurefirewallworkbook-structuredlogs-e125f99e.md) | [`AZFWApplicationRule`](../tables/azfwapplicationrule.md)<br>[`AZFWDnsQuery`](../tables/azfwdnsquery.md)<br>[`AZFWIdpsSignature`](../tables/azfwidpssignature.md)<br>[`AZFWNatRule`](../tables/azfwnatrule.md)<br>[`AZFWNetworkRule`](../tables/azfwnetworkrule.md)<br>[`AZFWThreatIntel`](../tables/azfwthreatintel.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Azure Firewall](../content/azure-firewall-azure-firewall-edd695e8-570e-5cff-b78f-41250efbe9f7-a4751fdc.md) | - | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)* |
+| [Azure Firewall Structured Logs](../content/azure-firewall-azure-firewall-structured-logs-c52afa7e-b977-51b7-ae2f-6f1e83df7f41-e557c0f9.md) | - | [`AZFWApplicationRule`](../tables/azfwapplicationrule.md) *(read)*<br>[`AZFWDnsQuery`](../tables/azfwdnsquery.md) *(read)*<br>[`AZFWIdpsSignature`](../tables/azfwidpssignature.md) *(read)*<br>[`AZFWNatRule`](../tables/azfwnatrule.md) *(read)*<br>[`AZFWNetworkRule`](../tables/azfwnetworkrule.md) *(read)*<br>[`AZFWThreatIntel`](../tables/azfwthreatintel.md) *(read)* |
 
 ### Playbooks
 

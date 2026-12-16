@@ -56,12 +56,13 @@ The following **1 table(s)** are used internally by this solution's content item
 
 ## Content Items
 
-This solution includes **20 content item(s)**:
+This solution includes **24 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Watchlists | 12 |
 | Workbooks | 7 |
+| Defender Workbook | 4 |
 | Playbooks | 1 |
 
 ### Workbooks
@@ -72,9 +73,18 @@ This solution includes **20 content item(s)**:
 | [Building_a_SOCMediumStaff](../content/soc-process-framework-building-a-socmediumstaff-8a8cc226.md) | - |
 | [Building_a_SOCPartTimeStaff](../content/soc-process-framework-building-a-socparttimestaff-8ef82164.md) | - |
 | [Building_a_SOCSmallStaff](../content/soc-process-framework-building-a-socsmallstaff-4a5be90f.md) | - |
-| [SOCIRPlanning](../content/soc-process-framework-socirplanning-18961eff.md) | - |
+| [SOCIRPlanning](../content/soc-process-framework-socirplanning-18961eff.md) | *Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
 | [SOCProcessFramework](../content/soc-process-framework-socprocessframework-5c770df0.md) | [`Usage`](../tables/usage.md)<br>*Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
-| [UpdateSOCMaturityScore](../content/soc-process-framework-updatesocmaturityscore-d96c410d.md) | - |
+| [UpdateSOCMaturityScore](../content/soc-process-framework-updatesocmaturityscore-d96c410d.md) | *Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [SOC Large Staff](../content/soc-process-framework-soc-large-staff-c7893728-e270-53b7-8643-5f3130843b4d-7ca56770.md) | - | - |
+| [SOC Medium Staff](../content/soc-process-framework-soc-medium-staff-723fcd47-d8ae-5251-9488-2e3515f09389-1ab88fda.md) | - | - |
+| [SOC Part Time Staff](../content/soc-process-framework-soc-part-time-staff-fb31b42d-5ec2-53c0-9279-af658682b1fa-03b4d047.md) | - | - |
+| [SOC Small Staff](../content/soc-process-framework-soc-small-staff-fb21d337-810d-5f6a-8732-fff8287b9a3e-39fe1f70.md) | - | - |
 
 ### Playbooks
 

@@ -201,11 +201,13 @@ Official Microsoft Learn documentation for field/column information:
 
 - [ASimWebSessionLogs Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/asimwebsessionlogs)
 
-## Solutions (4)
+## Solutions (6)
 
 This table is used by the following solutions:
 
 - [Cisco Meraki Events via REST API](../solutions/cisco-meraki-events-via-rest-api.md)
+- [DPDP Compliance](../solutions/dpdp-compliance.md)
+- [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md)
 - [Lumen Defender Threat Feed](../solutions/lumen-defender-threat-feed.md)
 - [SAP LogServ](../solutions/sap-logserv.md)
 - [SynqlyIntegrationConnector](../solutions/synqlyintegrationconnector.md)
@@ -222,7 +224,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (1)
+## Content Items Using This Table (3)
 
 ### Workbooks (1)
 
@@ -231,6 +233,20 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [Lumen-Threat-Feed-Overview](../content/lumen-defender-threat-feed-lumen-threat-feed-overview-139c887c.md) |  |
+
+### Defender Workbooks (2)
+
+**In solution [DPDP Compliance](../solutions/dpdp-compliance.md):** `Type in "microsoft.sql/servers,microsoft.sql/servers/databases"`
+
+| Content Item |
+|:-------------|
+| [Digital Personal Data Protection (DPDP) Compliance (Preview)](../content/dpdp-compliance-digital-personal-data-protection-dpdp-compliance-preview-0cdcebee-a4a4-5aa2-b643-48c9265b188c-80160709.md) |
+
+**In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):** `Type in "microsoft.sql/servers,microsoft.sql/servers/databases"`
+
+| Content Item |
+|:-------------|
+| [GDPR Compliance And Data Security (Preview)](../content/gdpr-compliance-&-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.md) |
 
 ## Parsers Using This Table (1)
 
@@ -246,14 +262,15 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/websessionlogs`
 
-## Selection Criteria Summary (1 criteria, 1 total references)
+## Selection Criteria Summary (2 criteria, 3 total references)
 
-References by type: 0 connectors, 0 content items, 1 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 2 content items, 1 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Type in "microsoft.sql/servers,microsoft.sql/servers/databases"` | - | 2 | - | - | **2** |
 | `EventType in "EndpointNetworkSession,HTTPSession"` | - | - | 1 | - | **1** |
-| **Total** | **0** | **0** | **1** | **0** | **1** |
+| **Total** | **0** | **2** | **1** | **0** | **3** |
 
 ### EventType
 
@@ -261,6 +278,13 @@ References by type: 0 connectors, 0 content items, 1 ASIM parsers, 0 other parse
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `EndpointNetworkSession` | - | - | 1 | - | **1** |
 | `HTTPSession` | - | - | 1 | - | **1** |
+
+### Type
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `microsoft.sql/servers` | - | 2 | - | - | **2** |
+| `microsoft.sql/servers/databases` | - | 2 | - | - | **2** |
 
 ---
 

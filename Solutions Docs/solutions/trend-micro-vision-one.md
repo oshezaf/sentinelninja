@@ -55,19 +55,21 @@ This solution uses **4 table(s)**:
 | [`TrendMicro_XDR_OAT_CL`](../tables/trendmicro-xdr-oat-cl.md) 🔶 | [TrendAI Vision One™](../connectors/trendmicroxdr.md) | - |
 | [`TrendMicro_XDR_RCA_Result_CL`](../tables/trendmicro-xdr-rca-result-cl.md) 🔶 | [TrendAI Vision One™](../connectors/trendmicroxdr.md) | - |
 | [`TrendMicro_XDR_RCA_Task_CL`](../tables/trendmicro-xdr-rca-task-cl.md) 🔶 | [TrendAI Vision One™](../connectors/trendmicroxdr.md) | - |
-| [`TrendMicro_XDR_WORKBENCH_CL`](../tables/trendmicro-xdr-workbench-cl.md) 🔶 | [TrendAI Vision One™](../connectors/trendmicroxdr.md) | Analytics, Workbooks |
+| [`TrendMicro_XDR_WORKBENCH_CL`](../tables/trendmicro-xdr-workbench-cl.md) 🔶 | [TrendAI Vision One™](../connectors/trendmicroxdr.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **2 content item(s)**:
+This solution includes **4 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 1 |
+| Custom Detection | 1 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Analytic Rules
 
@@ -75,11 +77,23 @@ This solution includes **2 content item(s)**:
 |:-----|:---------|:--------|:------------|
 | [Create Incident for XDR Alerts](../content/trend-micro-vision-one-create-incident-for-xdr-alerts-0febd8cc-1b8d-45ed-87b3-e1e8a57d14cd-cbe34215.md) | High | - | [`TrendMicro_XDR_WORKBENCH_CL`](../tables/trendmicro-xdr-workbench-cl.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Create Incident for XDR Alerts](../content/trend-micro-vision-one-create-incident-for-xdr-alerts-xdr-0febd8cc-1b8d-45ed-87b3-e1e8a57d14cd-b177ef57.md) | 'This Query creates an incident based on Trend Vision One Workbench Alerts and maps the impacted ent... | [`TrendMicro_XDR_WORKBENCH_CL`](../tables/trendmicro-xdr-workbench-cl.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [TrendMicroXDROverview](../content/trend-micro-vision-one-trendmicroxdroverview-d7791cc7.md) | [`TrendMicro_XDR_WORKBENCH_CL`](../tables/trendmicro-xdr-workbench-cl.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Trend Vision One Alert Overview](../content/trend-micro-vision-one-trend-vision-one-alert-overview-627d33a2-57d6-54ef-8e8d-0289ff73d46c-19747fa4.md) | - | [`TrendMicro_XDR_WORKBENCH_CL`](../tables/trendmicro-xdr-workbench-cl.md) *(read)* |
 
 ## Release Notes
 

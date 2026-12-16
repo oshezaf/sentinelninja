@@ -93,16 +93,16 @@
 <tbody>
 <tr>
   <td><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/securityevent.html"><code>SecurityEvent</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>4 content item(s)</strong>:</p>
+<p>This solution includes <strong>8 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -113,6 +113,10 @@
 <tbody>
 <tr>
   <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">4</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom Detection</td>
   <td style="text-align:left">4</td>
 </tr>
 </tbody>
@@ -151,6 +155,38 @@
   <td style="text-align:left">High</td>
   <td style="text-align:left">Discovery</td>
   <td style="text-align:left"><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/dev-0270-detection-and-hunting-dev-0270-new-user-creation-xdr-7965f0be-c039-4d18-8ee8-9a6add8aecf3-658437c0.html">DEV-0270 New User Creation</a></td>
+  <td style="text-align:left">'The following query tries to detect creation of a new user using a known DEV-0270 username/password...</td>
+  <td style="text-align:left"><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a> <em>(read)</em><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dev-0270-detection-and-hunting-dev-0270-malicious-powershell-usage-xdr-422ca2bf-598b-4872-82bb-5f7e8fa731e7-165e8881.html">Dev-0270 Malicious Powershell usage</a></td>
+  <td style="text-align:left">'DEV-0270 heavily uses powershell to achieve their objective at various stages of their attack. To l...</td>
+  <td style="text-align:left"><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a> <em>(read)</em><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dev-0270-detection-and-hunting-dev-0270-registry-ioc-september-2022-xdr-2566e99f-ad0f-472a-b9ac-d3899c9283e6-30bdaebb.html">Dev-0270 Registry IOC - September 2022</a></td>
+  <td style="text-align:left">'The query below identifies modification of registry by Dev-0270 actor to disable security feature a...</td>
+  <td style="text-align:left"><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a> <em>(read)</em><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/dev-0270-detection-and-hunting-dev-0270-wmic-discovery-xdr-6b652b4f-9810-4eec-9027-7aa88ce4db23-4fad5c0b.html">Dev-0270 WMIC  Discovery</a></td>
+  <td style="text-align:left">'The query below identifies dllhost.exe using WMIC to discover additional hosts and associated domai...</td>
+  <td style="text-align:left"><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a> <em>(read)</em><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

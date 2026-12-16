@@ -18,6 +18,7 @@
 - [Schema References](#schema-references)
 - [Solutions](#solutions)
 - [Connectors](#connectors)
+- [Content Items](#content-items-using-this-table)
 - [Parsers](#parsers-using-this-table)
 
 ## Schema (10 columns)
@@ -58,6 +59,16 @@ This table is ingested by the following connectors:
 | [Mimecast Awareness Training](../connectors/mimecastatapi.md) |  |
 
 ---
+
+## Content Items Using This Table (1)
+
+### Workbooks (1)
+
+**In solution [Mimecast](../solutions/mimecast.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [Mimecast_Awareness_Training_Workbook](../content/mimecast-mimecast-awareness-training-workbook-daf0a27a.md) |  |
 
 ## Parsers Using This Table (1)
 

@@ -71,7 +71,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (22)
+## Content Items Using This Table (23)
 
 ### Analytic Rules (11)
 
@@ -115,6 +115,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [SentinelOne](../content/sentinelone-sentinelone-8f12ec76.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [SentinelOne](../solutions/sentinelone.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [SentinelOneWorkbook](../content/sentinelone-sentineloneworkbook-4062f7ba-34e5-5514-975c-69a518e69d6d-5b901b44.md) |  |
 
 ## Parsers Using This Table (1)
 

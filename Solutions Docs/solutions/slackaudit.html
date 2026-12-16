@@ -109,17 +109,17 @@
 <tr>
   <td><a href="../tables/slackauditnativepoller-cl.html"><code>SlackAuditNativePoller_CL</code></a> 🔶</td>
   <td><a href="../connectors/slackaudit.html">Slack</a>, <a href="../connectors/slackauditapi.html">[DEPRECATED] Slack Audit</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/slackauditv2-cl.html"><code>SlackAuditV2_CL</code></a></td>
   <td><a href="../connectors/slackauditlogsccpdefinition.html">SlackAudit (via Codeless Connector Framework)</a>, <a href="../connectors/slackauditapi.html">[DEPRECATED] Slack Audit</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/slackaudit-cl.html"><code>SlackAudit_CL</code></a> 🔶</td>
   <td><a href="../connectors/slackauditapi.html">[DEPRECATED] Slack Audit</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
@@ -127,7 +127,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>21 content item(s)</strong>:</p>
+<p>This solution includes <strong>31 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -145,7 +145,15 @@
   <td style="text-align:left">9</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">9</td>
+</tr>
+<tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -218,6 +226,63 @@
   <td style="text-align:left">Low</td>
   <td style="text-align:left">Persistence, PrivilegeEscalation</td>
   <td style="text-align:left"><a href="../tables/slackauditnativepoller-cl.html"><code>SlackAuditNativePoller_CL</code></a><br><a href="../tables/slackauditv2-cl.html"><code>SlackAuditV2_CL</code></a><br><a href="../tables/slackaudit-cl.html"><code>SlackAudit_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/slackaudit-slackaudit-empty-user-agent-xdr-04528635-a5f1-438b-ab74-21ca7bc3aa32-8752d6ad.html">SlackAudit - Empty User Agent</a></td>
+  <td style="text-align:left">'This query shows connections to the Slack Workspace with empty User Agent.'</td>
+  <td style="text-align:left"><a href="../tables/slackauditv2-cl.html"><code>SlackAuditV2_CL</code></a> <em>(read)</em><br><a href="../tables/slackaudit-cl.html"><code>SlackAudit_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/slackaudit-slackaudit-multiple-archived-files-uploaded-in-short-period-of-time-xdr-3db0cb83-5fa4-4310-a8a0-d8d66183f0bd-33088e9e.html">SlackAudit - Multiple archived files uploaded in short period of time</a></td>
+  <td style="text-align:left">'This query helps to detect when a user uploads multiple archived files in short period of time.'</td>
+  <td style="text-align:left"><a href="../tables/slackauditv2-cl.html"><code>SlackAuditV2_CL</code></a> <em>(read)</em><br><a href="../tables/slackaudit-cl.html"><code>SlackAudit_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/slackaudit-slackaudit-multiple-failed-logins-for-user-xdr-93a91c37-032c-4380-847c-957c001957ad-1dae1ac3.html">SlackAudit - Multiple failed logins for user</a></td>
+  <td style="text-align:left">'Identifies multiple failed Slack logins for a user account within a short time window, which may in...</td>
+  <td style="text-align:left"><a href="../tables/slackauditv2-cl.html"><code>SlackAuditV2_CL</code></a> <em>(read)</em><br><a href="../tables/slackaudit-cl.html"><code>SlackAudit_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/slackaudit-slackaudit-public-link-created-for-file-which-can-contain-sensitive-information.-xdr-279316e8-8965-47d2-9788-b94dc352c853-4f186035.html">SlackAudit - Public link created for file which can contain sensitive information.</a></td>
+  <td style="text-align:left">'Detects public links created for files that may contain sensitive data such as passwords, authentic...</td>
+  <td style="text-align:left"><a href="../tables/slackauditv2-cl.html"><code>SlackAuditV2_CL</code></a> <em>(read)</em><br><a href="../tables/slackaudit-cl.html"><code>SlackAudit_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/slackaudit-slackaudit-suspicious-file-downloaded.-xdr-132b98a5-07e9-401a-9b6f-453e52a53979-15a40b73.html">SlackAudit - Suspicious file downloaded.</a></td>
+  <td style="text-align:left">'Detects potentialy suspicious downloads.'</td>
+  <td style="text-align:left"><a href="../tables/slackauditv2-cl.html"><code>SlackAuditV2_CL</code></a> <em>(read)</em><br><a href="../tables/slackaudit-cl.html"><code>SlackAudit_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/slackaudit-slackaudit-unknown-user-agent-xdr-3b11f06e-4afd-4ae6-8477-c61136619ac8-5fbd219b.html">SlackAudit - Unknown User Agent</a></td>
+  <td style="text-align:left">'Detects Slack workspace activity from unknown user agents by comparing recent UserAgentOriginal val...</td>
+  <td style="text-align:left"><a href="../tables/slackauditv2-cl.html"><code>SlackAuditV2_CL</code></a> <em>(read)</em><br><a href="../tables/slackaudit-cl.html"><code>SlackAudit_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/slackaudit-slackaudit-user-email-linked-to-account-changed.-xdr-9d85feb3-7f54-4181-b143-68abb1a86823-a1435208.html">SlackAudit - User email linked to account changed.</a></td>
+  <td style="text-align:left">'Detects when user email linked to account changes.'</td>
+  <td style="text-align:left"><a href="../tables/slackauditv2-cl.html"><code>SlackAuditV2_CL</code></a> <em>(read)</em><br><a href="../tables/slackaudit-cl.html"><code>SlackAudit_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/slackaudit-slackaudit-user-login-after-deactivated.-xdr-e6e99dcb-4dff-48d2-8012-206ca166b36b-921ac586.html">SlackAudit - User login after deactivated.</a></td>
+  <td style="text-align:left">'Detects when a Slack user account was deactivated and the same user identity later authenticated ag...</td>
+  <td style="text-align:left"><a href="../tables/slackauditv2-cl.html"><code>SlackAuditV2_CL</code></a> <em>(read)</em><br><a href="../tables/slackaudit-cl.html"><code>SlackAudit_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/slackaudit-slackaudit-user-role-changed-to-admin-or-owner-xdr-be6c5fc9-2ac3-43e6-8fb0-cb139e04e43e-e0d64715.html">SlackAudit - User role changed to admin or owner</a></td>
+  <td style="text-align:left">'This query detects Slack audit events where a user role is changed to admin or owner, indicating po...</td>
+  <td style="text-align:left"><a href="../tables/slackauditv2-cl.html"><code>SlackAuditV2_CL</code></a> <em>(read)</em><br><a href="../tables/slackaudit-cl.html"><code>SlackAudit_CL</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>
@@ -295,6 +360,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/slackaudit-slackaudit-1483bfeb.html">SlackAudit</a></td>
   <td style="text-align:left"><a href="../tables/slackauditnativepoller-cl.html"><code>SlackAuditNativePoller_CL</code></a><br><a href="../tables/slackauditv2-cl.html"><code>SlackAuditV2_CL</code></a><br><a href="../tables/slackaudit-cl.html"><code>SlackAudit_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/slackaudit-slackaudit-1f30fdae-d5fe-5c30-b13d-897d762e0a06-d2886b09.html">SlackAudit</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/slackauditnativepoller-cl.html"><code>SlackAuditNativePoller_CL</code></a> <em>(read)</em><br><a href="../tables/slackauditv2-cl.html"><code>SlackAuditV2_CL</code></a> <em>(read)</em><br><a href="../tables/slackaudit-cl.html"><code>SlackAudit_CL</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

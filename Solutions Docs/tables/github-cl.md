@@ -32,7 +32,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (11)
+## Content Items Using This Table (12)
 
 ### Analytic Rules (2)
 
@@ -47,6 +47,14 @@ This table is used by the following solutions:
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
 | [TI Map IP entity to GitHub_CL](../content/threat-intelligence-new-ti-map-ip-entity-to-github-cl-43d6c173-64c8-4416-b32e-636a9f318d15-783039ce.md) |  |
+
+### Defender Custom Detections (1)
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [TI Map IP entity to GitHub_CL](../content/threat-intelligence-new-ti-map-ip-entity-to-github-cl-xdr-43d6c173-64c8-4416-b32e-636a9f318d15-9d443aca.md) |  |
 
 ### Hunting Queries (8)
 

@@ -119,7 +119,7 @@
 <tr>
   <td><a href="../tables/trendmicro-xdr-workbench-cl.html"><code>TrendMicro_XDR_WORKBENCH_CL</code></a> 🔶</td>
   <td><a href="../connectors/trendmicroxdr.html">TrendAI Vision One™</a></td>
-  <td>Analytics, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Workbooks</td>
 </tr>
 </tbody>
 </table>
@@ -127,7 +127,7 @@
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>2 content item(s)</strong>:</p>
+<p>This solution includes <strong>4 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -141,7 +141,15 @@
   <td style="text-align:left">1</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 </tbody>
@@ -165,6 +173,23 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-vision-one-create-incident-for-xdr-alerts-xdr-0febd8cc-1b8d-45ed-87b3-e1e8a57d14cd-b177ef57.html">Create Incident for XDR Alerts</a></td>
+  <td style="text-align:left">'This Query creates an incident based on Trend Vision One Workbench Alerts and maps the impacted ent...</td>
+  <td style="text-align:left"><a href="../tables/trendmicro-xdr-workbench-cl.html"><code>TrendMicro_XDR_WORKBENCH_CL</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="workbooks">Workbooks</h3>
 <table>
 <thead>
@@ -177,6 +202,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/trend-micro-vision-one-trendmicroxdroverview-d7791cc7.html">TrendMicroXDROverview</a></td>
   <td style="text-align:left"><a href="../tables/trendmicro-xdr-workbench-cl.html"><code>TrendMicro_XDR_WORKBENCH_CL</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-vision-one-trend-vision-one-alert-overview-627d33a2-57d6-54ef-8e8d-0289ff73d46c-19747fa4.html">Trend Vision One Alert Overview</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/trendmicro-xdr-workbench-cl.html"><code>TrendMicro_XDR_WORKBENCH_CL</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

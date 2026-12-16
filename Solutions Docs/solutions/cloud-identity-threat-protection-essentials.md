@@ -61,8 +61,8 @@ This solution queries **3 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`AWSCloudTrail`](../tables/awscloudtrail.md) | Analytics |
-| [`AuditLogs`](../tables/auditlogs.md) | Analytics, Hunting |
+| [`AWSCloudTrail`](../tables/awscloudtrail.md) | Analytics, Custom Detection |
+| [`AuditLogs`](../tables/auditlogs.md) | Analytics, Custom Detection, Hunting |
 | [`SigninLogs`](../tables/signinlogs.md) | Hunting |
 
 ### Internal Tables
@@ -77,12 +77,13 @@ The following **3 table(s)** are used internally by this solution's content item
 
 ## Content Items
 
-This solution includes **10 content item(s)**:
+This solution includes **12 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Hunting Queries | 8 |
 | Analytic Rules | 2 |
+| Custom Detection | 2 |
 
 ### Analytic Rules
 
@@ -90,6 +91,13 @@ This solution includes **10 content item(s)**:
 |:-----|:---------|:--------|:------------|
 | [Multi-Factor Authentication Disabled for a User](../content/cloud-identity-threat-protection-essentials-multi-factor-authentication-disabled-for-a-user-65c78944-930b-4cae-bd79-c3664ae30ba7-478ef443.md) | Medium | CredentialAccess, Persistence | [`AWSCloudTrail`](../tables/awscloudtrail.md)<br>[`AuditLogs`](../tables/auditlogs.md) |
 | [New External User Granted Admin Role](../content/cloud-identity-threat-protection-essentials-new-external-user-granted-admin-role-d7424fd9-abb3-4ded-a723-eebe023aaa0b-7be35a90.md) | Medium | Persistence | [`AuditLogs`](../tables/auditlogs.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Multi-Factor Authentication Disabled for a User](../content/cloud-identity-threat-protection-essentials-multi-factor-authentication-disabled-for-a-user-xdr-65c78944-930b-4cae-bd79-c3664ae30ba7-e681ca96.md) | 'Multi-Factor Authentication (MFA) helps prevent credential compromise. This alert identifies when a... | [`AWSCloudTrail`](../tables/awscloudtrail.md) *(read)*<br>[`AuditLogs`](../tables/auditlogs.md) *(read)* |
+| [New External User Granted Admin Role](../content/cloud-identity-threat-protection-essentials-new-external-user-granted-admin-role-xdr-d7424fd9-abb3-4ded-a723-eebe023aaa0b-5e776cea.md) | 'This query will detect instances where a newly invited external user is granted an administrative r... | [`AuditLogs`](../tables/auditlogs.md) *(read)* |
 
 ### Hunting Queries
 

@@ -127,22 +127,22 @@
 <tr>
   <td><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
   <td>-</td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/syslog.html"><code>Syslog</code></a></td>
   <td><a href="../connectors/syslogama.html">Syslog via AMA</a> (dependency), <a href="../connectors/syslog.html">Syslog via Legacy Agent</a> (dependency), <a href="../connectors/gitlab.html">[Deprecated] GitLab</a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/threatintelligenceindicator.html"><code>ThreatIntelligenceIndicator</code></a></td>
   <td>-</td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>12 content item(s)</strong>:</p>
+<p>This solution includes <strong>21 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -153,6 +153,10 @@
 <tbody>
 <tr>
   <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">9</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom Detection</td>
   <td style="text-align:left">9</td>
 </tr>
 <tr>
@@ -225,6 +229,63 @@
   <td style="text-align:left">Medium</td>
   <td style="text-align:left">Persistence</td>
   <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/gitlab-gitlab-abnormal-number-of-repositories-deleted-xdr-3efd09bd-a582-4410-b7ec-5ff21cfad7bd-bc2cdf6a.html">GitLab - Abnormal number of repositories deleted</a></td>
+  <td style="text-align:left">'This hunting queries identify an unusual increase of repo deletion activities adversaries may want ...</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/gitlab-gitlab-brute-force-attempts-xdr-2238d13a-cf05-4973-a83f-d12a25dbb153-c26b2c9b.html">GitLab - Brute-force Attempts</a></td>
+  <td style="text-align:left">'This query relies on GitLab Application Logs to get failed logins to highlight brute-force attempts...</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/gitlab-gitlab-external-user-added-to-gitlab-xdr-c1544d8f-cbbd-4e35-8d32-5b9312279833-1711c9c9.html">GitLab - External User Added to GitLab</a></td>
+  <td style="text-align:left">'This queries GitLab Application logs to list external user accounts (i.e.: account not in allow-lis...</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/gitlab-gitlab-local-auth-no-mfa-xdr-e0b45487-5c79-482d-8ac0-695de8c031af-47117acb.html">GitLab - Local Auth - No MFA</a></td>
+  <td style="text-align:left">'This query checks GitLab Audit Logs to see if a user authenticated without MFA. Ot might mean that ...</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/gitlab-gitlab-personal-access-tokens-creation-over-time-xdr-4d6d8b0e-6d9a-4857-a141-f5d89393cddb-5de3191d.html">GitLab - Personal Access Tokens creation over time</a></td>
+  <td style="text-align:left">'This queries GitLab Audit Logs for access tokens. Attacker can exfiltrate data from you GitLab repo...</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/gitlab-gitlab-repository-visibility-to-public-xdr-8b291c3d-90ba-4ebf-af2c-0283192d430e-8048e756.html">GitLab - Repository visibility to Public</a></td>
+  <td style="text-align:left">'This query leverages GitLab Audit Logs. A repository in GitLab changed visibility from Private or I...</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/gitlab-gitlab-sso-sign-ins-burst-xdr-57b1634b-531d-4eab-a456-8b855887428f-7c0dbd1f.html">GitLab - SSO - Sign-Ins Burst</a></td>
+  <td style="text-align:left">'This query relies on Microsoft Entra ID sign-in activity when Microsoft Entra ID is used for SSO wi...</td>
+  <td style="text-align:left"><a href="../tables/signinlogs.html"><code>SigninLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/gitlab-gitlab-ti-connection-from-malicious-ip-xdr-7241740a-5280-4b74-820a-862312d721a8-f1f40c41.html">GitLab - TI - Connection from Malicious IP</a></td>
+  <td style="text-align:left">'This query correlates Threat Intelligence data from Microsoft Sentinel with GitLab NGINX Access Log...</td>
+  <td style="text-align:left"><a href="../tables/threatintelligenceindicator.html"><code>ThreatIntelligenceIndicator</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/gitlab-gitlab-user-impersonation-xdr-0f4f16a2-b464-4c10-9a42-993da3e15a40-f1a788b3.html">GitLab - User Impersonation</a></td>
+  <td style="text-align:left">'This queries GitLab Audit Logs for user impersonation. A malicious operator or a compromised admin ...</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

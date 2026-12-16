@@ -62,18 +62,20 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Cisco Identity Services Engine](../connectors/ciscoise.md) | Analytics, Hunting, Workbooks |
+| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Cisco Identity Services Engine](../connectors/ciscoise.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **25 content item(s)**:
+This solution includes **36 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 10 |
+| Custom Detection | 10 |
 | Hunting Queries | 10 |
 | Playbooks | 3 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -90,6 +92,21 @@ This solution includes **25 content item(s)**:
 | [CiscoISE - ISE administrator password has been reset](../content/cisco-ise-ciscoise-ise-administrator-password-has-been-reset-e63b4d90-d0a8-4609-b187-babfcc7f86d7-e3ab1e37.md) | Medium | Persistence, PrivilegeEscalation | [`Syslog`](../tables/syslog.md) |
 | [CiscoISE - Log collector was suspended](../content/cisco-ise-ciscoise-log-collector-was-suspended-ce171782-1643-4f21-bbb7-fa954b1e6897-5fbb472c.md) | Medium | DefenseEvasion | [`Syslog`](../tables/syslog.md) |
 | [CiscoISE - Log files deleted](../content/cisco-ise-ciscoise-log-files-deleted-21d3be4c-6088-4e76-b6eb-d25479019cb9-d4137662.md) | Medium | DefenseEvasion | [`Syslog`](../tables/syslog.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [CiscoISE -  Command executed with the highest privileges from new IP](../content/cisco-ise-ciscoise-command-executed-with-the-highest-privileges-from-new-ip-xdr-1fa0da3e-ec99-484f-aadb-93f59764e158-a8ebd562.md) | 'Detects command execution with PrivilegeLevel - 15 from new source.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [CiscoISE - Attempt to delete local store logs](../content/cisco-ise-ciscoise-attempt-to-delete-local-store-logs-xdr-b6549a28-d61c-476e-b350-4404352ee427-274287be.md) | 'Detects when attempt to delete local store logs failed.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [CiscoISE - Backup failed](../content/cisco-ise-ciscoise-backup-failed-xdr-4eddd44a-25e4-41af-930d-0c17218bec74-9c0af833.md) | 'Detects when backup activity failed.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [CiscoISE - Certificate has expired](../content/cisco-ise-ciscoise-certificate-has-expired-xdr-6107cba5-2974-4c22-8222-2a6f7bbea664-943209e0.md) | 'Detects certificate expiration.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [CiscoISE - Command executed with the highest privileges by new user](../content/cisco-ise-ciscoise-command-executed-with-the-highest-privileges-by-new-user-xdr-e71890a2-5f61-4790-b1ed-cf1d92d3e398-2eca2f0b.md) | 'Detects command execution with PrivilegeLevel - 15 by user for which there was no such activity det... | [`Syslog`](../tables/syslog.md) *(read)* |
+| [CiscoISE - Device PostureStatus changed to non-compliant](../content/cisco-ise-ciscoise-device-posturestatus-changed-to-non-compliant-xdr-548a2eda-d3eb-46cc-8d4b-1601551629e4-392a4430.md) | 'Detects when device changes PostureStatus from "Compliant".' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [CiscoISE - Device changed IP in last 24 hours](../content/cisco-ise-ciscoise-device-changed-ip-in-last-24-hours-xdr-0c509e9b-121e-4951-9f9b-43722e052b4f-41b8886d.md) | 'Detects when device changes IP address in last 24 hours.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [CiscoISE - ISE administrator password has been reset](../content/cisco-ise-ciscoise-ise-administrator-password-has-been-reset-xdr-e63b4d90-d0a8-4609-b187-babfcc7f86d7-5c54c9a0.md) | 'Detects when the ISE administrator password has been reset.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [CiscoISE - Log collector was suspended](../content/cisco-ise-ciscoise-log-collector-was-suspended-xdr-ce171782-1643-4f21-bbb7-fa954b1e6897-41cf9bde.md) | 'Detects when log collector was suspended.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [CiscoISE - Log files deleted](../content/cisco-ise-ciscoise-log-files-deleted-xdr-21d3be4c-6088-4e76-b6eb-d25479019cb9-30c3ed3f.md) | 'Detects log file deleting activity.' | [`Syslog`](../tables/syslog.md) *(read)* |
 
 ### Hunting Queries
 
@@ -111,6 +128,12 @@ This solution includes **25 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [CiscoISE](../content/cisco-ise-ciscoise-0e0e86f8.md) | [`Syslog`](../tables/syslog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Cisco ISE](../content/cisco-ise-cisco-ise-061ba044-e3c1-5bf8-a023-57e13ccc8402-3f736d60.md) | - | [`Syslog`](../tables/syslog.md) *(read)* |
 
 ### Playbooks
 

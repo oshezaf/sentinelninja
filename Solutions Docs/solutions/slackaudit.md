@@ -56,22 +56,24 @@ This solution uses **3 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`SlackAuditNativePoller_CL`](../tables/slackauditnativepoller-cl.md) 🔶 | [Slack](../connectors/slackaudit.md), [[DEPRECATED] Slack Audit](../connectors/slackauditapi.md) | Analytics, Hunting, Workbooks |
-| [`SlackAuditV2_CL`](../tables/slackauditv2-cl.md) | [SlackAudit (via Codeless Connector Framework)](../connectors/slackauditlogsccpdefinition.md), [[DEPRECATED] Slack Audit](../connectors/slackauditapi.md) | Analytics, Hunting, Workbooks |
-| [`SlackAudit_CL`](../tables/slackaudit-cl.md) 🔶 | [[DEPRECATED] Slack Audit](../connectors/slackauditapi.md) | Analytics, Hunting, Workbooks |
+| [`SlackAuditNativePoller_CL`](../tables/slackauditnativepoller-cl.md) 🔶 | [Slack](../connectors/slackaudit.md), [[DEPRECATED] Slack Audit](../connectors/slackauditapi.md) | Analytics, Defender Workbook, Hunting, Workbooks |
+| [`SlackAuditV2_CL`](../tables/slackauditv2-cl.md) | [SlackAudit (via Codeless Connector Framework)](../connectors/slackauditlogsccpdefinition.md), [[DEPRECATED] Slack Audit](../connectors/slackauditapi.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
+| [`SlackAudit_CL`](../tables/slackaudit-cl.md) 🔶 | [[DEPRECATED] Slack Audit](../connectors/slackauditapi.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 
 > 🔶 **CLv1:** This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. `_s`, `_d`, `_b`, `_t`, `_g`). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.
 
 ## Content Items
 
-This solution includes **21 content item(s)**:
+This solution includes **31 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Hunting Queries | 10 |
 | Analytic Rules | 9 |
+| Custom Detection | 9 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -87,6 +89,20 @@ This solution includes **21 content item(s)**:
 | [SlackAudit - User email linked to account changed.](../content/slackaudit-slackaudit-user-email-linked-to-account-changed.-9d85feb3-7f54-4181-b143-68abb1a86823-d563d143.md) | Medium | InitialAccess | [`SlackAuditNativePoller_CL`](../tables/slackauditnativepoller-cl.md)<br>[`SlackAuditV2_CL`](../tables/slackauditv2-cl.md)<br>[`SlackAudit_CL`](../tables/slackaudit-cl.md) |
 | [SlackAudit - User login after deactivated.](../content/slackaudit-slackaudit-user-login-after-deactivated.-e6e99dcb-4dff-48d2-8012-206ca166b36b-e5724d2b.md) | Medium | InitialAccess, Persistence, PrivilegeEscalation | [`SlackAuditNativePoller_CL`](../tables/slackauditnativepoller-cl.md)<br>[`SlackAuditV2_CL`](../tables/slackauditv2-cl.md)<br>[`SlackAudit_CL`](../tables/slackaudit-cl.md) |
 | [SlackAudit - User role changed to admin or owner](../content/slackaudit-slackaudit-user-role-changed-to-admin-or-owner-be6c5fc9-2ac3-43e6-8fb0-cb139e04e43e-2ec5dec7.md) | Low | Persistence, PrivilegeEscalation | [`SlackAuditNativePoller_CL`](../tables/slackauditnativepoller-cl.md)<br>[`SlackAuditV2_CL`](../tables/slackauditv2-cl.md)<br>[`SlackAudit_CL`](../tables/slackaudit-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [SlackAudit - Empty User Agent](../content/slackaudit-slackaudit-empty-user-agent-xdr-04528635-a5f1-438b-ab74-21ca7bc3aa32-8752d6ad.md) | 'This query shows connections to the Slack Workspace with empty User Agent.' | [`SlackAuditV2_CL`](../tables/slackauditv2-cl.md) *(read)*<br>[`SlackAudit_CL`](../tables/slackaudit-cl.md) *(read)* |
+| [SlackAudit - Multiple archived files uploaded in short period of time](../content/slackaudit-slackaudit-multiple-archived-files-uploaded-in-short-period-of-time-xdr-3db0cb83-5fa4-4310-a8a0-d8d66183f0bd-33088e9e.md) | 'This query helps to detect when a user uploads multiple archived files in short period of time.' | [`SlackAuditV2_CL`](../tables/slackauditv2-cl.md) *(read)*<br>[`SlackAudit_CL`](../tables/slackaudit-cl.md) *(read)* |
+| [SlackAudit - Multiple failed logins for user](../content/slackaudit-slackaudit-multiple-failed-logins-for-user-xdr-93a91c37-032c-4380-847c-957c001957ad-1dae1ac3.md) | 'Identifies multiple failed Slack logins for a user account within a short time window, which may in... | [`SlackAuditV2_CL`](../tables/slackauditv2-cl.md) *(read)*<br>[`SlackAudit_CL`](../tables/slackaudit-cl.md) *(read)* |
+| [SlackAudit - Public link created for file which can contain sensitive information.](../content/slackaudit-slackaudit-public-link-created-for-file-which-can-contain-sensitive-information.-xdr-279316e8-8965-47d2-9788-b94dc352c853-4f186035.md) | 'Detects public links created for files that may contain sensitive data such as passwords, authentic... | [`SlackAuditV2_CL`](../tables/slackauditv2-cl.md) *(read)*<br>[`SlackAudit_CL`](../tables/slackaudit-cl.md) *(read)* |
+| [SlackAudit - Suspicious file downloaded.](../content/slackaudit-slackaudit-suspicious-file-downloaded.-xdr-132b98a5-07e9-401a-9b6f-453e52a53979-15a40b73.md) | 'Detects potentialy suspicious downloads.' | [`SlackAuditV2_CL`](../tables/slackauditv2-cl.md) *(read)*<br>[`SlackAudit_CL`](../tables/slackaudit-cl.md) *(read)* |
+| [SlackAudit - Unknown User Agent](../content/slackaudit-slackaudit-unknown-user-agent-xdr-3b11f06e-4afd-4ae6-8477-c61136619ac8-5fbd219b.md) | 'Detects Slack workspace activity from unknown user agents by comparing recent UserAgentOriginal val... | [`SlackAuditV2_CL`](../tables/slackauditv2-cl.md) *(read)*<br>[`SlackAudit_CL`](../tables/slackaudit-cl.md) *(read)* |
+| [SlackAudit - User email linked to account changed.](../content/slackaudit-slackaudit-user-email-linked-to-account-changed.-xdr-9d85feb3-7f54-4181-b143-68abb1a86823-a1435208.md) | 'Detects when user email linked to account changes.' | [`SlackAuditV2_CL`](../tables/slackauditv2-cl.md) *(read)*<br>[`SlackAudit_CL`](../tables/slackaudit-cl.md) *(read)* |
+| [SlackAudit - User login after deactivated.](../content/slackaudit-slackaudit-user-login-after-deactivated.-xdr-e6e99dcb-4dff-48d2-8012-206ca166b36b-921ac586.md) | 'Detects when a Slack user account was deactivated and the same user identity later authenticated ag... | [`SlackAuditV2_CL`](../tables/slackauditv2-cl.md) *(read)*<br>[`SlackAudit_CL`](../tables/slackaudit-cl.md) *(read)* |
+| [SlackAudit - User role changed to admin or owner](../content/slackaudit-slackaudit-user-role-changed-to-admin-or-owner-xdr-be6c5fc9-2ac3-43e6-8fb0-cb139e04e43e-e0d64715.md) | 'This query detects Slack audit events where a user role is changed to admin or owner, indicating po... | [`SlackAuditV2_CL`](../tables/slackauditv2-cl.md) *(read)*<br>[`SlackAudit_CL`](../tables/slackaudit-cl.md) *(read)* |
 
 ### Hunting Queries
 
@@ -108,6 +124,12 @@ This solution includes **21 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [SlackAudit](../content/slackaudit-slackaudit-1483bfeb.md) | [`SlackAuditNativePoller_CL`](../tables/slackauditnativepoller-cl.md)<br>[`SlackAuditV2_CL`](../tables/slackauditv2-cl.md)<br>[`SlackAudit_CL`](../tables/slackaudit-cl.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [SlackAudit](../content/slackaudit-slackaudit-1f30fdae-d5fe-5c30-b13d-897d762e0a06-d2886b09.md) | - | [`SlackAuditNativePoller_CL`](../tables/slackauditnativepoller-cl.md) *(read)*<br>[`SlackAuditV2_CL`](../tables/slackauditv2-cl.md) *(read)*<br>[`SlackAudit_CL`](../tables/slackaudit-cl.md) *(read)* |
 
 ### Parsers
 

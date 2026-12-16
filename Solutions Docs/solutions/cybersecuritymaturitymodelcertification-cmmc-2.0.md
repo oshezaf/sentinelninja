@@ -44,20 +44,20 @@ This solution queries **14 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`AuditLogs`](../tables/auditlogs.md) | Workbooks |
-| [`AzureActivity`](../tables/azureactivity.md) | Workbooks |
-| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Workbooks |
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | Workbooks |
-| [`DeviceEvents`](../tables/deviceevents.md) | Workbooks |
-| [`DeviceFileEvents`](../tables/devicefileevents.md) | Workbooks |
-| [`DeviceRegistryEvents`](../tables/deviceregistryevents.md) | Workbooks |
-| [`DeviceTvmSecureConfigurationAssessment`](../tables/devicetvmsecureconfigurationassessment.md) | Workbooks |
-| [`Event`](../tables/event.md) | Workbooks |
-| [`OfficeActivity`](../tables/officeactivity.md) | Workbooks |
-| [`SecurityEvent`](../tables/securityevent.md) | Workbooks |
-| [`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) | Analytics |
-| [`SigninLogs`](../tables/signinlogs.md) | Workbooks |
-| [`Syslog`](../tables/syslog.md) | Workbooks |
+| [`AuditLogs`](../tables/auditlogs.md) | Defender Workbook, Workbooks |
+| [`AzureActivity`](../tables/azureactivity.md) | Defender Workbook, Workbooks |
+| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Defender Workbook, Workbooks |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | Defender Workbook, Workbooks |
+| [`DeviceEvents`](../tables/deviceevents.md) | Defender Workbook, Workbooks |
+| [`DeviceFileEvents`](../tables/devicefileevents.md) | Defender Workbook, Workbooks |
+| [`DeviceRegistryEvents`](../tables/deviceregistryevents.md) | Defender Workbook, Workbooks |
+| [`DeviceTvmSecureConfigurationAssessment`](../tables/devicetvmsecureconfigurationassessment.md) | Defender Workbook, Workbooks |
+| [`Event`](../tables/event.md) | Defender Workbook, Workbooks |
+| [`OfficeActivity`](../tables/officeactivity.md) | Defender Workbook, Workbooks |
+| [`SecurityEvent`](../tables/securityevent.md) | Defender Workbook, Workbooks |
+| [`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) | Analytics, Custom Detection |
+| [`SigninLogs`](../tables/signinlogs.md) | Defender Workbook, Workbooks |
+| [`Syslog`](../tables/syslog.md) | Defender Workbook, Workbooks |
 
 ### Internal Tables
 
@@ -65,19 +65,21 @@ The following **3 table(s)** are used internally by this solution's content item
 
 | Table | Used By Content |
 |-------|----------------|
-| [`IdentityInfo`](../tables/identityinfo.md) | Workbooks |
-| [`SecurityAlert`](../tables/securityalert.md) | Workbooks |
-| [`SecurityIncident`](../tables/securityincident.md) | Workbooks |
+| [`IdentityInfo`](../tables/identityinfo.md) | Defender Workbook, Workbooks |
+| [`SecurityAlert`](../tables/securityalert.md) | Defender Workbook, Workbooks |
+| [`SecurityIncident`](../tables/securityincident.md) | Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **6 content item(s)**:
+This solution includes **9 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Playbooks | 3 |
 | Analytic Rules | 2 |
+| Custom Detection | 2 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Analytic Rules
 
@@ -86,11 +88,24 @@ This solution includes **6 content item(s)**:
 | [CMMC 2.0 Level 1 (Foundational) Readiness Posture](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cmmc-2.0-level-1-foundational-readiness-posture-fb127436-e5c4-4e31-85a8-d3507128dd09-3a67e6df.md) | Medium | Discovery | [`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) |
 | [CMMC 2.0 Level 2 (Advanced) Readiness Posture](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cmmc-2.0-level-2-advanced-readiness-posture-7bfe573b-3069-4e81-98fe-9a4cffbcbc24-0a9527c7.md) | Medium | Discovery | [`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [CMMC 2.0 Level 1 (Foundational) Readiness Posture](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cmmc-2.0-level-1-foundational-readiness-posture-xdr-fb127436-e5c4-4e31-85a8-d3507128dd09-94650e13.md) | 'CMMC 2.0 Level 1 (Foundational) assessments have deviated from configured threshold baselines. This... | [`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) *(read)* |
+| [CMMC 2.0 Level 2 (Advanced) Readiness Posture](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cmmc-2.0-level-2-advanced-readiness-posture-xdr-7bfe573b-3069-4e81-98fe-9a4cffbcbc24-311cb35b.md) | 'CMMC 2.0 Level 2 (Advanced) assessments have deviated from configured threshold baselines. This ale... | [`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [CybersecurityMaturityModelCertification_CMMCV2](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmcv2-34fb58b0.md) | [`AuditLogs`](../tables/auditlogs.md)<br>[`AzureActivity`](../tables/azureactivity.md)<br>[`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`DeviceEvents`](../tables/deviceevents.md)<br>[`DeviceFileEvents`](../tables/devicefileevents.md)<br>[`DeviceRegistryEvents`](../tables/deviceregistryevents.md)<br>[`DeviceTvmSecureConfigurationAssessment`](../tables/devicetvmsecureconfigurationassessment.md)<br>[`Event`](../tables/event.md)<br>[`OfficeActivity`](../tables/officeactivity.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>[`Syslog`](../tables/syslog.md)<br>*Internal use:*<br>[`IdentityInfo`](../tables/identityinfo.md)<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) | - | [`AuditLogs`](../tables/auditlogs.md) *(read)*<br>[`AzureActivity`](../tables/azureactivity.md) *(read)*<br>[`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)*<br>[`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)*<br>[`DeviceEvents`](../tables/deviceevents.md) *(read)*<br>[`DeviceFileEvents`](../tables/devicefileevents.md) *(read)*<br>[`DeviceRegistryEvents`](../tables/deviceregistryevents.md) *(read)*<br>[`DeviceTvmSecureConfigurationAssessment`](../tables/devicetvmsecureconfigurationassessment.md) *(read)*<br>[`Event`](../tables/event.md) *(read)*<br>[`OfficeActivity`](../tables/officeactivity.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)*<br>[`Syslog`](../tables/syslog.md) *(read)*<br>*Internal use:*<br>[`IdentityInfo`](../tables/identityinfo.md) *(read)*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)*<br>[`SecurityIncident`](../tables/securityincident.md) *(read)* |
 
 ### Playbooks
 

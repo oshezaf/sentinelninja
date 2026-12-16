@@ -62,7 +62,7 @@ This solution queries **1 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`SecurityEvent`](../tables/securityevent.md) | Analytics |
+| [`SecurityEvent`](../tables/securityevent.md) | Analytics, Custom Detection |
 
 ### Internal Tables
 
@@ -75,11 +75,12 @@ The following **2 table(s)** are used internally by this solution's content item
 
 ## Content Items
 
-This solution includes **21 content item(s)** (20 in solution, 1 discovered 🔍):
+This solution includes **40 content item(s)** (39 in solution, 1 discovered 🔍):
 
 | Content Type | Total | In Solution | Discovered |
 |:-------------|------:|------------:|-----------:|
 | Analytic Rules | 19 | 19 | - |
+| Custom Detection | 19 | 19 | - |
 | Workbooks | 2 | 1 | 1 |
 
 ### Analytic Rules
@@ -105,6 +106,30 @@ This solution includes **21 content item(s)** (20 in solution, 1 discovered 🔍
 | [PROD (TM017.1) - GROUP - Tier 0 Added to Allow RODC Password Replication Group](../content/microsoft-active-directory-tier-model-prod-tm017.1-group-tier-0-added-to-allow-rodc-password-replication-634a69b4-0e46-4349-8463-af1c8d191620-79a47382.md) | High | PrivilegeEscalation | [`SecurityEvent`](../tables/securityevent.md) |
 | [PROD (TM018.1) - DOMAIN - Child Domain promoted within the Forest](../content/microsoft-active-directory-tier-model-prod-tm018.1-domain-child-domain-promoted-within-the-forest-ff1bec81-e241-44bf-98ed-c6e37805a2e3-72a39c20.md) | High | PrivilegeEscalation | [`SecurityEvent`](../tables/securityevent.md) |
 | [PROD (TM019.1) - TRUST - A new AD Trust has been established](../content/microsoft-active-directory-tier-model-prod-tm019.1-trust-a-new-ad-trust-has-been-established-891315d2-e080-4ac8-af5a-50bae17f2d4d-e9ddae80.md) | High | PrivilegeEscalation | [`SecurityEvent`](../tables/securityevent.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [PROD (TM001.1) - GROUP - Added to Group Outside the Object Tier Level](../content/microsoft-active-directory-tier-model-prod-tm001.1-group-added-to-group-outside-the-object-tier-leve-xdr-b300c7f8-dc5e-4fc6-879b-63f0013358ce-c149e9f2.md) | Added an object to a member of a Tier Model group that is outside of the same Tier. Example a Tier 0... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM002.1) - OBJECT - Created or Deleted a Tier Level Object](../content/microsoft-active-directory-tier-model-prod-tm002.1-object-created-or-deleted-a-tier-level-object-xdr-b58adf25-fb44-4296-9b6c-0e6b97139dad-91ae01cb.md) | A Tier Model object was created or deleted | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM003.1) - OBJECT - Moved or Recovered a Tier Level Account](../content/microsoft-active-directory-tier-model-prod-tm003.1-object-moved-or-recovered-a-tier-level-account-xdr-1d858e12-777d-4156-b0af-b5ef410739e6-19514c16.md) | Moving or Recovering of a Tier Model object. | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM004.1) - OBJECT - Enabled, Disabled, Unlocked, or Password Reset of a Tier Level Object](../content/microsoft-active-directory-tier-model-prod-tm004.1-object-enabled,-disabled,-unlocked,-or-password-r-xdr-1da0cf44-c927-4b6f-9b43-91871b2391b3-59dfde64.md) | A Tier Model object has been modified to Enable, Disable, or Unlock of a Tier Level Object. | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM005.1) - GPO - Linked, Unlinked, or Enforced at Tier Level OU](../content/microsoft-active-directory-tier-model-prod-tm005.1-gpo-linked,-unlinked,-or-enforced-at-tier-level-o-xdr-02cf2172-0eb7-4a4a-bce7-7251cdd3e233-212fbf2d.md) | Linking, Unlinking, or Enforcing of a GPO within the Tier Level OU structure | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM006.1) - ACL - Modified at Tier Level OU](../content/microsoft-active-directory-tier-model-prod-tm006.1-acl-modified-at-tier-level-ou-xdr-f3e2433b-6456-4009-a1cb-0d4eb3a36125-b9c27158.md) | ACL modification of any Tier Model OU. | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM007.1) - OU - Created or Deleted at Tier Level](../content/microsoft-active-directory-tier-model-prod-tm007.1-ou-created-or-deleted-at-tier-level-xdr-4e027b5f-fc4a-4de6-be24-3eb9324e2fc8-e00735a8.md) | Creation or Deletion of an OU within the Tier Model | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM008.1) - GPO - Linked, Unlinked, or Enforced at Root of Domain](../content/microsoft-active-directory-tier-model-prod-tm008.1-gpo-linked,-unlinked,-or-enforced-at-root-of-doma-xdr-fe468726-b1dc-4e76-adad-3480de4a2c56-445b2a10.md) | Linked, Unlinked, or Enforced GPOs at the Root of the Domain which could overwrite Tier Model GPOs. | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM009.1) - ACL - Modified at Root of the Domain](../content/microsoft-active-directory-tier-model-prod-tm009.1-acl-modified-at-root-of-the-domain-xdr-7437402c-800b-4cf3-90d9-0c1f12204375-cd3371b6.md) | ACL Modification at the Root of the Domain. | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM010.1) - BITLOCKER - Stored Bitlocker Recovery Key to Tier Level Computer Object](../content/microsoft-active-directory-tier-model-prod-tm010.1-bitlocker-stored-bitlocker-recovery-key-to-tier-l-xdr-eea9c640-afe0-4ce4-9a41-c409d4c2c924-93df026e.md) | A Bitlocker recovery key was stored within a Tier Model computer object. | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM011.1) - LAPS - Tier Level Computer Object LAPS Password Expiration Time Set Manually](../content/microsoft-active-directory-tier-model-prod-tm011.1-laps-tier-level-computer-object-laps-password-exp-xdr-daf2b9f7-dcf2-4b45-831a-d7142318c7e9-defa796a.md) | Alert if a Tier Model computer object LAPS password was manually expired. | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM012.1) - GPO - Enforced Outside of Tier Model](../content/microsoft-active-directory-tier-model-prod-tm012.1-gpo-enforced-outside-of-tier-model-xdr-05846968-15cc-4309-bddc-eaa296f84af1-618a2380.md) | Enforcing of a GPO could bypass or override Tier Model GPOs. | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM013.1) - OU - Block Inheritance was Enabled on an OU](../content/microsoft-active-directory-tier-model-prod-tm013.1-ou-block-inheritance-was-enabled-on-an-ou-xdr-17371300-904a-4af5-9550-cf57ee727bb7-44205206.md) | Blocking Inheritance on an OU will deny Tier Model GPOs from applying. | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM014.1) - GPO - Linked, Unlinked, or Enforced at the AD Site Level](../content/microsoft-active-directory-tier-model-prod-tm014.1-gpo-linked,-unlinked,-or-enforced-at-the-ad-site--xdr-38f2f6f4-2869-401c-8341-e3a5c11018a5-6f2d0b3b.md) | Monitoring AD Site GPOs being Linked, Unlinked, or Enforced. | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM015.1) - ACL - Modified at KRBTGT or AdminSDHolder Object Level](../content/microsoft-active-directory-tier-model-prod-tm015.1-acl-modified-at-krbtgt-or-adminsdholder-object-le-xdr-a9f94bf1-856e-40ff-a176-24f967da1e27-070089d9.md) | ACL changes to the KRBTGT or AdminSDHolder special objects. | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM016.1) - GROUP - Added to Well-Known or Tier Model Group](../content/microsoft-active-directory-tier-model-prod-tm016.1-group-added-to-well-known-or-tier-model-group-xdr-763fc00b-4971-43c2-9cd1-f12b58a542bd-93659759.md) | Well-Known Groups are classified as Tier 0, and Tier Model groups that provide permission over Tier ... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM017.1) - GROUP - Tier 0 Added to Allow RODC Password Replication Group](../content/microsoft-active-directory-tier-model-prod-tm017.1-group-tier-0-added-to-allow-rodc-password-replica-xdr-634a69b4-0e46-4349-8463-af1c8d191620-7d615565.md) | Adding a Tier 0 object to the Allow RODC Password Replication Group. | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM018.1) - DOMAIN - Child Domain promoted within the Forest](../content/microsoft-active-directory-tier-model-prod-tm018.1-domain-child-domain-promoted-within-the-forest-xdr-ff1bec81-e241-44bf-98ed-c6e37805a2e3-824ab2c5.md) | New child domain has been promoted within the Forest and should have the Tier Model deployed. | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
+| [PROD (TM019.1) - TRUST - A new AD Trust has been established](../content/microsoft-active-directory-tier-model-prod-tm019.1-trust-a-new-ad-trust-has-been-established-xdr-891315d2-e080-4ac8-af5a-50bae17f2d4d-df674988.md) | A new Trust has been established with the Forest or Domains. The other forest should have a Tier Mod... | [`SecurityEvent`](../tables/securityevent.md) *(read)* |
 
 ### Workbooks
 

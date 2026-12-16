@@ -81,7 +81,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (9)
+## Content Items Using This Table (12)
 
 ### Workbooks (9)
 
@@ -124,6 +124,26 @@ This table is used by the following solutions:
 | [InvestigationInsights](../content/github-only-investigationinsights-8694eaf8.md) | `AnalyzeResult == "Failed"` |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `AnalyzeResult in "Failed,Passed"` |
 
+### Defender Workbooks (3)
+
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):** `AnalyzeResult in "Failed,Passed"`
+
+| Content Item |
+|:-------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):** `AnalyzeResult in "Failed,Passed"`<br>`RuleSetting contains "DisableLockScreenAppNotifications"`<br>`RuleSetting contains "DisablePasswordReveal"`<br>`RuleSetting contains "DisableRemovableDriveScanning"`<br>`RuleSetting contains "EnableInstallerDetection"`<br>`RuleSetting contains "EnableSmartScreen"`<br>`RuleSetting contains "NoDriveTypeAutoRun"`
+
+| Content Item |
+|:-------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):** `AnalyzeResult in "Failed,Passed"`
+
+| Content Item |
+|:-------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |
+
 ## Resource Types
 
 This table collects data from the following Azure resource types:
@@ -134,34 +154,34 @@ This table collects data from the following Azure resource types:
 - `microsoft.scvmm/virtualmachines`
 - `microsoft.compute/virtualmachinescalesets`
 
-## Selection Criteria Summary (3 criteria, 5 total references)
+## Selection Criteria Summary (3 criteria, 8 total references)
 
-References by type: 0 connectors, 5 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 8 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `AnalyzeResult in "Failed,Passed"` | - | 3 | - | - | **3** |
-| `AnalyzeResult in "Failed,Passed"`<br>`RuleSetting contains "DisableLockScreenAppNotifications"`<br>`RuleSetting contains "DisablePasswordReveal"`<br>`RuleSetting contains "DisableRemovableDriveScanning"`<br>`RuleSetting contains "EnableInstallerDetection"`<br>`RuleSetting contains "EnableSmartScreen"`<br>`RuleSetting contains "NoDriveTypeAutoRun"` | - | 1 | - | - | **1** |
+| `AnalyzeResult in "Failed,Passed"` | - | 5 | - | - | **5** |
+| `AnalyzeResult in "Failed,Passed"`<br>`RuleSetting contains "DisableLockScreenAppNotifications"`<br>`RuleSetting contains "DisablePasswordReveal"`<br>`RuleSetting contains "DisableRemovableDriveScanning"`<br>`RuleSetting contains "EnableInstallerDetection"`<br>`RuleSetting contains "EnableSmartScreen"`<br>`RuleSetting contains "NoDriveTypeAutoRun"` | - | 2 | - | - | **2** |
 | `AnalyzeResult == "Failed"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **5** | **0** | **0** | **5** |
+| **Total** | **0** | **8** | **0** | **0** | **8** |
 
 ### AnalyzeResult
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Failed` | - | 5 | - | - | **5** |
-| `Passed` | - | 4 | - | - | **4** |
+| `Failed` | - | 8 | - | - | **8** |
+| `Passed` | - | 7 | - | - | **7** |
 
 ### RuleSetting
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `contains DisableLockScreenAppNotifications` | - | 1 | - | - | **1** |
-| `contains DisablePasswordReveal` | - | 1 | - | - | **1** |
-| `contains DisableRemovableDriveScanning` | - | 1 | - | - | **1** |
-| `contains EnableInstallerDetection` | - | 1 | - | - | **1** |
-| `contains EnableSmartScreen` | - | 1 | - | - | **1** |
-| `contains NoDriveTypeAutoRun` | - | 1 | - | - | **1** |
+| `contains DisableLockScreenAppNotifications` | - | 2 | - | - | **2** |
+| `contains DisablePasswordReveal` | - | 2 | - | - | **2** |
+| `contains DisableRemovableDriveScanning` | - | 2 | - | - | **2** |
+| `contains EnableInstallerDetection` | - | 2 | - | - | **2** |
+| `contains EnableSmartScreen` | - | 2 | - | - | **2** |
+| `contains NoDriveTypeAutoRun` | - | 2 | - | - | **2** |
 
 ---
 

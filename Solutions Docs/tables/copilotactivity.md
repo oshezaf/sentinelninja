@@ -79,7 +79,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (11)
+## Content Items Using This Table (16)
 
 ### Analytic Rules (4)
 
@@ -91,6 +91,17 @@ This table is ingested by the following connectors:
 | [Copilot - Jailbreak Attempt Detected](../content/microsoft-copilot-copilot-jailbreak-attempt-detected-e5f6a7b8-c9d0-41e2-f3a4-b5c6d7e8f9a0-37101c05.md) | `LLMEventData has "JailbreakDetected"` |
 | [Copilot - Plugin Created by Non-Admin User](../content/microsoft-copilot-copilot-plugin-created-by-non-admin-user-a1b2c3d4-e5f6-47a8-b9c0-d1e2f3a4b5c6-534a022a.md) | `ActorUserType != "Admin"` |
 | [Copilot - Plugin Tampering (Enable and Disable Within 5 Minutes)](../content/microsoft-copilot-copilot-plugin-tampering-enable-and-disable-within-5-minutes-d4e5f6a7-b8c9-40d1-e2f3-a4b5c6d7e8f9-e650fbfe.md) |  |
+
+### Defender Custom Detections (4)
+
+**In solution [Microsoft Copilot](../solutions/microsoft-copilot.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Copilot - File Uploads Disabled](../content/microsoft-copilot-copilot-file-uploads-disabled-xdr-c3d4e5f6-a7b8-49c0-d1e2-f3a4b5c6d7e8-9e220611.md) |  |
+| [Copilot - Jailbreak Attempt Detected](../content/microsoft-copilot-copilot-jailbreak-attempt-detected-xdr-e5f6a7b8-c9d0-41e2-f3a4-b5c6d7e8f9a0-ea07f4bd.md) | `LLMEventData has "JailbreakDetected"` |
+| [Copilot - Plugin Created by Non-Admin User](../content/microsoft-copilot-copilot-plugin-created-by-non-admin-user-xdr-a1b2c3d4-e5f6-47a8-b9c0-d1e2f3a4b5c6-c9643ecb.md) | `ActorUserType != "Admin"` |
+| [Copilot - Plugin Tampering (Enable and Disable Within 5 Minutes)](../content/microsoft-copilot-copilot-plugin-tampering-enable-and-disable-within-5-minutes-xdr-d4e5f6a7-b8c9-40d1-e2f3-a4b5c6d7e8f9-e88c971b.md) |  |
 
 ### Hunting Queries (5)
 
@@ -123,28 +134,36 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [MicrosoftCopilotActivityMonitoring](../content/github-only-microsoftcopilotactivitymonitoring-5169439d.md) |  |
 
-## Selection Criteria Summary (3 criteria, 3 total references)
+### Defender Workbooks (1)
 
-References by type: 0 connectors, 3 content items, 0 ASIM parsers, 0 other parsers.
+**In solution [Microsoft Copilot](../solutions/microsoft-copilot.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Copilot Activity Monitoring Workbook](../content/microsoft-copilot-microsoft-copilot-activity-monitoring-workbook-40d299b0-0c05-5d58-bb52-48f2c4541105-8315f5aa.md) |  |
+
+## Selection Criteria Summary (3 criteria, 5 total references)
+
+References by type: 0 connectors, 5 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `LLMEventData has "JailbreakDetected"` | - | 1 | - | - | **1** |
-| `ActorUserType != "Admin"` | - | 1 | - | - | **1** |
+| `LLMEventData has "JailbreakDetected"` | - | 2 | - | - | **2** |
+| `ActorUserType != "Admin"` | - | 2 | - | - | **2** |
 | `SrcIpAddr !startswith "10."`<br>`SrcIpAddr !startswith "172."`<br>`SrcIpAddr !startswith "192.168"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **3** | **0** | **0** | **3** |
+| **Total** | **0** | **5** | **0** | **0** | **5** |
 
 ### ActorUserType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `!= Admin` | - | 1 | - | - | **1** |
+| `!= Admin` | - | 2 | - | - | **2** |
 
 ### LLMEventData
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `has JailbreakDetected` | - | 1 | - | - | **1** |
+| `has JailbreakDetected` | - | 2 | - | - | **2** |
 
 ### SrcIpAddr
 

@@ -128,12 +128,12 @@
 <tr>
   <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
   <td><a href="../connectors/cef.html">Common Event Format (CEF)</a> (dependency), <a href="../connectors/cefama.html">Common Event Format (CEF) via AMA</a> (dependency), <a href="../connectors/trendmicroapexoneama.html">[Deprecated] Trend Micro Apex One via AMA</a>, <a href="../connectors/trendmicroapexone.html">[Deprecated] Trend Micro Apex One via Legacy Agent</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>22 content item(s)</strong>:</p>
+<p>This solution includes <strong>33 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -147,11 +147,19 @@
   <td style="text-align:left">10</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">10</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -233,6 +241,68 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-apex-one-apexone-attack-discovery-detection-xdr-7a3193b8-67b7-11ec-90d6-0242ac120003-4535f51d.html">ApexOne - Attack Discovery Detection</a></td>
+  <td style="text-align:left">'Detects Attack Discovery Detection events.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-apex-one-apexone-c&amp;c-callback-events-xdr-1a87cd10-67b7-11ec-90d6-0242ac120003-5b6de37b.html">ApexOne - C&amp;C callback events</a></td>
+  <td style="text-align:left">'Detects C&amp;C callback events.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-apex-one-apexone-commands-in-url-xdr-4a9a5900-67b7-11ec-90d6-0242ac120003-2bb1aa80.html">ApexOne - Commands in Url</a></td>
+  <td style="text-align:left">'Detects commands in Url.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-apex-one-apexone-device-access-permissions-was-changed-xdr-b463b952-67b8-11ec-90d6-0242ac120003-84bc8be9.html">ApexOne - Device access permissions was changed</a></td>
+  <td style="text-align:left">'Query shows device access permissions was changed.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-apex-one-apexone-inbound-remote-access-connection-xdr-6303235a-ee70-42a4-b969-43e7b969b916-a1e3c28a.html">ApexOne - Inbound remote access connection</a></td>
+  <td style="text-align:left">'Detects inbound remote access connection.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-apex-one-apexone-multiple-deny-or-terminate-actions-on-single-ip-xdr-cd94e078-67b7-11ec-90d6-0242ac120003-1d01f1f0.html">ApexOne - Multiple deny or terminate actions on single IP</a></td>
+  <td style="text-align:left">'Detects multiple deny or terminate actions on single IP.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-apex-one-apexone-possible-exploit-or-execute-operation-xdr-e289d762-6cc2-11ec-90d6-0242ac120003-c0ed8e05.html">ApexOne - Possible exploit or execute operation</a></td>
+  <td style="text-align:left">'Detects possible exploit or execute operation.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-apex-one-apexone-spyware-with-failed-response-xdr-c92d9fe4-67b6-11ec-90d6-0242ac120003-75e02710.html">ApexOne - Spyware with failed response</a></td>
+  <td style="text-align:left">'Detects spyware with failed response.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-apex-one-apexone-suspicious-commandline-arguments-xdr-4d7199b2-67b8-11ec-90d6-0242ac120003-c2762914.html">ApexOne - Suspicious commandline arguments</a></td>
+  <td style="text-align:left">'Detects suspicious commandline arguments.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-apex-one-apexone-suspicious-connections-xdr-9e3dc038-67b7-11ec-90d6-0242ac120003-95437c66.html">ApexOne - Suspicious connections</a></td>
+  <td style="text-align:left">'Detects suspicious connections.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -307,6 +377,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/trend-micro-apex-one-trendmicroapexone-36972fb3.html">TrendMicroApexOne</a></td>
   <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/trend-micro-apex-one-trend-micro-apex-one-1b56f9f7-a69e-53e9-84fd-ca375b1fabd1-8981d2cc.html">Trend Micro Apex One</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

@@ -65,17 +65,19 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md) (dependency), [Common Event Format (CEF) via AMA](../connectors/cefama.md) (dependency), [[Deprecated] Cisco Secure Email Gateway via AMA](../connectors/ciscosegama.md), [[Deprecated] Cisco Secure Email Gateway via Legacy Agent](../connectors/ciscoseg.md) | Analytics, Hunting, Workbooks |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | [Common Event Format (CEF)](../connectors/cef.md) (dependency), [Common Event Format (CEF) via AMA](../connectors/cefama.md) (dependency), [[Deprecated] Cisco Secure Email Gateway via AMA](../connectors/ciscosegama.md), [[Deprecated] Cisco Secure Email Gateway via Legacy Agent](../connectors/ciscoseg.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **23 content item(s)**:
+This solution includes **35 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 11 |
+| Custom Detection | 11 |
 | Hunting Queries | 10 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -93,6 +95,22 @@ This solution includes **23 content item(s)**:
 | [Cisco SEG - Unexpected attachment](../content/ciscoseg-cisco-seg-unexpected-attachment-f8ba18c4-81e3-4db0-8f85-4989f2ed2ade-e6c2dafa.md) | High | InitialAccess | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 | [Cisco SEG - Unexpected link](../content/ciscoseg-cisco-seg-unexpected-link-9cb4a02d-3708-42ba-b33b-0fdd360ce4b6-603d8991.md) | Medium | InitialAccess | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 | [Cisco SEG - Unscannable attacment](../content/ciscoseg-cisco-seg-unscannable-attacment-c66b8ced-8c76-415b-a0f3-08c7030a857d-d10ee3f4.md) | Medium | InitialAccess | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Cisco SEG - DLP policy violation](../content/ciscoseg-cisco-seg-dlp-policy-violation-xdr-df5c34dd-e1e6-4e07-90b1-4309ebfe754c-3e33c4fb.md) | 'Detects DLP policy violation.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Cisco SEG - Malicious attachment not blocked](../content/ciscoseg-cisco-seg-malicious-attachment-not-blocked-xdr-236e872c-31d1-4b45-ac2a-fda3af465c97-16de77d6.md) | 'Detects mails with malicious attachments which were not blocked.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Cisco SEG - Multiple large emails sent to external recipient](../content/ciscoseg-cisco-seg-multiple-large-emails-sent-to-external-recipient-xdr-1399a9a5-6200-411e-8c34-ca5658754cf7-55a07512.md) | 'Detects possible data exfiltration.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Cisco SEG - Multiple suspiciuos attachments received](../content/ciscoseg-cisco-seg-multiple-suspiciuos-attachments-received-xdr-dfdb9a73-4335-4bb4-b29b-eb713bce61a6-4cdd98e0.md) | 'Detects possibly phishing emails.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Cisco SEG - Possible outbreak](../content/ciscoseg-cisco-seg-possible-outbreak-xdr-53242559-95ea-4d4c-b003-107e8f06304b-6e0c266a.md) | 'Detects possible outbreak activity.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Cisco SEG - Potential phishing link](../content/ciscoseg-cisco-seg-potential-phishing-link-xdr-2e5158e1-9fc2-40ff-a909-c701a13a0405-cbda0ea8.md) | 'Detects mails with suspicious links.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Cisco SEG - Suspicious link](../content/ciscoseg-cisco-seg-suspicious-link-xdr-506291dd-8050-4c98-a92f-58e376080a0a-bcd6f2f9.md) | 'Detects mails with suspicious links.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Cisco SEG - Suspicious sender domain](../content/ciscoseg-cisco-seg-suspicious-sender-domain-xdr-ef0a253c-95b5-48e1-8ebc-dbeb073b9338-70b44186.md) | 'Detects suspicious sender domain age.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Cisco SEG - Unexpected attachment](../content/ciscoseg-cisco-seg-unexpected-attachment-xdr-f8ba18c4-81e3-4db0-8f85-4989f2ed2ade-7b23baf6.md) | 'Detects possibly malicious attachments.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Cisco SEG - Unexpected link](../content/ciscoseg-cisco-seg-unexpected-link-xdr-9cb4a02d-3708-42ba-b33b-0fdd360ce4b6-623e00a2.md) | 'Detects mails with suspicious links.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
+| [Cisco SEG - Unscannable attacment](../content/ciscoseg-cisco-seg-unscannable-attacment-xdr-c66b8ced-8c76-415b-a0f3-08c7030a857d-3a8b44fe.md) | 'Detects unscannable attachments in mails.' | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Hunting Queries
 
@@ -114,6 +132,12 @@ This solution includes **23 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [CiscoSEG](../content/ciscoseg-ciscoseg-8d0b6fd3.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Cisco Secure Email Gateway](../content/ciscoseg-cisco-secure-email-gateway-eb43ece1-8b3e-5a0c-be94-008ef35a0568-5bf48f0c.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)* |
 
 ### Parsers
 

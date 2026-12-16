@@ -9,10 +9,10 @@ This documentation provides comprehensive information about Microsoft Sentinel S
 | Resource | Count | Details |
 |:---------|------:|:--------|
 | [Solutions](solutions-index.md) | 604 | 487 with connectors, 488 with content |
-| [Connectors](connectors-index.md) | 751 | Data ingestion methods |
+| [Connectors](connectors-index.md) | 752 | Data ingestion methods |
 | [Methods](methods-index.md) | 13 | Data collection methods |
-| [Tables](tables-index.md) | 2571 | Log Analytics tables |
-| [Content](content/content-index.md) | 7,163 | Analytics, hunting, playbooks, workbooks |
+| [Tables](tables-index.md) | 2572 | Log Analytics tables |
+| [Content](content/content-index.md) | 8,206 | Analytics, hunting, playbooks, workbooks |
 | [Parsers](parsers/parsers-index.md) | 749 | Non-ASIM KQL functions |
 | [ASIM Parsers](asim/asim-index.md) | 137 pairs | Normalized schema parsers |
 | [ASIM Products](asim/asim-products-index.md) | 127 | Products with ASIM support |

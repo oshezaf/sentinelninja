@@ -127,12 +127,12 @@
 <tr>
   <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
   <td><a href="../connectors/cef.html">Common Event Format (CEF)</a> (dependency), <a href="../connectors/cefama.html">Common Event Format (CEF) via AMA</a> (dependency), <a href="../connectors/pingfederateama.html">[Deprecated] PingFederate via AMA</a>, <a href="../connectors/pingfederate.html">[Deprecated] PingFederate via Legacy Agent</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>23 content item(s)</strong>:</p>
+<p>This solution includes <strong>35 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -146,11 +146,19 @@
   <td style="text-align:left">11</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">11</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -238,6 +246,73 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/pingfederate-ping-federate-abnormal-password-reset-attempts-xdr-e45a7334-2cb4-4690-8156-f02cac73d584-aa079b16.html">Ping Federate - Abnormal password reset attempts</a></td>
+  <td style="text-align:left">'Detects abnormal password reset attempts for user in short period of time.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/pingfederate-ping-federate-abnormal-password-resets-for-user-xdr-6145efdc-4724-42a6-9756-5bd1ba33982e-d63b3f31.html">Ping Federate - Abnormal password resets for user</a></td>
+  <td style="text-align:left">'Detects multiple password reset for user.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/pingfederate-ping-federate-authentication-from-new-ip.-xdr-30583ed4-d13c-43b8-baf2-d75fbe727210-55c3e643.html">Ping Federate - Authentication from new IP.</a></td>
+  <td style="text-align:left">'Detects authentication requests from new IP address.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/pingfederate-ping-federate-forbidden-country-xdr-14042f74-e50b-4c21-8a01-0faf4915ada4-7677a817.html">Ping Federate - Forbidden country</a></td>
+  <td style="text-align:left">'Detects requests from forbidden countries.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/pingfederate-ping-federate-new-user-sso-success-login-xdr-05282c91-7aaf-4d76-9a19-6dc582e6a411-d0d144d4.html">Ping Federate - New user SSO success login</a></td>
+  <td style="text-align:left">'Detects new user SSO success login.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/pingfederate-ping-federate-oauth-old-version-xdr-85f70197-4865-4635-a4b2-a9c57e8fea1b-158718ea.html">Ping Federate - OAuth old version</a></td>
+  <td style="text-align:left">'Detects requests using not the latest version of OAuth protocol.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/pingfederate-ping-federate-password-reset-request-from-unexpected-source-ip-address..-xdr-2d201d21-77b4-4d97-95f3-26b5c6bde09f-923878e9.html">Ping Federate - Password reset request from unexpected source IP address..</a></td>
+  <td style="text-align:left">'Detects password reset requests from unexpected source IP address.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/pingfederate-ping-federate-saml-old-version-xdr-fddd3840-acd2-41ed-94d9-1474b0a7c8a6-b56091eb.html">Ping Federate - SAML old version</a></td>
+  <td style="text-align:left">'Detects requests using not the latest version of SAML protocol.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/pingfederate-ping-federate-unexpected-authentication-url.-xdr-9578ef7f-cbb4-4e9a-bd26-37c15c53b413-5e467adc.html">Ping Federate - Unexpected authentication URL.</a></td>
+  <td style="text-align:left">'Detects unexpected authentication URL.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/pingfederate-ping-federate-unexpected-country-for-user-xdr-64e65105-c4fc-4c28-a4e9-bb1a3ce7652d-d72c2125.html">Ping Federate - Unexpected country for user</a></td>
+  <td style="text-align:left">'Detects requests from different countries for user in shotr term.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/pingfederate-ping-federate-unusual-mail-domain.-xdr-dc79de7d-2590-4852-95fb-f8e02b34f4da-4464b76e.html">Ping Federate - Unusual mail domain.</a></td>
+  <td style="text-align:left">'Detects unusual mail domain in authentication requests.'</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -312,6 +387,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/pingfederate-pingfederate-c26986d3.html">PingFederate</a></td>
   <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/pingfederate-pingfederate-51ef83a0-3a00-5462-b4e9-701020492691-42549c49.html">PingFederate</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

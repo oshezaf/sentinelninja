@@ -62,16 +62,18 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Symantec VIP](../connectors/symantecvip.md) | Analytics, Workbooks |
+| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md) (dependency), [Syslog via Legacy Agent](../connectors/syslog.md) (dependency), [[Deprecated] Symantec VIP](../connectors/symantecvip.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **4 content item(s)**:
+This solution includes **7 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 2 |
+| Custom Detection | 2 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 | Parsers | 1 |
 
 ### Analytic Rules
@@ -81,11 +83,24 @@ This solution includes **4 content item(s)**:
 | [ClientDeniedAccess](../content/symantec-vip-clientdeniedaccess-a9956d3a-07a9-44a6-a279-081a85020cae-b3aec064.md) | Medium | CredentialAccess | [`Syslog`](../tables/syslog.md) |
 | [Excessive Failed Authentication from Invalid Inputs](../content/symantec-vip-excessive-failed-authentication-from-invalid-inputs-c775a46b-21b1-46d7-afa6-37e3e577a27b-0e6ce55d.md) | Medium | CredentialAccess | [`Syslog`](../tables/syslog.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [ClientDeniedAccess](../content/symantec-vip-clientdeniedaccess-xdr-a9956d3a-07a9-44a6-a279-081a85020cae-8757d89e.md) | 'Creates an incident in the event a Client has an excessive amounts of denied access requests.' | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Excessive Failed Authentication from Invalid Inputs](../content/symantec-vip-excessive-failed-authentication-from-invalid-inputs-xdr-c775a46b-21b1-46d7-afa6-37e3e577a27b-f3b8d4e5.md) | 'Creates an incident in the event that a user generates an excessive amount of failed authentication... | [`Syslog`](../tables/syslog.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [SymantecVIP](../content/symantec-vip-symantecvip-eae32760.md) | [`Syslog`](../tables/syslog.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Symantec VIP](../content/symantec-vip-symantec-vip-1b0ee3d8-9a12-5112-97a0-ccb3a755f8ae-74502853.md) | - | [`Syslog`](../tables/syslog.md) *(read)* |
 
 ### Parsers
 

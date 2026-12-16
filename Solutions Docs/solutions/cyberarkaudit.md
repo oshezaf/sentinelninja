@@ -46,15 +46,16 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`CyberArk_AuditEvents_CL`](../tables/cyberark-auditevents-cl.md) | [CyberArkAudit](../connectors/cyberarkaudit.md), [Idira Audit](../connectors/cyberarkauditccpdefinition.md) | Analytics |
+| [`CyberArk_AuditEvents_CL`](../tables/cyberark-auditevents-cl.md) | [CyberArkAudit](../connectors/cyberarkaudit.md), [Idira Audit](../connectors/cyberarkauditccpdefinition.md) | Analytics, Custom Detection |
 
 ## Content Items
 
-This solution includes **3 content item(s)**:
+This solution includes **6 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 3 |
+| Custom Detection | 3 |
 
 ### Analytic Rules
 
@@ -63,6 +64,14 @@ This solution includes **3 content item(s)**:
 | [Idira - High-Risk Actions Outside Business Hours](../content/cyberarkaudit-idira-high-risk-actions-outside-business-hours-3733e1ac-991b-4504-99e8-24ff4fbaf6e4-69d24d43.md) | High | DefenseEvasion | [`CyberArk_AuditEvents_CL`](../tables/cyberark-auditevents-cl.md) |
 | [Idira - Multiple Failed Actions Followed by Success (15m)](../content/cyberarkaudit-idira-multiple-failed-actions-followed-by-success-15m-bdf3cf98-d64f-4c55-97e4-43483d6d3237-6009c78d.md) | Medium | CredentialAccess | [`CyberArk_AuditEvents_CL`](../tables/cyberark-auditevents-cl.md) |
 | [Idira - Sensitive Safe/Permission/Entitlement Changes (with customData)](../content/cyberarkaudit-idira-sensitive-safe-permission-entitlement-changes-with-customdata-30938118-8812-4b5f-afa4-a8d4ba2b5d86-a246971b.md) | Low | PrivilegeEscalation | [`CyberArk_AuditEvents_CL`](../tables/cyberark-auditevents-cl.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Idira - High-Risk Actions Outside Business Hours](../content/cyberarkaudit-idira-high-risk-actions-outside-business-hours-xdr-3733e1ac-991b-4504-99e8-24ff4fbaf6e4-ddf0b75f.md) | Detects privileged or destructive actions (delete/disable/rotate/elevate/etc.) occurring outside sta... | [`CyberArk_AuditEvents_CL`](../tables/cyberark-auditevents-cl.md) *(read)* |
+| [Idira - Multiple Failed Actions Followed by Success (15m)](../content/cyberarkaudit-idira-multiple-failed-actions-followed-by-success-15m-xdr-bdf3cf98-d64f-4c55-97e4-43483d6d3237-579fb44f.md) | Detects 3+ failed actions against an account followed by a success in a short window, indicating bru... | [`CyberArk_AuditEvents_CL`](../tables/cyberark-auditevents-cl.md) *(read)* |
+| [Idira - Sensitive Safe/Permission/Entitlement Changes (with customData)](../content/cyberarkaudit-idira-sensitive-safe-permission-entitlement-changes-with-customdata-xdr-30938118-8812-4b5f-afa4-a8d4ba2b5d86-d9edb26c.md) | Alerts on control-plane modifications: safes, permissions, roles, entitlements, policy changes. Leve... | [`CyberArk_AuditEvents_CL`](../tables/cyberark-auditevents-cl.md) *(read)* |
 
 ## Release Notes
 

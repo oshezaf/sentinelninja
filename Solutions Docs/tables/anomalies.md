@@ -76,13 +76,11 @@ Official Microsoft Learn documentation for field/column information:
 
 - [Anomalies Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/anomalies)
 
-## Solutions (11)
+## Solutions (9)
 
 This table is used by the following solutions:
 
 - [DNS Essentials](../solutions/dns-essentials.md)
-- [DPDP Compliance](../solutions/dpdp-compliance.md)
-- [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md)
 - [Microsoft Entra ID](../solutions/microsoft-entra-id.md)
 - [Network Session Essentials](../solutions/network-session-essentials.md)
 - [PCI DSS Compliance](../solutions/pci-dss-compliance.md)
@@ -94,7 +92,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (35)
+## Content Items Using This Table (44)
 
 ### Analytic Rules (13)
 
@@ -146,6 +144,37 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [Unusual Anomaly](../content/github-only-unusual-anomaly-d0255b5f-2a3c-4112-8744-e6757af3283a-77d2d4f7.md) |  |
 
+### Defender Custom Detections (9)
+
+**In solution [DNS Essentials](../solutions/dns-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Detect DNS queries reporting multiple errors from different clients - Anomaly Based (ASIM DNS Solution)](../content/dns-essentials-detect-dns-queries-reporting-multiple-errors-from-different-clients-anomaly-based-asi-xdr-cf687598-5a2c-46f8-81c8-06b15ed489b1-6295c9da.md) |  |
+| [Detect excessive NXDOMAIN DNS queries - Anomaly based (ASIM DNS Solution)](../content/dns-essentials-detect-excessive-nxdomain-dns-queries-anomaly-based-asim-dns-solution-xdr-02f23312-1a33-4390-8b80-f7cd4df4dea0-a7a30213.md) |  |
+| [Potential DGA(Domain Generation Algorithm) detected via Repetitive Failures - Anomaly based (ASIM DNS Solution)](../content/dns-essentials-potential-dga-domain-generation-algorithm-detected-via-repetitive-failures-anomaly-ba-xdr-01191239-274e-43c9-b154-3a042692af06-7d6f6da7.md) |  |
+
+**In solution [Microsoft Entra ID](../solutions/microsoft-entra-id.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Anomalous sign-in location by user account and authenticating application](../content/microsoft-entra-id-anomalous-sign-in-location-by-user-account-and-authenticating-application-xdr-7cb8f77d-c52f-4e46-b82f-3cf2e106224a-97e113e6.md) |  |
+| [Brute Force Attack against GitHub Account](../content/microsoft-entra-id-brute-force-attack-against-github-account-xdr-97ad74c4-fdd9-4a3f-b6bf-5e28f4f71e06-131fe58b.md) |  |
+| [Privileged Accounts - Sign in Failure Spikes](../content/microsoft-entra-id-privileged-accounts-sign-in-failure-spikes-xdr-34c5aff9-a8c2-4601-9654-c7e46342d03b-bfcad647.md) |  |
+| [User Accounts - Sign in Failure due to CA Spikes](../content/microsoft-entra-id-user-accounts-sign-in-failure-due-to-ca-spikes-xdr-3a9d5ede-2b9d-43a2-acc4-d272321ff77c-bf4a0641.md) |  |
+
+**In solution [SecurityThreatEssentialSolution](../solutions/securitythreatessentialsolution.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Threat Essentials - Time series anomaly for data size transferred to public internet](../content/securitythreatessentialsolution-threat-essentials-time-series-anomaly-for-data-size-transferred-to-p-xdr-b49a1093-cbf6-4973-89ac-2eef98f533c6-02607c52.md) |  |
+
+**In solution [Web Session Essentials](../solutions/web-session-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Detect unauthorized data transfers using timeseries anomaly (ASIM Web Session)](../content/web-session-essentials-detect-unauthorized-data-transfers-using-timeseries-anomaly-asim-web-session-xdr-5965d3e7-8ed0-477c-9b42-e75d9237fab0-0e99c7e0.md) |  |
+
 ### Hunting Queries (9)
 
 **In solution [DNS Essentials](../solutions/dns-essentials.md):**
@@ -177,19 +206,7 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [User Accounts - Successful Sign in Spikes](../content/github-only-user-accounts-successful-sign-in-spikes-3c7fcea1-ec9f-4ea2-a555-156073b2d183-277cd450.md) |  |
 
-### Workbooks (13)
-
-**In solution [DPDP Compliance](../solutions/dpdp-compliance.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [DPDPCompliance](../content/dpdp-compliance-dpdpcompliance-18571e87.md) |  |
-
-**In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):**
-
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [GDPRComplianceAndDataSecurity](../content/gdpr-compliance-&-data-security-gdprcomplianceanddatasecurity-a0958a9a.md) |  |
+### Workbooks (11)
 
 **In solution [PCI DSS Compliance](../solutions/pci-dss-compliance.md):**
 
@@ -216,6 +233,20 @@ This table is used by the following solutions:
 | [OptimizationWorkbook](../content/github-only-optimizationworkbook-7387c8bb.md) |  |
 | [SolarWindsPostCompromiseHunting](../content/github-only-solarwindspostcompromisehunting-09062974.md) |  |
 | [UserEntityBehaviorAnalytics](../content/github-only-userentitybehavioranalytics-2c986bb5.md) |  |
+
+### Defender Workbooks (2)
+
+**In solution [PCI DSS Compliance](../solutions/pci-dss-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [PCI DSS Compliance](../content/pci-dss-compliance-pci-dss-compliance-741b5044-a5e9-5460-b64c-697e2d9be3b0-bdc175fa.md) |  |
+
+**In solution [SOC Handbook](../solutions/soc-handbook.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [AnomaliesVisulization](../content/soc-handbook-anomaliesvisulization-3fd46ee4-5c63-5663-8854-640a0ccd17ed-1994ad69.md) |  |
 
 ## Selection Criteria Summary (2 criteria, 2 total references)
 

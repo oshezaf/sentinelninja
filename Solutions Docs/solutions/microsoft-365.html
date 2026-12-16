@@ -101,12 +101,12 @@
 <tr>
   <td><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a></td>
   <td><a href="../connectors/office365.html">Microsoft 365 (formerly, Office 365)</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/operation.html"><code>Operation</code></a></td>
   <td>-</td>
-  <td>Workbooks</td>
+  <td>Defender Workbook, Workbooks</td>
 </tr>
 <tr>
   <td><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
@@ -116,7 +116,7 @@
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>40 content item(s)</strong> (39 in solution, 1 discovered 🔍):</p>
+<p>This solution includes <strong>58 content item(s)</strong> (57 in solution, 1 discovered 🔍):</p>
 <table>
 <thead>
 <tr>
@@ -140,7 +140,19 @@
   <td style="text-align:right">1</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:right">15</td>
+  <td style="text-align:right">15</td>
+  <td style="text-align:right">-</td>
+</tr>
+<tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:right">3</td>
+  <td style="text-align:right">3</td>
+  <td style="text-align:right">-</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:right">3</td>
   <td style="text-align:right">3</td>
   <td style="text-align:right">-</td>
@@ -264,6 +276,93 @@
   <td style="text-align:left"><a href="../content/microsoft-365-possible-forest-blizzard-attempted-credential-harvesting-sept-2020-04384937-e927-4595-8f3c-89ff58ed231f-c339f23c.html">Possible Forest Blizzard attempted credential harvesting - Sept 2020</a> ⚠️</td>
   <td style="text-align:left">Retired</td>
   <td style="text-align:left">This analytic rule is retired because IoCs are outdated. It is recommended to use Microsoft Entra ID Solution's Analytic rules instead to detect crede...</td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-accessed-files-shared-by-temporary-external-user-xdr-bff058b2-500e-4ae5-bb49-a5b1423cbd5b-60a69b87.html">Accessed files shared by temporary external user</a></td>
+  <td style="text-align:left">'This detection identifies when an external user is added to a Team or Teams chat and shares a file ...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-exchange-auditlog-disabled-xdr-194dd92e-d6e7-4249-85a5-273350a7f5ce-5c217363.html">Exchange AuditLog Disabled</a></td>
+  <td style="text-align:left">'Identifies when the exchange audit logging has been disabled which may be an adversary attempt to e...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-exchange-workflow-mailitemsaccessed-operation-anomaly-xdr-b4ceb583-4c44-4555-8ecf-39f572e827ba-ab5a0b90.html">Exchange workflow MailItemsAccessed operation anomaly</a></td>
+  <td style="text-align:left">'Identifies anomalous increases in Exchange mail items accessed operations. The query leverages KQL ...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-external-user-added-and-removed-in-short-timeframe-xdr-bff093b2-500e-4ae5-bb49-a5b1423cbd5b-00d198af.html">External user added and removed in short timeframe</a></td>
+  <td style="text-align:left">'This detection flags the occurrences of external user accounts that are added to a Team and then re...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-mail-redirect-via-exo-transport-rule-xdr-500415fb-bba7-4227-a08a-9857fb61b6a7-f09fcdd1.html">Mail redirect via ExO transport rule</a></td>
+  <td style="text-align:left">'Identifies when Exchange Online transport rule configured to forward emails. This could be an adver...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-malicious-inbox-rule-xdr-7b907bf7-77d4-41d0-a208-5643ff75bf9a-0504f4e3.html">Malicious Inbox Rule</a></td>
+  <td style="text-align:left">'Often times after the initial compromise the attackers create inbox rules to delete emails that con...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-multiple-teams-deleted-by-a-single-user-xdr-173f8699-6af5-484a-8b06-8c47ba89b380-09706141.html">Multiple Teams deleted by a single user</a></td>
+  <td style="text-align:left">'This detection flags the occurrences of deleting multiple teams within an hour. This data is a part...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-multiple-users-email-forwarded-to-same-destination-xdr-871ba14c-88ef-48aa-ad38-810f26760ca3-5b006369.html">Multiple users email forwarded to same destination</a></td>
+  <td style="text-align:left">'Identifies when multiple (more than one) users mailboxes are configured to forward to the same dest...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-new-executable-via-office-fileuploaded-operation-xdr-d722831e-88f5-4e25-b106-4ef6e29f8c13-9f9855b1.html">New executable via Office FileUploaded Operation</a></td>
+  <td style="text-align:left">'Identifies when executable file types are uploaded to Office services such as SharePoint and OneDri...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-office-policy-tampering-xdr-fbd72eb8-087e-466b-bd54-1ca6ea08c6d3-bdb6a5bb.html">Office Policy Tampering</a></td>
+  <td style="text-align:left">'Identifies if any tampering is done to either auditlog, ATP Safelink, SafeAttachment, AntiPhish or ...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-office365-sharepoint-file-transfer-folders-above-threshold-xdr-8a547285-801c-4290-aa2e-5e7e20ca157d-877b37b9.html">Office365 Sharepoint File transfer Folders above threshold</a></td>
+  <td style="text-align:left">'Identifies Office365 Sharepoint File Transfers with distinct folder count above certain threshold i...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-office365-sharepoint-file-transfer-above-threshold-xdr-8b4f03e7-3460-4401-824d-e65a8dd464f0-136b931a.html">Office365 Sharepoint File transfer above threshold</a></td>
+  <td style="text-align:left">'Identifies Office365 Sharepoint File Transfers above certain threshold in a 15min time period. Plea...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-rare-and-potentially-high-risk-office-operations-xdr-957cb240-f45d-4491-9ba5-93430a3c08be-2c2a5ded.html">Rare and potentially high-risk Office operations</a></td>
+  <td style="text-align:left">'Identifies Office operations that are typically rare and can provide capabilities useful to attacke...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-sharepointfileoperation-via-devices-with-previously-unseen-user-agents-xdr-5dd76a87-9f87-4576-bab3-268b0e2b338b-16fd927c.html">SharePointFileOperation via devices with previously unseen user agents</a></td>
+  <td style="text-align:left">'Identifies anomalies if the number of documents uploaded or downloaded from device(s) associated wi...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-sharepointfileoperation-via-previously-unseen-ips-xdr-4b11568b-3f5f-4ba1-80c8-7f1dc8390eb7-380a86d4.html">SharePointFileOperation via previously unseen IPs</a></td>
+  <td style="text-align:left">'Identifies anomalies using user behavior by setting a threshold for significant changes in file upl...</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>
@@ -404,6 +503,33 @@
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-365-sharepointandonedrive-f8028d14.html">SharePointAndOneDrive</a></td>
   <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a><br><a href="../tables/operation.html"><code>Operation</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-exchange-online-3fc2088e-d456-51f5-a736-1eec5e9d9ec0-740677c8.html">Exchange Online</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em><br><a href="../tables/operation.html"><code>Operation</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-office-365-12cdd514-b80a-5b86-84be-96d1770503e4-134cb1d2.html">Office 365</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em><br><a href="../tables/operation.html"><code>Operation</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/microsoft-365-sharepoint-&amp;-onedrive-db284054-834a-5f59-bebf-e4e0cde1758d-c38c1d9b.html">SharePoint &amp; OneDrive</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em><br><a href="../tables/operation.html"><code>Operation</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

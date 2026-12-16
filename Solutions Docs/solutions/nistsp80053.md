@@ -44,56 +44,59 @@ This solution queries **29 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`AADUserRiskEvents`](../tables/aaduserriskevents.md) | Workbooks |
-| [`AWSCloudTrail`](../tables/awscloudtrail.md) | Workbooks |
-| [`AWSVPCFlow`](../tables/awsvpcflow.md) | Workbooks |
-| [`AuditLogs`](../tables/auditlogs.md) | Workbooks |
-| [`AzureActivity`](../tables/azureactivity.md) | Workbooks |
-| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Workbooks |
-| [`CarbonBlack_Alerts_CL`](../tables/carbonblack-alerts-cl.md) | Workbooks |
-| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | Workbooks |
-| [`ConfigurationChange`](../tables/configurationchange.md) | Workbooks |
-| [`DeviceFileEvents`](../tables/devicefileevents.md) | Workbooks |
-| [`DnsEvents`](../tables/dnsevents.md) | Workbooks |
-| [`Dynamics365Activity`](../tables/dynamics365activity.md) | Workbooks |
-| [`EmailEvents`](../tables/emailevents.md) | Workbooks |
-| [`GCP_IAM_CL`](../tables/gcp-iam-cl.md) | Workbooks |
-| [`Heartbeat`](../tables/heartbeat.md) | Workbooks |
-| [`OfficeActivity`](../tables/officeactivity.md) | Workbooks |
-| [`Operation`](../tables/operation.md) | Workbooks |
-| [`QualysHostDetectionV3_CL`](../tables/qualyshostdetectionv3-cl.md) | Workbooks |
-| [`SecureScores`](../tables/securescores.md) | Workbooks |
-| [`SecurityBaseline`](../tables/securitybaseline.md) | Workbooks |
-| [`SecurityEvent`](../tables/securityevent.md) | Workbooks |
-| [`SecurityRecommendation`](../tables/securityrecommendation.md) | Analytics, Workbooks |
-| [`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) | Analytics, Workbooks |
-| [`SigninLogs`](../tables/signinlogs.md) | Workbooks |
-| [`StorageBlobLogs`](../tables/storagebloblogs.md) | Workbooks |
-| [`Syslog`](../tables/syslog.md) | Workbooks |
-| [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) | Workbooks |
-| [`Usage`](../tables/usage.md) | Workbooks |
-| [`WindowsFirewall`](../tables/windowsfirewall.md) | Workbooks |
+| [`AADUserRiskEvents`](../tables/aaduserriskevents.md) | Defender Workbook, Workbooks |
+| [`AWSCloudTrail`](../tables/awscloudtrail.md) | Defender Workbook, Workbooks |
+| [`AWSVPCFlow`](../tables/awsvpcflow.md) | Defender Workbook, Workbooks |
+| [`AuditLogs`](../tables/auditlogs.md) | Defender Workbook, Workbooks |
+| [`AzureActivity`](../tables/azureactivity.md) | Defender Workbook, Workbooks |
+| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Defender Workbook, Workbooks |
+| [`CarbonBlack_Alerts_CL`](../tables/carbonblack-alerts-cl.md) | Defender Workbook, Workbooks |
+| [`CommonSecurityLog`](../tables/commonsecuritylog.md) | Defender Workbook, Workbooks |
+| [`ConfigurationChange`](../tables/configurationchange.md) | Defender Workbook, Workbooks |
+| [`DeviceFileEvents`](../tables/devicefileevents.md) | Defender Workbook, Workbooks |
+| [`DnsEvents`](../tables/dnsevents.md) | Defender Workbook, Workbooks |
+| [`Dynamics365Activity`](../tables/dynamics365activity.md) | Defender Workbook, Workbooks |
+| [`EmailEvents`](../tables/emailevents.md) | Defender Workbook, Workbooks |
+| [`GCP_IAM_CL`](../tables/gcp-iam-cl.md) | Defender Workbook, Workbooks |
+| [`Heartbeat`](../tables/heartbeat.md) | Defender Workbook, Workbooks |
+| [`MicrosoftPurviewInformationProtection`](../tables/microsoftpurviewinformationprotection.md) | Defender Workbook, Workbooks |
+| [`OfficeActivity`](../tables/officeactivity.md) | Defender Workbook, Workbooks |
+| [`QualysHostDetectionV3_CL`](../tables/qualyshostdetectionv3-cl.md) | Defender Workbook, Workbooks |
+| [`SecureScores`](../tables/securescores.md) | Defender Workbook, Workbooks |
+| [`SecurityBaseline`](../tables/securitybaseline.md) | Defender Workbook, Workbooks |
+| [`SecurityEvent`](../tables/securityevent.md) | Defender Workbook, Workbooks |
+| [`SecurityRecommendation`](../tables/securityrecommendation.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
+| [`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) | Analytics, Custom Detection, Defender Workbook, Workbooks |
+| [`SigninLogs`](../tables/signinlogs.md) | Defender Workbook, Workbooks |
+| [`StorageBlobLogs`](../tables/storagebloblogs.md) | Defender Workbook, Workbooks |
+| [`Syslog`](../tables/syslog.md) | Defender Workbook, Workbooks |
+| [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) | Defender Workbook, Workbooks |
+| [`Usage`](../tables/usage.md) | Defender Workbook, Workbooks |
+| [`WindowsFirewall`](../tables/windowsfirewall.md) | Defender Workbook, Workbooks |
 
 ### Internal Tables
 
-The following **4 table(s)** are used internally by this solution's content items:
+The following **5 table(s)** are used internally by this solution's content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`AlertEvidence`](../tables/alertevidence.md) | Workbooks |
-| [`IdentityInfo`](../tables/identityinfo.md) | Workbooks |
-| [`SecurityAlert`](../tables/securityalert.md) | Workbooks |
-| [`SecurityIncident`](../tables/securityincident.md) | Workbooks |
+| [`AlertEvidence`](../tables/alertevidence.md) | Defender Workbook, Workbooks |
+| [`BehaviorAnalytics`](../tables/behavioranalytics.md) | Defender Workbook, Workbooks |
+| [`IdentityInfo`](../tables/identityinfo.md) | Defender Workbook, Workbooks |
+| [`SecurityAlert`](../tables/securityalert.md) | Defender Workbook, Workbooks |
+| [`SecurityIncident`](../tables/securityincident.md) | Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **5 content item(s)**:
+This solution includes **7 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Playbooks | 3 |
 | Analytic Rules | 1 |
+| Custom Detection | 1 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Analytic Rules
 
@@ -101,11 +104,23 @@ This solution includes **5 content item(s)**:
 |:-----|:---------|:--------|:------------|
 | [NIST SP 800-53 Posture Changed](../content/nistsp80053-nist-sp-800-53-posture-changed-dd834c97-4638-4bb3-a4e3-807e8b0580dc-3c44ad7b.md) | Medium | Discovery | [`SecurityRecommendation`](../tables/securityrecommendation.md)<br>[`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) |
 
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [NIST SP 800-53 Posture Changed](../content/nistsp80053-nist-sp-800-53-posture-changed-xdr-dd834c97-4638-4bb3-a4e3-807e8b0580dc-690c8e44.md) | 'This alert is designed to monitor Azure policies aligned with the NIST SP 800-53 Regulatory Complia... | [`SecurityRecommendation`](../tables/securityrecommendation.md) *(read)*<br>[`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) *(read)* |
+
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
-| [NISTSP80053](../content/nistsp80053-nistsp80053-1f654213.md) | [`AADUserRiskEvents`](../tables/aaduserriskevents.md)<br>[`AWSCloudTrail`](../tables/awscloudtrail.md)<br>[`AWSVPCFlow`](../tables/awsvpcflow.md)<br>[`AuditLogs`](../tables/auditlogs.md)<br>[`AzureActivity`](../tables/azureactivity.md)<br>[`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`CarbonBlack_Alerts_CL`](../tables/carbonblack-alerts-cl.md)<br>[`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`ConfigurationChange`](../tables/configurationchange.md)<br>[`DeviceFileEvents`](../tables/devicefileevents.md)<br>[`DnsEvents`](../tables/dnsevents.md)<br>[`Dynamics365Activity`](../tables/dynamics365activity.md)<br>[`EmailEvents`](../tables/emailevents.md)<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md)<br>[`Heartbeat`](../tables/heartbeat.md)<br>[`OfficeActivity`](../tables/officeactivity.md)<br>[`Operation`](../tables/operation.md)<br>[`QualysHostDetectionV3_CL`](../tables/qualyshostdetectionv3-cl.md)<br>[`SecureScores`](../tables/securescores.md)<br>[`SecurityBaseline`](../tables/securitybaseline.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`SecurityRecommendation`](../tables/securityrecommendation.md)<br>[`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>[`StorageBlobLogs`](../tables/storagebloblogs.md)<br>[`Syslog`](../tables/syslog.md)<br>[`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md)<br>[`Usage`](../tables/usage.md)<br>[`WindowsFirewall`](../tables/windowsfirewall.md)<br>*Internal use:*<br>[`AlertEvidence`](../tables/alertevidence.md)<br>[`IdentityInfo`](../tables/identityinfo.md)<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
+| [NISTSP80053](../content/nistsp80053-nistsp80053-1f654213.md) | [`AADUserRiskEvents`](../tables/aaduserriskevents.md)<br>[`AWSCloudTrail`](../tables/awscloudtrail.md)<br>[`AWSVPCFlow`](../tables/awsvpcflow.md)<br>[`AuditLogs`](../tables/auditlogs.md)<br>[`AzureActivity`](../tables/azureactivity.md)<br>[`AzureDiagnostics`](../tables/azurediagnostics.md)<br>[`CarbonBlack_Alerts_CL`](../tables/carbonblack-alerts-cl.md)<br>[`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`ConfigurationChange`](../tables/configurationchange.md)<br>[`DeviceFileEvents`](../tables/devicefileevents.md)<br>[`DnsEvents`](../tables/dnsevents.md)<br>[`Dynamics365Activity`](../tables/dynamics365activity.md)<br>[`EmailEvents`](../tables/emailevents.md)<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md)<br>[`Heartbeat`](../tables/heartbeat.md)<br>[`MicrosoftPurviewInformationProtection`](../tables/microsoftpurviewinformationprotection.md)<br>[`OfficeActivity`](../tables/officeactivity.md)<br>[`QualysHostDetectionV3_CL`](../tables/qualyshostdetectionv3-cl.md)<br>[`SecureScores`](../tables/securescores.md)<br>[`SecurityBaseline`](../tables/securitybaseline.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`SecurityRecommendation`](../tables/securityrecommendation.md)<br>[`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>[`StorageBlobLogs`](../tables/storagebloblogs.md)<br>[`Syslog`](../tables/syslog.md)<br>[`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md)<br>[`Usage`](../tables/usage.md)<br>[`WindowsFirewall`](../tables/windowsfirewall.md)<br>*Internal use:*<br>[`AlertEvidence`](../tables/alertevidence.md)<br>[`BehaviorAnalytics`](../tables/behavioranalytics.md)<br>[`IdentityInfo`](../tables/identityinfo.md)<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) | - | [`AADUserRiskEvents`](../tables/aaduserriskevents.md) *(read)*<br>[`AWSCloudTrail`](../tables/awscloudtrail.md) *(read)*<br>[`AWSVPCFlow`](../tables/awsvpcflow.md) *(read)*<br>[`AuditLogs`](../tables/auditlogs.md) *(read)*<br>[`AzureActivity`](../tables/azureactivity.md) *(read)*<br>[`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)*<br>[`CarbonBlack_Alerts_CL`](../tables/carbonblack-alerts-cl.md) *(read)*<br>[`CommonSecurityLog`](../tables/commonsecuritylog.md) *(read)*<br>[`ConfigurationChange`](../tables/configurationchange.md) *(read)*<br>[`DeviceFileEvents`](../tables/devicefileevents.md) *(read)*<br>[`DnsEvents`](../tables/dnsevents.md) *(read)*<br>[`Dynamics365Activity`](../tables/dynamics365activity.md) *(read)*<br>[`EmailEvents`](../tables/emailevents.md) *(read)*<br>[`GCP_IAM_CL`](../tables/gcp-iam-cl.md) *(read)*<br>[`Heartbeat`](../tables/heartbeat.md) *(read)*<br>[`MicrosoftPurviewInformationProtection`](../tables/microsoftpurviewinformationprotection.md) *(read)*<br>[`OfficeActivity`](../tables/officeactivity.md) *(read)*<br>[`QualysHostDetectionV3_CL`](../tables/qualyshostdetectionv3-cl.md) *(read)*<br>[`SecureScores`](../tables/securescores.md) *(read)*<br>[`SecurityBaseline`](../tables/securitybaseline.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`SecurityRecommendation`](../tables/securityrecommendation.md) *(read)*<br>[`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)*<br>[`StorageBlobLogs`](../tables/storagebloblogs.md) *(read)*<br>[`Syslog`](../tables/syslog.md) *(read)*<br>[`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) *(read)*<br>[`Usage`](../tables/usage.md) *(read)*<br>[`WindowsFirewall`](../tables/windowsfirewall.md) *(read)*<br>*Internal use:*<br>[`AlertEvidence`](../tables/alertevidence.md) *(read)*<br>[`BehaviorAnalytics`](../tables/behavioranalytics.md) *(read)*<br>[`IdentityInfo`](../tables/identityinfo.md) *(read)*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)*<br>[`SecurityIncident`](../tables/securityincident.md) *(read)* |
 
 ### Playbooks
 

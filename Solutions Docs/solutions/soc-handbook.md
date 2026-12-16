@@ -41,15 +41,16 @@ This solution may contain other components such as analytics rules, workbooks, h
 
 ## Tables Used
 
-This solution queries **26 table(s)** from its content items:
+This solution queries **27 table(s)** from its content items:
 
 | Table | Used By Content |
 |-------|----------------|
 | [`AWSCloudTrail`](../tables/awscloudtrail.md) | Workbooks |
 | [`AuditLogs`](../tables/auditlogs.md) | Workbooks |
 | [`AzureActivity`](../tables/azureactivity.md) | Workbooks |
+| [`AzureDiagnostics`](../tables/azurediagnostics.md) | Defender Workbook |
 | [`CommonSecurityLog`](../tables/commonsecuritylog.md) | Workbooks |
-| [`DeviceEvents`](../tables/deviceevents.md) | Workbooks |
+| [`DeviceEvents`](../tables/deviceevents.md) | Defender Workbook, Workbooks |
 | [`DeviceLogonEvents`](../tables/devicelogonevents.md) | Workbooks |
 | [`DnsEvents`](../tables/dnsevents.md) | Workbooks |
 | [`Heartbeat`](../tables/heartbeat.md) | Workbooks |
@@ -63,10 +64,10 @@ This solution queries **26 table(s)** from its content items:
 | [`SecurityEvent`](../tables/securityevent.md) | Workbooks |
 | [`SigninLogs`](../tables/signinlogs.md) | Workbooks |
 | [`Syslog`](../tables/syslog.md) | Workbooks |
-| [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) | Workbooks |
+| [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) | Defender Workbook, Workbooks |
 | [`Update`](../tables/update.md) | Workbooks |
 | [`UpdateSummary`](../tables/updatesummary.md) | Workbooks |
-| [`Usage`](../tables/usage.md) | Workbooks |
+| [`Usage`](../tables/usage.md) | Defender Workbook, Workbooks |
 | [`VMConnection`](../tables/vmconnection.md) | Workbooks |
 | [`W3CIISLog`](../tables/w3ciislog.md) | Workbooks |
 | [`WindowsFirewall`](../tables/windowsfirewall.md) | Workbooks |
@@ -74,11 +75,12 @@ This solution queries **26 table(s)** from its content items:
 
 ### Internal Tables
 
-The following **5 table(s)** are used internally by this solution's content items:
+The following **6 table(s)** are used internally by this solution's content items:
 
 | Table | Used By Content |
 |-------|----------------|
-| [`Anomalies`](../tables/anomalies.md) | Workbooks |
+| [`AlertInfo`](../tables/alertinfo.md) | Defender Workbook |
+| [`Anomalies`](../tables/anomalies.md) | Defender Workbook, Workbooks |
 | [`BehaviorAnalytics`](../tables/behavioranalytics.md) | Workbooks |
 | [`IdentityInfo`](../tables/identityinfo.md) | Workbooks |
 | [`SecurityAlert`](../tables/securityalert.md) | Workbooks |
@@ -86,11 +88,12 @@ The following **5 table(s)** are used internally by this solution's content item
 
 ## Content Items
 
-This solution includes **13 content item(s)**:
+This solution includes **20 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Workbooks | 13 |
+| Defender Workbook | 7 |
 
 ### Workbooks
 
@@ -109,6 +112,18 @@ This solution includes **13 content item(s)**:
 | [SecurityOperationsEfficiency](../content/soc-handbook-securityoperationsefficiency-d083776e.md) | *Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
 | [SecurityStatus](../content/soc-handbook-securitystatus-93651545.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md)<br>[`DnsEvents`](../tables/dnsevents.md)<br>[`Perf`](../tables/perf.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`Syslog`](../tables/syslog.md)<br>[`VMConnection`](../tables/vmconnection.md)<br>[`W3CIISLog`](../tables/w3ciislog.md)<br>[`WindowsFirewall`](../tables/windowsfirewall.md)<br>[`WireData`](../tables/wiredata.md) |
 | [SentinelCentral](../content/soc-handbook-sentinelcentral-27b23efc.md) | *Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [AnomaliesVisulization](../content/soc-handbook-anomaliesvisulization-3fd46ee4-5c63-5663-8854-640a0ccd17ed-1994ad69.md) | - | *Internal use:*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)*<br>[`Anomalies`](../tables/anomalies.md) *(read)* |
+| [Attack Surface Reduction Dashboard](../content/soc-handbook-attack-surface-reduction-dashboard-0583c5eb-7654-52fd-a337-5b10b9b53e82-3276452f.md) | - | [`DeviceEvents`](../tables/deviceevents.md) *(read)* |
+| [IntSights IOC Workbook](../content/soc-handbook-intsights-ioc-workbook-d0cabaee-17fa-5286-ac03-1b2c87bcd9af-ccd05c2a.md) | - | [`ThreatIntelligenceIndicator`](../tables/threatintelligenceindicator.md) *(read)*<br>*Internal use:*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)* |
+| [MITRE ATT&CK Workbook](../content/soc-handbook-mitre-att&ck-workbook-2c6448ee-ca09-5df8-a77f-daf66b0d7e80-e6488a6c.md) | - | [`Usage`](../tables/usage.md) *(read)*<br>*Internal use:*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)* |
+| [Microsoft Sentinel Cost](../content/soc-handbook-microsoft-sentinel-cost-dafd4964-dd34-5c98-880a-5181d81f39b5-faae680a.md) | - | [`AzureDiagnostics`](../tables/azurediagnostics.md) *(read)*<br>[`Usage`](../tables/usage.md) *(read)* |
+| [Security Alerts](../content/soc-handbook-security-alerts-3605f837-318a-54b7-b465-bafd7374a7b0-c28b03f0.md) | - | *Internal use:*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)* |
+| [Security Operations Efficiency](../content/soc-handbook-security-operations-efficiency-527ca25c-ae98-5e60-aae1-71920771966e-7ad520ec.md) | - | *Internal use:*<br>[`AlertInfo`](../tables/alertinfo.md) *(read)* |
 
 ## Release Notes
 

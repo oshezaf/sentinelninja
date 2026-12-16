@@ -14,7 +14,7 @@
 | **Support Tier** | Microsoft |
 | **Support Link** | [https://support.microsoft.com](https://support.microsoft.com) |
 | **Categories** | DevOps,Security - Network |
-| **Version** | 3.0.0 |
+| **Version** | 3.0.2 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2024-11-03 |
 | **Last Updated** | 2026-12-11 |
@@ -41,6 +41,7 @@ This solution uses **1 table(s)**:
 
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                                 |
 |-------------|--------------------------------|----------------------------------------------------|
+| 3.0.2       | 15-12-2026                     | Updated **Data Connector** onboarding with shared authentication, dedicated Pub/Sub resources, Terraform and manual setup, and troubleshooting. |
 | 3.0.1       | 28-05-2025                     | Updated **Data Connector** to add support for multiple collectors |
 | 3.0.0       | 19-11-2024                     | Initial Solution release		                    |
 

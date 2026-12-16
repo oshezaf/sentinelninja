@@ -175,7 +175,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (9)
+## Content Items Using This Table (18)
 
 ### Analytic Rules (7)
 
@@ -191,6 +191,20 @@ This table is ingested by the following connectors:
 | [GSA - TI IP Entity](../content/global-secure-access-gsa-ti-ip-entity-3ebd25b1-6f54-49f9-b5a5-0246357ce4ca-9601350c.md) |  |
 | [GSA - TI URL Entity](../content/global-secure-access-gsa-ti-url-entity-347c6cb3-33d2-4753-b7f6-eab946a8cd51-ab57a79a.md) |  |
 
+### Defender Custom Detections (7)
+
+**In solution [Global Secure Access](../solutions/global-secure-access.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [GSA - Detect Abnormal Deny Rate for Source to Destination IP](../content/global-secure-access-gsa-detect-abnormal-deny-rate-for-source-to-destination-ip-xdr-e3b6a9e7-4c3a-45e6-8baf-1d3bfa8e0c2b-ddbbfc3f.md) |  |
+| [GSA - Detect Connections Outside Operational Hours](../content/global-secure-access-gsa-detect-connections-outside-operational-hours-xdr-4c9f0a9e-44d7-4c9b-b7f0-f6a6e0d8f8fa-a99c1504.md) |  |
+| [GSA - Detect Protocol Changes for Destination Ports](../content/global-secure-access-gsa-detect-protocol-changes-for-destination-ports-xdr-f6a8d6a5-3e9f-47c8-a8d5-1b2b9d3b7d6a-900e0f5b.md) |  |
+| [GSA - Detect Source IP Scanning Multiple Open Ports](../content/global-secure-access-gsa-detect-source-ip-scanning-multiple-open-ports-xdr-82cfa6b9-5f7e-4b8b-8b2f-a63f21b7a7d1-1d17be78.md) | `Action == "Allowed"` |
+| [GSA - TI Domain Entity](../content/global-secure-access-gsa-ti-domain-entity-xdr-4ef07345-5d89-4f5b-9c64-a180d81a6176-3984c7a4.md) |  |
+| [GSA - TI IP Entity](../content/global-secure-access-gsa-ti-ip-entity-xdr-3ebd25b1-6f54-49f9-b5a5-0246357ce4ca-9c5936d3.md) |  |
+| [GSA - TI URL Entity](../content/global-secure-access-gsa-ti-url-entity-xdr-347c6cb3-33d2-4753-b7f6-eab946a8cd51-a006f269.md) |  |
+
 ### Workbooks (2)
 
 **In solution [Global Secure Access](../solutions/global-secure-access.md):**
@@ -200,31 +214,40 @@ This table is ingested by the following connectors:
 | [GSAM365EnrichedEvents](../content/global-secure-access-gsam365enrichedevents-b8162378.md) | `TrafficType in "entra,microsoft365"` |
 | [GSANetworkTraffic](../content/global-secure-access-gsanetworktraffic-b1c45294.md) | `Action in "Allow,Block"` |
 
-## Selection Criteria Summary (3 criteria, 3 total references)
+### Defender Workbooks (2)
 
-References by type: 0 connectors, 3 content items, 0 ASIM parsers, 0 other parsers.
+**In solution [Global Secure Access](../solutions/global-secure-access.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Enriched Microsoft 365 logs Workbook](../content/global-secure-access-enriched-microsoft-365-logs-workbook-9644d19f-1564-5c13-aa58-e18154a34367-d4d4eb8e.md) | `TrafficType in "entra,microsoft365"` |
+| [Network Traffic Insights](../content/global-secure-access-network-traffic-insights-6a3b856c-b1cc-5220-9e0c-2fb02c806c6e-f2d016ba.md) | `Action in "Allow,Block"` |
+
+## Selection Criteria Summary (3 criteria, 6 total references)
+
+References by type: 0 connectors, 6 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Action == "Allowed"` | - | 1 | - | - | **1** |
-| `TrafficType in "entra,microsoft365"` | - | 1 | - | - | **1** |
-| `Action in "Allow,Block"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **3** | **0** | **0** | **3** |
+| `Action == "Allowed"` | - | 2 | - | - | **2** |
+| `TrafficType in "entra,microsoft365"` | - | 2 | - | - | **2** |
+| `Action in "Allow,Block"` | - | 2 | - | - | **2** |
+| **Total** | **0** | **6** | **0** | **0** | **6** |
 
 ### Action
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Allowed` | - | 1 | - | - | **1** |
-| `Allow` | - | 1 | - | - | **1** |
-| `Block` | - | 1 | - | - | **1** |
+| `Allowed` | - | 2 | - | - | **2** |
+| `Allow` | - | 2 | - | - | **2** |
+| `Block` | - | 2 | - | - | **2** |
 
 ### TrafficType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `entra` | - | 1 | - | - | **1** |
-| `microsoft365` | - | 1 | - | - | **1** |
+| `entra` | - | 2 | - | - | **2** |
+| `microsoft365` | - | 2 | - | - | **2** |
 
 ---
 

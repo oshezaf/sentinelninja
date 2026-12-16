@@ -21,6 +21,17 @@ Identifies Entra ID sign-ins from infrastructure on a Vision feed marked Detect 
 | **Required Connectors** | [ThreatIntelligenceTaxii](../connectors/threatintelligencetaxii.md), [VisionFeedsCCFDefinition](../connectors/visionfeedsccfdefinition.md), [AzureActiveDirectory](../connectors/azureactivedirectory.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Elliot%20by%20Vision/Analytic%20Rules/Vision_FlaggedInfrastructure_SigninLogs.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

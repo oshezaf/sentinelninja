@@ -21,6 +21,17 @@ Creates an incident for each Field Effect MDR ARO alert ingested into the worksp
 | **Required Connectors** | [FieldEffectCCF](../connectors/fieldeffectccf.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/FieldEffectMDR/Analytic%20Rules/AROAlert.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

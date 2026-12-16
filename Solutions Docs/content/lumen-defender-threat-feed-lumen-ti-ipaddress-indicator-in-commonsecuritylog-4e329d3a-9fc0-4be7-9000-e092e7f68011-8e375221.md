@@ -18,6 +18,17 @@ This query searches for matches between Lumen threat intelligence IPAddress indi
 | **Required Connectors** | [ThreatIntelIndicators](../connectors/threatintelindicators.md), [CEF](../connectors/cef.md), [CefAma](../connectors/cefama.md) |
 | **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Lumen%20Defender%20Threat%20Feed/Hunting%20Queries/Lumen_IPIndicator_CommonSecurityLog.yaml) |
 
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `unknown` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
 ## Tables Used
 
 This content item queries data from the following tables:

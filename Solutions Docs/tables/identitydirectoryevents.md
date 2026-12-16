@@ -86,7 +86,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (15)
+## Content Items Using This Table (17)
 
 ### Hunting Queries (9)
 
@@ -132,26 +132,40 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) | `ActionType in "Add member to role,Add user,InteractiveLogon,LogonSuccess,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` |
+| [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) |  |
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
-| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) | `ActionType in "Add member to role,Add user,InteractiveLogon,LogonSuccess,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` |
+| [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
 | [microsoftdefenderforidentity](../content/github-only-microsoftdefenderforidentity-215ba93a.md) |  |
 
-## Selection Criteria Summary (8 criteria, 10 total references)
+### Defender Workbooks (2)
 
-References by type: 0 connectors, 10 content items, 0 ASIM parsers, 0 other parsers.
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Defender For Identity](../content/microsoft-defender-xdr-microsoft-defender-for-identity-200c5dd2-9786-5619-8425-4508a238d76a-5d1e0dd6.md) |  |
+
+**In solution [SOX IT Compliance](../solutions/sox-it-compliance.md):** `ActionType in "DirectoryRoleMembershipChanged,GroupMembershipChanged,PrivilegeEscalation,SensitiveAccountChanged,UserAccountControlChanged"`
+
+| Content Item |
+|:-------------|
+| [SOXITCompliance](../content/sox-it-compliance-soxitcompliance-92992aac-b0c0-5748-9d46-9439c3d9a2b7-2062b30a.md) |
+
+## Selection Criteria Summary (8 criteria, 11 total references)
+
+References by type: 0 connectors, 11 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `ActionType in "Service creation,Task scheduling,WMI execution"` | - | 2 | - | - | **2** |
 | `ActionType == "SAM Account Name changed"` | - | 2 | - | - | **2** |
+| `ActionType in "DirectoryRoleMembershipChanged,GroupMembershipChanged,PrivilegeEscalation,SensitiveAccountChanged,UserAccountControlChanged"` | - | 2 | - | - | **2** |
 | `ActionType == "Group Membership changed"` | - | 1 | - | - | **1** |
 | `ActionType == "Account deleted"` | - | 1 | - | - | **1** |
 | `ActionType == "Group Membership changed"`<br>`Application == "Active Directory"` | - | 1 | - | - | **1** |
 | `ActionType == "Account Path changed"` | - | 1 | - | - | **1** |
 | `ActionType == "Account Unlock changed"` | - | 1 | - | - | **1** |
-| `ActionType in "DirectoryRoleMembershipChanged,GroupMembershipChanged,PrivilegeEscalation,SensitiveAccountChanged,UserAccountControlChanged"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **10** | **0** | **0** | **10** |
+| **Total** | **0** | **11** | **0** | **0** | **11** |
 
 ### ActionType
 
@@ -162,14 +176,14 @@ References by type: 0 connectors, 10 content items, 0 ASIM parsers, 0 other pars
 | `WMI execution` | - | 2 | - | - | **2** |
 | `SAM Account Name changed` | - | 2 | - | - | **2** |
 | `Group Membership changed` | - | 2 | - | - | **2** |
+| `DirectoryRoleMembershipChanged` | - | 2 | - | - | **2** |
+| `GroupMembershipChanged` | - | 2 | - | - | **2** |
+| `PrivilegeEscalation` | - | 2 | - | - | **2** |
+| `SensitiveAccountChanged` | - | 2 | - | - | **2** |
+| `UserAccountControlChanged` | - | 2 | - | - | **2** |
 | `Account deleted` | - | 1 | - | - | **1** |
 | `Account Path changed` | - | 1 | - | - | **1** |
 | `Account Unlock changed` | - | 1 | - | - | **1** |
-| `DirectoryRoleMembershipChanged` | - | 1 | - | - | **1** |
-| `GroupMembershipChanged` | - | 1 | - | - | **1** |
-| `PrivilegeEscalation` | - | 1 | - | - | **1** |
-| `SensitiveAccountChanged` | - | 1 | - | - | **1** |
-| `UserAccountControlChanged` | - | 1 | - | - | **1** |
 
 ### Application
 

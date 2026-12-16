@@ -61,11 +61,12 @@ Official Microsoft Learn documentation for field/column information:
 - [EmailPostDeliveryEvents Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/emailpostdeliveryevents)
 - [EmailPostDeliveryEvents Schema Reference (Defender XDR)](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-emailpostdeliveryevents-table)
 
-## Solutions (1)
+## Solutions (2)
 
 This table is used by the following solutions:
 
 - [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md)
+- [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md)
 
 ## Connectors (1)
 
@@ -77,7 +78,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (32)
+## Content Items Using This Table (34)
 
 ### Hunting Queries (30)
 
@@ -134,6 +135,20 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [MicrosoftSentinelDeploymentandMigrationTracker](../content/github-only-microsoftsentineldeploymentandmigrationtracker-1aa72202.md) |  |
+
+### Defender Workbooks (2)
+
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Defender for Office 365 Detections and Insights](../content/microsoft-defender-xdr-microsoft-defender-for-office-365-detections-and-insights-e39952df-ba60-50cf-80f6-76f7a2ebf57c-6e21dedc.md) |  |
+
+**In solution [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Microsoft Defender for Office 365 Detections and Insights - ISOC](../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-detections-and-insights-isoc-55a394cc-f0af-55c1-8ff2-ec483e3e68a3-128f10ae.md) |  |
 
 ## Selection Criteria Summary (1 criteria, 2 total references)
 

@@ -49,15 +49,16 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`GCPAuditLogs`](../tables/gcpauditlogs.md) | [GCP Pub/Sub Audit Logs](../connectors/gcppub-subauditlogs.md), [GCP Pub/Sub Audit Logs](../connectors/gcpauditlogsdefinition.md) | Analytics, Hunting, Workbooks |
+| [`GCPAuditLogs`](../tables/gcpauditlogs.md) | [GCP Pub/Sub Audit Logs](../connectors/gcpauditlogsdefinition.md), [GCP Pub/Sub Audit Logs](../connectors/gcppub-subauditlogs.md) | Analytics, Custom Detection, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **13 content item(s)**:
+This solution includes **20 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 7 |
+| Custom Detection | 7 |
 | Hunting Queries | 5 |
 | Workbooks | 1 |
 
@@ -72,6 +73,18 @@ This solution includes **13 content item(s)**:
 | [GCP Audit Logs - Open Firewall Rule Created or Modified](../content/google-cloud-platform-audit-logs-gcp-audit-logs-open-firewall-rule-created-or-modified-8061c611-55f1-4ee5-a8f8-8f19f2c7aab2-cd842d29.md) | High | DefenseEvasion, Persistence, InitialAccess | [`GCPAuditLogs`](../tables/gcpauditlogs.md) |
 | [GCP Audit Logs - Storage Bucket Made Public](../content/google-cloud-platform-audit-logs-gcp-audit-logs-storage-bucket-made-public-3a8d7f9e-4b2c-4e5d-8c6b-9f1a3d5e8c7b-41a0a082.md) | High | Collection, InitialAccess, Exfiltration | [`GCPAuditLogs`](../tables/gcpauditlogs.md) |
 | [GCP Audit Logs - VPC Flow Logs Disabled](../content/google-cloud-platform-audit-logs-gcp-audit-logs-vpc-flow-logs-disabled-8f3e9c2d-5b4a-4d6e-9a7c-2f8b5e1d3c9a-acd074a8.md) | High | DefenseEvasion | [`GCPAuditLogs`](../tables/gcpauditlogs.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [GCP Audit Logs - DNSSEC Disabled on Managed DNS Zone](../content/google-cloud-platform-audit-logs-gcp-audit-logs-dnssec-disabled-on-managed-dns-zone-xdr-9129a43e-e204-4a9a-969e-d8861ce3437c-a924cf15.md) | 'Detects when DNSSEC (DNS Security Extensions) is disabled on a Google Cloud DNS managed zone. DNSSE... | [`GCPAuditLogs`](../tables/gcpauditlogs.md) *(read)* |
+| [GCP Audit Logs - Data Access Logging Exemption Added for Principal](../content/google-cloud-platform-audit-logs-gcp-audit-logs-data-access-logging-exemption-added-for-principal-xdr-b7da45ce-fcc8-43c7-a37c-c08454579d26-3056ddfa.md) | 'Detects when a principal (user or service account) is exempted from GCP data access audit logging. ... | [`GCPAuditLogs`](../tables/gcpauditlogs.md) *(read)* |
+| [GCP Audit Logs - Detect Bulk VM Snapshot Deletion](../content/google-cloud-platform-audit-logs-gcp-audit-logs-detect-bulk-vm-snapshot-deletion-xdr-dfdffdc7-929f-4c7e-8f48-30e5ffddb067-e6fa965a.md) | 'Detects bulk deletion of Google Cloud VM snapshots within a short time period, which may indicate d... | [`GCPAuditLogs`](../tables/gcpauditlogs.md) *(read)* |
+| [GCP Audit Logs - Detect Organization Policy Deletion or Updation](../content/google-cloud-platform-audit-logs-gcp-audit-logs-detect-organization-policy-deletion-or-updation-xdr-205e1c9f-faee-43f1-b3b8-1952ffbbeea4-09fa9917.md) | 'Detects when a Google Cloud Platform organization policy is deleted or updated. Organization polici... | [`GCPAuditLogs`](../tables/gcpauditlogs.md) *(read)* |
+| [GCP Audit Logs - Open Firewall Rule Created or Modified](../content/google-cloud-platform-audit-logs-gcp-audit-logs-open-firewall-rule-created-or-modified-xdr-8061c611-55f1-4ee5-a8f8-8f19f2c7aab2-69879fd2.md) | 'Detects when a Google Cloud Platform firewall rule is created or modified to allow traffic from any... | [`GCPAuditLogs`](../tables/gcpauditlogs.md) *(read)* |
+| [GCP Audit Logs - Storage Bucket Made Public](../content/google-cloud-platform-audit-logs-gcp-audit-logs-storage-bucket-made-public-xdr-3a8d7f9e-4b2c-4e5d-8c6b-9f1a3d5e8c7b-0e681755.md) | 'Detects when a Google Cloud Storage bucket is made publicly accessible by granting permissions to a... | [`GCPAuditLogs`](../tables/gcpauditlogs.md) *(read)* |
+| [GCP Audit Logs - VPC Flow Logs Disabled](../content/google-cloud-platform-audit-logs-gcp-audit-logs-vpc-flow-logs-disabled-xdr-8f3e9c2d-5b4a-4d6e-9a7c-2f8b5e1d3c9a-adb1ae4b.md) | 'Detects when Google Cloud Platform VPC Flow Logs configurations are disabled or deleted. VPC Flow L... | [`GCPAuditLogs`](../tables/gcpauditlogs.md) *(read)* |
 
 ### Hunting Queries
 

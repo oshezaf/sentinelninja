@@ -136,7 +136,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (186)
+## Content Items Using This Table (249)
 
 ### Analytic Rules (112)
 
@@ -322,6 +322,73 @@ This table is ingested by the following connectors:
 | [TI Map URL entity to Cloud App Events](../content/threat-intelligence-new-ti-map-url-entity-to-cloud-app-events-526df43b-f514-477c-af7a-c8d3586457fb-d0a8ae7b.md) |  |
 | [TI Map URL entity to Web Session Events (ASIM Web Session schema)](../content/threat-intelligence-new-ti-map-url-entity-to-web-session-events-asim-web-session-schema-3b4a8c72-5a2e-4f1e-b61a-9d8b2a6d7a21-aba81a50.md) |  |
 
+### Defender Custom Detections (55)
+
+**In solution [Global Secure Access](../solutions/global-secure-access.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [GSA - TI Domain Entity](../content/global-secure-access-gsa-ti-domain-entity-xdr-4ef07345-5d89-4f5b-9c64-a180d81a6176-3984c7a4.md) |  |
+| [GSA - TI IP Entity](../content/global-secure-access-gsa-ti-ip-entity-xdr-3ebd25b1-6f54-49f9-b5a5-0246357ce4ca-9c5936d3.md) |  |
+| [GSA - TI URL Entity](../content/global-secure-access-gsa-ti-url-entity-xdr-347c6cb3-33d2-4753-b7f6-eab946a8cd51-a006f269.md) |  |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [TI Map Domain Entity to DeviceNetworkEvents](../content/threat-intelligence-new-ti-map-domain-entity-to-devicenetworkevents-xdr-1546f3b3-de8a-4e62-bfea-815422154981-d8223856.md) |  |
+| [TI Map Domain entity to Cloud App Events](../content/threat-intelligence-new-ti-map-domain-entity-to-cloud-app-events-xdr-a7d2b1e4-dd9c-40fd-9651-1a136eb8f0df-509818ac.md) |  |
+| [TI Map Domain entity to Dns Events (ASIM DNS Schema)](../content/threat-intelligence-new-ti-map-domain-entity-to-dns-events-asim-dns-schema-xdr-7c1ea2e6-6210-412c-92e4-180803a741b4-6987c584.md) |  |
+| [TI Map Domain entity to DnsEvents](../content/threat-intelligence-new-ti-map-domain-entity-to-dnsevents-xdr-03a8e294-3fc7-4d65-9da2-cff91fb5b6dc-7126d9ab.md) |  |
+| [TI Map Domain entity to EmailEvents](../content/threat-intelligence-new-ti-map-domain-entity-to-emailevents-xdr-bc3bb047-70b8-4a4b-ac21-e3b1172881a4-1fc29667.md) |  |
+| [TI Map Domain entity to EmailUrlInfo](../content/threat-intelligence-new-ti-map-domain-entity-to-emailurlinfo-xdr-b56e2290-c65b-45a5-9636-3651e85bbe5d-f7fc7397.md) |  |
+| [TI Map Domain entity to PaloAlto](../content/threat-intelligence-new-ti-map-domain-entity-to-paloalto-xdr-418192ba-01b8-4be8-89b7-5b5396a9d062-e64aaa50.md) |  |
+| [TI Map Domain entity to PaloAlto CommonSecurityLog](../content/threat-intelligence-new-ti-map-domain-entity-to-paloalto-commonsecuritylog-xdr-094a4e6e-1a0d-4d49-9d64-cfc3b01a0be1-923ed826.md) |  |
+| [TI Map Domain entity to SecurityAlert](../content/threat-intelligence-new-ti-map-domain-entity-to-securityalert-xdr-df88b403-1cb9-49ea-a43d-b6613051cf7f-947cbe4e.md) |  |
+| [TI Map Domain entity to Syslog](../content/threat-intelligence-new-ti-map-domain-entity-to-syslog-xdr-cd19434e-10f2-4e2f-b3c1-ce6f08ac5357-7801c9d5.md) |  |
+| [TI Map Domain entity to Web Session Events (ASIM Web Session schema)](../content/threat-intelligence-new-ti-map-domain-entity-to-web-session-events-asim-web-session-schema-xdr-afa4cb9e-6fec-4742-a17f-f494b54c01e7-5da1df54.md) |  |
+| [TI Map Email entity to AzureActivity](../content/threat-intelligence-new-ti-map-email-entity-to-azureactivity-xdr-a9a4d1ee-0f52-4a1f-8def-a2fb4462104c-9b656765.md) |  |
+| [TI Map Email entity to Cloud App Events](../content/threat-intelligence-new-ti-map-email-entity-to-cloud-app-events-xdr-0385e99c-ae45-45f4-aecf-00104485cd6b-c0242f5f.md) |  |
+| [TI Map Email entity to EmailEvents](../content/threat-intelligence-new-ti-map-email-entity-to-emailevents-xdr-18b61c3f-55fa-4eb9-8721-72dabd1eb3cb-d97d9116.md) |  |
+| [TI Map Email entity to OfficeActivity](../content/threat-intelligence-new-ti-map-email-entity-to-officeactivity-xdr-795d43a3-6edc-4c99-971f-00d05841e5ac-0adf4c22.md) |  |
+| [TI Map Email entity to PaloAlto CommonSecurityLog](../content/threat-intelligence-new-ti-map-email-entity-to-paloalto-commonsecuritylog-xdr-17fe80fe-072f-44d4-b62c-97a5bce56a64-d05c3e23.md) |  |
+| [TI Map Email entity to SecurityAlert](../content/threat-intelligence-new-ti-map-email-entity-to-securityalert-xdr-4b451ade-ed28-48e2-8fe7-60ae83ab2fa5-4fa28206.md) |  |
+| [TI Map Email entity to SecurityEvent](../content/threat-intelligence-new-ti-map-email-entity-to-securityevent-xdr-0a59051d-aed4-4fb6-bf84-bc80534482b2-805460d6.md) |  |
+| [TI Map Email entity to SigninLogs](../content/threat-intelligence-new-ti-map-email-entity-to-signinlogs-xdr-4b5a7f32-899d-4d22-8de2-0ec90b911a72-7ff2d8a3.md) |  |
+| [TI Map File Hash to CommonSecurityLog Event](../content/threat-intelligence-new-ti-map-file-hash-to-commonsecuritylog-event-xdr-432996e9-8a93-4407-985f-13707b318a0b-b8b5475e.md) |  |
+| [TI Map File Hash to DeviceFileEvents Event](../content/threat-intelligence-new-ti-map-file-hash-to-devicefileevents-event-xdr-d6f04915-4471-4cb3-b163-a8b72997cf72-77a66590.md) |  |
+| [TI Map File Hash to Security Event](../content/threat-intelligence-new-ti-map-file-hash-to-security-event-xdr-9f7dc779-1e51-4925-ae4a-db1db933077f-909acb2e.md) |  |
+| [TI Map IP Entity to Azure SQL Security Audit Events](../content/threat-intelligence-new-ti-map-ip-entity-to-azure-sql-security-audit-events-xdr-239d987e-ee1b-4c49-b146-e88d682930a4-9dc658bc.md) |  |
+| [TI Map IP Entity to AzureActivity](../content/threat-intelligence-new-ti-map-ip-entity-to-azureactivity-xdr-7a0c9989-1618-4126-9290-fb77b976d181-16b1e8a9.md) |  |
+| [TI Map IP Entity to CommonSecurityLog](../content/threat-intelligence-new-ti-map-ip-entity-to-commonsecuritylog-xdr-cdd1933b-ef94-48a4-b94a-18d45b902751-4bbef595.md) |  |
+| [TI Map IP Entity to DeviceNetworkEvents](../content/threat-intelligence-new-ti-map-ip-entity-to-devicenetworkevents-xdr-2474343c-9135-42ec-9c40-a1bace43da5c-bc26289e.md) |  |
+| [TI Map IP Entity to DnsEvents](../content/threat-intelligence-new-ti-map-ip-entity-to-dnsevents-xdr-6418fd33-92f2-407b-bd61-91c0d4bbcb8a-f8fc7a6e.md) |  |
+| [TI Map IP Entity to Duo Security](../content/threat-intelligence-new-ti-map-ip-entity-to-duo-security-xdr-4988c238-a118-442c-80bd-6c689a1b2e97-39f02a96.md) |  |
+| [TI Map IP Entity to SigninLogs](../content/threat-intelligence-new-ti-map-ip-entity-to-signinlogs-xdr-edfc9d8a-6fb3-49e2-80c9-fea15d941799-a44ccec5.md) |  |
+| [TI Map IP Entity to VMConnection](../content/threat-intelligence-new-ti-map-ip-entity-to-vmconnection-xdr-aed70d71-adb2-4f73-becd-02150b13950b-04f47400.md) |  |
+| [TI Map IP Entity to W3CIISLog](../content/threat-intelligence-new-ti-map-ip-entity-to-w3ciislog-xdr-888c4736-e604-48eb-b2c7-3462356d9510-02861d8e.md) |  |
+| [TI Map IP entity to AWSCloudTrail](../content/threat-intelligence-new-ti-map-ip-entity-to-awscloudtrail-xdr-69f55be4-1b13-42d0-b975-a1e59c996dd2-09f5e693.md) |  |
+| [TI Map IP entity to AppServiceHTTPLogs](../content/threat-intelligence-new-ti-map-ip-entity-to-appservicehttplogs-xdr-206277b1-9a2c-4c62-9ee8-a4c888810d3c-cc518996.md) |  |
+| [TI Map IP entity to Azure Key Vault logs](../content/threat-intelligence-new-ti-map-ip-entity-to-azure-key-vault-logs-xdr-7c8051a7-3d29-4c0d-a340-893423f7b0a5-6c37c983.md) |  |
+| [TI Map IP entity to AzureFirewall](../content/threat-intelligence-new-ti-map-ip-entity-to-azurefirewall-xdr-4992d2f3-d6c0-4271-adac-b23532ba4492-c8ac32fc.md) |  |
+| [TI Map IP entity to AzureNetworkAnalytics_CL (NSG Flow Logs)](../content/threat-intelligence-new-ti-map-ip-entity-to-azurenetworkanalytics-cl-nsg-flow-logs-xdr-929160b7-4449-4307-a3f9-bb742d1b8f01-d40134dd.md) |  |
+| [TI Map IP entity to Cloud App Events](../content/threat-intelligence-new-ti-map-ip-entity-to-cloud-app-events-xdr-16a45aee-5e39-4d1b-b508-40f847c99353-dc1d436b.md) |  |
+| [TI Map IP entity to DNS Events (ASIM DNS schema)](../content/threat-intelligence-new-ti-map-ip-entity-to-dns-events-asim-dns-schema-xdr-b306fba8-1a28-449f-aa24-30362e16d4f5-673d81a4.md) |  |
+| [TI Map IP entity to GitHub_CL](../content/threat-intelligence-new-ti-map-ip-entity-to-github-cl-xdr-43d6c173-64c8-4416-b32e-636a9f318d15-9d443aca.md) |  |
+| [TI Map IP entity to Network Session Events (ASIM Network Session schema)](../content/threat-intelligence-new-ti-map-ip-entity-to-network-session-events-asim-network-session-schema-xdr-54f4ceb4-fd83-4633-b5b0-c0de9feb8890-6f2e4aa8.md) |  |
+| [TI Map IP entity to OfficeActivity](../content/threat-intelligence-new-ti-map-ip-entity-to-officeactivity-xdr-f50280e5-5eb1-4e95-99fd-9d584a987bdd-10eb7ada.md) |  |
+| [TI Map IP entity to Web Session Events (ASIM Web Session schema)](../content/threat-intelligence-new-ti-map-ip-entity-to-web-session-events-asim-web-session-schema-xdr-0548be6c-135e-4eb6-b9ff-14a09df62c77-099772f9.md) |  |
+| [TI Map IP entity to Workday(ASimAuditEventLogs)](../content/threat-intelligence-new-ti-map-ip-entity-to-workday-asimauditeventlogs-xdr-92e8e945-6e99-4e4b-bef8-468b4c19fc3a-a873d877.md) |  |
+| [TI Map URL Entity to AuditLogs](../content/threat-intelligence-new-ti-map-url-entity-to-auditlogs-xdr-9991c277-e0a1-4079-8c40-fbfca2705615-85157a07.md) |  |
+| [TI Map URL Entity to DeviceNetworkEvents](../content/threat-intelligence-new-ti-map-url-entity-to-devicenetworkevents-xdr-4f0356b2-d344-4c19-9375-31b9575d80cb-3851f63a.md) |  |
+| [TI Map URL Entity to EmailUrlInfo](../content/threat-intelligence-new-ti-map-url-entity-to-emailurlinfo-xdr-9e32e545-e60c-47de-9941-f9ca1ada0a42-e92a84b3.md) |  |
+| [TI Map URL Entity to PaloAlto Data](../content/threat-intelligence-new-ti-map-url-entity-to-paloalto-data-xdr-32b437c4-dddb-45b3-9aae-5188e80624b0-9a75443e.md) |  |
+| [TI Map URL Entity to SecurityAlert Data](../content/threat-intelligence-new-ti-map-url-entity-to-securityalert-data-xdr-3b6bdb38-93c5-452f-ab3a-97a3d1320d16-34bc687e.md) |  |
+| [TI Map URL Entity to Syslog Data](../content/threat-intelligence-new-ti-map-url-entity-to-syslog-data-xdr-4de24a28-dcd0-4a0d-bf14-96d8483dc05a-3aeaa660.md) |  |
+| [TI Map URL Entity to UrlClickEvents](../content/threat-intelligence-new-ti-map-url-entity-to-urlclickevents-xdr-ad4fa1f2-2189-459c-9458-f77d2039d2f5-bf4dbe06.md) |  |
+| [TI Map URL entity to Cloud App Events](../content/threat-intelligence-new-ti-map-url-entity-to-cloud-app-events-xdr-526df43b-f514-477c-af7a-c8d3586457fb-943db8df.md) |  |
+| [TI Map URL entity to Web Session Events (ASIM Web Session schema)](../content/threat-intelligence-new-ti-map-url-entity-to-web-session-events-asim-web-session-schema-xdr-3b4a8c72-5a2e-4f1e-b61a-9d8b2a6d7a21-d88eebf3.md) |  |
+
 ### Hunting Queries (42)
 
 **In solution [Datazag](../solutions/datazag.md):**
@@ -431,7 +498,7 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Teams Threat Intelligence Indicator Hit for Domain or URL](../content/github-only-teams-threat-intelligence-indicator-hit-for-domain-or-url-2e7cda70-c3cd-4173-945e-6b5c14b05817-afe28fba.md) |  |
 
-### Workbooks (28)
+### Workbooks (30)
 
 **In solution [CiscoMeraki](../solutions/ciscomeraki.md):**
 
@@ -524,6 +591,8 @@ This table is ingested by the following connectors:
 | [RecordedFutureDomainCorrelation](../content/recorded-future-recordedfuturedomaincorrelation-be3669be.md) | `ObservableKey == "domain-name:value"` |
 | [RecordedFutureHashCorrelation](../content/recorded-future-recordedfuturehashcorrelation-1e41d39d.md) |  |
 | [RecordedFutureIPCorrelation](../content/recorded-future-recordedfutureipcorrelation-65ad70f0.md) | `ObservableKey == "ipv4-addr:value"` |
+| [RecordedFutureMalwareThreatHunting](../content/recorded-future-recordedfuturemalwarethreathunting-8c8ddaa1.md) |  |
+| [RecordedFutureThreatActorHunting](../content/recorded-future-recordedfuturethreatactorhunting-26a6d59e.md) |  |
 | [RecordedFutureURLCorrelation](../content/recorded-future-recordedfutureurlcorrelation-7c307c28.md) | `ObservableKey == "url:value"` |
 
 **In solution [ReversingLabs](../solutions/reversinglabs.md):**
@@ -566,13 +635,51 @@ This table is ingested by the following connectors:
 | [PolySwarmStatus](../content/github-only-polyswarmstatus-e3dff4dd.md) |  |
 | [ThreatIntelligence](../content/github-only-threatintelligence-250cda74.md) |  |
 
+### Defender Workbooks (6)
+
+**In solution [CiscoMeraki](../solutions/ciscomeraki.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [CiscoMerakiWorkbook](../content/ciscomeraki-ciscomerakiworkbook-5004579a-7beb-5ea0-8879-be54e89c62f6-796dcc4c.md) |  |
+
+**In solution [DNS Essentials](../solutions/dns-essentials.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [DNS Essentials Workbook](../content/dns-essentials-dns-essentials-workbook-3723d634-8e30-59ff-af78-28d5c00ced0d-a073f454.md) |  |
+
+**In solution [DORA Compliance](../solutions/dora-compliance.md):** `ObservableKey contains "file:hashes."`<br>`ObservableKey contains "network-traffic"`
+
+| Content Item |
+|:-------------|
+| [DORA Compliance Workbook (Preview)](../content/dora-compliance-dora-compliance-workbook-preview-ee40cbe9-c36a-5a73-80a2-5dadefae5d03-93d521be.md) |
+
+**In solution [HIPAA Compliance](../solutions/hipaa-compliance.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [HIPAA Compliance Workbook (Preview)](../content/hipaa-compliance-hipaa-compliance-workbook-preview-30cac020-0a57-5d5b-abeb-282bc1b66a9d-2108bec2.md) |  |
+
+**In solution [Salesforce Service Cloud](../solutions/salesforce-service-cloud.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Salesforce Service Cloud](../content/salesforce-service-cloud-salesforce-service-cloud-79a1dc73-d60d-52f5-b3b3-13089bdb0b4d-06d47293.md) |  |
+
+**In solution [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Threat Intelligence](../content/threat-intelligence-new-threat-intelligence-95ed1b54-3b77-50d2-931c-ec25a70092ba-effb3eca.md) |  |
+
 ## Parsers Using This Table (7)
 
 ### Other Parsers (7)
 
 | Parser | Solution | Selection Criteria |
 |:-------|:---------|:-------------------|
-| [Cyble Threat Intelligence Parser](../parsers/cyble-threat-intelligence-parser.md) | *(Legacy)* |  |
+| [CybleThreatIntel](../parsers/cyblethreatintel.md) | *(Legacy)* |  |
 | [CyjaxCorrelate](../parsers/cyjaxcorrelate.md) | [Cyjax](../solutions/cyjax.md) |  |
 | [CyjaxThreatIndicator](../parsers/cyjaxthreatindicator.md) | [Cyjax](../solutions/cyjax.md) |  |
 | [MalantaIndicators](../parsers/malantaindicators.md) | [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) |  |
@@ -586,9 +693,9 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/threatintelligence`
 
-## Selection Criteria Summary (28 criteria, 48 total references)
+## Selection Criteria Summary (28 criteria, 49 total references)
 
-References by type: 12 connectors, 34 content items, 0 ASIM parsers, 2 other parsers.
+References by type: 12 connectors, 35 content items, 0 ASIM parsers, 2 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -602,14 +709,15 @@ References by type: 12 connectors, 34 content items, 0 ASIM parsers, 2 other par
 | `ObservableKey contains "file:hashes"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
 | `ObservableKey == "ipv4-addr:value"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
 | `ObservableKey == "url:value"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
+| `ObservableKey contains "file:hashes."`<br>`ObservableKey contains "network-traffic"` | - | 2 | - | - | **2** |
 | `SourceSystem == "TAJ APPS Android C2 Feed"` | - | - | - | 2 | **2** |
-| `LastUpdateMethod == "PolySwarm hunting"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
-| `SourceSystem == "CrowdStrike Falcon Adversary Intelligence"` | 1 | - | - | - | **1** |
-| `LastUpdateMethod == "PolySwarm curated feed"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
 | `SourceSystem == "Cyjax-IOCs"` | 1 | - | - | - | **1** |
+| `SourceSystem == "CrowdStrike Falcon Adversary Intelligence"` | 1 | - | - | - | **1** |
 | `ObservableKey in "domain-name:value,ipv4-addr:value,url:value"`<br>`SourceSystem == "Feedly"` | 1 | - | - | - | **1** |
-| `SourceSystem == "GreyNoise"` | 1 | - | - | - | **1** |
+| `LastUpdateMethod == "PolySwarm curated feed"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
+| `LastUpdateMethod == "PolySwarm hunting"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
 | `SourceSystem !contains "VMRay"`<br>`SourceSystem contains "VMRay"` | 1 | - | - | - | **1** |
+| `SourceSystem == "GreyNoise"` | 1 | - | - | - | **1** |
 | `SourceSystem == "MISP"` | 1 | - | - | - | **1** |
 | `ObservableKey has "file:hashes"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
 | `ObservableKey == "domain-name:value"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
@@ -617,17 +725,16 @@ References by type: 12 connectors, 34 content items, 0 ASIM parsers, 2 other par
 | `ObservableKey == "ipv4-addr:value"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
 | `ObservableKey == "url:value"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
 | `ObservableKey contains "file:hashes"` | - | 1 | - | - | **1** |
-| `ObservableKey contains "file:hashes."`<br>`ObservableKey contains "network-traffic"` | - | 1 | - | - | **1** |
 | `ObservableKey startswith "domain-name"`<br>`ObservableKey startswith "email"`<br>`ObservableKey startswith "file"`<br>`ObservableKey startswith "url"`<br>`SourceSystem == "GreyNoise"` | - | 1 | - | - | **1** |
 | `ObservableKey == "ipv4-addr:value"`<br>`SourceSystem startswith "HoneyLabs"` | - | 1 | - | - | **1** |
-| **Total** | **12** | **34** | **0** | **2** | **48** |
+| **Total** | **12** | **35** | **0** | **2** | **49** |
 
 ### LastUpdateMethod
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `PolySwarm hunting` | 1 | - | - | - | **1** |
 | `PolySwarm curated feed` | 1 | - | - | - | **1** |
+| `PolySwarm hunting` | 1 | - | - | - | **1** |
 
 ### ObservableKey
 
@@ -637,13 +744,13 @@ References by type: 12 connectors, 34 content items, 0 ASIM parsers, 2 other par
 | `domain-name:value` | 3 | 6 | - | - | **9** |
 | `url:value` | 1 | 6 | - | - | **7** |
 | `contains file:hashes` | - | 3 | - | - | **3** |
+| `contains file:hashes.` | - | 2 | - | - | **2** |
+| `contains network-traffic` | - | 2 | - | - | **2** |
 | `has file:hashes` | - | 1 | - | - | **1** |
 | `file:hashes.` | - | 1 | - | - | **1** |
 | `file:hashes.MD5` | - | 1 | - | - | **1** |
 | `file:hashes.SHA-1` | - | 1 | - | - | **1** |
 | `file:hashes.SHA-256` | - | 1 | - | - | **1** |
-| `contains file:hashes.` | - | 1 | - | - | **1** |
-| `contains network-traffic` | - | 1 | - | - | **1** |
 | `startswith domain-name` | - | 1 | - | - | **1** |
 | `startswith email` | - | 1 | - | - | **1** |
 | `startswith file` | - | 1 | - | - | **1** |
@@ -657,11 +764,11 @@ References by type: 12 connectors, 34 content items, 0 ASIM parsers, 2 other par
 | `PolySwarm` | 2 | 5 | - | - | **7** |
 | `CybleVisionIOC` | 1 | 5 | - | - | **6** |
 | `Lumen` | 2 | - | - | - | **2** |
-| `startswith PRODAFT USTA` | 1 | 1 | - | - | **2** |
 | `GreyNoise` | 1 | 1 | - | - | **2** |
+| `startswith PRODAFT USTA` | 1 | 1 | - | - | **2** |
 | `TAJ APPS Android C2 Feed` | - | - | - | 2 | **2** |
-| `CrowdStrike Falcon Adversary Intelligence` | 1 | - | - | - | **1** |
 | `Cyjax-IOCs` | 1 | - | - | - | **1** |
+| `CrowdStrike Falcon Adversary Intelligence` | 1 | - | - | - | **1** |
 | `Feedly` | 1 | - | - | - | **1** |
 | `!contains VMRay` | 1 | - | - | - | **1** |
 | `contains VMRay` | 1 | - | - | - | **1** |

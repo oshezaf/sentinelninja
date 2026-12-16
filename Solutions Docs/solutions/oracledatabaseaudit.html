@@ -127,12 +127,12 @@
 <tr>
   <td><a href="../tables/syslog.html"><code>Syslog</code></a></td>
   <td><a href="../connectors/syslogama.html">Syslog via AMA</a> (dependency), <a href="../connectors/syslog.html">Syslog via Legacy Agent</a> (dependency), <a href="../connectors/oracledatabaseaudit.html">[Deprecated] Oracle Database Audit</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>22 content item(s)</strong>:</p>
+<p>This solution includes <strong>33 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -146,11 +146,19 @@
   <td style="text-align:left">10</td>
 </tr>
 <tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">10</td>
+</tr>
+<tr>
   <td style="text-align:left">Hunting Queries</td>
   <td style="text-align:left">10</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
   <td style="text-align:left">1</td>
 </tr>
 <tr>
@@ -232,6 +240,68 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/oracledatabaseaudit-oracledbaudit-connection-to-database-from-external-ip-xdr-54aa2c17-acfd-4e3a-a1c4-99c88cf34ebe-8db5d7e2.html">OracleDBAudit - Connection to database from external IP</a></td>
+  <td style="text-align:left">'Detects when connection to database is from external IP source.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracledatabaseaudit-oracledbaudit-connection-to-database-from-unknown-ip-xdr-80b1dd6d-1aea-471e-be7a-a4a0afdeec80-3c5c1190.html">OracleDBAudit - Connection to database from unknown IP</a></td>
+  <td style="text-align:left">'Detects when user connects to a database from IP address which is not present in AllowList.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracledatabaseaudit-oracledbaudit-multiple-tables-dropped-in-short-time-xdr-b3aa0e5a-75a2-4613-80ec-93a1be3aeb8f-31037747.html">OracleDBAudit - Multiple tables dropped in short time</a></td>
+  <td style="text-align:left">'Detects when user drops many tables in short period of time.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracledatabaseaudit-oracledbaudit-new-user-account-xdr-cca7b348-e904-4a7a-8f26-d22d4d477119-4aec7ed5.html">OracleDBAudit - New user account</a></td>
+  <td style="text-align:left">'Detects when an action was made by new user.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracledatabaseaudit-oracledbaudit-query-on-sensitive-table-xdr-d7fdcad5-ce96-4db6-9a5e-4a86a5166e5e-d3e8a81e.html">OracleDBAudit - Query on Sensitive Table</a></td>
+  <td style="text-align:left">'Detects when user queries sensitive tables.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracledatabaseaudit-oracledbaudit-sql-injection-patterns-xdr-ab352f0d-7c55-4ab2-a22e-b1c2d995e193-6486309a.html">OracleDBAudit - SQL injection patterns</a></td>
+  <td style="text-align:left">'Detects common known SQL injection patterns used in automated scripts.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracledatabaseaudit-oracledbaudit-shutdown-server-xdr-27cc2cdc-ba67-4906-a6ef-ecbc9c284f4e-33dba72c.html">OracleDBAudit - Shutdown Server</a></td>
+  <td style="text-align:left">'Detects when &quot;SHUTDOWN&quot; command was sent to server.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracledatabaseaudit-oracledbaudit-unusual-user-activity-on-multiple-tables-xdr-75024e1c-26e7-4e73-821d-95e5decdd8db-3c9900ac.html">OracleDBAudit - Unusual user activity on multiple tables</a></td>
+  <td style="text-align:left">'Detects when user queries many tables in short period of time.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracledatabaseaudit-oracledbaudit-user-activity-after-long-inactivity-time-xdr-5e93a535-036b-4570-9e58-d8992f30e1ae-2e7c9f42.html">OracleDBAudit - User activity after long inactivity time</a></td>
+  <td style="text-align:left">'Detects when an action was made by a user which last activity was observed more than 30 days ago.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/oracledatabaseaudit-oracledbaudit-user-connected-to-database-from-new-ip-xdr-39a0995e-f4a9-4869-a0ae-36d6d9049bfd-3cb7cffb.html">OracleDBAudit - User connected to database from new IP</a></td>
+  <td style="text-align:left">'Detects when a user connects to database from new IP address.'</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -306,6 +376,23 @@
 <tr>
   <td style="text-align:left"><a href="../content/oracledatabaseaudit-oracledatabaseaudit-7eda506f.html">OracleDatabaseAudit</a></td>
   <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/oracledatabaseaudit-oracle-database-audit-647d0d73-51e5-570c-acfd-2edde328d070-6396473d.html">Oracle Database Audit</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/syslog.html"><code>Syslog</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

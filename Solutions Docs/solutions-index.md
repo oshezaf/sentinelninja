@@ -388,7 +388,7 @@ Browse solutions alphabetically:
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/kela-logo-72px.svg" alt="" width="40" height="40"> | [KELABrandControl](solutions/kelabrandcontrol.md) ⚠️ | 2026-08-06 |  | KELA Cyber |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/kela-logo-72px.svg" alt="" width="40" height="40"> | [KELAIdentityGuard](solutions/kelaidentityguard.md) ⚠️ | 2026-08-06 |  | KELA Cyber |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/kela-logo-72px.svg" alt="" width="40" height="40"> | [KELAMonitor](solutions/kelamonitor.md) ⚠️ | 2026-08-06 |  | KELA Cyber |
-| <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/KnowBe4-logo.svg" alt="" width="40" height="40"> | [KnowBe4 Defend](solutions/knowbe4-defend.md) | 2025-02-05 |  | knowbe41678478380097 |
+| <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/KnowBe4-logo.svg" alt="" width="40" height="40"> | [KnowBe4 Defend](solutions/knowbe4-defend.md) ⚠️ | 2025-02-05 |  | knowbe41678478380097 |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Azure_Sentinel.svg" alt="" width="40" height="40"> | [KQL Training](solutions/kql-training.md) | 2022-11-30 | 🔵 Medium (74%) | Community |
 
 ### L
@@ -516,7 +516,7 @@ Browse solutions alphabetically:
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/pathlock_logo.svg" alt="" width="40" height="40"> | [Pathlock_TDnR](solutions/pathlock-tdnr.md) | 2022-02-17 | ⚪ Very Low (0%) | Pathlock Inc. |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Azure_Sentinel.svg" alt="" width="40" height="40"> | [PCI DSS Compliance](solutions/pci-dss-compliance.md) | 2022-06-29 | ⚪ Very Low (0%) | Microsoft Corporation |
 |  | [PDNS Block Data Connector](solutions/pdns-block-data-connector.md) ⚠️ | 2023-03-31 |  | Nominet PDNS Support |
-| <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Perimeter81_Logo.svg" alt="" width="40" height="40"> | [Perimeter 81](solutions/perimeter-81.md) | 2022-05-06 | ⚪ Very Low (0%) | Perimeter 81 |
+| <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Perimeter81_Logo.svg" alt="" width="40" height="40"> | [Perimeter 81](solutions/perimeter-81.md) ⚠️ | 2022-05-06 |  | Microsoft Corporation |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Phosphorus.svg" alt="" width="40" height="40"> | [Phosphorus](solutions/phosphorus.md) | 2024-08-13 | ⚪ Very Low (0%) | Phosphorus Inc. |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/PingFederate/Data%20Connectors/Logo/PingIdentity.svg" alt="" width="40" height="40"> | [PingFederate](solutions/pingfederate.md) | 2022-06-01 | ⚪ Very Low (0%) | Microsoft Corporation |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Azure_Sentinel.svg" alt="" width="40" height="40"> | [PingOne](solutions/pingone.md) | 2025-04-20 | 🟡 Low (41%) | Microsoft Corporation |

@@ -1,0 +1,71 @@
+# Snowflake - Possible data destraction
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Content Index](../content/content-index.md)
+
+---
+
+Detects possible data destruction.
+
+| Attribute | Value |
+|:----------|:------|
+| **Type** | Defender Custom Detection |
+| **Solution** | [Snowflake](../solutions/snowflake.md) |
+| **ID** | `xdr-c2f93727-e4b0-4cb9-8f80-f52ebbd96ece` |
+| **Content Version** | `3.2.2` |
+| **Schema Version** | `1.0.0` |
+| **Resource Type** | `Microsoft.Security/detectionRules` |
+| **API Version** | `2026-06-01-preview` |
+| **Deployment Scope** | tenant |
+| **Query Surface** | advanced_hunting |
+| **Severity** | medium |
+| **Status** | disabled |
+| **Kind** | CustomDetection |
+| **Tactics** | Impact |
+| **Techniques** | T1485 |
+| **Required Connectors** | [Snowflake](../connectors/snowflake.md), [SnowflakeConnector](../connectors/snowflakeconnector.md) |
+| **Source** | [View on GitHub](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Snowflake/XDR%20Detections/SnowflakePossibleDataDestruction.yaml) |
+
+## Content Provenance
+
+| Evidence | Value |
+|:---------|:------|
+| **Provenance** | converted |
+| **Source Content** | `Analytic Rules/SnowflakePossibleDataDestruction.yaml` (AnalyticsRule) — ID `c2f93727-e4b0-4cb9-8f80-f52ebbd96ece` |
+
+## Evidence State
+
+| Evidence | State |
+|:---------|:------|
+| **Repository** | `found` |
+| **Manifest Selection** | `selected` |
+| **Package Serialization** | `payload_and_registration` |
+| **Catalog** | `not_checked` |
+
+No catalog query performed; repository evidence only. Marketplace is_published remains a separate legacy solution-level field.
+
+## Tables Used
+
+This content item queries data from the following tables:
+
+| Table | Transformations | Ingestion API | Lake-Only |
+|:------|:---------------:|:-------------:|:---------:|
+| [`SnowflakeLoadV3_CL`](../tables/snowflakeloadv3-cl.md) | ✓ | ✓ | ✓ |
+| [`SnowflakeLoginV3_CL`](../tables/snowflakeloginv3-cl.md) | ✓ | ✓ | ✓ |
+| [`SnowflakeMaterializedViewV3_CL`](../tables/snowflakematerializedviewv3-cl.md) | ✓ | ✓ | ✓ |
+| [`SnowflakeQueryV3_CL`](../tables/snowflakequeryv3-cl.md) | ✓ | ✓ | ✓ |
+| [`SnowflakeRoleGrantV3_CL`](../tables/snowflakerolegrantv3-cl.md) | ✓ | ✓ | ✓ |
+| [`SnowflakeRolesV3_CL`](../tables/snowflakerolesv3-cl.md) | ✓ | ✓ | ✓ |
+| [`SnowflakeTableStorageMetricsV3_CL`](../tables/snowflaketablestoragemetricsv3-cl.md) | ✓ | ✓ | ✓ |
+| [`SnowflakeTablesV3_CL`](../tables/snowflaketablesv3-cl.md) | ✓ | ✓ | ✓ |
+| [`SnowflakeUserGrantV3_CL`](../tables/snowflakeusergrantv3-cl.md) | ✓ | ✓ | ✓ |
+| [`SnowflakeUsersV3_CL`](../tables/snowflakeusersv3-cl.md) | ✓ | ✓ | ✓ |
+| [`Snowflake_CL`](../tables/snowflake-cl.md) 🔶 | ? | ✓ | ? |
+
+---
+
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+
+↑ [Back to Defender Custom Detections](defender-custom-detections.md) · [Back to Snowflake](../solutions/snowflake.md)
+

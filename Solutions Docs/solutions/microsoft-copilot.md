@@ -47,17 +47,19 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`CopilotActivity`](../tables/copilotactivity.md) | [Microsoft Copilot](../connectors/microsoftcopilot.md) | Analytics, Hunting, Workbooks |
+| [`CopilotActivity`](../tables/copilotactivity.md) | [Microsoft Copilot](../connectors/microsoftcopilot.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **7 content item(s)**:
+This solution includes **12 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Analytic Rules | 4 |
+| Custom Detection | 4 |
 | Hunting Queries | 2 |
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Analytic Rules
 
@@ -67,6 +69,15 @@ This solution includes **7 content item(s)**:
 | [Copilot - Jailbreak Attempt Detected](../content/microsoft-copilot-copilot-jailbreak-attempt-detected-e5f6a7b8-c9d0-41e2-f3a4-b5c6d7e8f9a0-37101c05.md) | High | InitialAccess, CredentialAccess, Impact | [`CopilotActivity`](../tables/copilotactivity.md) |
 | [Copilot - Plugin Created by Non-Admin User](../content/microsoft-copilot-copilot-plugin-created-by-non-admin-user-a1b2c3d4-e5f6-47a8-b9c0-d1e2f3a4b5c6-534a022a.md) | High | Persistence, PrivilegeEscalation | [`CopilotActivity`](../tables/copilotactivity.md) |
 | [Copilot - Plugin Tampering (Enable and Disable Within 5 Minutes)](../content/microsoft-copilot-copilot-plugin-tampering-enable-and-disable-within-5-minutes-d4e5f6a7-b8c9-40d1-e2f3-a4b5c6d7e8f9-e650fbfe.md) | Medium | Discovery, DefenseEvasion | [`CopilotActivity`](../tables/copilotactivity.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Copilot - File Uploads Disabled](../content/microsoft-copilot-copilot-file-uploads-disabled-xdr-c3d4e5f6-a7b8-49c0-d1e2-f3a4b5c6d7e8-9e220611.md) | 'Detects when file uploads are disabled in Copilot. Attackers often disable logging or file upload c... | [`CopilotActivity`](../tables/copilotactivity.md) *(read)* |
+| [Copilot - Jailbreak Attempt Detected](../content/microsoft-copilot-copilot-jailbreak-attempt-detected-xdr-e5f6a7b8-c9d0-41e2-f3a4-b5c6d7e8f9a0-ea07f4bd.md) | 'Detects jailbreak attempts in Copilot interactions where users are trying to bypass Copilot guardra... | [`CopilotActivity`](../tables/copilotactivity.md) *(read)* |
+| [Copilot - Plugin Created by Non-Admin User](../content/microsoft-copilot-copilot-plugin-created-by-non-admin-user-xdr-a1b2c3d4-e5f6-47a8-b9c0-d1e2f3a4b5c6-c9643ecb.md) | 'Detects when a normal user creates a Copilot plugin. This can be used to inject malicious prompts, ... | [`CopilotActivity`](../tables/copilotactivity.md) *(read)* |
+| [Copilot - Plugin Tampering (Enable and Disable Within 5 Minutes)](../content/microsoft-copilot-copilot-plugin-tampering-enable-and-disable-within-5-minutes-xdr-d4e5f6a7-b8c9-40d1-e2f3-a4b5c6d7e8f9-e88c971b.md) | 'Detects when a user enables and disables Copilot plugins within a 5-minute window. This behavior of... | [`CopilotActivity`](../tables/copilotactivity.md) *(read)* |
 
 ### Hunting Queries
 
@@ -80,6 +91,12 @@ This solution includes **7 content item(s)**:
 | Name | Tables Used |
 |:-----|:------------|
 | [MicrosoftCopilotActivityMonitoring](../content/microsoft-copilot-microsoftcopilotactivitymonitoring-4219cdf5.md) | [`CopilotActivity`](../tables/copilotactivity.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Microsoft Copilot Activity Monitoring Workbook](../content/microsoft-copilot-microsoft-copilot-activity-monitoring-workbook-40d299b0-0c05-5d58-bb52-48f2c4541105-8315f5aa.md) | - | [`CopilotActivity`](../tables/copilotactivity.md) *(read)* |
 
 ## Release Notes
 

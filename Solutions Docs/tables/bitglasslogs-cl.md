@@ -126,7 +126,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (21)
+## Content Items Using This Table (32)
 
 ### Analytic Rules (10)
 
@@ -144,6 +144,23 @@ This table is ingested by the following connectors:
 | [Bitglass - The SmartEdge endpoint agent was uninstalled](../content/bitglass-bitglass-the-smartedge-endpoint-agent-was-uninstalled-40f69a27-8c68-4c8c-bb7c-7eb0f0a8a1fa-7868fb40.md) |  |
 | [Bitglass - User Agent string has changed for user](../content/bitglass-bitglass-user-agent-string-has-changed-for-user-4dd61530-859f-49e7-bd27-a173cb1a4589-16f45a1a.md) |  |
 | [Bitglass - User login from new geo location](../content/bitglass-bitglass-user-login-from-new-geo-location-34401e66-9fe9-476b-a443-3a3f89e4f3b0-7cd9f088.md) |  |
+
+### Defender Custom Detections (10)
+
+**In solution [Bitglass](../solutions/bitglass.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Bitglass - Impossible travel distance](../content/bitglass-bitglass-impossible-travel-distance-xdr-cdb6e4a4-b9bd-4c30-94b9-ecce5a72d528-2c617037.md) |  |
+| [Bitglass - Login from new device](../content/bitglass-bitglass-login-from-new-device-xdr-bfca0251-1581-4185-906b-4805099e3216-ea224d30.md) |  |
+| [Bitglass - Multiple failed logins](../content/bitglass-bitglass-multiple-failed-logins-xdr-7c570bfc-9f20-490e-80e8-b898c7ce4bda-8e33d93a.md) |  |
+| [Bitglass - Multiple files shared with external entity](../content/bitglass-bitglass-multiple-files-shared-with-external-entity-xdr-09690f9b-33d1-4372-a6aa-eb7d3b3cdebc-dc6f015a.md) |  |
+| [Bitglass - New admin user](../content/bitglass-bitglass-new-admin-user-xdr-8c8602e6-315d-400f-9d1e-23bbdee1dbfe-4170a76f.md) |  |
+| [Bitglass - New risky user](../content/bitglass-bitglass-new-risky-user-xdr-a123668c-d907-41b9-bf3f-8cb4cd7b163a-fde43f89.md) |  |
+| [Bitglass - Suspicious file uploads](../content/bitglass-bitglass-suspicious-file-uploads-xdr-4b272e82-19f1-40d1-bfdf-74fbb6353e8b-cac91d69.md) |  |
+| [Bitglass - The SmartEdge endpoint agent was uninstalled](../content/bitglass-bitglass-the-smartedge-endpoint-agent-was-uninstalled-xdr-40f69a27-8c68-4c8c-bb7c-7eb0f0a8a1fa-c169e022.md) |  |
+| [Bitglass - User Agent string has changed for user](../content/bitglass-bitglass-user-agent-string-has-changed-for-user-xdr-4dd61530-859f-49e7-bd27-a173cb1a4589-51d1a408.md) |  |
+| [Bitglass - User login from new geo location](../content/bitglass-bitglass-user-login-from-new-geo-location-xdr-34401e66-9fe9-476b-a443-3a3f89e4f3b0-5e4d6f63.md) |  |
 
 ### Hunting Queries (10)
 
@@ -169,6 +186,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [Bitglass](../content/bitglass-bitglass-1a09746b.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [Bitglass](../solutions/bitglass.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Bitglass](../content/bitglass-bitglass-bb341c5b-d75a-5c11-9501-149ab66b9260-63d7a172.md) |  |
 
 ## Parsers Using This Table (1)
 

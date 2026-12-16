@@ -87,21 +87,28 @@ Official Microsoft Learn documentation for field/column information:
 - [AlertEvidence Schema Reference (Azure Monitor)](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/alertevidence)
 - [AlertEvidence Schema Reference (Defender XDR)](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-alertevidence-table)
 
-## Solutions (7)
+## Solutions (14)
 
 This table is used by the following solutions:
 
+- [Azure kubernetes Service](../solutions/azure-kubernetes-service.md)
 - [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md)
 - [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md)
 - [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md)
+- [Microsoft Defender for Cloud](../solutions/microsoft-defender-for-cloud.md)
+- [Microsoft Defender for Cloud Apps](../solutions/microsoft-defender-for-cloud-apps.md)
+- [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md)
+- [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md)
 - [NISTSP80053](../solutions/nistsp80053.md)
 - [Standalone Content](../solutions/standalone-content.md)
+- [ThreatAnalysis&Response](../solutions/threatanalysis&response.md)
 - [Vectra XDR](../solutions/vectra-xdr.md)
+- [Web Shells Threat Protection](../solutions/web-shells-threat-protection.md)
 - [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md)
 
 ---
 
-## Content Items Using This Table (27)
+## Content Items Using This Table (42)
 
 ### Analytic Rules (2)
 
@@ -116,6 +123,28 @@ This table is used by the following solutions:
 | Analytic Rule |
 |:-------------|
 | [Defender Alert Evidence](../content/vectra-xdr-defender-alert-evidence-8138863e-e55f-4f02-ac94-72796e203d27-c82db71e.md) |
+
+### Defender Custom Detections (5)
+
+**In solution [Microsoft Defender for Cloud Apps](../solutions/microsoft-defender-for-cloud-apps.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Linked Malicious Storage Artifacts](../content/microsoft-defender-for-cloud-apps-linked-malicious-storage-artifacts-xdr-b9e3b9f8-a406-4151-9891-e5ff1ddd8c1d-e45f5a72.md) |  |
+
+**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Insider Risk_High User Security Alert Correlations](../content/microsoftpurviewinsiderriskmanagement-insider-risk-high-user-security-alert-correlations-xdr-a4fb4255-f55b-4c24-b396-976ee075d406-ea1a4506.md) | `ServiceSource in "Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management"`<br>`ServiceSource !in "Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management"` |
+| [Insider Risk_High User Security Incidents Correlation](../content/microsoftpurviewinsiderriskmanagement-insider-risk-high-user-security-incidents-correlation-xdr-28a75d10-9b75-4192-9863-e452c3ad24db-2c337399.md) | `ServiceSource in "Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management"`<br>`ServiceSource !in "Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management"`<br>`Severity == "High"` |
+| [Insider Risk_Microsoft Purview Insider Risk Management Alert Observed](../content/microsoftpurviewinsiderriskmanagement-insider-risk-microsoft-purview-insider-risk-management-alert-o-xdr-69660e65-0e5c-4700-8b99-5caf59786606-4fb6b188.md) | `ServiceSource in "Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management"`<br>`ServiceSource !in "Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management"` |
+
+**In solution [Web Shells Threat Protection](../solutions/web-shells-threat-protection.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Malicious web application requests linked with Microsoft Defender for Endpoint (formerly Microsoft Defender ATP) alerts](../content/web-shells-threat-protection-malicious-web-application-requests-linked-with-microsoft-defender-for-e-xdr-fbfbf530-506b-49a4-81ad-4030885a195c-c6567603.md) |  |
 
 ### Hunting Queries (18)
 
@@ -137,11 +166,11 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [Automated Investigation Outcomes by Day](../content/github-only-automated-investigation-outcomes-by-day-e13d7b0c-1cfa-41dd-a5cf-45d598055cef-3d082410.md) | `ActionType == "Automated Remediation"` |
 | [Baseline Comparison](../content/github-only-baseline-comparison-4d17ae75-87e8-4272-9aec-16448b1430bc-6e7e6931.md) |  |
-| [Hunt for alerts correlated with Teams messages](../content/microsoft-defender-xdr-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-10902042.md) | `ActionType == "ChatCreated"` |
-| [Hunt for alerts correlated with Teams messages](../content/github-only-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-5cff556f.md) | `ActionType == "ChatCreated"` |
+| [Hunt for alerts correlated with Teams messages](../content/microsoft-defender-xdr-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-10902042.md) |  |
+| [Hunt for alerts correlated with Teams messages](../content/github-only-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-5cff556f.md) |  |
 | [Identify Microsoft Defender Antivirus detection related to EUROPIUM](../content/github-only-identify-microsoft-defender-antivirus-detection-related-to-europium-d02275d6-45ba-4ddc-be90-8fa260aebe55-44e9cbeb.md) |  |
-| [Identify acting user for reported phish](../content/microsoft-defender-xdr-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-c0081e9e.md) | `ActionType in "MoveToDeletedItems,MovedToDeletedItems"` |
-| [Identify acting user for reported phish](../content/github-only-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-a6696a99.md) | `ActionType in "MoveToDeletedItems,MovedToDeletedItems"` |
+| [Identify acting user for reported phish](../content/microsoft-defender-xdr-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-c0081e9e.md) |  |
+| [Identify acting user for reported phish](../content/github-only-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-a6696a99.md) |  |
 | [ImpersonatedUserFootprint](../content/github-only-impersonateduserfootprint-aeb65be9-7a40-409e-a227-56ebbcf33de4-ee8b7da4.md) | `ActionType == "LogonSuccess"`<br>`EntityType == "User"` |
 | [KNOTWEED-AV Detections](../content/github-only-knotweed-av-detections-24b0f252-08fd-4f70-b387-9015bea1b34c-89938558.md) |  |
 | [MDO daily detection summary report](../content/microsoft-defender-xdr-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-ce48d397.md) |  |
@@ -152,7 +181,7 @@ This table is used by the following solutions:
 | [URLClick details based on malicious URL click alert](../content/microsoft-defender-xdr-urlclick-details-based-on-malicious-url-click-alert-03e61096-20d0-46eb-b8e0-a507dd00a19f-7d8998d0.md) |  |
 | [URLClick details based on malicious URL click alert](../content/github-only-urlclick-details-based-on-malicious-url-click-alert-03e61096-20d0-46eb-b8e0-a507dd00a19f-8acf46eb.md) |  |
 
-### Workbooks (7)
+### Workbooks (8)
 
 **In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
 
@@ -178,6 +207,12 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [NISTSP80053](../content/nistsp80053-nistsp80053-1f654213.md) |  |
 
+**In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):**
+
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [DynamicThreatModeling&Response](../content/threatanalysis&response-dynamicthreatmodeling&response-54123c47.md) |  |
+
 **In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
 
 | Workbook | Selection Criteria |
@@ -191,6 +226,62 @@ This table is used by the following solutions:
 | [DoDZeroTrustWorkbook](../content/github-only-dodzerotrustworkbook-844294c8.md) |  |
 | [ZeroTrustStrategyWorkbook](../content/github-only-zerotruststrategyworkbook-cd80dc2b.md) |  |
 
+### Defender Workbooks (9)
+
+**In solution [Azure kubernetes Service](../solutions/azure-kubernetes-service.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Azure Kubernetes Service (AKS) Security](../content/azure-kubernetes-service-azure-kubernetes-service-aks-security-4aff05e1-468f-510c-b59c-bf92d239534b-998377bb.md) |  |
+
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
+
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
+
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType == "Automated Remediation"`
+
+| Content Item |
+|:-------------|
+| [Microsoft Defender for Office 365 Detections and Insights](../content/microsoft-defender-xdr-microsoft-defender-for-office-365-detections-and-insights-e39952df-ba60-50cf-80f6-76f7a2ebf57c-6e21dedc.md) |
+
+**In solution [Microsoft Defender for Cloud](../solutions/microsoft-defender-for-cloud.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Log4j Vulnerability Investigation](../content/microsoft-defender-for-cloud-log4j-vulnerability-investigation-75227e84-ede4-5ec9-8fef-019b27905590-79b0a718.md) |  |
+
+**In solution [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md):** `ActionType == "Automated Remediation"`
+
+| Content Item |
+|:-------------|
+| [Microsoft Defender for Office 365 Detections and Insights - ISOC](../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-detections-and-insights-isoc-55a394cc-f0af-55c1-8ff2-ec483e3e68a3-128f10ae.md) |
+
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |  |
+
+**In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Dynamic Threat Modeling Response](../content/threatanalysis&response-dynamic-threat-modeling-response-10651302-bb47-53a9-a6d8-ad6134d83582-5ac6388b.md) |  |
+
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
+
 ## Parsers Using This Table (1)
 
 ### ASIM Parsers (1)
@@ -199,30 +290,27 @@ This table is used by the following solutions:
 |:-------|:-------|:--------|:-------------------|
 | [ASimAlertEventMicrosoftDefenderXDR](../asim/asimalerteventmicrosoftdefenderxdr.md) | AlertEvent | Microsoft Defender XDR |  |
 
-## Selection Criteria Summary (7 criteria, 11 total references)
+## Selection Criteria Summary (7 criteria, 12 total references)
 
-References by type: 0 connectors, 11 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 12 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `ActionType == "Automated Remediation"` | - | 3 | - | - | **3** |
-| `ActionType == "ChatCreated"` | - | 2 | - | - | **2** |
-| `ActionType in "MoveToDeletedItems,MovedToDeletedItems"` | - | 2 | - | - | **2** |
+| `ActionType == "Automated Remediation"` | - | 5 | - | - | **5** |
+| `ServiceSource in "Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management"`<br>`ServiceSource !in "Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management"` | - | 2 | - | - | **2** |
 | `ActionType == "BrowserLaunchedToOpenUrl"`<br>`EntityType in "MailMessage,Url"`<br>`ServiceSource == "Microsoft Defender for Office 365"` | - | 1 | - | - | **1** |
 | `EntityType in "Device,User"` | - | 1 | - | - | **1** |
+| `ServiceSource in "Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management"`<br>`ServiceSource !in "Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management"`<br>`Severity == "High"` | - | 1 | - | - | **1** |
 | `ActionType == "BrowserLaunchedToOpenUrl"` | - | 1 | - | - | **1** |
 | `ActionType == "LogonSuccess"`<br>`EntityType == "User"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **11** | **0** | **0** | **11** |
+| **Total** | **0** | **12** | **0** | **0** | **12** |
 
 ### ActionType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Automated Remediation` | - | 3 | - | - | **3** |
+| `Automated Remediation` | - | 5 | - | - | **5** |
 | `BrowserLaunchedToOpenUrl` | - | 2 | - | - | **2** |
-| `ChatCreated` | - | 2 | - | - | **2** |
-| `MoveToDeletedItems` | - | 2 | - | - | **2** |
-| `MovedToDeletedItems` | - | 2 | - | - | **2** |
 | `LogonSuccess` | - | 1 | - | - | **1** |
 
 ### EntityType
@@ -238,7 +326,17 @@ References by type: 0 connectors, 11 content items, 0 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `Microsoft 365 Insider Risk Management` | - | 3 | - | - | **3** |
+| `Microsoft Purview Insider Risk Management` | - | 3 | - | - | **3** |
+| `!= Microsoft 365 Insider Risk Management` | - | 3 | - | - | **3** |
+| `!= Microsoft Purview Insider Risk Management` | - | 3 | - | - | **3** |
 | `Microsoft Defender for Office 365` | - | 1 | - | - | **1** |
+
+### Severity
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `High` | - | 1 | - | - | **1** |
 
 ---
 

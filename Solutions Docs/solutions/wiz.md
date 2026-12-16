@@ -56,9 +56,9 @@ This solution uses **9 table(s)**:
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
 | [`WizAuditLogsV2_CL`](../tables/wizauditlogsv2-cl.md) 🔶 | [Wiz](../connectors/wiz.md) | - |
-| [`WizAuditLogsV3_CL`](../tables/wizauditlogsv3-cl.md) | [Wiz for Microsoft Sentinel](../connectors/wizsentinel.md) | - |
+| [`WizAuditLogsV3_CL`](../tables/wizauditlogsv3-cl.md) | [Wiz for Microsoft Sentinel](../connectors/wizsentinel.md) | Workbooks |
 | [`WizAuditLogs_CL`](../tables/wizauditlogs-cl.md) 🔶 | [Wiz](../connectors/wiz.md) | - |
-| [`WizDetectionsV3_CL`](../tables/wizdetectionsv3-cl.md) | [Wiz for Microsoft Sentinel](../connectors/wizsentinel.md) | - |
+| [`WizDetectionsV3_CL`](../tables/wizdetectionsv3-cl.md) | [Wiz for Microsoft Sentinel](../connectors/wizsentinel.md) | Workbooks |
 | [`WizIssuesV2_CL`](../tables/wizissuesv2-cl.md) 🔶 | [Wiz](../connectors/wiz.md) | - |
 | [`WizIssuesV3_CL`](../tables/wizissuesv3-cl.md) | [Wiz for Microsoft Sentinel](../connectors/wizsentinel.md) | Workbooks |
 | [`WizIssues_CL`](../tables/wizissues-cl.md) 🔶 | [Wiz](../connectors/wiz.md) | - |
@@ -80,7 +80,7 @@ This solution includes **1 content item(s)**:
 
 | Name | Tables Used |
 |:-----|:------------|
-| [WizFindings](../content/wiz-wizfindings-78285767.md) | [`WizIssuesV3_CL`](../tables/wizissuesv3-cl.md) |
+| [WizFindings](../content/wiz-wizfindings-78285767.md) | [`WizAuditLogsV3_CL`](../tables/wizauditlogsv3-cl.md)<br>[`WizDetectionsV3_CL`](../tables/wizdetectionsv3-cl.md)<br>[`WizIssuesV3_CL`](../tables/wizissuesv3-cl.md) |
 
 ## Release Notes
 

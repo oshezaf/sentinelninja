@@ -56,24 +56,31 @@ This solution uses **5 table(s)**:
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
 | [`ASimNetworkSessionLogs`](../tables/asimnetworksessionlogs.md) | [Windows Firewall Events via AMA](../connectors/windowsfirewallama.md) | - |
-| [`Heartbeat`](../tables/heartbeat.md) | - | Workbooks |
-| [`SecurityEvent`](../tables/securityevent.md) | - | Workbooks |
-| [`SigninLogs`](../tables/signinlogs.md) | - | Workbooks |
-| [`WindowsFirewall`](../tables/windowsfirewall.md) | [Windows Firewall](../connectors/windowsfirewall.md) | Workbooks |
+| [`Heartbeat`](../tables/heartbeat.md) | - | Defender Workbook, Workbooks |
+| [`SecurityEvent`](../tables/securityevent.md) | - | Defender Workbook, Workbooks |
+| [`SigninLogs`](../tables/signinlogs.md) | - | Defender Workbook, Workbooks |
+| [`WindowsFirewall`](../tables/windowsfirewall.md) | [Windows Firewall](../connectors/windowsfirewall.md) | Defender Workbook, Workbooks |
 
 ## Content Items
 
-This solution includes **1 content item(s)**:
+This solution includes **2 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Workbooks | 1 |
+| Defender Workbook | 1 |
 
 ### Workbooks
 
 | Name | Tables Used |
 |:-----|:------------|
 | [WindowsFirewall](../content/windows-firewall-windowsfirewall-6cfebfa8.md) | [`Heartbeat`](../tables/heartbeat.md)<br>[`SecurityEvent`](../tables/securityevent.md)<br>[`SigninLogs`](../tables/signinlogs.md)<br>[`WindowsFirewall`](../tables/windowsfirewall.md) |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Windows Firewall](../content/windows-firewall-windows-firewall-80c9fb2b-e992-5547-a029-b7d28fd287b3-c3ec5aaa.md) | - | [`Heartbeat`](../tables/heartbeat.md) *(read)*<br>[`SecurityEvent`](../tables/securityevent.md) *(read)*<br>[`SigninLogs`](../tables/signinlogs.md) *(read)*<br>[`WindowsFirewall`](../tables/windowsfirewall.md) *(read)* |
 
 ## Release Notes
 

@@ -136,24 +136,24 @@
 <tbody>
 <tr>
   <td><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/awsguardduty.html"><code>AWSGuardDuty</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/gcpauditlogs.html"><code>GCPAuditLogs</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/signinlogs.html"><code>SigninLogs</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 </tbody>
 </table>
 <h3 id="internal-tables">Internal Tables</h3>
-<p>The following <strong>2 table(s)</strong> are used internally by this solution's content items:</p>
+<p>The following <strong>3 table(s)</strong> are used internally by this solution's content items:</p>
 <table>
 <thead>
 <tr>
@@ -163,17 +163,21 @@
 </thead>
 <tbody>
 <tr>
+  <td><a href="../tables/alertinfo.html"><code>AlertInfo</code></a></td>
+  <td>Custom Detection</td>
+</tr>
+<tr>
   <td><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>9 content item(s)</strong>:</p>
+<p>This solution includes <strong>18 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -184,6 +188,10 @@
 <tbody>
 <tr>
   <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">9</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom Detection</td>
   <td style="text-align:left">9</td>
 </tr>
 </tbody>
@@ -252,6 +260,63 @@
   <td style="text-align:left">Medium</td>
   <td style="text-align:left">PrivilegeEscalation</td>
   <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-password-spray-detection-xdr-1f40ed57-f54b-462f-906a-ac3a89cc90d4-9f8438e2.html">Cross-Cloud Password Spray detection</a></td>
+  <td style="text-align:left">'This detection focuses on identifying potential cross-cloud brute force / Password Spray attempts i...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-suspicious-compute-resource-creati-xdr-5c847e47-0a07-4c01-ab99-5817ad6cb11e-4b6cd784.html">Cross-Cloud Suspicious Compute resource creation in GCP</a></td>
+  <td style="text-align:left">'This detection identifies potential suspicious activity across multi-cloud environments by combinin...</td>
+  <td style="text-align:left"><a href="../tables/awsguardduty.html"><code>AWSGuardDuty</code></a> <em>(read)</em><br><a href="../tables/gcpauditlogs.html"><code>GCPAuditLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-suspicious-user-activity-observed--xdr-58e306fe-1c49-4b8f-9b0e-15f25e8f0cd7-2db7ae55.html">Cross-Cloud Suspicious user activity observed in GCP Environment</a></td>
+  <td style="text-align:left">'This detection query aims to correlate potentially suspicious user activities logged in Google Clou...</td>
+  <td style="text-align:left"><a href="../tables/gcpauditlogs.html"><code>GCPAuditLogs</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/multi-cloud-attack-coverage-essentials-resource-abuse-cross-cloud-unauthorized-credential-access-det-xdr-122fbc6a-57ab-4aa7-b9a9-51ac4970cac1-4005f77f.html">Cross-Cloud Unauthorized Credential Access Detection From AWS RDS Login</a></td>
+  <td style="text-align:left">'This detection correlates AWS GuardDuty Credential Access alerts related to Amazon Relational Datab...</td>
+  <td style="text-align:left"><a href="../tables/awsguardduty.html"><code>AWSGuardDuty</code></a> <em>(read)</em><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/multi-cloud-attack-coverage-essentials-resource-abuse-high-risk-cross-cloud-user-impersonation-xdr-f4a28082-2808-4783-9736-33c1ae117475-285e0256.html">High-Risk Cross-Cloud User Impersonation</a></td>
+  <td style="text-align:left">'This detection focuses on identifying high-risk cross-cloud activities and sign-in anomalies that m...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/multi-cloud-attack-coverage-essentials-resource-abuse-successful-aws-console-login-from-ip-address-o-xdr-188db479-d50a-4a9c-a041-644bae347d1f-99ebcf3c.html">Successful AWS Console Login from IP Address Observed Conducting Password Spray</a></td>
+  <td style="text-align:left">'This query aims to detect instances of successful AWS console login events followed by multiple fai...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a> <em>(read)</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/multi-cloud-attack-coverage-essentials-resource-abuse-suspicious-aws-console-logins-by-credential-ac-xdr-b51fe620-62ad-4ed2-9d40-5c97c0a8231f-30595d8f.html">Suspicious AWS console logins by credential access alerts</a></td>
+  <td style="text-align:left">'This query aims to detect instances of successful AWS console logins that align with high-severity ...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a> <em>(read)</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/multi-cloud-attack-coverage-essentials-resource-abuse-unauthorized-user-access-across-aws-and-azure-xdr-60f31001-018a-42bf-8045-a92e1f361b7b-343efaa3.html">Unauthorized user access across AWS and Azure</a></td>
+  <td style="text-align:left">'This detection compiles and correlates unauthorized user access alerts originating from AWS GuardDu...</td>
+  <td style="text-align:left"><a href="../tables/awsguardduty.html"><code>AWSGuardDuty</code></a> <em>(read)</em><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/multi-cloud-attack-coverage-essentials-resource-abuse-user-impersonation-by-identity-protection-aler-xdr-11c3d541-5fa5-49df-8218-d1c98584473b-f894383e.html">User impersonation by Identity Protection alerts</a></td>
+  <td style="text-align:left">'This detection focuses on identifying user-related events involving IAM roles, groups, user access,...</td>
+  <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/alertinfo.html"><code>AlertInfo</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

@@ -171,51 +171,51 @@
 <tbody>
 <tr>
   <td><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/deviceevents.html"><code>DeviceEvents</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/devicefileevents.html"><code>DeviceFileEvents</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/deviceinfo.html"><code>DeviceInfo</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/dnsevents.html"><code>DnsEvents</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/event.html"><code>Event</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/securityevent.html"><code>SecurityEvent</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 <tr>
   <td><a href="../tables/vmconnection.html"><code>VMConnection</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 </tbody>
 </table>
@@ -231,12 +231,12 @@
 <tbody>
 <tr>
   <td><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
-  <td>Analytics</td>
+  <td>Analytics, Custom Detection</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>3 content item(s)</strong>:</p>
+<p>This solution includes <strong>6 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -247,6 +247,10 @@
 <tbody>
 <tr>
   <td style="text-align:left">Analytic Rules</td>
+  <td style="text-align:left">3</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom Detection</td>
   <td style="text-align:left">3</td>
 </tr>
 </tbody>
@@ -279,6 +283,33 @@
   <td style="text-align:left">High</td>
   <td style="text-align:left">Persistence</td>
   <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a><br><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a><br><a href="../tables/deviceevents.html"><code>DeviceEvents</code></a><br><a href="../tables/devicefileevents.html"><code>DeviceFileEvents</code></a><br><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a><br><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a><br><a href="../tables/dnsevents.html"><code>DnsEvents</code></a><br><a href="../tables/event.html"><code>Event</code></a><br><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a><br><a href="../tables/vmconnection.html"><code>VMConnection</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/zinc-open-source-av-detections-related-to-zinc-actors-xdr-3705158d-e008-49c9-92dd-e538e1549090-18a7e63d.html">AV detections related to Zinc actors</a></td>
+  <td style="text-align:left">'This query looks for Microsoft Defender AV detections related to Zinc threat actor. In Microsoft Se...</td>
+  <td style="text-align:left"><a href="../tables/deviceinfo.html"><code>DeviceInfo</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/zinc-open-source-zinc-actor-iocs-files-october-2022-xdr-9a7f6651-801b-491c-a548-8b454b356eaa-27ea97c7.html">Zinc Actor IOCs files - October 2022</a></td>
+  <td style="text-align:left">'Identifies a match across filename and commandline IOC's related to an actor tracked by Microsoft a...</td>
+  <td style="text-align:left"><a href="../tables/deviceevents.html"><code>DeviceEvents</code></a> <em>(read)</em><br><a href="../tables/devicefileevents.html"><code>DeviceFileEvents</code></a> <em>(read)</em><br><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a> <em>(read)</em><br><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a> <em>(read)</em><br><a href="../tables/event.html"><code>Event</code></a> <em>(read)</em><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/zinc-open-source-%5Bdeprecated%5D-zinc-actor-iocs-domains-hashes-ips-and-useragent-october-2022-xdr-95543d6d-f00d-4193-a63f-4edeefb7ec36-12104365.html">[Deprecated] - Zinc Actor IOCs domains hashes IPs and useragent - October 2022</a></td>
+  <td style="text-align:left">'Use Microsoft's up-to-date Threat Intelligence solution from the Content Hub to replace the depreca...</td>
+  <td style="text-align:left"><a href="../tables/azurediagnostics.html"><code>AzureDiagnostics</code></a> <em>(read)</em><br><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a> <em>(read)</em><br><a href="../tables/deviceevents.html"><code>DeviceEvents</code></a> <em>(read)</em><br><a href="../tables/devicefileevents.html"><code>DeviceFileEvents</code></a> <em>(read)</em><br><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a> <em>(read)</em><br><a href="../tables/deviceprocessevents.html"><code>DeviceProcessEvents</code></a> <em>(read)</em><br><a href="../tables/dnsevents.html"><code>DnsEvents</code></a> <em>(read)</em><br><a href="../tables/event.html"><code>Event</code></a> <em>(read)</em><br><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a> <em>(read)</em><br><a href="../tables/vmconnection.html"><code>VMConnection</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

@@ -61,11 +61,11 @@ The following **1 table(s)** are used internally by this solution's content item
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics |
+| [`SecurityAlert`](../tables/securityalert.md) | - | Analytics, Custom Detection |
 
 ## Content Items
 
-This solution includes **27 content item(s)**:
+This solution includes **28 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
@@ -73,12 +73,19 @@ This solution includes **27 content item(s)**:
 | Hunting Queries | 2 |
 | Parsers | 2 |
 | Analytic Rules | 1 |
+| Custom Detection | 1 |
 
 ### Analytic Rules
 
 | Name | Severity | Tactics | Tables Used |
 |:-----|:---------|:--------|:------------|
 | [Aqua Blizzard AV hits - Feb 2022](../content/microsoftdefenderforendpoint-aqua-blizzard-av-hits-feb-2022-18dbdc22-b69f-4109-9e39-723d9465f45f-f3ce8313.md) | High | Persistence | *Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Aqua Blizzard AV hits - Feb 2022](../content/microsoftdefenderforendpoint-aqua-blizzard-av-hits-feb-2022-xdr-18dbdc22-b69f-4109-9e39-723d9465f45f-dcca69b1.md) | 'Identifies a match in the Security Alert table for MDATP hits related to the Aqua Blizzard actor' | *Internal use:*<br>[`SecurityAlert`](../tables/securityalert.md) *(read)* |
 
 ### Hunting Queries
 

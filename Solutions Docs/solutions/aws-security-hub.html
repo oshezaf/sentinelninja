@@ -99,31 +99,51 @@
 <tr>
   <td><a href="../tables/awssecurityhubfindings.html"><code>AWSSecurityHubFindings</code></a></td>
   <td><a href="../connectors/awssecurityhubfindingsccpdefinition.html">AWS Security Hub Findings (via Codeless Connector Framework)</a></td>
-  <td>Analytics, Hunting, Workbooks</td>
+  <td>Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>12 content item(s)</strong>:</p>
+<p>This solution includes <strong>21 content item(s)</strong> (20 in solution, 1 discovered 🔍):</p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Content Type</th>
-  <th style="text-align:left">Count</th>
+  <th style="text-align:right">Total</th>
+  <th style="text-align:right">In Solution</th>
+  <th style="text-align:right">Discovered</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left">Analytic Rules</td>
-  <td style="text-align:left">8</td>
+  <td style="text-align:right">8</td>
+  <td style="text-align:right">8</td>
+  <td style="text-align:right">-</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:right">8</td>
+  <td style="text-align:right">8</td>
+  <td style="text-align:right">-</td>
 </tr>
 <tr>
   <td style="text-align:left">Hunting Queries</td>
-  <td style="text-align:left">3</td>
+  <td style="text-align:right">3</td>
+  <td style="text-align:right">3</td>
+  <td style="text-align:right">-</td>
 </tr>
 <tr>
   <td style="text-align:left">Workbooks</td>
-  <td style="text-align:left">1</td>
+  <td style="text-align:right">1</td>
+  <td style="text-align:right">1</td>
+  <td style="text-align:right">-</td>
+</tr>
+<tr>
+  <td style="text-align:left">Defender Workbook</td>
+  <td style="text-align:right">1</td>
+  <td style="text-align:right">0</td>
+  <td style="text-align:right">1</td>
 </tr>
 </tbody>
 </table>
@@ -188,6 +208,58 @@
 </tr>
 </tbody>
 </table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/aws-security-hub-aws-security-hub-detect-cloudtrail-trails-lacking-kms-encryption-xdr-9c2f6c3b-7fd8-4c5a-9d9d-3c4f9e6a7b21-9c6c8dfb.html">AWS Security Hub - Detect CloudTrail trails lacking KMS encryption</a></td>
+  <td style="text-align:left">This query detects AWS CloudTrail trails that are not configured to use server-side encryption with ...</td>
+  <td style="text-align:left"><a href="../tables/awssecurityhubfindings.html"><code>AWSSecurityHubFindings</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/aws-security-hub-aws-security-hub-detect-ec2-security-groups-allowing-unrestricted-high-risk-ports-xdr-d2b6fa0f-6a4c-4c48-8c64-5e2e1ac4e7b9-8a72d0f0.html">AWS Security Hub - Detect EC2 Security groups allowing unrestricted high-risk ports</a></td>
+  <td style="text-align:left">This query detects EC2 Security Groups that allow unrestricted (0.0.0.0/0 or ::/0) ingress to high-r...</td>
+  <td style="text-align:left"><a href="../tables/awssecurityhubfindings.html"><code>AWSSecurityHubFindings</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/aws-security-hub-aws-security-hub-detect-iam-policies-allowing-full-administrative-privileges-xdr-de1f71d2-d127-439d-a8a2-e64d3187298a-b42d31de.html">AWS Security Hub - Detect IAM Policies allowing full administrative privileges</a></td>
+  <td style="text-align:left">This query detects AWS IAM policies that allow full administrative (&quot;*&quot;) privileges in violation of ...</td>
+  <td style="text-align:left"><a href="../tables/awssecurityhubfindings.html"><code>AWSSecurityHubFindings</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/aws-security-hub-aws-security-hub-detect-iam-root-user-access-key-existence-xdr-171cbece-be87-4467-8754-63d82b3d3dfb-9b3538f9.html">AWS Security Hub - Detect IAM root user Access Key existence</a></td>
+  <td style="text-align:left">This query detects AWS Security Hub control IAM.4 findings indicating that an AWS account root user ...</td>
+  <td style="text-align:left"><a href="../tables/awssecurityhubfindings.html"><code>AWSSecurityHubFindings</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/aws-security-hub-aws-security-hub-detect-sqs-queue-lacking-encryption-at-rest-xdr-7b8c5e2d-6f1c-4a1f-9e2a-3c5f7a8b9c10-793146f6.html">AWS Security Hub - Detect SQS Queue lacking encryption at rest</a></td>
+  <td style="text-align:left">This query detects Amazon SQS queues without server-side encryption at rest enabled, using AWS Secur...</td>
+  <td style="text-align:left"><a href="../tables/awssecurityhubfindings.html"><code>AWSSecurityHubFindings</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/aws-security-hub-aws-security-hub-detect-sqs-queue-policy-allowing-public-access-xdr-4f0f3c2a-8d44-43f8-9d9a-5b1e0d5f2c11-55eb36cf.html">AWS Security Hub - Detect SQS Queue policy allowing public access</a></td>
+  <td style="text-align:left">This query detects Amazon SQS queues with access policies that allow public (unauthenticated or cros...</td>
+  <td style="text-align:left"><a href="../tables/awssecurityhubfindings.html"><code>AWSSecurityHubFindings</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/aws-security-hub-aws-security-hub-detect-ssm-documents-public-sharing-enabled-xdr-0aa20f8c-b8e4-4a34-a5b8-8b2d9dd7d1c2-4b8202d4.html">AWS Security Hub - Detect SSM documents public sharing enabled</a></td>
+  <td style="text-align:left">This query detects AWS accounts where public sharing is enabled, using AWS Security Hub control SSM....</td>
+  <td style="text-align:left"><a href="../tables/awssecurityhubfindings.html"><code>AWSSecurityHubFindings</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/aws-security-hub-aws-security-hub-detect-root-user-lacking-mfa-xdr-6b3b9b1d-0d5d-4d4a-9f0f-8d1e2c7a5f44-8d30b576.html">AWS Security Hub - Detect root user lacking MFA</a></td>
+  <td style="text-align:left">This query detects AWS accounts where the root user does not have multi-factor authentication (MFA) ...</td>
+  <td style="text-align:left"><a href="../tables/awssecurityhubfindings.html"><code>AWSSecurityHubFindings</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
 <h3 id="hunting-queries">Hunting Queries</h3>
 <table>
 <thead>
@@ -230,6 +302,26 @@
 </tr>
 </tbody>
 </table>
+<h3 id="defender-workbook">Defender Workbook</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/aws-security-hub-aws-security-hub-compliance-workbook-6a45db48-7a49-58eb-9128-2e089477d21f-ab595a40.html">AWS Security Hub Compliance Workbook</a> ⚠️</td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/awssecurityhubfindings.html"><code>AWSSecurityHubFindings</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>⚠️ Items marked with ⚠️ are not listed in the Solution JSON file. They were discovered by scanning the solution folder and may be legacy items, under development, or excluded from the official solution package.</p>
+</blockquote>
 <h2 id="release-notes">Release Notes</h2>
 <table>
 <thead>

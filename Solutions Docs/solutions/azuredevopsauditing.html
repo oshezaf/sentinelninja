@@ -103,7 +103,7 @@
 <tr>
   <td><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a></td>
   <td>-</td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 </tbody>
 </table>
@@ -121,12 +121,12 @@
 <tr>
   <td><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
   <td>-</td>
-  <td>Analytics, Hunting</td>
+  <td>Analytics, Custom Detection, Hunting</td>
 </tr>
 </tbody>
 </table>
 <h2 id="content-items">Content Items</h2>
-<p>This solution includes <strong>37 content item(s)</strong>:</p>
+<p>This solution includes <strong>55 content item(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -138,6 +138,10 @@
 <tr>
   <td style="text-align:left">Analytic Rules</td>
   <td style="text-align:left">19</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom Detection</td>
+  <td style="text-align:left">18</td>
 </tr>
 <tr>
   <td style="text-align:left">Hunting Queries</td>
@@ -273,6 +277,108 @@
   <td style="text-align:left">Medium</td>
   <td style="text-align:left">InitialAccess</td>
   <td style="text-align:left"><a href="../tables/adoauditlogs-cl.html"><code>ADOAuditLogs_CL</code></a><br><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="custom-detection">Custom Detection</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-administrator-group-monitoring-xdr-89e6adbd-612c-4fbe-bc3d-32f81baf3b6c-4cae6074.html">Azure DevOps Administrator Group Monitoring</a></td>
+  <td style="text-align:left">'This detection monitors for additions to projects or project collection administration groups in an...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-agent-pool-created-then-deleted-xdr-acfdee3f-b794-404a-aeba-ef6a1fa08ad1-2f3e1995.html">Azure DevOps Agent Pool Created Then Deleted</a></td>
+  <td style="text-align:left">'As well as adding build agents to an existing pool to execute malicious activity within a pipeline,...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-audit-detection-for-known-malicious-tooling-xdr-bc71cf84-c02c-4c0a-a64c-306d84f9ff89-0bd94887.html">Azure DevOps Audit Detection for known malicious tooling</a></td>
+  <td style="text-align:left">'Azure DevOps has been targeted over the years with a handful of toolkits. This detection will look ...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-audit-stream-disabled-xdr-4e8238bd-ff4f-4126-a9f6-09b3b6801b3d-d0d6d67d.html">Azure DevOps Audit Stream Disabled</a></td>
+  <td style="text-align:left">'Azure DevOps allow for audit logs to be streamed to external storage solutions such as SIEM solutio...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-build-variable-modified-by-new-user-xdr-3b9a44d7-c651-45ed-816c-eae583a6f2f1-d800f2e3.html">Azure DevOps Build Variable Modified by New User</a></td>
+  <td style="text-align:left">'Variables can be configured and used at any stage of the build process in Azure DevOps to inject va...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-new-extension-added-xdr-bf07ca9c-e408-443a-8939-6860a45a929e-27f1d7e0.html">Azure DevOps New Extension Added</a></td>
+  <td style="text-align:left">'Extensions add additional features to Azure DevOps. An attacker could use a malicious extension to ...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-pat-used-with-browser-xdr-5f0d80db-3415-4265-9d52-8466b7372e3a-e85ec16c.html">Azure DevOps PAT used with Browser</a></td>
+  <td style="text-align:left">'Personal Access Tokens (PATs) are used as an alternate password to authenticate into Azure DevOps. ...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-personal-access-token-pat-misuse-xdr-ac891683-53c3-4f86-86b4-c361708e2b2b-c618aa26.html">Azure DevOps Personal Access Token (PAT) misuse</a></td>
+  <td style="text-align:left">'This Alert detects whenever a PAT is used in ways that PATs are not normally used. May require an a...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-pipeline-created-and-deleted-on-the-same-day-xdr-17f23fbe-bb73-4324-8ecf-a18545a5dc26-c0aef878.html">Azure DevOps Pipeline Created and Deleted on the Same Day</a></td>
+  <td style="text-align:left">'An attacker with access to Azure DevOps could create a pipeline to inject artifacts used by other p...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-pipeline-modified-by-a-new-user-xdr-155e9134-d5ad-4a6f-88f3-99c220040b66-1f0a82ae.html">Azure DevOps Pipeline modified by a new user</a></td>
+  <td style="text-align:left">'There are several potential pipeline steps that could be modified by an attacker to inject maliciou...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-pull-request-policy-bypassing-historic-allow-list-xdr-4d8de9e6-263e-4845-8618-cd23a4f58b70-f37987ff.html">Azure DevOps Pull Request Policy Bypassing - Historic allow list</a></td>
+  <td style="text-align:left">'This detection builds an allow list of historic PR policy bypasses and compares to recent history, ...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-retention-reduced-xdr-71d374e0-1cf8-4e50-aecd-ab6c519795c2-9963e258.html">Azure DevOps Retention Reduced</a></td>
+  <td style="text-align:left">'AzureDevOps retains items such as run records and produced artifacts for a configurable amount of t...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-service-connection-abuse-xdr-d564ff12-8f53-41b8-8649-44f76b37b99f-55bda165.html">Azure DevOps Service Connection Abuse</a></td>
+  <td style="text-align:left">'Flags builds/releases that use a large number of service connections if they aren't manually in the...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-service-connection-addition-abuse-historic-allow-list-xdr-5efb0cfd-063d-417a-803b-562eae5b0301-b137121c.html">Azure DevOps Service Connection Addition/Abuse - Historic allow list</a></td>
+  <td style="text-align:left">'This detection builds an allow list of historic service connection use by Builds and Releases and c...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-azure-devops-variable-secret-not-secured-xdr-4ca74dc0-8352-4ac5-893c-73571cc78331-7b719211.html">Azure DevOps Variable Secret Not Secured</a></td>
+  <td style="text-align:left">'Credentials used in the build process may be stored as Azure DevOps variables. To secure these vari...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-external-upstream-source-added-to-azure-devops-feed-xdr-adc32a33-1cd6-46f5-8801-e3ed8337885f-c1999fe8.html">External Upstream Source Added to Azure DevOps Feed</a></td>
+  <td style="text-align:left">'The detection looks for new external sources added to an Azure DevOps feed. An allow list can be cu...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-new-agent-added-to-pool-by-new-user-or-added-to-a-new-os-type-xdr-4ce177b3-56b1-4f0e-b83e-27eed4cb0b16-33f247d8.html">New Agent Added to Pool by New User or Added to a New OS Type</a></td>
+  <td style="text-align:left">'As seen in attacks such as SolarWinds attackers can look to subvert a build process by controlling ...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../content/azuredevopsauditing-new-pa,-pca,-or-pcas-added-to-azure-devops-xdr-35ce9aff-1708-45b8-a295-5e9a307f5f17-e270fcf7.html">New PA, PCA, or PCAS added to Azure DevOps</a></td>
+  <td style="text-align:left">'In order for an attacker to be able to conduct many potential attacks against Azure DevOps they wil...</td>
+  <td style="text-align:left"><a href="../tables/azuredevopsauditing.html"><code>AzureDevOpsAuditing</code></a> <em>(read)</em></td>
 </tr>
 </tbody>
 </table>

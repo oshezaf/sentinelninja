@@ -19,7 +19,7 @@
 <p>Tables in Microsoft Sentinel store the security data ingested by data connectors and referenced by content items such as analytics rules and hunting queries. Each table represents a specific data type (such as sign-in logs, network traffic, or security events) and follows a defined schema with columns for relevant attributes.</p>
 <p><strong>Browse:</strong> <a href="../index.html">🏠</a> · <a href="../index.html#solutions">Solutions</a> · <a href="../index.html#connectors">Connectors</a> · <a href="../index.html#connectors">Methods</a> · <strong>Tables</strong> · <a href="../index.html#content">Content</a> · <a href="../index.html#parsers">Parsers</a> · <a href="../index.html#asim">ASIM Parsers</a> · <a href="../index.html#asim">ASIM Products</a> · <a href="logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="statistics.html">📊</a></p>
 <hr />
-<p><strong>2571 tables</strong> documented (1320 ingested by connectors, 289 referenced by content only). See <a href="statistics.html">📊 Statistics</a> for detailed breakdowns.</p>
+<p><strong>2572 tables</strong> documented (1321 ingested by connectors, 291 referenced by content only). See <a href="statistics.html">📊 Statistics</a> for detailed breakdowns.</p>
 <p>The <strong>Discovered Via</strong> column shows how each table was identified. When a table appears in multiple sources, the highest-priority source is shown:</p>
 <ol>
 <li><strong>Connector</strong> — the table is ingested by a data connector</li>
@@ -161,14 +161,14 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/aadmanagedidentitysigninlogs.html">4</a></td>
   <td style="text-align:center"><a href="tables/aadmanagedidentitysigninlogs.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/aadnoninteractiveusersigninlogs.html">AADNonInteractiveUserSignInLogs</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/aadnoninteractiveusersigninlogs.html">16</a></td>
   <td style="text-align:center"><a href="tables/aadnoninteractiveusersigninlogs.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/aadprovisioninglogs.html">AADProvisioningLogs</a> 📖</td>
@@ -210,7 +210,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/aadserviceprincipalsigninlogs.html">7</a></td>
   <td style="text-align:center"><a href="tables/aadserviceprincipalsigninlogs.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/aadsignineventsbeta.html">AADSignInEventsBeta</a> 📖</td>
@@ -238,7 +238,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/aaduserriskevents.html">7</a></td>
   <td style="text-align:center"><a href="tables/aaduserriskevents.html">1</a></td>
-  <td style="text-align:left">Hunting, Workbooks</td>
+  <td style="text-align:left">Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/abapauditlog.html">ABAPAuditLog</a> 📖</td>
@@ -707,7 +707,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/adfssigninlogs.html">2</a></td>
   <td style="text-align:center"><a href="tables/adfssigninlogs.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/adfssisintegrationruntimelogs.html">ADFSSISIntegrationRuntimeLogs</a> 📖</td>
@@ -1120,14 +1120,14 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/agwaccesslogs.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics</td>
+  <td style="text-align:left">Analytics, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/agwfirewalllogs.html">AGWFirewallLogs</a> 📖</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/agwfirewalllogs.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics</td>
+  <td style="text-align:left">Analytics, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/agwperformancelogs.html">AGWPerformanceLogs</a> 📖</td>
@@ -1286,9 +1286,9 @@
 <tr>
   <td><a href="tables/alertevidence.html">AlertEvidence</a> 📖</td>
   <td style="text-align:left">Content</td>
-  <td style="text-align:center"><a href="tables/alertevidence.html">7</a></td>
+  <td style="text-align:center"><a href="tables/alertevidence.html">14</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/alerthistory.html">AlertHistory</a> 📖</td>
@@ -1300,9 +1300,9 @@
 <tr>
   <td><a href="tables/alertinfo.html">AlertInfo</a> 📖</td>
   <td style="text-align:left">Content</td>
-  <td style="text-align:center"><a href="tables/alertinfo.html">1</a></td>
+  <td style="text-align:center"><a href="tables/alertinfo.html">13</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/alerts-data-cl.html">Alerts_data_CL</a> 📖</td>
@@ -1419,9 +1419,9 @@
 <tr>
   <td><a href="tables/alsidforadlog-cl.html">AlsidForADLog_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/alsidforadlog-cl.html">3</a></td>
-  <td style="text-align:center"><a href="tables/alsidforadlog-cl.html">3</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:center"><a href="tables/alsidforadlog-cl.html">1</a></td>
+  <td style="text-align:center"><a href="tables/alsidforadlog-cl.html">1</a></td>
+  <td style="text-align:left">-</td>
 </tr>
 <tr>
   <td><a href="tables/amahealth.html">AMAHealth</a> 📖</td>
@@ -1643,9 +1643,9 @@
 <tr>
   <td><a href="tables/anomalies.html">Anomalies</a> 📖</td>
   <td style="text-align:left">Content</td>
-  <td style="text-align:center"><a href="tables/anomalies.html">11</a></td>
+  <td style="text-align:center"><a href="tables/anomalies.html">9</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/anvilogic-alerts-cl.html">Anvilogic_Alerts_CL</a> 📖</td>
@@ -1680,7 +1680,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/apachehttpserver-cl.html">2</a></td>
   <td style="text-align:center"><a href="tables/apachehttpserver-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/apifirewall-log-1-cl.html">apifirewall_log_1_CL</a> 📖 🔶</td>
@@ -1880,10 +1880,10 @@
 </tr>
 <tr>
   <td><a href="tables/apprequests.html">AppRequests</a> 📖</td>
-  <td style="text-align:left">Docs</td>
+  <td style="text-align:left">Content</td>
+  <td style="text-align:center"><a href="tables/apprequests.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:left">-</td>
+  <td style="text-align:left">Workbooks</td>
 </tr>
 <tr>
   <td><a href="tables/appserviceantivirusscanauditlogs.html">AppServiceAntivirusScanAuditLogs</a> 📖</td>
@@ -1939,7 +1939,7 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/appservicehttplogs.html">2</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/appserviceipsecauditlogs.html">AppServiceIPSecAuditLogs</a> 📖</td>
@@ -2086,7 +2086,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/asimauditeventlogs.html">6</a></td>
   <td style="text-align:center"><a href="tables/asimauditeventlogs.html">4</a></td>
-  <td style="text-align:left">Analytics</td>
+  <td style="text-align:left">Analytics, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/asimauthenticationeventlogs.html">ASimAuthenticationEventLogs</a> 📖</td>
@@ -2112,9 +2112,9 @@
 <tr>
   <td><a href="tables/asimdnsactivitylogs.html">ASimDnsActivityLogs</a> 📖 ➕</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/asimdnsactivitylogs.html">5</a></td>
+  <td style="text-align:center"><a href="tables/asimdnsactivitylogs.html">7</a></td>
   <td style="text-align:center"><a href="tables/asimdnsactivitylogs.html">4</a></td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/asimemaileventlogs.html">ASimEmailEventLogs</a> 📖</td>
@@ -2140,9 +2140,9 @@
 <tr>
   <td><a href="tables/asimnetworksessionlogs.html">ASimNetworkSessionLogs</a> 📖</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/asimnetworksessionlogs.html">8</a></td>
+  <td style="text-align:center"><a href="tables/asimnetworksessionlogs.html">9</a></td>
   <td style="text-align:center"><a href="tables/asimnetworksessionlogs.html">6</a></td>
-  <td style="text-align:left">Hunting, Workbooks</td>
+  <td style="text-align:left">Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/asimprocesseventlogs.html">ASimProcessEventLogs</a> 📖</td>
@@ -2189,9 +2189,9 @@
 <tr>
   <td><a href="tables/asimwebsessionlogs.html">ASimWebSessionLogs</a> 📖</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/asimwebsessionlogs.html">4</a></td>
+  <td style="text-align:center"><a href="tables/asimwebsessionlogs.html">6</a></td>
   <td style="text-align:center"><a href="tables/asimwebsessionlogs.html">3</a></td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/asrjobs.html">ASRJobs</a> 📖</td>
@@ -2310,7 +2310,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/auditlogs.html">23</a></td>
   <td style="text-align:center"><a href="tables/auditlogs.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/audits-data-cl.html">Audits_Data_CL</a> 📖 🔶</td>
@@ -2436,7 +2436,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/awareness-performance-details-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/awareness-performance-details-cl.html">1</a></td>
-  <td style="text-align:left">-</td>
+  <td style="text-align:left">Workbooks</td>
 </tr>
 <tr>
   <td><a href="tables/awareness-safescore-details-cl.html">Awareness_SafeScore_Details_CL</a> 📖</td>
@@ -2490,9 +2490,9 @@
 <tr>
   <td><a href="tables/awscloudtrail.html">AWSCloudTrail</a> 📖</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/awscloudtrail.html">15</a></td>
+  <td style="text-align:center"><a href="tables/awscloudtrail.html">16</a></td>
   <td style="text-align:center"><a href="tables/awscloudtrail.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/awscloudwatch.html">AWSCloudWatch</a> 📖</td>
@@ -2548,7 +2548,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/awsguardduty.html">3</a></td>
   <td style="text-align:center"><a href="tables/awsguardduty.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/awsnetworkfirewall-alertlog-cl.html">AWSNetworkFirewall_AlertLog_CL</a> 📖</td>
@@ -2632,14 +2632,14 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/awssecurityhubfindings.html">1</a></td>
   <td style="text-align:center"><a href="tables/awssecurityhubfindings.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/awsvpcflow.html">AWSVPCFlow</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/awsvpcflow.html">6</a></td>
   <td style="text-align:center"><a href="tables/awsvpcflow.html">2</a></td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/awswaf.html">AWSWAF</a> 📖</td>
@@ -2653,7 +2653,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/azfwapplicationrule.html">3</a></td>
   <td style="text-align:center"><a href="tables/azfwapplicationrule.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/azfwapplicationruleaggregation.html">AZFWApplicationRuleAggregation</a> 📖</td>
@@ -2674,7 +2674,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/azfwdnsquery.html">2</a></td>
   <td style="text-align:center"><a href="tables/azfwdnsquery.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/azfwfatflow.html">AZFWFatFlow</a> 📖</td>
@@ -2688,14 +2688,14 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/azfwflowtrace.html">1</a></td>
   <td style="text-align:center"><a href="tables/azfwflowtrace.html">1</a></td>
-  <td style="text-align:left">Analytics</td>
+  <td style="text-align:left">Analytics, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/azfwidpssignature.html">AZFWIdpsSignature</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/azfwidpssignature.html">1</a></td>
   <td style="text-align:center"><a href="tables/azfwidpssignature.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/azfwinternalfqdnresolutionfailure.html">AZFWInternalFqdnResolutionFailure</a> 📖</td>
@@ -2709,7 +2709,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/azfwnatrule.html">1</a></td>
   <td style="text-align:center"><a href="tables/azfwnatrule.html">1</a></td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/azfwnatruleaggregation.html">AZFWNatRuleAggregation</a> 📖</td>
@@ -2723,7 +2723,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/azfwnetworkrule.html">3</a></td>
   <td style="text-align:center"><a href="tables/azfwnetworkrule.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/azfwnetworkruleaggregation.html">AZFWNetworkRuleAggregation</a> 📖</td>
@@ -2737,7 +2737,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/azfwthreatintel.html">1</a></td>
   <td style="text-align:center"><a href="tables/azfwthreatintel.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/azkvauditlogs.html">AZKVAuditLogs</a> 📖</td>
@@ -2835,7 +2835,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/azureactivity.html">21</a></td>
   <td style="text-align:center"><a href="tables/azureactivity.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/azureassessmentrecommendation.html">AzureAssessmentRecommendation</a> 📖</td>
@@ -2863,21 +2863,21 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/azuredevopsauditing.html">2</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/azuredevopsauditing-cl.html">AzureDevOpsAuditing_CL</a></td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/azuredevopsauditing-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/azurediagnostics.html">AzureDiagnostics</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/azurediagnostics.html">37</a></td>
+  <td style="text-align:center"><a href="tables/azurediagnostics.html">38</a></td>
   <td style="text-align:center"><a href="tables/azurediagnostics.html">14</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/azureloadtestingoperation.html">AzureLoadTestingOperation</a> 📖</td>
@@ -2889,9 +2889,9 @@
 <tr>
   <td><a href="tables/azuremetrics.html">AzureMetrics</a> 📖</td>
   <td style="text-align:left">Connector</td>
+  <td style="text-align:center"><a href="tables/azuremetrics.html">2</a></td>
   <td style="text-align:center"><a href="tables/azuremetrics.html">1</a></td>
-  <td style="text-align:center"><a href="tables/azuremetrics.html">1</a></td>
-  <td style="text-align:left">-</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/azuremetricsv2.html">AzureMetricsV2</a> 📖</td>
@@ -2912,7 +2912,7 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/azurenetworkanalytics-cl.html">5</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/azuresqlautomatictuning.html">AzureSQLAutomaticTuning</a> 📖</td>
@@ -3008,9 +3008,9 @@
 <tr>
   <td><a href="tables/behavioranalytics.html">BehaviorAnalytics</a> 📖</td>
   <td style="text-align:left">Content</td>
-  <td style="text-align:center"><a href="tables/behavioranalytics.html">15</a></td>
+  <td style="text-align:center"><a href="tables/behavioranalytics.html">16</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/behaviorentities.html">BehaviorEntities</a> 📖</td>
@@ -3021,10 +3021,10 @@
 </tr>
 <tr>
   <td><a href="tables/behaviorinfo.html">BehaviorInfo</a> 📖</td>
-  <td style="text-align:left">Docs</td>
+  <td style="text-align:left">Content</td>
+  <td style="text-align:center"><a href="tables/behaviorinfo.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:left">-</td>
+  <td style="text-align:left">custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/besecure-audit-cl.html">beSECURE_Audit_CL</a> 📖 🔶</td>
@@ -3171,7 +3171,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/bitglasslogs-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/bitglasslogs-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/bitsightalerts-cl.html">BitSightAlerts_CL</a> 📖</td>
@@ -3451,7 +3451,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/carbonblack-alerts-cl.html">5</a></td>
   <td style="text-align:center"><a href="tables/carbonblack-alerts-cl.html">1</a></td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/carbonblack-watchlist-cl.html">CarbonBlack_Watchlist_CL</a> 📖</td>
@@ -3472,14 +3472,14 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/carbonblackevents-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/carbonblackevents-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/carbonblacknotifications-cl.html">CarbonBlackNotifications_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/carbonblacknotifications-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/carbonblacknotifications-cl.html">1</a></td>
-  <td style="text-align:left">Analytics</td>
+  <td style="text-align:left">Analytics, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/cassandraaudit.html">CassandraAudit</a> 📖</td>
@@ -3899,35 +3899,35 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-audit-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-audit-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/cisco-umbrella-cloudfirewall-cl.html">Cisco_Umbrella_cloudfirewall_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-cloudfirewall-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-cloudfirewall-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/cisco-umbrella-dlp-cl.html">Cisco_Umbrella_dlp_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-dlp-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-dlp-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/cisco-umbrella-dns-cl.html">Cisco_Umbrella_dns_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-dns-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-dns-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/cisco-umbrella-fileevent-cl.html">Cisco_Umbrella_fileevent_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-fileevent-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-fileevent-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/cisco-umbrella-firewall-cl.html">Cisco_Umbrella_firewall_CL</a> 📖 🔶</td>
@@ -3941,49 +3941,49 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-intrusion-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-intrusion-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/cisco-umbrella-ip-cl.html">Cisco_Umbrella_ip_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-ip-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-ip-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/cisco-umbrella-proxy-cl.html">Cisco_Umbrella_proxy_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-proxy-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-proxy-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/cisco-umbrella-ravpnlogs-cl.html">Cisco_Umbrella_ravpnlogs_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-ravpnlogs-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-ravpnlogs-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/cisco-umbrella-ztaflow-cl.html">Cisco_Umbrella_ztaflow_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-ztaflow-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-ztaflow-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/cisco-umbrella-ztna-cl.html">Cisco_Umbrella_ztna_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-ztna-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/cisco-umbrella-ztna-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ciscoduo-cl.html">CiscoDuo_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscoduo-cl.html">2</a></td>
   <td style="text-align:center"><a href="tables/ciscoduo-cl.html">1</a></td>
-  <td style="text-align:left">Analytics</td>
+  <td style="text-align:left">Analytics, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ciscoetd-cl.html">CiscoETD_CL</a> 📖 🔶</td>
@@ -4018,7 +4018,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscomerakinativepoller-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/ciscomerakinativepoller-cl.html">2</a></td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/ciscomerakinetworkclients-cl.html">CiscoMerakiNetworkClients_CL</a> 📖</td>
@@ -4053,91 +4053,91 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscosecureendpoint-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/ciscosecureendpoint-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ciscosecureendpointauditlogsv2-cl.html">CiscoSecureEndpointAuditLogsV2_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscosecureendpointauditlogsv2-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/ciscosecureendpointauditlogsv2-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ciscosecureendpointeventsv2-cl.html">CiscoSecureEndpointEventsV2_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscosecureendpointeventsv2-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/ciscosecureendpointeventsv2-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ciscoumbrellaadminaudit-cl.html">CiscoUmbrellaAdminAudit_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscoumbrellaadminaudit-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/ciscoumbrellaadminaudit-cl.html">3</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ciscoumbrellacloudfirewall-cl.html">CiscoUmbrellaCloudFirewall_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscoumbrellacloudfirewall-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/ciscoumbrellacloudfirewall-cl.html">3</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ciscoumbrelladlp-cl.html">CiscoUmbrellaDLP_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscoumbrelladlp-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/ciscoumbrelladlp-cl.html">3</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ciscoumbrelladns-cl.html">CiscoUmbrellaDNS_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscoumbrelladns-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/ciscoumbrelladns-cl.html">3</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ciscoumbrellafileevent-cl.html">CiscoUmbrellaFileEvent_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscoumbrellafileevent-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/ciscoumbrellafileevent-cl.html">3</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ciscoumbrellaips-cl.html">CiscoUmbrellaIPS_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscoumbrellaips-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/ciscoumbrellaips-cl.html">3</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ciscoumbrellaremoteaccessvpn-cl.html">CiscoUmbrellaRemoteAccessVPN_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscoumbrellaremoteaccessvpn-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/ciscoumbrellaremoteaccessvpn-cl.html">3</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ciscoumbrellawebtraffic-cl.html">CiscoUmbrellaWebTraffic_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscoumbrellawebtraffic-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/ciscoumbrellawebtraffic-cl.html">3</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ciscoumbrellazerotrustaccess-cl.html">CiscoUmbrellaZeroTrustAccess_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscoumbrellazerotrustaccess-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/ciscoumbrellazerotrustaccess-cl.html">3</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ciscoumbrellazerotrustaccessflow-cl.html">CiscoUmbrellaZeroTrustAccessFlow_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ciscoumbrellazerotrustaccessflow-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/ciscoumbrellazerotrustaccessflow-cl.html">3</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/citrixanalytics-cvad-events-v1-cl.html">CitrixAnalytics_CVAD_Events_V1_CL</a> 📖</td>
@@ -4233,9 +4233,9 @@
 <tr>
   <td><a href="tables/cloudappevents.html">CloudAppEvents</a> 📖</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/cloudappevents.html">7</a></td>
+  <td style="text-align:center"><a href="tables/cloudappevents.html">8</a></td>
   <td style="text-align:center"><a href="tables/cloudappevents.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/cloudauditevents.html">CloudAuditEvents</a> 📖</td>
@@ -4340,7 +4340,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/commonsecuritylog.html">92</a></td>
   <td style="text-align:center"><a href="tables/commonsecuritylog.html">116</a></td>
-  <td style="text-align:left">Analytics (2), Hunting, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics (2), Hunting, Playbooks, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/communication-data-cl.html">Communication_Data_CL</a> 📖 🔶</td>
@@ -4389,14 +4389,14 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/configurationchange.html">3</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/configurationdata.html">ConfigurationData</a> 📖</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/configurationdata.html">2</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/confluence-audit-cl.html">Confluence_Audit_CL</a> 📖</td>
@@ -4564,14 +4564,14 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/copilotactivity.html">2</a></td>
   <td style="text-align:center"><a href="tables/copilotactivity.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/coreazurebackup.html">CoreAzureBackup</a> 📖</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/coreazurebackup.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics</td>
+  <td style="text-align:left">Analytics, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/corelight-cl.html">Corelight_CL</a> 📖</td>
@@ -7399,7 +7399,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/cyberark-auditevents-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/cyberark-auditevents-cl.html">2</a></td>
-  <td style="text-align:left">Analytics</td>
+  <td style="text-align:left">Analytics, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/cyberarkepm-cl.html">CyberArkEPM_CL</a> 📖</td>
@@ -8372,7 +8372,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/dataverseactivity.html">1</a></td>
   <td style="text-align:center"><a href="tables/dataverseactivity.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/datawizaserveraccess-cl.html">datawizaserveraccess_CL</a> 📖 🔶</td>
@@ -8666,21 +8666,21 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/deviceevents.html">11</a></td>
   <td style="text-align:center"><a href="tables/deviceevents.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/devicefilecertificateinfo.html">DeviceFileCertificateInfo</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/devicefilecertificateinfo.html">2</a></td>
   <td style="text-align:center"><a href="tables/devicefilecertificateinfo.html">1</a></td>
-  <td style="text-align:left">Hunting, Workbooks</td>
+  <td style="text-align:left">Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/devicefileevents.html">DeviceFileEvents</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/devicefileevents.html">20</a></td>
   <td style="text-align:center"><a href="tables/devicefileevents.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/devicehardwarehealth.html">DeviceHardwareHealth</a> 📖</td>
@@ -8708,49 +8708,49 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/deviceimageloadevents.html">4</a></td>
   <td style="text-align:center"><a href="tables/deviceimageloadevents.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/deviceinfo.html">DeviceInfo</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/deviceinfo.html">7</a></td>
   <td style="text-align:center"><a href="tables/deviceinfo.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/devicelogonevents.html">DeviceLogonEvents</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/devicelogonevents.html">5</a></td>
   <td style="text-align:center"><a href="tables/devicelogonevents.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/devicenetworkevents.html">DeviceNetworkEvents</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/devicenetworkevents.html">16</a></td>
   <td style="text-align:center"><a href="tables/devicenetworkevents.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/devicenetworkinfo.html">DeviceNetworkInfo</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/devicenetworkinfo.html">4</a></td>
   <td style="text-align:center"><a href="tables/devicenetworkinfo.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/deviceprocessevents.html">DeviceProcessEvents</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/deviceprocessevents.html">16</a></td>
   <td style="text-align:center"><a href="tables/deviceprocessevents.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/deviceregistryevents.html">DeviceRegistryEvents</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/deviceregistryevents.html">5</a></td>
   <td style="text-align:center"><a href="tables/deviceregistryevents.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/deviceskypeheartbeat.html">DeviceSkypeHeartbeat</a> 📖</td>
@@ -8813,7 +8813,7 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/devicetvmsecureconfigurationassessment.html">3</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Hunting, Workbooks</td>
+  <td style="text-align:left">Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/devicetvmsecureconfigurationassessmentkb.html">DeviceTvmSecureConfigurationAssessmentKB</a> 📖</td>
@@ -8953,28 +8953,28 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/dns-summarized-logs-ip-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/dns-summarized-logs-ipv1-cl.html">DNS_Summarized_Logs_ipV1_CL</a> 📖 🔶</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/dns-summarized-logs-ipv1-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/dns-summarized-logs-sourceinfo-cl.html">DNS_Summarized_Logs_sourceInfo_CL</a> 📖 🔶</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/dns-summarized-logs-sourceinfo-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/dns-summarized-logs-sourceinfov1-cl.html">DNS_Summarized_Logs_sourceInfoV1_CL</a> 📖 🔶</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/dns-summarized-logs-sourceinfov1-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/dnsauditevents.html">DnsAuditEvents</a> 📖</td>
@@ -8988,7 +8988,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/dnsevents.html">16</a></td>
   <td style="text-align:center"><a href="tables/dnsevents.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/dnsinventory.html">DnsInventory</a> 📖</td>
@@ -9282,7 +9282,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/dynamics365activity.html">5</a></td>
   <td style="text-align:center"><a href="tables/dynamics365activity.html">1</a></td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/dynamicsummary.html">DynamicSummary</a> 📖</td>
@@ -9504,30 +9504,30 @@
 <tr>
   <td><a href="tables/emailattachmentinfo.html">EmailAttachmentInfo</a> 📖</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/emailattachmentinfo.html">5</a></td>
+  <td style="text-align:center"><a href="tables/emailattachmentinfo.html">4</a></td>
   <td style="text-align:center"><a href="tables/emailattachmentinfo.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/emailevents.html">EmailEvents</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/emailevents.html">14</a></td>
   <td style="text-align:center"><a href="tables/emailevents.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/emailpostdeliveryevents.html">EmailPostDeliveryEvents</a> 📖</td>
   <td style="text-align:left">Connector</td>
+  <td style="text-align:center"><a href="tables/emailpostdeliveryevents.html">2</a></td>
   <td style="text-align:center"><a href="tables/emailpostdeliveryevents.html">1</a></td>
-  <td style="text-align:center"><a href="tables/emailpostdeliveryevents.html">1</a></td>
-  <td style="text-align:left">Hunting, Workbooks</td>
+  <td style="text-align:left">Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/emailurlinfo.html">EmailUrlInfo</a> 📖</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/emailurlinfo.html">11</a></td>
+  <td style="text-align:center"><a href="tables/emailurlinfo.html">9</a></td>
   <td style="text-align:center"><a href="tables/emailurlinfo.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/emiocintel-cl.html">emiocintel_CL</a></td>
@@ -9541,7 +9541,7 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/enrichedmicrosoft365auditlogs.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/entities-data-ccf-cl.html">Entities_Data_CCF_CL</a> 📖</td>
@@ -9609,7 +9609,7 @@
 <tr>
   <td><a href="tables/esiapiexchangeonlineconfig-cl.html">ESIAPIExchangeOnlineConfig_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/esiapiexchangeonlineconfig-cl.html">2</a></td>
+  <td style="text-align:center"><a href="tables/esiapiexchangeonlineconfig-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/esiapiexchangeonlineconfig-cl.html">1</a></td>
   <td style="text-align:left">Workbooks</td>
 </tr>
@@ -9630,7 +9630,7 @@
 <tr>
   <td><a href="tables/esiexchangeonlineconfig-cl.html">ESIExchangeOnlineConfig_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/esiexchangeonlineconfig-cl.html">2</a></td>
+  <td style="text-align:center"><a href="tables/esiexchangeonlineconfig-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/esiexchangeonlineconfig-cl.html">1</a></td>
   <td style="text-align:left">Workbooks</td>
 </tr>
@@ -9644,9 +9644,9 @@
 <tr>
   <td><a href="tables/event.html">Event</a> 📖</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/event.html">22</a></td>
+  <td style="text-align:center"><a href="tables/event.html">21</a></td>
   <td style="text-align:center"><a href="tables/event.html">4</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/eventsapplicationdata-cl.html">eventsapplicationdata_CL</a> 📖 🔶</td>
@@ -9826,9 +9826,9 @@
 <tr>
   <td><a href="tables/filemaliciouscontentinfo.html">FileMaliciousContentInfo</a> 📖</td>
   <td style="text-align:left">Content</td>
-  <td style="text-align:center"><a href="tables/filemaliciouscontentinfo.html">1</a></td>
+  <td style="text-align:center"><a href="tables/filemaliciouscontentinfo.html">2</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Hunting, Workbooks</td>
+  <td style="text-align:left">Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/filewallexchange-cl.html">FilewallExchange_CL</a> 📖</td>
@@ -9849,7 +9849,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/financeoperationsactivity-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/financeoperationsactivity-cl.html">1</a></td>
-  <td style="text-align:left">Analytics</td>
+  <td style="text-align:left">Analytics, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/fingerprints-data-cl.html">Fingerprints_Data_CL</a> 📖 🔶</td>
@@ -10038,14 +10038,14 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gcp-dns-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gcp-dns-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gcp-iam-cl.html">GCP_IAM_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gcp-iam-cl.html">6</a></td>
   <td style="text-align:center"><a href="tables/gcp-iam-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gcp-monitoring-cl.html">GCP_MONITORING_CL</a> 📖 🔶</td>
@@ -10073,7 +10073,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gcpauditlogs.html">2</a></td>
   <td style="text-align:center"><a href="tables/gcpauditlogs.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gcpcdn.html">GCPCDN</a> 📖</td>
@@ -10108,7 +10108,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gcpdns.html">1</a></td>
   <td style="text-align:center"><a href="tables/gcpdns.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gcpfirewalllogs.html">GCPFirewallLogs</a> 📖</td>
@@ -10122,7 +10122,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gcpiam.html">1</a></td>
   <td style="text-align:center"><a href="tables/gcpiam.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting</td>
+  <td style="text-align:left">Analytics, Hunting, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gcpids.html">GCPIDS</a> 📖</td>
@@ -10199,7 +10199,7 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/github-cl.html">2</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/githubadvancedsecurityalerts-cl.html">GitHubAdvancedSecurityAlerts_CL</a> 📖 🔶</td>
@@ -10213,21 +10213,21 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/githubauditlogpolling-cl.html">3</a></td>
   <td style="text-align:center"><a href="tables/githubauditlogpolling-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/githubauditlogsv2-cl.html">GitHubAuditLogsV2_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/githubauditlogsv2-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/githubauditlogsv2-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting</td>
+  <td style="text-align:left">Analytics, Hunting, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/githubauditlogsv3-cl.html">GitHubAuditLogsV3_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/githubauditlogsv3-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/githubauditlogsv3-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting</td>
+  <td style="text-align:left">Analytics, Hunting, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/githubrepologs-cl.html">GitHubRepoLogs_CL</a></td>
@@ -10290,21 +10290,21 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/googlecloudscc.html">1</a></td>
   <td style="text-align:center"><a href="tables/googlecloudscc.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/googleworkspacereports.html">GoogleWorkspaceReports</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/googleworkspacereports.html">1</a></td>
   <td style="text-align:center"><a href="tables/googleworkspacereports.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/googleworkspacereports-cl.html">GoogleWorkspaceReports_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/googleworkspacereports-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/googleworkspacereports-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/graphapiauditevents.html">GraphAPIAuditEvents</a> 📖</td>
@@ -10416,147 +10416,147 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-access-transparency-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-access-transparency-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-admin-cl.html">GWorkspace_ReportsAPI_admin_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-admin-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-admin-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-calendar-cl.html">GWorkspace_ReportsAPI_calendar_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-calendar-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-calendar-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-chat-cl.html">GWorkspace_ReportsAPI_chat_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-chat-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-chat-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-chrome-cl.html">GWorkspace_ReportsAPI_chrome_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-chrome-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-chrome-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-context-aware-access-cl.html">GWorkspace_ReportsAPI_context_aware_access_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-context-aware-access-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-context-aware-access-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-data-studio-cl.html">GWorkspace_ReportsAPI_data_studio_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-data-studio-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-data-studio-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-drive-cl.html">GWorkspace_ReportsAPI_drive_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-drive-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-drive-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-gcp-cl.html">GWorkspace_ReportsAPI_gcp_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-gcp-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-gcp-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-gplus-cl.html">GWorkspace_ReportsAPI_gplus_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-gplus-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-gplus-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-groups-cl.html">GWorkspace_ReportsAPI_groups_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-groups-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-groups-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-groups-enterprise-cl.html">GWorkspace_ReportsAPI_groups_enterprise_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-groups-enterprise-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-groups-enterprise-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-jamboard-cl.html">GWorkspace_ReportsAPI_jamboard_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-jamboard-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-jamboard-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-keep-cl.html">GWorkspace_ReportsAPI_keep_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-keep-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-keep-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-login-cl.html">GWorkspace_ReportsAPI_login_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-login-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-login-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-meet-cl.html">GWorkspace_ReportsAPI_meet_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-meet-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-meet-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-mobile-cl.html">GWorkspace_ReportsAPI_mobile_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-mobile-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-mobile-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-rules-cl.html">GWorkspace_ReportsAPI_rules_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-rules-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-rules-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-saml-cl.html">GWorkspace_ReportsAPI_saml_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-saml-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-saml-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-token-cl.html">GWorkspace_ReportsAPI_token_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-token-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-token-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gworkspace-reportsapi-user-accounts-cl.html">GWorkspace_ReportsAPI_user_accounts_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-user-accounts-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/gworkspace-reportsapi-user-accounts-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/gzsecurityevents-cl.html">GzSecurityEvents_CL</a> 📖</td>
@@ -10857,7 +10857,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/heartbeat.html">12</a></td>
   <td style="text-align:center"><a href="tables/heartbeat.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/horizondbautovacuumstats.html">HorizonDBAutovacuumStats</a> 📖</td>
@@ -10983,7 +10983,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/identitydirectoryevents.html">3</a></td>
   <td style="text-align:center"><a href="tables/identitydirectoryevents.html">1</a></td>
-  <td style="text-align:left">Hunting, Workbooks</td>
+  <td style="text-align:left">Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/identityevents.html">IdentityEvents</a> 📖</td>
@@ -10997,21 +10997,21 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/identityinfo.html">20</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/identitylogonevents.html">IdentityLogonEvents</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/identitylogonevents.html">2</a></td>
   <td style="text-align:center"><a href="tables/identitylogonevents.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/identityqueryevents.html">IdentityQueryEvents</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/identityqueryevents.html">1</a></td>
   <td style="text-align:center"><a href="tables/identityqueryevents.html">1</a></td>
-  <td style="text-align:left">Hunting, Workbooks</td>
+  <td style="text-align:left">Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/illumio-auditable-events-cl.html">Illumio_Auditable_Events_CL</a> 📖</td>
@@ -11179,7 +11179,7 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/informationprotectionlogs-cl.html">5</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/infosecanalytics-cl.html">InfoSecAnalytics_CL</a> 📖 🔶</td>
@@ -11191,9 +11191,9 @@
 <tr>
   <td><a href="tables/insightsmetrics.html">InsightsMetrics</a> 📖</td>
   <td style="text-align:left">Content</td>
-  <td style="text-align:center"><a href="tables/insightsmetrics.html">1</a></td>
+  <td style="text-align:center"><a href="tables/insightsmetrics.html">2</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/integrationtable-cl.html">IntegrationTable_CL</a> 📖</td>
@@ -11228,7 +11228,7 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/intuneauditlogs.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/intunedevicecomplianceorg.html">IntuneDeviceComplianceOrg</a> 📖</td>
@@ -11242,14 +11242,14 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/intunedevices.html">2</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/intuneoperationallogs.html">IntuneOperationalLogs</a> 📖</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/intuneoperationallogs.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/iocsent-cl.html">iocsent_CL</a></td>
@@ -11508,14 +11508,14 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/jira-audit-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/jira-audit-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/jira-audit-v2-cl.html">Jira_Audit_v2_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/jira-audit-v2-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/jira-audit-v2-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/juniperidp-cl.html">JuniperIDP_CL</a></td>
@@ -11571,7 +11571,7 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/keyvaults.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/knowbe4defend-cl.html">KnowBe4Defend_CL</a> 📖 🔶</td>
@@ -11592,7 +11592,7 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/kubeevents-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/kubehealth.html">KubeHealth</a> 📖</td>
@@ -11662,7 +11662,7 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/laquerylogs.html">3</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/lastpassnativepoller-cl.html">LastPassNativePoller_CL</a> 📖 🔶</td>
@@ -11884,16 +11884,16 @@
 <tr>
   <td><a href="tables/m365securescore-cl.html">M365SecureScore_CL</a></td>
   <td style="text-align:left">Content</td>
+  <td style="text-align:center"><a href="tables/m365securescore-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:left">Playbooks</td>
+  <td style="text-align:left">Playbooks, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/m365securescorecontrols-cl.html">M365SecureScoreControls_CL</a></td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/m365securescorecontrols-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Playbooks, Workbooks</td>
+  <td style="text-align:left">Playbooks, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/maapplication.html">MAApplication</a> 📖</td>
@@ -12033,7 +12033,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/malware-data-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/malware-data-cl.html">1</a></td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">-</td>
 </tr>
 <tr>
   <td><a href="tables/malware-data-cl.html">Malware_data_CL</a> 📖</td>
@@ -12152,7 +12152,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/mcasshadowitreporting.html">1</a></td>
   <td style="text-align:center"><a href="tables/mcasshadowitreporting.html">1</a></td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/mcceventlogs.html">MCCEventLogs</a> 📖</td>
@@ -12229,28 +12229,28 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/mdfeexposurescore-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Playbooks, Workbooks</td>
+  <td style="text-align:left">Playbooks, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/mdferecommendations-cl.html">MDfERecommendations_CL</a></td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/mdferecommendations-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Playbooks, Workbooks</td>
+  <td style="text-align:left">Playbooks, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/mdfesecurescore-cl.html">MDfESecureScore_CL</a></td>
   <td style="text-align:left">Content</td>
+  <td style="text-align:center"><a href="tables/mdfesecurescore-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:left">Playbooks</td>
+  <td style="text-align:left">Playbooks, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/mdfevulnerabilitieslist-cl.html">MDfEVulnerabilitiesList_CL</a></td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/mdfevulnerabilitieslist-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Playbooks, Workbooks</td>
+  <td style="text-align:left">Playbooks, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/mdpresourcelog.html">MDPResourceLog</a> 📖</td>
@@ -12285,7 +12285,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/meraki-cl.html">2</a></td>
   <td style="text-align:center"><a href="tables/meraki-cl.html">3</a></td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/merakiconfigurationchanges-cl.html">MerakiConfigurationChanges_CL</a></td>
@@ -12332,16 +12332,16 @@
 <tr>
   <td><a href="tables/messageevents.html">MessageEvents</a> 📖</td>
   <td style="text-align:left">Content</td>
-  <td style="text-align:center"><a href="tables/messageevents.html">1</a></td>
+  <td style="text-align:center"><a href="tables/messageevents.html">2</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Hunting, Workbooks</td>
+  <td style="text-align:left">Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/messagepostdeliveryevents.html">MessagePostDeliveryEvents</a> 📖</td>
   <td style="text-align:left">Content</td>
-  <td style="text-align:center"><a href="tables/messagepostdeliveryevents.html">1</a></td>
+  <td style="text-align:center"><a href="tables/messagepostdeliveryevents.html">2</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Hunting, Workbooks</td>
+  <td style="text-align:left">Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/messagetrackinglog-cl.html">MessageTrackingLog_CL</a> 📖 🔶</td>
@@ -12353,9 +12353,9 @@
 <tr>
   <td><a href="tables/messageurlinfo.html">MessageUrlInfo</a> 📖</td>
   <td style="text-align:left">Content</td>
-  <td style="text-align:center"><a href="tables/messageurlinfo.html">1</a></td>
+  <td style="text-align:center"><a href="tables/messageurlinfo.html">2</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Hunting, Workbooks</td>
+  <td style="text-align:left">Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/mg365threatdata-cl.html">MG365ThreatData_CL</a> 📖</td>
@@ -12416,9 +12416,9 @@
 <tr>
   <td><a href="tables/microsoftpurviewinformationprotection.html">MicrosoftPurviewInformationProtection</a> 📖</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/microsoftpurviewinformationprotection.html">5</a></td>
+  <td style="text-align:center"><a href="tables/microsoftpurviewinformationprotection.html">7</a></td>
   <td style="text-align:center"><a href="tables/microsoftpurviewinformationprotection.html">1</a></td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/microsoftserviceprincipalsigninlogs.html">MicrosoftServicePrincipalSignInLogs</a> 📖</td>
@@ -12439,7 +12439,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/mimecastdlp-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/mimecastdlp-cl.html">1</a></td>
-  <td style="text-align:left">Analytics</td>
+  <td style="text-align:left">Analytics, Workbooks</td>
 </tr>
 <tr>
   <td><a href="tables/mimecastevents-cl.html">MimecastEvents_CL</a> 📖</td>
@@ -12964,14 +12964,14 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/networkaccessgenerativeaiinsights.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/networkaccesstraffic.html">NetworkAccessTraffic</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/networkaccesstraffic.html">2</a></td>
   <td style="text-align:center"><a href="tables/networkaccesstraffic.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/networkcustomanalytics-cl.html">NetworkCustomAnalytics_CL</a> 📖 🔶</td>
@@ -13195,7 +13195,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/nginx-cl.html">2</a></td>
   <td style="text-align:center"><a href="tables/nginx-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/nginxupstreamupdatelogs.html">NginxUpstreamUpdateLogs</a> 📖</td>
@@ -13405,14 +13405,14 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/oci-logs-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/oci-logs-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/oci-logsv2-cl.html">OCI_LogsV2_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/oci-logsv2-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/oci-logsv2-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/odspfiles.html">ODSPFiles</a> 📖</td>
@@ -13487,16 +13487,16 @@
 <tr>
   <td><a href="tables/officeactivity.html">OfficeActivity</a> 📖</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/officeactivity.html">26</a></td>
+  <td style="text-align:center"><a href="tables/officeactivity.html">27</a></td>
   <td style="text-align:center"><a href="tables/officeactivity.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/okta-cl.html">Okta_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/okta-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/okta-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/okta-events-cl.html">Okta_Events_CL</a></td>
@@ -13524,7 +13524,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/oktav2-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/oktav2-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/olpsupplychainentityoperations.html">OLPSupplyChainEntityOperations</a> 📖</td>
@@ -13648,9 +13648,9 @@
 <tr>
   <td><a href="tables/operation.html">Operation</a> 📖</td>
   <td style="text-align:left">Content</td>
-  <td style="text-align:center"><a href="tables/operation.html">14</a></td>
+  <td style="text-align:center"><a href="tables/operation.html">7</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/oracleclouddatabase.html">OracleCloudDatabase</a> 📖</td>
@@ -13664,7 +13664,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/oracleweblogicserver-cl.html">2</a></td>
   <td style="text-align:center"><a href="tables/oracleweblogicserver-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/orcaalerts-cl.html">OrcaAlerts_CL</a> 📖</td>
@@ -13769,28 +13769,28 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/paloaltoprismacloudalert-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/paloaltoprismacloudalert-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/paloaltoprismacloudalertv2-cl.html">PaloAltoPrismaCloudAlertV2_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/paloaltoprismacloudalertv2-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/paloaltoprismacloudalertv2-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/paloaltoprismacloudaudit-cl.html">PaloAltoPrismaCloudAudit_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/paloaltoprismacloudaudit-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/paloaltoprismacloudaudit-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/paloaltoprismacloudauditv2-cl.html">PaloAltoPrismaCloudAuditV2_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/paloaltoprismacloudauditv2-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/paloaltoprismacloudauditv2-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/panorayscompanyfindingpoc-cl.html">PanoraysCompanyFindingPOC_CL</a> 📖</td>
@@ -13868,6 +13868,13 @@
   <td style="text-align:center"><a href="tables/perimeter81-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/perimeter81-cl.html">1</a></td>
   <td style="text-align:left">Workbooks</td>
+</tr>
+<tr>
+  <td><a href="tables/perimeter81activitylogsv2-cl.html">Perimeter81ActivityLogsV2_CL</a> 📖</td>
+  <td style="text-align:left">Connector</td>
+  <td style="text-align:center"><a href="tables/perimeter81activitylogsv2-cl.html">1</a></td>
+  <td style="text-align:center"><a href="tables/perimeter81activitylogsv2-cl.html">1</a></td>
+  <td style="text-align:left">-</td>
 </tr>
 <tr>
   <td><a href="tables/pftitleauditlogs.html">PFTitleAuditLogs</a> 📖</td>
@@ -13972,14 +13979,14 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/powerautomateactivity.html">1</a></td>
   <td style="text-align:center"><a href="tables/powerautomateactivity.html">1</a></td>
-  <td style="text-align:left">Analytics</td>
+  <td style="text-align:left">Analytics, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/powerbiactivity.html">PowerBIActivity</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/powerbiactivity.html">1</a></td>
   <td style="text-align:center"><a href="tables/powerbiactivity.html">1</a></td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/powerbidatasetstenant.html">PowerBIDatasetsTenant</a> 📖</td>
@@ -14000,7 +14007,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/powerplatformadminactivity.html">1</a></td>
   <td style="text-align:center"><a href="tables/powerplatformadminactivity.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting</td>
+  <td style="text-align:left">Analytics, Hunting, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/powerplatformconnectoractivity.html">PowerPlatformConnectorActivity</a> 📖</td>
@@ -14217,7 +14224,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/purviewdatasensitivitylogs.html">3</a></td>
   <td style="text-align:center"><a href="tables/purviewdatasensitivitylogs.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/purviewscanstatuslogs.html">PurviewScanStatusLogs</a> 📖</td>
@@ -14259,21 +14266,21 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/qualyshostdetection-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/qualyshostdetection-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/qualyshostdetectionv2-cl.html">QualysHostDetectionV2_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/qualyshostdetectionv2-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/qualyshostdetectionv2-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/qualyshostdetectionv3-cl.html">QualysHostDetectionV3_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/qualyshostdetectionv3-cl.html">5</a></td>
   <td style="text-align:center"><a href="tables/qualyshostdetectionv3-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/qualyskb-cl.html">QualysKB_CL</a> 📖 🔶</td>
@@ -14546,7 +14553,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/report-links-data-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/report-links-data-cl.html">1</a></td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">-</td>
 </tr>
 <tr>
   <td><a href="tables/resourcemanagementpublicaccesslogs.html">ResourceManagementPublicAccessLogs</a> 📖</td>
@@ -14749,21 +14756,21 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/salesforceservicecloud-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/salesforceservicecloud-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/salesforceservicecloudv2-cl.html">SalesforceServiceCloudV2_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/salesforceservicecloudv2-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/salesforceservicecloudv2-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/salesforceservicecloudv3-cl.html">SalesforceServiceCloudV3_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/salesforceservicecloudv3-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/salesforceservicecloudv3-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/samsung-knox-application-cl.html">Samsung_Knox_Application_CL</a> 📖</td>
@@ -14812,14 +14819,14 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/sapbtpauditlog-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/sapbtpauditlog-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/sapbtpavl-cl.html">SAPBTPAVL_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/sapbtpavl-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/sapbtpavl-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/sapetdalerts-cl.html">SAPETDAlerts_CL</a> 📖</td>
@@ -14889,14 +14896,14 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/securescores.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/securityalert.html">SecurityAlert</a> 📖 ➕</td>
   <td style="text-align:left">Content</td>
-  <td style="text-align:center"><a href="tables/securityalert.html">55</a></td>
+  <td style="text-align:center"><a href="tables/securityalert.html">56</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/securityattackpathdata.html">SecurityAttackPathData</a> 📖</td>
@@ -14910,7 +14917,7 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/securitybaseline.html">5</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/securitybaselinesummary.html">SecurityBaselineSummary</a> 📖</td>
@@ -14952,14 +14959,14 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/securityevent.html">36</a></td>
   <td style="text-align:center"><a href="tables/securityevent.html">7</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/securityincident.html">SecurityIncident</a> 📖</td>
   <td style="text-align:left">Content</td>
-  <td style="text-align:center"><a href="tables/securityincident.html">39</a></td>
+  <td style="text-align:center"><a href="tables/securityincident.html">40</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/securityiotrawevent.html">SecurityIoTRawEvent</a> 📖</td>
@@ -14973,21 +14980,21 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/securitynestedrecommendation.html">4</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/securityrecommendation.html">SecurityRecommendation</a> 📖</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/securityrecommendation.html">5</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/securityregulatorycompliance.html">SecurityRegulatoryCompliance</a> 📖</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/securityregulatorycompliance.html">4</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/securityscorecardfactor-cl.html">SecurityScorecardFactor_CL</a> 📖 🔶</td>
@@ -15078,28 +15085,28 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/sentinelaudit.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/sentinelbehaviorentities.html">SentinelBehaviorEntities</a> 📖</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/sentinelbehaviorentities.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/sentinelbehaviorinfo.html">SentinelBehaviorInfo</a> 📖</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/sentinelbehaviorinfo.html">2</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/sentinelhealth.html">SentinelHealth</a> 📖</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/sentinelhealth.html">4</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/sentinelimpervawafcloudv2logs.html">SentinelImpervaWAFCloudV2Logs</a> 📖</td>
@@ -15113,49 +15120,49 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/sentinelone-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/sentinelone-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/sentineloneactivities-cl.html">SentinelOneActivities_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/sentineloneactivities-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/sentineloneactivities-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/sentineloneagents-cl.html">SentinelOneAgents_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/sentineloneagents-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/sentineloneagents-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/sentinelonealerts-cl.html">SentinelOneAlerts_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/sentinelonealerts-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/sentinelonealerts-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/sentinelonealertsv2-cl.html">SentinelOneAlertsV2_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/sentinelonealertsv2-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/sentinelonealertsv2-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/sentinelonegroups-cl.html">SentinelOneGroups_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/sentinelonegroups-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/sentinelonegroups-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/sentinelonethreats-cl.html">SentinelOneThreats_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/sentinelonethreats-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/sentinelonethreats-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/seraphicwebsecurity-cl.html">SeraphicWebSecurity_CL</a></td>
@@ -15309,7 +15316,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/signinlogs.html">41</a></td>
   <td style="text-align:center"><a href="tables/signinlogs.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/signl4-cl.html">SIGNL4_CL</a> 🔶</td>
@@ -15330,21 +15337,21 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/slackaudit-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/slackaudit-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/slackauditnativepoller-cl.html">SlackAuditNativePoller_CL</a> 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/slackauditnativepoller-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/slackauditnativepoller-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/slackauditv2-cl.html">SlackAuditV2_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/slackauditv2-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/slackauditv2-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/slashnext-cl.html">SlashNext_CL</a></td>
@@ -15365,7 +15372,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/snowflake-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/snowflake-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/snowflakeload-cl.html">SnowflakeLoad_CL</a> 📖</td>
@@ -15386,7 +15393,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/snowflakeloadv3-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/snowflakeloadv3-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/snowflakelogin-cl.html">SnowflakeLogin_CL</a> 📖</td>
@@ -15407,7 +15414,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/snowflakeloginv3-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/snowflakeloginv3-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/snowflakematerializedview-cl.html">SnowflakeMaterializedView_CL</a> 📖</td>
@@ -15428,7 +15435,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/snowflakematerializedviewv3-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/snowflakematerializedviewv3-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/snowflakequery-cl.html">SnowflakeQuery_CL</a> 📖</td>
@@ -15449,7 +15456,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/snowflakequeryv3-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/snowflakequeryv3-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/snowflakerolegrant-cl.html">SnowflakeRoleGrant_CL</a> 📖</td>
@@ -15470,7 +15477,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/snowflakerolegrantv3-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/snowflakerolegrantv3-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/snowflakeroles-cl.html">SnowflakeRoles_CL</a> 📖</td>
@@ -15491,7 +15498,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/snowflakerolesv3-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/snowflakerolesv3-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/snowflaketables-cl.html">SnowflakeTables_CL</a> 📖</td>
@@ -15519,7 +15526,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/snowflaketablestoragemetricsv3-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/snowflaketablestoragemetricsv3-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/snowflaketablesv2-cl.html">SnowflakeTablesV2_CL</a> 📖</td>
@@ -15533,7 +15540,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/snowflaketablesv3-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/snowflaketablesv3-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/snowflakeusergrant-cl.html">SnowflakeUserGrant_CL</a> 📖</td>
@@ -15554,7 +15561,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/snowflakeusergrantv3-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/snowflakeusergrantv3-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/snowflakeusers-cl.html">SnowflakeUsers_CL</a> 📖</td>
@@ -15575,7 +15582,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/snowflakeusersv3-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/snowflakeusersv3-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/socprimeauditlogs-cl.html">SOCPrimeAuditLogs_CL</a> 📖</td>
@@ -15743,7 +15750,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/storagebloblogs.html">6</a></td>
   <td style="text-align:center"><a href="tables/storagebloblogs.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/storagecacheoperationevents.html">StorageCacheOperationEvents</a> 📖</td>
@@ -15771,7 +15778,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/storagefilelogs.html">3</a></td>
   <td style="text-align:center"><a href="tables/storagefilelogs.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/storagemalwarescanningresults.html">StorageMalwareScanningResults</a> 📖</td>
@@ -15820,7 +15827,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/storagetablelogs.html">2</a></td>
   <td style="text-align:center"><a href="tables/storagetablelogs.html">1</a></td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/stratosecure-apiinventory-cl.html">StratoSecure_ApiInventory_CL</a> 📖</td>
@@ -16128,7 +16135,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/syslog.html">58</a></td>
   <td style="text-align:center"><a href="tables/syslog.html">38</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 </tbody>
 </table>
@@ -16315,16 +16322,16 @@
 <tr>
   <td><a href="tables/tenable-ad-cl.html">Tenable_ad_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/tenable-ad-cl.html">1</a></td>
-  <td style="text-align:center"><a href="tables/tenable-ad-cl.html">1</a></td>
-  <td style="text-align:left">-</td>
+  <td style="text-align:center"><a href="tables/tenable-ad-cl.html">3</a></td>
+  <td style="text-align:center"><a href="tables/tenable-ad-cl.html">3</a></td>
+  <td style="text-align:left">Analytics, Workbooks</td>
 </tr>
 <tr>
   <td><a href="tables/tenable-ie-cl.html">Tenable_IE_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/tenable-ie-cl.html">1</a></td>
-  <td style="text-align:center"><a href="tables/tenable-ie-cl.html">1</a></td>
-  <td style="text-align:left">-</td>
+  <td style="text-align:center"><a href="tables/tenable-ie-cl.html">3</a></td>
+  <td style="text-align:center"><a href="tables/tenable-ie-cl.html">3</a></td>
+  <td style="text-align:left">Analytics, Workbooks</td>
 </tr>
 <tr>
   <td><a href="tables/tenable-io-assets-cl.html">Tenable_IO_Assets_CL</a> 📖 🔶</td>
@@ -16436,14 +16443,14 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/threatintelindicators.html">34</a></td>
   <td style="text-align:center"><a href="tables/threatintelindicators.html">21</a></td>
-  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/threatintelligenceindicator.html">ThreatIntelligenceIndicator</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/threatintelligenceindicator.html">22</a></td>
   <td style="text-align:center"><a href="tables/threatintelligenceindicator.html">4</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/threatintelobjects.html">ThreatIntelObjects</a> 📖</td>
@@ -16597,21 +16604,21 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/trendmicro-xdr-workbench-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/trendmicro-xdr-workbench-cl.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/trendmicrocas-cl.html">TrendMicroCAS_CL</a> 📖 🔶</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/trendmicrocas-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/trendmicrocas-cl.html">1</a></td>
-  <td style="text-align:left">-</td>
+  <td style="text-align:left">custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/trendmicrocasv2-cl.html">TrendMicroCASV2_CL</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/trendmicrocasv2-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/trendmicrocasv2-cl.html">1</a></td>
-  <td style="text-align:left">-</td>
+  <td style="text-align:left">custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/tropico-alerts-cl.html">Tropico_Alerts_CL</a> 📖</td>
@@ -16758,7 +16765,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/ubiquiti-cl.html">2</a></td>
   <td style="text-align:center"><a href="tables/ubiquiti-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ucclient.html">UCClient</a> 📖</td>
@@ -16854,9 +16861,9 @@
 <tr>
   <td><a href="tables/update.html">Update</a> 📖</td>
   <td style="text-align:left">Content</td>
-  <td style="text-align:center"><a href="tables/update.html">4</a></td>
+  <td style="text-align:center"><a href="tables/update.html">2</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/updaterunprogress.html">UpdateRunProgress</a> 📖</td>
@@ -16889,16 +16896,16 @@
 <tr>
   <td><a href="tables/urlclickevents.html">UrlClickEvents</a> 📖</td>
   <td style="text-align:left">Connector</td>
-  <td style="text-align:center"><a href="tables/urlclickevents.html">6</a></td>
+  <td style="text-align:center"><a href="tables/urlclickevents.html">7</a></td>
   <td style="text-align:center"><a href="tables/urlclickevents.html">1</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/usage.html">Usage</a> 📖</td>
   <td style="text-align:left">Content</td>
-  <td style="text-align:center"><a href="tables/usage.html">10</a></td>
+  <td style="text-align:center"><a href="tables/usage.html">9</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Playbooks, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/useraccessanalytics.html">UserAccessAnalytics</a> 📖</td>
@@ -17017,7 +17024,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/vcenter-cl.html">2</a></td>
   <td style="text-align:center"><a href="tables/vcenter-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/vcoremongorequests.html">VCoreMongoRequests</a> 📖</td>
@@ -17255,21 +17262,21 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/vmcomputer.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/vmconnection.html">VMConnection</a> 📖</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/vmconnection.html">10</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/vmprocess.html">VMProcess</a> 📖</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/vmprocess.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Workbooks</td>
+  <td style="text-align:left">Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/vmray-emails-cl.html">vmray_emails_CL</a> 📖</td>
@@ -17416,7 +17423,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/w3ciislog.html">9</a></td>
   <td style="text-align:center"><a href="tables/w3ciislog.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/waasdeploymentstatus.html">WaaSDeploymentStatus</a> 📖</td>
@@ -17444,7 +17451,7 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/watchlist.html">5</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/wdavstatus.html">WDAVStatus</a> 📖</td>
@@ -17493,56 +17500,56 @@
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/websession-summarized-dstip-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Playbooks, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/websession-summarized-dstipv1-cl.html">WebSession_Summarized_DstIPV1_CL</a> 📖 🔶</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/websession-summarized-dstipv1-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Playbooks, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/websession-summarized-srcinfo-cl.html">WebSession_Summarized_SrcInfo_CL</a> 📖 🔶</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/websession-summarized-srcinfo-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Playbooks, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/websession-summarized-srcinfov1-cl.html">WebSession_Summarized_SrcInfoV1_CL</a> 📖 🔶</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/websession-summarized-srcinfov1-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Playbooks, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/websession-summarized-srcip-cl.html">WebSession_Summarized_SrcIP_CL</a> 📖 🔶</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/websession-summarized-srcip-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Playbooks, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/websession-summarized-srcipv1-cl.html">WebSession_Summarized_SrcIPV1_CL</a> 📖 🔶</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/websession-summarized-srcipv1-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Playbooks, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/websession-summarized-threatinfo-cl.html">WebSession_Summarized_ThreatInfo_CL</a> 📖 🔶</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/websession-summarized-threatinfo-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Playbooks, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/websession-summarized-threatinfov1-cl.html">WebSession_Summarized_ThreatInfoV1_CL</a> 📖 🔶</td>
   <td style="text-align:left">Content</td>
   <td style="text-align:center"><a href="tables/websession-summarized-threatinfov1-cl.html">1</a></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:left">Analytics, Playbooks, Workbooks</td>
+  <td style="text-align:left">Analytics, Playbooks, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/whisperasnreputation-cl.html">WhisperASNReputation_CL</a> 📖</td>
@@ -17668,14 +17675,14 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/windowsevent.html">11</a></td>
   <td style="text-align:center"><a href="tables/windowsevent.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks, custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/windowsfirewall.html">WindowsFirewall</a> 📖</td>
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/windowsfirewall.html">7</a></td>
   <td style="text-align:center"><a href="tables/windowsfirewall.html">1</a></td>
-  <td style="text-align:left">Analytics, Workbooks</td>
+  <td style="text-align:left">Analytics, Workbooks (2)</td>
 </tr>
 <tr>
   <td><a href="tables/windowsserverassessmentrecommendation.html">WindowsServerAssessmentRecommendation</a> 📖</td>
@@ -17710,7 +17717,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/wizauditlogsv3-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/wizauditlogsv3-cl.html">1</a></td>
-  <td style="text-align:left">-</td>
+  <td style="text-align:left">Workbooks</td>
 </tr>
 <tr>
   <td><a href="tables/wizauditlogsv3-cl.html">WizAuditlogsV3_CL</a> 📖</td>
@@ -17724,7 +17731,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/wizdetectionsv3-cl.html">1</a></td>
   <td style="text-align:center"><a href="tables/wizdetectionsv3-cl.html">1</a></td>
-  <td style="text-align:left">-</td>
+  <td style="text-align:left">Workbooks</td>
 </tr>
 <tr>
   <td><a href="tables/wizissues-cl.html">WizIssues_CL</a> 📖 🔶</td>
@@ -18354,7 +18361,7 @@
   <td style="text-align:left">Connector</td>
   <td style="text-align:center"><a href="tables/zpa-cl.html">2</a></td>
   <td style="text-align:center"><a href="tables/zpa-cl.html">2</a></td>
-  <td style="text-align:left">Analytics, Hunting, Workbooks</td>
+  <td style="text-align:left">Analytics, Hunting, Workbooks (2), custom_detection</td>
 </tr>
 <tr>
   <td><a href="tables/ztsgraph.html">ZTSGraph</a> 📖</td>

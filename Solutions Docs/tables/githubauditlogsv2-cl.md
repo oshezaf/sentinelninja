@@ -532,7 +532,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (21)
+## Content Items Using This Table (34)
 
 ### Analytic Rules (13)
 
@@ -553,6 +553,26 @@ This table is ingested by the following connectors:
 | [GitHub Activites from a New Country](../content/github-github-activites-from-a-new-country-f041e01d-840d-43da-95c8-4188f6cef546-14943f98.md) |  |
 | [GitHub Two Factor Auth Disable](../content/github-github-two-factor-auth-disable-3ff0fffb-d963-40c0-b235-3404f915add7-154f9e3d.md) |  |
 | [NRT GitHub Two Factor Auth Disable](../content/github-nrt-github-two-factor-auth-disable-594c653d-719a-4c23-b028-36e3413e632e-4470b247.md) |  |
+
+### Defender Custom Detections (13)
+
+**In solution [GitHub](../solutions/github.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [GitHub - A payment method was removed](../content/github-github-a-payment-method-was-removed-xdr-6bb50582-caac-4a9b-9afb-3fee766ebbf7-0fda4574.md) |  |
+| [GitHub - Oauth application - a client secret was removed](../content/github-github-oauth-application-a-client-secret-was-removed-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c5-001037a3.md) |  |
+| [GitHub - Repository was created](../content/github-github-repository-was-created-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c2-7aa13eb3.md) |  |
+| [GitHub - Repository was destroyed](../content/github-github-repository-was-destroyed-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c3-a6898a5f.md) |  |
+| [GitHub - User visibility Was changed](../content/github-github-user-visibility-was-changed-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe20c9-d33441f2.md) |  |
+| [GitHub - User was added to the organization](../content/github-github-user-was-added-to-the-organization-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c4-b4ec7780.md) |  |
+| [GitHub - User was blocked](../content/github-github-user-was-blocked-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c8-3134676f.md) |  |
+| [GitHub - User was invited to the repository](../content/github-github-user-was-invited-to-the-repository-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe40c9-7ff04926.md) |  |
+| [GitHub - pull request was created](../content/github-github-pull-request-was-created-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c7-4e79d11a.md) |  |
+| [GitHub - pull request was merged](../content/github-github-pull-request-was-merged-xdr-0b85a077-8ba5-4cb5-90f7-1e882afe10c6-a2dd1a43.md) |  |
+| [GitHub Activites from a New Country](../content/github-github-activites-from-a-new-country-xdr-f041e01d-840d-43da-95c8-4188f6cef546-6e1cb142.md) |  |
+| [GitHub Two Factor Auth Disable](../content/github-github-two-factor-auth-disable-xdr-3ff0fffb-d963-40c0-b235-3404f915add7-c8ffa62e.md) |  |
+| [NRT GitHub Two Factor Auth Disable](../content/github-nrt-github-two-factor-auth-disable-xdr-594c653d-719a-4c23-b028-36e3413e632e-2c38a839.md) |  |
 
 ### Hunting Queries (8)
 

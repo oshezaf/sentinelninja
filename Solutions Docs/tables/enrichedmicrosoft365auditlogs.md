@@ -69,7 +69,7 @@ This table is used by the following solutions:
 
 ---
 
-## Content Items Using This Table (1)
+## Content Items Using This Table (2)
 
 ### Workbooks (1)
 
@@ -79,23 +79,31 @@ This table is used by the following solutions:
 |:-------------|
 | [GSAM365EnrichedEvents](../content/global-secure-access-gsam365enrichedevents-b8162378.md) |
 
-## Selection Criteria Summary (1 criteria, 1 total references)
+### Defender Workbooks (1)
 
-References by type: 0 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
+**In solution [Global Secure Access](../solutions/global-secure-access.md):** `Workload in "Exchange,Other,SharePoint,Teams"`
+
+| Content Item |
+|:-------------|
+| [Enriched Microsoft 365 logs Workbook](../content/global-secure-access-enriched-microsoft-365-logs-workbook-9644d19f-1564-5c13-aa58-e18154a34367-d4d4eb8e.md) |
+
+## Selection Criteria Summary (1 criteria, 2 total references)
+
+References by type: 0 connectors, 2 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Workload in "Exchange,Other,SharePoint,Teams"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **1** | **0** | **0** | **1** |
+| `Workload in "Exchange,Other,SharePoint,Teams"` | - | 2 | - | - | **2** |
+| **Total** | **0** | **2** | **0** | **0** | **2** |
 
 ### Workload
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Exchange` | - | 1 | - | - | **1** |
-| `Other` | - | 1 | - | - | **1** |
-| `SharePoint` | - | 1 | - | - | **1** |
-| `Teams` | - | 1 | - | - | **1** |
+| `Exchange` | - | 2 | - | - | **2** |
+| `Other` | - | 2 | - | - | **2** |
+| `SharePoint` | - | 2 | - | - | **2** |
+| `Teams` | - | 2 | - | - | **2** |
 
 ---
 

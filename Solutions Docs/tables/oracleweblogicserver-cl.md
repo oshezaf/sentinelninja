@@ -61,7 +61,7 @@ This table is ingested by the following connectors:
 
 ---
 
-## Content Items Using This Table (21)
+## Content Items Using This Table (32)
 
 ### Analytic Rules (10)
 
@@ -79,6 +79,23 @@ This table is ingested by the following connectors:
 | [Oracle - Put file and get file from same IP address](../content/oracleweblogicserver-oracle-put-file-and-get-file-from-same-ip-address-033e98d2-5740-11ec-bf63-0242ac130002-3a782d67.md) |  |
 | [Oracle - Put suspicious file](../content/oracleweblogicserver-oracle-put-suspicious-file-edc2f2b4-573f-11ec-bf63-0242ac130002-ad5063a6.md) |  |
 | [Oracle - Request to sensitive files](../content/oracleweblogicserver-oracle-request-to-sensitive-files-9cc9ed36-573f-11ec-bf63-0242ac130002-d086dba1.md) |  |
+
+### Defender Custom Detections (10)
+
+**In solution [OracleWebLogicServer](../solutions/oracleweblogicserver.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Oracle - Command in URI](../content/oracleweblogicserver-oracle-command-in-uri-xdr-6ae36a5e-573f-11ec-bf63-0242ac130002-93145bdb.md) |  |
+| [Oracle - Malicious user agent](../content/oracleweblogicserver-oracle-malicious-user-agent-xdr-51d050ee-5740-11ec-bf63-0242ac130002-42529d5a.md) |  |
+| [Oracle - Multiple client errors from single IP](../content/oracleweblogicserver-oracle-multiple-client-errors-from-single-ip-xdr-41775080-5740-11ec-bf63-0242ac130002-4723e27d.md) |  |
+| [Oracle - Multiple server errors from single IP](../content/oracleweblogicserver-oracle-multiple-server-errors-from-single-ip-xdr-268f4fde-5740-11ec-bf63-0242ac130002-2f02b658.md) |  |
+| [Oracle - Multiple user agents for single source](../content/oracleweblogicserver-oracle-multiple-user-agents-for-single-source-xdr-44c7d12a-573f-11ec-bf63-0242ac130002-e321df40.md) |  |
+| [Oracle - Oracle WebLogic Exploit CVE-2021-2109](../content/oracleweblogicserver-oracle-oracle-weblogic-exploit-cve-2021-2109-xdr-67950168-5740-11ec-bf63-0242ac130002-20c038b8.md) |  |
+| [Oracle - Private IP in URL](../content/oracleweblogicserver-oracle-private-ip-in-url-xdr-153ce6d8-5740-11ec-bf63-0242ac130002-9333074d.md) |  |
+| [Oracle - Put file and get file from same IP address](../content/oracleweblogicserver-oracle-put-file-and-get-file-from-same-ip-address-xdr-033e98d2-5740-11ec-bf63-0242ac130002-9e321f1f.md) |  |
+| [Oracle - Put suspicious file](../content/oracleweblogicserver-oracle-put-suspicious-file-xdr-edc2f2b4-573f-11ec-bf63-0242ac130002-cee38f17.md) |  |
+| [Oracle - Request to sensitive files](../content/oracleweblogicserver-oracle-request-to-sensitive-files-xdr-9cc9ed36-573f-11ec-bf63-0242ac130002-81f7b9da.md) |  |
 
 ### Hunting Queries (10)
 
@@ -104,6 +121,14 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [OracleWorkbook](../content/oracleweblogicserver-oracleworkbook-2039f357.md) |  |
+
+### Defender Workbooks (1)
+
+**In solution [OracleWebLogicServer](../solutions/oracleweblogicserver.md):**
+
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Oracle WebLogic Server](../content/oracleweblogicserver-oracle-weblogic-server-c4fe915d-fba8-50bf-9095-ee4fb7319012-75e0b834.md) |  |
 
 ## Parsers Using This Table (1)
 

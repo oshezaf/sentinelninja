@@ -52,17 +52,19 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md), [Syslog via Legacy Agent](../connectors/syslog.md) | Analytics, Hunting, Workbooks |
+| [`Syslog`](../tables/syslog.md) | [Syslog via AMA](../connectors/syslogama.md), [Syslog via Legacy Agent](../connectors/syslog.md) | Analytics, Custom Detection, Defender Workbook, Hunting, Workbooks |
 
 ## Content Items
 
-This solution includes **18 content item(s)**:
+This solution includes **27 content item(s)**:
 
 | Content Type | Count |
 |:-------------|:------|
 | Hunting Queries | 9 |
 | Analytic Rules | 7 |
+| Custom Detection | 7 |
 | Workbooks | 2 |
+| Defender Workbook | 2 |
 
 ### Analytic Rules
 
@@ -75,6 +77,18 @@ This solution includes **18 content item(s)**:
 | [SSH - Potential Brute Force](../content/syslog-ssh-potential-brute-force-e1ce0eab-10d1-4aae-863f-9a383345ba88-08e1a5a9.md) | Low | CredentialAccess | [`Syslog`](../tables/syslog.md) |
 | [Squid proxy events for ToR proxies](../content/syslog-squid-proxy-events-for-tor-proxies-90d3f6ec-80fb-48e0-9937-2c70c9df9bad-1bd82f05.md) | Low | CommandAndControl | [`Syslog`](../tables/syslog.md) |
 | [Squid proxy events related to mining pools](../content/syslog-squid-proxy-events-related-to-mining-pools-80733eb7-35b2-45b6-b2b8-3c51df258206-05fb1303.md) | Low | CommandAndControl | [`Syslog`](../tables/syslog.md) |
+
+### Custom Detection
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Failed logon attempts in authpriv](../content/syslog-failed-logon-attempts-in-authpriv-xdr-e7ec9fa6-e7f7-41ed-a34b-b956837a3ee6-9cd7bbc4.md) | 'Identifies failed logon attempts from unknown users in Syslog authpriv logs. The unknown user means... | [`Syslog`](../tables/syslog.md) *(read)* |
+| [NRT Squid proxy events related to mining pools](../content/syslog-nrt-squid-proxy-events-related-to-mining-pools-xdr-dd03057e-4347-4853-bf1e-2b2d21eb4e59-2e6291c3.md) | 'Checks for Squid proxy events in Syslog associated with common mining pools .This query presumes th... | [`Syslog`](../tables/syslog.md) *(read)* |
+| [SFTP File transfer above threshold](../content/syslog-sftp-file-transfer-above-threshold-xdr-bb6a74c8-889d-4c6e-8412-7d5efe33f4ed-df2c2c95.md) | 'Identifies SFTP File Transfers above certain threshold in a 15min time period. It requires SFTP VER... | [`Syslog`](../tables/syslog.md) *(read)* |
+| [SFTP File transfer folder count above threshold](../content/syslog-sftp-file-transfer-folder-count-above-threshold-xdr-7355434e-09d5-4401-b56d-e03e9379dfb1-feefef4f.md) | 'Identifies SFTP File Transfers with distinct folder count above certain threshold in a 15min time p... | [`Syslog`](../tables/syslog.md) *(read)* |
+| [SSH - Potential Brute Force](../content/syslog-ssh-potential-brute-force-xdr-e1ce0eab-10d1-4aae-863f-9a383345ba88-622d024c.md) | 'Identifies an IP address that had 15 failed attempts to sign in via SSH in a 4 hour block during a ... | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Squid proxy events for ToR proxies](../content/syslog-squid-proxy-events-for-tor-proxies-xdr-90d3f6ec-80fb-48e0-9937-2c70c9df9bad-581b8b35.md) | 'Check for Squid proxy events associated with common ToR proxies. This query presumes the default sq... | [`Syslog`](../tables/syslog.md) *(read)* |
+| [Squid proxy events related to mining pools](../content/syslog-squid-proxy-events-related-to-mining-pools-xdr-80733eb7-35b2-45b6-b2b8-3c51df258206-715ff51b.md) | 'Checks for Squid proxy events in Syslog associated with common mining pools. This query presumes th... | [`Syslog`](../tables/syslog.md) *(read)* |
 
 ### Hunting Queries
 
@@ -96,6 +110,13 @@ This solution includes **18 content item(s)**:
 |:-----|:------------|
 | [LinuxMachines](../content/syslog-linuxmachines-b765d65a.md) | [`Syslog`](../tables/syslog.md) |
 | [SyslogConnectorsOverviewWorkbook](../content/syslog-syslogconnectorsoverviewworkbook-1e6251c7.md) | - |
+
+### Defender Workbook
+
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [LinuxMachines](../content/syslog-linuxmachines-86af6d5b-c5cd-520c-a27a-e0a19411bf1d-bf8ccb95.md) | - | [`Syslog`](../tables/syslog.md) *(read)* |
+| [SyslogConnectorsOverviewWorkbook](../content/syslog-syslogconnectorsoverviewworkbook-e14e2fbc-6027-525d-9941-45e1e7fc5a14-d86d88b7.md) | - | - |
 
 ## Release Notes
 
