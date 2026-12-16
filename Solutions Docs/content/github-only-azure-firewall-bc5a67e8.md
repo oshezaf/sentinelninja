@@ -1,6 +1,6 @@
 # Azure Firewall
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Content Index](../content/content-index.md)
 
@@ -29,6 +29,10 @@ Gain insights into Azure Firewall events. You can learn about your application a
 | **Logo** | AzFirewalls.svg |
 | **Preview Images** | AzureFirewallWorkbookWhite1.PNG, AzureFirewallWorkbookBlack1.PNG, AzureFirewallWorkbookWhite2.PNG, AzureFirewallWorkbookBlack2.PNG, AzureFirewallWorkbookWhite3.PNG, AzureFirewallWorkbookBlack3.PNG, AzureFirewallWorkbookWhite4.PNG, AzureFirewallWorkbookBlack4.PNG, AzureFirewallWorkbookWhite5.PNG, AzureFirewallWorkbookBlack5.PNG |
 
+## Alternative Source Locations
+
+- [Solutions/Azure Firewall/Workbooks/AzureFirewallWorkbook.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Azure%20Firewall/Workbooks/AzureFirewallWorkbook.json) — **Query-equivalent, nonidentical companion**: 49 extracted workbook queries match exactly; full parsed JSON differs
+
 ## Tables Used
 
 This content item queries data from the following tables:
@@ -39,7 +43,7 @@ This content item queries data from the following tables:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Workbooks](workbooks.md)
 

@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Azure_Sentinel.svg" alt="SOC-Process-Framework Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -67,15 +67,15 @@ This solution includes **24 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [Building_a_SOCLargeStaff](../content/soc-process-framework-building-a-soclargestaff-48143514.md) | - |
-| [Building_a_SOCMediumStaff](../content/soc-process-framework-building-a-socmediumstaff-8a8cc226.md) | - |
-| [Building_a_SOCPartTimeStaff](../content/soc-process-framework-building-a-socparttimestaff-8ef82164.md) | - |
-| [Building_a_SOCSmallStaff](../content/soc-process-framework-building-a-socsmallstaff-4a5be90f.md) | - |
-| [SOCIRPlanning](../content/soc-process-framework-socirplanning-18961eff.md) | *Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
-| [SOCProcessFramework](../content/soc-process-framework-socprocessframework-5c770df0.md) | [`Usage`](../tables/usage.md)<br>*Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
-| [UpdateSOCMaturityScore](../content/soc-process-framework-updatesocmaturityscore-d96c410d.md) | *Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Building_a_SOCLargeStaff](../content/soc-process-framework-building-a-soclargestaff-48143514.md) | - | - |
+| [Building_a_SOCMediumStaff](../content/soc-process-framework-building-a-socmediumstaff-8a8cc226.md) | - | - |
+| [Building_a_SOCPartTimeStaff](../content/soc-process-framework-building-a-socparttimestaff-8ef82164.md) | - | - |
+| [Building_a_SOCSmallStaff](../content/soc-process-framework-building-a-socsmallstaff-4a5be90f.md) | - | - |
+| [SOCIRPlanning](../content/soc-process-framework-socirplanning-18961eff.md) | - | *Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
+| [SOCProcessFramework](../content/soc-process-framework-socprocessframework-5c770df0.md) | - | [`Usage`](../tables/usage.md)<br>*Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
+| [UpdateSOCMaturityScore](../content/soc-process-framework-updatesocmaturityscore-d96c410d.md) | - | *Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
 
 ### Defender Workbook
 
@@ -186,7 +186,7 @@ This playbook uses a managed identity, which must have the Microsoft Sentinel Re
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/GoogleThreatIntelligence.svg" alt="Google Threat Intelligence Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -100,9 +100,9 @@ This solution includes **37 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [GoogleThreatIntelligence](../content/google-threat-intelligence-googlethreatintelligence-81b272e5.md) | [`GTI_FileScan_CL`](../tables/gti-filescan-cl.md)<br>[`GTI_URLScan_CL`](../tables/gti-urlscan-cl.md)<br>[`GTI_Vulnerabilities_CL`](../tables/gti-vulnerabilities-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [GoogleThreatIntelligence](../content/google-threat-intelligence-googlethreatintelligence-81b272e5.md) | - | [`GTI_FileScan_CL`](../tables/gti-filescan-cl.md)<br>[`GTI_URLScan_CL`](../tables/gti-urlscan-cl.md)<br>[`GTI_Vulnerabilities_CL`](../tables/gti-vulnerabilities-cl.md) |
 
 ### Playbooks
 
@@ -154,7 +154,7 @@ This solution includes **37 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

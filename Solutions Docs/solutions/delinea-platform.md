@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/DelineaLogo.svg" alt="Delinea Platform Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -84,12 +84,12 @@ This solution includes **22 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [DelineaIdentityAuthOverview](../content/delinea-platform-delineaidentityauthoverview-991f54fc.md) | [`DelineaAuditEvents_CL`](../tables/delineaauditevents-cl.md) |
-| [DelineaPrivilegedAccessThreatHunting](../content/delinea-platform-delineaprivilegedaccessthreathunting-e732df9b.md) | [`DelineaAuditEvents_CL`](../tables/delineaauditevents-cl.md) |
-| [DelineaSecretServerVaultActivity](../content/delinea-platform-delineasecretservervaultactivity-fecbbf4b.md) | [`DelineaAuditEvents_CL`](../tables/delineaauditevents-cl.md) |
-| [DelineaUserActivityInvestigation](../content/delinea-platform-delineauseractivityinvestigation-3bc7d9ec.md) | [`DelineaAuditEvents_CL`](../tables/delineaauditevents-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [DelineaIdentityAuthOverview](../content/delinea-platform-delineaidentityauthoverview-991f54fc.md) | - | [`DelineaAuditEvents_CL`](../tables/delineaauditevents-cl.md) |
+| [DelineaPrivilegedAccessThreatHunting](../content/delinea-platform-delineaprivilegedaccessthreathunting-e732df9b.md) | - | [`DelineaAuditEvents_CL`](../tables/delineaauditevents-cl.md) |
+| [DelineaSecretServerVaultActivity](../content/delinea-platform-delineasecretservervaultactivity-fecbbf4b.md) | - | [`DelineaAuditEvents_CL`](../tables/delineaauditevents-cl.md) |
+| [DelineaUserActivityInvestigation](../content/delinea-platform-delineauseractivityinvestigation-3bc7d9ec.md) | - | [`DelineaAuditEvents_CL`](../tables/delineaauditevents-cl.md) |
 
 ### Parsers
 
@@ -107,7 +107,7 @@ This solution includes **22 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

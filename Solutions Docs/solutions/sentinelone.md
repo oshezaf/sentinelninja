@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Azure_Sentinel.svg" alt="SentinelOne Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -143,9 +143,9 @@ This solution includes **35 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [SentinelOne](../content/sentinelone-sentinelone-8f12ec76.md) | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md)<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md)<br>[`SentinelOneAlertsV2_CL`](../tables/sentinelonealertsv2-cl.md)<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md)<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md)<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md)<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [SentinelOne](../content/sentinelone-sentinelone-8f12ec76.md) | - | [`SentinelOneActivities_CL`](../tables/sentineloneactivities-cl.md)<br>[`SentinelOneAgents_CL`](../tables/sentineloneagents-cl.md)<br>[`SentinelOneAlertsV2_CL`](../tables/sentinelonealertsv2-cl.md)<br>[`SentinelOneAlerts_CL`](../tables/sentinelonealerts-cl.md)<br>[`SentinelOneGroups_CL`](../tables/sentinelonegroups-cl.md)<br>[`SentinelOneThreats_CL`](../tables/sentinelonethreats-cl.md)<br>[`SentinelOne_CL`](../tables/sentinelone-cl.md) |
 
 ### Defender Workbook
 
@@ -184,7 +184,7 @@ This solution includes **35 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

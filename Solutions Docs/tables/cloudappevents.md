@@ -1,6 +1,6 @@
 # CloudAppEvents
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 
@@ -184,13 +184,13 @@ This table is ingested by the following connectors:
 | [File Malware by Top Malware Families (Anti Virus)](../content/microsoft-defender-xdr-file-malware-by-top-malware-families-anti-virus-a924de5a-89ce-43c7-8adc-b130e5f1924c-678bcc36.md) | `ActionType == "FileMalwareDetected"` |
 | [File Malware by Top Malware Families (Safe Attachments)](../content/microsoft-defender-xdr-file-malware-by-top-malware-families-safe-attachments-2de2de5d-87a3-4e13-9b97-5f42e44d0954-11fa443b.md) | `ActionType == "FileMalwareDetected"`<br>`UserAgent == "MS Scanner ATP"` |
 | [Group quarantine release](../content/microsoft-defender-xdr-group-quarantine-release-a12cac64-ea6d-46d4-91a6-262b165fb9ad-e8d4ae12.md) | `ActionType == "QuarantineReleaseMessage"` |
-| [High Confidence Phish Released](../content/microsoft-defender-xdr-high-confidence-phish-released-9e8faa62-7222-48a5-a78f-ef2d22f866dc-1957e796.md) | `ActionType == "QuarantineReleaseMessage"` |
+| [High Confidence Phish Released](../content/microsoft-defender-xdr-high-confidence-phish-released-9e8faa62-7222-48a5-a78f-ef2d22f866dc-1957e796.md) |  |
 | [Hunt for Admin email access](../content/microsoft-defender-xdr-hunt-for-admin-email-access-e55e178e-48ba-4313-918a-2d3e16a95441-f6af219e.md) | `ActionType == "AdminMailAccess"` |
 | [Hunt for TABL changes](../content/microsoft-defender-xdr-hunt-for-tabl-changes-bc2d8214-afb6-4876-b210-25b69325b9b2-61da6233.md) | `ActionType contains "TenantAllowBlockListItems"` |
-| [Hunt for alerts correlated with Teams messages](../content/microsoft-defender-xdr-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-10902042.md) | `ActionType == "ChatCreated"` |
-| [Identify acting user for reported phish](../content/microsoft-defender-xdr-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-c0081e9e.md) | `ActionType in "MoveToDeletedItems,MovedToDeletedItems"` |
+| [Hunt for alerts correlated with Teams messages](../content/microsoft-defender-xdr-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-10902042.md) |  |
+| [Identify acting user for reported phish](../content/microsoft-defender-xdr-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-c0081e9e.md) |  |
 | [Inbox rule changes which forward-redirect email](../content/microsoft-defender-xdr-inbox-rule-changes-which-forward-redirect-email-54569b06-47fc-41ae-9b00-f7d9b61337b6-8075b72d.md) | `ActionType contains "Set-InboxRule"` |
-| [MDO Threat Protection Detections trend over time](../content/microsoft-defender-xdr-mdo-threat-protection-detections-trend-over-time-eb0e4edb-f423-49f8-a02a-4ededdd30dd5-227c1309.md) | `ActionType in "AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission"` |
+| [MDO Threat Protection Detections trend over time](../content/microsoft-defender-xdr-mdo-threat-protection-detections-trend-over-time-eb0e4edb-f423-49f8-a02a-4ededdd30dd5-227c1309.md) |  |
 | [MDO daily detection summary report](../content/microsoft-defender-xdr-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-ce48d397.md) | `ActionType in "AdminSubmission,UserSubmission"`<br>`ActionType contains "ZAP"` |
 | [Mail item accessed](../content/microsoft-defender-xdr-mail-item-accessed-81ede5df-2ec3-40a5-9dff-1fe6a841079d-2af7c70a.md) |  |
 | [Malware detections by Workload Locations](../content/microsoft-defender-xdr-malware-detections-by-workload-locations-ef29d6b6-9192-46aa-b16a-082c2da2f78f-1fe5ecb9.md) | `ActionType == "FileMalwareDetected"` |
@@ -201,7 +201,7 @@ This table is ingested by the following connectors:
 | [New TABL Items](../content/microsoft-defender-xdr-new-tabl-items-92b76a34-502e-4a53-93ec-9fc37c3b358c-979994c7.md) | `ActionType == "New-TenantAllowBlockListItems"` |
 | [Number of unique accounts performing Teams message Admin submissions](../content/microsoft-defender-xdr-number-of-unique-accounts-performing-teams-message-admin-submissions-dc230eec-acc2-482f-8601-25125c8ff122-d6ba0e2a.md) | `ActionType == "AdminSubmissionSubmitted"` |
 | [Number of unique accounts performing Teams message User  submissions](../content/microsoft-defender-xdr-number-of-unique-accounts-performing-teams-message-user-submissions-489ad959-48eb-4c34-bed6-764cfd39214d-5f3551da.md) | `ActionType == "UserSubmission"` |
-| [Quarantine Release Email Details](../content/microsoft-defender-xdr-quarantine-release-email-details-6f96f6d7-d972-421e-a59f-6b9a8de81324-190bb1b5.md) | `ActionType == "QuarantineReleaseMessage"` |
+| [Quarantine Release Email Details](../content/microsoft-defender-xdr-quarantine-release-email-details-6f96f6d7-d972-421e-a59f-6b9a8de81324-190bb1b5.md) |  |
 | [Quarantine release trend](../content/microsoft-defender-xdr-quarantine-release-trend-9f135aef-ad25-4df2-bdab-8399978a36a2-1547d717.md) | `ActionType == "QuarantineReleaseMessage"` |
 | [Reported Microsoft Teams Calls](../content/microsoft-defender-xdr-reported-microsoft-teams-calls-225da6aa-6b34-448d-ab0b-72219d52bd44-184ac4aa.md) | `ActionType in "AdminSubmission,UserSubmission"` |
 | [Suspicious Microsoft Teams Callers by Impersonation-Style Identity](../content/microsoft-defender-xdr-suspicious-microsoft-teams-callers-by-impersonation-style-identity-37f3d0f5-8ac3-46a3-9b27-a4fd082b6348-8657cfbc.md) | `ActionType == "CallParticipantDetail"` |
@@ -227,7 +227,7 @@ This table is ingested by the following connectors:
 | [Top accounts performing user submissions (FP)](../content/microsoft-defender-xdr-top-accounts-performing-user-submissions-fp-2bf1fded-7eb8-4cff-9e1d-efd204cac3f6-2a2f1b21.md) | `ActionType == "UserSubmission"` |
 | [Total Submissions by Submission Type](../content/microsoft-defender-xdr-total-submissions-by-submission-type-53c58a33-668d-46e1-9714-5892c87650d9-17869076.md) | `ActionType in "AdminSubmission,UserSubmission"` |
 | [Total Submissions by Submission Type](../content/microsoft-defender-xdr-total-submissions-by-submission-type-8cde246b-7ed1-429c-933a-f7d0363dbbc0-38a58290.md) | `ActionType in "AdminSubmission,UserSubmission"` |
-| [Total number of detections by MDO](../content/microsoft-defender-xdr-total-number-of-detections-by-mdo-0717b136-a1ef-4af0-a911-e189d0064099-8ced6caf.md) | `ActionType in "AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission"` |
+| [Total number of detections by MDO](../content/microsoft-defender-xdr-total-number-of-detections-by-mdo-0717b136-a1ef-4af0-a911-e189d0064099-8ced6caf.md) |  |
 | [Unusual Volume of file deletion by users](../content/microsoft-defender-xdr-unusual-volume-of-file-deletion-by-users-2bdd260c-c687-4cb2-9992-87e5ce677678-3b144d45.md) |  |
 | [User Email Submission Trend (FN)](../content/microsoft-defender-xdr-user-email-submission-trend-fn-9c4359a1-0bf9-45b3-9a1a-f333c437a061-6ae2a9dd.md) | `ActionType in "AttackSimUserSubmission,UserSubmission"`<br>`ActionType contains "UserSubmission"` |
 | [User Email Submission Trend (FP)](../content/microsoft-defender-xdr-user-email-submission-trend-fp-97f0d020-be70-4732-b5d7-abcfeecc459c-9d7646cc.md) | `ActionType == "UserSubmission"` |
@@ -291,14 +291,14 @@ This table is ingested by the following connectors:
 | [File Malware by Top Malware Families (Anti Virus)](../content/github-only-file-malware-by-top-malware-families-anti-virus-db287ba5-344a-4e43-a94f-26e686203598-a949b17b.md) | `ActionType == "FileMalwareDetected"` |
 | [File Malware by Top Malware Families (Safe Attachments)](../content/github-only-file-malware-by-top-malware-families-safe-attachments-afd90d9e-f8f5-41c7-823a-616907392503-682bc828.md) | `ActionType == "FileMalwareDetected"`<br>`UserAgent == "MS Scanner ATP"` |
 | [Group quarantine release](../content/github-only-group-quarantine-release-a12cac64-ea6d-46d4-91a6-262b165fb9ad-9e1fce5c.md) | `ActionType == "QuarantineReleaseMessage"` |
-| [High Confidence Phish Released](../content/github-only-high-confidence-phish-released-9e8faa62-7222-48a5-a78f-ef2d22f866dc-1ada080f.md) | `ActionType == "QuarantineReleaseMessage"` |
+| [High Confidence Phish Released](../content/github-only-high-confidence-phish-released-9e8faa62-7222-48a5-a78f-ef2d22f866dc-1ada080f.md) |  |
 | [Hunt for Admin email access](../content/github-only-hunt-for-admin-email-access-e55e178e-48ba-4313-918a-2d3e16a95441-d5705ebe.md) | `ActionType == "AdminMailAccess"` |
 | [Hunt for TABL changes](../content/github-only-hunt-for-tabl-changes-bc2d8214-afb6-4876-b210-25b69325b9b2-e8de7769.md) | `ActionType contains "TenantAllowBlockListItems"` |
-| [Hunt for alerts correlated with Teams messages](../content/github-only-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-5cff556f.md) | `ActionType == "ChatCreated"` |
-| [Identify acting user for reported phish](../content/github-only-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-a6696a99.md) | `ActionType in "MoveToDeletedItems,MovedToDeletedItems"` |
+| [Hunt for alerts correlated with Teams messages](../content/github-only-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-5cff556f.md) |  |
+| [Identify acting user for reported phish](../content/github-only-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-a6696a99.md) |  |
 | [Inbox rule changes which forward-redirect email](../content/github-only-inbox-rule-changes-which-forward-redirect-email-54569b06-47fc-41ae-9b00-f7d9b61337b6-0da7ab8f.md) | `ActionType contains "Set-InboxRule"` |
 | [Integrate Purview with Cloud App Events](../content/github-only-integrate-purview-with-cloud-app-events-a1adce9c-5945-4a20-984e-d95b6071a791-32b130d4.md) |  |
-| [MDO Threat Protection Detections trend over time](../content/github-only-mdo-threat-protection-detections-trend-over-time-02698387-5bf0-4111-a6ca-0f592a238a8f-f1170f50.md) | `ActionType in "AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission"` |
+| [MDO Threat Protection Detections trend over time](../content/github-only-mdo-threat-protection-detections-trend-over-time-02698387-5bf0-4111-a6ca-0f592a238a8f-f1170f50.md) |  |
 | [MDO daily detection summary report](../content/github-only-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-5c96ae0a.md) | `ActionType in "AdminSubmission,UserSubmission"`<br>`ActionType contains "ZAP"` |
 | [Mail item accessed](../content/github-only-mail-item-accessed-81ede5df-2ec3-40a5-9dff-1fe6a841079d-d3832633.md) |  |
 | [MailItemsAccessed Throttling [Nobelium]](../content/github-only-mailitemsaccessed-throttling-[nobelium]-67c763f7-c4fd-4b0f-9d4b-19246d1ec6d7-6db39084.md) | `ActionType == "MailItemsAccessed"` |
@@ -318,7 +318,7 @@ This table is ingested by the following connectors:
 | [OAuth Apps reading mail both via GraphAPI and directly [Nobelium]](../content/github-only-oauth-apps-reading-mail-both-via-graphapi-and-directly-[nobelium]-8ea80cde-a211-45e3-a7c3-62fae160026c-a816b2f6.md) | `ActionType == "MailItemsAccessed"` |
 | [OAuth Apps reading mail via GraphAPI anomaly [Nobelium]](../content/github-only-oauth-apps-reading-mail-via-graphapi-anomaly-[nobelium]-010d76aa-f2e9-4b88-8134-1ae59655aafe-f5708c74.md) | `ActionType == "MailItemsAccessed"` |
 | [Policy configuration changes for CloudApp Events](../content/github-only-policy-configuration-changes-for-cloudapp-events-fcd4d774-a0c2-4d12-9e9f-f51dfc310873-988943c1.md) | `ActionType in "Add owner to policy.,Add policy to service principal.,Add policy.,Delete policy.,Remove-CrossTenantAccessPolicy,Remove-LabelPolicy,Update authorization policy.,Update policy.,Write PolicyAssignments,Write PolicyExemptions"` |
-| [Quarantine Release Email Details](../content/github-only-quarantine-release-email-details-6f96f6d7-d972-421e-a59f-6b9a8de81324-4e2cbc7d.md) | `ActionType == "QuarantineReleaseMessage"` |
+| [Quarantine Release Email Details](../content/github-only-quarantine-release-email-details-6f96f6d7-d972-421e-a59f-6b9a8de81324-4e2cbc7d.md) |  |
 | [Quarantine release trend](../content/github-only-quarantine-release-trend-9f135aef-ad25-4df2-bdab-8399978a36a2-1a59411f.md) | `ActionType == "QuarantineReleaseMessage"` |
 | [Reported Microsoft Teams Calls](../content/github-only-reported-microsoft-teams-calls-27cb923c-8d66-4caa-b52b-bce52e51d585-3a07133b.md) | `ActionType in "AdminSubmission,UserSubmission"` |
 | [Risky Sign-in with ElevateAccess](../content/github-only-risky-sign-in-with-elevateaccess-158b565b-411b-4dec-81de-2d2bcaf0c34c-455b10c6.md) |  |
@@ -347,7 +347,7 @@ This table is ingested by the following connectors:
 | [Top accounts performing user submissions (FP)](../content/github-only-top-accounts-performing-user-submissions-fp-fa0ce1b0-59fa-4fea-87e8-6752951cec3f-b73e8391.md) | `ActionType == "UserSubmission"` |
 | [Total Submissions by Submission State](../content/github-only-total-submissions-by-submission-state-47e8ea7f-a7eb-4fe3-a96b-efe01155d9d3-5774f28b.md) | `ActionType in "AdminSubmission,UserSubmission"` |
 | [Total Submissions by Submission Type](../content/github-only-total-submissions-by-submission-type-9fd55150-611d-400c-a27f-b18f33c18a41-31b1705c.md) | `ActionType in "AdminSubmission,UserSubmission"` |
-| [Total number of detections by MDO](../content/github-only-total-number-of-detections-by-mdo-e1903106-9b25-472e-b4b7-4bcc05328a48-65f69a82.md) | `ActionType in "AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission"` |
+| [Total number of detections by MDO](../content/github-only-total-number-of-detections-by-mdo-e1903106-9b25-472e-b4b7-4bcc05328a48-65f69a82.md) |  |
 | [Unusual volume of file deletion by user.](../content/github-only-unusual-volume-of-file-deletion-by-user.-611ebbc2-c789-42ad-93e3-6dc02bfa5e3d-b849c152.md) |  |
 | [UpdateStsRefreshToken[Solorigate]](../content/github-only-updatestsrefreshtoken[solorigate]-634dfbd6-0a42-40da-854e-2161cf137f14-89e3d513.md) | `ActionType == "Update StsRefreshTokenValidFrom Timestamp."`<br>`RawEventData !has "Directorysync"` |
 | [User Email Submission Trend (FN)](../content/github-only-user-email-submission-trend-fn-395047c1-254e-43fb-ad6e-ae74c8e0a873-b9601c69.md) | `ActionType in "AttackSimUserSubmission,UserSubmission"`<br>`ActionType contains "UserSubmission"` |
@@ -378,13 +378,13 @@ This table is ingested by the following connectors:
 |:-------------|
 | [HybridAttack-Cloud&Identity](../content/hybrid-attack-cloud-&-identity-hybridattack-cloud&identity-847f4a4f.md) |
 
-**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"`
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
-| Workbook |
-|:-------------|
-| [MaturityModelForEventLogManagement_M2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagement-m2131-12ca6fed.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagement_M2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagement-m2131-12ca6fed.md) |  |
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,SubmissionNotification,TeamsImpersonationDetected,UserSubmission"`<br>`ActionType == "Automated Remediation"`<br>`ActionType contains "AdminSubmission"`<br>`ActionType contains "AdminSubmissionTriage"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "UserSubmissionTriage"`<br>`ActionType contains "ZAP"`<br>`ActionType has "ClickAllowed"`<br>`ActionType has "ClickBlocked"`<br>`ActionType has "Malware ZAP"`<br>`ActionType has "Phish ZAP"`<br>`ActionType has "Spam ZAP"`<br>`ActionType has "ZAP"`<br>`ActionType has_any "ClickAllowed"`<br>`ActionType has_any "ClickBlocked"`<br>`ActionType has_any "UrlErrorPage"`<br>`ActionType has_any "UrlScanInProgress"`<br>`ActionType startswith "AdminSubmission"`<br>`ActionType startswith "UserSubmission"`
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,Malware ZAP,Phish ZAP,SubmissionNotification,UserSubmission"`<br>`ActionType contains "AdminSubmission"`<br>`ActionType contains "AdminSubmissionTriage"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "UserSubmissionTriage"`<br>`ActionType startswith "AdminSubmission"`<br>`ActionType startswith "UserSubmission"`
 
 | Workbook |
 |:-------------|
@@ -400,26 +400,26 @@ This table is ingested by the following connectors:
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
-| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) | `ActionType in "Add member to role,Add service principal.,Add user,InteractiveLogon,LogonSuccess,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) | `ActionType == "Add service principal."` |
 | [Microsoft Copilot For Security Monitoring](../content/github-only-microsoft-copilot-for-security-monitoring-0b6e671b.md) | `ActionType in "Register Microsoft.SecurityCopilot,Write Capacities"` |
 | [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
-| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) | `ActionType in "Add member to role,Add service principal.,Add user,InteractiveLogon,LogonSuccess,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) | `ActionType == "Add service principal."` |
 
 ### Defender Workbooks (4)
 
-**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"`
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
-| Content Item |
-|:-------------|
-| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,SubmissionNotification,TeamsImpersonationDetected,UserSubmission"`<br>`ActionType == "Automated Remediation"`<br>`ActionType contains "AdminSubmission"`<br>`ActionType contains "AdminSubmissionTriage"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "UserSubmissionTriage"`<br>`ActionType contains "ZAP"`<br>`ActionType has "ClickAllowed"`<br>`ActionType has "ClickBlocked"`<br>`ActionType has "Malware ZAP"`<br>`ActionType has "Phish ZAP"`<br>`ActionType has "Spam ZAP"`<br>`ActionType has "ZAP"`<br>`ActionType has_any "ClickAllowed"`<br>`ActionType has_any "ClickBlocked"`<br>`ActionType has_any "UrlErrorPage"`<br>`ActionType has_any "UrlScanInProgress"`<br>`ActionType startswith "AdminSubmission"`<br>`ActionType startswith "UserSubmission"`
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,Malware ZAP,Phish ZAP,SubmissionNotification,UserSubmission"`<br>`ActionType contains "AdminSubmission"`<br>`ActionType contains "AdminSubmissionTriage"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "UserSubmissionTriage"`<br>`ActionType startswith "AdminSubmission"`<br>`ActionType startswith "UserSubmission"`
 
 | Content Item |
 |:-------------|
 | [Microsoft Defender for Office 365 Detections and Insights](../content/microsoft-defender-xdr-microsoft-defender-for-office-365-detections-and-insights-e39952df-ba60-50cf-80f6-76f7a2ebf57c-6e21dedc.md) |
 
-**In solution [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md):** `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,SubmissionNotification,TeamsImpersonationDetected,UserSubmission"`<br>`ActionType == "Automated Remediation"`<br>`ActionType contains "AdminSubmission"`<br>`ActionType contains "AdminSubmissionTriage"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "UserSubmissionTriage"`<br>`ActionType contains "ZAP"`<br>`ActionType has "ClickAllowed"`<br>`ActionType has "ClickBlocked"`<br>`ActionType has "Malware ZAP"`<br>`ActionType has "Phish ZAP"`<br>`ActionType has "Spam ZAP"`<br>`ActionType has "ZAP"`<br>`ActionType has_any "ClickAllowed"`<br>`ActionType has_any "ClickBlocked"`<br>`ActionType has_any "UrlErrorPage"`<br>`ActionType has_any "UrlScanInProgress"`<br>`ActionType startswith "AdminSubmission"`<br>`ActionType startswith "UserSubmission"`
+**In solution [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md):** `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,Malware ZAP,Phish ZAP,SubmissionNotification,UserSubmission"`<br>`ActionType contains "AdminSubmission"`<br>`ActionType contains "AdminSubmissionTriage"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "UserSubmissionTriage"`<br>`ActionType startswith "AdminSubmission"`<br>`ActionType startswith "UserSubmission"`
 
 | Content Item |
 |:-------------|
@@ -431,9 +431,9 @@ This table is ingested by the following connectors:
 |:-------------|
 | [Insider Risk Management](../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.md) |
 
-## Selection Criteria Summary (51 criteria, 189 total references)
+## Selection Criteria Summary (47 criteria, 175 total references)
 
-References by type: 0 connectors, 189 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 175 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -442,15 +442,14 @@ References by type: 0 connectors, 189 content items, 0 ASIM parsers, 0 other par
 | `ActionType in "AdminSubmission,UserSubmission"` | - | 9 | - | - | **9** |
 | `ActionType == "MailItemsAccessed"` | - | 8 | - | - | **8** |
 | `ActionType == "FileMalwareDetected"` | - | 8 | - | - | **8** |
-| `ActionType == "QuarantineReleaseMessage"` | - | 8 | - | - | **8** |
 | `ActionType == "AdminSubmissionSubmitted"`<br>`ActionType contains "Submission"` | - | 8 | - | - | **8** |
-| `ActionType in "AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission"` | - | 4 | - | - | **4** |
 | `ActionType == "CallParticipantDetail"` | - | 4 | - | - | **4** |
+| `ActionType == "QuarantineReleaseMessage"` | - | 4 | - | - | **4** |
 | `ActionType contains "AdminSubmission"` | - | 4 | - | - | **4** |
 | `ActionType in "SubmissionNotification,UserSubmission"` | - | 4 | - | - | **4** |
 | `ActionType in "AttackSimUserSubmission,UserSubmission"`<br>`ActionType contains "UserSubmission"` | - | 4 | - | - | **4** |
 | `ActionType == "TeamsImpersonationDetected"` | - | 3 | - | - | **3** |
-| `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,SubmissionNotification,TeamsImpersonationDetected,UserSubmission"`<br>`ActionType == "Automated Remediation"`<br>`ActionType contains "AdminSubmission"`<br>`ActionType contains "AdminSubmissionTriage"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "UserSubmissionTriage"`<br>`ActionType contains "ZAP"`<br>`ActionType has "ClickAllowed"`<br>`ActionType has "ClickBlocked"`<br>`ActionType has "Malware ZAP"`<br>`ActionType has "Phish ZAP"`<br>`ActionType has "Spam ZAP"`<br>`ActionType has "ZAP"`<br>`ActionType has_any "ClickAllowed"`<br>`ActionType has_any "ClickBlocked"`<br>`ActionType has_any "UrlErrorPage"`<br>`ActionType has_any "UrlScanInProgress"`<br>`ActionType startswith "AdminSubmission"`<br>`ActionType startswith "UserSubmission"` | - | 3 | - | - | **3** |
+| `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,Malware ZAP,Phish ZAP,SubmissionNotification,UserSubmission"`<br>`ActionType contains "AdminSubmission"`<br>`ActionType contains "AdminSubmissionTriage"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "UserSubmissionTriage"`<br>`ActionType startswith "AdminSubmission"`<br>`ActionType startswith "UserSubmission"` | - | 3 | - | - | **3** |
 | `ActionType == "Set-AtpPolicyForO365"`<br>`Application == "Microsoft Exchange Online"` | - | 2 | - | - | **2** |
 | `ActionType in "AdminSubmissionSubmitted,Malware ZAP,Phish ZAP,Redelivery"` | - | 2 | - | - | **2** |
 | `ActionType == "AdminMailAccess"` | - | 2 | - | - | **2** |
@@ -461,17 +460,14 @@ References by type: 0 connectors, 189 content items, 0 ASIM parsers, 0 other par
 | `ActionType in "AddedToSecureLink,SecureLinkCreated"`<br>`Application in "Microsoft OneDrive for Business,Microsoft SharePoint Online"` | - | 2 | - | - | **2** |
 | `ActionType contains "Set-InboxRule"` | - | 2 | - | - | **2** |
 | `ActionType == "FileMalwareDetected"`<br>`UserAgent == "MS Scanner ATP"` | - | 2 | - | - | **2** |
-| `ActionType == "ChatCreated"` | - | 2 | - | - | **2** |
 | `ActionType in "AdminSubmissionTriage,UserSubmissionTriage"` | - | 2 | - | - | **2** |
 | `ActionType == "AirInvestigationData"` | - | 2 | - | - | **2** |
 | `ActionType == "ChatCreated"`<br>`Application == "Microsoft Teams"` | - | 2 | - | - | **2** |
 | `ActionType contains "AdminSubmissionTriage"` | - | 2 | - | - | **2** |
-| `ActionType in "MoveToDeletedItems,MovedToDeletedItems"` | - | 2 | - | - | **2** |
 | `ActionType contains "UserSubmissionTriage"` | - | 2 | - | - | **2** |
 | `ActionType == "TeamsAdminAction"` | - | 2 | - | - | **2** |
-| `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` | - | 2 | - | - | **2** |
 | `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"`<br>`ActivityType == "LogOn"` | - | 2 | - | - | **2** |
-| `ActionType in "Add member to role,Add service principal.,Add user,InteractiveLogon,LogonSuccess,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` | - | 2 | - | - | **2** |
+| `ActionType == "Add service principal."` | - | 2 | - | - | **2** |
 | `ActionType in "Add owner to policy.,Add policy to service principal.,Add policy.,Delete policy.,Remove-CrossTenantAccessPolicy,Remove-LabelPolicy,Update authorization policy.,Update policy.,Write PolicyAssignments,Write PolicyExemptions"` | - | 1 | - | - | **1** |
 | `ActionType == "MailItemsAccessed"`<br>`Application has "Exchange"` | - | 1 | - | - | **1** |
 | `ActionType in "Set domain authentication.,Set federation settings on domain."` | - | 1 | - | - | **1** |
@@ -488,64 +484,39 @@ References by type: 0 connectors, 189 content items, 0 ASIM parsers, 0 other par
 | `ActionType == "Add member to role."`<br>`Application == "Office 365"` | - | 1 | - | - | **1** |
 | `ActionType in "MailItemsAccessed,New-InboxRule,Set-InboxRule,Set-Mailbox"` | - | 1 | - | - | **1** |
 | `ActionType in "Register Microsoft.SecurityCopilot,Write Capacities"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **189** | **0** | **0** | **189** |
+| **Total** | **0** | **175** | **0** | **0** | **175** |
 
 ### ActionType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `UserSubmission` | - | 60 | - | - | **60** |
+| `UserSubmission` | - | 56 | - | - | **56** |
 | `AdminSubmissionSubmitted` | - | 43 | - | - | **43** |
-| `AdminSubmission` | - | 18 | - | - | **18** |
+| `AdminSubmission` | - | 14 | - | - | **14** |
 | `MailItemsAccessed` | - | 11 | - | - | **11** |
 | `contains Submission` | - | 11 | - | - | **11** |
 | `FileMalwareDetected` | - | 10 | - | - | **10** |
-| `Malware ZAP` | - | 9 | - | - | **9** |
-| `Phish ZAP` | - | 9 | - | - | **9** |
-| `QuarantineReleaseMessage` | - | 8 | - | - | **8** |
 | `CallParticipantDetail` | - | 7 | - | - | **7** |
 | `contains AdminSubmission` | - | 7 | - | - | **7** |
 | `SubmissionNotification` | - | 7 | - | - | **7** |
 | `AttackSimUserSubmission` | - | 7 | - | - | **7** |
 | `contains UserSubmission` | - | 7 | - | - | **7** |
-| `TeamsImpersonationDetected` | - | 6 | - | - | **6** |
-| `Add member to role` | - | 6 | - | - | **6** |
-| `Add user` | - | 6 | - | - | **6** |
-| `InteractiveLogon` | - | 6 | - | - | **6** |
-| `RemoteInteractiveLogon` | - | 6 | - | - | **6** |
-| `Reset user password` | - | 6 | - | - | **6** |
-| `ResourceAccess` | - | 6 | - | - | **6** |
-| `Sign-in` | - | 6 | - | - | **6** |
-| `Update user` | - | 6 | - | - | **6** |
-| `contains ZAP` | - | 5 | - | - | **5** |
+| `Malware ZAP` | - | 5 | - | - | **5** |
+| `Phish ZAP` | - | 5 | - | - | **5** |
 | `contains AdminSubmissionTriage` | - | 5 | - | - | **5** |
 | `contains UserSubmissionTriage` | - | 5 | - | - | **5** |
-| `ChatCreated` | - | 4 | - | - | **4** |
+| `QuarantineReleaseMessage` | - | 4 | - | - | **4** |
 | `Add service principal credentials.` | - | 4 | - | - | **4** |
+| `TeamsImpersonationDetected` | - | 3 | - | - | **3** |
 | `Update application - Certificates` | - | 3 | - | - | **3** |
 | `Add service principal.` | - | 3 | - | - | **3** |
-| `CallReported` | - | 3 | - | - | **3** |
-| `ClickAllowed` | - | 3 | - | - | **3** |
-| `ClickBlocked` | - | 3 | - | - | **3** |
-| `ClickBlockedByTenantPolicy` | - | 3 | - | - | **3** |
-| `Spam ZAP` | - | 3 | - | - | **3** |
-| `Automated Remediation` | - | 3 | - | - | **3** |
-| `has ClickAllowed` | - | 3 | - | - | **3** |
-| `has ClickBlocked` | - | 3 | - | - | **3** |
-| `has Malware ZAP` | - | 3 | - | - | **3** |
-| `has Phish ZAP` | - | 3 | - | - | **3** |
-| `has Spam ZAP` | - | 3 | - | - | **3** |
-| `has ZAP` | - | 3 | - | - | **3** |
-| `has_any ClickAllowed` | - | 3 | - | - | **3** |
-| `has_any ClickBlocked` | - | 3 | - | - | **3** |
-| `has_any UrlErrorPage` | - | 3 | - | - | **3** |
-| `has_any UrlScanInProgress` | - | 3 | - | - | **3** |
 | `startswith AdminSubmission` | - | 3 | - | - | **3** |
 | `startswith UserSubmission` | - | 3 | - | - | **3** |
 | `Set-AtpPolicyForO365` | - | 2 | - | - | **2** |
 | `Redelivery` | - | 2 | - | - | **2** |
 | `AdminMailAccess` | - | 2 | - | - | **2** |
 | `contains TenantAllowBlockListItems` | - | 2 | - | - | **2** |
+| `contains ZAP` | - | 2 | - | - | **2** |
 | `New-TenantAllowBlockListItems` | - | 2 | - | - | **2** |
 | `Added users and/or groups to shared file/folder` | - | 2 | - | - | **2** |
 | `Invited user to Dropbox` | - | 2 | - | - | **2** |
@@ -555,11 +526,17 @@ References by type: 0 connectors, 189 content items, 0 ASIM parsers, 0 other par
 | `AdminSubmissionTriage` | - | 2 | - | - | **2** |
 | `UserSubmissionTriage` | - | 2 | - | - | **2** |
 | `AirInvestigationData` | - | 2 | - | - | **2** |
-| `MoveToDeletedItems` | - | 2 | - | - | **2** |
-| `MovedToDeletedItems` | - | 2 | - | - | **2** |
+| `ChatCreated` | - | 2 | - | - | **2** |
 | `Consent to application.` | - | 2 | - | - | **2** |
 | `TeamsAdminAction` | - | 2 | - | - | **2** |
-| `LogonSuccess` | - | 2 | - | - | **2** |
+| `Add member to role` | - | 2 | - | - | **2** |
+| `Add user` | - | 2 | - | - | **2** |
+| `InteractiveLogon` | - | 2 | - | - | **2** |
+| `RemoteInteractiveLogon` | - | 2 | - | - | **2** |
+| `Reset user password` | - | 2 | - | - | **2** |
+| `ResourceAccess` | - | 2 | - | - | **2** |
+| `Sign-in` | - | 2 | - | - | **2** |
+| `Update user` | - | 2 | - | - | **2** |
 | `Add owner to policy.` | - | 1 | - | - | **1** |
 | `Add policy to service principal.` | - | 1 | - | - | **1** |
 | `Add policy.` | - | 1 | - | - | **1** |
@@ -632,7 +609,7 @@ References by type: 0 connectors, 189 content items, 0 ASIM parsers, 0 other par
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 

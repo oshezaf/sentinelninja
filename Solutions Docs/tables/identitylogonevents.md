@@ -1,6 +1,6 @@
 # IdentityLogonEvents
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 
@@ -125,7 +125,7 @@ This table is ingested by the following connectors:
 
 ### Workbooks (3)
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "LogonFailed,LogonSuccess"`<br>`LogonType in "Credentials validation,Resource access"`
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `LogonType in "Credentials validation,Resource access"`
 
 | Workbook |
 |:-------------|
@@ -146,19 +146,18 @@ This table is ingested by the following connectors:
 |:-------------|
 | [Microsoft Defender For Identity](../content/microsoft-defender-xdr-microsoft-defender-for-identity-200c5dd2-9786-5619-8425-4508a238d76a-5d1e0dd6.md) |
 
-## Selection Criteria Summary (7 criteria, 9 total references)
+## Selection Criteria Summary (6 criteria, 9 total references)
 
 References by type: 0 connectors, 9 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `ActionType == "LogonSuccess"`<br>`Protocol == "Kerberos"` | - | 3 | - | - | **3** |
+| `LogonType in "Credentials validation,Resource access"` | - | 2 | - | - | **2** |
 | `Application == "Active Directory"`<br>`LogonType in "Failed logon,Resource access"`<br>`Protocol == "Kerberos"` | - | 1 | - | - | **1** |
 | `AccountName startswith "XXX"` | - | 1 | - | - | **1** |
 | `ISP != "INTERNAL_NETWORK"` | - | 1 | - | - | **1** |
-| `ActionType in "LogonFailed,LogonSuccess"`<br>`LogonType in "Credentials validation,Resource access"` | - | 1 | - | - | **1** |
 | `ActionType in "LogonFailed,LogonSuccess,TicketRequested"` | - | 1 | - | - | **1** |
-| `LogonType in "Credentials validation,Resource access"` | - | 1 | - | - | **1** |
 | **Total** | **0** | **9** | **0** | **0** | **9** |
 
 ### AccountName
@@ -171,8 +170,8 @@ References by type: 0 connectors, 9 content items, 0 ASIM parsers, 0 other parse
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `LogonSuccess` | - | 5 | - | - | **5** |
-| `LogonFailed` | - | 2 | - | - | **2** |
+| `LogonSuccess` | - | 4 | - | - | **4** |
+| `LogonFailed` | - | 1 | - | - | **1** |
 | `TicketRequested` | - | 1 | - | - | **1** |
 
 ### Application
@@ -203,7 +202,7 @@ References by type: 0 connectors, 9 content items, 0 ASIM parsers, 0 other parse
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 

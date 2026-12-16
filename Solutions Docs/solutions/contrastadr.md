@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/ContrastADR.svg" alt="ContrastADR Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -80,17 +80,17 @@ This solution includes **17 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [ContrastADR_Command_Injection_Workbook](../content/contrastadr-contrastadr-command-injection-workbook-2809c88c.md) | [`ContrastADRAttackEvents_CL`](../tables/contrastadrattackevents-cl.md) |
-| [ContrastADR_Cross_Site_Scripting_Workbook](../content/contrastadr-contrastadr-cross-site-scripting-workbook-22b0e57c.md) | - |
-| [ContrastADR_Expression_Language_Injection_Workbook](../content/contrastadr-contrastadr-expression-language-injection-workbook-631f49e6.md) | - |
-| [ContrastADR_HTTP_Method_Tampering_Workbook](../content/contrastadr-contrastadr-http-method-tampering-workbook-bc6006f6.md) | - |
-| [ContrastADR_JNDI_Injection_Workbook](../content/contrastadr-contrastadr-jndi-injection-workbook-893da6b3.md) | [`ContrastADRAttackEvents_CL`](../tables/contrastadrattackevents-cl.md) |
-| [ContrastADR_Path_Traversal_Workbook](../content/contrastadr-contrastadr-path-traversal-workbook-d0a4d6f2.md) | [`ContrastADRAttackEvents_CL`](../tables/contrastadrattackevents-cl.md) |
-| [ContrastADR_SQL_Injection_Workbook](../content/contrastadr-contrastadr-sql-injection-workbook-ae68db46.md) | [`ContrastADRAttackEvents_CL`](../tables/contrastadrattackevents-cl.md) |
-| [ContrastADR_Untrusted_Deserialization_Workbook](../content/contrastadr-contrastadr-untrusted-deserialization-workbook-6a1a62d6.md) | [`ContrastADRAttackEvents_CL`](../tables/contrastadrattackevents-cl.md) |
-| [ContrastADR_XML External_Entity_Injection_Injection_Workbook](../content/contrastadr-contrastadr-xml-external-entity-injection-injection-workbook-75187815.md) | [`ContrastADRAttackEvents_CL`](../tables/contrastadrattackevents-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [ContrastADR_Command_Injection_Workbook](../content/contrastadr-contrastadr-command-injection-workbook-2809c88c.md) | - | [`ContrastADRAttackEvents_CL`](../tables/contrastadrattackevents-cl.md) |
+| [ContrastADR_Cross_Site_Scripting_Workbook](../content/contrastadr-contrastadr-cross-site-scripting-workbook-22b0e57c.md) | - | - |
+| [ContrastADR_Expression_Language_Injection_Workbook](../content/contrastadr-contrastadr-expression-language-injection-workbook-631f49e6.md) | - | - |
+| [ContrastADR_HTTP_Method_Tampering_Workbook](../content/contrastadr-contrastadr-http-method-tampering-workbook-bc6006f6.md) | - | - |
+| [ContrastADR_JNDI_Injection_Workbook](../content/contrastadr-contrastadr-jndi-injection-workbook-893da6b3.md) | - | [`ContrastADRAttackEvents_CL`](../tables/contrastadrattackevents-cl.md) |
+| [ContrastADR_Path_Traversal_Workbook](../content/contrastadr-contrastadr-path-traversal-workbook-d0a4d6f2.md) | - | [`ContrastADRAttackEvents_CL`](../tables/contrastadrattackevents-cl.md) |
+| [ContrastADR_SQL_Injection_Workbook](../content/contrastadr-contrastadr-sql-injection-workbook-ae68db46.md) | - | [`ContrastADRAttackEvents_CL`](../tables/contrastadrattackevents-cl.md) |
+| [ContrastADR_Untrusted_Deserialization_Workbook](../content/contrastadr-contrastadr-untrusted-deserialization-workbook-6a1a62d6.md) | - | [`ContrastADRAttackEvents_CL`](../tables/contrastadrattackevents-cl.md) |
+| [ContrastADR_XML External_Entity_Injection_Injection_Workbook](../content/contrastadr-contrastadr-xml-external-entity-injection-injection-workbook-75187815.md) | - | [`ContrastADRAttackEvents_CL`](../tables/contrastadrattackevents-cl.md) |
 
 ### Parsers
 
@@ -110,7 +110,7 @@ This solution includes **17 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/BHE_Logo.svg" alt="BloodHound Enterprise Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -166,14 +166,14 @@ This solution includes **108 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [BloodHoundEnterpriseAttackPathDetails](../content/bloodhound-enterprise-bloodhoundenterpriseattackpathdetails-abb1936c.md) | [`BHEAttackPathsData_CL`](../tables/bheattackpathsdata-cl.md)<br>[`BHEAttackPathsTimelineData_CL`](../tables/bheattackpathstimelinedata-cl.md) |
-| [BloodHoundEnterpriseAttackPathOverview](../content/bloodhound-enterprise-bloodhoundenterpriseattackpathoverview-0c29f688.md) | [`BHEAttackPathsData_CL`](../tables/bheattackpathsdata-cl.md) |
-| [BloodHoundEnterpriseAuditLogs](../content/bloodhound-enterprise-bloodhoundenterpriseauditlogs-22043cee.md) | [`BHEAuditLogsData_CL`](../tables/bheauditlogsdata-cl.md) |
-| [BloodHoundEnterpriseTierZeroSearch](../content/bloodhound-enterprise-bloodhoundenterprisetierzerosearch-7e86d13a.md) | [`BHETierZeroAssetsData_CL`](../tables/bhetierzeroassetsdata-cl.md) |
-| [BloodHoundFindingTrends](../content/bloodhound-enterprise-bloodhoundfindingtrends-79b8be4d.md) | [`BHEFindingTrendsData_CL`](../tables/bhefindingtrendsdata-cl.md) |
-| [BloodHoundPostureHistory](../content/bloodhound-enterprise-bloodhoundposturehistory-38b0f901.md) | [`BHEPostureHistoryData_CL`](../tables/bheposturehistorydata-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [BloodHoundEnterpriseAttackPathDetails](../content/bloodhound-enterprise-bloodhoundenterpriseattackpathdetails-abb1936c.md) | - | [`BHEAttackPathsData_CL`](../tables/bheattackpathsdata-cl.md)<br>[`BHEAttackPathsTimelineData_CL`](../tables/bheattackpathstimelinedata-cl.md) |
+| [BloodHoundEnterpriseAttackPathOverview](../content/bloodhound-enterprise-bloodhoundenterpriseattackpathoverview-0c29f688.md) | - | [`BHEAttackPathsData_CL`](../tables/bheattackpathsdata-cl.md) |
+| [BloodHoundEnterpriseAuditLogs](../content/bloodhound-enterprise-bloodhoundenterpriseauditlogs-22043cee.md) | - | [`BHEAuditLogsData_CL`](../tables/bheauditlogsdata-cl.md) |
+| [BloodHoundEnterpriseTierZeroSearch](../content/bloodhound-enterprise-bloodhoundenterprisetierzerosearch-7e86d13a.md) | - | [`BHETierZeroAssetsData_CL`](../tables/bhetierzeroassetsdata-cl.md) |
+| [BloodHoundFindingTrends](../content/bloodhound-enterprise-bloodhoundfindingtrends-79b8be4d.md) | - | [`BHEFindingTrendsData_CL`](../tables/bhefindingtrendsdata-cl.md) |
+| [BloodHoundPostureHistory](../content/bloodhound-enterprise-bloodhoundposturehistory-38b0f901.md) | - | [`BHEPostureHistoryData_CL`](../tables/bheposturehistorydata-cl.md) |
 
 ## Release Notes
 
@@ -190,7 +190,7 @@ This solution includes **108 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

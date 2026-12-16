@@ -1,6 +1,6 @@
 # ASimDnsActivityLogs
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 
@@ -213,7 +213,7 @@ This table is ingested by the following connectors:
 |:----------|:-------------------|
 | [Windows DNS Events via AMA](../connectors/asimdnsactivitylogs.md) | `EventProduct == "DNS Server"`<br>`EventResult == "Failure"`<br>`EventResultDetails == "NXDOMAIN"`<br>`EventType == "Query"`<br>`EventVendor == "Microsoft"` |
 | [CrowdStrike Falcon Data Replicator (CrowdStrike Managed AWS-S3)](../connectors/crowdstrikereplicatorv2.md) |  |
-| [SAP LogServ (RISE), S/4HANA Cloud private edition](../connectors/saplogserv.md) | `EventProduct in "AzureVNet,BIND,SAP Web Dispatcher"` |
+| [SAP LogServ (RISE), S/4HANA Cloud private edition](../connectors/saplogserv.md) |  |
 | [Synqly Integration Connector](../connectors/synqlyintegrationconnector.md) |  |
 
 ---
@@ -236,11 +236,11 @@ This table is ingested by the following connectors:
 |:-------------|
 | [DNS Essentials Workbook](../content/dns-essentials-dns-essentials-workbook-3723d634-8e30-59ff-af78-28d5c00ced0d-a073f454.md) |
 
-**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `Type in "microsoft.logic/workflows,microsoft.managedservices/registrationassignments,microsoft.network/routetables,microsoft.security/assessments/subassessments"`<br>`Type == "microsoft.insights/components"`<br>`Type contains "application"`<br>`Type contains "container"`<br>`Type contains "load"`<br>`Type contains "network"`<br>`Type contains "traffic"`<br>`Type contains "virtualNetworks"`
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
-| Content Item |
-|:-------------|
-| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
 
 ## Parsers Using This Table (2)
 
@@ -262,26 +262,21 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/dnsnormalized`
 
-## Selection Criteria Summary (4 criteria, 4 total references)
+## Selection Criteria Summary (2 criteria, 2 total references)
 
-References by type: 2 connectors, 2 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 1 connectors, 1 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `EventProduct == "DNS Server"`<br>`EventResult == "Failure"`<br>`EventResultDetails == "NXDOMAIN"`<br>`EventType == "Query"`<br>`EventVendor == "Microsoft"` | 1 | - | - | - | **1** |
-| `EventProduct in "AzureVNet,BIND,SAP Web Dispatcher"` | 1 | - | - | - | **1** |
 | `EventResultDetails == "NXDOMAIN"`<br>`EventSubType in "request,response"`<br>`Type in "DNS_Summarized_Logs_ipV1_CL,DNS_Summarized_Logs_ip_CL,DNS_Summarized_Logs_sourceInfoV1_CL,DNS_Summarized_Logs_sourceInfo_CL"` | - | 1 | - | - | **1** |
-| `Type in "microsoft.logic/workflows,microsoft.managedservices/registrationassignments,microsoft.network/routetables,microsoft.security/assessments/subassessments"`<br>`Type == "microsoft.insights/components"`<br>`Type contains "application"`<br>`Type contains "container"`<br>`Type contains "load"`<br>`Type contains "network"`<br>`Type contains "traffic"`<br>`Type contains "virtualNetworks"` | - | 1 | - | - | **1** |
-| **Total** | **2** | **2** | **0** | **0** | **4** |
+| **Total** | **1** | **1** | **0** | **0** | **2** |
 
 ### EventProduct / EventVendor
 
 | EventProduct | EventVendor | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:---------|:---------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `DNS Server` | `Microsoft` | 1 | - | - | - | **1** |
-| `AzureVNet` |  | 1 | - | - | - | **1** |
-| `BIND` |  | 1 | - | - | - | **1** |
-| `SAP Web Dispatcher` |  | 1 | - | - | - | **1** |
 
 ### EventResult
 
@@ -316,21 +311,10 @@ References by type: 2 connectors, 2 content items, 0 ASIM parsers, 0 other parse
 | `DNS_Summarized_Logs_ip_CL` | - | 1 | - | - | **1** |
 | `DNS_Summarized_Logs_sourceInfoV1_CL` | - | 1 | - | - | **1** |
 | `DNS_Summarized_Logs_sourceInfo_CL` | - | 1 | - | - | **1** |
-| `microsoft.logic/workflows` | - | 1 | - | - | **1** |
-| `microsoft.managedservices/registrationassignments` | - | 1 | - | - | **1** |
-| `microsoft.network/routetables` | - | 1 | - | - | **1** |
-| `microsoft.security/assessments/subassessments` | - | 1 | - | - | **1** |
-| `microsoft.insights/components` | - | 1 | - | - | **1** |
-| `contains application` | - | 1 | - | - | **1** |
-| `contains container` | - | 1 | - | - | **1** |
-| `contains load` | - | 1 | - | - | **1** |
-| `contains network` | - | 1 | - | - | **1** |
-| `contains traffic` | - | 1 | - | - | **1** |
-| `contains virtualNetworks` | - | 1 | - | - | **1** |
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 

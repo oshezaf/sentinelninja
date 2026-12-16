@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Mimecast.svg" alt="Mimecast Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -94,14 +94,14 @@ This solution includes **35 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [MimecastHumanRisk](../content/mimecast-mimecasthumanrisk-1d7281b5.md) | [`MimecastHumanRisk_Attacks_CL`](../tables/mimecasthumanrisk-attacks-cl.md)<br>[`MimecastHumanRisk_Behaviors_CL`](../tables/mimecasthumanrisk-behaviors-cl.md)<br>[`MimecastHumanRisk_Individuals_CL`](../tables/mimecasthumanrisk-individuals-cl.md)<br>[`MimecastHumanRisk_Organization_CL`](../tables/mimecasthumanrisk-organization-cl.md) |
-| [Mimecast_Audit_Workbook](../content/mimecast-mimecast-audit-workbook-2c0dd88f.md) | [`Audit_CL`](../tables/audit-cl.md)<br>[`MimecastEvents_CL`](../tables/mimecastevents-cl.md) |
-| [Mimecast_Awareness_Training_Workbook](../content/mimecast-mimecast-awareness-training-workbook-daf0a27a.md) | [`Awareness_Performance_Details_CL`](../tables/awareness-performance-details-cl.md)<br>[`Awareness_SafeScore_Details_CL`](../tables/awareness-safescore-details-cl.md)<br>[`Awareness_User_Data_CL`](../tables/awareness-user-data-cl.md)<br>[`Awareness_Watchlist_Details_CL`](../tables/awareness-watchlist-details-cl.md) |
-| [Mimecast_Cloud_Integrated_Workbook](../content/mimecast-mimecast-cloud-integrated-workbook-5bb9e2b3.md) | [`Cloud_Integrated_CL`](../tables/cloud-integrated-cl.md) |
-| [Mimecast_SEG_Workbook](../content/mimecast-mimecast-seg-workbook-c2026bf1.md) | [`MimecastEvents_CL`](../tables/mimecastevents-cl.md)<br>[`Seg_Cg_CL`](../tables/seg-cg-cl.md)<br>[`Seg_Dlp_CL`](../tables/seg-dlp-cl.md) |
-| [Mimecast_TTP_Workbook](../content/mimecast-mimecast-ttp-workbook-c40cabd0.md) | [`MimecastEvents_CL`](../tables/mimecastevents-cl.md)<br>[`Ttp_Attachment_CL`](../tables/ttp-attachment-cl.md)<br>[`Ttp_Impersonation_CL`](../tables/ttp-impersonation-cl.md)<br>[`Ttp_Url_CL`](../tables/ttp-url-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [MimecastHumanRisk](../content/mimecast-mimecasthumanrisk-1d7281b5.md) | - | [`MimecastHumanRisk_Attacks_CL`](../tables/mimecasthumanrisk-attacks-cl.md)<br>[`MimecastHumanRisk_Behaviors_CL`](../tables/mimecasthumanrisk-behaviors-cl.md)<br>[`MimecastHumanRisk_Individuals_CL`](../tables/mimecasthumanrisk-individuals-cl.md)<br>[`MimecastHumanRisk_Organization_CL`](../tables/mimecasthumanrisk-organization-cl.md) |
+| [Mimecast_Audit_Workbook](../content/mimecast-mimecast-audit-workbook-2c0dd88f.md) | - | [`Audit_CL`](../tables/audit-cl.md)<br>[`MimecastEvents_CL`](../tables/mimecastevents-cl.md) |
+| [Mimecast_Awareness_Training_Workbook](../content/mimecast-mimecast-awareness-training-workbook-daf0a27a.md) | - | [`Awareness_Performance_Details_CL`](../tables/awareness-performance-details-cl.md)<br>[`Awareness_SafeScore_Details_CL`](../tables/awareness-safescore-details-cl.md)<br>[`Awareness_User_Data_CL`](../tables/awareness-user-data-cl.md)<br>[`Awareness_Watchlist_Details_CL`](../tables/awareness-watchlist-details-cl.md) |
+| [Mimecast_Cloud_Integrated_Workbook](../content/mimecast-mimecast-cloud-integrated-workbook-5bb9e2b3.md) | - | [`Cloud_Integrated_CL`](../tables/cloud-integrated-cl.md) |
+| [Mimecast_SEG_Workbook](../content/mimecast-mimecast-seg-workbook-c2026bf1.md) | - | [`MimecastEvents_CL`](../tables/mimecastevents-cl.md)<br>[`Seg_Cg_CL`](../tables/seg-cg-cl.md)<br>[`Seg_Dlp_CL`](../tables/seg-dlp-cl.md) |
+| [Mimecast_TTP_Workbook](../content/mimecast-mimecast-ttp-workbook-c40cabd0.md) | - | [`MimecastEvents_CL`](../tables/mimecastevents-cl.md)<br>[`Ttp_Attachment_CL`](../tables/ttp-attachment-cl.md)<br>[`Ttp_Impersonation_CL`](../tables/ttp-impersonation-cl.md)<br>[`Ttp_Url_CL`](../tables/ttp-url-cl.md) |
 
 ### Playbooks
 
@@ -140,7 +140,7 @@ This solution includes **35 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

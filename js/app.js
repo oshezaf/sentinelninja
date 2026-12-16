@@ -1,6 +1,34 @@
 /* Solutions Analyzer Interactive Docs */
 
 $(document).ready(function() {
+    var subFilters = {};
+
+    $.fn.dataTable.ext.search.push(function(settings, data, dataIndex) {
+        var tableId = settings.nTable && settings.nTable.id;
+        var filter = subFilters[tableId];
+        if (!filter || !filter.value) return true;
+        var row = settings.aoData[dataIndex] && settings.aoData[dataIndex].nTr;
+        return !!(row && row.getAttribute(filter.attribute) === filter.value);
+    });
+
+    function hasSubfilter(tableId) {
+        return !!(subFilters[tableId] && subFilters[tableId].value);
+    }
+
+    function resetSubfilter(tableId) {
+        var group = $('.subfilter-tabs[data-table-id="' + tableId + '"]');
+        if (!group.length) return;
+        group.find('.nav-link').removeClass('active').attr('aria-pressed', 'false');
+        group.find('[data-filter-value=""]').addClass('active').attr('aria-pressed', 'true');
+        subFilters[tableId] = {
+            attribute: 'data-' + group.data('row-attribute'),
+            value: ''
+        };
+        var docsLink = group.closest('.subfilter-toolbar').find('[data-subfilter-doc-link]');
+        var allHref = group.find('[data-filter-value=""]').attr('data-filter-href');
+        if (docsLink.length && allHref) docsLink.attr('href', allHref);
+    }
+
     // Common DataTable config
     var dtDefaults = {
         pageLength: 50,
@@ -51,6 +79,7 @@ $(document).ready(function() {
                 api.columns().every(function() { this.search(''); });
                 $('#' + tableId + ' thead tr.filters input.column-filter').val('');
                 $(api.table().container()).find('.dataTables_filter input').val('');
+                resetSubfilter(tableId);
                 api.draw();
                 clearBar.removeClass('visible');
             });
@@ -72,7 +101,7 @@ $(document).ready(function() {
 
     // Show/hide the Clear All Filters bar based on whether any filters are active
     function updateClearBtn(tableId, api) {
-        var hasFilter = !!api.search();
+        var hasFilter = !!api.search() || hasSubfilter(tableId);
         if (!hasFilter) {
             api.columns().every(function() { if (this.search()) hasFilter = true; });
         }
@@ -132,6 +161,24 @@ $(document).ready(function() {
             order: [[1, 'asc'], [2, 'asc'], [0, 'asc']],
         });
     }
+
+    // Second-level Content/ASIM filters are composed alongside DataTables searches.
+    $(document).on('click', '.subfilter-tabs .nav-link', function() {
+        var group = $(this).closest('.subfilter-tabs');
+        var tableId = group.data('table-id');
+        group.find('.nav-link').removeClass('active').attr('aria-pressed', 'false');
+        $(this).addClass('active').attr('aria-pressed', 'true');
+        subFilters[tableId] = {
+            attribute: 'data-' + group.data('row-attribute'),
+            value: String($(this).attr('data-filter-value') || '')
+        };
+        var docsLink = group.closest('.subfilter-toolbar').find('[data-subfilter-doc-link]');
+        var filterHref = $(this).attr('data-filter-href');
+        if (docsLink.length && filterHref) docsLink.attr('href', filterHref);
+        var table = $('#' + tableId).DataTable();
+        table.draw();
+        updateClearBtn(tableId, table);
+    });
 
     // Tab switching - use Bootstrap's tab events
     $('button[data-bs-toggle="tab"]').on('shown.bs.tab', function(e) {

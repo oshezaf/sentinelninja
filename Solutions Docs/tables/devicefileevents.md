@@ -1,6 +1,6 @@
 # DeviceFileEvents
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 
@@ -169,7 +169,7 @@ This table is ingested by the following connectors:
 
 | Analytic Rule | Selection Criteria |
 |:-------------|:-------------------|
-| [Files Copied to USB Drives](../content/microsoft-defender-xdr-files-copied-to-usb-drives-3ab04acf-e0e7-4f7c-8995-748ab4c848c2-7d23d298.md) | `ActionType in "FileCreated,UsbDriveMounted"` |
+| [Files Copied to USB Drives](../content/microsoft-defender-xdr-files-copied-to-usb-drives-3ab04acf-e0e7-4f7c-8995-748ab4c848c2-7d23d298.md) |  |
 | [Potential Build Process Compromise - MDE](../content/microsoft-defender-xdr-potential-build-process-compromise-mde-1bf6e165-5e32-420e-ab4f-0da8558a8be2-c676927e.md) | `ActionType in "FileCreated,FileModified"` |
 | [Rare Process as a Service](../content/microsoft-defender-xdr-rare-process-as-a-service-91a451e3-178f-41b2-9e5d-da97d75b9971-365d2f3a.md) |  |
 | [Remote File Creation with PsExec](../content/microsoft-defender-xdr-remote-file-creation-with-psexec-35ab0d58-baab-4154-87ed-fa2f69797e9e-384e377c.md) | `FolderPath has "\\\\"`<br>`InitiatingProcessCommandLine !has ".ps1"`<br>`InitiatingProcessCommandLine has ".bat"`<br>`InitiatingProcessCommandLine has "accepteula"` |
@@ -282,7 +282,7 @@ This table is ingested by the following connectors:
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
 | [Dropping Payload via certutil](../content/microsoft-defender-xdr-dropping-payload-via-certutil-4d11f63f-5b64-416e-8d77-266e4c6d382e-5c641ea8.md) | `InitiatingProcessFileName != "certutil.exe"`<br>`InitiatingProcessFileName != "cmd.exe"` |
-| [Files Copied to USB Drives](../content/microsoft-defender-xdr-files-copied-to-usb-drives-f350f0e7-0e52-434c-a113-197883219f00-69c4055e.md) | `ActionType in "FileCreated,UsbDriveMounted"` |
+| [Files Copied to USB Drives](../content/microsoft-defender-xdr-files-copied-to-usb-drives-f350f0e7-0e52-434c-a113-197883219f00-69c4055e.md) |  |
 | [PrintNightmare CVE-2021-1675 usage Detection](../content/microsoft-defender-xdr-printnightmare-cve-2021-1675-usage-detection-8f404352-c4ff-44d1-8d70-c50ee2fad8f8-b52df162.md) | `ActionType == "FileCreated"`<br>`FolderPath startswith "C:\\WINDOWS\\SYSTEM32\\SPOOL\\drivers"` |
 | [Rare Process as a Service](../content/microsoft-defender-xdr-rare-process-as-a-service-96976bb1-1993-45b8-a477-8236ee93976b-cf1c1157.md) |  |
 | [Remote File Creation with PsExec](../content/microsoft-defender-xdr-remote-file-creation-with-psexec-a7214393-9da7-432e-9b41-fb02b4f740bd-db6b196f.md) | `FolderPath has "\\\\"`<br>`InitiatingProcessCommandLine !has ".ps1"`<br>`InitiatingProcessCommandLine has ".bat"`<br>`InitiatingProcessCommandLine has "accepteula"` |
@@ -338,7 +338,7 @@ This table is ingested by the following connectors:
 | [Dropping payload via certutil](../content/github-only-dropping-payload-via-certutil-f5ff5b00-a90e-40b8-b241-9427a8ec5189-47bd6693.md) | `InitiatingProcessFileName != "certutil.exe"`<br>`InitiatingProcessFileName != "cmd.exe"` |
 | [Email link + download + SmartScreen warning](../content/github-only-email-link-+-download-+-smartscreen-warning-b29c75ca-a110-4c58-8d0b-6afac6d61078-bc09f2d6.md) | `ActionType in "BrowserLaunchedToOpenUrl,SmartScreenAppWarning,SmartScreenUserOverride"` |
 | [File Copy and Execution](../content/github-only-file-copy-and-execution-a27d5cb6-c533-4a81-9d11-d5c0ed257bc7-20375a6a.md) |  |
-| [Files copied to USB drives](../content/github-only-files-copied-to-usb-drives-fc2c5bbb-5347-4903-87e6-c2c76c43e420-289491f6.md) | `ActionType in "FileCreated,UsbDriveMounted"` |
+| [Files copied to USB drives](../content/github-only-files-copied-to-usb-drives-fc2c5bbb-5347-4903-87e6-c2c76c43e420-289491f6.md) |  |
 | [General attempts to access local email store](../content/github-only-general-attempts-to-access-local-email-store-c3e585d2-f1d0-4789-85a2-cdf7642fdf8b-8b60ca1e.md) | `FolderPath has "Outlook"` |
 | [HTA Startup Persistence](../content/github-only-hta-startup-persistence-10d275ce-bb52-41b7-b67e-05b974ed1179-9f00709f.md) |  |
 | [IcedId Delivery](../content/github-only-icedid-delivery-b2f3ee1c-f379-465c-a339-412ecf3b1bcb-39a15c94.md) | `FileOriginReferrerUrl has ".php"`<br>`FileOriginReferrerUrl has ".top"`<br>`InitiatingProcessFileName in "7zFM.exe,browser_broker.exe,chrome.exe,explorer.exe,firefox.exe,msedge.exe"` |
@@ -450,7 +450,7 @@ This table is ingested by the following connectors:
 | [Exchange Compromise Hunting](../content/github-only-exchange-compromise-hunting-5788af99.md) |  |
 | [Microsoft Defender For EndPoint](../content/github-only-microsoft-defender-for-endpoint-03b9463c.md) | `ActionType in "AntivirusDetection,FileCreated,UsbDriveMounted"` |
 | [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
-| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) | `ActionType == "RemoteInteractiveLogon"`<br>`ActionType == "LdapSearch"` |
+| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) |  |
 
 ### Defender Workbooks (6)
 
@@ -460,11 +460,11 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
 
-**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):**
+**In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):** `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"`
 
-| Content Item | Selection Criteria |
-|:-------------|:-------------------|
-| [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |  |
+| Content Item |
+|:-------------|
+| [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |
 
 **In solution [DORA Compliance](../solutions/dora-compliance.md):**
 
@@ -478,7 +478,7 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [HIPAA Compliance Workbook (Preview)](../content/hipaa-compliance-hipaa-compliance-workbook-preview-30cac020-0a57-5d5b-abeb-282bc1b66a9d-2108bec2.md) |  |
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType == "AntivirusDetection"`
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AntivirusDetection,FileCreated,UsbDriveMounted"`
 
 | Content Item |
 |:-------------|
@@ -498,25 +498,24 @@ This table is ingested by the following connectors:
 |:-------|:-------|:--------|
 | [ASimFileEventMicrosoft365D](../asim/asimfileeventmicrosoft365d.md) | FileEvent | Microsoft 365 Defender for EndPoint |
 
-## Selection Criteria Summary (47 criteria, 66 total references)
+## Selection Criteria Summary (45 criteria, 63 total references)
 
-References by type: 0 connectors, 65 content items, 1 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 62 content items, 1 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `ActionType in "FileCreated,FileModified,FileRenamed"` | - | 4 | - | - | **4** |
-| `ActionType in "FileCreated,UsbDriveMounted"` | - | 3 | - | - | **3** |
 | `FolderPath has "\\\\"`<br>`InitiatingProcessCommandLine !has ".ps1"`<br>`InitiatingProcessCommandLine has ".bat"`<br>`InitiatingProcessCommandLine has "accepteula"` | - | 3 | - | - | **3** |
 | `ActionType in "FileCreated,FileRenamed"` | - | 3 | - | - | **3** |
 | `ActionType == "FileCreated"` | - | 3 | - | - | **3** |
+| `ActionType in "AntivirusDetection,FileCreated,UsbDriveMounted"` | - | 3 | - | - | **3** |
 | `ActionType in "FileCreated,FileModified"` | - | 2 | - | - | **2** |
 | `ActionType == "FileCreated"`<br>`FolderPath has "C:\\Windows\\System32\\spool\\drivers\\color\\"` | - | 2 | - | - | **2** |
 | `ActionType == "FileCreated"`<br>`FolderPath startswith "C:\\WINDOWS\\SYSTEM32\\SPOOL\\drivers"` | - | 2 | - | - | **2** |
 | `ActionType == "FileCreated"`<br>`FolderPath startswith "C:\\WINDOWS\\SYSTEM32\\SPOOL\\drivers\\x64\\\3\\"`<br>`FolderPath startswith "C:\\WINDOWS\\SYSTEM32\\SPOOL\\drivers\\x64\\\4\\"` | - | 2 | - | - | **2** |
 | `InitiatingProcessFileName != "certutil.exe"`<br>`InitiatingProcessFileName != "cmd.exe"` | - | 2 | - | - | **2** |
 | `FolderPath has "Outlook"` | - | 2 | - | - | **2** |
-| `ActionType == "AntivirusDetection"` | - | 2 | - | - | **2** |
-| `ActionType in "AntivirusDetection,FileCreated,UsbDriveMounted"` | - | 2 | - | - | **2** |
+| `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` | - | 2 | - | - | **2** |
 | `ActionType == "FileRenamed"`<br>`InitiatingProcessFileName in "excel.exe,outlook.exe,powerpnt.exe,winword.exe"` | - | 1 | - | - | **1** |
 | `MD5 == "5"` | - | 1 | - | - | **1** |
 | `FolderPath !endswith ".ini"`<br>`FolderPath !endswith ".js"`<br>`FolderPath !endswith ".json"`<br>`FolderPath !endswith ".log"`<br>`FolderPath !endswith ".tmp"`<br>`FolderPath !endswith ".vb"`<br>`FolderPath !endswith ".xml"`<br>`FolderPath has_any "\\wwwroot\\"`<br>`InitiatingProcessCommandLine contains "MSExchange"`<br>`InitiatingProcessFileName == "w3wp.exe"` | - | 1 | - | - | **1** |
@@ -542,42 +541,40 @@ References by type: 0 connectors, 65 content items, 1 ASIM parsers, 0 other pars
 | `ActionType == "FileCreated"`<br>`FolderPath startswith "C:\\temp\\Windows\\System32\\drivers\\"` | - | 1 | - | - | **1** |
 | `InitiatingProcessCommandLine !contains "/S"`<br>`InitiatingProcessCommandLine !contains "/SD"`<br>`InitiatingProcessCommandLine !contains "/ST"`<br>`InitiatingProcessCommandLine contains "/RP"`<br>`InitiatingProcessCommandLine contains "/RU"`<br>`InitiatingProcessCommandLine contains "/TN"`<br>`InitiatingProcessCommandLine contains "/change"`<br>`InitiatingProcessIntegrityLevel !in "High,System"` | - | 1 | - | - | **1** |
 | `InitiatingProcessIntegrityLevel != "High"`<br>`InitiatingProcessIntegrityLevel != "System"` | - | 1 | - | - | **1** |
+| `ActionType == "AntivirusDetection"` | - | 1 | - | - | **1** |
 | `ActionType in "SmartScreenUrlWarning,SmartScreenUserOverride"` | - | 1 | - | - | **1** |
 | `FileOriginReferrerUrl has ".php"`<br>`FileOriginReferrerUrl has ".top"`<br>`InitiatingProcessFileName in "7zFM.exe,browser_broker.exe,chrome.exe,explorer.exe,firefox.exe,msedge.exe"` | - | 1 | - | - | **1** |
 | `FileOriginReferrerUrl has "/account"`<br>`FileOriginReferrerUrl has "/case"`<br>`FileOriginUrl has "/cancel.php"`<br>`FileOriginUrl has "/download.php"` | - | 1 | - | - | **1** |
 | `FolderPath endswith ".eml"`<br>`InitiatingProcessCommandLine == "ping.exe -t 127.0.0.1"`<br>`InitiatingProcessFileName == "ping.exe"`<br>`InitiatingProcessParentFileName in "mobsync.exe,msra.exe"` | - | 1 | - | - | **1** |
 | `InitiatingProcessFileName == "ping.exe"` | - | 1 | - | - | **1** |
 | `InitiatingProcessMD5 == "5"`<br>`InitiatingProcessSHA1 == "1"`<br>`InitiatingProcessSHA256 == "256"`<br>`MD5 == "5"` | - | 1 | - | - | **1** |
-| `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` | - | 1 | - | - | **1** |
-| `ActionType == "RemoteInteractiveLogon"`<br>`ActionType == "LdapSearch"` | - | 1 | - | - | **1** |
 | `FolderPath startswith "/"` | - | - | 1 | - | **1** |
-| **Total** | **0** | **65** | **1** | **0** | **66** |
+| **Total** | **0** | **62** | **1** | **0** | **63** |
 
 ### ActionType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `FileCreated` | - | 26 | - | - | **26** |
+| `FileCreated` | - | 24 | - | - | **24** |
 | `FileRenamed` | - | 9 | - | - | **9** |
 | `FileModified` | - | 7 | - | - | **7** |
-| `UsbDriveMounted` | - | 5 | - | - | **5** |
 | `AntivirusDetection` | - | 4 | - | - | **4** |
+| `UsbDriveMounted` | - | 3 | - | - | **3** |
 | `BrowserLaunchedToOpenUrl` | - | 2 | - | - | **2** |
 | `SmartScreenUserOverride` | - | 2 | - | - | **2** |
+| `Add member to role` | - | 2 | - | - | **2** |
+| `Add user` | - | 2 | - | - | **2** |
+| `InteractiveLogon` | - | 2 | - | - | **2** |
 | `RemoteInteractiveLogon` | - | 2 | - | - | **2** |
+| `Reset user password` | - | 2 | - | - | **2** |
+| `ResourceAccess` | - | 2 | - | - | **2** |
+| `Sign-in` | - | 2 | - | - | **2** |
+| `Update user` | - | 2 | - | - | **2** |
 | `OpenProcessApiCall` | - | 1 | - | - | **1** |
 | `SmartScreenAppWarning` | - | 1 | - | - | **1** |
 | `PnpDeviceConnected` | - | 1 | - | - | **1** |
 | `PowerShellCommand` | - | 1 | - | - | **1** |
 | `SmartScreenUrlWarning` | - | 1 | - | - | **1** |
-| `Add member to role` | - | 1 | - | - | **1** |
-| `Add user` | - | 1 | - | - | **1** |
-| `InteractiveLogon` | - | 1 | - | - | **1** |
-| `Reset user password` | - | 1 | - | - | **1** |
-| `ResourceAccess` | - | 1 | - | - | **1** |
-| `Sign-in` | - | 1 | - | - | **1** |
-| `Update user` | - | 1 | - | - | **1** |
-| `LdapSearch` | - | 1 | - | - | **1** |
 
 ### DeviceName
 
@@ -731,7 +728,7 @@ References by type: 0 connectors, 65 content items, 1 ASIM parsers, 0 other pars
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 

@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/StratoSecure/Logos/stratosecure.svg" alt="StratoSecure Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -84,11 +84,11 @@ This solution includes **24 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [StratoSecure_APIInventory](../content/stratosecure-stratosecure-apiinventory-1e864274.md) | [`StratoSecure_ApiInventory_CL`](../tables/stratosecure-apiinventory-cl.md) |
-| [StratoSecure_Executive](../content/stratosecure-stratosecure-executive-6e0b8ef2.md) | [`StratoSecure_Findings_CL`](../tables/stratosecure-findings-cl.md) |
-| [StratoSecure_SOC](../content/stratosecure-stratosecure-soc-464ce49d.md) | [`StratoSecure_Findings_CL`](../tables/stratosecure-findings-cl.md)<br>*Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [StratoSecure_APIInventory](../content/stratosecure-stratosecure-apiinventory-1e864274.md) | - | [`StratoSecure_ApiInventory_CL`](../tables/stratosecure-apiinventory-cl.md) |
+| [StratoSecure_Executive](../content/stratosecure-stratosecure-executive-6e0b8ef2.md) | - | [`StratoSecure_Findings_CL`](../tables/stratosecure-findings-cl.md) |
+| [StratoSecure_SOC](../content/stratosecure-stratosecure-soc-464ce49d.md) | - | [`StratoSecure_Findings_CL`](../tables/stratosecure-findings-cl.md)<br>*Internal use:*<br>[`SecurityIncident`](../tables/securityincident.md) |
 
 ### Playbooks
 
@@ -123,7 +123,7 @@ This solution includes **24 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

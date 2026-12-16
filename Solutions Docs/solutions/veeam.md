@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/VeeamLogo.svg" alt="Veeam Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -220,10 +220,10 @@ This solution includes **164 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [Veeam Data Platform Monitoring](../content/veeam-veeam-data-platform-monitoring-a80a9015.md) | [`Syslog`](../tables/syslog.md) |
-| [Veeam Security Activities](../content/veeam-veeam-security-activities-2de64b57.md) | [`Syslog`](../tables/syslog.md)<br>[`VeeamAuthorizationEvents_CL`](../tables/veeamauthorizationevents-cl.md)<br>[`VeeamCovewareFindings_CL`](../tables/veeamcovewarefindings-cl.md)<br>[`VeeamMalwareEvents_CL`](../tables/veeammalwareevents-cl.md)<br>[`VeeamOneTriggeredAlarms_CL`](../tables/veeamonetriggeredalarms-cl.md)<br>[`VeeamSecurityComplianceAnalyzer_CL`](../tables/veeamsecuritycomplianceanalyzer-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Veeam Data Platform Monitoring](../content/veeam-veeam-data-platform-monitoring-a80a9015.md) | The Veeam Data Platform Monitoring dashboard shows an aggregated view of job activity on your Veeam Backup & Replication servers. | [`Syslog`](../tables/syslog.md) |
+| [Veeam Security Activities](../content/veeam-veeam-security-activities-2de64b57.md) | The Veeam Security Activities dashboard shows an aggregated view of security events from your Veeam Backup & Replication servers and Veeam ONE servers, as we... | [`Syslog`](../tables/syslog.md)<br>[`VeeamAuthorizationEvents_CL`](../tables/veeamauthorizationevents-cl.md)<br>[`VeeamCovewareFindings_CL`](../tables/veeamcovewarefindings-cl.md)<br>[`VeeamMalwareEvents_CL`](../tables/veeammalwareevents-cl.md)<br>[`VeeamOneTriggeredAlarms_CL`](../tables/veeamonetriggeredalarms-cl.md)<br>[`VeeamSecurityComplianceAnalyzer_CL`](../tables/veeamsecuritycomplianceanalyzer-cl.md) |
 
 ### Playbooks
 
@@ -282,7 +282,7 @@ This solution includes **164 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

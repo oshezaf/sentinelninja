@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/bigid.svg" alt="BigID Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -69,9 +69,9 @@ This solution includes **3 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [BigIDDSPMOverview](../content/bigid-bigiddspmoverview-bc448c44.md) | [`BigIDDSPMCaseClassifiers_CL`](../tables/bigiddspmcaseclassifiers-cl.md)<br>[`BigIDDSPMCases_CL`](../tables/bigiddspmcases-cl.md)<br>[`BigIDDSPMEvidence_CL`](../tables/bigiddspmevidence-cl.md)<br>[`Operation`](../tables/operation.md)<br>[`Usage`](../tables/usage.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [BigIDDSPMOverview](../content/bigid-bigiddspmoverview-bc448c44.md) | - | [`BigIDDSPMCaseClassifiers_CL`](../tables/bigiddspmcaseclassifiers-cl.md)<br>[`BigIDDSPMCases_CL`](../tables/bigiddspmcases-cl.md)<br>[`BigIDDSPMEvidence_CL`](../tables/bigiddspmevidence-cl.md)<br>[`Operation`](../tables/operation.md)<br>[`Usage`](../tables/usage.md) |
 
 ### Playbooks
 
@@ -95,7 +95,7 @@ This solution includes **3 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

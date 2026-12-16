@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Censys.svg" alt="Censys Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -83,9 +83,9 @@ This solution includes **12 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [Censys](../content/censys-censys-21c23ffd.md) | [`Censys_Certificate_IOC_CL`](../tables/censys-certificate-ioc-cl.md)<br>[`Censys_Host_History_Data_CL`](../tables/censys-host-history-data-cl.md)<br>[`Censys_Host_IOC_CL`](../tables/censys-host-ioc-cl.md)<br>[`Censys_Host_Services_CL`](../tables/censys-host-services-cl.md)<br>[`Censys_Web_Property_Endpoint_CL`](../tables/censys-web-property-endpoint-cl.md)<br>[`Censys_Web_Property_IOC_CL`](../tables/censys-web-property-ioc-cl.md)<br>[`Censys_Web_Property_Threat_CL`](../tables/censys-web-property-threat-cl.md)<br>[`Censys_Web_Property_Vuln_CL`](../tables/censys-web-property-vuln-cl.md)<br>[`Incident_Enrich_Data_CL`](../tables/incident-enrich-data-cl.md)<br>*Internal use:*<br>[`CensysRelatedInfrastructure_CL`](../tables/censysrelatedinfrastructure-cl.md)<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Censys](../content/censys-censys-21c23ffd.md) | - | [`Censys_Certificate_IOC_CL`](../tables/censys-certificate-ioc-cl.md)<br>[`Censys_Host_History_Data_CL`](../tables/censys-host-history-data-cl.md)<br>[`Censys_Host_IOC_CL`](../tables/censys-host-ioc-cl.md)<br>[`Censys_Host_Services_CL`](../tables/censys-host-services-cl.md)<br>[`Censys_Web_Property_Endpoint_CL`](../tables/censys-web-property-endpoint-cl.md)<br>[`Censys_Web_Property_IOC_CL`](../tables/censys-web-property-ioc-cl.md)<br>[`Censys_Web_Property_Threat_CL`](../tables/censys-web-property-threat-cl.md)<br>[`Censys_Web_Property_Vuln_CL`](../tables/censys-web-property-vuln-cl.md)<br>[`Incident_Enrich_Data_CL`](../tables/incident-enrich-data-cl.md)<br>*Internal use:*<br>[`CensysRelatedInfrastructure_CL`](../tables/censysrelatedinfrastructure-cl.md)<br>[`SecurityAlert`](../tables/securityalert.md)<br>[`SecurityIncident`](../tables/securityincident.md) |
 
 ### Playbooks
 
@@ -113,7 +113,7 @@ This solution includes **12 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

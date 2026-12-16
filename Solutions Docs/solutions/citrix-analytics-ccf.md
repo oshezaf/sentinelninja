@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/citrix_logo.svg" alt="Citrix Analytics CCF Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -66,9 +66,9 @@ This solution includes **1 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [CitrixAnalytics](../content/citrix-analytics-ccf-citrixanalytics-e5da2e00.md) | [`CitrixAnalytics_CVAD_Events_V1_CL`](../tables/citrixanalytics-cvad-events-v1-cl.md)<br>[`CitrixAnalytics_SPA_Events_V1_CL`](../tables/citrixanalytics-spa-events-v1-cl.md)<br>[`CitrixAnalytics_indicatorEventDetails_V1_CL`](../tables/citrixanalytics-indicatoreventdetails-v1-cl.md)<br>[`CitrixAnalytics_indicatorSummary_V1_CL`](../tables/citrixanalytics-indicatorsummary-v1-cl.md)<br>[`CitrixAnalytics_riskScoreChange_V1_CL`](../tables/citrixanalytics-riskscorechange-v1-cl.md)<br>[`CitrixAnalytics_userProfile_V1_CL`](../tables/citrixanalytics-userprofile-v1-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [CitrixAnalytics](../content/citrix-analytics-ccf-citrixanalytics-e5da2e00.md) | - | [`CitrixAnalytics_CVAD_Events_V1_CL`](../tables/citrixanalytics-cvad-events-v1-cl.md)<br>[`CitrixAnalytics_SPA_Events_V1_CL`](../tables/citrixanalytics-spa-events-v1-cl.md)<br>[`CitrixAnalytics_indicatorEventDetails_V1_CL`](../tables/citrixanalytics-indicatoreventdetails-v1-cl.md)<br>[`CitrixAnalytics_indicatorSummary_V1_CL`](../tables/citrixanalytics-indicatorsummary-v1-cl.md)<br>[`CitrixAnalytics_riskScoreChange_V1_CL`](../tables/citrixanalytics-riskscorechange-v1-cl.md)<br>[`CitrixAnalytics_userProfile_V1_CL`](../tables/citrixanalytics-userprofile-v1-cl.md) |
 
 ## Release Notes
 
@@ -78,7 +78,7 @@ This solution includes **1 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

@@ -1,6 +1,6 @@
 # DeviceNetworkEvents
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 
@@ -463,7 +463,7 @@ This table is ingested by the following connectors:
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [AI Governance](../content/github-only-ai-governance-08f8560f.md) |  |
-| [Exchange Compromise Hunting](../content/github-only-exchange-compromise-hunting-5788af99.md) | `InitiatingProcessFileName has_any "umworkerprocess.exe"`<br>`InitiatingProcessSHA256 == "256"` |
+| [Exchange Compromise Hunting](../content/github-only-exchange-compromise-hunting-5788af99.md) | `ActionType == "FileCreated"`<br>`InitiatingProcessFileName has_any "umworkerprocess.exe"`<br>`InitiatingProcessSHA256 == "256"` |
 | [Microsoft Defender For EndPoint](../content/github-only-microsoft-defender-for-endpoint-03b9463c.md) |  |
 | [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
 | [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) |  |
@@ -612,7 +612,7 @@ References by type: 0 connectors, 118 content items, 1 ASIM parsers, 0 other par
 | `InitiatingProcessCommandLine endswith "(@($env:COMPUTERNAME,$env:USERNAME,(get-wmiobject Win32_ComputerSystemProduct).UUID,(random))-join"`<br>`InitiatingProcessFileName == "powershell.exe"` | - | 1 | - | - | **1** |
 | `RemoteUrl has_any "trycloudflare"` | - | 1 | - | - | **1** |
 | `InitiatingProcessCommandLine endswith "-OutFile tim.EXE"`<br>`InitiatingProcessFileName == "powershell.exe"` | - | 1 | - | - | **1** |
-| `InitiatingProcessFileName has_any "umworkerprocess.exe"`<br>`InitiatingProcessSHA256 == "256"` | - | 1 | - | - | **1** |
+| `ActionType == "FileCreated"`<br>`InitiatingProcessFileName has_any "umworkerprocess.exe"`<br>`InitiatingProcessSHA256 == "256"` | - | 1 | - | - | **1** |
 | **Total** | **0** | **118** | **1** | **0** | **119** |
 
 ### ActionType
@@ -623,10 +623,10 @@ References by type: 0 connectors, 118 content items, 1 ASIM parsers, 0 other par
 | `!has ConnectionFailed` | - | 6 | - | - | **6** |
 | `InboundConnectionAccepted` | - | 4 | - | - | **4** |
 | `ConnectionFailed` | - | 2 | 1 | - | **3** |
+| `FileCreated` | - | 2 | - | - | **2** |
 | `ExploitGuardNetworkProtectionBlocked` | - | 1 | - | - | **1** |
 | `SmartScreenUrlWarning` | - | 1 | - | - | **1** |
 | `LDAP query` | - | 1 | - | - | **1** |
-| `FileCreated` | - | 1 | - | - | **1** |
 | `FileModified` | - | 1 | - | - | **1** |
 | `NetworkSignatureInspected` | - | 1 | - | - | **1** |
 | `ConnectionFound` | - | 1 | - | - | **1** |
@@ -963,7 +963,7 @@ References by type: 0 connectors, 118 content items, 1 ASIM parsers, 0 other par
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 

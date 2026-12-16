@@ -19,7 +19,7 @@
 <p><em>Solution: SOC Handbook</em></p>
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Azure_Sentinel.svg" alt="SOC Handbook Logo" width="75" height="75">
 
-<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="https://oshezaf.github.io/sentinelninja/asim-browser.html">ASIM Schemas</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
 <hr />
 <table>
@@ -264,60 +264,74 @@
 <thead>
 <tr>
   <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
   <th style="text-align:left">Tables Used</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-analyticsefficiency-ba1ee629.html">AnalyticsEfficiency</a></td>
+  <td style="text-align:left">-</td>
   <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-anomaliesvisulization-20c279b8.html">AnomaliesVisulization</a></td>
+  <td style="text-align:left">A workbook that provides contextual information to a user for better insight on Anomalies and their impact. The workbook will help with investigation of anom...</td>
   <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/anomalies.html"><code>Anomalies</code></a><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-anomalydata-44d72d0f.html">AnomalyData</a></td>
+  <td style="text-align:left">A workbook providing details, related Incident, and related Hunting Workbook for a specific Anomaly.</td>
   <td style="text-align:left"><a href="../tables/huntingbookmark.html"><code>HuntingBookmark</code></a><br><em>Internal use:</em><br><a href="../tables/anomalies.html"><code>Anomalies</code></a><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-attacksurfacereduction-52743d4b.html">AttackSurfaceReduction</a></td>
+  <td style="text-align:left">-</td>
   <td style="text-align:left"><a href="../tables/deviceevents.html"><code>DeviceEvents</code></a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-azuresentinelcost-81caaf3b.html">AzureSentinelCost</a></td>
+  <td style="text-align:left">-</td>
   <td style="text-align:left"><a href="../tables/heartbeat.html"><code>Heartbeat</code></a><br><a href="../tables/usage.html"><code>Usage</code></a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-azuresentinelsecurityalerts-8f5f1c6c.html">AzureSentinelSecurityAlerts</a></td>
+  <td style="text-align:left">Security Alerts dashboard for alerts in your Microsoft Sentinel environment.</td>
   <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-incidentoverview-c120b199.html">IncidentOverview</a></td>
+  <td style="text-align:left">-</td>
   <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-intsightsiocworkbook-5df8c818.html">IntsightsIOCWorkbook</a></td>
+  <td style="text-align:left">-</td>
   <td style="text-align:left"><a href="../tables/threatintelligenceindicator.html"><code>ThreatIntelligenceIndicator</code></a><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-investigationinsights-6227a80b.html">InvestigationInsights</a></td>
+  <td style="text-align:left">-</td>
   <td style="text-align:left"><a href="../tables/awscloudtrail.html"><code>AWSCloudTrail</code></a><br><a href="../tables/auditlogs.html"><code>AuditLogs</code></a><br><a href="../tables/azureactivity.html"><code>AzureActivity</code></a><br><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a><br><a href="../tables/devicelogonevents.html"><code>DeviceLogonEvents</code></a><br><a href="../tables/dnsevents.html"><code>DnsEvents</code></a><br><a href="../tables/huntingbookmark.html"><code>HuntingBookmark</code></a><br><a href="../tables/officeactivity.html"><code>OfficeActivity</code></a><br><a href="../tables/operation.html"><code>Operation</code></a><br><a href="../tables/protectionstatus.html"><code>ProtectionStatus</code></a><br><a href="../tables/securitybaseline.html"><code>SecurityBaseline</code></a><br><a href="../tables/securitybaselinesummary.html"><code>SecurityBaselineSummary</code></a><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a><br><a href="../tables/signinlogs.html"><code>SigninLogs</code></a><br><a href="../tables/syslog.html"><code>Syslog</code></a><br><a href="../tables/threatintelligenceindicator.html"><code>ThreatIntelligenceIndicator</code></a><br><a href="../tables/update.html"><code>Update</code></a><br><a href="../tables/updatesummary.html"><code>UpdateSummary</code></a><br><a href="../tables/usage.html"><code>Usage</code></a><br><em>Internal use:</em><br><a href="../tables/behavioranalytics.html"><code>BehaviorAnalytics</code></a><br><a href="../tables/identityinfo.html"><code>IdentityInfo</code></a><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-mitreattack-3fb92d64.html">MITREAttack</a></td>
+  <td style="text-align:left">-</td>
   <td style="text-align:left"><a href="../tables/usage.html"><code>Usage</code></a><br><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-security-status-c3d0e33b.html">Security Status</a></td>
+  <td style="text-align:left">This workbook gives an overview of Security Settings for VMs and Azure Arc.</td>
   <td style="text-align:left"><a href="../tables/commonsecuritylog.html"><code>CommonSecurityLog</code></a><br><a href="../tables/dnsevents.html"><code>DnsEvents</code></a><br><a href="../tables/perf.html"><code>Perf</code></a><br><a href="../tables/securityevent.html"><code>SecurityEvent</code></a><br><a href="../tables/syslog.html"><code>Syslog</code></a><br><a href="../tables/vmconnection.html"><code>VMConnection</code></a><br><a href="../tables/w3ciislog.html"><code>W3CIISLog</code></a><br><a href="../tables/windowsfirewall.html"><code>WindowsFirewall</code></a><br><a href="../tables/wiredata.html"><code>WireData</code></a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-securityoperationsefficiency-d083776e.html">SecurityOperationsEfficiency</a></td>
+  <td style="text-align:left">-</td>
   <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/soc-handbook-sentinelcentral-27b23efc.html">SentinelCentral</a></td>
+  <td style="text-align:left">-</td>
   <td style="text-align:left"><em>Internal use:</em><br><a href="../tables/securityalert.html"><code>SecurityAlert</code></a><br><a href="../tables/securityincident.html"><code>SecurityIncident</code></a></td>
 </tr>
 </tbody>
@@ -437,7 +451,7 @@
 </tbody>
 </table>
 <hr />
-<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="https://oshezaf.github.io/sentinelninja/asim-browser.html">ASIM Schemas</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#solutions">Back to Solutions Index</a></p>
 
 </div>

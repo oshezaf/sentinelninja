@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Tailscale.svg" alt="Tailscale (CCF) Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -133,10 +133,10 @@ This solution includes **50 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [TailscalePremiumOperations](../content/tailscale-ccf-tailscalepremiumoperations-5218a067.md) | [`Tailscale_Audit_CL`](../tables/tailscale-audit-cl.md)<br>[`Tailscale_Devices_CL`](../tables/tailscale-devices-cl.md)<br>[`Tailscale_Dns_CL`](../tables/tailscale-dns-cl.md)<br>[`Tailscale_Keys_CL`](../tables/tailscale-keys-cl.md)<br>[`Tailscale_Network_CL`](../tables/tailscale-network-cl.md)<br>[`Tailscale_PostureIntegrations_CL`](../tables/tailscale-postureintegrations-cl.md)<br>[`Tailscale_Settings_CL`](../tables/tailscale-settings-cl.md)<br>[`Tailscale_Users_CL`](../tables/tailscale-users-cl.md) |
-| [TailscaleStandardOperations](../content/tailscale-ccf-tailscalestandardoperations-76dbc0de.md) | [`Tailscale_Audit_CL`](../tables/tailscale-audit-cl.md)<br>[`Tailscale_Devices_CL`](../tables/tailscale-devices-cl.md)<br>[`Tailscale_Dns_CL`](../tables/tailscale-dns-cl.md)<br>[`Tailscale_Keys_CL`](../tables/tailscale-keys-cl.md)<br>[`Tailscale_Settings_CL`](../tables/tailscale-settings-cl.md)<br>[`Tailscale_Users_CL`](../tables/tailscale-users-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [TailscalePremiumOperations](../content/tailscale-ccf-tailscalepremiumoperations-5218a067.md) | - | [`Tailscale_Audit_CL`](../tables/tailscale-audit-cl.md)<br>[`Tailscale_Devices_CL`](../tables/tailscale-devices-cl.md)<br>[`Tailscale_Dns_CL`](../tables/tailscale-dns-cl.md)<br>[`Tailscale_Keys_CL`](../tables/tailscale-keys-cl.md)<br>[`Tailscale_Network_CL`](../tables/tailscale-network-cl.md)<br>[`Tailscale_PostureIntegrations_CL`](../tables/tailscale-postureintegrations-cl.md)<br>[`Tailscale_Settings_CL`](../tables/tailscale-settings-cl.md)<br>[`Tailscale_Users_CL`](../tables/tailscale-users-cl.md) |
+| [TailscaleStandardOperations](../content/tailscale-ccf-tailscalestandardoperations-76dbc0de.md) | - | [`Tailscale_Audit_CL`](../tables/tailscale-audit-cl.md)<br>[`Tailscale_Devices_CL`](../tables/tailscale-devices-cl.md)<br>[`Tailscale_Dns_CL`](../tables/tailscale-dns-cl.md)<br>[`Tailscale_Keys_CL`](../tables/tailscale-keys-cl.md)<br>[`Tailscale_Settings_CL`](../tables/tailscale-settings-cl.md)<br>[`Tailscale_Users_CL`](../tables/tailscale-users-cl.md) |
 
 ### Parsers
 
@@ -216,7 +216,7 @@ You need four things before clicking Connect:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

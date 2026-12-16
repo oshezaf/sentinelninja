@@ -1,6 +1,6 @@
 # ASimNetworkSessionLogs
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 
@@ -252,11 +252,11 @@ This table is ingested by the following connectors:
 
 ### Defender Workbooks (1)
 
-**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `Type in "microsoft.logic/workflows,microsoft.managedservices/registrationassignments,microsoft.network/routetables,microsoft.security/assessments/subassessments"`<br>`Type == "microsoft.insights/components"`<br>`Type contains "application"`<br>`Type contains "container"`<br>`Type contains "load"`<br>`Type contains "network"`<br>`Type contains "traffic"`<br>`Type contains "virtualNetworks"`
 
-| Content Item | Selection Criteria |
-|:-------------|:-------------------|
-| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
+| Content Item |
+|:-------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
 
 ## Parsers Using This Table (2)
 
@@ -278,17 +278,18 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/networksessionnormalized`
 
-## Selection Criteria Summary (4 criteria, 4 total references)
+## Selection Criteria Summary (5 criteria, 5 total references)
 
-References by type: 1 connectors, 2 content items, 1 ASIM parsers, 0 other parsers.
+References by type: 1 connectors, 3 content items, 1 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `EventProduct == "Windows Firewall"` | 1 | - | - | - | **1** |
 | `DstIpAddr !in "8.8.8.8,1.1.1.1"` | - | 1 | - | - | **1** |
 | `DstPortNumber == "3389"`<br>`DvcAction in "Allow,Drop"`<br>`EventProduct == "Windows Firewall"`<br>`SrcIpAddr !in "::1,-"` | - | 1 | - | - | **1** |
+| `Type in "microsoft.logic/workflows,microsoft.managedservices/registrationassignments,microsoft.network/routetables,microsoft.security/assessments/subassessments"`<br>`Type == "microsoft.insights/components"`<br>`Type contains "application"`<br>`Type contains "container"`<br>`Type contains "load"`<br>`Type contains "network"`<br>`Type contains "traffic"`<br>`Type contains "virtualNetworks"` | - | 1 | - | - | **1** |
 | `EventType in "EndpointNetworkSession,L2NetworkSession"` | - | - | 1 | - | **1** |
-| **Total** | **1** | **2** | **1** | **0** | **4** |
+| **Total** | **1** | **3** | **1** | **0** | **5** |
 
 ### EventProduct / EventVendor
 
@@ -330,9 +331,25 @@ References by type: 1 connectors, 2 content items, 1 ASIM parsers, 0 other parse
 | `!= ::1` | - | 1 | - | - | **1** |
 | `!= -` | - | 1 | - | - | **1** |
 
+### Type
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `microsoft.logic/workflows` | - | 1 | - | - | **1** |
+| `microsoft.managedservices/registrationassignments` | - | 1 | - | - | **1** |
+| `microsoft.network/routetables` | - | 1 | - | - | **1** |
+| `microsoft.security/assessments/subassessments` | - | 1 | - | - | **1** |
+| `microsoft.insights/components` | - | 1 | - | - | **1** |
+| `contains application` | - | 1 | - | - | **1** |
+| `contains container` | - | 1 | - | - | **1** |
+| `contains load` | - | 1 | - | - | **1** |
+| `contains network` | - | 1 | - | - | **1** |
+| `contains traffic` | - | 1 | - | - | **1** |
+| `contains virtualNetworks` | - | 1 | - | - | **1** |
+
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 

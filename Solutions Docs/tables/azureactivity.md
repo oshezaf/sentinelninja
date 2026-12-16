@@ -1,6 +1,6 @@
 # AzureActivity
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 
@@ -305,7 +305,7 @@ This table is ingested by the following connectors:
 | [Anomalous Resource Creation and related Network Activity](../content/standalone-content-anomalous-resource-creation-and-related-network-activity-ac25d05d-362d-4a8d-b4e7-58c0edd2379c-4c2ca03a.md) |  |
 | [Azure CloudShell Usage](../content/standalone-content-azure-cloudshell-usage-42831fb3-f61d-41e9-95d9-f08797479a0e-b432effb.md) | `ActivityStatusValue == "Success"`<br>`OperationNameValue == "Microsoft.Storage/storageAccounts/listKeys/action"`<br>`OperationNameValue != "Microsoft.Storage/storageAccounts/listKeys/action"`<br>`ResourceGroup has "cloud-shell-storage"` |
 | [Azure rare subscription level operations](../content/standalone-content-azure-rare-subscription-level-operations-ef05eb0d-38ce-454e-a39d-4e42801be8b9-4a419014.md) |  |
-| [User Granted Access and created resources](../content/standalone-content-user-granted-access-and-created-resources-b6baa3bb-a231-4e50-8ad1-4e28a958a0d3-539e3d9e.md) |  |
+| [User Granted Access and created resources](../content/standalone-content-user-granted-access-and-created-resources-b6baa3bb-a231-4e50-8ad1-4e28a958a0d3-539e3d9e.md) | `OperationName has "Create"` |
 
 **GitHub Only:**
 
@@ -389,11 +389,11 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [InvestigationInsights](../content/soc-handbook-investigationinsights-6227a80b.md) |  |
 
-**In solution [SOX IT Compliance](../solutions/sox-it-compliance.md):**
+**In solution [SOX IT Compliance](../solutions/sox-it-compliance.md):** `OperationName has_any "Add directory role member,Add member to role,Add user,Create user,Role assignment,Update user"`<br>`OperationName has_any "directory write,policy update,role assignment,role update"`
 
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [SOXITCompliance](../content/sox-it-compliance-soxitcompliance-6426e0a3.md) |  |
+| Workbook |
+|:-------------|
+| [SOXITCompliance](../content/sox-it-compliance-soxitcompliance-6426e0a3.md) |
 
 **In solution [ThreatAnalysis&Response](../solutions/threatanalysis&response.md):**
 
@@ -414,7 +414,7 @@ This table is ingested by the following connectors:
 | [Azure Activity](../content/github-only-azure-activity-292d0d91.md) | `Level in "Error,Informational,Warning"` |
 | [Azure Log Coverage](../content/github-only-azure-log-coverage-8fd54311.md) |  |
 | [Azure SensitiveOperations Review Workbook](../content/github-only-azure-sensitiveoperations-review-workbook-fe770f17.md) | `ActivityStatus == "Succeeded"`<br>`ActivityStatusValue in "Accepted,Failed"`<br>`ActivityStatusValue has_any "Succeeded"`<br>`ActivitySubstatusValue in "Created,OK"`<br>`OperationName == "Create or Update Virtual Machine Extension"`<br>`OperationNameValue in "Microsoft.Authorization/policies/deny/action,Microsoft.Authorization/policies/deployIfNotExists/action"`<br>`OperationNameValue in "MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,Microsoft.Compute/disks/BeginGetAccess/action,Microsoft.ManagedServices/registrationAssignments/Write"`<br>`OperationNameValue contains "dnszones"`<br>`OperationNameValue endswith "write"`<br>`OperationNameValue has_any "ipfilterrules"`<br>`Properties contains "publicipaddress"`<br>`_ResourceId contains "VMAccessWindowsPasswordReset"` |
-| [Azure Threat Research Matrix Workbook](../content/github-only-azure-threat-research-matrix-workbook-b16cf121.md) | `ActivityStatus == "Succeeded"`<br>`ActivityStatusValue in "Accepted,Failed,Start,Succeeded,Success"`<br>`ActivityStatusValue != "Start"`<br>`ActivityStatusValue has_any "Succeeded"`<br>`ActivitySubstatusValue in "Created,OK"`<br>`CategoryValue == "Security"`<br>`OperationNameValue in "MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE,Microsoft.Authorization/policies/deny/action,Microsoft.Authorization/policies/deployIfNotExists/action,Microsoft.Management"`<br>`OperationNameValue in "MICROSOFT.COMPUTE/SNAPSHOTS/WRITE,MICROSOFT.COMPUTE/VIRTUALMACHINES/EXTENSIONS/WRITE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/DELETE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/WRITE,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/MOVERESOURCES/ACTION,MICROSOFT.SERIALCONSOLE/SERIALPORTS/CONNECT/ACTION,Microsoft.Compute/disks/BeginGetAccess/action,Microsoft.ManagedServices/registrationAssignments/Write"`<br>`OperationNameValue contains "dnszones"`<br>`OperationNameValue endswith "write"`<br>`OperationNameValue has_any "ipfilterrules"`<br>`Properties contains "got moved from tenant"`<br>`Properties contains "publicipaddress"`<br>`ResourceProviderValue == "MICROSOFT.STORAGE"`<br>`_ResourceId contains "VMAccessWindowsPasswordReset"` |
+| [Azure Threat Research Matrix Workbook](../content/github-only-azure-threat-research-matrix-workbook-b16cf121.md) | `ActivityStatus == "Succeeded"`<br>`ActivityStatusValue in "Accepted,Failed,Start,Succeeded,Success"`<br>`ActivityStatusValue != "Start"`<br>`ActivityStatusValue has_any "Succeeded"`<br>`ActivitySubstatusValue in "Created,OK"`<br>`CategoryValue == "Security"`<br>`OperationName in "Add application,Add conditional access policy,Delete conditional access policy,Invite external user,Redeem external user invite,Update application – Certificates`<br>`secrets management,Update conditional access policy"`<br>`OperationName in "Add service principal,Add user,Admin deleted security info,Admin registered security info,Admin updated security info,Register device,Unregister device,User changed default security info,User deleted security info,User registered security info"`<br>`OperationName has "Add app role assignment to service principal"`<br>`OperationName has "Add delegated permission grant"`<br>`OperationName has "Consent to application"`<br>`OperationName has_any "Update user"`<br>`OperationNameValue in "MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE,Microsoft.Authorization/policies/deny/action,Microsoft.Authorization/policies/deployIfNotExists/action,Microsoft.Management"`<br>`OperationNameValue in "MICROSOFT.COMPUTE/SNAPSHOTS/WRITE,MICROSOFT.COMPUTE/VIRTUALMACHINES/EXTENSIONS/WRITE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/DELETE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/WRITE,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/MOVERESOURCES/ACTION,MICROSOFT.SERIALCONSOLE/SERIALPORTS/CONNECT/ACTION,Microsoft.Compute/disks/BeginGetAccess/action,Microsoft.ManagedServices/registrationAssignments/Write"`<br>`OperationNameValue contains "dnszones"`<br>`OperationNameValue endswith "write"`<br>`OperationNameValue has_any "ipfilterrules"`<br>`Properties contains "got moved from tenant"`<br>`Properties contains "publicipaddress"`<br>`ResourceProviderValue == "MICROSOFT.STORAGE"`<br>`_ResourceId contains "VMAccessWindowsPasswordReset"` |
 | [Data Latency Workbook](../content/github-only-data-latency-workbook-16415617.md) | `ResourceProvider == "Microsoft.HybridCompute"` |
 | [Data collection health monitoring](../content/github-only-data-collection-health-monitoring-e5a2d0d4.md) |  |
 | [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) | `Caller contains "@"` |
@@ -423,7 +423,7 @@ This table is ingested by the following connectors:
 | [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
 | [Playbooks health monitoring (preview)](../content/github-only-playbooks-health-monitoring-preview-1e558675.md) | `OperationName == "Microsoft.Logic/workflows/workflowRunCompleted"`<br>`OperationName has "Create"`<br>`OperationName has "Delete"`<br>`OperationName has "Disable"`<br>`OperationName has "Enable"`<br>`OperationName has "set"`<br>`OperationName startswith "Microsoft.Logic/workflows/workflowAction"`<br>`OperationName startswith "Microsoft.Logic/workflows/workflowRun"`<br>`OperationName startswith "Microsoft.Logic/workflows/workflowRunCompleted"`<br>`OperationName startswith "Microsoft.Logic/workflows/workflowTrigger"`<br>`ResourceProviderValue in "Microsoft.Logic,Microsoft.Web"` |
 | [Sentinel Workspace Recon Tools](../content/github-only-sentinel-workspace-recon-tools-a6023dc5.md) |  |
-| [Workspace audit](../content/github-only-workspace-audit-e357361b.md) | `ActivityStatusValue contains "Failed"`<br>`ActivityStatusValue contains "Succeeded"`<br>`OperationNameValue contains "SecurityInsights"` |
+| [Workspace audit](../content/github-only-workspace-audit-e357361b.md) | `ActivityStatusValue contains "Failed"`<br>`ActivityStatusValue contains "Succeeded"`<br>`OperationName contains "Create"`<br>`OperationName contains "Delete"`<br>`OperationName contains "Update"`<br>`OperationNameValue contains "SecurityInsights"` |
 | [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) | `Caller contains "@"` |
 
 ### Defender Workbooks (10)
@@ -465,7 +465,7 @@ This table is ingested by the following connectors:
 |:-------------|
 | [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |
 
-**In solution [SOX IT Compliance](../solutions/sox-it-compliance.md):** `OperationNameValue has_any "write"`
+**In solution [SOX IT Compliance](../solutions/sox-it-compliance.md):** `OperationName has_any "Add directory role member,Add member to role,Add user,Create user,Role assignment,Update user"`<br>`OperationName has_any "directory write,policy update,role assignment,role update"`<br>`OperationNameValue has_any "write"`
 
 | Content Item |
 |:-------------|
@@ -631,9 +631,9 @@ This table collects data from the following Azure resource types:
 - `microsoft.network/bastionhosts`
 - `microsoft.healthcareapis/services`
 
-## Selection Criteria Summary (49 criteria, 74 total references)
+## Selection Criteria Summary (51 criteria, 76 total references)
 
-References by type: 0 connectors, 73 content items, 1 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 75 content items, 1 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -676,17 +676,19 @@ References by type: 0 connectors, 73 content items, 1 ASIM parsers, 0 other pars
 | `OperationName contains "delete"`<br>`OperationName contains "remove"` | - | 1 | - | - | **1** |
 | `ActivityStatusValue == "Success"`<br>`OperationNameValue == "Microsoft.Storage/storageAccounts/listKeys/action"`<br>`OperationNameValue != "Microsoft.Storage/storageAccounts/listKeys/action"`<br>`ResourceGroup has "cloud-shell-storage"` | - | 1 | - | - | **1** |
 | `ActivityStatus == "Succeeded"` | - | 1 | - | - | **1** |
+| `OperationName has "Create"` | - | 1 | - | - | **1** |
 | `ActivityStatusValue == "Succeeded"`<br>`Caller has "@"` | - | 1 | - | - | **1** |
 | `ActivityStatusValue in "Succeeded,Success"`<br>`OperationNameValue contains "recovery"`<br>`OperationNameValue startswith "Microsoft.KeyVault"`<br>`OperationNameValue startswith "Microsoft.Logic"` | - | 1 | - | - | **1** |
 | `ActivityStatusValue == "Success"`<br>`Caller contains "@"`<br>`OperationNameValue == "Microsoft.Authorization/roleAssignments/delete"`<br>`OperationNameValue contains "WebApplicationFirewall"`<br>`OperationNameValue contains "azureFirewall"`<br>`OperationNameValue contains "firewallPolicies"`<br>`OperationNameValue contains "networkSecurityGroup"`<br>`OperationNameValue contains "roleAssignments"`<br>`OperationNameValue contains "routeTable"`<br>`OperationNameValue contains "routes/"`<br>`OperationNameValue contains "subnets"`<br>`OperationNameValue contains "virtualNetworkGateway"` | - | 1 | - | - | **1** |
-| `ActivityStatus == "Succeeded"`<br>`ActivityStatusValue in "Accepted,Failed,Start,Succeeded,Success"`<br>`ActivityStatusValue != "Start"`<br>`ActivityStatusValue has_any "Succeeded"`<br>`ActivitySubstatusValue in "Created,OK"`<br>`CategoryValue == "Security"`<br>`OperationNameValue in "MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE,Microsoft.Authorization/policies/deny/action,Microsoft.Authorization/policies/deployIfNotExists/action,Microsoft.Management"`<br>`OperationNameValue in "MICROSOFT.COMPUTE/SNAPSHOTS/WRITE,MICROSOFT.COMPUTE/VIRTUALMACHINES/EXTENSIONS/WRITE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/DELETE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/WRITE,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/MOVERESOURCES/ACTION,MICROSOFT.SERIALCONSOLE/SERIALPORTS/CONNECT/ACTION,Microsoft.Compute/disks/BeginGetAccess/action,Microsoft.ManagedServices/registrationAssignments/Write"`<br>`OperationNameValue contains "dnszones"`<br>`OperationNameValue endswith "write"`<br>`OperationNameValue has_any "ipfilterrules"`<br>`Properties contains "got moved from tenant"`<br>`Properties contains "publicipaddress"`<br>`ResourceProviderValue == "MICROSOFT.STORAGE"`<br>`_ResourceId contains "VMAccessWindowsPasswordReset"` | - | 1 | - | - | **1** |
+| `OperationName has_any "Add directory role member,Add member to role,Add user,Create user,Role assignment,Update user"`<br>`OperationName has_any "directory write,policy update,role assignment,role update"` | - | 1 | - | - | **1** |
+| `ActivityStatus == "Succeeded"`<br>`ActivityStatusValue in "Accepted,Failed,Start,Succeeded,Success"`<br>`ActivityStatusValue != "Start"`<br>`ActivityStatusValue has_any "Succeeded"`<br>`ActivitySubstatusValue in "Created,OK"`<br>`CategoryValue == "Security"`<br>`OperationName in "Add application,Add conditional access policy,Delete conditional access policy,Invite external user,Redeem external user invite,Update application – Certificates`<br>`secrets management,Update conditional access policy"`<br>`OperationName in "Add service principal,Add user,Admin deleted security info,Admin registered security info,Admin updated security info,Register device,Unregister device,User changed default security info,User deleted security info,User registered security info"`<br>`OperationName has "Add app role assignment to service principal"`<br>`OperationName has "Add delegated permission grant"`<br>`OperationName has "Consent to application"`<br>`OperationName has_any "Update user"`<br>`OperationNameValue in "MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTS/WRITE,Microsoft.Authorization/policies/deny/action,Microsoft.Authorization/policies/deployIfNotExists/action,Microsoft.Management"`<br>`OperationNameValue in "MICROSOFT.COMPUTE/SNAPSHOTS/WRITE,MICROSOFT.COMPUTE/VIRTUALMACHINES/EXTENSIONS/WRITE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/DELETE,MICROSOFT.MANAGEMENT/MANAGEMENTGROUPS/WRITE,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/MOVERESOURCES/ACTION,MICROSOFT.SERIALCONSOLE/SERIALPORTS/CONNECT/ACTION,Microsoft.Compute/disks/BeginGetAccess/action,Microsoft.ManagedServices/registrationAssignments/Write"`<br>`OperationNameValue contains "dnszones"`<br>`OperationNameValue endswith "write"`<br>`OperationNameValue has_any "ipfilterrules"`<br>`Properties contains "got moved from tenant"`<br>`Properties contains "publicipaddress"`<br>`ResourceProviderValue == "MICROSOFT.STORAGE"`<br>`_ResourceId contains "VMAccessWindowsPasswordReset"` | - | 1 | - | - | **1** |
 | `ActivityStatusValue == "Success"`<br>`OperationNameValue in "MICROSOFT.SECURITYCOPILOT/CAPACITIES/WRITE,MICROSOFT.SECURITYCOPILOT/REGISTER/ACTION"` | - | 1 | - | - | **1** |
 | `ResourceProvider == "Microsoft.HybridCompute"` | - | 1 | - | - | **1** |
 | `OperationName == "Microsoft.Logic/workflows/workflowRunCompleted"`<br>`OperationName has "Create"`<br>`OperationName has "Delete"`<br>`OperationName has "Disable"`<br>`OperationName has "Enable"`<br>`OperationName has "set"`<br>`OperationName startswith "Microsoft.Logic/workflows/workflowAction"`<br>`OperationName startswith "Microsoft.Logic/workflows/workflowRun"`<br>`OperationName startswith "Microsoft.Logic/workflows/workflowRunCompleted"`<br>`OperationName startswith "Microsoft.Logic/workflows/workflowTrigger"`<br>`ResourceProviderValue in "Microsoft.Logic,Microsoft.Web"` | - | 1 | - | - | **1** |
 | `ActivityStatus == "Succeeded"`<br>`ActivityStatusValue in "Accepted,Failed"`<br>`ActivityStatusValue has_any "Succeeded"`<br>`ActivitySubstatusValue in "Created,OK"`<br>`OperationName == "Create or Update Virtual Machine Extension"`<br>`OperationNameValue in "Microsoft.Authorization/policies/deny/action,Microsoft.Authorization/policies/deployIfNotExists/action"`<br>`OperationNameValue in "MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,Microsoft.Compute/disks/BeginGetAccess/action,Microsoft.ManagedServices/registrationAssignments/Write"`<br>`OperationNameValue contains "dnszones"`<br>`OperationNameValue endswith "write"`<br>`OperationNameValue has_any "ipfilterrules"`<br>`Properties contains "publicipaddress"`<br>`_ResourceId contains "VMAccessWindowsPasswordReset"` | - | 1 | - | - | **1** |
-| `ActivityStatusValue contains "Failed"`<br>`ActivityStatusValue contains "Succeeded"`<br>`OperationNameValue contains "SecurityInsights"` | - | 1 | - | - | **1** |
-| `OperationNameValue has_any "write"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **73** | **1** | **0** | **74** |
+| `ActivityStatusValue contains "Failed"`<br>`ActivityStatusValue contains "Succeeded"`<br>`OperationName contains "Create"`<br>`OperationName contains "Delete"`<br>`OperationName contains "Update"`<br>`OperationNameValue contains "SecurityInsights"` | - | 1 | - | - | **1** |
+| `OperationName has_any "Add directory role member,Add member to role,Add user,Create user,Role assignment,Update user"`<br>`OperationName has_any "directory write,policy update,role assignment,role update"`<br>`OperationNameValue has_any "write"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **75** | **1** | **0** | **76** |
 
 ### ActivityStatus
 
@@ -753,12 +755,41 @@ References by type: 0 connectors, 73 content items, 1 ASIM parsers, 0 other pars
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `has_any Update user` | - | 3 | - | - | **3** |
 | `Create or Update Virtual Machine Extension` | - | 2 | - | - | **2** |
+| `has Create` | - | 2 | - | - | **2** |
+| `has_any Add directory role member` | - | 2 | - | - | **2** |
+| `has_any Add member to role` | - | 2 | - | - | **2** |
+| `has_any Add user` | - | 2 | - | - | **2** |
+| `has_any Create user` | - | 2 | - | - | **2** |
+| `has_any Role assignment` | - | 2 | - | - | **2** |
+| `has_any directory write` | - | 2 | - | - | **2** |
+| `has_any policy update` | - | 2 | - | - | **2** |
+| `has_any role assignment` | - | 2 | - | - | **2** |
+| `has_any role update` | - | 2 | - | - | **2** |
 | `Create role assignment` | - | 1 | - | - | **1** |
 | `contains delete` | - | 1 | - | - | **1** |
 | `contains remove` | - | 1 | - | - | **1** |
+| `Add application` | - | 1 | - | - | **1** |
+| `Add conditional access policy` | - | 1 | - | - | **1** |
+| `Delete conditional access policy` | - | 1 | - | - | **1** |
+| `Invite external user` | - | 1 | - | - | **1** |
+| `Redeem external user invite` | - | 1 | - | - | **1** |
+| `Update application – Certificates` | - | 1 | - | - | **1** |
+| `Add service principal` | - | 1 | - | - | **1** |
+| `Add user` | - | 1 | - | - | **1** |
+| `Admin deleted security info` | - | 1 | - | - | **1** |
+| `Admin registered security info` | - | 1 | - | - | **1** |
+| `Admin updated security info` | - | 1 | - | - | **1** |
+| `Register device` | - | 1 | - | - | **1** |
+| `Unregister device` | - | 1 | - | - | **1** |
+| `User changed default security info` | - | 1 | - | - | **1** |
+| `User deleted security info` | - | 1 | - | - | **1** |
+| `User registered security info` | - | 1 | - | - | **1** |
+| `has Add app role assignment to service principal` | - | 1 | - | - | **1** |
+| `has Add delegated permission grant` | - | 1 | - | - | **1** |
+| `has Consent to application` | - | 1 | - | - | **1** |
 | `Microsoft.Logic/workflows/workflowRunCompleted` | - | 1 | - | - | **1** |
-| `has Create` | - | 1 | - | - | **1** |
 | `has Delete` | - | 1 | - | - | **1** |
 | `has Disable` | - | 1 | - | - | **1** |
 | `has Enable` | - | 1 | - | - | **1** |
@@ -767,6 +798,9 @@ References by type: 0 connectors, 73 content items, 1 ASIM parsers, 0 other pars
 | `startswith Microsoft.Logic/workflows/workflowRun` | - | 1 | - | - | **1** |
 | `startswith Microsoft.Logic/workflows/workflowRunCompleted` | - | 1 | - | - | **1** |
 | `startswith Microsoft.Logic/workflows/workflowTrigger` | - | 1 | - | - | **1** |
+| `contains Create` | - | 1 | - | - | **1** |
+| `contains Delete` | - | 1 | - | - | **1** |
+| `contains Update` | - | 1 | - | - | **1** |
 
 ### OperationNameValue
 
@@ -880,7 +914,7 @@ References by type: 0 connectors, 73 content items, 1 ASIM parsers, 0 other pars
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 

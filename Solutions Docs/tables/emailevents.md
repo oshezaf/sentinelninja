@@ -1,6 +1,6 @@
 # EmailEvents
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 
@@ -246,7 +246,7 @@ This table is ingested by the following connectors:
 | [Files share contents and suspicious sign-in activity](../content/microsoft-defender-xdr-files-share-contents-and-suspicious-sign-in-activity-11cc0e3f-9718-4ab5-be7b-d9c036ed6b0a-233ec5bb.md) |  |
 | [First-Contact External Email Senders](../content/microsoft-defender-xdr-first-contact-external-email-senders-6ad2dbb3-40de-4e39-a3b0-5c8be4e37b7b-90de2f63.md) | `EmailDirection == "Inbound"` |
 | [Good emails from senders with bad patterns](../content/microsoft-defender-xdr-good-emails-from-senders-with-bad-patterns-e6259b03-622e-4e11-9c54-94987dad7c14-7456ce2d.md) | `EmailDirection == "Inbound"` |
-| [High Confidence Phish Released](../content/microsoft-defender-xdr-high-confidence-phish-released-9e8faa62-7222-48a5-a78f-ef2d22f866dc-1957e796.md) |  |
+| [High Confidence Phish Released](../content/microsoft-defender-xdr-high-confidence-phish-released-9e8faa62-7222-48a5-a78f-ef2d22f866dc-1957e796.md) | `ActionType == "QuarantineReleaseMessage"` |
 | [Hunt for email bombing attacks](../content/microsoft-defender-xdr-hunt-for-email-bombing-attacks-dd4a480b-aa24-4b62-b1f3-f538d8abbdfb-5261bafb.md) | `EmailDirection == "Inbound"` |
 | [Hunt for email conversation take over attempts](../content/microsoft-defender-xdr-hunt-for-email-conversation-take-over-attempts-fb46ca1b-0b46-4d9c-b3b3-2f8f807e9f72-2af16c6e.md) | `DeliveryLocation != "Quarantine"`<br>`EmailDirection == "Inbound"`<br>`OrgLevelAction != "Block"`<br>`UserLevelAction != "Block"` |
 | [Hunting for sender patterns](../content/microsoft-defender-xdr-hunting-for-sender-patterns-68aa199c-259b-4bb0-8e7a-8ed6f96c5525-4214a903.md) |  |
@@ -260,7 +260,7 @@ This table is ingested by the following connectors:
 | [Largest Malicious Email Campaigns by Cluster](../content/microsoft-defender-xdr-largest-malicious-email-campaigns-by-cluster-a92a3921-1a71-4a4d-8382-873b689ff7d8-e7aa84b7.md) | `EmailDirection == "Inbound"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"` |
 | [Listing Email Remediation Actions via Explorer](../content/microsoft-defender-xdr-listing-email-remediation-actions-via-explorer-99713387-9d61-49eb-8edc-f51153d8bb01-83aba0f4.md) | `LatestDeliveryAction in "Hard delete,Moved to deleted items,Moved to junk folder,Soft delete"` |
 | [Local time to UTC time conversion](../content/microsoft-defender-xdr-local-time-to-utc-time-conversion-712ffdd8-ddce-4372-85dd-063029b418cf-7ff7492c.md) | `DeliveryAction == "Delivered"`<br>`LatestDeliveryLocation == "Quarantine"` |
-| [MDO Threat Protection Detections trend over time](../content/microsoft-defender-xdr-mdo-threat-protection-detections-trend-over-time-eb0e4edb-f423-49f8-a02a-4ededdd30dd5-227c1309.md) |  |
+| [MDO Threat Protection Detections trend over time](../content/microsoft-defender-xdr-mdo-threat-protection-detections-trend-over-time-eb0e4edb-f423-49f8-a02a-4ededdd30dd5-227c1309.md) | `ActionType in "AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission"` |
 | [MDO daily detection summary report](../content/microsoft-defender-xdr-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-ce48d397.md) |  |
 | [MDO_CountOfRecipientsEmailaddressbySubject](../content/microsoft-defender-xdr-mdo-countofrecipientsemailaddressbysubject-430a9c0d-f3ce-46a3-a994-92b3ada0d1b2-813e0447.md) |  |
 | [MDO_CountOfSendersEmailaddressbySubject](../content/microsoft-defender-xdr-mdo-countofsendersemailaddressbysubject-b95994d1-1008-4c42-a74f-9f2967e39ed6-c65932d4.md) |  |
@@ -301,7 +301,7 @@ This table is ingested by the following connectors:
 | [Quarantine Malware Reason](../content/microsoft-defender-xdr-quarantine-malware-reason-c38282e0-5748-467d-95fc-4202b904dbc7-ecc42b9f.md) | `DeliveryLocation == "Quarantine"`<br>`DetectionMethods has "Malware"`<br>`EmailDirection == "Inbound"` |
 | [Quarantine Phish Reason](../content/microsoft-defender-xdr-quarantine-phish-reason-36cf7ce5-7264-46d9-9f47-57b59049b44f-2c7a4748.md) | `DeliveryLocation == "Quarantine"`<br>`DetectionMethods has "Phish"`<br>`EmailDirection == "Inbound"` |
 | [Quarantine Phish Reason trend](../content/microsoft-defender-xdr-quarantine-phish-reason-trend-79bed402-09bc-453b-ab92-8b1411e683fa-9b772a7d.md) | `DeliveryLocation == "Quarantine"`<br>`DetectionMethods has "Phish"`<br>`EmailDirection == "Inbound"` |
-| [Quarantine Release Email Details](../content/microsoft-defender-xdr-quarantine-release-email-details-6f96f6d7-d972-421e-a59f-6b9a8de81324-190bb1b5.md) |  |
+| [Quarantine Release Email Details](../content/microsoft-defender-xdr-quarantine-release-email-details-6f96f6d7-d972-421e-a59f-6b9a8de81324-190bb1b5.md) | `ActionType == "QuarantineReleaseMessage"` |
 | [Quarantine Release Percentage](../content/microsoft-defender-xdr-quarantine-release-percentage-60cf8dc6-b3f7-4bd9-b877-3ed9c9443750-f3d8d2ab.md) |  |
 | [Quarantine Spam Reason](../content/microsoft-defender-xdr-quarantine-spam-reason-bde9d9fc-e166-4628-91f7-fb86ace93af0-47e9e0b8.md) | `DeliveryLocation == "Quarantine"`<br>`DetectionMethods has "Spam"`<br>`EmailDirection == "Inbound"` |
 | [Quarantine Spam Reason trend](../content/microsoft-defender-xdr-quarantine-spam-reason-trend-32a981ad-cd5a-4d80-8c6c-d59b9893c019-af7b470d.md) | `DeliveryLocation == "Quarantine"`<br>`DetectionMethods has "Spam"`<br>`EmailDirection == "Inbound"` |
@@ -366,7 +366,7 @@ This table is ingested by the following connectors:
 | [Total Emails with Admin Overrides (Block)](../content/microsoft-defender-xdr-total-emails-with-admin-overrides-block-bd6aae91-6233-430b-a5af-15c6406a7770-72f52ec6.md) | `OrgLevelAction == "Block"` |
 | [Total Emails with User Overrides (Allow)](../content/microsoft-defender-xdr-total-emails-with-user-overrides-allow-e6b3edc5-ec6f-44ae-9bb4-60c9ea49154e-7cec0f95.md) | `UserLevelAction == "Allow"` |
 | [Total Emails with User Overrides (Block)](../content/microsoft-defender-xdr-total-emails-with-user-overrides-block-74e076da-58e8-436d-b7bc-68888dbb6091-e2ae9087.md) | `UserLevelAction == "Block"` |
-| [Total number of detections by MDO](../content/microsoft-defender-xdr-total-number-of-detections-by-mdo-0717b136-a1ef-4af0-a911-e189d0064099-8ced6caf.md) |  |
+| [Total number of detections by MDO](../content/microsoft-defender-xdr-total-number-of-detections-by-mdo-0717b136-a1ef-4af0-a911-e189d0064099-8ced6caf.md) | `ActionType in "AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission"` |
 | [User Email Submissions (FN) - Top Inbound P2 Senders](../content/microsoft-defender-xdr-user-email-submissions-fn-top-inbound-p2-senders-12798858-1916-4b59-a85e-8a7a4f7b43cf-ab8f972e.md) | `EmailDirection == "Inbound"` |
 | [User Email Submissions (FN) - Top Inbound P2 Senders domains](../content/microsoft-defender-xdr-user-email-submissions-fn-top-inbound-p2-senders-domains-385aca1d-2135-40c6-af8e-030c9e086cf5-8ef092ad.md) | `EmailDirection == "Inbound"` |
 | [User Email Submissions (FP) - Top Inbound P2 Senders](../content/microsoft-defender-xdr-user-email-submissions-fp-top-inbound-p2-senders-37511ce4-f88e-4e2d-b505-27411af1a226-60212493.md) | `ActionType == "UserSubmission"`<br>`EmailDirection == "Inbound"` |
@@ -423,7 +423,7 @@ This table is ingested by the following connectors:
 | [Fake Replies](../content/github-only-fake-replies-8c4da386-7a95-4927-b24c-a13137294e0c-73dfc95c.md) | `EmailDirection == "Inbound"`<br>`Subject startswith "RE:"` |
 | [First-Contact External Email Senders](../content/github-only-first-contact-external-email-senders-a7373b95-2471-4169-9bca-412d6c41334d-631a8c3e.md) | `EmailDirection == "Inbound"` |
 | [Good emails from senders with bad patterns](../content/github-only-good-emails-from-senders-with-bad-patterns-e6259b03-622e-4e11-9c54-94987dad7c14-9962c0bd.md) | `EmailDirection == "Inbound"` |
-| [High Confidence Phish Released](../content/github-only-high-confidence-phish-released-9e8faa62-7222-48a5-a78f-ef2d22f866dc-1ada080f.md) |  |
+| [High Confidence Phish Released](../content/github-only-high-confidence-phish-released-9e8faa62-7222-48a5-a78f-ef2d22f866dc-1ada080f.md) | `ActionType == "QuarantineReleaseMessage"` |
 | [Hunt for email bombing attacks](../content/github-only-hunt-for-email-bombing-attacks-24eb9c13-c188-4b3c-8e89-654e56ce4c56-4d5b0646.md) | `EmailDirection == "Inbound"` |
 | [Hunt for email conversation take over attempts](../content/github-only-hunt-for-email-conversation-take-over-attempts-fb46ca1b-0b46-4d9c-b3b3-2f8f807e9f72-20a75c33.md) | `DeliveryLocation != "Quarantine"`<br>`EmailDirection == "Inbound"`<br>`OrgLevelAction != "Block"`<br>`UserLevelAction != "Block"` |
 | [Hunting for sender patterns](../content/github-only-hunting-for-sender-patterns-68aa199c-259b-4bb0-8e7a-8ed6f96c5525-a7084d35.md) |  |
@@ -439,7 +439,7 @@ This table is ingested by the following connectors:
 | [LemonDuck-email-subjects](../content/github-only-lemonduck-email-subjects-735d4b69-7613-4d86-afb1-7ce64ee7dffb-98ffe4fd.md) | `Subject in "COVID-19 nCov Special info WHO,HALTH ADVISORY:CORONA VIRUS,The Truth of COVID-19,This is your order?,WTF,What the fcuk,broken file,farewell letter,good bye"` |
 | [Listing Email Remediation Actions via Explorer](../content/github-only-listing-email-remediation-actions-via-explorer-99713387-9d61-49eb-8edc-f51153d8bb01-cce62a2a.md) | `LatestDeliveryAction in "Hard delete,Moved to deleted items,Moved to junk folder,Soft delete"` |
 | [Local time to UTC time conversion](../content/github-only-local-time-to-utc-time-conversion-712ffdd8-ddce-4372-85dd-063029b418cf-0e938844.md) | `DeliveryAction == "Delivered"`<br>`LatestDeliveryLocation == "Quarantine"` |
-| [MDO Threat Protection Detections trend over time](../content/github-only-mdo-threat-protection-detections-trend-over-time-02698387-5bf0-4111-a6ca-0f592a238a8f-f1170f50.md) |  |
+| [MDO Threat Protection Detections trend over time](../content/github-only-mdo-threat-protection-detections-trend-over-time-02698387-5bf0-4111-a6ca-0f592a238a8f-f1170f50.md) | `ActionType in "AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission"` |
 | [MDO daily detection summary report](../content/github-only-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-5c96ae0a.md) |  |
 | [MDO_CountOfRecipientsEmailaddressbySubject](../content/github-only-mdo-countofrecipientsemailaddressbysubject-430a9c0d-f3ce-46a3-a994-92b3ada0d1b2-2ab4241b.md) |  |
 | [MDO_CountOfSendersEmailaddressbySubject](../content/github-only-mdo-countofsendersemailaddressbysubject-b95994d1-1008-4c42-a74f-9f2967e39ed6-8168a9e7.md) |  |
@@ -481,7 +481,7 @@ This table is ingested by the following connectors:
 | [Quarantine Malware Reason](../content/github-only-quarantine-malware-reason-2d730733-6a56-470f-aa2c-f583611ffb50-a3d80b17.md) | `DeliveryLocation == "Quarantine"`<br>`DetectionMethods has "Malware"`<br>`EmailDirection == "Inbound"` |
 | [Quarantine Phish Reason](../content/github-only-quarantine-phish-reason-5caf3813-c628-48e2-be65-71b95be7ff85-c2eed69d.md) | `DeliveryLocation == "Quarantine"`<br>`DetectionMethods has "Phish"`<br>`EmailDirection == "Inbound"` |
 | [Quarantine Phish Reason trend](../content/github-only-quarantine-phish-reason-trend-6f7df1b7-5613-45e5-9b82-3ec95d86e0e8-3da95a95.md) | `DeliveryLocation == "Quarantine"`<br>`DetectionMethods has "Phish"`<br>`EmailDirection == "Inbound"` |
-| [Quarantine Release Email Details](../content/github-only-quarantine-release-email-details-6f96f6d7-d972-421e-a59f-6b9a8de81324-4e2cbc7d.md) |  |
+| [Quarantine Release Email Details](../content/github-only-quarantine-release-email-details-6f96f6d7-d972-421e-a59f-6b9a8de81324-4e2cbc7d.md) | `ActionType == "QuarantineReleaseMessage"` |
 | [Quarantine Release Percentage](../content/github-only-quarantine-release-percentage-5fb333a4-39bb-474b-ab37-9efdca8e9182-3c13105d.md) |  |
 | [Quarantine Spam Reason](../content/github-only-quarantine-spam-reason-35b21933-9d3e-4919-b545-2ada20d26e8e-cde3bdbd.md) | `DeliveryLocation == "Quarantine"`<br>`DetectionMethods has "Spam"`<br>`EmailDirection == "Inbound"` |
 | [Quarantine Spam Reason trend](../content/github-only-quarantine-spam-reason-trend-014ffc5c-0ba5-49f9-989c-3833e0d1c2b8-f2b54296.md) | `DeliveryLocation == "Quarantine"`<br>`DetectionMethods has "Spam"`<br>`EmailDirection == "Inbound"` |
@@ -550,7 +550,7 @@ This table is ingested by the following connectors:
 | [Total Emails with Admin Overrides (Block)](../content/github-only-total-emails-with-admin-overrides-block-89a0a2aa-69c8-4586-95f5-7d003901adec-48d4dc98.md) | `OrgLevelAction == "Block"` |
 | [Total Emails with User Overrides (Allow)](../content/github-only-total-emails-with-user-overrides-allow-d7f4b1d0-018f-4033-8618-523bde350d23-aff9a197.md) | `UserLevelAction == "Allow"` |
 | [Total Emails with User Overrides (Block)](../content/github-only-total-emails-with-user-overrides-block-295ac28c-919c-48b9-8a38-a0f792f2b92b-1285a66e.md) | `UserLevelAction == "Block"` |
-| [Total number of detections by MDO](../content/github-only-total-number-of-detections-by-mdo-e1903106-9b25-472e-b4b7-4bcc05328a48-65f69a82.md) |  |
+| [Total number of detections by MDO](../content/github-only-total-number-of-detections-by-mdo-e1903106-9b25-472e-b4b7-4bcc05328a48-65f69a82.md) | `ActionType in "AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission"` |
 | [User Email Submissions (FN) - Top Inbound P2 Senders](../content/github-only-user-email-submissions-fn-top-inbound-p2-senders-4e8ea1c2-723d-4f72-bac6-82c464b6731e-3639f0c9.md) | `EmailDirection == "Inbound"` |
 | [User Email Submissions (FN) - Top Inbound P2 Senders domains](../content/github-only-user-email-submissions-fn-top-inbound-p2-senders-domains-d7822efc-9a33-4120-8c60-661396764af1-59e33131.md) | `EmailDirection == "Inbound"` |
 | [User Email Submissions (FP) - Top Inbound P2 Senders](../content/github-only-user-email-submissions-fp-top-inbound-p2-senders-e1973a95-fd22-4669-8758-dba8f9828c8f-19aa7fe2.md) | `ActionType == "UserSubmission"`<br>`EmailDirection == "Inbound"` |
@@ -578,7 +578,7 @@ This table is ingested by the following connectors:
 |:-------------|
 | [MaturityModelForEventLogManagement_M2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagement-m2131-12ca6fed.md) |
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `OrgLevelAction in "Allow,Block"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"`<br>`UserLevelAction in "Allow,Block"`
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AdminSubmissionSubmitted,Spam ZAP,UserSubmission"`<br>`OrgLevelAction in "Allow,Block"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"`<br>`UserLevelAction in "Allow,Block"`
 
 | Workbook |
 |:-------------|
@@ -625,7 +625,7 @@ This table is ingested by the following connectors:
 |:-------------|
 | [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `OrgLevelAction in "Allow,Block"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"`<br>`UserLevelAction in "Allow,Block"`
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AdminSubmissionSubmitted,Spam ZAP,UserSubmission"`<br>`OrgLevelAction in "Allow,Block"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"`<br>`UserLevelAction in "Allow,Block"`
 
 | Content Item |
 |:-------------|
@@ -636,7 +636,7 @@ This table is ingested by the following connectors:
 | Content Item | Selection Criteria |
 |:-------------|:-------------------|
 | [Microsoft Defender For Office 365](../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-3b0f3eee-3047-526b-aae0-e259182d264d-6c3510c0.md) |  |
-| [Microsoft Defender for Office 365 Detections and Insights - ISOC](../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-detections-and-insights-isoc-55a394cc-f0af-55c1-8ff2-ec483e3e68a3-128f10ae.md) | `OrgLevelAction in "Allow,Block"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"`<br>`UserLevelAction in "Allow,Block"` |
+| [Microsoft Defender for Office 365 Detections and Insights - ISOC](../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-detections-and-insights-isoc-55a394cc-f0af-55c1-8ff2-ec483e3e68a3-128f10ae.md) | `ActionType in "AdminSubmissionSubmitted,Spam ZAP,UserSubmission"`<br>`OrgLevelAction in "Allow,Block"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"`<br>`UserLevelAction in "Allow,Block"` |
 
 **In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):**
 
@@ -664,9 +664,9 @@ This table is ingested by the following connectors:
 |:-------|:-------|:--------|:-------------------|
 | [ASimEmailEventMicrosoftDefenderOffice365](../asim/asimemaileventmicrosoftdefenderoffice365.md) | EmailEvent | Microsoft Defender for Office 365 |  |
 
-## Selection Criteria Summary (68 criteria, 263 total references)
+## Selection Criteria Summary (70 criteria, 271 total references)
 
-References by type: 0 connectors, 263 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 271 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -684,6 +684,7 @@ References by type: 0 connectors, 263 content items, 0 ASIM parsers, 0 other par
 | `EmailDirection == "Inbound"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`ThreatTypes has "Malware"` | - | 6 | - | - | **6** |
 | `EmailDirection == "Inbound"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`ThreatTypes has "Phish"` | - | 6 | - | - | **6** |
 | `EmailDirection == "Inbound"`<br>`SenderFromAddress !contains ".yourdomain.com"`<br>`ThreatTypes has "Spam"` | - | 4 | - | - | **4** |
+| `ActionType in "AdminSubmission,Malware ZAP,Phish ZAP,UserSubmission"` | - | 4 | - | - | **4** |
 | `DeliveryAction == "Delivered"` | - | 4 | - | - | **4** |
 | `DeliveryLocation != "Quarantine"`<br>`EmailDirection == "Inbound"`<br>`OrgLevelAction != "Block"`<br>`UserLevelAction != "Block"` | - | 4 | - | - | **4** |
 | `EmailDirection in "Inbound,Outbound"` | - | 4 | - | - | **4** |
@@ -693,6 +694,7 @@ References by type: 0 connectors, 263 content items, 0 ASIM parsers, 0 other par
 | `OrgLevelAction == "Allow"` | - | 4 | - | - | **4** |
 | `UserLevelAction == "Allow"` | - | 4 | - | - | **4** |
 | `OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"` | - | 4 | - | - | **4** |
+| `ActionType == "QuarantineReleaseMessage"` | - | 4 | - | - | **4** |
 | `DeliveryLocation == "Quarantine"`<br>`DetectionMethods has "Phish"`<br>`EmailDirection == "Inbound"` | - | 4 | - | - | **4** |
 | `DeliveryLocation == "Quarantine"`<br>`DetectionMethods has "Spam"`<br>`EmailDirection == "Inbound"` | - | 4 | - | - | **4** |
 | `DetectionMethods has "Spam"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"` | - | 4 | - | - | **4** |
@@ -701,7 +703,7 @@ References by type: 0 connectors, 263 content items, 0 ASIM parsers, 0 other par
 | `DetectionMethods contains "impersonation"`<br>`DetectionMethods contains "spoof"` | - | 4 | - | - | **4** |
 | `DetectionMethods has "Spoof"` | - | 4 | - | - | **4** |
 | `ActionType == "UserSubmission"`<br>`EmailDirection == "Inbound"` | - | 4 | - | - | **4** |
-| `OrgLevelAction in "Allow,Block"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"`<br>`UserLevelAction in "Allow,Block"` | - | 3 | - | - | **3** |
+| `ActionType in "AdminSubmissionSubmitted,Spam ZAP,UserSubmission"`<br>`OrgLevelAction in "Allow,Block"`<br>`OrgLevelPolicy != "Phishing simulation"`<br>`OrgLevelPolicy != "SecOps Mailbox"`<br>`OrgLevelPolicy !in "Phishing simulation,SecOps Mailbox"`<br>`UserLevelAction in "Allow,Block"` | - | 3 | - | - | **3** |
 | `DeliveryAction !has "Blocked"` | - | 2 | - | - | **2** |
 | `DetectionMethods contains "spoof"` | - | 2 | - | - | **2** |
 | `DeliveryAction == "Delivered"`<br>`LatestDeliveryLocation == "Quarantine"` | - | 2 | - | - | **2** |
@@ -738,13 +740,19 @@ References by type: 0 connectors, 263 content items, 0 ASIM parsers, 0 other par
 | `AttachmentCount == "1"`<br>`EmailDirection == "Inbound"` | - | 1 | - | - | **1** |
 | `DeliveryAction != "Blocked"`<br>`EmailDirection == "Inbound"`<br>`SenderIPv4 startswith "27.121.5."`<br>`SenderMailFromAddress == "<>"` | - | 1 | - | - | **1** |
 | `Subject in "COVID-19 nCov Special info WHO,HALTH ADVISORY:CORONA VIRUS,The Truth of COVID-19,This is your order?,WTF,What the fcuk,broken file,farewell letter,good bye"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **263** | **0** | **0** | **263** |
+| **Total** | **0** | **271** | **0** | **0** | **271** |
 
 ### ActionType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `UserSubmission` | - | 10 | - | - | **10** |
+| `UserSubmission` | - | 17 | - | - | **17** |
+| `AdminSubmission` | - | 4 | - | - | **4** |
+| `Malware ZAP` | - | 4 | - | - | **4** |
+| `Phish ZAP` | - | 4 | - | - | **4** |
+| `QuarantineReleaseMessage` | - | 4 | - | - | **4** |
+| `AdminSubmissionSubmitted` | - | 3 | - | - | **3** |
+| `Spam ZAP` | - | 3 | - | - | **3** |
 | `Automated Remediation` | - | 2 | - | - | **2** |
 | `ClickAllowed` | - | 2 | - | - | **2** |
 
@@ -907,7 +915,7 @@ References by type: 0 connectors, 263 content items, 0 ASIM parsers, 0 other par
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 

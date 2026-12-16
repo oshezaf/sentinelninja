@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/ZscalerLogo.svg" alt="Zscaler Internet Access Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -93,25 +93,25 @@ This solution includes **29 content item(s)** (27 in solution, 2 discovered 🔍
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [NSSAuditLogs](../content/zscaler-internet-access-nssauditlogs-87498814.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSCASBActivityLogs](../content/zscaler-internet-access-nsscasbactivitylogs-0f33695f.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSCASBCRMLogs](../content/zscaler-internet-access-nsscasbcrmlogs-26d4fe79.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSCASBCloudStorageLogs](../content/zscaler-internet-access-nsscasbcloudstoragelogs-82b90374.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSCASBCollabLogs](../content/zscaler-internet-access-nsscasbcollablogs-c8df0b8f.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSCASBEmail](../content/zscaler-internet-access-nsscasbemail-b49ea906.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSCASBFileSharingLogs](../content/zscaler-internet-access-nsscasbfilesharinglogs-9c3c0d80.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSCASBITSMLogs](../content/zscaler-internet-access-nsscasbitsmlogs-d4dec864.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSCASBRepoLogs](../content/zscaler-internet-access-nsscasbrepologs-fe9ebeee.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSDNSLogs](../content/zscaler-internet-access-nssdnslogs-42cf7154.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSEmailDLPLogs](../content/zscaler-internet-access-nssemaildlplogs-f9c40d5b.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSEndpointDLPLogs](../content/zscaler-internet-access-nssendpointdlplogs-0e576c1a.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSFWLogs](../content/zscaler-internet-access-nssfwlogs-388b174c.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSTunnelLogs](../content/zscaler-internet-access-nsstunnellogs-b80054bc.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSWebLogsOffice365](../content/zscaler-internet-access-nssweblogsoffice365-2d8bc9c5.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSWebLogsOverview](../content/zscaler-internet-access-nssweblogsoverview-075f4b3c.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
-| [NSSWebLogsThreats](../content/zscaler-internet-access-nssweblogsthreats-fa8d9804.md) | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [NSSAuditLogs](../content/zscaler-internet-access-nssauditlogs-87498814.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSCASBActivityLogs](../content/zscaler-internet-access-nsscasbactivitylogs-0f33695f.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSCASBCRMLogs](../content/zscaler-internet-access-nsscasbcrmlogs-26d4fe79.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSCASBCloudStorageLogs](../content/zscaler-internet-access-nsscasbcloudstoragelogs-82b90374.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSCASBCollabLogs](../content/zscaler-internet-access-nsscasbcollablogs-c8df0b8f.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSCASBEmail](../content/zscaler-internet-access-nsscasbemail-b49ea906.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSCASBFileSharingLogs](../content/zscaler-internet-access-nsscasbfilesharinglogs-9c3c0d80.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSCASBITSMLogs](../content/zscaler-internet-access-nsscasbitsmlogs-d4dec864.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSCASBRepoLogs](../content/zscaler-internet-access-nsscasbrepologs-fe9ebeee.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSDNSLogs](../content/zscaler-internet-access-nssdnslogs-42cf7154.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSEmailDLPLogs](../content/zscaler-internet-access-nssemaildlplogs-f9c40d5b.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSEndpointDLPLogs](../content/zscaler-internet-access-nssendpointdlplogs-0e576c1a.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSFWLogs](../content/zscaler-internet-access-nssfwlogs-388b174c.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSTunnelLogs](../content/zscaler-internet-access-nsstunnellogs-b80054bc.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSWebLogsOffice365](../content/zscaler-internet-access-nssweblogsoffice365-2d8bc9c5.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSWebLogsOverview](../content/zscaler-internet-access-nssweblogsoverview-075f4b3c.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
+| [NSSWebLogsThreats](../content/zscaler-internet-access-nssweblogsthreats-fa8d9804.md) | - | [`CommonSecurityLog`](../tables/commonsecuritylog.md) |
 
 ### Playbooks
 
@@ -142,7 +142,7 @@ This solution includes **29 content item(s)** (27 in solution, 2 discovered 🔍
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

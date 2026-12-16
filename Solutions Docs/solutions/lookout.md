@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/Lookout/Workbooks/Images/Logo/lookout.svg" alt="Lookout Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -97,13 +97,13 @@ This solution includes **16 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [LookoutEvents](../content/lookout-lookoutevents-591b9350.md) | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
-| [LookoutEventsV2](../content/lookout-lookouteventsv2-865167af.md) | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
-| [LookoutExecutiveDashboard](../content/lookout-lookoutexecutivedashboard-f8721bde.md) | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
-| [LookoutIOAInvestigationDashboard](../content/lookout-lookoutioainvestigationdashboard-3c024d7b.md) | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
-| [LookoutSecurityInvestigationDashboard](../content/lookout-lookoutsecurityinvestigationdashboard-1578bafc.md) | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [LookoutEvents](../content/lookout-lookoutevents-591b9350.md) | - | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
+| [LookoutEventsV2](../content/lookout-lookouteventsv2-865167af.md) | - | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
+| [LookoutExecutiveDashboard](../content/lookout-lookoutexecutivedashboard-f8721bde.md) | - | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
+| [LookoutIOAInvestigationDashboard](../content/lookout-lookoutioainvestigationdashboard-3c024d7b.md) | - | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
+| [LookoutSecurityInvestigationDashboard](../content/lookout-lookoutsecurityinvestigationdashboard-1578bafc.md) | - | [`LookoutMtdV2_CL`](../tables/lookoutmtdv2-cl.md) |
 
 ### Playbooks
 
@@ -201,7 +201,7 @@ Solutions/Lookout/
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Netskope.svg" alt="Netskopev2 Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -111,13 +111,13 @@ This solution includes **43 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [NetskopeCCFWebtxDashboard](../content/netskopev2-netskopeccfwebtxdashboard-f8af7cbe.md) | [`NetskopeWebTransactions_CL`](../tables/netskopewebtransactions-cl.md) |
-| [NetskopeCCPDashboard](../content/netskopev2-netskopeccpdashboard-b47aef2b.md) | [`NetskopeAlerts_CL`](../tables/netskopealerts-cl.md)<br>[`NetskopeEventsApplication_CL`](../tables/netskopeeventsapplication-cl.md) |
-| [NetskopeCEDashboard](../content/netskopev2-netskopecedashboard-35668be9.md) | [`Netskope_Alerts_CL`](../tables/netskope-alerts-cl.md)<br>[`Netskope_Events_CL`](../tables/netskope-events-cl.md)<br>[`Netskope_WebTX_CL`](../tables/netskope-webtx-cl.md) |
-| [NetskopeClientStatusDashboard](../content/netskopev2-netskopeclientstatusdashboard-cb2ff8e3.md) | [`NetskopeClientStatus_CL`](../tables/netskopeclientstatus-cl.md) |
-| [NetskopeDashboard](../content/netskopev2-netskopedashboard-7f2bb16f.md) | [`NetskopeWebtxData_CL`](../tables/netskopewebtxdata-cl.md)<br>[`alertscompromisedcredentialdata_CL`](../tables/alertscompromisedcredentialdata-cl.md)<br>[`alertsctepdata_CL`](../tables/alertsctepdata-cl.md)<br>[`alertsdlpdata_CL`](../tables/alertsdlpdata-cl.md)<br>[`alertsmalsitedata_CL`](../tables/alertsmalsitedata-cl.md)<br>[`alertsmalwaredata_CL`](../tables/alertsmalwaredata-cl.md)<br>[`alertspolicydata_CL`](../tables/alertspolicydata-cl.md)<br>[`alertsquarantinedata_CL`](../tables/alertsquarantinedata-cl.md)<br>[`alertsremediationdata_CL`](../tables/alertsremediationdata-cl.md)<br>[`alertssecurityassessmentdata_CL`](../tables/alertssecurityassessmentdata-cl.md)<br>[`alertsubadata_CL`](../tables/alertsubadata-cl.md)<br>[`eventsapplicationdata_CL`](../tables/eventsapplicationdata-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [NetskopeCCFWebtxDashboard](../content/netskopev2-netskopeccfwebtxdashboard-f8af7cbe.md) | - | [`NetskopeWebTransactions_CL`](../tables/netskopewebtransactions-cl.md) |
+| [NetskopeCCPDashboard](../content/netskopev2-netskopeccpdashboard-b47aef2b.md) | - | [`NetskopeAlerts_CL`](../tables/netskopealerts-cl.md)<br>[`NetskopeEventsApplication_CL`](../tables/netskopeeventsapplication-cl.md) |
+| [NetskopeCEDashboard](../content/netskopev2-netskopecedashboard-35668be9.md) | - | [`Netskope_Alerts_CL`](../tables/netskope-alerts-cl.md)<br>[`Netskope_Events_CL`](../tables/netskope-events-cl.md)<br>[`Netskope_WebTX_CL`](../tables/netskope-webtx-cl.md) |
+| [NetskopeClientStatusDashboard](../content/netskopev2-netskopeclientstatusdashboard-cb2ff8e3.md) | - | [`NetskopeClientStatus_CL`](../tables/netskopeclientstatus-cl.md) |
+| [NetskopeDashboard](../content/netskopev2-netskopedashboard-7f2bb16f.md) | - | [`NetskopeWebtxData_CL`](../tables/netskopewebtxdata-cl.md)<br>[`alertscompromisedcredentialdata_CL`](../tables/alertscompromisedcredentialdata-cl.md)<br>[`alertsctepdata_CL`](../tables/alertsctepdata-cl.md)<br>[`alertsdlpdata_CL`](../tables/alertsdlpdata-cl.md)<br>[`alertsmalsitedata_CL`](../tables/alertsmalsitedata-cl.md)<br>[`alertsmalwaredata_CL`](../tables/alertsmalwaredata-cl.md)<br>[`alertspolicydata_CL`](../tables/alertspolicydata-cl.md)<br>[`alertsquarantinedata_CL`](../tables/alertsquarantinedata-cl.md)<br>[`alertsremediationdata_CL`](../tables/alertsremediationdata-cl.md)<br>[`alertssecurityassessmentdata_CL`](../tables/alertssecurityassessmentdata-cl.md)<br>[`alertsubadata_CL`](../tables/alertsubadata-cl.md)<br>[`eventsapplicationdata_CL`](../tables/eventsapplicationdata-cl.md) |
 
 ### Playbooks
 
@@ -224,7 +224,7 @@ The **Netskope Microsoft Sentinel Solution** integrates Netskope logs (events, a
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

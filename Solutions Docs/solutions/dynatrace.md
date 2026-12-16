@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/dynatrace.svg" alt="Dynatrace Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -118,9 +118,9 @@ This solution includes **19 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [Dynatrace](../content/dynatrace-dynatrace-eddf4fe2.md) | [`DynatraceAttacksV2_CL`](../tables/dynatraceattacksv2-cl.md)<br>[`DynatraceAttacksV3_CL`](../tables/dynatraceattacksv3-cl.md)<br>[`DynatraceAttacks_CL`](../tables/dynatraceattacks-cl.md)<br>[`DynatraceAuditLogsV2_CL`](../tables/dynatraceauditlogsv2-cl.md)<br>[`DynatraceAuditLogsV3_CL`](../tables/dynatraceauditlogsv3-cl.md)<br>[`DynatraceAuditLogs_CL`](../tables/dynatraceauditlogs-cl.md)<br>[`DynatraceProblemsV2_CL`](../tables/dynatraceproblemsv2-cl.md)<br>[`DynatraceProblemsV3_CL`](../tables/dynatraceproblemsv3-cl.md)<br>[`DynatraceProblems_CL`](../tables/dynatraceproblems-cl.md)<br>[`DynatraceSecurityProblemsV2_CL`](../tables/dynatracesecurityproblemsv2-cl.md)<br>[`DynatraceSecurityProblemsV3_CL`](../tables/dynatracesecurityproblemsv3-cl.md)<br>[`DynatraceSecurityProblems_CL`](../tables/dynatracesecurityproblems-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Dynatrace](../content/dynatrace-dynatrace-eddf4fe2.md) | - | [`DynatraceAttacksV2_CL`](../tables/dynatraceattacksv2-cl.md)<br>[`DynatraceAttacksV3_CL`](../tables/dynatraceattacksv3-cl.md)<br>[`DynatraceAttacks_CL`](../tables/dynatraceattacks-cl.md)<br>[`DynatraceAuditLogsV2_CL`](../tables/dynatraceauditlogsv2-cl.md)<br>[`DynatraceAuditLogsV3_CL`](../tables/dynatraceauditlogsv3-cl.md)<br>[`DynatraceAuditLogs_CL`](../tables/dynatraceauditlogs-cl.md)<br>[`DynatraceProblemsV2_CL`](../tables/dynatraceproblemsv2-cl.md)<br>[`DynatraceProblemsV3_CL`](../tables/dynatraceproblemsv3-cl.md)<br>[`DynatraceProblems_CL`](../tables/dynatraceproblems-cl.md)<br>[`DynatraceSecurityProblemsV2_CL`](../tables/dynatracesecurityproblemsv2-cl.md)<br>[`DynatraceSecurityProblemsV3_CL`](../tables/dynatracesecurityproblemsv3-cl.md)<br>[`DynatraceSecurityProblems_CL`](../tables/dynatracesecurityproblems-cl.md) |
 
 ### Playbooks
 
@@ -162,7 +162,7 @@ This solution includes **19 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

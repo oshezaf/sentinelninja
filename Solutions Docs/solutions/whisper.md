@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Whisper.svg" alt="Whisper Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -92,14 +92,14 @@ This solution includes **30 content item(s)** (29 in solution, 1 discovered 🔍
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [AsnReputationMonitoring](../content/whisper-asnreputationmonitoring-d9e9e316.md) | [`WhisperASNReputation_CL`](../tables/whisperasnreputation-cl.md) |
-| [DomainRegistrationAnomaly](../content/whisper-domainregistrationanomaly-54326c3f.md) | [`WhisperHistory_CL`](../tables/whisperhistory-cl.md)<br>[`WhisperInfraContext_CL`](../tables/whisperinfracontext-cl.md) |
-| [ExternalAttackSurfaceOverview](../content/whisper-externalattacksurfaceoverview-71a72872.md) | [`WhisperInfraContext_CL`](../tables/whisperinfracontext-cl.md) |
-| [IncidentEnrichmentAudit](../content/whisper-incidentenrichmentaudit-aefa8bb1.md) | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
-| [InfrastructureThreatLandscape](../content/whisper-infrastructurethreatlandscape-2a76aaf5.md) | [`WhisperASNReputation_CL`](../tables/whisperasnreputation-cl.md)<br>[`WhisperInfraContext_CL`](../tables/whisperinfracontext-cl.md)<br>[`WhisperThreatIntel_CL`](../tables/whisperthreatintel-cl.md) |
-| [WorkbooksMetadata](../content/whisper-workbooksmetadata-4425a2d3.md) ⚠️ | - |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [AsnReputationMonitoring](../content/whisper-asnreputationmonitoring-d9e9e316.md) | - | [`WhisperASNReputation_CL`](../tables/whisperasnreputation-cl.md) |
+| [DomainRegistrationAnomaly](../content/whisper-domainregistrationanomaly-54326c3f.md) | - | [`WhisperHistory_CL`](../tables/whisperhistory-cl.md)<br>[`WhisperInfraContext_CL`](../tables/whisperinfracontext-cl.md) |
+| [ExternalAttackSurfaceOverview](../content/whisper-externalattacksurfaceoverview-71a72872.md) | - | [`WhisperInfraContext_CL`](../tables/whisperinfracontext-cl.md) |
+| [IncidentEnrichmentAudit](../content/whisper-incidentenrichmentaudit-aefa8bb1.md) | - | [`AzureDiagnostics`](../tables/azurediagnostics.md) |
+| [InfrastructureThreatLandscape](../content/whisper-infrastructurethreatlandscape-2a76aaf5.md) | - | [`WhisperASNReputation_CL`](../tables/whisperasnreputation-cl.md)<br>[`WhisperInfraContext_CL`](../tables/whisperinfracontext-cl.md)<br>[`WhisperThreatIntel_CL`](../tables/whisperthreatintel-cl.md) |
+| [WorkbooksMetadata](../content/whisper-workbooksmetadata-4425a2d3.md) ⚠️ | - | - |
 
 ### Playbooks
 
@@ -126,7 +126,7 @@ This solution includes **30 content item(s)** (29 in solution, 1 discovered 🔍
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

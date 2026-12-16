@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/cisco-logo-72px.svg" alt="CiscoUmbrella Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -139,9 +139,9 @@ This solution includes **37 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [CiscoUmbrella](../content/ciscoumbrella-ciscoumbrella-dcc07ffb.md) | [`CiscoUmbrellaAdminAudit_CL`](../tables/ciscoumbrellaadminaudit-cl.md)<br>[`CiscoUmbrellaCloudFirewall_CL`](../tables/ciscoumbrellacloudfirewall-cl.md)<br>[`CiscoUmbrellaDLP_CL`](../tables/ciscoumbrelladlp-cl.md)<br>[`CiscoUmbrellaDNS_CL`](../tables/ciscoumbrelladns-cl.md)<br>[`CiscoUmbrellaFileEvent_CL`](../tables/ciscoumbrellafileevent-cl.md)<br>[`CiscoUmbrellaIPS_CL`](../tables/ciscoumbrellaips-cl.md)<br>[`CiscoUmbrellaRemoteAccessVPN_CL`](../tables/ciscoumbrellaremoteaccessvpn-cl.md)<br>[`CiscoUmbrellaWebTraffic_CL`](../tables/ciscoumbrellawebtraffic-cl.md)<br>[`CiscoUmbrellaZeroTrustAccessFlow_CL`](../tables/ciscoumbrellazerotrustaccessflow-cl.md)<br>[`CiscoUmbrellaZeroTrustAccess_CL`](../tables/ciscoumbrellazerotrustaccess-cl.md)<br>[`Cisco_Umbrella_audit_CL`](../tables/cisco-umbrella-audit-cl.md)<br>[`Cisco_Umbrella_cloudfirewall_CL`](../tables/cisco-umbrella-cloudfirewall-cl.md)<br>[`Cisco_Umbrella_dlp_CL`](../tables/cisco-umbrella-dlp-cl.md)<br>[`Cisco_Umbrella_dns_CL`](../tables/cisco-umbrella-dns-cl.md)<br>[`Cisco_Umbrella_fileevent_CL`](../tables/cisco-umbrella-fileevent-cl.md)<br>[`Cisco_Umbrella_intrusion_CL`](../tables/cisco-umbrella-intrusion-cl.md)<br>[`Cisco_Umbrella_ip_CL`](../tables/cisco-umbrella-ip-cl.md)<br>[`Cisco_Umbrella_proxy_CL`](../tables/cisco-umbrella-proxy-cl.md)<br>[`Cisco_Umbrella_ravpnlogs_CL`](../tables/cisco-umbrella-ravpnlogs-cl.md)<br>[`Cisco_Umbrella_ztaflow_CL`](../tables/cisco-umbrella-ztaflow-cl.md)<br>[`Cisco_Umbrella_ztna_CL`](../tables/cisco-umbrella-ztna-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [CiscoUmbrella](../content/ciscoumbrella-ciscoumbrella-dcc07ffb.md) | - | [`CiscoUmbrellaAdminAudit_CL`](../tables/ciscoumbrellaadminaudit-cl.md)<br>[`CiscoUmbrellaCloudFirewall_CL`](../tables/ciscoumbrellacloudfirewall-cl.md)<br>[`CiscoUmbrellaDLP_CL`](../tables/ciscoumbrelladlp-cl.md)<br>[`CiscoUmbrellaDNS_CL`](../tables/ciscoumbrelladns-cl.md)<br>[`CiscoUmbrellaFileEvent_CL`](../tables/ciscoumbrellafileevent-cl.md)<br>[`CiscoUmbrellaIPS_CL`](../tables/ciscoumbrellaips-cl.md)<br>[`CiscoUmbrellaRemoteAccessVPN_CL`](../tables/ciscoumbrellaremoteaccessvpn-cl.md)<br>[`CiscoUmbrellaWebTraffic_CL`](../tables/ciscoumbrellawebtraffic-cl.md)<br>[`CiscoUmbrellaZeroTrustAccessFlow_CL`](../tables/ciscoumbrellazerotrustaccessflow-cl.md)<br>[`CiscoUmbrellaZeroTrustAccess_CL`](../tables/ciscoumbrellazerotrustaccess-cl.md)<br>[`Cisco_Umbrella_audit_CL`](../tables/cisco-umbrella-audit-cl.md)<br>[`Cisco_Umbrella_cloudfirewall_CL`](../tables/cisco-umbrella-cloudfirewall-cl.md)<br>[`Cisco_Umbrella_dlp_CL`](../tables/cisco-umbrella-dlp-cl.md)<br>[`Cisco_Umbrella_dns_CL`](../tables/cisco-umbrella-dns-cl.md)<br>[`Cisco_Umbrella_fileevent_CL`](../tables/cisco-umbrella-fileevent-cl.md)<br>[`Cisco_Umbrella_intrusion_CL`](../tables/cisco-umbrella-intrusion-cl.md)<br>[`Cisco_Umbrella_ip_CL`](../tables/cisco-umbrella-ip-cl.md)<br>[`Cisco_Umbrella_proxy_CL`](../tables/cisco-umbrella-proxy-cl.md)<br>[`Cisco_Umbrella_ravpnlogs_CL`](../tables/cisco-umbrella-ravpnlogs-cl.md)<br>[`Cisco_Umbrella_ztaflow_CL`](../tables/cisco-umbrella-ztaflow-cl.md)<br>[`Cisco_Umbrella_ztna_CL`](../tables/cisco-umbrella-ztna-cl.md) |
 
 ### Defender Workbook
 
@@ -191,7 +191,7 @@ This solution includes **37 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

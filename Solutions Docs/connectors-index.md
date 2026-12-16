@@ -2,7 +2,7 @@
 
 Data connectors are the ingestion mechanism for Microsoft Sentinel, enabling you to collect security data from various sources into your Log Analytics workspace. Each connector defines how data flows from a source system to Sentinel tables, including the collection method (such as Azure Functions, Diagnostic Settings, or Log Analytics Agent) and the target table schema.
 
-**Browse:** [🏠](README.md) · [Solutions](solutions-index.md) · **Connectors** · [Methods](methods-index.md) · [Tables](tables-index.md) · [Content](content/content-index.md) · [Parsers](parsers/parsers-index.md) · [ASIM Parsers](asim/asim-index.md) · [ASIM Products](asim/asim-products-index.md) · [Logic Apps](logic-apps/logic-apps-index.md) · [📊](statistics.md)
+**Browse:** [🏠](README.md) · [Solutions](solutions-index.md) · **Connectors** · [Methods](methods-index.md) · [Tables](tables-index.md) · [Content](content/content-index.md) · [Parsers](parsers/parsers-index.md) · [ASIM Parsers](asim/asim-index.md) · [ASIM Products](asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](logic-apps/logic-apps-index.md) · [📊](statistics.md)
 
 ---
 
@@ -57,7 +57,7 @@ Browse connectors alphabetically:
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Workbooks/Images/Logos/Azure_Sentinel.svg" alt="" width="40" height="40"> | [Alibaba Cloud ActionTrail (via Codeless Connector Framework)](connectors/alicloudactiontrailccpdefinition.md) | Microsoft | [CCF](methods/ccf.md) | 1 | [Alibaba Cloud ActionTrail](solutions/alibaba-cloud-actiontrail.md) |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Workbooks/Images/Logos/Azure_Sentinel.svg" alt="" width="40" height="40"> | [Alibaba Cloud Networking Data Connector (via Codeless Connector Framework)](connectors/alibabacloudnetworkingconnector.md) | Microsoft | [CCF](methods/ccf.md) | 3 | [Alibaba Cloud Networking](solutions/alibaba-cloud-networking.md) |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Azure_Sentinel.svg" alt="" width="40" height="40"> | [AliCloud](connectors/alicloud.md) | AliCloud | [Azure Function](methods/azure-function.md) | 1 | [Alibaba Cloud](solutions/alibaba-cloud.md) |
-| <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Alsid.svg" alt="" width="40" height="40"> | [Alsid for Active Directory](connectors/alsidforad.md) ⚠️ | Alsid | [AMA](methods/ama.md) | 3 | [Alsid For AD](solutions/alsid-for-ad.md) |
+| <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Alsid.svg" alt="" width="40" height="40"> | [Alsid for Active Directory](connectors/alsidforad.md) ⚠️ | Alsid | [AMA](methods/ama.md) | 1 | [Alsid For AD](solutions/alsid-for-ad.md) |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Aws.svg" alt="" width="40" height="40"> | [Amazon Web Services](connectors/aws.md) ➕ | Amazon | [Native](methods/native.md) | 1 | [Amazon Web Services](solutions/amazon-web-services.md) |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Aws.svg" alt="" width="40" height="40"> | [Amazon Web Services CloudFront (via Codeless Connector Framework) (Preview)](connectors/awscloudfrontccpdefinition.md) ➕ | Microsoft | [CCF](methods/ccf.md) | 1 | [AWS CloudFront](solutions/aws-cloudfront.md) |
 | <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Aws.svg" alt="" width="40" height="40"> | [Amazon Web Services Elastic Load Balancing (via Codeless Connector Framework)](connectors/awselbconnector.md) | Amazon Web Services | [CCF](methods/ccf.md) | 4 | [AWS ELB](solutions/aws-elb.md) |
@@ -916,5 +916,5 @@ The following **164 connector(s)** are deprecated:
 
 ---
 
-**Browse:** [🏠](README.md) · [Solutions](solutions-index.md) · **Connectors** · [Methods](methods-index.md) · [Tables](tables-index.md) · [Content](content/content-index.md) · [Parsers](parsers/parsers-index.md) · [ASIM Parsers](asim/asim-index.md) · [ASIM Products](asim/asim-products-index.md) · [Logic Apps](logic-apps/logic-apps-index.md) · [📊](statistics.md)
+**Browse:** [🏠](README.md) · [Solutions](solutions-index.md) · **Connectors** · [Methods](methods-index.md) · [Tables](tables-index.md) · [Content](content/content-index.md) · [Parsers](parsers/parsers-index.md) · [ASIM Parsers](asim/asim-index.md) · [ASIM Products](asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](logic-apps/logic-apps-index.md) · [📊](statistics.md)
 

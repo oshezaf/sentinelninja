@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/akamai-guardicore.svg" alt="Akamai Guardicore Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -73,10 +73,10 @@ This solution includes **5 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [GuardicoreIncident](../content/akamai-guardicore-guardicoreincident-eaef0237.md) | [`GuardicoreEnrichingConnections_CL`](../tables/guardicoreenrichingconnections-cl.md)<br>[`GuardicoreProcessedIncidents_CL`](../tables/guardicoreprocessedincidents-cl.md) |
-| [GuardicoreInfo](../content/akamai-guardicore-guardicoreinfo-922f455f.md) | [`GuardicoreAgents_CL`](../tables/guardicoreagents-cl.md)<br>[`GuardicoreApplications_CL`](../tables/guardicoreapplications-cl.md)<br>[`GuardicoreAssets_CL`](../tables/guardicoreassets-cl.md)<br>[`GuardicorePolicyRules_CL`](../tables/guardicorepolicyrules-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [GuardicoreIncident](../content/akamai-guardicore-guardicoreincident-eaef0237.md) | - | [`GuardicoreEnrichingConnections_CL`](../tables/guardicoreenrichingconnections-cl.md)<br>[`GuardicoreProcessedIncidents_CL`](../tables/guardicoreprocessedincidents-cl.md) |
+| [GuardicoreInfo](../content/akamai-guardicore-guardicoreinfo-922f455f.md) | - | [`GuardicoreAgents_CL`](../tables/guardicoreagents-cl.md)<br>[`GuardicoreApplications_CL`](../tables/guardicoreapplications-cl.md)<br>[`GuardicoreAssets_CL`](../tables/guardicoreassets-cl.md)<br>[`GuardicorePolicyRules_CL`](../tables/guardicorepolicyrules-cl.md) |
 
 ### Playbooks
 
@@ -96,7 +96,7 @@ This solution includes **5 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

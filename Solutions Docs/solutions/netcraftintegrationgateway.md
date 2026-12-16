@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/netcraft.svg" alt="NetcraftIntegrationGateway Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -100,15 +100,15 @@ This solution includes **43 content item(s)** (42 in solution, 1 discovered 🔍
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [Netcraft Advert - Operations](../content/netcraftintegrationgateway-netcraft-advert-operations-f16fd2f9.md) | [`NetcraftAdvertResult_CL`](../tables/netcraftadvertresult-cl.md) |
-| [Netcraft App - Operations](../content/netcraftintegrationgateway-netcraft-app-operations-da3cd9c5.md) | [`NetcraftAppResult_CL`](../tables/netcraftappresult-cl.md) |
-| [Netcraft DDW Intelligence - Operations](../content/netcraftintegrationgateway-netcraft-ddw-intelligence-operations-b951cc27.md) | [`NetcraftDdwIntelligence_CL`](../tables/netcraftddwintelligence-cl.md) |
-| [Netcraft Domain Detection - Operations](../content/netcraftintegrationgateway-netcraft-domain-detection-operations-2bf9ac28.md) | [`NetcraftDomainDetection_CL`](../tables/netcraftdomaindetection-cl.md) |
-| [Netcraft Social - Operations](../content/netcraftintegrationgateway-netcraft-social-operations-125fd3fc.md) | [`NetcraftSocialResult_CL`](../tables/netcraftsocialresult-cl.md) |
-| [Netcraft Takedown - Operations](../content/netcraftintegrationgateway-netcraft-takedown-operations-8794900b.md) | [`NetcraftTakedown_CL`](../tables/netcrafttakedown-cl.md) |
-| [WorkbooksMetadata](../content/netcraftintegrationgateway-workbooksmetadata-5750a626.md) ⚠️ | - |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Netcraft Advert - Operations](../content/netcraftintegrationgateway-netcraft-advert-operations-f16fd2f9.md) | Aggregate view of Integration Gateway Advert results with platform, risk, pending client input, and latest-state rollups. | [`NetcraftAdvertResult_CL`](../tables/netcraftadvertresult-cl.md) |
+| [Netcraft App - Operations](../content/netcraftintegrationgateway-netcraft-app-operations-da3cd9c5.md) | Aggregate view of Integration Gateway App results with platform, risk, pending client input, and latest-state rollups. | [`NetcraftAppResult_CL`](../tables/netcraftappresult-cl.md) |
+| [Netcraft DDW Intelligence - Operations](../content/netcraftintegrationgateway-netcraft-ddw-intelligence-operations-b951cc27.md) | Aggregate view of Integration Gateway Deep & Dark Web intelligence matches with priority, type, and latest-state rollups. | [`NetcraftDdwIntelligence_CL`](../tables/netcraftddwintelligence-cl.md) |
+| [Netcraft Domain Detection - Operations](../content/netcraftintegrationgateway-netcraft-domain-detection-operations-2bf9ac28.md) | Aggregate view of Integration Gateway Domain Detection results with risk, tags, and latest-state rollups. | [`NetcraftDomainDetection_CL`](../tables/netcraftdomaindetection-cl.md) |
+| [Netcraft Social - Operations](../content/netcraftintegrationgateway-netcraft-social-operations-125fd3fc.md) | Aggregate view of Integration Gateway Social results with platform, social type, risk, pending client input, and latest-state rollups. | [`NetcraftSocialResult_CL`](../tables/netcraftsocialresult-cl.md) |
+| [Netcraft Takedown - Operations](../content/netcraftintegrationgateway-netcraft-takedown-operations-8794900b.md) | Aggregate view of Integration Gateway Takedown records, notes, and tag changes with attack_type / domain_attack / hostname_attack latest-state rollups and Ta... | [`NetcraftTakedown_CL`](../tables/netcrafttakedown-cl.md) |
+| [WorkbooksMetadata](../content/netcraftintegrationgateway-workbooksmetadata-5750a626.md) ⚠️ | - | - |
 
 ### Parsers
 
@@ -139,7 +139,7 @@ This solution includes **43 content item(s)** (42 in solution, 1 discovered 🔍
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/IllumioLogo.svg" alt="IllumioSaaS Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -82,12 +82,12 @@ This solution includes **15 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [IllumioAuditableEvents](../content/illumiosaas-illumioauditableevents-7d7e85b3.md) | [`Illumio_Auditable_Events_CL`](../tables/illumio-auditable-events-cl.md)<br>[`Syslog`](../tables/syslog.md) |
-| [IllumioFlowData](../content/illumiosaas-illumioflowdata-b836f8b9.md) | [`Illumio_Flow_Events_CL`](../tables/illumio-flow-events-cl.md)<br>[`Syslog`](../tables/syslog.md) |
-| [IllumioOnPremHealth](../content/illumiosaas-illumioonpremhealth-4cde69e6.md) | [`Syslog`](../tables/syslog.md) |
-| [IllumioWorkloadsStats](../content/illumiosaas-illumioworkloadsstats-118b21c0.md) | [`Illumio_Workloads_Summarized_API_CL`](../tables/illumio-workloads-summarized-api-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [IllumioAuditableEvents](../content/illumiosaas-illumioauditableevents-7d7e85b3.md) | - | [`Illumio_Auditable_Events_CL`](../tables/illumio-auditable-events-cl.md)<br>[`Syslog`](../tables/syslog.md) |
+| [IllumioFlowData](../content/illumiosaas-illumioflowdata-b836f8b9.md) | - | [`Illumio_Flow_Events_CL`](../tables/illumio-flow-events-cl.md)<br>[`Syslog`](../tables/syslog.md) |
+| [IllumioOnPremHealth](../content/illumiosaas-illumioonpremhealth-4cde69e6.md) | - | [`Syslog`](../tables/syslog.md) |
+| [IllumioWorkloadsStats](../content/illumiosaas-illumioworkloadsstats-118b21c0.md) | - | [`Illumio_Workloads_Summarized_API_CL`](../tables/illumio-workloads-summarized-api-cl.md) |
 
 ### Playbooks
 
@@ -120,7 +120,7 @@ This solution includes **15 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

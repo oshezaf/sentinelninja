@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/Darktrace.svg" alt="Darktrace Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -87,10 +87,10 @@ This solution includes **7 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [DarktraceActiveAISecurityPlatformWorkbook](../content/darktrace-darktraceactiveaisecurityplatformworkbook-d9b62600.md) | [`DarktraceASM_CL`](../tables/darktraceasm-cl.md)<br>[`DarktraceEMAIL_CL`](../tables/darktraceemail-cl.md)<br>[`DarktraceIncidents_CL`](../tables/darktraceincidents-cl.md)<br>[`DarktraceModelAlerts_CL`](../tables/darktracemodelalerts-cl.md)<br>[`DarktraceResponseActions_CL`](../tables/darktraceresponseactions-cl.md)<br>[`DarktraceSystemStatusAlerts_CL`](../tables/darktracesystemstatusalerts-cl.md) |
-| [DarktraceWorkbook](../content/darktrace-darktraceworkbook-b6b8de88.md) | [`darktrace_model_alerts_CL`](../tables/darktrace-model-alerts-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [DarktraceActiveAISecurityPlatformWorkbook](../content/darktrace-darktraceactiveaisecurityplatformworkbook-d9b62600.md) | - | [`DarktraceASM_CL`](../tables/darktraceasm-cl.md)<br>[`DarktraceEMAIL_CL`](../tables/darktraceemail-cl.md)<br>[`DarktraceIncidents_CL`](../tables/darktraceincidents-cl.md)<br>[`DarktraceModelAlerts_CL`](../tables/darktracemodelalerts-cl.md)<br>[`DarktraceResponseActions_CL`](../tables/darktraceresponseactions-cl.md)<br>[`DarktraceSystemStatusAlerts_CL`](../tables/darktracesystemstatusalerts-cl.md) |
+| [DarktraceWorkbook](../content/darktrace-darktraceworkbook-b6b8de88.md) | - | [`darktrace_model_alerts_CL`](../tables/darktrace-model-alerts-cl.md) |
 
 ## Release Notes
 
@@ -102,7 +102,7 @@ This solution includes **7 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

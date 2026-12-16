@@ -1,6 +1,6 @@
 # 1Password Events Workbook
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Content Index](../content/content-index.md)
 
@@ -31,6 +31,10 @@ You can use this workbook to get visibility in to your 1Password Security Events
 | **Logo** | 1password.svg |
 | **Preview Images** | 1PasswordLogsBlack1.png, 1PasswordLogsBlack2.png, 1PasswordLogsBlack3.png, 1PasswordLogsBlack4.png, 1PasswordLogsWhite1.png, 1PasswordLogsWhite2.png, 1PasswordLogsWhite3.png, 1PasswordLogsWhite4.png |
 
+## Alternative Source Locations
+
+- [Solutions/1Password/Workbooks/1Password.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/1Password/Workbooks/1Password.json) — **Query-equivalent, nonidentical companion**: 29 extracted workbook queries match exactly; full parsed JSON differs
+
 ## Tables Used
 
 This content item queries data from the following tables:
@@ -54,7 +58,7 @@ The following connectors provide data for this content item:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Workbooks](workbooks.md)
 

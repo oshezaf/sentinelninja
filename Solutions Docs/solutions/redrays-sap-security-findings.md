@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/RedRays.svg" alt="RedRays SAP Security Findings Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -79,9 +79,9 @@ This solution includes **7 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [RedRays SAP Security Findings](../content/redrays-sap-security-findings-redrays-sap-security-findings-f65b55b7.md) | [`RedRaysAbapFindings_CL`](../tables/redraysabapfindings-cl.md)<br>[`RedRaysCloudFindings_CL`](../tables/redrayscloudfindings-cl.md)<br>[`RedRaysExportHealth_CL`](../tables/redraysexporthealth-cl.md)<br>[`RedRaysPasswordFindings_CL`](../tables/redrayspasswordfindings-cl.md)<br>[`RedRaysProfileChecks_CL`](../tables/redraysprofilechecks-cl.md)<br>[`RedRaysScanRuns_CL`](../tables/redraysscanruns-cl.md)<br>[`RedRaysSoDFindings_CL`](../tables/redrayssodfindings-cl.md)<br>[`RedRaysVulnerabilities_CL`](../tables/redraysvulnerabilities-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [RedRays SAP Security Findings](../content/redrays-sap-security-findings-redrays-sap-security-findings-f65b55b7.md) | Review SAP security findings, scan coverage and scheduled export health. | [`RedRaysAbapFindings_CL`](../tables/redraysabapfindings-cl.md)<br>[`RedRaysCloudFindings_CL`](../tables/redrayscloudfindings-cl.md)<br>[`RedRaysExportHealth_CL`](../tables/redraysexporthealth-cl.md)<br>[`RedRaysPasswordFindings_CL`](../tables/redrayspasswordfindings-cl.md)<br>[`RedRaysProfileChecks_CL`](../tables/redraysprofilechecks-cl.md)<br>[`RedRaysScanRuns_CL`](../tables/redraysscanruns-cl.md)<br>[`RedRaysSoDFindings_CL`](../tables/redrayssodfindings-cl.md)<br>[`RedRaysVulnerabilities_CL`](../tables/redraysvulnerabilities-cl.md) |
 
 ## Additional Documentation
 
@@ -145,7 +145,7 @@ update it in RedRays before it expires. Keep credentials out of the solution pac
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

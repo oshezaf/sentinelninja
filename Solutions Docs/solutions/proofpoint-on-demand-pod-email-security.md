@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/PFPTLogo.svg" alt="Proofpoint On demand(POD) Email Security Logo" width="75" height="75">
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 
@@ -109,9 +109,9 @@ This solution includes **22 content item(s)**:
 
 ### Workbooks
 
-| Name | Tables Used |
-|:-----|:------------|
-| [Proofpoint On-Demand Email Security](../content/proofpoint-on-demand-pod-email-security-proofpoint-on-demand-email-security-85c61440.md) | [`ProofpointPODMailLog_CL`](../tables/proofpointpodmaillog-cl.md)<br>[`ProofpointPODMessage_CL`](../tables/proofpointpodmessage-cl.md)<br>[`ProofpointPOD_maillog_CL`](../tables/proofpointpod-maillog-cl.md)<br>[`ProofpointPOD_message_CL`](../tables/proofpointpod-message-cl.md)<br>[`maillog_CL`](../tables/maillog-cl.md)<br>[`message_CL`](../tables/message-cl.md) |
+| Name | Description | Tables Used |
+|:-----|:------------|:------------|
+| [Proofpoint On-Demand Email Security](../content/proofpoint-on-demand-pod-email-security-proofpoint-on-demand-email-security-85c61440.md) | Gain insights into your Proofpoint on Demand Email Security activities, including maillog and messages data. The Workbook provides users with an executive da... | [`ProofpointPODMailLog_CL`](../tables/proofpointpodmaillog-cl.md)<br>[`ProofpointPODMessage_CL`](../tables/proofpointpodmessage-cl.md)<br>[`ProofpointPOD_maillog_CL`](../tables/proofpointpod-maillog-cl.md)<br>[`ProofpointPOD_message_CL`](../tables/proofpointpod-message-cl.md)<br>[`maillog_CL`](../tables/maillog-cl.md)<br>[`message_CL`](../tables/message-cl.md) |
 
 ### Parsers
 
@@ -138,7 +138,7 @@ This solution includes **22 content item(s)**:
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Solutions Index](../solutions-index.md)
 

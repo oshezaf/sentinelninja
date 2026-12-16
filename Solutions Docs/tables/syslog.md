@@ -1,6 +1,6 @@
 # Syslog
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 
@@ -258,7 +258,7 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [GitLab - Abnormal number of repositories deleted](../content/gitlab-gitlab-abnormal-number-of-repositories-deleted-3efd09bd-a582-4410-b7ec-5ff21cfad7bd-e932ffd2.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
 | [GitLab - Brute-force Attempts](../content/gitlab-gitlab-brute-force-attempts-2238d13a-cf05-4973-a83f-d12a25dbb153-84a2fd44.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Application-Logs"` |
-| [GitLab - External User Added to GitLab](../content/gitlab-gitlab-external-user-added-to-gitlab-c1544d8f-cbbd-4e35-8d32-5b9312279833-0ecac57f.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
+| [GitLab - External User Added to GitLab](../content/gitlab-gitlab-external-user-added-to-gitlab-c1544d8f-cbbd-4e35-8d32-5b9312279833-0ecac57f.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Application-Logs"` |
 | [GitLab - Local Auth - No MFA](../content/gitlab-gitlab-local-auth-no-mfa-e0b45487-5c79-482d-8ac0-695de8c031af-0b436ca9.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
 | [GitLab - Personal Access Tokens creation over time](../content/gitlab-gitlab-personal-access-tokens-creation-over-time-4d6d8b0e-6d9a-4857-a141-f5d89393cddb-e2442425.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
 | [GitLab - Repository visibility to Public](../content/gitlab-gitlab-repository-visibility-to-public-8b291c3d-90ba-4ebf-af2c-0283192d430e-27c058ed.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
@@ -619,7 +619,7 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [GitLab - Abnormal number of repositories deleted](../content/gitlab-gitlab-abnormal-number-of-repositories-deleted-xdr-3efd09bd-a582-4410-b7ec-5ff21cfad7bd-bc2cdf6a.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
 | [GitLab - Brute-force Attempts](../content/gitlab-gitlab-brute-force-attempts-xdr-2238d13a-cf05-4973-a83f-d12a25dbb153-c26b2c9b.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Application-Logs"` |
-| [GitLab - External User Added to GitLab](../content/gitlab-gitlab-external-user-added-to-gitlab-xdr-c1544d8f-cbbd-4e35-8d32-5b9312279833-1711c9c9.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
+| [GitLab - External User Added to GitLab](../content/gitlab-gitlab-external-user-added-to-gitlab-xdr-c1544d8f-cbbd-4e35-8d32-5b9312279833-1711c9c9.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Application-Logs"` |
 | [GitLab - Local Auth - No MFA](../content/gitlab-gitlab-local-auth-no-mfa-xdr-e0b45487-5c79-482d-8ac0-695de8c031af-47117acb.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
 | [GitLab - Personal Access Tokens creation over time](../content/gitlab-gitlab-personal-access-tokens-creation-over-time-xdr-4d6d8b0e-6d9a-4857-a141-f5d89393cddb-5de3191d.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
 | [GitLab - Repository visibility to Public](../content/gitlab-gitlab-repository-visibility-to-public-xdr-8b291c3d-90ba-4ebf-af2c-0283192d430e-8048e756.md) | `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` |
@@ -1396,43 +1396,43 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 | `SyslogMessage contains "Oracle Unified Audit"` | 1 | 32 | - | 2 | **35** |
 | `ProcessName contains "EPOEvents"`<br>`SyslogMessage contains "<EPOevent>"`<br>`SyslogMessage contains "<UpdateEvents>"` | 1 | 25 | - | 1 | **27** |
 | `ProcessName == "cisco_wsa"` | 1 | 23 | - | 1 | **25** |
-| `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` | - | 12 | - | 1 | **13** |
+| `Facility == "local7"`<br>`ProcessName == "GitLab-Audit-Logs"` | - | 10 | - | 1 | **11** |
 | `ProcessName contains "squid"` | - | 10 | - | - | **10** |
 | `SyslogMessage contains "managed_device_id"`<br>`SyslogMessage contains "number_of_incidents"` | - | 10 | - | - | **10** |
 | `Facility == "local0"` | 2 | 5 | - | 2 | **9** |
 | `SyslogMessage has "illumio_pce/agent"` | - | 8 | - | 1 | **9** |
 | `Facility == "local5"` | 1 | 6 | - | 1 | **8** |
-| `Facility == "local7"` | 1 | 6 | - | 1 | **8** |
 | `ProcessName == "SymantecServer"` | 1 | 6 | - | 1 | **8** |
+| `Facility == "local7"` | 1 | 6 | - | 1 | **8** |
 | `Computer == "datasource"`<br>`Facility == "local0"` | - | 6 | - | 1 | **7** |
 | `Facility == "user"`<br>`SyslogMessage has "AUOMS_EXECVE"` | - | 7 | - | - | **7** |
 | `SyslogMessage !has "response:"`<br>`SyslogMessage has_all "client"` | 2 | 2 | - | 2 | **6** |
 | `ProcessName == "ERAServer"` | 1 | 3 | - | 2 | **6** |
 | `ProcessName == "gw-audit"` | - | 6 | - | - | **6** |
+| `Facility == "local7"`<br>`ProcessName == "GitLab-Application-Logs"` | - | 4 | - | 1 | **5** |
 | `ProcessName == "box_Firewall_Activity"` | 1 | 1 | - | 2 | **4** |
 | `SyslogMessage has "purity.alert"` | - | 2 | - | 2 | **4** |
 | `CollectorHostName == "SAPLogServ"`<br>`SourceSystem == "HANADB"` | - | 4 | - | - | **4** |
 | `ProcessName has "sftp"`<br>`SyslogMessage has "bytes read"`<br>`SyslogMessage has "close"`<br>`SyslogMessage has "session opened for"` | - | 4 | - | - | **4** |
 | `SyslogMessage has_all "<Provider Name="` | - | - | 4 | - | **4** |
-| `SyslogMessage contains "AuditLog"`<br>`SyslogMessage contains "Device,"`<br>`SyslogMessage contains "DeviceControl"`<br>`SyslogMessage contains "ScriptControl"`<br>`SyslogMessage contains "Threat"` | 1 | - | - | 2 | **3** |
-| `Facility != "cron"` | 3 | - | - | - | **3** |
 | `ProcessName contains "Exabeam"` | 1 | - | - | 2 | **3** |
-| `Facility == "local7"`<br>`ProcessName == "GitLab-Application-Logs"` | - | 2 | - | 1 | **3** |
-| `ProcessName == "RT_FLOW"`<br>`ProcessName in "RT_IDS,sshd"`<br>`ProcessName !in "sshd,RT_IDS,RT_FLOW"` | 1 | - | - | 1 | **2** |
+| `Facility != "cron"` | 3 | - | - | - | **3** |
+| `SyslogMessage contains "AuditLog"`<br>`SyslogMessage contains "Device,"`<br>`SyslogMessage contains "DeviceControl"`<br>`SyslogMessage contains "ScriptControl"`<br>`SyslogMessage contains "Threat"` | 1 | - | - | 2 | **3** |
+| `SyslogMessage contains "SYSTEM_MSG"`<br>`SyslogMessage contains "%LOG_LOCAL"` | 1 | - | - | 1 | **2** |
 | `SyslogMessage has "Stealthwatch"` | 1 | - | - | 1 | **2** |
+| `ProcessName == "RT_FLOW"`<br>`ProcessName in "RT_IDS,sshd"`<br>`ProcessName !in "sshd,RT_IDS,RT_FLOW"` | 1 | - | - | 1 | **2** |
+| `ProcessName == "SyslogAlertForwarderNSP"` | 1 | - | - | 1 | **2** |
 | `SyslogMessage has_all "Alert"` | 1 | - | - | 1 | **2** |
 | `ProcessName == "openvpn"` | 1 | - | - | 1 | **2** |
-| `SyslogMessage contains "SYSTEM_MSG"`<br>`SyslogMessage contains "%LOG_LOCAL"` | 1 | - | - | 1 | **2** |
-| `ProcessName == "SyslogAlertForwarderNSP"` | 1 | - | - | 1 | **2** |
 | `Facility == "authpriv"`<br>`SyslogMessage has "authentication failure"`<br>`SyslogMessage has "uid=0"`<br>`SyslogMessage has "user unknown"` | - | 2 | - | - | **2** |
 | `ProcessName == "sshd"`<br>`SyslogMessage contains "Failed password for invalid user"` | - | 2 | - | - | **2** |
 | `ProcessName startswith "sshd"`<br>`SyslogMessage startswith "Accepted keyboard-interactive"`<br>`SyslogMessage startswith "Accepted password for"` | - | 2 | - | - | **2** |
 | `Facility in "auth,authpriv"` | - | 2 | - | - | **2** |
 | `SyslogMessage has_any "ALTER TABLE,CREATE TABLE,DROP TABLE,database modified,schema change"`<br>`SyslogMessage has_any "auditd stopped,logging stopped,rsyslog stopped,syslog stopped"`<br>`SyslogMessage has_any "change,config,edit,modified,updated"`<br>`SyslogMessage has_any "change,config,modified,registry,updated"`<br>`SyslogMessage has_any "checksum mismatch,file deleted,file modified,file tamper"` | - | 2 | - | - | **2** |
-| `ProcessName == "gw-audit"`<br>`SyslogMessage contains "gw-audit[-]:"`<br>`SyslogMessage contains "portal portal[-]:"` | 1 | - | - | - | **1** |
+| `Facility == "local7"`<br>`ProcessName in "GitLab-Access-Logs,GitLab-Application-Logs,GitLab-Audit-Logs"`<br>`SyslogMessage contains "HTTP"`<br>`SyslogMessage has_any "DELETE,GET,PATCH,POST,PUT"` | 1 | - | - | - | **1** |
 | `CollectorHostName == "SAPLogServ"` | 1 | - | - | - | **1** |
 | `ProcessName == "sysmon"` | 1 | - | - | - | **1** |
-| `Facility == "local7"`<br>`ProcessName in "GitLab-Access-Logs,GitLab-Application-Logs,GitLab-Audit-Logs"`<br>`SyslogMessage contains "HTTP"`<br>`SyslogMessage has_any "DELETE,GET,PATCH,POST,PUT"` | 1 | - | - | - | **1** |
+| `ProcessName == "gw-audit"`<br>`SyslogMessage contains "gw-audit[-]:"`<br>`SyslogMessage contains "portal portal[-]:"` | 1 | - | - | - | **1** |
 | `SyslogMessage contains "found an infected file"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "Ransomware incident detected"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "Ransom Protect mechanism blocked"` | - | 1 | - | - | **1** |
@@ -1509,31 +1509,31 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 |  | `contains EPOEvents` | 1 | 25 | - | 1 | **27** |
 |  | `cisco_wsa` | 1 | 23 | - | 1 | **25** |
 | `local0` |  | 2 | 11 | - | 3 | **16** |
-| `local7` | `GitLab-Audit-Logs` | 1 | 12 | - | 1 | **14** |
+| `local7` | `GitLab-Audit-Logs` | 1 | 10 | - | 1 | **12** |
 |  | `contains squid` | - | 10 | - | - | **10** |
 | `local5` |  | 1 | 6 | - | 1 | **8** |
-|  | `gw-audit` | 1 | 7 | - | - | **8** |
-| `local7` |  | 1 | 6 | - | 1 | **8** |
 |  | `SymantecServer` | 1 | 6 | - | 1 | **8** |
+| `local7` |  | 1 | 6 | - | 1 | **8** |
+|  | `gw-audit` | 1 | 7 | - | - | **8** |
 | `user` |  | - | 8 | - | - | **8** |
+| `local7` | `GitLab-Application-Logs` | 1 | 4 | - | 1 | **6** |
 |  | `ERAServer` | 1 | 3 | - | 2 | **6** |
 |  | `sshd` | 1 | 2 | 1 | 1 | **5** |
 | `authpriv` |  | - | 5 | - | - | **5** |
 |  | `box_Firewall_Activity` | 1 | 1 | - | 2 | **4** |
-| `local7` | `GitLab-Application-Logs` | 1 | 2 | - | 1 | **4** |
 |  | `has sftp` | - | 4 | - | - | **4** |
-| `!= cron` |  | 3 | - | - | - | **3** |
 |  | `contains Exabeam` | 1 | - | - | 2 | **3** |
+| `!= cron` |  | 3 | - | - | - | **3** |
 | `auth` |  | - | 3 | - | - | **3** |
 |  | `startswith sshd` | - | 3 | - | - | **3** |
+| `local7` | `GitLab-Access-Logs` | 1 | - | - | 1 | **2** |
 |  | `RT_FLOW` | 1 | - | - | 1 | **2** |
 |  | `RT_IDS` | 1 | - | - | 1 | **2** |
 |  | `!= sshd` | 1 | - | - | 1 | **2** |
 |  | `!= RT_IDS` | 1 | - | - | 1 | **2** |
 |  | `!= RT_FLOW` | 1 | - | - | 1 | **2** |
-|  | `openvpn` | 1 | - | - | 1 | **2** |
 |  | `SyslogAlertForwarderNSP` | 1 | - | - | 1 | **2** |
-| `local7` | `GitLab-Access-Logs` | 1 | - | - | 1 | **2** |
+|  | `openvpn` | 1 | - | - | 1 | **2** |
 | `contains auth` | `!= sudo` | - | 2 | - | - | **2** |
 |  | `sudo` | - | 1 | 1 | - | **2** |
 |  | `sysmon` | 1 | - | - | - | **1** |
@@ -1621,8 +1621,6 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 | `startswith Accepted keyboard-interactive` | - | 3 | - | - | **3** |
 | `startswith Accepted password for` | - | 3 | - | - | **3** |
 | `has predefined_alarm_id` | - | 2 | - | 1 | **3** |
-| `has Stealthwatch` | 1 | - | - | 1 | **2** |
-| `has_all Alert` | 1 | - | - | 1 | **2** |
 | `contains SYSTEM_MSG` | 1 | - | - | 1 | **2** |
 | `contains %LOG_LOCAL` | 1 | - | - | 1 | **2** |
 | `contains HTTP` | 1 | - | - | 1 | **2** |
@@ -1631,6 +1629,8 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 | `has_any PATCH` | 1 | - | - | 1 | **2** |
 | `has_any POST` | 1 | - | - | 1 | **2** |
 | `has_any PUT` | 1 | - | - | 1 | **2** |
+| `has Stealthwatch` | 1 | - | - | 1 | **2** |
+| `has_all Alert` | 1 | - | - | 1 | **2** |
 | `has authentication failure` | - | 2 | - | - | **2** |
 | `has uid=0` | - | 2 | - | - | **2** |
 | `has user unknown` | - | 2 | - | - | **2** |
@@ -1775,7 +1775,7 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 
