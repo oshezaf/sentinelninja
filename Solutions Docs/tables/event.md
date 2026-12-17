@@ -1,6 +1,6 @@
 # Event
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/index.html#asim) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 
@@ -176,7 +176,7 @@ This table is ingested by the following connectors:
 | [Silk Typhoon Suspicious UM Service Error](../content/standalone-content-silk-typhoon-suspicious-um-service-error-0625fcce-6d52-491e-8c68-1d9b801d25b9-6787e2f2.md) | `EventLevelName == "error"`<br>`EventLog == "Application"`<br>`RenderedDescription !contains "System.OutOfMemoryException"`<br>`RenderedDescription contains "MSExchange Unified Messaging"`<br>`RenderedDescription contains "TextFormattingRunProperties"`<br>`RenderedDescription contains "umworkerprocess"`<br>`RenderedDescription startswith "An unhandled exception occurred in a UM worker process"`<br>`RenderedDescription startswith "The Microsoft Exchange Unified Messaging service"`<br>`RenderedDescription startswith "Watson report"`<br>`Source startswith "MSExchange"` |
 | [Solorigate Named Pipe](../content/standalone-content-solorigate-named-pipe-11b4c19d-2a79-4da3-af38-b067e1273dee-7c9da0a1.md) |  |
 
-### Defender Custom Detections (26)
+### ISOC Customer Detections (26)
 
 **In solution [Apache Log4j Vulnerability Detection](../solutions/apache-log4j-vulnerability-detection.md):**
 
@@ -365,7 +365,7 @@ This table is ingested by the following connectors:
 | [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) | `ParameterXml in "<Param>WinDefend</Param>,<Param>sgrmbroker</Param>"`<br>`Source == "Microsoft-Windows-Sysmon"`<br>`Source == "Microsoft-Windows-SENSE"` |
 | [Sysmon Threat Hunting](../content/github-only-sysmon-threat-hunting-e3d95778.md) | `RenderedDescription contains "File create"`<br>`RenderedDescription contains "Image loaded"`<br>`RenderedDescription contains "Network connect"`<br>`RenderedDescription contains "Process access"`<br>`RenderedDescription contains "Process create"`<br>`Source contains "sysmon"` |
 
-### Defender Workbooks (4)
+### ISOC Workbooks (4)
 
 **In solution [Azure Web Application Firewall (WAF)](../solutions/azure-web-application-firewall-waf.md):**
 
@@ -451,10 +451,10 @@ References by type: 4 connectors, 70 content items, 6 ASIM parsers, 7 other pars
 | `RenderedDescription contains "Hello"` | - | 2 | - | - | **2** |
 | `EventID in "1001,1069,1205"`<br>`EventLevelName == "Error"`<br>`RenderedDescription has_any "failover"` | - | 2 | - | - | **2** |
 | `ParameterXml in "<Param>WinDefend</Param>,<Param>sgrmbroker</Param>"`<br>`Source == "Microsoft-Windows-Sysmon"`<br>`Source == "Microsoft-Windows-SENSE"` | - | 2 | - | - | **2** |
-| `EventLevel in "1,2,3"`<br>`Source == "ALCWebCTRL"` | 1 | - | - | - | **1** |
-| `EventLog == "Application"` | 1 | - | - | - | **1** |
 | `EventLog == "MSExchange Management"` | 1 | - | - | - | **1** |
+| `EventLog == "Application"` | 1 | - | - | - | **1** |
 | `EventLog in "Application,MSExchange Management,System"` | 1 | - | - | - | **1** |
+| `EventLevel in "1,2,3"`<br>`Source == "ALCWebCTRL"` | 1 | - | - | - | **1** |
 | `EventID in "1,7"`<br>`Source == "Microsoft-Windows-Sysmon"` | - | 1 | - | - | **1** |
 | `EventLevelName == "error"`<br>`EventLog == "Application"`<br>`RenderedDescription !contains "System.OutOfMemoryException"`<br>`RenderedDescription contains "MSExchange Unified Messaging"`<br>`RenderedDescription contains "TextFormattingRunProperties"`<br>`RenderedDescription contains "umworkerprocess"`<br>`RenderedDescription startswith "An unhandled exception occurred in a UM worker process"`<br>`RenderedDescription startswith "The Microsoft Exchange Unified Messaging service"`<br>`RenderedDescription startswith "Watson report"`<br>`Source startswith "MSExchange"` | - | 1 | - | - | **1** |
 | `ParameterXml in "<Param>WinDefend</Param>,<Param>sgrmbroker</Param>"`<br>`Source == "Microsoft-Windows-SENSE"` | - | 1 | - | - | **1** |
@@ -582,7 +582,7 @@ References by type: 4 connectors, 70 content items, 6 ASIM parsers, 7 other pars
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/index.html#asim) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 

@@ -2,7 +2,7 @@
 
 This page provides comprehensive statistics across all Microsoft Sentinel solutions, connectors, tables, content items, and parsers.
 
-**Browse:** [🏠](README.md) · [Solutions](solutions-index.md) · [Connectors](connectors-index.md) · [Methods](methods-index.md) · [Tables](tables-index.md) · [Content](content/content-index.md) · [Parsers](parsers/parsers-index.md) · [ASIM Parsers](asim/asim-index.md) · [ASIM Products](asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](logic-apps/logic-apps-index.md) · **📊**
+**Browse:** [🏠](README.md) · [Solutions](solutions-index.md) · [Connectors](connectors-index.md) · [Methods](methods-index.md) · [Tables](tables-index.md) · [Content](content/content-index.md) · [Parsers](parsers/parsers-index.md) · [ASIM Parsers](asim/asim-index.md) · [ASIM Products](asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/index.html#asim) · [Logic Apps](logic-apps/logic-apps-index.md) · **📊**
 
 ---
 
@@ -291,11 +291,11 @@ Tables with schema information, by schema source. A single table may have schema
 | Type | Total | 📦 In Solution | 📦 Discovered | 📦 Unpublished | 📄 Standalone | 🔗 GitHub Only |
 |:-----|------:|---------------:|--------------:|---------------:|--------------:|---------------:|
 | Analytic Rules | 2,622 | 2,422 | 23 | 202 | 165 | 12 |
-| Defender Custom Detections | 917 | 917 | 0 | 0 | 0 | 0 |
+| ISOC Customer Detections | 917 | 917 | 0 | 0 | 0 | 0 |
 | Hunting Queries | 2,777 | 1,454 | 23 | 90 | 195 | 1,105 |
 | Playbooks | 1,029 | 749 | 52 | 67 | 191 | 37 |
 | Workbooks | 592 | 437 | 13 | 48 | 0 | 142 |
-| Defender Workbooks | 126 | 125 | 1 | 0 | 0 | 0 |
+| ISOC Workbooks | 126 | 125 | 1 | 0 | 0 | 0 |
 | Parsers* | 730 | 705 | 25 | 39 | 0 | 0 |
 | Watchlists | 66 | 60 | 0 | 8 | 0 | 6 |
 | Summary Rules | 27 | 20 | 0 | 0 | 7 | 0 |

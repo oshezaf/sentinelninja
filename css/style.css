@@ -64,6 +64,7 @@ body {
 /* Second-level table filters */
 .subfilter-toolbar {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
@@ -71,16 +72,17 @@ body {
 }
 
 .subfilter-tabs {
-    flex: 1 1 auto;
+    flex: 1 1 48rem;
+    min-width: 0;
     border-bottom: 1px solid var(--ms-border);
-    overflow-x: auto;
     flex-wrap: wrap;
+    overflow: visible;
 }
 
 .subfilter-tabs .nav-link {
     padding: 0.45rem 0.8rem;
     font-size: 0.82rem;
-    white-space: nowrap;
+    white-space: normal;
 }
 
 .subfilter-doc-link {
@@ -93,6 +95,60 @@ body {
 
 .subfilter-doc-link:hover {
     text-decoration: underline;
+}
+
+/* Embedded ASIM schema browser */
+.asim-view-tabs .nav-link {
+    color: var(--ms-gray);
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+    border: none;
+}
+.asim-view-tabs .nav-link.active {
+    color: var(--ms-blue);
+    border-bottom: 2px solid var(--ms-blue);
+    background: transparent;
+    font-weight: 500;
+}
+.schema-reference {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.25rem;
+    align-items: center;
+    margin: 0.5rem 0;
+    padding: 0.65rem 0.85rem;
+    border: 1px solid var(--ms-border);
+    border-radius: 6px;
+    background: #fff;
+    color: var(--ms-gray);
+    font-size: 0.84rem;
+}
+.schema-reference strong { color: var(--ms-dark); }
+.schema-reference a { color: var(--ms-blue); text-decoration: none; }
+.schema-reference a:hover { text-decoration: underline; }
+.schema-reference-item { white-space: normal; }
+.class-mandatory { color: #a80000; font-weight: 600; }
+.class-recommended { color: #ca5010; font-weight: 600; }
+.class-optional { color: var(--ms-gray); }
+.class-conditional { color: #8764b8; font-weight: 500; }
+.class-alias { color: var(--ms-blue); font-style: italic; }
+.has-tooltip { border-bottom: 1px dotted currentColor; cursor: help; }
+th.has-tooltip { border-bottom: 2px dotted var(--ms-gray); cursor: help; }
+.source-testeronly { color: #ca5010; cursor: help; }
+.source-physicalonly { color: #8764b8; cursor: help; }
+td.col-desc {
+    max-width: 650px;
+    white-space: normal;
+    word-wrap: break-word;
+}
+td.col-desc .desc-example {
+    color: var(--ms-gray);
+    font-size: 0.9em;
+}
+details.desc-values {
+    margin-top: 4px;
+    font-size: 0.9em;
+    color: var(--ms-gray);
 }
 
 /* Badge counts in tabs */

@@ -11,19 +11,41 @@ $(document).ready(function() {
         return !!(row && row.getAttribute(filter.attribute) === filter.value);
     });
 
-    function hasSubfilter(tableId) {
-        return !!(subFilters[tableId] && subFilters[tableId].value);
+    function tableIdsForGroup(group) {
+        var ids = String(group.attr('data-table-ids') || group.attr('data-table-id') || '');
+        return ids.split(',').map(function(value) { return value.trim(); }).filter(Boolean);
+    }
+
+    function groupForTable(tableId) {
+        return $('.subfilter-tabs').filter(function() {
+            return tableIdsForGroup($(this)).indexOf(tableId) !== -1;
+        }).first();
+    }
+
+    function updateAsimReference(group, value) {
+        if (!group.closest('#asim-pane').length) return;
+        group.closest('#asim-pane').find('[data-asim-schema-reference]').each(function() {
+            $(this).toggleClass('d-none', String($(this).attr('data-asim-schema-reference')) !== value);
+        });
     }
 
     function resetSubfilter(tableId) {
-        var group = $('.subfilter-tabs[data-table-id="' + tableId + '"]');
+        var group = groupForTable(tableId);
         if (!group.length) return;
         group.find('.nav-link').removeClass('active').attr('aria-pressed', 'false');
         group.find('[data-filter-value=""]').addClass('active').attr('aria-pressed', 'true');
-        subFilters[tableId] = {
-            attribute: 'data-' + group.data('row-attribute'),
-            value: ''
-        };
+        tableIdsForGroup(group).forEach(function(id) {
+            subFilters[id] = {
+                attribute: 'data-' + group.data('row-attribute'),
+                value: ''
+            };
+            if ($.fn.dataTable.isDataTable('#' + id)) {
+                var table = $('#' + id).DataTable();
+                table.draw();
+                updateClearBtn(id, table);
+            }
+        });
+        updateAsimReference(group, '');
         var docsLink = group.closest('.subfilter-toolbar').find('[data-subfilter-doc-link]');
         var allHref = group.find('[data-filter-value=""]').attr('data-filter-href');
         if (docsLink.length && allHref) docsLink.attr('href', allHref);
@@ -101,7 +123,7 @@ $(document).ready(function() {
 
     // Show/hide the Clear All Filters bar based on whether any filters are active
     function updateClearBtn(tableId, api) {
-        var hasFilter = !!api.search() || hasSubfilter(tableId);
+        var hasFilter = !!api.search();
         if (!hasFilter) {
             api.columns().every(function() { if (this.search()) hasFilter = true; });
         }
@@ -162,31 +184,45 @@ $(document).ready(function() {
         });
     }
 
+    // Embedded ASIM fields table
+    if ($('#asim-fields-table').length) {
+        initTable('asim-fields-table', {
+            order: [[0, 'asc'], [1, 'asc']],
+            columnDefs: [
+                { targets: 8, className: 'col-desc' },
+            ]
+        });
+    }
+
     // Second-level Content/ASIM filters are composed alongside DataTables searches.
     $(document).on('click', '.subfilter-tabs .nav-link', function() {
         var group = $(this).closest('.subfilter-tabs');
-        var tableId = group.data('table-id');
+        var tableIds = tableIdsForGroup(group);
         group.find('.nav-link').removeClass('active').attr('aria-pressed', 'false');
         $(this).addClass('active').attr('aria-pressed', 'true');
-        subFilters[tableId] = {
-            attribute: 'data-' + group.data('row-attribute'),
-            value: String($(this).attr('data-filter-value') || '')
-        };
-        var docsLink = group.closest('.subfilter-toolbar').find('[data-subfilter-doc-link]');
-        var filterHref = $(this).attr('data-filter-href');
-        if (docsLink.length && filterHref) docsLink.attr('href', filterHref);
-        var table = $('#' + tableId).DataTable();
-        table.draw();
-        updateClearBtn(tableId, table);
+        var value = String($(this).attr('data-filter-value') || '');
+        tableIds.forEach(function(tableId) {
+            subFilters[tableId] = {
+                attribute: 'data-' + group.data('row-attribute'),
+                value: value
+            };
+            if ($.fn.dataTable.isDataTable('#' + tableId)) {
+                var table = $('#' + tableId).DataTable();
+                table.draw();
+                updateClearBtn(tableId, table);
+            }
+        });
+        updateAsimReference(group, value);
     });
 
     // Tab switching - use Bootstrap's tab events
     $('button[data-bs-toggle="tab"]').on('shown.bs.tab', function(e) {
         // Adjust DataTable columns on tab show (fixes width issues)
         $.fn.dataTable.tables({ visible: true, api: true }).columns.adjust();
-        // Update URL hash to reflect active tab
         var id = $(e.target).attr('id');  // e.g. 'connectors-tab'
-        if (id) history.replaceState(null, '', '#' + id.replace('-tab', ''));
+        if (id && $(e.target).closest('#mainTabs').length) {
+            history.replaceState(null, '', '#' + id.replace('-tab', ''));
+        }
     });
 
     // Activate tab from URL hash

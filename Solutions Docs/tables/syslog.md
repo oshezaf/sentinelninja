@@ -1,6 +1,6 @@
 # Syslog
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/index.html#asim) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 
@@ -565,7 +565,7 @@ This table is ingested by the following connectors:
 | [Multiple Password Reset by user](../content/standalone-content-multiple-password-reset-by-user-0b9ae89d-8cad-461c-808f-0494f70ad5c4-910658bf.md) | `Facility in "auth,authpriv"`<br>`SyslogMessage matchesregex ".*password changed for.*"` |
 | [PulseConnectSecure - CVE-2021-22893 Possible Pulse Connect Secure RCE Vulnerability Attack](../content/standalone-content-pulseconnectsecure-cve-2021-22893-possible-pulse-connect-secure-rce-vulnerability-att-d0c82b7f-40b2-4180-a4d6-7aa0541b7599-46e4de61.md) |  |
 
-### Defender Custom Detections (83)
+### ISOC Customer Detections (83)
 
 **In solution [Cisco ISE](../solutions/cisco-ise.md):** `ProcessName has_any "CISE,CSCO"`
 
@@ -1111,7 +1111,7 @@ This table is ingested by the following connectors:
 | [WatchGuardFirebox Workbook](../content/github-only-watchguardfirebox-workbook-47cc0cb7.md) |  |
 | [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) |  |
 
-### Defender Workbooks (24)
+### ISOC Workbooks (24)
 
 **In solution [Cisco ISE](../solutions/cisco-ise.md):** `ProcessName has_any "CISE,CSCO"`
 
@@ -1401,8 +1401,8 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 | `SyslogMessage contains "managed_device_id"`<br>`SyslogMessage contains "number_of_incidents"` | - | 10 | - | - | **10** |
 | `Facility == "local0"` | 2 | 5 | - | 2 | **9** |
 | `SyslogMessage has "illumio_pce/agent"` | - | 8 | - | 1 | **9** |
-| `Facility == "local5"` | 1 | 6 | - | 1 | **8** |
 | `ProcessName == "SymantecServer"` | 1 | 6 | - | 1 | **8** |
+| `Facility == "local5"` | 1 | 6 | - | 1 | **8** |
 | `Facility == "local7"` | 1 | 6 | - | 1 | **8** |
 | `Computer == "datasource"`<br>`Facility == "local0"` | - | 6 | - | 1 | **7** |
 | `Facility == "user"`<br>`SyslogMessage has "AUOMS_EXECVE"` | - | 7 | - | - | **7** |
@@ -1415,24 +1415,24 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 | `CollectorHostName == "SAPLogServ"`<br>`SourceSystem == "HANADB"` | - | 4 | - | - | **4** |
 | `ProcessName has "sftp"`<br>`SyslogMessage has "bytes read"`<br>`SyslogMessage has "close"`<br>`SyslogMessage has "session opened for"` | - | 4 | - | - | **4** |
 | `SyslogMessage has_all "<Provider Name="` | - | - | 4 | - | **4** |
-| `ProcessName contains "Exabeam"` | 1 | - | - | 2 | **3** |
-| `Facility != "cron"` | 3 | - | - | - | **3** |
 | `SyslogMessage contains "AuditLog"`<br>`SyslogMessage contains "Device,"`<br>`SyslogMessage contains "DeviceControl"`<br>`SyslogMessage contains "ScriptControl"`<br>`SyslogMessage contains "Threat"` | 1 | - | - | 2 | **3** |
-| `SyslogMessage contains "SYSTEM_MSG"`<br>`SyslogMessage contains "%LOG_LOCAL"` | 1 | - | - | 1 | **2** |
-| `SyslogMessage has "Stealthwatch"` | 1 | - | - | 1 | **2** |
+| `Facility != "cron"` | 3 | - | - | - | **3** |
+| `ProcessName contains "Exabeam"` | 1 | - | - | 2 | **3** |
 | `ProcessName == "RT_FLOW"`<br>`ProcessName in "RT_IDS,sshd"`<br>`ProcessName !in "sshd,RT_IDS,RT_FLOW"` | 1 | - | - | 1 | **2** |
-| `ProcessName == "SyslogAlertForwarderNSP"` | 1 | - | - | 1 | **2** |
 | `SyslogMessage has_all "Alert"` | 1 | - | - | 1 | **2** |
+| `SyslogMessage contains "SYSTEM_MSG"`<br>`SyslogMessage contains "%LOG_LOCAL"` | 1 | - | - | 1 | **2** |
+| `ProcessName == "SyslogAlertForwarderNSP"` | 1 | - | - | 1 | **2** |
+| `SyslogMessage has "Stealthwatch"` | 1 | - | - | 1 | **2** |
 | `ProcessName == "openvpn"` | 1 | - | - | 1 | **2** |
 | `Facility == "authpriv"`<br>`SyslogMessage has "authentication failure"`<br>`SyslogMessage has "uid=0"`<br>`SyslogMessage has "user unknown"` | - | 2 | - | - | **2** |
 | `ProcessName == "sshd"`<br>`SyslogMessage contains "Failed password for invalid user"` | - | 2 | - | - | **2** |
 | `ProcessName startswith "sshd"`<br>`SyslogMessage startswith "Accepted keyboard-interactive"`<br>`SyslogMessage startswith "Accepted password for"` | - | 2 | - | - | **2** |
 | `Facility in "auth,authpriv"` | - | 2 | - | - | **2** |
 | `SyslogMessage has_any "ALTER TABLE,CREATE TABLE,DROP TABLE,database modified,schema change"`<br>`SyslogMessage has_any "auditd stopped,logging stopped,rsyslog stopped,syslog stopped"`<br>`SyslogMessage has_any "change,config,edit,modified,updated"`<br>`SyslogMessage has_any "change,config,modified,registry,updated"`<br>`SyslogMessage has_any "checksum mismatch,file deleted,file modified,file tamper"` | - | 2 | - | - | **2** |
-| `Facility == "local7"`<br>`ProcessName in "GitLab-Access-Logs,GitLab-Application-Logs,GitLab-Audit-Logs"`<br>`SyslogMessage contains "HTTP"`<br>`SyslogMessage has_any "DELETE,GET,PATCH,POST,PUT"` | 1 | - | - | - | **1** |
 | `CollectorHostName == "SAPLogServ"` | 1 | - | - | - | **1** |
 | `ProcessName == "sysmon"` | 1 | - | - | - | **1** |
 | `ProcessName == "gw-audit"`<br>`SyslogMessage contains "gw-audit[-]:"`<br>`SyslogMessage contains "portal portal[-]:"` | 1 | - | - | - | **1** |
+| `Facility == "local7"`<br>`ProcessName in "GitLab-Access-Logs,GitLab-Application-Logs,GitLab-Audit-Logs"`<br>`SyslogMessage contains "HTTP"`<br>`SyslogMessage has_any "DELETE,GET,PATCH,POST,PUT"` | 1 | - | - | - | **1** |
 | `SyslogMessage contains "found an infected file"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "Ransomware incident detected"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "Ransom Protect mechanism blocked"` | - | 1 | - | - | **1** |
@@ -1511,27 +1511,27 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 | `local0` |  | 2 | 11 | - | 3 | **16** |
 | `local7` | `GitLab-Audit-Logs` | 1 | 10 | - | 1 | **12** |
 |  | `contains squid` | - | 10 | - | - | **10** |
-| `local5` |  | 1 | 6 | - | 1 | **8** |
 |  | `SymantecServer` | 1 | 6 | - | 1 | **8** |
-| `local7` |  | 1 | 6 | - | 1 | **8** |
+| `local5` |  | 1 | 6 | - | 1 | **8** |
 |  | `gw-audit` | 1 | 7 | - | - | **8** |
+| `local7` |  | 1 | 6 | - | 1 | **8** |
 | `user` |  | - | 8 | - | - | **8** |
-| `local7` | `GitLab-Application-Logs` | 1 | 4 | - | 1 | **6** |
 |  | `ERAServer` | 1 | 3 | - | 2 | **6** |
+| `local7` | `GitLab-Application-Logs` | 1 | 4 | - | 1 | **6** |
 |  | `sshd` | 1 | 2 | 1 | 1 | **5** |
 | `authpriv` |  | - | 5 | - | - | **5** |
 |  | `box_Firewall_Activity` | 1 | 1 | - | 2 | **4** |
 |  | `has sftp` | - | 4 | - | - | **4** |
-|  | `contains Exabeam` | 1 | - | - | 2 | **3** |
 | `!= cron` |  | 3 | - | - | - | **3** |
+|  | `contains Exabeam` | 1 | - | - | 2 | **3** |
 | `auth` |  | - | 3 | - | - | **3** |
 |  | `startswith sshd` | - | 3 | - | - | **3** |
-| `local7` | `GitLab-Access-Logs` | 1 | - | - | 1 | **2** |
 |  | `RT_FLOW` | 1 | - | - | 1 | **2** |
 |  | `RT_IDS` | 1 | - | - | 1 | **2** |
 |  | `!= sshd` | 1 | - | - | 1 | **2** |
 |  | `!= RT_IDS` | 1 | - | - | 1 | **2** |
 |  | `!= RT_FLOW` | 1 | - | - | 1 | **2** |
+| `local7` | `GitLab-Access-Logs` | 1 | - | - | 1 | **2** |
 |  | `SyslogAlertForwarderNSP` | 1 | - | - | 1 | **2** |
 |  | `openvpn` | 1 | - | - | 1 | **2** |
 | `contains auth` | `!= sudo` | - | 2 | - | - | **2** |
@@ -1621,6 +1621,7 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 | `startswith Accepted keyboard-interactive` | - | 3 | - | - | **3** |
 | `startswith Accepted password for` | - | 3 | - | - | **3** |
 | `has predefined_alarm_id` | - | 2 | - | 1 | **3** |
+| `has_all Alert` | 1 | - | - | 1 | **2** |
 | `contains SYSTEM_MSG` | 1 | - | - | 1 | **2** |
 | `contains %LOG_LOCAL` | 1 | - | - | 1 | **2** |
 | `contains HTTP` | 1 | - | - | 1 | **2** |
@@ -1630,7 +1631,6 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 | `has_any POST` | 1 | - | - | 1 | **2** |
 | `has_any PUT` | 1 | - | - | 1 | **2** |
 | `has Stealthwatch` | 1 | - | - | 1 | **2** |
-| `has_all Alert` | 1 | - | - | 1 | **2** |
 | `has authentication failure` | - | 2 | - | - | **2** |
 | `has uid=0` | - | 2 | - | - | **2** |
 | `has user unknown` | - | 2 | - | - | **2** |
@@ -1775,7 +1775,7 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/index.html#asim) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 

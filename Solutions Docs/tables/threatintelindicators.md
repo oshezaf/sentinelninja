@@ -1,6 +1,6 @@
 # ThreatIntelIndicators
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/index.html#asim) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 
@@ -333,7 +333,7 @@ This table is ingested by the following connectors:
 | [TI Map URL entity to Cloud App Events](../content/threat-intelligence-new-ti-map-url-entity-to-cloud-app-events-526df43b-f514-477c-af7a-c8d3586457fb-d0a8ae7b.md) |  |
 | [TI Map URL entity to Web Session Events (ASIM Web Session schema)](../content/threat-intelligence-new-ti-map-url-entity-to-web-session-events-asim-web-session-schema-3b4a8c72-5a2e-4f1e-b61a-9d8b2a6d7a21-aba81a50.md) |  |
 
-### Defender Custom Detections (55)
+### ISOC Customer Detections (55)
 
 **In solution [Global Secure Access](../solutions/global-secure-access.md):**
 
@@ -663,7 +663,7 @@ This table is ingested by the following connectors:
 | [Microsoft Sentinel Optimization Workbook](../content/github-only-microsoft-sentinel-optimization-workbook-4f8d9513.md) |  |
 | [Threat Intelligence](../content/github-only-threat-intelligence-f4adda0b.md) |  |
 
-### Defender Workbooks (6)
+### ISOC Workbooks (6)
 
 **In solution [CiscoMeraki](../solutions/ciscomeraki.md):**
 
@@ -731,9 +731,9 @@ References by type: 13 connectors, 36 content items, 0 ASIM parsers, 2 other par
 | `ObservableKey == "ipv4-addr:value"` | - | 5 | - | - | **5** |
 | `ObservableKey == "domain-name:value"` | - | 3 | - | - | **3** |
 | `ObservableKey == "url:value"` | - | 3 | - | - | **3** |
-| `SourceSystem has "DugganUSA"` | 1 | 1 | - | - | **2** |
 | `ObservableKey in "domain-name:value,ipv4-addr:value"`<br>`SourceSystem == "Lumen"` | 2 | - | - | - | **2** |
 | `SourceSystem startswith "PRODAFT USTA"` | 1 | 1 | - | - | **2** |
+| `SourceSystem has "DugganUSA"` | 1 | 1 | - | - | **2** |
 | `ObservableKey == "domain-name:value"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
 | `ObservableKey contains "file:hashes"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
 | `ObservableKey == "ipv4-addr:value"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
@@ -741,13 +741,13 @@ References by type: 13 connectors, 36 content items, 0 ASIM parsers, 2 other par
 | `ObservableKey contains "file:hashes."`<br>`ObservableKey contains "network-traffic"` | - | 2 | - | - | **2** |
 | `SourceSystem == "TAJ APPS Android C2 Feed"` | - | - | - | 2 | **2** |
 | `LastUpdateMethod == "PolySwarm hunting"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
+| `SourceSystem == "GreyNoise"` | 1 | - | - | - | **1** |
 | `LastUpdateMethod == "PolySwarm curated feed"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
 | `SourceSystem == "MISP"` | 1 | - | - | - | **1** |
-| `SourceSystem == "Cyjax-IOCs"` | 1 | - | - | - | **1** |
-| `SourceSystem == "CrowdStrike Falcon Adversary Intelligence"` | 1 | - | - | - | **1** |
-| `ObservableKey in "domain-name:value,ipv4-addr:value,url:value"`<br>`SourceSystem == "Feedly"` | 1 | - | - | - | **1** |
-| `SourceSystem == "GreyNoise"` | 1 | - | - | - | **1** |
 | `SourceSystem !contains "VMRay"`<br>`SourceSystem contains "VMRay"` | 1 | - | - | - | **1** |
+| `SourceSystem == "CrowdStrike Falcon Adversary Intelligence"` | 1 | - | - | - | **1** |
+| `SourceSystem == "Cyjax-IOCs"` | 1 | - | - | - | **1** |
+| `ObservableKey in "domain-name:value,ipv4-addr:value,url:value"`<br>`SourceSystem == "Feedly"` | 1 | - | - | - | **1** |
 | `ObservableKey has "file:hashes"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
 | `ObservableKey == "domain-name:value"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
 | `ObservableKey in "file:hashes.,file:hashes.MD5,file:hashes.SHA-1,file:hashes.SHA-256"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
@@ -792,22 +792,22 @@ References by type: 13 connectors, 36 content items, 0 ASIM parsers, 2 other par
 | `Google Threat Intelligence` | - | 8 | - | - | **8** |
 | `PolySwarm` | 2 | 5 | - | - | **7** |
 | `CybleVisionIOC` | 1 | 5 | - | - | **6** |
-| `has DugganUSA` | 1 | 1 | - | - | **2** |
-| `Lumen` | 2 | - | - | - | **2** |
 | `GreyNoise` | 1 | 1 | - | - | **2** |
+| `Lumen` | 2 | - | - | - | **2** |
 | `startswith PRODAFT USTA` | 1 | 1 | - | - | **2** |
+| `has DugganUSA` | 1 | 1 | - | - | **2** |
 | `TAJ APPS Android C2 Feed` | - | - | - | 2 | **2** |
 | `MISP` | 1 | - | - | - | **1** |
-| `Cyjax-IOCs` | 1 | - | - | - | **1** |
-| `CrowdStrike Falcon Adversary Intelligence` | 1 | - | - | - | **1** |
-| `Feedly` | 1 | - | - | - | **1** |
 | `!contains VMRay` | 1 | - | - | - | **1** |
 | `contains VMRay` | 1 | - | - | - | **1** |
+| `CrowdStrike Falcon Adversary Intelligence` | 1 | - | - | - | **1** |
+| `Cyjax-IOCs` | 1 | - | - | - | **1** |
+| `Feedly` | 1 | - | - | - | **1** |
 | `startswith HoneyLabs` | - | 1 | - | - | **1** |
 
 ---
 
-**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
+**Browse:** [🏠](../README.md) · [Solutions](../solutions-index.md) · [Connectors](../connectors-index.md) · [Methods](../methods-index.md) · [Tables](../tables-index.md) · [Content](../content/content-index.md) · [Parsers](../parsers/parsers-index.md) · [ASIM Parsers](../asim/asim-index.md) · [ASIM Products](../asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/index.html#asim) · [Logic Apps](../logic-apps/logic-apps-index.md) · [📊](../statistics.md)
 
 ↑ [Back to Tables Index](../tables-index.md)
 

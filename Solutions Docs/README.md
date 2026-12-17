@@ -2,7 +2,7 @@
 
 This documentation provides comprehensive information about Microsoft Sentinel Solutions, including data connectors, log tables, content items, parsers, and ASIM parsers.
 
-**Browse:** **🏠** · [Solutions](solutions-index.md) · [Connectors](connectors-index.md) · [Methods](methods-index.md) · [Tables](tables-index.md) · [Content](content/content-index.md) · [Parsers](parsers/parsers-index.md) · [ASIM Parsers](asim/asim-index.md) · [ASIM Products](asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) · [Logic Apps](logic-apps/logic-apps-index.md) · [📊](statistics.md)
+**Browse:** **🏠** · [Solutions](solutions-index.md) · [Connectors](connectors-index.md) · [Methods](methods-index.md) · [Tables](tables-index.md) · [Content](content/content-index.md) · [Parsers](parsers/parsers-index.md) · [ASIM Parsers](asim/asim-index.md) · [ASIM Products](asim/asim-products-index.md) · [ASIM Schemas](https://oshezaf.github.io/sentinelninja/index.html#asim) · [Logic Apps](logic-apps/logic-apps-index.md) · [📊](statistics.md)
 
 ## Overview
 
@@ -16,7 +16,7 @@ This documentation provides comprehensive information about Microsoft Sentinel S
 | [Parsers](parsers/parsers-index.md) | 749 | Non-ASIM KQL functions |
 | [ASIM Parsers](asim/asim-index.md) | 137 pairs | Normalized schema parsers |
 | [ASIM Products](asim/asim-products-index.md) | 127 | Products with ASIM support |
-| [ASIM Schemas](https://oshezaf.github.io/sentinelninja/asim-browser.html) | - | Field definitions, entity and logical types, and parser coverage |
+| [ASIM Schemas](https://oshezaf.github.io/sentinelninja/index.html#asim) | - | Field definitions, entity and logical types, and parser coverage |
 | [Statistics](statistics.md) | - | Comprehensive statistics and metrics |
 | [Interactive Index](https://oshezaf.github.io/sentinelninja/index.html) | - | Sortable/filterable HTML view |
 
