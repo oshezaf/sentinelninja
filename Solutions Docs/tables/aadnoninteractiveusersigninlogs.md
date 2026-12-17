@@ -309,11 +309,11 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Log4jPostCompromiseHunting](../content/apache-log4j-vulnerability-detection-log4jpostcompromisehunting-8811d292.md) |  |
 
-**In solution [AzureSecurityBenchmark](../solutions/azuresecuritybenchmark.md):** `OperationName in "Add member to role,Add user,AzureFirewallIDSLog,NetworkSecurityGroupEvents,Reset user password,Update user"`<br>`OperationName contains "PIM"`<br>`OperationName contains "create"`<br>`OperationName contains "delete"`<br>`OperationName contains "lockbox"`<br>`OperationName contains "remove"`<br>`OperationName contains "update"`
+**In solution [AzureSecurityBenchmark](../solutions/azuresecuritybenchmark.md):**
 
-| Workbook |
-|:-------------|
-| [AzureSecurityBenchmark](../content/azuresecuritybenchmark-azuresecuritybenchmark-d011d364.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [AzureSecurityBenchmark](../content/azuresecuritybenchmark-azuresecuritybenchmark-d011d364.md) |  |
 
 **In solution [DPDP Compliance](../solutions/dpdp-compliance.md):**
 
@@ -339,11 +339,11 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [GDPRComplianceAndDataSecurity](../content/gdpr-compliance-&-data-security-gdprcomplianceanddatasecurity-a0958a9a.md) |  |
 
-**In solution [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md):** `OperationName in "Add app role assignment to service principal,Add delegated permission grant,Add service principal credentials,Admin deleted security info,Admin registered security info,Admin updated security info,Consent to application,GetBlob,ListBlobs,ListBlobsHierarchySegment,ListContainersSegment,Set domain authentication,Set federation settings on domain,User changed default security info,User deleted security info,User registered security info,User updated security info"`<br>`OperationName has_any "clusterrolebindings,rolebindings"`<br>`OperationName has_any "cronjobs,daemonsets"`<br>`OperationName has_any "cronjobs/create,daemonsets/create"`
+**In solution [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md):**
 
-| Workbook |
-|:-------------|
-| [HybridAttack-Cloud&Identity](../content/hybrid-attack-cloud-&-identity-hybridattack-cloud&identity-847f4a4f.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [HybridAttack-Cloud&Identity](../content/hybrid-attack-cloud-&-identity-hybridattack-cloud&identity-847f4a4f.md) |  |
 
 **In solution [Microsoft Entra ID](../solutions/microsoft-entra-id.md):**
 
@@ -407,18 +407,16 @@ This table is ingested by the following connectors:
 |:-------|:-------|:--------|:-------------------|
 | [ASimAuthenticationAADNonInteractiveUserSignInLogs](../asim/asimauthenticationaadnoninteractiveusersigninlogs.md) | Authentication | Microsoft Entra ID |  |
 
-## Selection Criteria Summary (5 criteria, 6 total references)
+## Selection Criteria Summary (3 criteria, 4 total references)
 
-References by type: 0 connectors, 6 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 4 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `ResultType == "81016"`<br>`ResultType startswith "81"` | - | 2 | - | - | **2** |
-| `OperationName in "Add member to role,Add user,AzureFirewallIDSLog,NetworkSecurityGroupEvents,Reset user password,Update user"`<br>`OperationName contains "PIM"`<br>`OperationName contains "create"`<br>`OperationName contains "delete"`<br>`OperationName contains "lockbox"`<br>`OperationName contains "remove"`<br>`OperationName contains "update"` | - | 1 | - | - | **1** |
-| `OperationName in "Add app role assignment to service principal,Add delegated permission grant,Add service principal credentials,Admin deleted security info,Admin registered security info,Admin updated security info,Consent to application,GetBlob,ListBlobs,ListBlobsHierarchySegment,ListContainersSegment,Set domain authentication,Set federation settings on domain,User changed default security info,User deleted security info,User registered security info,User updated security info"`<br>`OperationName has_any "clusterrolebindings,rolebindings"`<br>`OperationName has_any "cronjobs,daemonsets"`<br>`OperationName has_any "cronjobs/create,daemonsets/create"` | - | 1 | - | - | **1** |
 | `ResultType != "0"` | - | 1 | - | - | **1** |
 | `AppDisplayName == "Azure OpenAI Studio"`<br>`OperationName in "Analyze Image,Analyze Text,ChatCompletions_Create,Creates a completion for the chat message"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **6** | **0** | **0** | **6** |
+| **Total** | **0** | **4** | **0** | **0** | **4** |
 
 ### AppDisplayName
 
@@ -430,41 +428,6 @@ References by type: 0 connectors, 6 content items, 0 ASIM parsers, 0 other parse
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Add member to role` | - | 1 | - | - | **1** |
-| `Add user` | - | 1 | - | - | **1** |
-| `AzureFirewallIDSLog` | - | 1 | - | - | **1** |
-| `NetworkSecurityGroupEvents` | - | 1 | - | - | **1** |
-| `Reset user password` | - | 1 | - | - | **1** |
-| `Update user` | - | 1 | - | - | **1** |
-| `contains PIM` | - | 1 | - | - | **1** |
-| `contains create` | - | 1 | - | - | **1** |
-| `contains delete` | - | 1 | - | - | **1** |
-| `contains lockbox` | - | 1 | - | - | **1** |
-| `contains remove` | - | 1 | - | - | **1** |
-| `contains update` | - | 1 | - | - | **1** |
-| `Add app role assignment to service principal` | - | 1 | - | - | **1** |
-| `Add delegated permission grant` | - | 1 | - | - | **1** |
-| `Add service principal credentials` | - | 1 | - | - | **1** |
-| `Admin deleted security info` | - | 1 | - | - | **1** |
-| `Admin registered security info` | - | 1 | - | - | **1** |
-| `Admin updated security info` | - | 1 | - | - | **1** |
-| `Consent to application` | - | 1 | - | - | **1** |
-| `GetBlob` | - | 1 | - | - | **1** |
-| `ListBlobs` | - | 1 | - | - | **1** |
-| `ListBlobsHierarchySegment` | - | 1 | - | - | **1** |
-| `ListContainersSegment` | - | 1 | - | - | **1** |
-| `Set domain authentication` | - | 1 | - | - | **1** |
-| `Set federation settings on domain` | - | 1 | - | - | **1** |
-| `User changed default security info` | - | 1 | - | - | **1** |
-| `User deleted security info` | - | 1 | - | - | **1** |
-| `User registered security info` | - | 1 | - | - | **1** |
-| `User updated security info` | - | 1 | - | - | **1** |
-| `has_any clusterrolebindings` | - | 1 | - | - | **1** |
-| `has_any rolebindings` | - | 1 | - | - | **1** |
-| `has_any cronjobs` | - | 1 | - | - | **1** |
-| `has_any daemonsets` | - | 1 | - | - | **1** |
-| `has_any cronjobs/create` | - | 1 | - | - | **1** |
-| `has_any daemonsets/create` | - | 1 | - | - | **1** |
 | `Analyze Image` | - | 1 | - | - | **1** |
 | `Analyze Text` | - | 1 | - | - | **1** |
 | `ChatCompletions_Create` | - | 1 | - | - | **1** |

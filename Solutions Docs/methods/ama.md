@@ -102,7 +102,7 @@ The Azure Monitor Agent (AMA) is the recommended agent for collecting logs from 
 | 🚫 [[Deprecated] Aruba ClearPass via Legacy Agent](../connectors/arubaclearpass.md) | Aruba Networks | 1 | [Aruba ClearPass](../solutions/aruba-clearpass.md) |
 | 🚫 [[Deprecated] Awake Security via Legacy Agent](../connectors/aristaawakesecurity.md) | Arista Networks | 1 | [AristaAwakeSecurity](../solutions/aristaawakesecurity.md) |
 | 🚫 [[Deprecated] Barracuda CloudGen Firewall](../connectors/barracudacloudfirewall.md) | Barracuda | 1 | [Barracuda CloudGen Firewall](../solutions/barracuda-cloudgen-firewall.md) |
-| 🚫 [[Deprecated] Barracuda Web Application Firewall via Legacy Agent](../connectors/barracuda.md) | Barracuda | 3 | [Barracuda WAF](../solutions/barracuda-waf.md) |
+| 🚫 [[Deprecated] Barracuda Web Application Firewall via Legacy Agent](../connectors/barracuda.md) | Microsoft | 3 | [Barracuda WAF](../solutions/barracuda-waf.md) |
 | 🚫 [[Deprecated] Blackberry CylancePROTECT](../connectors/blackberrycylanceprotect.md) | Blackberry | 1 | [Blackberry CylancePROTECT](../solutions/blackberry-cylanceprotect.md) |
 | 🚫 [[Deprecated] Broadcom Symantec DLP via AMA](../connectors/broadcomsymantecdlpama.md) | Broadcom | 1 | [Broadcom SymantecDLP](../solutions/broadcom-symantecdlp.md) |
 | 🚫 [[Deprecated] Broadcom Symantec DLP via Legacy Agent](../connectors/broadcomsymantecdlp.md) | Broadcom | 1 | [Broadcom SymantecDLP](../solutions/broadcom-symantecdlp.md) |

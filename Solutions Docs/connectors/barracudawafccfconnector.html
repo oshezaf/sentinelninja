@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barracuda Web Application Firewall WAF via Codeless Connector Framework &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#connectors" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../index.html#asim" class="nav-doc-link" title="ASIM fields and parsers">ASIM</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="barracuda-web-application-firewall-waf">Barracuda Web Application Firewall (WAF) (via Codeless Connector Framework)</h1>
+<img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Workbooks/Images/Logos/barracuda_logo.svg" alt="" width="75" height="75">
+
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="https://oshezaf.github.io/sentinelninja/index.html#asim">ASIM Schemas</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Connector ID</strong></td>
+  <td style="text-align:left"><code>BarracudaWAFCCFConnector</code></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Publisher</strong></td>
+  <td style="text-align:left">Microsoft</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Used in Solutions</strong></td>
+  <td style="text-align:left"><a href="../solutions/barracuda-waf.html">Barracuda WAF</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Collection Method</strong></td>
+  <td style="text-align:left"><a href="../methods/ccf.html">CCF</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Connector Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Barracuda%20WAF/Data%20Connectors/BarracudaWAFCCF/ConnectorDefinition.json">ConnectorDefinition.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DCR Definition Files</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Barracuda%20WAF/Data%20Connectors/BarracudaWAFCCF/DCR.json">DCR.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Configuration</strong></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Barracuda%20WAF/Data%20Connectors/BarracudaWAFCCF/PollingConfig.json">PollingConfig.json</a></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>CCF Capabilities</strong></td>
+  <td style="text-align:left"><code>BarracudaWAF</code>, <code>Paging</code></td>
+</tr>
+</tbody>
+</table>
+<p>Ingest logs from Barracuda Web Application Firewall (WAF) hardware or virtual appliances into Microsoft Sentinel using the <a href="https://documentation.campus.barracuda.com/wiki/spaces/BWAFv76/pages/2721541">Barracuda WAF REST API v3.2</a>. The connector collects web-firewall, access, audit, system, and network-firewall logs. Barracuda WAF-as-a-Service (WAAS) is not supported by this connector.</p>
+<p>Microsoft recommends this CCF connector instead of the deprecated legacy agent connector in this solution. It uses five custom tables and query alias parsers, not CommonSecurityLog or barracuda_CL. Migrate existing queries and alerts, verify ingestion, and then disable overlapping legacy collection to avoid duplicate data and costs.</p>
+<h2 id="tables-ingested">Tables Ingested</h2>
+<p>This connector ingests data into the following tables:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Table</th>
+  <th style="text-align:center">Transformations</th>
+  <th style="text-align:center">Ingestion API</th>
+  <th style="text-align:center">Lake-Only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../tables/barracudawafaccesslogs-cl.html"><code>BarracudaWAFAccessLogs_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/barracudawafauditlogs-cl.html"><code>BarracudaWAFAuditLogs_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/barracudawafnetworkfirewalllogs-cl.html"><code>BarracudaWAFNetworkFirewallLogs_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/barracudawafsystemlogs-cl.html"><code>BarracudaWAFSystemLogs_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../tables/barracudawafwebfirewalllogs-cl.html"><code>BarracudaWAFWebFirewallLogs_CL</code></a></td>
+  <td style="text-align:center">?</td>
+  <td style="text-align:center">✓</td>
+  <td style="text-align:center">?</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>Tip:</strong> Tables with Ingestion API support allow data ingestion via the <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Data Collector API</a>, which also enables custom transformations during ingestion.</p>
+</blockquote>
+<h2 id="permissions">Permissions</h2>
+<p><strong>Resource Provider Permissions:</strong></p>
+<ul>
+<li><strong>Workspace</strong> (Workspace): Read and Write permissions are required.</li>
+</ul>
+<p><strong>Custom Permissions:</strong></p>
+<ul>
+<li><strong>Barracuda WAF REST API Access</strong>: An active Barracuda WAF appliance with REST API enabled. The appliance must be reachable from Microsoft Sentinel's infrastructure. Ensure the configured HTTPS management/API port (default: 8443) is accessible. Refer to the <a href="https://documentation.campus.barracuda.com/wiki/spaces/BWAFv76/pages/2721541">Barracuda WAF REST API documentation</a> for details.</li>
+</ul>
+<h2 id="setup-instructions">Setup Instructions</h2>
+<blockquote>
+<p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
+</blockquote>
+<p><strong>1. Prepare your Barracuda WAF appliance</strong></p>
+<p>Enable REST API access and ensure the appliance is reachable from Microsoft Sentinel.
+This connector supports Barracuda WAF hardware and virtual appliances only, not Barracuda WAF-as-a-Service (WAAS). Use your appliance's HTTPS management hostname and port, not a Barracuda SSO portal or a protected application's address.
+Follow the <a href="https://documentation.campus.barracuda.com/wiki/spaces/BWAFv76/pages/2721541">Barracuda WAF REST API documentation</a> to enable API access and obtain the appliance URL and administrator credentials.</p>
+<p>Use an HTTPS base URL including a custom port when needed (for example, <code>https://waf.example.com:8443</code>). Do not include a URL path, query string, fragment, or trailing slash.</p>
+<p>The connector sends the username and password to <code>/restapi/v3.2/login</code> and uses the returned session token as the HTTP Basic username with an empty password to collect web-firewall, access, audit, system, and network-firewall logs. Use appliance administrator or appropriately permissioned role-based credentials, not your Barracuda SSO credentials.
+The appliance must use an HTTPS certificate signed by a trusted certificate authority. Self-signed certificates are not supported.
+Keep the Session Expiration Length on the appliance (BASIC &gt; Administration &gt; Web Interface Settings) at 20 minutes or more (the default is 20 minutes). The API session token expires after this period, and shorter values cause periodic gaps in collected logs.</p>
+<p><strong>2. Add and manage connections</strong></p>
+<p>Each instance collects all five log types from one Barracuda WAF appliance.
+Select <strong>Add new instance</strong>, enter a unique connection name, appliance URL, username, and password, then select <strong>Connect</strong>. Each instance appears as five log-type entries in the connection grid.</p>
+<p>If setup fails, check your credentials, appliance reachability, and certificate trust. After connecting, use the data-received chart and sample queries to verify ingestion.</p>
+<p><strong>3. Connections</strong></p>
+<p>Add an appliance or select connection entries to delete.
+<strong>Connector Management Interface</strong></p>
+<p>This section is an interactive interface in the Microsoft Sentinel portal that allows you to manage your data collectors.</p>
+<p>📊 <strong>View Existing Collectors</strong>: A management table displays all currently configured data collectors with the following information:</p>
+<ul>
+<li><strong>Connection name</strong></li>
+<li><strong>API endpoint</strong></li>
+<li><strong>Data type</strong></li>
+</ul>
+<p>➕ <strong>Add New Collector</strong>: Click the &quot;Add new collector&quot; button to configure a new data collector (see configuration form below).</p>
+<p>🔧 <strong>Manage Collectors</strong>: Use the actions menu to delete or modify existing collectors.</p>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration interface is only available when viewing the connector in the Microsoft Sentinel portal. You cannot configure data collectors through this static documentation.</p>
+</blockquote>
+<p><strong>Barracuda WAF connector</strong></p>
+<p><em>Add a Barracuda WAF appliance</em></p>
+<p>When you click the &quot;Add new instance&quot; button in the portal, a configuration form will open. You'll need to provide:</p>
+<p><em>Connection settings</em></p>
+<ul>
+<li><strong>Connection name</strong> (required): Enter a unique name for this connection</li>
+<li><strong>WAF appliance API Base URL</strong> (required): https://waf.example.com:8443</li>
+<li><strong>Username</strong> (required): Enter your WAF administrator username</li>
+<li><strong>Password</strong> (required): Enter your WAF administrator password</li>
+</ul>
+<blockquote>
+<p>💡 <strong>Portal-Only Feature</strong>: This configuration form is only available in the Microsoft Sentinel portal.</p>
+</blockquote>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="https://oshezaf.github.io/sentinelninja/index.html#asim">ASIM Schemas</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>
+
+</div>
+
+</body>
+</html>

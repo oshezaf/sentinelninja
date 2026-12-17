@@ -432,7 +432,7 @@ This table is ingested by the following connectors:
 | [CVE-2021-36934 usage detection](../content/github-only-cve-2021-36934-usage-detection-ab0afd3c-47fc-4a82-83ad-5c92528bdf08-7a7786df.md) | `AccountName != "system"`<br>`ProcessCommandLine contains "HKLM"` |
 | [Check for multiple signs of ransomware activity](../content/github-only-check-for-multiple-signs-of-ransomware-activity-3b0a6901-6149-4856-bc6e-149ca654bc8c-fd676ca9.md) | `ProcessCommandLine has "cl"`<br>`ProcessCommandLine has "config"`<br>`ProcessCommandLine has "delete"`<br>`ProcessCommandLine has "deletejournal"`<br>`ProcessCommandLine has "disabled"`<br>`ProcessCommandLine has "sc"`<br>`ProcessCommandLine has "shadowcopy delete"`<br>`ProcessCommandLine has "usn"`<br>`ProcessCommandLine has "wbadmin"`<br>`ProcessCommandLine has "wevtutil"`<br>`ProcessCommandLine has "wmic"` |
 | [Clearing of forensic evidence from event logs using wevtutil](../content/github-only-clearing-of-forensic-evidence-from-event-logs-using-wevtutil-4c086156-63ea-469c-bc85-c57e2ed4ac32-3c9fec5f.md) | `ProcessCommandLine has "CL"`<br>`ProcessCommandLine has "WEVTUTIL"` |
-| [ClickFix and FileFix execution correlated with RunMRU](../content/github-only-clickfix-and-filefix-execution-correlated-with-runmru-9a8236a5-f283-4482-ac97-1bd6fab5f4b2-642d4e75.md) | `ActionType == "RegistryValueSet"` |
+| [ClickFix and FileFix execution correlated with RunMRU](../content/github-only-clickfix-and-filefix-execution-correlated-with-runmru-9a8236a5-f283-4482-ac97-1bd6fab5f4b2-642d4e75.md) |  |
 | [Cloud Hopper](../content/github-only-cloud-hopper-8c54c0f3-fbd4-426b-8f58-363efbdc09fa-9b001260.md) | `ProcessCommandLine has ".vbs /shell"` |
 | [Crashing Applications](../content/github-only-crashing-applications-53b250f6-c684-4932-aca9-a06045a962d6-7eb5f0ac.md) |  |
 | [Create account](../content/github-only-create-account-ae177dc6-a3ba-474d-87a9-28ff7efb7b21-15687752.md) | `InitiatingProcessFileName == "net.exe"`<br>`ProcessCommandLine !contains "/add"`<br>`ProcessCommandLine !contains "/domain"` |
@@ -735,9 +735,9 @@ This table is ingested by the following connectors:
 |:-------|:-------|:--------|:-------------------|
 | [ASimProcessEventMicrosoft365D](../asim/asimprocesseventmicrosoft365d.md) | ProcessEvent | Microsoft 365 Defender for endpoint |  |
 
-## Selection Criteria Summary (199 criteria, 255 total references)
+## Selection Criteria Summary (198 criteria, 254 total references)
 
-References by type: 0 connectors, 255 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 254 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -831,7 +831,6 @@ References by type: 0 connectors, 255 content items, 0 ASIM parsers, 0 other par
 | `ProcessCommandLine has "DownloadFile"`<br>`ProcessCommandLine has "Invoke-Shellcode"`<br>`ProcessCommandLine has "Invoke-WebRequest"`<br>`ProcessCommandLine has "Net.WebClient"`<br>`ProcessCommandLine has "http:"` | - | 1 | - | - | **1** |
 | `ProcessCommandLine matchesregex "(.*)>(.*)"` | - | 1 | - | - | **1** |
 | `ProcessCommandLine contains "TVqQAAMAAAAEAAA"` | - | 1 | - | - | **1** |
-| `ActionType == "RegistryValueSet"` | - | 1 | - | - | **1** |
 | `ProcessCommandLine contains "payload"`<br>`ProcessCommandLine contains "targetip"`<br>`ProcessCommandLine contains "targetport"`<br>`ProcessCommandLine contains "verifybackdoor"` | - | 1 | - | - | **1** |
 | `InitiatingProcessCommandLine contains "WinHttpAutoProxySvc"`<br>`InitiatingProcessFileName == "svchost.exe"` | - | 1 | - | - | **1** |
 | `ProcessCommandLine contains "%temp%"` | - | 1 | - | - | **1** |
@@ -940,7 +939,7 @@ References by type: 0 connectors, 255 content items, 0 ASIM parsers, 0 other par
 | `InitiatingProcessCommandLine has "php-cgi.exe"`<br>`ProcessCommandLine has_all "curl -fsSL"` | - | 1 | - | - | **1** |
 | `InitiatingProcessFileName in "cmd.exe,powershell.exe"`<br>`InitiatingProcessParentFileName startswith "tomcat"`<br>`ProcessCommandLine has_any "cmd.exe"` | - | 1 | - | - | **1** |
 | `ProcessTokenElevation == "TokenElevationTypeFull"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **255** | **0** | **0** | **255** |
+| **Total** | **0** | **254** | **0** | **0** | **254** |
 
 ### AccountName
 
@@ -955,7 +954,6 @@ References by type: 0 connectors, 255 content items, 0 ASIM parsers, 0 other par
 | `!= ListeningConnectionCreated` | - | 1 | - | - | **1** |
 | `LogonSuccess` | - | 1 | - | - | **1** |
 | `InboundConnectionAccepted` | - | 1 | - | - | **1** |
-| `RegistryValueSet` | - | 1 | - | - | **1** |
 | `ProcessCreated` | - | 1 | - | - | **1** |
 
 ### FolderPath

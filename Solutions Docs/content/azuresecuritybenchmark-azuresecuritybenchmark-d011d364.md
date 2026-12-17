@@ -30,7 +30,7 @@ This content item queries data from the following tables:
 | Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
 |:------|:-------------|:---------------:|:-------------:|:---------:|
 | [`AADManagedIdentitySignInLogs`](../tables/aadmanagedidentitysigninlogs.md) |  | ✓ | ✗ | ✓ |
-| [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md) | `OperationName in "Add member to role,Add user,AzureFirewallIDSLog,NetworkSecurityGroupEvents,Reset user password,Update user"`<br>`OperationName contains "PIM"`<br>`OperationName contains "create"`<br>`OperationName contains "delete"`<br>`OperationName contains "lockbox"`<br>`OperationName contains "remove"`<br>`OperationName contains "update"` | ✓ | ✗ | ✓ |
+| [`AADNonInteractiveUserSignInLogs`](../tables/aadnoninteractiveusersigninlogs.md) |  | ✓ | ✗ | ✓ |
 | [`AADServicePrincipalSignInLogs`](../tables/aadserviceprincipalsigninlogs.md) |  | ✓ | ✗ | ✓ |
 | [`AADUserRiskEvents`](../tables/aaduserriskevents.md) |  | ✓ | ✗ | ✓ |
 | [`AuditLogs`](../tables/auditlogs.md) |  | ✓ | ✗ | ✓ |
@@ -49,7 +49,7 @@ This content item queries data from the following tables:
 | [`SecurityIncident`](../tables/securityincident.md) | `Severity == "High"`<br>`Title !contains "URL"`<br>`Title !contains "net"`<br>`Title !contains "normalization"`<br>`Title !contains "web"`<br>`Title contains "AAD"`<br>`Title contains "Account"`<br>`Title contains "Identity"`<br>`Title contains "Login"`<br>`Title contains "Sign"`<br>`Title contains "User"`<br>`Title contains "WAF"`<br>`Title contains "access"`<br>`Title contains "anti"`<br>`Title contains "app"`<br>`Title contains "auth"`<br>`Title contains "cert"`<br>`Title contains "certificate"`<br>`Title contains "cred"`<br>`Title contains "data"`<br>`Title contains "dns"`<br>`Title contains "dos"`<br>`Title contains "exploit"`<br>`Title contains "impersonate"`<br>`Title contains "inject"`<br>`Title contains "intrusion"`<br>`Title contains "key"`<br>`Title contains "mal"`<br>`Title contains "mining"`<br>`Title contains "password"`<br>`Title contains "program"`<br>`Title contains "secret"`<br>`Title contains "sensitive"`<br>`Title contains "service principal"`<br>`Title contains "tool"`<br>`Title contains "travel"`<br>`Title contains "virus"`<br>`Title contains "ware"`<br>`Title contains "worm"` | ✓ | ✗ | ✓ |
 | [`SecurityNestedRecommendation`](../tables/securitynestedrecommendation.md) | `RecommendationState == "Unhealthy"` | ✓ | ✗ | ✗ |
 | [`SecurityRegulatoryCompliance`](../tables/securityregulatorycompliance.md) | `ComplianceStandard == "Microsoft-cloud-security-benchmark"`<br>`State == "Failed"` | ✓ | ✗ | ✗ |
-| [`SigninLogs`](../tables/signinlogs.md) |  | ✓ | ✗ | ✓ |
+| [`SigninLogs`](../tables/signinlogs.md) | `OperationName in "Add member to role,Add user,AzureFirewallIDSLog,NetworkSecurityGroupEvents,Reset user password,Update user"`<br>`OperationName contains "PIM"`<br>`OperationName contains "create"`<br>`OperationName contains "delete"`<br>`OperationName contains "lockbox"`<br>`OperationName contains "remove"`<br>`OperationName contains "update"` | ✓ | ✗ | ✓ |
 
 ---
 

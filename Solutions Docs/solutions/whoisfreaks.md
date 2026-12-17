@@ -21,7 +21,7 @@
 | **First Published** | 2026-09-30 |
 | **Last Updated** | 2026-10-21 |
 | **Solution Folder** | [WhoisFreaks](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/WhoisFreaks) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/jfreakssoftwaresolutions1791285163467.azure-sentinel-solution-whoisfreaks) · Popularity: ⚪ Very Low (0%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/jfreakssoftwaresolutions1791285163467.azure-sentinel-solution-whoisfreaks) · Popularity: ⚪ Very Low (8%) |
 
 The [WhoisFreaks](https://whoisfreaks.com/) solution for Microsoft Sentinel ingests commercial threat intelligence and newly registered domain (NRD) feeds through the Codeless Connector Framework into custom Log Analytics tables for hunting, detection, and investigation.
 

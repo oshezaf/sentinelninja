@@ -1406,8 +1406,8 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 | `Facility == "local7"` | 1 | 6 | - | 1 | **8** |
 | `Computer == "datasource"`<br>`Facility == "local0"` | - | 6 | - | 1 | **7** |
 | `Facility == "user"`<br>`SyslogMessage has "AUOMS_EXECVE"` | - | 7 | - | - | **7** |
-| `SyslogMessage !has "response:"`<br>`SyslogMessage has_all "client"` | 2 | 2 | - | 2 | **6** |
 | `ProcessName == "ERAServer"` | 1 | 3 | - | 2 | **6** |
+| `SyslogMessage !has "response:"`<br>`SyslogMessage has_all "client"` | 2 | 2 | - | 2 | **6** |
 | `ProcessName == "gw-audit"` | - | 6 | - | - | **6** |
 | `Facility == "local7"`<br>`ProcessName == "GitLab-Application-Logs"` | - | 4 | - | 1 | **5** |
 | `ProcessName == "box_Firewall_Activity"` | 1 | 1 | - | 2 | **4** |
@@ -1415,24 +1415,24 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 | `CollectorHostName == "SAPLogServ"`<br>`SourceSystem == "HANADB"` | - | 4 | - | - | **4** |
 | `ProcessName has "sftp"`<br>`SyslogMessage has "bytes read"`<br>`SyslogMessage has "close"`<br>`SyslogMessage has "session opened for"` | - | 4 | - | - | **4** |
 | `SyslogMessage has_all "<Provider Name="` | - | - | 4 | - | **4** |
-| `SyslogMessage contains "AuditLog"`<br>`SyslogMessage contains "Device,"`<br>`SyslogMessage contains "DeviceControl"`<br>`SyslogMessage contains "ScriptControl"`<br>`SyslogMessage contains "Threat"` | 1 | - | - | 2 | **3** |
 | `Facility != "cron"` | 3 | - | - | - | **3** |
 | `ProcessName contains "Exabeam"` | 1 | - | - | 2 | **3** |
-| `ProcessName == "RT_FLOW"`<br>`ProcessName in "RT_IDS,sshd"`<br>`ProcessName !in "sshd,RT_IDS,RT_FLOW"` | 1 | - | - | 1 | **2** |
+| `SyslogMessage contains "AuditLog"`<br>`SyslogMessage contains "Device,"`<br>`SyslogMessage contains "DeviceControl"`<br>`SyslogMessage contains "ScriptControl"`<br>`SyslogMessage contains "Threat"` | 1 | - | - | 2 | **3** |
 | `SyslogMessage has_all "Alert"` | 1 | - | - | 1 | **2** |
 | `SyslogMessage contains "SYSTEM_MSG"`<br>`SyslogMessage contains "%LOG_LOCAL"` | 1 | - | - | 1 | **2** |
 | `ProcessName == "SyslogAlertForwarderNSP"` | 1 | - | - | 1 | **2** |
-| `SyslogMessage has "Stealthwatch"` | 1 | - | - | 1 | **2** |
 | `ProcessName == "openvpn"` | 1 | - | - | 1 | **2** |
+| `ProcessName == "RT_FLOW"`<br>`ProcessName in "RT_IDS,sshd"`<br>`ProcessName !in "sshd,RT_IDS,RT_FLOW"` | 1 | - | - | 1 | **2** |
+| `SyslogMessage has "Stealthwatch"` | 1 | - | - | 1 | **2** |
 | `Facility == "authpriv"`<br>`SyslogMessage has "authentication failure"`<br>`SyslogMessage has "uid=0"`<br>`SyslogMessage has "user unknown"` | - | 2 | - | - | **2** |
 | `ProcessName == "sshd"`<br>`SyslogMessage contains "Failed password for invalid user"` | - | 2 | - | - | **2** |
 | `ProcessName startswith "sshd"`<br>`SyslogMessage startswith "Accepted keyboard-interactive"`<br>`SyslogMessage startswith "Accepted password for"` | - | 2 | - | - | **2** |
 | `Facility in "auth,authpriv"` | - | 2 | - | - | **2** |
 | `SyslogMessage has_any "ALTER TABLE,CREATE TABLE,DROP TABLE,database modified,schema change"`<br>`SyslogMessage has_any "auditd stopped,logging stopped,rsyslog stopped,syslog stopped"`<br>`SyslogMessage has_any "change,config,edit,modified,updated"`<br>`SyslogMessage has_any "change,config,modified,registry,updated"`<br>`SyslogMessage has_any "checksum mismatch,file deleted,file modified,file tamper"` | - | 2 | - | - | **2** |
-| `CollectorHostName == "SAPLogServ"` | 1 | - | - | - | **1** |
-| `ProcessName == "sysmon"` | 1 | - | - | - | **1** |
-| `ProcessName == "gw-audit"`<br>`SyslogMessage contains "gw-audit[-]:"`<br>`SyslogMessage contains "portal portal[-]:"` | 1 | - | - | - | **1** |
 | `Facility == "local7"`<br>`ProcessName in "GitLab-Access-Logs,GitLab-Application-Logs,GitLab-Audit-Logs"`<br>`SyslogMessage contains "HTTP"`<br>`SyslogMessage has_any "DELETE,GET,PATCH,POST,PUT"` | 1 | - | - | - | **1** |
+| `ProcessName == "sysmon"` | 1 | - | - | - | **1** |
+| `CollectorHostName == "SAPLogServ"` | 1 | - | - | - | **1** |
+| `ProcessName == "gw-audit"`<br>`SyslogMessage contains "gw-audit[-]:"`<br>`SyslogMessage contains "portal portal[-]:"` | 1 | - | - | - | **1** |
 | `SyslogMessage contains "found an infected file"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "Ransomware incident detected"` | - | 1 | - | - | **1** |
 | `SyslogMessage contains "Ransom Protect mechanism blocked"` | - | 1 | - | - | **1** |
@@ -1513,8 +1513,8 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 |  | `contains squid` | - | 10 | - | - | **10** |
 |  | `SymantecServer` | 1 | 6 | - | 1 | **8** |
 | `local5` |  | 1 | 6 | - | 1 | **8** |
-|  | `gw-audit` | 1 | 7 | - | - | **8** |
 | `local7` |  | 1 | 6 | - | 1 | **8** |
+|  | `gw-audit` | 1 | 7 | - | - | **8** |
 | `user` |  | - | 8 | - | - | **8** |
 |  | `ERAServer` | 1 | 3 | - | 2 | **6** |
 | `local7` | `GitLab-Application-Logs` | 1 | 4 | - | 1 | **6** |
@@ -1526,14 +1526,14 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 |  | `contains Exabeam` | 1 | - | - | 2 | **3** |
 | `auth` |  | - | 3 | - | - | **3** |
 |  | `startswith sshd` | - | 3 | - | - | **3** |
+| `local7` | `GitLab-Access-Logs` | 1 | - | - | 1 | **2** |
+|  | `SyslogAlertForwarderNSP` | 1 | - | - | 1 | **2** |
+|  | `openvpn` | 1 | - | - | 1 | **2** |
 |  | `RT_FLOW` | 1 | - | - | 1 | **2** |
 |  | `RT_IDS` | 1 | - | - | 1 | **2** |
 |  | `!= sshd` | 1 | - | - | 1 | **2** |
 |  | `!= RT_IDS` | 1 | - | - | 1 | **2** |
 |  | `!= RT_FLOW` | 1 | - | - | 1 | **2** |
-| `local7` | `GitLab-Access-Logs` | 1 | - | - | 1 | **2** |
-|  | `SyslogAlertForwarderNSP` | 1 | - | - | 1 | **2** |
-|  | `openvpn` | 1 | - | - | 1 | **2** |
 | `contains auth` | `!= sudo` | - | 2 | - | - | **2** |
 |  | `sudo` | - | 1 | 1 | - | **2** |
 |  | `sysmon` | 1 | - | - | - | **1** |
@@ -1622,14 +1622,14 @@ References by type: 29 connectors, 400 content items, 22 ASIM parsers, 58 other 
 | `startswith Accepted password for` | - | 3 | - | - | **3** |
 | `has predefined_alarm_id` | - | 2 | - | 1 | **3** |
 | `has_all Alert` | 1 | - | - | 1 | **2** |
-| `contains SYSTEM_MSG` | 1 | - | - | 1 | **2** |
-| `contains %LOG_LOCAL` | 1 | - | - | 1 | **2** |
 | `contains HTTP` | 1 | - | - | 1 | **2** |
 | `has_any DELETE` | 1 | - | - | 1 | **2** |
 | `has_any GET` | 1 | - | - | 1 | **2** |
 | `has_any PATCH` | 1 | - | - | 1 | **2** |
 | `has_any POST` | 1 | - | - | 1 | **2** |
 | `has_any PUT` | 1 | - | - | 1 | **2** |
+| `contains SYSTEM_MSG` | 1 | - | - | 1 | **2** |
+| `contains %LOG_LOCAL` | 1 | - | - | 1 | **2** |
 | `has Stealthwatch` | 1 | - | - | 1 | **2** |
 | `has authentication failure` | - | 2 | - | - | **2** |
 | `has uid=0` | - | 2 | - | - | **2** |

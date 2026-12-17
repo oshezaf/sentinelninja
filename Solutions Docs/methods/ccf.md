@@ -18,8 +18,8 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 
 | Metric | Count |
 |:-------|------:|
-| Total Connectors | **274** |
-| Active | 233 |
+| Total Connectors | **275** |
+| Active | 234 |
 | Deprecated 🚫 | 5 |
 | Unpublished ⚠️ | 36 |
 
@@ -57,6 +57,7 @@ The Codeless Connector Framework (CCF) enables creating data connectors using a 
 | [AWS S3 Server Access Logs (via Codeless Connector Framework)](../connectors/awss3serveraccesslogsdefinition.md) ➕ | Microsoft | 1 | [AWS_AccessLogs](../solutions/aws-accesslogs.md) |
 | [AWS Security Hub Findings (via Codeless Connector Framework)](../connectors/awssecurityhubfindingsccpdefinition.md) ➕ | Microsoft | 1 | [AWS Security Hub](../solutions/aws-security-hub.md) |
 | [Azure DevOps Audit Logs (via Codeless Connector Framework)](../connectors/azuredevopsauditlogs.md) | Microsoft | 1 | [AzureDevOpsAuditing](../solutions/azuredevopsauditing.md) |
+| [Barracuda Web Application Firewall (WAF) (via Codeless Connector Framework)](../connectors/barracudawafccfconnector.md) | Microsoft | 5 | [Barracuda WAF](../solutions/barracuda-waf.md) |
 | [BigID DSPM connector](../connectors/bigiddspmcasesconnectordefinition.md) | BigID | 3 | [BigID](../solutions/bigid.md) |
 | [BitSight Security Events (via Codeless Connector Framework)](../connectors/bitsighteventsconnector.md) | Microsoft | 3 | [BitSight](../solutions/bitsight.md) |
 | [BitSight Security Statistics (via Codeless Connector Framework)](../connectors/bitsightstatisticsconnector.md) | Microsoft | 8 | [BitSight](../solutions/bitsight.md) |

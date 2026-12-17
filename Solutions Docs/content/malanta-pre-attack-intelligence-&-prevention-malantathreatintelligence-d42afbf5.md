@@ -36,7 +36,7 @@ This content item queries data from the following tables:
 | [`SecurityIncident`](../tables/securityincident.md) | `Classification in "BenignPositive,FalsePositive,TruePositive"`<br>`Classification has "IOC"`<br>`Classification has "IOPA"`<br>`Title !has "not blocked within"`<br>`Title !startswith "Malanta feed:"`<br>`Title has "Malanta"`<br>`Title startswith "Malanta"` | ✓ | ✗ | ✓ |
 | [`ThreatIntelIndicators`](../tables/threatintelindicators.md) |  | ✓ | ✓ | ✗ |
 | [`ThreatIntelObjects`](../tables/threatintelobjects.md) |  | ✓ | ✓ | ✗ |
-| [`Usage`](../tables/usage.md) | `DataType in "ThreatIntelIndicators,ThreatIntelObjects"` | ✗ | ✗ | ✗ |
+| [`Usage`](../tables/usage.md) |  | ✗ | ✗ | ✗ |
 
 ---
 

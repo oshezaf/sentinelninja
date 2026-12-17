@@ -17,9 +17,9 @@ The collection method for these connectors could not be automatically determined
 | Metric | Count |
 |:-------|------:|
 | Total Connectors | **13** |
-| Active | 12 |
+| Active | 13 |
 | Deprecated 🚫 | 0 |
-| Unpublished ⚠️ | 1 |
+| Unpublished ⚠️ | 0 |
 
 ## Connectors Using This Method
 
@@ -29,7 +29,7 @@ The collection method for these connectors could not be automatically determined
 |:----------|:----------|:------:|:---------|
 | [Agent 365](../connectors/a365.md) | Microsoft | ? | [Agent 365](../solutions/agent-365.md) |
 | [Azure Resource Graph](../connectors/azureresourcegraph.md) | Microsoft | ? | [Azure Resource Graph](../solutions/azure-resource-graph.md) |
-| [DugganUSA Threat Intelligence (via TAXII)](../connectors/dugganusathreatintelligence.md) ⚠️ | DugganUSA | 1 | [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
+| [DugganUSA Threat Intelligence (via TAXII)](../connectors/dugganusathreatintelligence.md) | DugganUSA | 1 | [DugganUSA Threat Intelligence](../solutions/dugganusa-threat-intelligence.md) |
 | [Google Security Command Center](../connectors/googlesccdefinition.md) ➕ | Microsoft | 1 | [Google Cloud Platform Security Command Center](../solutions/google-cloud-platform-security-command-center.md) |
 | [Microsoft Agent Identities](../connectors/entranhiassets.md) | Microsoft | ? | [Agent 365](../solutions/agent-365.md) |
 | [Microsoft Defender for Cloud Apps](../connectors/microsoftcloudappsecurity.md) | Microsoft | 1 | [Microsoft Defender for Cloud Apps](../solutions/microsoft-defender-for-cloud-apps.md) |
@@ -42,8 +42,6 @@ The collection method for these connectors could not be automatically determined
 | [Threat Intelligence Upload API (Preview)](../connectors/threatintelligenceuploadindicatorsapi.md) | Microsoft | 2 | [Threat Intelligence (NEW)](../solutions/threat-intelligence-new.md) |
 
 ---
-
-> ⚠️ **Unpublished:** This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.
 
 ---
 

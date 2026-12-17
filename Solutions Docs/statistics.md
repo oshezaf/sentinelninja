@@ -40,26 +40,26 @@ This page provides comprehensive statistics across all Microsoft Sentinel soluti
 
 | Metric | Total | Published | Unpublished ⚠️ |
 |:-------|------:|----------:|------------:|
-| Solutions | **605** | 516 | 89 |
-| With Connectors | **420** | 353 | 67 |
-| With Content | **487** | 422 | 65 |
+| Solutions | **605** | 517 | 88 |
+| With Connectors | **420** | 354 | 66 |
+| With Content | **488** | 424 | 64 |
 
 ### Support Ownership
 
 | Support Tier | Total | Published | Unpublished ⚠️ |
 |:-------------|------:|----------:|------------:|
 | Microsoft | **254** | 243 | 11 |
-| Partner | **323** | 259 | 64 |
-| Community | **18** | 11 | 7 |
+| Partner | **322** | 259 | 63 |
+| Community | **19** | 12 | 7 |
 | Unknown | **10** | 3 | 7 |
-| **Total** | **605** | **516** | **89** |
+| **Total** | **605** | **517** | **88** |
 
 ### Other Metrics
 
 | Metric | Count |
 |:-------|------:|
-| Unique Connectors | 609 |
-| Tables Used | 1321 |
+| Unique Connectors | 610 |
+| Tables Used | 1326 |
 
 ## Connectors
 
@@ -69,25 +69,25 @@ This page provides comprehensive statistics across all Microsoft Sentinel soluti
 
 | Metric | Total | Active | Deprecated 🚫 | Unpublished ⚠️ |
 |:-------|------:|-------:|-----------:|------------:|
-| In Solutions | **609** | 494 | 51 | 64 |
+| In Solutions | **610** | 496 | 51 | 63 |
 | Discovered 🔍 | **144** | 0 | 113 | 31 |
-| **Total** | **753** | **494** | **164** | **95** |
+| **Total** | **754** | **496** | **164** | **94** |
 
 ### Support Ownership
 
 | Support Tier | Total | Active | Deprecated 🚫 | Unpublished ⚠️ |
 |:-------------|------:|-------:|-----------:|------------:|
 | Microsoft | **281** | 171 | 97 | 13 |
-| Partner | **439** | 308 | 59 | 72 |
-| Community | **29** | 13 | 8 | 8 |
+| Partner | **438** | 309 | 58 | 71 |
+| Community | **31** | 14 | 9 | 8 |
 | Unknown | **4** | 2 | 0 | 2 |
-| **Total** | **753** | **494** | **164** | **95** |
+| **Total** | **754** | **496** | **164** | **94** |
 
 ### Collection Methods
 
 | Collection Method | Total | Active | Deprecated 🚫 | Unpublished ⚠️ |
 |:-----------------|------:|-------:|-----------:|------------:|
-| [CCF](methods/ccf.md) | **274** | 233 | 5 | 36 |
+| [CCF](methods/ccf.md) | **275** | 234 | 5 | 36 |
 | [AMA](methods/ama.md) | **169** | 37 | 122 | 10 |
 | [Azure Function](methods/azure-function.md) | **131** | 75 | 34 | 22 |
 | [CCF Push](methods/ccf-push.md) | **63** | 57 | 0 | 6 |
@@ -95,12 +95,12 @@ This page provides comprehensive statistics across all Microsoft Sentinel soluti
 | [Azure Diagnostics](methods/azure-diagnostics.md) | **18** | 17 | 0 | 1 |
 | [Native](methods/native.md) | **17** | 15 | 1 | 1 |
 | [Azure Function (TI Upload API)](methods/azure-function-ti-upload-api.md) | **15** | 12 | 1 | 2 |
-| [Unknown](methods/unknown.md) | **13** | 12 | 0 | 1 |
+| [Unknown](methods/unknown.md) | **13** | 13 | 0 | 0 |
 | [Unknown (Custom Log)](methods/unknown-custom-log.md) | **2** | 2 | 0 | 0 |
 | [Defender](methods/defender.md) | **1** | 1 | 0 | 0 |
 | [Azure Function (TI Upload API)\|Unknown](methods/azure-function-ti-upload-api-unknown.md) | **1** | 1 | 0 | 0 |
 | [MMA](methods/mma.md) | **1** | 1 | 0 | 0 |
-| **Total** | **753** | **494** | **164** | **95** |
+| **Total** | **754** | **496** | **164** | **94** |
 
 ### Collection Methods by Support Tier
 
@@ -108,31 +108,31 @@ Each cell shows: Active / Deprecated / Unpublished / **Total**
 
 | Collection Method | Microsoft | Partner | Community | Unknown |
 |:-----------------|:---------:|:---------:|:---------:|:---------:|
-| [CCF](methods/ccf.md) | 87 / 1 / 5 / **93** | 146 / 4 / 25 / **175** | 0 / 0 / 6 / **6** | - |
-| [AMA](methods/ama.md) | 16 / 73 / 2 / **91** | 17 / 41 / 6 / **64** | 4 / 8 / 0 / **12** | 0 / 0 / 2 / **2** |
+| [CCF](methods/ccf.md) | 87 / 1 / 5 / **93** | 146 / 4 / 25 / **175** | 1 / 0 / 6 / **7** | - |
+| [AMA](methods/ama.md) | 16 / 73 / 2 / **91** | 17 / 40 / 6 / **63** | 4 / 9 / 0 / **13** | 0 / 0 / 2 / **2** |
 | [Azure Function](methods/azure-function.md) | 14 / 22 / 2 / **38** | 60 / 12 / 19 / **91** | 1 / 0 / 1 / **2** | - |
 | [CCF Push](methods/ccf-push.md) | 4 / 0 / 0 / **4** | 50 / 0 / 6 / **56** | 3 / 0 / 0 / **3** | - |
 | [REST Pull API](methods/rest-pull-api.md) | 3 / 0 / 3 / **6** | 22 / 1 / 13 / **36** | 4 / 0 / 0 / **4** | 2 / 0 / 0 / **2** |
 | [Azure Diagnostics](methods/azure-diagnostics.md) | 17 / 0 / 0 / **17** | - | 0 / 0 / 1 / **1** | - |
 | [Native](methods/native.md) | 15 / 1 / 1 / **17** | - | - | - |
 | [Azure Function (TI Upload API)](methods/azure-function-ti-upload-api.md) | 1 / 0 / 0 / **1** | 10 / 1 / 2 / **13** | 1 / 0 / 0 / **1** | - |
-| [Unknown](methods/unknown.md) | 12 / 0 / 0 / **12** | 0 / 0 / 1 / **1** | - | - |
+| [Unknown](methods/unknown.md) | 12 / 0 / 0 / **12** | 1 / 0 / 0 / **1** | - | - |
 | [Unknown (Custom Log)](methods/unknown-custom-log.md) | - | 2 / 0 / 0 / **2** | - | - |
 | [Defender](methods/defender.md) | 1 / 0 / 0 / **1** | - | - | - |
 | [Azure Function (TI Upload API)\|Unknown](methods/azure-function-ti-upload-api-unknown.md) | - | 1 / 0 / 0 / **1** | - | - |
 | [MMA](methods/mma.md) | 1 / 0 / 0 / **1** | - | - | - |
-| **Total** | 171 / 97 / 13 / **281** | 308 / 59 / 72 / **439** | 13 / 8 / 8 / **29** | 2 / 0 / 2 / **4** |
+| **Total** | 171 / 97 / 13 / **281** | 309 / 58 / 71 / **438** | 14 / 9 / 8 / **31** | 2 / 0 / 2 / **4** |
 
 ### CCF Capabilities
 
 | Metric | Count |
 |:-------|------:|
-| CCF Connectors (polling) | 274 |
+| CCF Connectors (polling) | 275 |
 | CCF Push Connectors | 63 |
 | CCF Legacy Connectors | 0 |
-| **Total CCF** | **337** |
-| With config file | 309 |
-| With capabilities detected | 322 |
+| **Total CCF** | **338** |
+| With config file | 310 |
+| With capabilities detected | 323 |
 
 **Connector Kind** (non-default kinds; REST Pull API polling is the default):
 
@@ -147,6 +147,7 @@ Each cell shows: Active / Deprecated / Unpublished / **Total**
 | CiscoDuo | 3 |
 | AliCloudSlsV1 | 2 |
 | EdgeGrid | 1 |
+| BarracudaWAF | 1 |
 | None | 1 |
 | OCI | 1 |
 | Oracle | 1 |
@@ -161,13 +162,13 @@ Each cell shows: Active / Deprecated / Unpublished / **Total**
 | JwtToken | 28 |
 | Basic | 20 |
 | ServicePrincipal | 5 |
-| *(none detected)* | 104 |
+| *(none detected)* | 105 |
 
 **Request Features:**
 
 | Feature | Count |
 |:--------|------:|
-| Paging | 176 |
+| Paging | 177 |
 | POST | 37 |
 | Nested | 22 |
 | MvExpand | 2 |
@@ -232,7 +233,7 @@ Connectors that use at least one Custom Log V1 table (identified by type-suffixe
 
 ### Overview
 
-**2542 tables** documented across all discovery sources. **2363 tables** have schema information.
+**2547 tables** documented across all discovery sources. **2368 tables** have schema information.
 
 ### Discovery Sources
 
@@ -240,15 +241,15 @@ Each table is assigned a single discovery source ("Discovered Via") by priority:
 
 | Discovery Source | Discovered Via | Total |
 |:-----------------|---------------:|------:|
-| Connector | 1321 | 1321 |
+| Connector | 1326 | 1326 |
 | Content | 297 | 1027 |
 | [Azure Monitor Tables Reference](https://learn.microsoft.com/azure/azure-monitor/reference/tables/tables-resourcetype) | 702 | 919 |
 | [Defender XDR Advanced Hunting Schema](https://learn.microsoft.com/defender-xdr/advanced-hunting-schema-tables) | 16 | 64 |
 | [Sentinel Tables and Connectors Reference](https://learn.microsoft.com/azure/sentinel/data-connectors-reference) | 23 | 540 |
 | [Azure Monitor Logs Table Feature Support](https://learn.microsoft.com/azure/azure-monitor/reference/tables-features) | 0 | 919 |
 | [Azure Monitor Logs Ingestion API](https://learn.microsoft.com/azure/azure-monitor/reference/tables-features) | 0 | 104 |
-| Schema | 183 | 2363 |
-| **Total** | **2542** | |
+| Schema | 183 | 2368 |
+| **Total** | **2547** | |
 
 *21 tables are available in Defender XDR but not in Azure Monitor Log Analytics.*
 
@@ -261,12 +262,12 @@ Tables with schema information, by schema source. A single table may have schema
 | Azure Monitor docs | 940 |
 | DCR | 34 |
 | KQL validation | 1114 |
-| Connector definition | 275 |
-| **Total unique tables with schema** | **2363** |
+| Connector definition | 280 |
+| **Total unique tables with schema** | **2368** |
 
 ### Custom Log V1 (CLv1) 🔶
 
-**364** of 2542 tables are Custom Log V1 tables, identified by type-suffixed columns or `_CL` suffix with compatible collection method.
+**364** of 2547 tables are Custom Log V1 tables, identified by type-suffixed columns or `_CL` suffix with compatible collection method.
 
 **By Table Category:**
 
@@ -284,19 +285,19 @@ Tables with schema information, by schema source. A single table may have schema
 
 | Metric | Total | 📦 In Solution | 📦 Discovered | 📦 Unpublished | 📄 Standalone | 🔗 GitHub Only |
 |:-------|------:|---------------:|--------------:|---------------:|--------------:|---------------:|
-| **Content Items** | **8,886** | 6,889 | 137 | 454 | 558 | 1,302 |
+| **Content Items** | **8,891** | 6,894 | 137 | 440 | 558 | 1,302 |
 
 ### Content Items by Type
 
 | Type | Total | 📦 In Solution | 📦 Discovered | 📦 Unpublished | 📄 Standalone | 🔗 GitHub Only |
 |:-----|------:|---------------:|--------------:|---------------:|--------------:|---------------:|
-| Analytic Rules | 2,622 | 2,422 | 23 | 202 | 165 | 12 |
+| Analytic Rules | 2,622 | 2,422 | 23 | 197 | 165 | 12 |
 | ISOC Customer Detections | 917 | 917 | 0 | 0 | 0 | 0 |
-| Hunting Queries | 2,777 | 1,454 | 23 | 90 | 195 | 1,105 |
+| Hunting Queries | 2,777 | 1,454 | 23 | 82 | 195 | 1,105 |
 | Playbooks | 1,029 | 749 | 52 | 67 | 191 | 37 |
-| Workbooks | 592 | 437 | 13 | 48 | 0 | 142 |
+| Workbooks | 592 | 437 | 13 | 47 | 0 | 142 |
 | ISOC Workbooks | 126 | 125 | 1 | 0 | 0 | 0 |
-| Parsers* | 730 | 705 | 25 | 39 | 0 | 0 |
+| Parsers* | 735 | 710 | 25 | 39 | 0 | 0 |
 | Watchlists | 66 | 60 | 0 | 8 | 0 | 6 |
 | Summary Rules | 27 | 20 | 0 | 0 | 7 | 0 |
 
@@ -349,10 +350,10 @@ Connectors and built-in actions referenced by playbooks. Managed/custom rows com
 | Category | Count |
 |:---------|------:|
 | Legacy Parsers | 36 |
-| Solution Parsers (in Solution JSON) | 706 |
+| Solution Parsers (in Solution JSON) | 711 |
 | Discovered Parsers 🔍 | 27 |
-| **Total Parsers** | **769** |
-| Solutions with Parsers | 194 |
+| **Total Parsers** | **774** |
+| Solutions with Parsers | 195 |
 
 ## ASIM Parsers
 

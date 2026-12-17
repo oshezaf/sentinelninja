@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BarracudaWAFWebFirewallLogsCL &mdash; Solutions Analyzer</title>
+<link rel="stylesheet" href="../../css/page.css">
+<link href="https://cdn.datatables.net/1.13.8/css/dataTables.bootstrap5.min.css" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+</head>
+<body>
+<nav class="navbar">
+    <a href="../../index.html#tables" class="navbar-brand" style="text-decoration:none;color:inherit">Microsoft Sentinel &mdash; Solutions Analyzer</a>
+    <div class="navbar-nav-links">
+        <a href="../../index.html#asim" class="nav-doc-link" title="ASIM fields and parsers">ASIM</a>
+    </div>
+</nav>
+<div class="doc-content">
+<h1 id="barracudawafwebfirewalllogs_cl">BarracudaWAFWebFirewallLogs_CL</h1>
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="https://oshezaf.github.io/sentinelninja/index.html#asim">ASIM Schemas</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#tables">Back to Tables Index</a></p>
+<hr />
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Attribute</th>
+  <th style="text-align:left">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Ingestion API Supported</strong></td>
+  <td style="text-align:left">✓ Yes</td>
+</tr>
+</tbody>
+</table>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#schema">Schema</a></li>
+<li><a href="#schema-references">Schema References</a></li>
+<li><a href="#solutions">Solutions</a></li>
+<li><a href="#connectors">Connectors</a></li>
+<li><a href="#parsers-using-this-table">Parsers</a></li>
+</ul>
+<h2 id="schema">Schema (34 columns)</h2>
+<p><strong>Source:</strong> <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Barracuda%20WAF%5CData%20Connectors%5CBarracudaWAFCCF/table_BarracudaWAFWebFirewallLogs.json">Connector definition</a></p>
+<table id="schema-table">
+<thead>
+<tr>
+  <th style="text-align:left">Column Name</th>
+  <th style="text-align:left">Type</th>
+  <th style="text-align:left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Action</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Action taken by the WAF (LOG, DENY, etc.)</td>
+</tr>
+<tr>
+  <td style="text-align:left">Attack</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Attack name/type detected</td>
+</tr>
+<tr>
+  <td style="text-align:left">AttackCategory</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Category of the attack (e.g., SQL Injection)</td>
+</tr>
+<tr>
+  <td style="text-align:left">AttackDetail</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Detailed description of the attack</td>
+</tr>
+<tr>
+  <td style="text-align:left">AuthenticatedUser</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Authenticated user name if applicable</td>
+</tr>
+<tr>
+  <td style="text-align:left">ClientFingerprint</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Client fingerprint identifier</td>
+</tr>
+<tr>
+  <td style="text-align:left">ClientIp</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Source IP address of the client</td>
+</tr>
+<tr>
+  <td style="text-align:left">ClientPort</td>
+  <td style="text-align:left">long</td>
+  <td style="text-align:left">Source port of the client</td>
+</tr>
+<tr>
+  <td style="text-align:left">ClientRiskScore</td>
+  <td style="text-align:left">long</td>
+  <td style="text-align:left">Cumulative client risk score</td>
+</tr>
+<tr>
+  <td style="text-align:left">ClientType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Client type classification</td>
+</tr>
+<tr>
+  <td style="text-align:left">CountryCode</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">GeoIP country code of client</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventDate</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Date of the event (YYYY-MM-DD)</td>
+</tr>
+<tr>
+  <td style="text-align:left">EventTime</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Time of the event (HH:mm:ss.ff)</td>
+</tr>
+<tr>
+  <td style="text-align:left">FollowUpAction</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Follow-up action taken</td>
+</tr>
+<tr>
+  <td style="text-align:left">Host</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Target host header</td>
+</tr>
+<tr>
+  <td style="text-align:left">HttpMethod</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">HTTP method (GET, POST, etc.)</td>
+</tr>
+<tr>
+  <td style="text-align:left">LogId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Unique log entry identifier</td>
+</tr>
+<tr>
+  <td style="text-align:left">Protocol</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Protocol (HTTP or HTTPS)</td>
+</tr>
+<tr>
+  <td style="text-align:left">ProxyIp</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Proxy IP address</td>
+</tr>
+<tr>
+  <td style="text-align:left">ProxyPort</td>
+  <td style="text-align:left">long</td>
+  <td style="text-align:left">Proxy port number</td>
+</tr>
+<tr>
+  <td style="text-align:left">QueryString</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">URL query string</td>
+</tr>
+<tr>
+  <td style="text-align:left">Referer</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">HTTP Referer header</td>
+</tr>
+<tr>
+  <td style="text-align:left">RiskScore</td>
+  <td style="text-align:left">long</td>
+  <td style="text-align:left">Risk score assigned to the event</td>
+</tr>
+<tr>
+  <td style="text-align:left">Rule</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Rule that matched</td>
+</tr>
+<tr>
+  <td style="text-align:left">RuleType</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Type of rule that matched</td>
+</tr>
+<tr>
+  <td style="text-align:left">ServiceAppId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">WAF service application/rule ID</td>
+</tr>
+<tr>
+  <td style="text-align:left">ServiceIp</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">WAF service IP address</td>
+</tr>
+<tr>
+  <td style="text-align:left">ServiceName</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">WAF service that received the request</td>
+</tr>
+<tr>
+  <td style="text-align:left">ServicePort</td>
+  <td style="text-align:left">long</td>
+  <td style="text-align:left">WAF service port</td>
+</tr>
+<tr>
+  <td style="text-align:left">SessionId</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Session identifier</td>
+</tr>
+<tr>
+  <td style="text-align:left">Severity</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Severity level (Alert, Warning, etc.)</td>
+</tr>
+<tr>
+  <td style="text-align:left">TimeGenerated</td>
+  <td style="text-align:left">datetime</td>
+  <td style="text-align:left">UTC event timestamp derived from the appliance event date, time, and log identifier.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Url</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Requested URL path</td>
+</tr>
+<tr>
+  <td style="text-align:left">UserAgent</td>
+  <td style="text-align:left">string</td>
+  <td style="text-align:left">Client User-Agent header</td>
+</tr>
+</tbody>
+</table>
+<h2 id="schema-references">Schema References</h2>
+<p>Official Microsoft Learn documentation for field/column information:</p>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference">Data Source Schema Reference</a></li>
+</ul>
+<h2 id="solutions">Solutions (1)</h2>
+<p>This table is used by the following solutions:</p>
+<ul>
+<li><a href="../solutions/barracuda-waf.html">Barracuda WAF</a></li>
+</ul>
+<h2 id="connectors">Connectors (1)</h2>
+<p>This table is ingested by the following connectors:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Connector</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../connectors/barracudawafccfconnector.html">Barracuda Web Application Firewall (WAF) (via Codeless Connector Framework)</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="parsers-using-this-table">Parsers Using This Table (1)</h2>
+<h3 id="other-parsers">Other Parsers (1)</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Parser</th>
+  <th style="text-align:left">Solution</th>
+  <th style="text-align:left">Selection Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../parsers/barracudawafwebfirewalllogs.html">BarracudaWAFWebFirewallLogs</a></td>
+  <td style="text-align:left"><a href="../solutions/barracuda-waf.html">Barracuda WAF</a></td>
+  <td style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="https://oshezaf.github.io/sentinelninja/index.html#asim">ASIM Schemas</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
+<p>↑ <a href="../../index.html#tables">Back to Tables Index</a></p>
+
+</div>
+<script>
+$(function() {
+    var t = $('#schema-table');
+    if (!t.length) return;
+    // Add filter row to thead
+    var hdr = t.find('thead');
+    var cols = hdr.find('tr:first th').length;
+    var fr = $('<tr class="filters"></tr>');
+    for (var i = 0; i < cols; i++) fr.append('<th><input type="text" placeholder="Filter…"></th>');
+    hdr.append(fr);
+    // Init DataTable
+    var dt = t.DataTable({
+        paging: false,
+        info: true,
+        orderCellsTop: true,
+        dom: 'frti',
+    });
+    // Per-column filter
+    hdr.find('tr.filters input').each(function(i) {
+        $(this).on('keyup change', function() {
+            dt.column(i).search(this.value).draw();
+        });
+    });
+});
+</script>
+</body>
+</html>

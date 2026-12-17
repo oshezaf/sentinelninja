@@ -19,7 +19,7 @@
 | **First Published** | 2022-07-12 |
 | **Last Updated** | 2026-12-14 |
 | **Solution Folder** | [Mulesoft](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Mulesoft) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-mulesoft) · Popularity: 🟡 Low (47%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-mulesoft) · Popularity: 🔵 Medium (55%) |
 
 The [MuleSoft Cloudhub](https://www.mulesoft.com/platform/saas/cloudhub-ipaas-cloud-based-integration) solution ingests CloudHub data into Microsoft Sentinel. Its Alerts CCF connector uses Connected App OAuth2 for CloudHub 1.0 or 2.0 to collect alert configuration snapshots using the corresponding API. The separate Logs CCF connector receives application logs from a customer-configured, Azure Monitor-compatible sender. A legacy Azure Function connector is also included.
 

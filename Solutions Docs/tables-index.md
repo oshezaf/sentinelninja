@@ -6,7 +6,7 @@ Tables in Microsoft Sentinel store the security data ingested by data connectors
 
 ---
 
-**2542 tables** documented (1321 ingested by connectors, 297 referenced by content only). See [📊 Statistics](statistics.md) for detailed breakdowns.
+**2547 tables** documented (1326 ingested by connectors, 297 referenced by content only). See [📊 Statistics](statistics.md) for detailed breakdowns.
 
 The **Discovered Via** column shows how each table was identified. When a table appears in multiple sources, the highest-priority source is shown:
 
@@ -451,6 +451,11 @@ Browse tables alphabetically:
 |-------|:---------------|:---------:|:----------:|:--------|
 | [Barracuda_CL](tables/barracuda-cl.md) 🔶 | Connector | [1](tables/barracuda-cl.md) | [1](tables/barracuda-cl.md) | - |
 | [barracuda_CL](tables/barracuda-cl.md) 📖 🔶 | Connector | [1](tables/barracuda-cl.md) | [1](tables/barracuda-cl.md) | - |
+| [BarracudaWAFAccessLogs_CL](tables/barracudawafaccesslogs-cl.md) 📖 | Connector | [1](tables/barracudawafaccesslogs-cl.md) | [1](tables/barracudawafaccesslogs-cl.md) | - |
+| [BarracudaWAFAuditLogs_CL](tables/barracudawafauditlogs-cl.md) 📖 | Connector | [1](tables/barracudawafauditlogs-cl.md) | [1](tables/barracudawafauditlogs-cl.md) | - |
+| [BarracudaWAFNetworkFirewallLogs_CL](tables/barracudawafnetworkfirewalllogs-cl.md) 📖 | Connector | [1](tables/barracudawafnetworkfirewalllogs-cl.md) | [1](tables/barracudawafnetworkfirewalllogs-cl.md) | - |
+| [BarracudaWAFSystemLogs_CL](tables/barracudawafsystemlogs-cl.md) 📖 | Connector | [1](tables/barracudawafsystemlogs-cl.md) | [1](tables/barracudawafsystemlogs-cl.md) | - |
+| [BarracudaWAFWebFirewallLogs_CL](tables/barracudawafwebfirewalllogs-cl.md) 📖 | Connector | [1](tables/barracudawafwebfirewalllogs-cl.md) | [1](tables/barracudawafwebfirewalllogs-cl.md) | - |
 | [BehaviorAnalytics](tables/behavioranalytics.md) 📖 | Content | [16](tables/behavioranalytics.md) | - | Analytics, Hunting, Workbooks (2) |
 | [BehaviorEntities](tables/behaviorentities.md) 📖 | Docs | - | - | - |
 | [BehaviorInfo](tables/behaviorinfo.md) 📖 | Content | [1](tables/behaviorinfo.md) | - | custom_detection |

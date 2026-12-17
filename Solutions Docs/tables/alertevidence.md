@@ -153,8 +153,8 @@ This table is used by the following solutions:
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
 | [Automated Investigation Outcomes by Day](../content/microsoft-defender-xdr-automated-investigation-outcomes-by-day-8c86aaf1-46c1-4eee-8953-60f163e83253-e79d9423.md) | `ActionType == "Automated Remediation"` |
-| [Hunt for alerts correlated with Teams messages](../content/microsoft-defender-xdr-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-10902042.md) | `ActionType == "ChatCreated"` |
-| [Identify acting user for reported phish](../content/microsoft-defender-xdr-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-c0081e9e.md) | `ActionType in "MoveToDeletedItems,MovedToDeletedItems"` |
+| [Hunt for alerts correlated with Teams messages](../content/microsoft-defender-xdr-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-10902042.md) |  |
+| [Identify acting user for reported phish](../content/microsoft-defender-xdr-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-c0081e9e.md) |  |
 | [MDO daily detection summary report](../content/microsoft-defender-xdr-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-ce48d397.md) |  |
 | [URL click on ZAP email](../content/microsoft-defender-xdr-url-click-on-zap-email-efe27064-6d35-4720-b7f5-e0326695613d-1ef7f440.md) |  |
 | [URLClick details based on malicious URL click alert](../content/microsoft-defender-xdr-urlclick-details-based-on-malicious-url-click-alert-03e61096-20d0-46eb-b8e0-a507dd00a19f-7d8998d0.md) |  |
@@ -171,9 +171,9 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [Automated Investigation Outcomes by Day](../content/github-only-automated-investigation-outcomes-by-day-e13d7b0c-1cfa-41dd-a5cf-45d598055cef-3d082410.md) | `ActionType == "Automated Remediation"` |
 | [Baseline Comparison](../content/github-only-baseline-comparison-4d17ae75-87e8-4272-9aec-16448b1430bc-6e7e6931.md) |  |
-| [Hunt for alerts correlated with Teams messages](../content/github-only-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-5cff556f.md) | `ActionType == "ChatCreated"` |
+| [Hunt for alerts correlated with Teams messages](../content/github-only-hunt-for-alerts-correlated-with-teams-messages-d0232a68-41e1-4fdf-aa17-bf67001fe7b2-5cff556f.md) |  |
 | [Identify Microsoft Defender Antivirus detection related to EUROPIUM](../content/github-only-identify-microsoft-defender-antivirus-detection-related-to-europium-d02275d6-45ba-4ddc-be90-8fa260aebe55-44e9cbeb.md) |  |
-| [Identify acting user for reported phish](../content/github-only-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-a6696a99.md) | `ActionType in "MoveToDeletedItems,MovedToDeletedItems"` |
+| [Identify acting user for reported phish](../content/github-only-identify-acting-user-for-reported-phish-a5888069-ad78-4ac5-9241-5ee83eb19d5d-a6696a99.md) |  |
 | [ImpersonatedUserFootprint](../content/github-only-impersonateduserfootprint-aeb65be9-7a40-409e-a227-56ebbcf33de4-ee8b7da4.md) | `EntityType == "User"` |
 | [KNOTWEED-AV Detections](../content/github-only-knotweed-av-detections-24b0f252-08fd-4f70-b387-9015bea1b34c-89938558.md) |  |
 | [MDO daily detection summary report](../content/github-only-mdo-daily-detection-summary-report-deb4b2c6-c10e-4044-8cf4-84243e40db73-5c96ae0a.md) |  |
@@ -195,7 +195,7 @@ This table is used by the following solutions:
 |:-------------|
 | [MaturityModelForEventLogManagement_M2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagement-m2131-12ca6fed.md) |
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,TeamsImpersonationDetected,UserSubmission"`<br>`ActionType == "Automated Remediation"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "ZAP"`<br>`ActionType has "ClickAllowed"`<br>`ActionType has "ClickBlocked"`<br>`ActionType has "Malware ZAP"`<br>`ActionType has "Phish ZAP"`<br>`ActionType has "Spam ZAP"`<br>`ActionType has "ZAP"`<br>`ActionType has_any "ClickAllowed"`<br>`ActionType has_any "ClickBlocked"`<br>`ActionType has_any "UrlErrorPage"`<br>`ActionType has_any "UrlScanInProgress"`
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType == "Automated Remediation"`
 
 | Workbook |
 |:-------------|
@@ -219,12 +219,12 @@ This table is used by the following solutions:
 |:-------------|
 | [ZeroTrustTIC3](../content/zerotrust-tic3.0-zerotrusttic3-75b06a8b.md) |
 
-**GitHub Only:** `ActionType in "Add member to role,Add user,InteractiveLogon,LogonSuccess,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"`
+**GitHub Only:**
 
-| Workbook |
-|:-------------|
-| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) |
-| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) |  |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) |  |
 
 ### ISOC Workbooks (9)
 
@@ -246,7 +246,7 @@ This table is used by the following solutions:
 |:-------------|
 | [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,TeamsImpersonationDetected,UserSubmission"`<br>`ActionType == "Automated Remediation"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "ZAP"`<br>`ActionType has "ClickAllowed"`<br>`ActionType has "ClickBlocked"`<br>`ActionType has "Malware ZAP"`<br>`ActionType has "Phish ZAP"`<br>`ActionType has "Spam ZAP"`<br>`ActionType has "ZAP"`<br>`ActionType has_any "ClickAllowed"`<br>`ActionType has_any "ClickBlocked"`<br>`ActionType has_any "UrlErrorPage"`<br>`ActionType has_any "UrlScanInProgress"`
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType == "Automated Remediation"`
 
 | Content Item |
 |:-------------|
@@ -258,7 +258,7 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [Log4j Vulnerability Investigation](../content/microsoft-defender-for-cloud-log4j-vulnerability-investigation-75227e84-ede4-5ec9-8fef-019b27905590-79b0a718.md) |  |
 
-**In solution [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md):** `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,TeamsImpersonationDetected,UserSubmission"`<br>`ActionType == "Automated Remediation"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "ZAP"`<br>`ActionType has "ClickAllowed"`<br>`ActionType has "ClickBlocked"`<br>`ActionType has "Malware ZAP"`<br>`ActionType has "Phish ZAP"`<br>`ActionType has "Spam ZAP"`<br>`ActionType has "ZAP"`<br>`ActionType has_any "ClickAllowed"`<br>`ActionType has_any "ClickBlocked"`<br>`ActionType has_any "UrlErrorPage"`<br>`ActionType has_any "UrlScanInProgress"`
+**In solution [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md):** `ActionType == "Automated Remediation"`
 
 | Content Item |
 |:-------------|
@@ -290,68 +290,34 @@ This table is used by the following solutions:
 |:-------|:-------|:--------|:-------------------|
 | [ASimAlertEventMicrosoftDefenderXDR](../asim/asimalerteventmicrosoftdefenderxdr.md) | AlertEvent | Microsoft Defender XDR |  |
 
-## Selection Criteria Summary (11 criteria, 21 total references)
+## Selection Criteria Summary (7 criteria, 15 total references)
 
-References by type: 0 connectors, 21 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 15 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `ActionType == "Automated Remediation"` | - | 5 | - | - | **5** |
 | `ActionType in "Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` | - | 4 | - | - | **4** |
-| `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,TeamsImpersonationDetected,UserSubmission"`<br>`ActionType == "Automated Remediation"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "ZAP"`<br>`ActionType has "ClickAllowed"`<br>`ActionType has "ClickBlocked"`<br>`ActionType has "Malware ZAP"`<br>`ActionType has "Phish ZAP"`<br>`ActionType has "Spam ZAP"`<br>`ActionType has "ZAP"`<br>`ActionType has_any "ClickAllowed"`<br>`ActionType has_any "ClickBlocked"`<br>`ActionType has_any "UrlErrorPage"`<br>`ActionType has_any "UrlScanInProgress"` | - | 3 | - | - | **3** |
 | `ServiceSource in "Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management"`<br>`ServiceSource !in "Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management"` | - | 2 | - | - | **2** |
-| `ActionType == "ChatCreated"` | - | 2 | - | - | **2** |
-| `ActionType == "Automated Remediation"` | - | 2 | - | - | **2** |
-| `ActionType in "MoveToDeletedItems,MovedToDeletedItems"` | - | 2 | - | - | **2** |
-| `ActionType in "Add member to role,Add user,InteractiveLogon,LogonSuccess,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` | - | 2 | - | - | **2** |
 | `ActionType == "BrowserLaunchedToOpenUrl"`<br>`EntityType in "MailMessage,Url"`<br>`ServiceSource == "Microsoft Defender for Office 365"` | - | 1 | - | - | **1** |
 | `EntityType in "Device,User"` | - | 1 | - | - | **1** |
 | `ServiceSource in "Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management"`<br>`ServiceSource !in "Microsoft 365 Insider Risk Management,Microsoft Purview Insider Risk Management"`<br>`Severity == "High"` | - | 1 | - | - | **1** |
 | `EntityType == "User"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **21** | **0** | **0** | **21** |
+| **Total** | **0** | **15** | **0** | **0** | **15** |
 
 ### ActionType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Add member to role` | - | 6 | - | - | **6** |
-| `Add user` | - | 6 | - | - | **6** |
-| `InteractiveLogon` | - | 6 | - | - | **6** |
-| `RemoteInteractiveLogon` | - | 6 | - | - | **6** |
-| `Reset user password` | - | 6 | - | - | **6** |
-| `ResourceAccess` | - | 6 | - | - | **6** |
-| `Sign-in` | - | 6 | - | - | **6** |
-| `Update user` | - | 6 | - | - | **6** |
 | `Automated Remediation` | - | 5 | - | - | **5** |
-| `AdminSubmission` | - | 3 | - | - | **3** |
-| `AdminSubmissionSubmitted` | - | 3 | - | - | **3** |
-| `AttackSimUserSubmission` | - | 3 | - | - | **3** |
-| `CallParticipantDetail` | - | 3 | - | - | **3** |
-| `CallReported` | - | 3 | - | - | **3** |
-| `ClickAllowed` | - | 3 | - | - | **3** |
-| `ClickBlocked` | - | 3 | - | - | **3** |
-| `ClickBlockedByTenantPolicy` | - | 3 | - | - | **3** |
-| `Malware ZAP` | - | 3 | - | - | **3** |
-| `Phish ZAP` | - | 3 | - | - | **3** |
-| `Spam ZAP` | - | 3 | - | - | **3** |
-| `TeamsImpersonationDetected` | - | 3 | - | - | **3** |
-| `UserSubmission` | - | 3 | - | - | **3** |
-| `contains Submission` | - | 3 | - | - | **3** |
-| `contains UserSubmission` | - | 3 | - | - | **3** |
-| `contains ZAP` | - | 3 | - | - | **3** |
-| `has ClickAllowed` | - | 3 | - | - | **3** |
-| `has ClickBlocked` | - | 3 | - | - | **3** |
-| `has Malware ZAP` | - | 3 | - | - | **3** |
-| `has Phish ZAP` | - | 3 | - | - | **3** |
-| `has Spam ZAP` | - | 3 | - | - | **3** |
-| `has ZAP` | - | 3 | - | - | **3** |
-| `has_any ClickAllowed` | - | 3 | - | - | **3** |
-| `has_any ClickBlocked` | - | 3 | - | - | **3** |
-| `has_any UrlErrorPage` | - | 3 | - | - | **3** |
-| `has_any UrlScanInProgress` | - | 3 | - | - | **3** |
-| `ChatCreated` | - | 2 | - | - | **2** |
-| `MoveToDeletedItems` | - | 2 | - | - | **2** |
-| `MovedToDeletedItems` | - | 2 | - | - | **2** |
-| `LogonSuccess` | - | 2 | - | - | **2** |
+| `Add member to role` | - | 4 | - | - | **4** |
+| `Add user` | - | 4 | - | - | **4** |
+| `InteractiveLogon` | - | 4 | - | - | **4** |
+| `RemoteInteractiveLogon` | - | 4 | - | - | **4** |
+| `Reset user password` | - | 4 | - | - | **4** |
+| `ResourceAccess` | - | 4 | - | - | **4** |
+| `Sign-in` | - | 4 | - | - | **4** |
+| `Update user` | - | 4 | - | - | **4** |
 | `BrowserLaunchedToOpenUrl` | - | 1 | - | - | **1** |
 
 ### EntityType

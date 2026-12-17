@@ -946,14 +946,14 @@
 | <a href="../content/github-only-accessibility-features-a5649d8b-e54b-4e2b-925a-106bf838d69c-dbe14580.html">Accessibility Features</a> |  |
 | <a href="../content/github-only-acrord-exploits-c87df1a7-fa54-4730-bc90-cbc1f8ac01aa-c43b739b.html">AcroRd-Exploits</a> | <code>FolderPath contains &quot;\\Start Menu\\Programs\\Startup&quot;</code><br><code>InitiatingProcessFileName == &quot;acrord32.exe&quot;</code> |
 | <a href="../content/github-only-azure-vm-run-command-linked-with-mde-55fbc363-6cc9-4201-bd68-d980b612082b-bf841a1b.html">Azure VM Run Command linked with MDE</a> |  |
-| <a href="../content/github-only-baseline-comparison-4d17ae75-87e8-4272-9aec-16448b1430bc-6e7e6931.html">Baseline Comparison</a> | <code>ActionType == &quot;PowerShellCommand&quot;</code> |
+| <a href="../content/github-only-baseline-comparison-4d17ae75-87e8-4272-9aec-16448b1430bc-6e7e6931.html">Baseline Comparison</a> |  |
 | <a href="../content/github-only-browser-extension-enumeration-via-devicefileevents-ede058ab-97a8-4494-aa76-b7f5f6d78cba-a2f66fb1.html">Browser Extension Enumeration via DeviceFileEvents</a> |  |
 | <a href="../content/github-only-data-copied-to-other-location-than-c-drive-8899867b-0fd8-4cfd-b6f0-0f04ef37142c-d7d474ee.html">Data copied to other location than C drive</a> | <code>ActionType == &quot;FileCreated&quot;</code> |
 | <a href="../content/github-only-doc-attachment-with-link-to-download-cf259a7a-801a-435a-af3f-3ef998561145-16155f72.html">Doc attachment with link to download</a> | <code>ActionType == &quot;BrowserLaunchedToOpenUrl&quot;</code> |
 | <a href="../content/github-only-dropbox-downloads-linked-from-other-site-de93670b-a1db-4c8c-80aa-5b3146428631-d523e10d.html">Dropbox downloads linked from other site</a> | <code>FileOriginReferrerUrl !startswith &quot;https://www.dropbox.com/&quot;</code><br><code>FileOriginUrl startswith &quot;https://dl.dropboxusercontent.com/&quot;</code> |
 | <a href="../content/github-only-dropping-payload-via-certutil-f5ff5b00-a90e-40b8-b241-9427a8ec5189-47bd6693.html">Dropping payload via certutil</a> | <code>InitiatingProcessFileName != &quot;certutil.exe&quot;</code><br><code>InitiatingProcessFileName != &quot;cmd.exe&quot;</code> |
 | <a href="../content/github-only-email-link-+-download-+-smartscreen-warning-b29c75ca-a110-4c58-8d0b-6afac6d61078-bc09f2d6.html">Email link + download + SmartScreen warning</a> | <code>ActionType in &quot;BrowserLaunchedToOpenUrl,SmartScreenAppWarning,SmartScreenUserOverride&quot;</code> |
-| <a href="../content/github-only-file-copy-and-execution-a27d5cb6-c533-4a81-9d11-d5c0ed257bc7-20375a6a.html">File Copy and Execution</a> |  |
+| <a href="../content/github-only-file-copy-and-execution-a27d5cb6-c533-4a81-9d11-d5c0ed257bc7-20375a6a.html">File Copy and Execution</a> | <code>ActionType in &quot;FileCreated,FileModified&quot;</code> |
 | <a href="../content/github-only-files-copied-to-usb-drives-fc2c5bbb-5347-4903-87e6-c2c76c43e420-289491f6.html">Files copied to USB drives</a> |  |
 | <a href="../content/github-only-general-attempts-to-access-local-email-store-c3e585d2-f1d0-4789-85a2-cdf7642fdf8b-8b60ca1e.html">General attempts to access local email store</a> | <code>FolderPath has &quot;Outlook&quot;</code> |
 | <a href="../content/github-only-hta-startup-persistence-10d275ce-bb52-41b7-b67e-05b974ed1179-9f00709f.html">HTA Startup Persistence</a> |  |
@@ -1030,16 +1030,18 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong> <code>ActionType in &quot;Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user&quot;</code></p>
+<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Workbook</th>
+  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmcv2-34fb58b0.html">CybersecurityMaturityModelCertification_CMMCV2</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -1088,7 +1090,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType in &quot;AntivirusDetection,FileCreated,UsbDriveMounted&quot;</code></p>
+<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType == &quot;AntivirusDetection&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -1131,7 +1133,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-microsoft-defender-for-endpoint-03b9463c.html">Microsoft Defender For EndPoint</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;AntivirusDetection,FileCreated,UsbDriveMounted&quot;</code></td>
+  <td style="text-align:left"><code>ActionType == &quot;AntivirusDetection&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.html">Microsoft Sentinel Deployment and Migration Tracker</a></td>
@@ -1159,16 +1161,18 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong> <code>ActionType in &quot;Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user&quot;</code></p>
+<p><strong>In solution <a href="../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.html">CybersecurityMaturityModelCertification(CMMC)2.0</a>:</strong></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Content Item</th>
+  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.html">CybersecurityMaturityModelCertification(CMMC)2.0</a></td>
+  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -1202,7 +1206,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType in &quot;AntivirusDetection,FileCreated,UsbDriveMounted&quot;</code></p>
+<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType == &quot;AntivirusDetection&quot;</code></p>
 <table>
 <thead>
 <tr>
@@ -1248,22 +1252,21 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (45 criteria, 63 total references)</h2>
-<p>References by type: 0 connectors, 62 content items, 1 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (42 criteria, 61 total references)</h2>
+<p>References by type: 0 connectors, 60 content items, 1 ASIM parsers, 0 other parsers.</p>
 <p>| Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | <code>ActionType in &quot;FileCreated,FileModified,FileRenamed&quot;</code> | - | 4 | - | - | <strong>4</strong> |
+| <code>ActionType == &quot;AntivirusDetection&quot;</code> | - | 4 | - | - | <strong>4</strong> |
+| <code>ActionType in &quot;FileCreated,FileModified&quot;</code> | - | 3 | - | - | <strong>3</strong> |
 | <code>FolderPath has &quot;\\\\&quot;</code><br><code>InitiatingProcessCommandLine !has &quot;.ps1&quot;</code><br><code>InitiatingProcessCommandLine has &quot;.bat&quot;</code><br><code>InitiatingProcessCommandLine has &quot;accepteula&quot;</code> | - | 3 | - | - | <strong>3</strong> |
 | <code>ActionType in &quot;FileCreated,FileRenamed&quot;</code> | - | 3 | - | - | <strong>3</strong> |
 | <code>ActionType == &quot;FileCreated&quot;</code> | - | 3 | - | - | <strong>3</strong> |
-| <code>ActionType in &quot;AntivirusDetection,FileCreated,UsbDriveMounted&quot;</code> | - | 3 | - | - | <strong>3</strong> |
-| <code>ActionType in &quot;FileCreated,FileModified&quot;</code> | - | 2 | - | - | <strong>2</strong> |
 | <code>ActionType == &quot;FileCreated&quot;</code><br><code>FolderPath has &quot;C:\\Windows\\System32\\spool\\drivers\\color\\&quot;</code> | - | 2 | - | - | <strong>2</strong> |
 | <code>ActionType == &quot;FileCreated&quot;</code><br><code>FolderPath startswith &quot;C:\\WINDOWS\\SYSTEM32\\SPOOL\\drivers&quot;</code> | - | 2 | - | - | <strong>2</strong> |
 | <code>ActionType == &quot;FileCreated&quot;</code><br><code>FolderPath startswith &quot;C:\\WINDOWS\\SYSTEM32\\SPOOL\\drivers\\x64\\\3\\&quot;</code><br><code>FolderPath startswith &quot;C:\\WINDOWS\\SYSTEM32\\SPOOL\\drivers\\x64\\\4\\&quot;</code> | - | 2 | - | - | <strong>2</strong> |
 | <code>InitiatingProcessFileName != &quot;certutil.exe&quot;</code><br><code>InitiatingProcessFileName != &quot;cmd.exe&quot;</code> | - | 2 | - | - | <strong>2</strong> |
 | <code>FolderPath has &quot;Outlook&quot;</code> | - | 2 | - | - | <strong>2</strong> |
-| <code>ActionType in &quot;Add member to role,Add user,InteractiveLogon,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user&quot;</code> | - | 2 | - | - | <strong>2</strong> |
 | <code>ActionType == &quot;FileRenamed&quot;</code><br><code>InitiatingProcessFileName in &quot;excel.exe,outlook.exe,powerpnt.exe,winword.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>MD5 == &quot;5&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>FolderPath !endswith &quot;.ini&quot;</code><br><code>FolderPath !endswith &quot;.js&quot;</code><br><code>FolderPath !endswith &quot;.json&quot;</code><br><code>FolderPath !endswith &quot;.log&quot;</code><br><code>FolderPath !endswith &quot;.tmp&quot;</code><br><code>FolderPath !endswith &quot;.vb&quot;</code><br><code>FolderPath !endswith &quot;.xml&quot;</code><br><code>FolderPath has_any &quot;\\wwwroot\\&quot;</code><br><code>InitiatingProcessCommandLine contains &quot;MSExchange&quot;</code><br><code>InitiatingProcessFileName == &quot;w3wp.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
@@ -1282,14 +1285,12 @@
 | <code>ActionType == &quot;PnpDeviceConnected&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>FolderPath contains &quot;\\Start Menu\\Programs\\Startup&quot;</code><br><code>InitiatingProcessFileName == &quot;acrord32.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>FolderPath contains &quot;Programs\\Startup&quot;</code><br><code>InitiatingProcessCommandLine contains &quot;.rar&quot;</code><br><code>InitiatingProcessFileName == &quot;winrar.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
-| <code>ActionType == &quot;PowerShellCommand&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>FolderPath matchesregex &quot;.*Confidential|Restricted.*&quot;</code><br><code>InitiatingProcessFileName in &quot;7z.exe,7zG.exe,AxCrypt.exe,BitLocker.exe,Diskcryptor.exe,GNUPrivacyGuard.exe,GPG4Win.exe,PeaZip.exe,VeraCrypt.exe,WinRAR.exe,WinZip.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>FileOriginReferrerUrl contains &quot;URL GOES HERE&quot;</code><br><code>FileOriginUrl == &quot;IP ADDRESS GOES HERE&quot;</code><br><code>FileOriginUrl contains &quot;URL GOES HERE&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>FolderPath contains &quot;temp&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>ActionType == &quot;FileCreated&quot;</code><br><code>FolderPath startswith &quot;C:\\temp\\Windows\\System32\\drivers\\&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>InitiatingProcessCommandLine !contains &quot;/S&quot;</code><br><code>InitiatingProcessCommandLine !contains &quot;/SD&quot;</code><br><code>InitiatingProcessCommandLine !contains &quot;/ST&quot;</code><br><code>InitiatingProcessCommandLine contains &quot;/RP&quot;</code><br><code>InitiatingProcessCommandLine contains &quot;/RU&quot;</code><br><code>InitiatingProcessCommandLine contains &quot;/TN&quot;</code><br><code>InitiatingProcessCommandLine contains &quot;/change&quot;</code><br><code>InitiatingProcessIntegrityLevel !in &quot;High,System&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>InitiatingProcessIntegrityLevel != &quot;High&quot;</code><br><code>InitiatingProcessIntegrityLevel != &quot;System&quot;</code> | - | 1 | - | - | <strong>1</strong> |
-| <code>ActionType == &quot;AntivirusDetection&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>ActionType in &quot;SmartScreenUrlWarning,SmartScreenUserOverride&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>FileOriginReferrerUrl has &quot;.php&quot;</code><br><code>FileOriginReferrerUrl has &quot;.top&quot;</code><br><code>InitiatingProcessFileName in &quot;7zFM.exe,browser_broker.exe,chrome.exe,explorer.exe,firefox.exe,msedge.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>FileOriginReferrerUrl has &quot;/account&quot;</code><br><code>FileOriginReferrerUrl has &quot;/case&quot;</code><br><code>FileOriginUrl has &quot;/cancel.php&quot;</code><br><code>FileOriginUrl has &quot;/download.php&quot;</code> | - | 1 | - | - | <strong>1</strong> |
@@ -1297,7 +1298,7 @@
 | <code>InitiatingProcessFileName == &quot;ping.exe&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>InitiatingProcessMD5 == &quot;5&quot;</code><br><code>InitiatingProcessSHA1 == &quot;1&quot;</code><br><code>InitiatingProcessSHA256 == &quot;256&quot;</code><br><code>MD5 == &quot;5&quot;</code> | - | 1 | - | - | <strong>1</strong> |
 | <code>FolderPath startswith &quot;/&quot;</code> | - | - | 1 | - | <strong>1</strong> |
-| <strong>Total</strong> | <strong>0</strong> | <strong>62</strong> | <strong>1</strong> | <strong>0</strong> | <strong>63</strong> |</p>
+| <strong>Total</strong> | <strong>0</strong> | <strong>60</strong> | <strong>1</strong> | <strong>0</strong> | <strong>61</strong> |</p>
 <h3 id="actiontype">ActionType</h3>
 <table>
 <thead>
@@ -1314,10 +1315,10 @@
 <tr>
   <td style="text-align:left"><code>FileCreated</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">24</td>
+  <td style="text-align:center">22</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>24</strong></td>
+  <td style="text-align:center"><strong>22</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>FileRenamed</code></td>
@@ -1330,10 +1331,10 @@
 <tr>
   <td style="text-align:left"><code>FileModified</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">7</td>
+  <td style="text-align:center">8</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>7</strong></td>
+  <td style="text-align:center"><strong>8</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>AntivirusDetection</code></td>
@@ -1342,14 +1343,6 @@
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center"><strong>4</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>UsbDriveMounted</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">3</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>BrowserLaunchedToOpenUrl</code></td>
@@ -1361,70 +1354,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>SmartScreenUserOverride</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Add member to role</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Add user</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>InteractiveLogon</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>RemoteInteractiveLogon</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Reset user password</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ResourceAccess</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Sign-in</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>Update user</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1449,14 +1378,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>PnpDeviceConnected</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>PowerShellCommand</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

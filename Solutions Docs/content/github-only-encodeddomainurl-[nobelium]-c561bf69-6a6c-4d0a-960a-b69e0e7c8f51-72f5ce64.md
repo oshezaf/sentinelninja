@@ -23,10 +23,10 @@ This content item queries data from the following tables:
 
 | Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
 |:------|:-------------|:---------------:|:-------------:|:---------:|
-| [`DeviceEvents`](../tables/deviceevents.md) |  | ✓ | ✗ | ✓ |
+| [`DeviceEvents`](../tables/deviceevents.md) | `ActionType in "DNS query,DnsQueryResponse"` | ✓ | ✗ | ✓ |
 | [`DeviceNetworkEvents`](../tables/devicenetworkevents.md) |  | ✓ | ✗ | ✓ |
 | [`EntraIdSignInEvents`](../tables/entraidsigninevents.md) |  | ? | ✗ | ? |
-| [`IdentityQueryEvents`](../tables/identityqueryevents.md) | `ActionType in "DNS query,DnsQueryResponse"` | ✓ | ✗ | ✓ |
+| [`IdentityQueryEvents`](../tables/identityqueryevents.md) |  | ✓ | ✗ | ✓ |
 
 ---
 

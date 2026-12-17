@@ -8,7 +8,7 @@ Parsers are KQL functions that transform and normalize log data for easier query
 
 ---
 
-**769 parsers** (36 legacy, 706 solution, 27 discovered). See [📊 Statistics](../statistics.md) for detailed breakdowns.
+**774 parsers** (36 legacy, 711 solution, 27 discovered). See [📊 Statistics](../statistics.md) for detailed breakdowns.
 
 *Legacy parsers are located in the top-level `/Parsers` folder. Solution parsers are included within specific solution packages.*
 
@@ -123,6 +123,11 @@ Parsers are KQL functions that transform and normalize log data for easier query
 
 | Parser | Source | Tables |
 |:-------|:-------|:-------|
+| [BarracudaWAFAccessLogs](barracudawafaccesslogs.md) | 📦 [Barracuda WAF](../solutions/barracuda-waf.md) | BarracudaWAFAccessLogs_CL |
+| [BarracudaWAFAuditLogs](barracudawafauditlogs.md) | 📦 [Barracuda WAF](../solutions/barracuda-waf.md) | BarracudaWAFAuditLogs_CL |
+| [BarracudaWAFNetworkFirewallLogs](barracudawafnetworkfirewalllogs.md) | 📦 [Barracuda WAF](../solutions/barracuda-waf.md) | BarracudaWAFNetworkFirewallLogs_CL |
+| [BarracudaWAFSystemLogs](barracudawafsystemlogs.md) | 📦 [Barracuda WAF](../solutions/barracuda-waf.md) | BarracudaWAFSystemLogs_CL |
+| [BarracudaWAFWebFirewallLogs](barracudawafwebfirewalllogs.md) | 📦 [Barracuda WAF](../solutions/barracuda-waf.md) | BarracudaWAFWebFirewallLogs_CL |
 | [BigIDDSPMCases](bigiddspmcases.md) | 📦 [BigID](../solutions/bigid.md) | BigIDDSPMCaseClassifiers_CL, BigIDDSPMCases_CL |
 | [Bitglass](bitglass.md) | 📦 [Bitglass](../solutions/bitglass.md) | BitglassLogs_CL |
 | [BitSightAlerts](bitsightalerts.md) | 📦 [BitSight](../solutions/bitsight.md) | BitSightAlerts_CL, BitsightAlerts_data_CL |
@@ -651,7 +656,7 @@ Parsers are KQL functions that transform and normalize log data for easier query
 | [MalantaResponseDecision](malantaresponsedecision.md) | 📦 [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) | MalantaPlaybookAudit_CL, SecurityAlert |
 | [MapNetflowUsername](mapnetflowusername.md) ⚠️ | 📦 [Cisco SD-WAN](../solutions/cisco-sd-wan.md) | ? |
 | [MarkLogicAudit](marklogicaudit.md) | 📦 [MarkLogicAudit](../solutions/marklogicaudit.md) | MarkLogicAudit_CL |
-| [McAfee Common Security Log Parser](mcafee-common-security-log-parser.md) | 📂 *Legacy* | CommonSecurityLog |
+| [McAfeeCommonSecurityLog](mcafeecommonsecuritylog.md) | 📂 *Legacy* | CommonSecurityLog |
 | [McAfeeEPOEvent](mcafeeepoevent.md) | 📦 [McAfee ePolicy Orchestrator](../solutions/mcafee-epolicy-orchestrator.md) | Syslog |
 | [McAfeeNSPEvent](mcafeenspevent.md) | 📦 [McAfee Network Security Platform](../solutions/mcafee-network-security-platform.md) | Syslog |
 | [MCASActivity](mcasactivity.md) | 📂 *Legacy* | MCASActivity_CL |

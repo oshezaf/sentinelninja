@@ -21,7 +21,7 @@
 | **First Published** | 2026-02-16 |
 | **Last Updated** | 2026-07-28 |
 | **Solution Folder** | [NetApp Ransomware Resilience](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/NetApp%20Ransomware%20Resilience) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/netapp.azure-sentinel-solution-netapprrs) · Popularity: 🟡 Low (14%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/netapp.azure-sentinel-solution-netapprrs) · Popularity: 🟡 Low (42%) |
 
 NetApp Ransomware Resilience - Comprehensive security solution for detecting and responding to ransomware threats across NetApp storage environments.
 

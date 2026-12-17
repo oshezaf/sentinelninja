@@ -38,7 +38,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Publisher</strong></td>
-  <td style="text-align:left">Barracuda</td>
+  <td style="text-align:left">Microsoft</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Used in Solutions</strong></td>
@@ -60,6 +60,8 @@
 </table>
 <p>The Barracuda Web Application Firewall (WAF) connector allows you to easily connect your Barracuda logs with Microsoft Sentinel, to view dashboards, create custom alerts, and improve investigation. This gives you more insight into your organization’s network and improves your security operation capabilities.</p>
 <p><a href="https://aka.ms/CEF-Barracuda">For more information &gt;​</a></p>
+<p><span style='color:red; font-weight:bold;'>NOTE</span>: This legacy agent data connector is deprecated. Microsoft recommends the Barracuda Web Application Firewall (WAF) (via Codeless Connector Framework) connector available in this solution. The CCF connector collects appliance logs through REST API v3.2 into five custom tables, rather than CommonSecurityLog or barracuda_CL. Update queries and alerts before switching, verify CCF ingestion, and then disable overlapping legacy collection to avoid duplicate data and costs. For CEF-based collection, use the CEF via AMA connector from the Common Event Format solution. Barracuda WAF-as-a-Service is not supported by the CCF connector.</p>
+
 <h2 id="additional-information">Additional Information</h2>
 <p>📖 <strong>Vendor Documentation:</strong> <a href="https://campus.barracuda.com/product/webapplicationfirewall/doc/168300161/how-to-export-logs-from-the-barracuda-web-application-firewall">Barracuda WAF Export Logs</a> - How to configure syslog and log settings</p>
 <h2 id="tables-ingested">Tables Ingested</h2>
@@ -111,28 +113,9 @@
 <blockquote>
 <p>⚠️ <strong>Note</strong>: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.</p>
 </blockquote>
-<p><strong>1. Configure and connect Barracuda WAF</strong></p>
-<p>The Barracuda Web Application Firewall can integrate with and export logs directly to Microsoft Sentinel via Azure OMS Server.​</p>
-<ol>
-<li><p>Go to <a href="https://aka.ms/asi-barracuda-connector">Barracuda WAF configuration</a>, and follow the instructions, using the parameters below to set up the connection:.</p>
-</li>
-<li><p>Web Firewall logs facility: Go to the advanced settings (link below) for your workspace and on the <strong>Data &gt; Syslog</strong> tabs, make sure that the facility exists.​</p>
-</li>
-</ol>
-<ul>
-<li><strong>Workspace ID</strong>: <code>WorkspaceId</code><blockquote>
-<p><em>Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.</em></p>
-</blockquote>
-</li>
-<li><strong>Primary Key</strong>: <code>PrimaryKey</code><blockquote>
-<p><em>Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.</em></p>
-</blockquote>
-</li>
-<li><strong>Open Syslog settings</strong></li>
-</ul>
-<blockquote>
-<p>Notice that the data from all regions will be stored in the selected workspace</p>
-</blockquote>
+<p><strong>1. Migrate from the deprecated legacy agent connector</strong></p>
+<p>Do not configure new deployments with the retired Log Analytics agent. Open the Barracuda Web Application Firewall (WAF) (via Codeless Connector Framework) connector in this solution and follow its appliance setup instructions. Verify ingestion into the five custom tables and update existing queries and alerts before disabling overlapping legacy collection.</p>
+<p>For CEF-based collection, install the Common Event Format solution and follow the <a href="https://learn.microsoft.com/azure/sentinel/connect-cef-syslog-ama">CEF via AMA setup instructions</a>. Do not disable shared forwarding used by other sources.</p>
 <hr />
 <p><strong>Browse:</strong> <a href="../../index.html">🏠</a> · <a href="../../index.html#solutions">Solutions</a> · <a href="../../index.html#connectors">Connectors</a> · <a href="../../index.html#connectors">Methods</a> · <a href="../../index.html#tables">Tables</a> · <a href="../../index.html#content">Content</a> · <a href="../../index.html#parsers">Parsers</a> · <a href="../../index.html#asim">ASIM Parsers</a> · <a href="../../index.html#asim">ASIM Products</a> · <a href="https://oshezaf.github.io/sentinelninja/index.html#asim">ASIM Schemas</a> · <a href="../logic-apps/logic-apps-index.html">Logic Apps</a> · <a href="../statistics.html">📊</a></p>
 <p>↑ <a href="../../index.html#connectors">Back to Connectors Index</a></p>

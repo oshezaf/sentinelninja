@@ -19,7 +19,7 @@
 | **Version** | 3.2.2 |
 | **Author** | Intel 471 Inc. |
 | **First Published** | 2023-06-21 |
-| **Last Updated** | 2026-10-28 |
+| **Last Updated** | 2026-12-17 |
 | **Solution Folder** | [Intel471](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Intel471) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/intel471inc1641226539011.intel471_threat_intelligence) · Popularity: ⚪ Very Low (0%) |
 

@@ -108,7 +108,7 @@
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../tables/aadserviceprincipalsigninlogs.html"><code>AADServicePrincipalSignInLogs</code></a></td>
-  <td style="text-align:left"><code>OperationName == &quot;Add member to group&quot;</code><br><code>OperationName in &quot;Set domain authentication,Set federation settings on domain&quot;</code><br><code>OperationName has_any &quot;Add service principal,Certificates</code><br><code>secrets management&quot;</code></td>
+  <td style="text-align:left"></td>
   <td style="text-align:center">✓</td>
   <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../tables/deviceevents.html"><code>DeviceEvents</code></a></td>
-  <td style="text-align:left"><code>ActionType == &quot;RemoteInteractiveLogon&quot;</code><br><code>ActionType == &quot;LdapSearch&quot;</code><br><code>ActionType contains &quot;ExploitGuardNonMicrosoftSignedBlocked&quot;</code></td>
+  <td style="text-align:left"><code>ActionType contains &quot;ExploitGuardNonMicrosoftSignedBlocked&quot;</code></td>
   <td style="text-align:center">✓</td>
   <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
@@ -157,7 +157,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../tables/devicenetworkevents.html"><code>DeviceNetworkEvents</code></a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType == &quot;RemoteInteractiveLogon&quot;</code><br><code>ActionType == &quot;LdapSearch&quot;</code></td>
   <td style="text-align:center">✓</td>
   <td style="text-align:center">✗</td>
   <td style="text-align:center">✓</td>
@@ -207,7 +207,7 @@
 </tbody>
 </table>
 <p>| <a href="../tables/securityevent.html"><code>SecurityEvent</code></a> | <code>CommandLine !contains &quot;|&quot;</code><br><code>CommandLine has &quot;$true&quot;</code><br><code>CommandLine has &quot;-mx9&quot;</code><br><code>CommandLine has &quot;/IM&quot;</code><br><code>CommandLine has &quot;Set-MpPreference&quot;</code><br><code>CommandLine has &quot;Start&quot;</code><br><code>CommandLine has &quot;config&quot;</code><br><code>CommandLine has &quot;start&quot;</code><br><code>CommandLine matchesregex &quot;rundll32\\s+c\\:\\\\windows\\\\[a-zA-Z0-9\\.]*\\\\[a-zA-Z0-9\\\\\\.]*\\.dll\\s+[a-zA-Z_]{3,}&quot;</code><br><code>ErrorCode == &quot;0&quot;</code><br><code>EventID in &quot;17,18,4624,4662,4670,4688,5145,87&quot;</code><br><code>LogonType == &quot;10&quot;</code><br><code>MandatoryLabel in &quot;S-1-16-12288,S-1-16-16384&quot;</code><br><code>NewProcessName == &quot;c:\\windows\\syswow64\ etsetupsvc.dll&quot;</code><br><code>NewProcessName has &quot;SolarWinds&quot;</code><br><code>ObjectName contains &quot;&lt;GUID of ADFS Policy Store DKM Group object&quot;</code><br><code>ObjectServer == &quot;DS&quot;</code><br><code>ObjectType == &quot;Key&quot;</code><br><code>ObjectType contains &quot;5cb41ed0-0e4c-11d0-a286-00aa003049e2&quot;</code><br><code>OperationType == &quot;Object Access&quot;</code><br><code>Process in &quot;dllhost.exe,rundll32.exe&quot;</code><br><code>Properties contains &quot;8d3bca50-1d7e-11d0-a081-00aa006c33ed&quot;</code><br><code>RelativeTargetName contains &quot;583da945-62af-10e8-4902-a8f205c72b2e&quot;</code> | ✓ | ✓ | ✓ |
-| <a href="../tables/signinlogs.html"><code>SigninLogs</code></a> | <code>TokenIssuerType == &quot;AzureAD&quot;</code> | ✓ | ✗ | ✓ |</p>
+| <a href="../tables/signinlogs.html"><code>SigninLogs</code></a> | <code>OperationName == &quot;Add member to group&quot;</code><br><code>OperationName in &quot;Set domain authentication,Set federation settings on domain&quot;</code><br><code>OperationName has_any &quot;Add service principal,Certificates</code><br><code>secrets management&quot;</code><br><code>TokenIssuerType == &quot;AzureAD&quot;</code> | ✓ | ✗ | ✓ |</p>
 <h2 id="associated-connectors">Associated Connectors</h2>
 <p>The following connectors provide data for this content item:</p>
 <table>

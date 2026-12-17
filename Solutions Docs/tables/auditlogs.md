@@ -182,7 +182,7 @@ This table is ingested by the following connectors:
 | [New access credential added to Application or Service Principal](../content/microsoft-entra-id-new-access-credential-added-to-application-or-service-principal-79566f41-df67-4e10-a703-c38a6213afd8-15b8a555.md) | `OperationName has_any "Add service principal,Certificates`<br>`secrets management"` |
 | [New onmicrosoft domain added to tenant](../content/microsoft-entra-id-new-onmicrosoft-domain-added-to-tenant-4f42b94f-b210-42d1-a023-7fa1c51d969f-9b50862e.md) | `AADOperationType == "Add"`<br>`OperationName in "Add unverified domain,Add verified domain"` |
 | [PIM Elevation Request Rejected](../content/microsoft-entra-id-pim-elevation-request-rejected-7d7e20f8-3384-4b71-811c-f5e950e8306c-aad39230.md) |  |
-| [Possible SignIn from Azure Backdoor](../content/microsoft-entra-id-possible-signin-from-azure-backdoor-fa00014c-c5f4-4715-8f5b-ba567e19e41e-dd1ac846.md) | `OperationName == "Add unverified domain"` |
+| [Possible SignIn from Azure Backdoor](../content/microsoft-entra-id-possible-signin-from-azure-backdoor-fa00014c-c5f4-4715-8f5b-ba567e19e41e-dd1ac846.md) |  |
 | [Privileged Role Assigned Outside PIM](../content/microsoft-entra-id-privileged-role-assigned-outside-pim-269435e3-1db8-4423-9dfc-9bf59997da1c-d87cbe19.md) | `Identity != "MS-PIM"`<br>`Identity != "MS-PIM-Fairfax"`<br>`LoggedByService == "Core Directory"`<br>`OperationName == "Add member to role"`<br>`OperationName has "Add member to role outside of PIM"` |
 | [Rare application consent](../content/microsoft-entra-id-rare-application-consent-83ba3057-9ea3-4759-bf6a-933f2e5bc7ee-a30dee09.md) | `OperationName has "Consent to application"` |
 | [Suspicious Entra ID Joined Device Update](../content/microsoft-entra-id-suspicious-entra-id-joined-device-update-3a3c6835-0086-40ca-b033-a93bf26d878f-b40b663f.md) | `OperationName == "Update device"` |
@@ -251,10 +251,10 @@ This table is ingested by the following connectors:
 | [Multiple Password Reset by user](../content/standalone-content-multiple-password-reset-by-user-0b9ae89d-8cad-461c-808f-0494f70ad5c4-910658bf.md) |  |
 | [Service Principal Assigned App Role With Sensitive Access](../content/standalone-content-service-principal-assigned-app-role-with-sensitive-access-dd78a122-d377-415a-afe9-f22e08d2112c-6c8806ba.md) | `OperationName == "Add app role assignment to service principal"` |
 | [Service Principal Assigned Privileged Role](../content/standalone-content-service-principal-assigned-privileged-role-84cccc86-5c11-4b3a-aca6-7c8f738ed0f7-d528609b.md) | `OperationName has_all "member to role"` |
-| [Suspicious Login from deleted guest account](../content/standalone-content-suspicious-login-from-deleted-guest-account-defe4855-0d33-4362-9557-009237623976-9a77037a.md) | `OperationName == "Delete user"` |
+| [Suspicious Login from deleted guest account](../content/standalone-content-suspicious-login-from-deleted-guest-account-defe4855-0d33-4362-9557-009237623976-9a77037a.md) |  |
 | [Suspicious linking of existing user to external User](../content/standalone-content-suspicious-linking-of-existing-user-to-external-user-22a320c2-e1e5-4c74-a35b-39fc9cdcf859-f26ac9ac.md) | `OperationName == "Update user"` |
 | [Suspicious modification of Global Administrator user properties](../content/standalone-content-suspicious-modification-of-global-administrator-user-properties-48602a24-67cf-4362-b258-3f4249e55def-fe1c2532.md) | `OperationName == "Update user"` |
-| [URL Added to Application from Unknown Domain](../content/standalone-content-url-added-to-application-from-unknown-domain-017e095a-94d8-430c-a047-e51a11fb737b-9b989540.md) | `OperationName == "Update Application"` |
+| [URL Added to Application from Unknown Domain](../content/standalone-content-url-added-to-application-from-unknown-domain-017e095a-94d8-430c-a047-e51a11fb737b-9b989540.md) |  |
 | [User Account Created Using Incorrect Naming Format](../content/standalone-content-user-account-created-using-incorrect-naming-format-ee55dc85-d2da-48c1-a6c0-3eaee62a8d56-8145293f.md) | `OperationName == "Add user"` |
 | [User State changed from Guest to Member](../content/standalone-content-user-state-changed-from-guest-to-member-a09a0b8e-30fe-4ebf-94a0-cffe50f579cd-0a88dc5c.md) | `OperationName == "Update user"` |
 | [User account created without expected attributes defined](../content/standalone-content-user-account-created-without-expected-attributes-defined-dc99e38c-f4e9-4837-94d7-353ac0b01a77-87fc0fdf.md) | `OperationName == "Add user"` |
@@ -331,7 +331,7 @@ This table is ingested by the following connectors:
 | [New access credential added to Application or Service Principal](../content/microsoft-entra-id-new-access-credential-added-to-application-or-service-principal-xdr-79566f41-df67-4e10-a703-c38a6213afd8-b5b19619.md) | `OperationName has_any "Add service principal,Certificates`<br>`secrets management"` |
 | [New onmicrosoft domain added to tenant](../content/microsoft-entra-id-new-onmicrosoft-domain-added-to-tenant-xdr-4f42b94f-b210-42d1-a023-7fa1c51d969f-8b0bcf75.md) | `AADOperationType == "Add"`<br>`OperationName in "Add unverified domain,Add verified domain"` |
 | [PIM Elevation Request Rejected](../content/microsoft-entra-id-pim-elevation-request-rejected-xdr-7d7e20f8-3384-4b71-811c-f5e950e8306c-5d2f250c.md) |  |
-| [Possible SignIn from Azure Backdoor](../content/microsoft-entra-id-possible-signin-from-azure-backdoor-xdr-fa00014c-c5f4-4715-8f5b-ba567e19e41e-99803778.md) | `OperationName == "Add unverified domain"` |
+| [Possible SignIn from Azure Backdoor](../content/microsoft-entra-id-possible-signin-from-azure-backdoor-xdr-fa00014c-c5f4-4715-8f5b-ba567e19e41e-99803778.md) |  |
 | [Privileged Role Assigned Outside PIM](../content/microsoft-entra-id-privileged-role-assigned-outside-pim-xdr-269435e3-1db8-4423-9dfc-9bf59997da1c-b171611d.md) | `Identity != "MS-PIM"`<br>`Identity != "MS-PIM-Fairfax"`<br>`LoggedByService == "Core Directory"`<br>`OperationName == "Add member to role"`<br>`OperationName has "Add member to role outside of PIM"` |
 | [Rare application consent](../content/microsoft-entra-id-rare-application-consent-xdr-83ba3057-9ea3-4759-bf6a-933f2e5bc7ee-f5aa4c87.md) |  |
 | [Suspicious Entra ID Joined Device Update](../content/microsoft-entra-id-suspicious-entra-id-joined-device-update-xdr-3a3c6835-0086-40ca-b033-a93bf26d878f-4b468cb7.md) | `OperationName == "Update device"` |
@@ -364,7 +364,7 @@ This table is ingested by the following connectors:
 
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
-| [Risky Sign-in with new MFA method](../content/business-email-compromise-financial-fraud-risky-sign-in-with-new-mfa-method-bfacf634-c75e-4291-998c-ecbc0323d943-114a4a02.md) | `OperationName == "Update user"` |
+| [Risky Sign-in with new MFA method](../content/business-email-compromise-financial-fraud-risky-sign-in-with-new-mfa-method-bfacf634-c75e-4291-998c-ecbc0323d943-114a4a02.md) |  |
 | [User detection added to privilege groups based in Watchlist](../content/business-email-compromise-financial-fraud-user-detection-added-to-privilege-groups-based-in-watchlist-8c5bc38a-438d-48fb-ae3f-7f356d3e5ba9-ddbfdf3a.md) | `ActivityDisplayName has_any "Add eligible member to role"`<br>`LoggedByService in "Core Directory,PIM"` |
 
 **In solution [Cloud Identity Threat Protection Essentials](../solutions/cloud-identity-threat-protection-essentials.md):**
@@ -379,8 +379,8 @@ This table is ingested by the following connectors:
 
 | Hunting Query | Selection Criteria |
 |:-------------|:-------------------|
-| [Federated Identity Provider Added to Tenant](../content/hybrid-attack-cloud-&-identity-federated-identity-provider-added-to-tenant-f15d8548-1af1-43d3-a726-1ffefb87b303-577b7ffc.md) | `OperationName in "Set domain authentication,Set federation settings on domain"` |
-| [MFA Method Added on Risky Account](../content/hybrid-attack-cloud-&-identity-mfa-method-added-on-risky-account-d99ec2df-bcaf-4195-be29-9dd92e8d5e93-90d79d47.md) | `OperationName in "Admin deleted security info,Admin registered security info,Admin updated security info,User changed default security info,User deleted security info,User registered security info,User updated security info"` |
+| [Federated Identity Provider Added to Tenant](../content/hybrid-attack-cloud-&-identity-federated-identity-provider-added-to-tenant-f15d8548-1af1-43d3-a726-1ffefb87b303-577b7ffc.md) |  |
+| [MFA Method Added on Risky Account](../content/hybrid-attack-cloud-&-identity-mfa-method-added-on-risky-account-d99ec2df-bcaf-4195-be29-9dd92e8d5e93-90d79d47.md) |  |
 | [Secret Added to Dormant Service Principal](../content/hybrid-attack-cloud-&-identity-secret-added-to-dormant-service-principal-e2294d1a-ae7d-4212-94c8-6ceff148993a-229ee773.md) |  |
 | [Service principal credential change followed by novel SP sign-in](../content/hybrid-attack-cloud-&-identity-service-principal-credential-change-followed-by-novel-sp-sign-in-872ac8db-7642-4907-bcb2-d7822ae6be9c-d99cf1bb.md) |  |
 | [Suspicious OAuth App Consent Granting Sensitive Permissions](../content/hybrid-attack-cloud-&-identity-suspicious-oauth-app-consent-granting-sensitive-permissions-470f2af8-2b5d-41d4-9be6-686da24f370a-8a44eb7d.md) | `OperationName in "Add app role assignment to service principal,Add delegated permission grant,Consent to application"` |
@@ -409,7 +409,7 @@ This table is ingested by the following connectors:
 | [Break-glass account credentials or MFA modified](../content/standalone-content-break-glass-account-credentials-or-mfa-modified-67657f61-a999-4c64-9093-e988d8d98f63-576ab707.md) |  |
 | [Break-glass account role or group membership changed](../content/standalone-content-break-glass-account-role-or-group-membership-changed-4f529b32-a4ed-40d0-b40b-7ac337a705be-db47f7b8.md) | `OperationName in "Add member to group,Add member to role,Add member to role.,Add owner to group,Remove member from group,Remove member from role,Remove member from role.,Remove owner from group"`<br>`OperationName has "Add"`<br>`OperationName has "owner"` |
 | [Bulk admin-initiated password reset across multiple accounts](../content/standalone-content-bulk-admin-initiated-password-reset-across-multiple-accounts-0490ce45-3f01-48e2-a042-3ba0c3e559bc-f6472eda.md) |  |
-| [Bulk role assignments performed by the same actor in a short window](../content/standalone-content-bulk-role-assignments-performed-by-the-same-actor-in-a-short-window-8d2cc40f-f0e0-49bf-8983-164f7be3975d-39bbfebc.md) | `OperationName in "Add member to role,Add member to role."` |
+| [Bulk role assignments performed by the same actor in a short window](../content/standalone-content-bulk-role-assignments-performed-by-the-same-actor-in-a-short-window-8d2cc40f-f0e0-49bf-8983-164f7be3975d-39bbfebc.md) |  |
 | [Conditional Access policy disabled or deleted](../content/standalone-content-conditional-access-policy-disabled-or-deleted-0456a783-2fd9-4e07-aa05-4aa0afdab0a6-8da2e27a.md) | `OperationName in "Delete conditional access policy,Update conditional access policy"` |
 | [Conditional Access policy exclusion added](../content/standalone-content-conditional-access-policy-exclusion-added-a14106c1-af19-41fb-9fbd-6d9ef402537b-abbd9031.md) | `OperationName == "Update conditional access policy"` |
 | [Consent to Application discovery](../content/standalone-content-consent-to-application-discovery-b09d6e57-c48b-491d-9c2b-ab73018e6534-7bcf5671.md) | `OperationName == "Consent to application"`<br>`OperationName != "Consent to application"` |
@@ -423,7 +423,7 @@ This table is ingested by the following connectors:
 | [Guest or external account added to a privileged Entra ID role](../content/standalone-content-guest-or-external-account-added-to-a-privileged-entra-id-role-abed6064-9406-4171-a961-5fd38de5f79a-29f73c4f.md) | `OperationName in "Add member to role,Add member to role."` |
 | [Guest user account type changed to member](../content/standalone-content-guest-user-account-type-changed-to-member-d7684f21-18c0-4597-b79f-1ae5f2c7ab86-f8c66a44.md) | `OperationName == "Update user"` |
 | [High-privilege application role assigned to service principal](../content/standalone-content-high-privilege-application-role-assigned-to-service-principal-840c673e-a712-49eb-a6a9-6759d5259c4b-461cb93b.md) | `OperationName == "Add app role assignment to service principal"` |
-| [Inactive or new account signins](../content/standalone-content-inactive-or-new-account-signins-847c2652-547d-4d5f-9b71-d2f8d81eac62-a5fd3c40.md) | `OperationName == "Add user"` |
+| [Inactive or new account signins](../content/standalone-content-inactive-or-new-account-signins-847c2652-547d-4d5f-9b71-d2f8d81eac62-a5fd3c40.md) |  |
 | [Member or owner added to a role-assignable group within 24 hours of its creation](../content/standalone-content-member-or-owner-added-to-a-role-assignable-group-within-24-hours-of-its-creation-17b75367-3b4e-4292-b985-30112acc2de0-f00086f1.md) | `OperationName in "Add group,Add member to group,Add owner to group"` |
 | [New owner added to Entra ID service principal](../content/standalone-content-new-owner-added-to-entra-id-service-principal-a15c8f25-9e6c-4d1f-b685-b5113fe58307-183be4c7.md) | `OperationName == "Add owner to service principal"` |
 | [New service principal granted admin consent within one hour of creation](../content/standalone-content-new-service-principal-granted-admin-consent-within-one-hour-of-creation-dc9c0f2a-68f4-4415-aa7e-81d87149c222-d0696078.md) | `OperationName in "Add app role assignment to service principal,Add service principal,Consent to application"` |
@@ -431,7 +431,7 @@ This table is ingested by the following connectors:
 | [OAuth application redirect URI modified](../content/standalone-content-oauth-application-redirect-uri-modified-32cf350a-01f8-4c84-9e47-4302e275eda3-a873a2a6.md) | `OperationName == "Update application"` |
 | [OAuth consent to high-risk permission by a new or rarely seen application](../content/standalone-content-oauth-consent-to-high-risk-permission-by-a-new-or-rarely-seen-application-c449826b-d6d0-4ac8-8dad-19acc3fc75a7-6627d942.md) | `OperationName == "Consent to application"` |
 | [Phone authentication method registered by an administrator](../content/standalone-content-phone-authentication-method-registered-by-an-administrator-7bd1934b-efb9-42c8-8b58-6706a542e18b-445669d0.md) | `OperationName == "Admin registered security info"`<br>`ResultReason == "Admin registered phone method for user"` |
-| [Privileged Entra ID account sign-in via legacy authentication protocol](../content/standalone-content-privileged-entra-id-account-sign-in-via-legacy-authentication-protocol-57579898-8421-42a9-a7a1-bf7c777bd355-4f0eb826.md) | `OperationName in "Add member to role,Add member to role."` |
+| [Privileged Entra ID account sign-in via legacy authentication protocol](../content/standalone-content-privileged-entra-id-account-sign-in-via-legacy-authentication-protocol-57579898-8421-42a9-a7a1-bf7c777bd355-4f0eb826.md) |  |
 | [Privileged directory role assigned outside PIM workflow](../content/standalone-content-privileged-directory-role-assigned-outside-pim-workflow-2df6ff4f-f90f-4158-ac4a-98c1b23d9e18-e097cfc4.md) | `OperationName in "Add member to role,Add member to role."` |
 | [Privileged role assigned to newly created account](../content/standalone-content-privileged-role-assigned-to-newly-created-account-1bb5e930-18be-454d-b0d9-351eef15871a-133953c6.md) | `OperationName in "Add member to role,Add member to role.,Add user"` |
 | [Rare Audit activity initiated by App](../content/standalone-content-rare-audit-activity-initiated-by-app-5c799718-b361-4a91-9cb2-0c291e602707-841dc178.md) |  |
@@ -442,14 +442,14 @@ This table is ingested by the following connectors:
 | [Service principal credential addition by non-historical actor](../content/standalone-content-service-principal-credential-addition-by-non-historical-actor-4519bc3b-1849-4f37-b98b-6e8d67b34c71-1c253dcd.md) | `OperationName in "Add service principal credentials,Update application – Certificates`<br>`secrets management"` |
 | [Service principal credential addition followed by immediate sign-in](../content/standalone-content-service-principal-credential-addition-followed-by-immediate-sign-in-02a6931e-0a49-4f78-b535-1947273c5384-957de483.md) |  |
 | [Service principal or application credential addition by a rarely observed actor](../content/standalone-content-service-principal-or-application-credential-addition-by-a-rarely-observed-actor-138381e3-95d5-4d21-ab0b-13f941b82acc-e4e5a87e.md) |  |
-| [Sign-in from unseen IP within 60 minutes of MFA disabled for account](../content/standalone-content-sign-in-from-unseen-ip-within-60-minutes-of-mfa-disabled-for-account-3140d3e9-f87c-48aa-8d81-1b78b6c5d7bf-214ee023.md) | `OperationName in "Disable Strong Authentication,User deleted security info"` |
+| [Sign-in from unseen IP within 60 minutes of MFA disabled for account](../content/standalone-content-sign-in-from-unseen-ip-within-60-minutes-of-mfa-disabled-for-account-3140d3e9-f87c-48aa-8d81-1b78b6c5d7bf-214ee023.md) |  |
 | [Temporary Access Pass created for user account](../content/standalone-content-temporary-access-pass-created-for-user-account-a9d39b89-25ed-4233-a825-9640ec77d83d-aeebb76a.md) | `OperationName in "Admin registered security info,Create Temporary Access Pass method for user,Update user"` |
 | [Tenant authentication methods policy changed](../content/standalone-content-tenant-authentication-methods-policy-changed-92acf0e0-77e2-4149-905f-779cca97a591-97910bab.md) | `OperationName == "Authentication Methods Policy Update"` |
 | [Tenant default user permissions (authorization policy) changed](../content/standalone-content-tenant-default-user-permissions-authorization-policy-changed-9d54d86c-a3ad-462f-b0fe-7bdf6ff5e0df-62880d41.md) | `OperationName == "Update authorization policy"` |
 | [Tenant device registration policy changed](../content/standalone-content-tenant-device-registration-policy-changed-8a52011e-eb8a-42ea-85a4-7bfc354db2a3-629ab851.md) | `OperationName == "Set device registration policies"` |
 | [Tracking Password Changes](../content/standalone-content-tracking-password-changes-bac44fe4-c0bc-4e90-aa48-2e346fda803f-28bae834.md) |  |
 | [User Granted Access and associated audit activity](../content/standalone-content-user-granted-access-and-associated-audit-activity-0da142a4-b3ad-4bb6-b01d-03b572743fe9-47bd5e14.md) |  |
-| [User Granted Access and created resources](../content/standalone-content-user-granted-access-and-created-resources-b6baa3bb-a231-4e50-8ad1-4e28a958a0d3-539e3d9e.md) |  |
+| [User Granted Access and created resources](../content/standalone-content-user-granted-access-and-created-resources-b6baa3bb-a231-4e50-8ad1-4e28a958a0d3-539e3d9e.md) | `OperationName has "Create"` |
 
 **GitHub Only:**
 
@@ -460,19 +460,19 @@ This table is ingested by the following connectors:
 | [Approved Access Packages Details](../content/github-only-approved-access-packages-details-aff7eb5f-3359-48ab-b73b-6c466d3806dc-eab499eb.md) | `OperationName in "Approve access package assignment request,Request approved,User requests access package assignment"` |
 | [BitLocker Key Retrieval](../content/github-only-bitlocker-key-retrieval-8ea8b2af-f1ce-4464-964c-6763641cc4f6-15a3a6bb.md) | `OperationName == "Read BitLocker key"` |
 | [Critical user management operations followed by disabling of System Restore from admin account](../content/github-only-critical-user-management-operations-followed-by-disabling-of-system-restore-from-admin-accou-dcc15282-2bcb-496e-84db-3c90d0dc0a0c-dedc200e.md) |  |
-| [Dormant User Update MFA and Logs In](../content/github-only-dormant-user-update-mfa-and-logs-in-a67834b0-3359-40be-bf11-71faac93b509-e1f0ddc9.md) | `OperationName == "User registered security info"` |
+| [Dormant User Update MFA and Logs In](../content/github-only-dormant-user-update-mfa-and-logs-in-a67834b0-3359-40be-bf11-71faac93b509-e1f0ddc9.md) |  |
 | [Dormant User Update MFA and Logs In - UEBA](../content/github-only-dormant-user-update-mfa-and-logs-in-ueba-6adc74fb-37f9-4187-ba7c-84269b09a485-ad8c1897.md) | `OperationName == "User registered security info"`<br>`ResultType == "0"` |
-| [High Risk Sign In Around Authentication Method Added or Device Registration](../content/github-only-high-risk-sign-in-around-authentication-method-added-or-device-registration-d61c3213-77ba-4998-8818-1da2f85dacdf-af95e228.md) | `OperationName in "Register device,User registered security info"` |
+| [High Risk Sign In Around Authentication Method Added or Device Registration](../content/github-only-high-risk-sign-in-around-authentication-method-added-or-device-registration-d61c3213-77ba-4998-8818-1da2f85dacdf-af95e228.md) |  |
 | [Invited Guest User but not redeemed Invite for longer period.](../content/github-only-invited-guest-user-but-not-redeemed-invite-for-longer-period.-1ad620f0-fee4-4bb7-a2b3-62af7f18332b-ed65f3d1.md) | `OperationName in "Invite external user,Redeem external user invite"` |
 | [Multiple Entra ID Admins Removed](../content/github-only-multiple-entra-id-admins-removed-18793540-3b93-4a7f-8e30-871291a1c6cf-49eec3ae.md) | `Identity !has "MS-PIM"`<br>`OperationName in "Remove eligible member from role,Remove member from role"` |
 | [OAuth Application Required Resource Access Update](../content/github-only-oauth-application-required-resource-access-update-665e6075-3a3f-42c0-a6c7-7e83dc44f281-a8e15d97.md) | `ActivityDisplayName has_any "Update application"` |
 | [Privileged Account Password Changes](../content/github-only-privileged-account-password-changes-d9cccaf9-d15e-4731-a62a-06d76e9c5e67-592fbe65.md) | `OperationName has_any "password,security info"` |
-| [Risky Sign-in with Device Registration](../content/github-only-risky-sign-in-with-device-registration-f9f8b17c-52ed-4fd1-8edd-6278b6e2669f-6359d664.md) | `OperationName == "Add registered owner to device"` |
+| [Risky Sign-in with Device Registration](../content/github-only-risky-sign-in-with-device-registration-f9f8b17c-52ed-4fd1-8edd-6278b6e2669f-6359d664.md) |  |
 | [SQL Alert Correlation with CommonSecurityLogs and AuditLogs](../content/github-only-sql-alert-correlation-with-commonsecuritylogs-and-auditlogs-dc5adcc9-70ab-4fba-8690-f57767e8ca02-cdd2aa29.md) | `LoggedByService == "Core Directory"` |
 | [Storage Account Key Enumeration](../content/github-only-storage-account-key-enumeration-f19f913f-292a-41ed-9ac0-f3ea5e703d36-1724f133.md) | `LoggedByService == "Core Directory"` |
 | [Storage Alerts Correlation with CommonSecurityLogs & AuditLogs](../content/github-only-storage-alerts-correlation-with-commonsecuritylogs-&-auditlogs-860a8df2-8d19-4c60-bf61-de1c02422797-30bd1fb3.md) | `LoggedByService == "Core Directory"` |
-| [Successful Sign-In From Non-Compliant Device with bulk download activity](../content/github-only-successful-sign-in-from-non-compliant-device-with-bulk-download-activity-a5bb38e3-5ee2-47fe-a65d-c3c9341112ef-2c20eff5.md) | `OperationName has_any "Download group members,Download groups,Download user registration details,Download users"` |
-| [Unfamiliar Signin Correlation with AzurePortal Signin Attempts and AuditLogs](../content/github-only-unfamiliar-signin-correlation-with-azureportal-signin-attempts-and-auditlogs-6962473c-bcb8-421d-a0db-826078cad280-15192c3c.md) | `OperationName has_any "Add member to role"` |
+| [Successful Sign-In From Non-Compliant Device with bulk download activity](../content/github-only-successful-sign-in-from-non-compliant-device-with-bulk-download-activity-a5bb38e3-5ee2-47fe-a65d-c3c9341112ef-2c20eff5.md) |  |
+| [Unfamiliar Signin Correlation with AzurePortal Signin Attempts and AuditLogs](../content/github-only-unfamiliar-signin-correlation-with-azureportal-signin-attempts-and-auditlogs-6962473c-bcb8-421d-a0db-826078cad280-15192c3c.md) |  |
 
 ### Workbooks (28)
 
@@ -482,11 +482,11 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [AzureSecurityBenchmark](../content/azuresecuritybenchmark-azuresecuritybenchmark-d011d364.md) |  |
 
-**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):** `OperationName contains "PIM"`
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
 
-| Workbook |
-|:-------------|
-| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-d91b4b8c.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-d91b4b8c.md) |  |
 
 **In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):**
 
@@ -494,17 +494,17 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [CybersecurityMaturityModelCertification_CMMCV2](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmcv2-34fb58b0.md) |  |
 
-**In solution [DPDP Compliance](../solutions/dpdp-compliance.md):** `OperationName in "Add member to role,Add user,Consent to application,Reset user password,Update user"`<br>`OperationName == "Sign-in activity"`<br>`OperationName != "Consent to application"`
+**In solution [DPDP Compliance](../solutions/dpdp-compliance.md):**
 
-| Workbook |
-|:-------------|
-| [DPDPCompliance](../content/dpdp-compliance-dpdpcompliance-18571e87.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [DPDPCompliance](../content/dpdp-compliance-dpdpcompliance-18571e87.md) |  |
 
-**In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):** `OperationName in "Add member to role,Add user,Consent to application,Reset user password,Update user"`<br>`OperationName == "Sign-in activity"`<br>`OperationName != "Consent to application"`
+**In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):**
 
-| Workbook |
-|:-------------|
-| [GDPRComplianceAndDataSecurity](../content/gdpr-compliance-&-data-security-gdprcomplianceanddatasecurity-a0958a9a.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [GDPRComplianceAndDataSecurity](../content/gdpr-compliance-&-data-security-gdprcomplianceanddatasecurity-a0958a9a.md) |  |
 
 **In solution [Hybrid Attack - Cloud & Identity](../solutions/hybrid-attack-cloud-&-identity.md):**
 
@@ -531,19 +531,19 @@ This table is ingested by the following connectors:
 | [AzureActiveDirectoryAuditLogs](../content/microsoft-entra-id-azureactivedirectoryauditlogs-03b0be29.md) |  |
 | [ConditionalAccessSISM](../content/microsoft-entra-id-conditionalaccesssism-90abe712.md) |  |
 
-**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):** `OperationName in "Add member to role,Add user,Consent to application,Create Deployment,Create or Update Virtual Machine,Create role assignment,List Storage Account Keys,Reset user password,Update user"`<br>`OperationName in "Set domain authentication,Set federation settings on domain,Sign-in activity"`<br>`OperationName != "Consent to application"`<br>`OperationName contains "Create"`<br>`OperationName contains "Delete"`<br>`OperationName contains "Update"`<br>`OperationName contains "delet"`<br>`OperationName contains "delete"`<br>`OperationName contains "remove"`<br>`OperationName has "Create"`<br>`OperationName has_any "Create,Update"`<br>`OperationName has_any "Ip,Security Rule"`
+**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):**
 
-| Workbook |
-|:-------------|
-| [InsiderRiskManagement](../content/microsoftpurviewinsiderriskmanagement-insiderriskmanagement-37830b82.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [InsiderRiskManagement](../content/microsoftpurviewinsiderriskmanagement-insiderriskmanagement-37830b82.md) |  |
 
-**In solution [NISTSP80053](../solutions/nistsp80053.md):** `OperationName contains "Delete"`<br>`OperationName contains "PIM"`<br>`OperationName contains "Remove"`
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
 
-| Workbook |
-|:-------------|
-| [NISTSP80053](../content/nistsp80053-nistsp80053-1f654213.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053](../content/nistsp80053-nistsp80053-1f654213.md) |  |
 
-**In solution [SOC Handbook](../solutions/soc-handbook.md):** `AdditionalDetails contains "fraud"`<br>`OperationName == "Consent to application"`<br>`OperationName == "Disable Strong Authentication"`<br>`OperationName contains "password"`
+**In solution [SOC Handbook](../solutions/soc-handbook.md):** `AdditionalDetails contains "fraud"`
 
 | Workbook |
 |:-------------|
@@ -555,11 +555,11 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [SOXITCompliance](../content/sox-it-compliance-soxitcompliance-6426e0a3.md) |  |
 
-**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):** `OperationName in "Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,AzureFirewallThreatIntelLog,NetworkSecurityGroupEvents,Reset user password,Update user"`<br>`OperationName contains "PIM"`
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
 
-| Workbook |
-|:-------------|
-| [ZeroTrustTIC3](../content/zerotrust-tic3.0-zerotrusttic3-75b06a8b.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [ZeroTrustTIC3](../content/zerotrust-tic3.0-zerotrusttic3-75b06a8b.md) |  |
 
 **GitHub Only:**
 
@@ -567,25 +567,25 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [AI Governance](../content/github-only-ai-governance-08f8560f.md) |  |
 | [Azure Log Coverage](../content/github-only-azure-log-coverage-8fd54311.md) |  |
-| [Azure Threat Research Matrix Workbook](../content/github-only-azure-threat-research-matrix-workbook-b16cf121.md) | `ActivityDisplayName == "User has elevated their access to User Access Administrator for their Azure Resources"`<br>`TargetResources has_any "Guest"` |
-| [ConditionalAccessTrendsandChanges](../content/github-only-conditionalaccesstrendsandchanges-114c89ab.md) | `OperationName in "Add conditional access policy,Add member to group,Delete conditional access policy,Update conditional access policy"`<br>`OperationName contains "group"` |
-| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) | `AdditionalDetails != "MFA requirement satisfied by claim in the token"`<br>`AdditionalDetails != "MFA requirement skipped due to remembered device"`<br>`OperationName in "Add app role assignment grant to user,Add application,Add group,Add member to role,Add member to role completed (PIM activation),Add user,Create access package,Reset user password,Update conditional access policy,Update user,User requests access package assignment"`<br>`OperationName contains "PIM"`<br>`OperationName contains "create access package"`<br>`OperationName contains "permanent"`<br>`OperationName has "User requests access package assignment"`<br>`OperationName has "application"` |
-| [Investigation Insights](../content/github-only-investigation-insights-d9dbec57.md) | `AdditionalDetails contains "fraud"`<br>`OperationName == "Consent to application"`<br>`OperationName == "Disable Strong Authentication"`<br>`OperationName contains "password"` |
+| [Azure Threat Research Matrix Workbook](../content/github-only-azure-threat-research-matrix-workbook-b16cf121.md) | `ActivityDisplayName == "User has elevated their access to User Access Administrator for their Azure Resources"`<br>`OperationName in "Add application,Add conditional access policy,Delete conditional access policy,Invite external user,Redeem external user invite,Update application – Certificates`<br>`secrets management,Update conditional access policy"`<br>`OperationName in "Add service principal,Add user,Admin deleted security info,Admin registered security info,Admin updated security info,Register device,Unregister device,User changed default security info,User deleted security info,User registered security info"`<br>`OperationName has "Add app role assignment to service principal"`<br>`OperationName has "Add delegated permission grant"`<br>`OperationName has "Consent to application"`<br>`OperationName has_any "Update user"`<br>`TargetResources has_any "Guest"` |
+| [ConditionalAccessTrendsandChanges](../content/github-only-conditionalaccesstrendsandchanges-114c89ab.md) |  |
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) | `AdditionalDetails != "MFA requirement satisfied by claim in the token"`<br>`AdditionalDetails != "MFA requirement skipped due to remembered device"` |
+| [Investigation Insights](../content/github-only-investigation-insights-d9dbec57.md) | `AdditionalDetails contains "fraud"` |
 | [Microsoft Entra ID Audit logs](../content/github-only-microsoft-entra-id-audit-logs-8317e43f.md) | `SourceSystem == "Azure AD"` |
 | [Microsoft Security Feature & Telemetry Utilization](../content/github-only-microsoft-security-feature-&-telemetry-utilization-6e7bf37f.md) |  |
 | [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
 | [Sentinel Workspace Recon Tools](../content/github-only-sentinel-workspace-recon-tools-a6023dc5.md) |  |
 | [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) | `ActivityDisplayName in "Add delegated permission grant,Consent to application"` |
 | [User Analytics](../content/github-only-user-analytics-431a02ba.md) | `ActivityDisplayName == "Add member to role"` |
-| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) | `AdditionalDetails != "MFA requirement satisfied by claim in the token"`<br>`AdditionalDetails != "MFA requirement skipped due to remembered device"`<br>`OperationName in "Add app role assignment grant to user,Add application,Add group,Add member to role,Add member to role completed (PIM activation),Add user,Create access package,Reset user password,Update conditional access policy,Update user,User requests access package assignment"`<br>`OperationName contains "PIM"`<br>`OperationName contains "create access package"`<br>`OperationName contains "permanent"`<br>`OperationName has "User requests access package assignment"`<br>`OperationName has "application"` |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) | `AdditionalDetails != "MFA requirement satisfied by claim in the token"`<br>`AdditionalDetails != "MFA requirement skipped due to remembered device"` |
 
 ### ISOC Workbooks (10)
 
-**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):** `OperationName contains "PIM"`
+**In solution [ContinuousDiagnostics&Mitigation](../solutions/continuousdiagnostics&mitigation.md):**
 
-| Content Item |
-|:-------------|
-| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ContinuousDiagnostics&Mitigation](../content/continuousdiagnostics&mitigation-continuousdiagnostics&mitigation-c6fec8fb-3c6f-5ddd-8e1e-0c535c6bae61-d75e41a1.md) |  |
 
 **In solution [CybersecurityMaturityModelCertification(CMMC)2.0](../solutions/cybersecuritymaturitymodelcertification-cmmc-2.0.md):**
 
@@ -593,17 +593,17 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [CybersecurityMaturityModelCertification(CMMC)2.0](../content/cybersecuritymaturitymodelcertification-cmmc-2.0-cybersecuritymaturitymodelcertification-cmmc-2.0-cd18b57e-635e-523a-ab1c-694a6263cc2c-732a5339.md) |  |
 
-**In solution [DPDP Compliance](../solutions/dpdp-compliance.md):** `OperationName in "Add member to role,Add user,Consent to application,Reset user password,Update user"`<br>`OperationName == "Sign-in activity"`<br>`OperationName != "Consent to application"`
+**In solution [DPDP Compliance](../solutions/dpdp-compliance.md):**
 
-| Content Item |
-|:-------------|
-| [Digital Personal Data Protection (DPDP) Compliance (Preview)](../content/dpdp-compliance-digital-personal-data-protection-dpdp-compliance-preview-0cdcebee-a4a4-5aa2-b643-48c9265b188c-80160709.md) |
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Digital Personal Data Protection (DPDP) Compliance (Preview)](../content/dpdp-compliance-digital-personal-data-protection-dpdp-compliance-preview-0cdcebee-a4a4-5aa2-b643-48c9265b188c-80160709.md) |  |
 
-**In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):** `OperationName in "Add member to role,Add user,Consent to application,Reset user password,Update user"`<br>`OperationName == "Sign-in activity"`<br>`OperationName != "Consent to application"`
+**In solution [GDPR Compliance & Data Security](../solutions/gdpr-compliance-&-data-security.md):**
 
-| Content Item |
-|:-------------|
-| [GDPR Compliance And Data Security (Preview)](../content/gdpr-compliance-&-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.md) |
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [GDPR Compliance And Data Security (Preview)](../content/gdpr-compliance-&-data-security-gdpr-compliance-and-data-security-preview-53a95c87-7e3d-59d4-94a9-3c4376cb707e-c8728fbc.md) |  |
 
 **In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
@@ -617,17 +617,17 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [Microsoft Entra ID Audit logs](../content/microsoft-entra-id-microsoft-entra-id-audit-logs-e10c840c-9ead-500e-959a-db267f2edfa4-600524ea.md) |  |
 
-**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):** `OperationName in "Add member to role,Add user,Consent to application,Create Deployment,Create or Update Virtual Machine,Create role assignment,List Storage Account Keys,Reset user password,Update user"`<br>`OperationName in "Set domain authentication,Set federation settings on domain,Sign-in activity"`<br>`OperationName != "Consent to application"`<br>`OperationName contains "Create"`<br>`OperationName contains "Delete"`<br>`OperationName contains "Update"`<br>`OperationName contains "delet"`<br>`OperationName contains "delete"`<br>`OperationName contains "remove"`<br>`OperationName has "Create"`<br>`OperationName has_any "Create,Update"`<br>`OperationName has_any "Ip,Security Rule"`
+**In solution [MicrosoftPurviewInsiderRiskManagement](../solutions/microsoftpurviewinsiderriskmanagement.md):**
 
-| Content Item |
-|:-------------|
-| [Insider Risk Management](../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.md) |
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [Insider Risk Management](../content/microsoftpurviewinsiderriskmanagement-insider-risk-management-a64cd54c-4dbc-5796-854d-1516c9fe1892-0584c18a.md) |  |
 
-**In solution [NISTSP80053](../solutions/nistsp80053.md):** `OperationName contains "Delete"`<br>`OperationName contains "PIM"`<br>`OperationName contains "Remove"`
+**In solution [NISTSP80053](../solutions/nistsp80053.md):**
 
-| Content Item |
-|:-------------|
-| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [NISTSP80053workbook](../content/nistsp80053-nistsp80053workbook-a0d4583c-fb1a-554d-b2af-aabb27026f3a-46dc087a.md) |  |
 
 **In solution [SOX IT Compliance](../solutions/sox-it-compliance.md):**
 
@@ -635,11 +635,11 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [SOXITCompliance](../content/sox-it-compliance-soxitcompliance-92992aac-b0c0-5748-9d46-9439c3d9a2b7-2062b30a.md) |  |
 
-**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):** `OperationName in "Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,AzureFirewallThreatIntelLog,NetworkSecurityGroupEvents,Reset user password,Update user"`<br>`OperationName contains "PIM"`
+**In solution [ZeroTrust(TIC3.0)](../solutions/zerotrust-tic3.0.md):**
 
-| Content Item |
-|:-------------|
-| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
 
 ## Resource Types
 
@@ -648,29 +648,26 @@ This table collects data from the following Azure resource types:
 - `microsoft.azureadgraph/tenants`
 - `microsoft.graph/tenants`
 
-## Selection Criteria Summary (113 criteria, 217 total references)
+## Selection Criteria Summary (98 criteria, 189 total references)
 
-References by type: 0 connectors, 217 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 189 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `OperationName == "Update conditional access policy"` | - | 13 | - | - | **13** |
-| `OperationName == "Update user"` | - | 8 | - | - | **8** |
 | `OperationName has "Update a partner cross-tenant access setting"` | - | 8 | - | - | **8** |
-| `OperationName in "Set domain authentication,Set federation settings on domain"` | - | 6 | - | - | **6** |
+| `OperationName == "Update user"` | - | 7 | - | - | **7** |
 | `OperationName has_any "Add service principal,Certificates`<br>`secrets management"` | - | 6 | - | - | **6** |
+| `OperationName in "Set domain authentication,Set federation settings on domain"` | - | 5 | - | - | **5** |
 | `OperationName == "Invite external user"` | - | 5 | - | - | **5** |
 | `LoggedByService == "Core Directory"` | - | 5 | - | - | **5** |
 | `OperationName in "Add user,Delete user"` | - | 4 | - | - | **4** |
 | `LoggedByService == "Core Directory"`<br>`OperationName in "Add OAuth2PermissionGrant,Add delegated permission grant,Add service principal,Consent to application"`<br>`TargetResources has "offline"` | - | 4 | - | - | **4** |
 | `Identity != "MS-PIM"`<br>`Identity != "MS-PIM-Fairfax"`<br>`LoggedByService == "Core Directory"`<br>`OperationName == "Add member to role"`<br>`OperationName has "Add member to role outside of PIM"` | - | 4 | - | - | **4** |
-| `OperationName in "Add member to role,Add member to role."` | - | 4 | - | - | **4** |
-| `OperationName in "Add member to role,Add user,Consent to application,Reset user password,Update user"`<br>`OperationName == "Sign-in activity"`<br>`OperationName != "Consent to application"` | - | 4 | - | - | **4** |
 | `AADOperationType == "Assign"`<br>`LoggedByService == "Core Directory"`<br>`OperationName == "Add app role assignment to service principal"` | - | 3 | - | - | **3** |
 | `LoggedByService == "Core Directory"`<br>`OperationName in "Add app role assignment to service principal,Add delegated permission grant"` | - | 3 | - | - | **3** |
 | `ActivityDisplayName == "Add member to role request denied (PIM activation)"`<br>`ResultReason != "RoleAssignmentExists"` | - | 3 | - | - | **3** |
 | `AADOperationType in "Assign,AssignEligibleRole,CreateRequestGrantedRole,CreateRequestPermanentEligibleRole,CreateRequestPermanentGrantedRole"`<br>`ActivityDisplayName has_any "Add eligible member to role"` | - | 3 | - | - | **3** |
-| `OperationName == "Add user"` | - | 3 | - | - | **3** |
 | `OperationName == "Consent to application"` | - | 3 | - | - | **3** |
 | `OperationName == "Add member to role completed (PIM activation)"` | - | 2 | - | - | **2** |
 | `ActivityDisplayName == "User registered security info"`<br>`LoggedByService == "Authentication Methods"` | - | 2 | - | - | **2** |
@@ -692,19 +689,16 @@ References by type: 0 connectors, 217 content items, 0 ASIM parsers, 0 other par
 | `ActivityDisplayName has "Consent to application"`<br>`ActivityDisplayName has_any "Add delegated permission grant"` | - | 2 | - | - | **2** |
 | `LoggedByService == "Core Directory"`<br>`OperationName in "Add OAuth2PermissionGrant,Add delegated permission grant,Add service principal,Consent to application"` | - | 2 | - | - | **2** |
 | `AADOperationType == "Add"`<br>`OperationName in "Add unverified domain,Add verified domain"` | - | 2 | - | - | **2** |
-| `OperationName == "Add unverified domain"` | - | 2 | - | - | **2** |
 | `OperationName has "Consent to application"` | - | 2 | - | - | **2** |
 | `OperationName == "Update device"` | - | 2 | - | - | **2** |
 | `AADOperationType in "Assign,AssignEligibleRole"`<br>`ActivityDisplayName has_any "Add eligible member to role"` | - | 2 | - | - | **2** |
 | `OperationName == "Add app role assignment to service principal"` | - | 2 | - | - | **2** |
+| `OperationName == "Add user"` | - | 2 | - | - | **2** |
 | `AADOperationType == "CreateRequestEligibleRole"`<br>`ActivityDisplayName == "Add eligible member to role in PIM requested (timebound)"`<br>`TargetResources has_any "-PRIV"` | - | 2 | - | - | **2** |
 | `OperationName == "Consent to application"`<br>`OperationName != "Consent to application"` | - | 2 | - | - | **2** |
-| `OperationName contains "PIM"` | - | 2 | - | - | **2** |
-| `OperationName in "Add member to role,Add user,Consent to application,Create Deployment,Create or Update Virtual Machine,Create role assignment,List Storage Account Keys,Reset user password,Update user"`<br>`OperationName in "Set domain authentication,Set federation settings on domain,Sign-in activity"`<br>`OperationName != "Consent to application"`<br>`OperationName contains "Create"`<br>`OperationName contains "Delete"`<br>`OperationName contains "Update"`<br>`OperationName contains "delet"`<br>`OperationName contains "delete"`<br>`OperationName contains "remove"`<br>`OperationName has "Create"`<br>`OperationName has_any "Create,Update"`<br>`OperationName has_any "Ip,Security Rule"` | - | 2 | - | - | **2** |
-| `OperationName contains "Delete"`<br>`OperationName contains "PIM"`<br>`OperationName contains "Remove"` | - | 2 | - | - | **2** |
-| `AdditionalDetails contains "fraud"`<br>`OperationName == "Consent to application"`<br>`OperationName == "Disable Strong Authentication"`<br>`OperationName contains "password"` | - | 2 | - | - | **2** |
-| `OperationName in "Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,AzureFirewallThreatIntelLog,NetworkSecurityGroupEvents,Reset user password,Update user"`<br>`OperationName contains "PIM"` | - | 2 | - | - | **2** |
-| `AdditionalDetails != "MFA requirement satisfied by claim in the token"`<br>`AdditionalDetails != "MFA requirement skipped due to remembered device"`<br>`OperationName in "Add app role assignment grant to user,Add application,Add group,Add member to role,Add member to role completed (PIM activation),Add user,Create access package,Reset user password,Update conditional access policy,Update user,User requests access package assignment"`<br>`OperationName contains "PIM"`<br>`OperationName contains "create access package"`<br>`OperationName contains "permanent"`<br>`OperationName has "User requests access package assignment"`<br>`OperationName has "application"` | - | 2 | - | - | **2** |
+| `OperationName in "Add member to role,Add member to role."` | - | 2 | - | - | **2** |
+| `AdditionalDetails contains "fraud"` | - | 2 | - | - | **2** |
+| `AdditionalDetails != "MFA requirement satisfied by claim in the token"`<br>`AdditionalDetails != "MFA requirement skipped due to remembered device"` | - | 2 | - | - | **2** |
 | `ActivityDisplayName has_any "Add eligible member to role"` | - | 1 | - | - | **1** |
 | `OperationName == "Admin registered security info"`<br>`ResultReason == "Admin registered temporary access pass method for user"` | - | 1 | - | - | **1** |
 | `OperationName in "Add application,Add user sponsor"` | - | 1 | - | - | **1** |
@@ -718,15 +712,12 @@ References by type: 0 connectors, 217 content items, 0 ASIM parsers, 0 other par
 | `OperationName in "Create a partner cross-tenant identity sync setting,Update a partner cross-tenant identity sync setting"` | - | 1 | - | - | **1** |
 | `OperationName == "Update security defaults"` | - | 1 | - | - | **1** |
 | `OperationName has_all "member to role"` | - | 1 | - | - | **1** |
-| `OperationName == "Update Application"` | - | 1 | - | - | **1** |
 | `OperationName == "Add User"` | - | 1 | - | - | **1** |
-| `OperationName == "Delete user"` | - | 1 | - | - | **1** |
 | `ActivityDisplayName has "Disable PIM Alert"`<br>`LoggedByService == "PIM"` | - | 1 | - | - | **1** |
 | `ActivityDisplayName has_any "Add eligible member to role"`<br>`LoggedByService in "Core Directory,PIM"` | - | 1 | - | - | **1** |
 | `OperationName has "Add app role assignment to service principal"` | - | 1 | - | - | **1** |
 | `OperationName has "StsRefreshTokenValidFrom"` | - | 1 | - | - | **1** |
 | `OperationName in "Add app role assignment to service principal,Add delegated permission grant,Consent to application"` | - | 1 | - | - | **1** |
-| `OperationName in "Admin deleted security info,Admin registered security info,Admin updated security info,User changed default security info,User deleted security info,User registered security info,User updated security info"` | - | 1 | - | - | **1** |
 | `OperationName == "Add member to role"` | - | 1 | - | - | **1** |
 | `OperationName in "Admin deleted security info,Admin registered security info,Admin updated security info,User changed default security info,User deleted security info,User registered all required security info,User registered security info,User started security info registration"` | - | 1 | - | - | **1** |
 | `OperationName in "Add application,Update application"` | - | 1 | - | - | **1** |
@@ -753,21 +744,15 @@ References by type: 0 connectors, 217 content items, 0 ASIM parsers, 0 other par
 | `OperationName in "Admin registered security info,Create Temporary Access Pass method for user,Update user"` | - | 1 | - | - | **1** |
 | `OperationName == "Update authorization policy"` | - | 1 | - | - | **1** |
 | `OperationName == "User registered security info"`<br>`ResultType == "0"` | - | 1 | - | - | **1** |
-| `OperationName == "User registered security info"` | - | 1 | - | - | **1** |
-| `OperationName in "Register device,User registered security info"` | - | 1 | - | - | **1** |
-| `OperationName in "Disable Strong Authentication,User deleted security info"` | - | 1 | - | - | **1** |
-| `OperationName has_any "Download group members,Download groups,Download user registration details,Download users"` | - | 1 | - | - | **1** |
 | `OperationName has_any "password,security info"` | - | 1 | - | - | **1** |
 | `OperationName in "Disable account,Enable account"`<br>`ResultType == "0"` | - | 1 | - | - | **1** |
-| `OperationName has_any "Add member to role"` | - | 1 | - | - | **1** |
+| `OperationName has "Create"` | - | 1 | - | - | **1** |
 | `Identity !has "MS-PIM"`<br>`OperationName in "Remove eligible member from role,Remove member from role"` | - | 1 | - | - | **1** |
-| `OperationName == "Add registered owner to device"` | - | 1 | - | - | **1** |
 | `SourceSystem == "Azure AD"` | - | 1 | - | - | **1** |
-| `ActivityDisplayName == "User has elevated their access to User Access Administrator for their Azure Resources"`<br>`TargetResources has_any "Guest"` | - | 1 | - | - | **1** |
-| `OperationName in "Add conditional access policy,Add member to group,Delete conditional access policy,Update conditional access policy"`<br>`OperationName contains "group"` | - | 1 | - | - | **1** |
+| `ActivityDisplayName == "User has elevated their access to User Access Administrator for their Azure Resources"`<br>`OperationName in "Add application,Add conditional access policy,Delete conditional access policy,Invite external user,Redeem external user invite,Update application – Certificates`<br>`secrets management,Update conditional access policy"`<br>`OperationName in "Add service principal,Add user,Admin deleted security info,Admin registered security info,Admin updated security info,Register device,Unregister device,User changed default security info,User deleted security info,User registered security info"`<br>`OperationName has "Add app role assignment to service principal"`<br>`OperationName has "Add delegated permission grant"`<br>`OperationName has "Consent to application"`<br>`OperationName has_any "Update user"`<br>`TargetResources has_any "Guest"` | - | 1 | - | - | **1** |
 | `ActivityDisplayName in "Add delegated permission grant,Consent to application"` | - | 1 | - | - | **1** |
 | `ActivityDisplayName == "Add member to role"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **217** | **0** | **0** | **217** |
+| **Total** | **0** | **189** | **0** | **0** | **189** |
 
 ### AADOperationType
 
@@ -832,41 +817,36 @@ References by type: 0 connectors, 217 content items, 0 ASIM parsers, 0 other par
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
-| `Consent to application` | - | 27 | - | - | **27** |
-| `Add member to role` | - | 20 | - | - | **20** |
-| `Update user` | - | 17 | - | - | **17** |
-| `Add user` | - | 16 | - | - | **16** |
-| `Update conditional access policy` | - | 15 | - | - | **15** |
+| `Consent to application` | - | 19 | - | - | **19** |
+| `Update conditional access policy` | - | 14 | - | - | **14** |
 | `Add app role assignment to service principal` | - | 10 | - | - | **10** |
 | `Add delegated permission grant` | - | 10 | - | - | **10** |
-| `Set domain authentication` | - | 9 | - | - | **9** |
-| `Reset user password` | - | 9 | - | - | **9** |
-| `Invite external user` | - | 8 | - | - | **8** |
-| `Set federation settings on domain` | - | 8 | - | - | **8** |
+| `Add member to role` | - | 10 | - | - | **10** |
+| `Invite external user` | - | 9 | - | - | **9** |
+| `Update user` | - | 8 | - | - | **8** |
+| `Add user` | - | 8 | - | - | **8** |
 | `has Update a partner cross-tenant access setting` | - | 8 | - | - | **8** |
-| `!= Consent to application` | - | 8 | - | - | **8** |
-| `contains PIM` | - | 8 | - | - | **8** |
-| `Add service principal` | - | 7 | - | - | **7** |
-| `Add member to role.` | - | 7 | - | - | **7** |
+| `Add service principal` | - | 8 | - | - | **8** |
+| `Set domain authentication` | - | 6 | - | - | **6** |
 | `Add OAuth2PermissionGrant` | - | 6 | - | - | **6** |
 | `has_any Add service principal` | - | 6 | - | - | **6** |
 | `has_any Certificates` | - | 6 | - | - | **6** |
-| `Sign-in activity` | - | 6 | - | - | **6** |
-| `Delete user` | - | 5 | - | - | **5** |
-| `Add member to group` | - | 5 | - | - | **5** |
+| `Set federation settings on domain` | - | 5 | - | - | **5** |
 | `Admin registered security info` | - | 5 | - | - | **5** |
-| `User registered security info` | - | 5 | - | - | **5** |
+| `Add member to role.` | - | 5 | - | - | **5** |
+| `Redeem external user invite` | - | 4 | - | - | **4** |
 | `Update application` | - | 4 | - | - | **4** |
+| `Delete user` | - | 4 | - | - | **4** |
 | `Delete conditional access policy` | - | 4 | - | - | **4** |
 | `Add service principal credentials` | - | 4 | - | - | **4** |
+| `Add member to group` | - | 4 | - | - | **4** |
 | `Add owner to group` | - | 4 | - | - | **4** |
-| `Add unverified domain` | - | 4 | - | - | **4** |
 | `has Add member to role outside of PIM` | - | 4 | - | - | **4** |
-| `contains Delete` | - | 4 | - | - | **4** |
-| `Redeem external user invite` | - | 3 | - | - | **3** |
 | `Add conditional access policy` | - | 3 | - | - | **3** |
-| `User deleted security info` | - | 3 | - | - | **3** |
-| `Disable Strong Authentication` | - | 3 | - | - | **3** |
+| `has Consent to application` | - | 3 | - | - | **3** |
+| `Add application` | - | 3 | - | - | **3** |
+| `User registered security info` | - | 3 | - | - | **3** |
+| `Update application – Certificates` | - | 3 | - | - | **3** |
 | `Add member to role completed (PIM activation)` | - | 2 | - | - | **2** |
 | `has Add eligible member` | - | 2 | - | - | **2** |
 | `has Invite external user` | - | 2 | - | - | **2** |
@@ -875,44 +855,21 @@ References by type: 0 connectors, 217 content items, 0 ASIM parsers, 0 other par
 | `has Add a partner to cross-tenant access setting` | - | 2 | - | - | **2** |
 | `has Delete partner specific cross-tenant access setting` | - | 2 | - | - | **2** |
 | `has Certificates` | - | 2 | - | - | **2** |
+| `Add unverified domain` | - | 2 | - | - | **2** |
 | `Add verified domain` | - | 2 | - | - | **2** |
-| `has Consent to application` | - | 2 | - | - | **2** |
 | `Update device` | - | 2 | - | - | **2** |
-| `Add application` | - | 2 | - | - | **2** |
 | `has_any Update Application` | - | 2 | - | - | **2** |
 | `has_any Update Service principal` | - | 2 | - | - | **2** |
-| `Update Application` | - | 2 | - | - | **2** |
+| `has Add app role assignment to service principal` | - | 2 | - | - | **2** |
 | `Admin deleted security info` | - | 2 | - | - | **2** |
 | `Admin updated security info` | - | 2 | - | - | **2** |
 | `User changed default security info` | - | 2 | - | - | **2** |
+| `User deleted security info` | - | 2 | - | - | **2** |
 | `Remove member from role` | - | 2 | - | - | **2** |
-| `Update application – Certificates` | - | 2 | - | - | **2** |
+| `!= Consent to application` | - | 2 | - | - | **2** |
 | `Add group` | - | 2 | - | - | **2** |
-| `Create Deployment` | - | 2 | - | - | **2** |
-| `Create or Update Virtual Machine` | - | 2 | - | - | **2** |
-| `Create role assignment` | - | 2 | - | - | **2** |
-| `List Storage Account Keys` | - | 2 | - | - | **2** |
-| `contains Create` | - | 2 | - | - | **2** |
-| `contains Update` | - | 2 | - | - | **2** |
-| `contains delet` | - | 2 | - | - | **2** |
-| `contains delete` | - | 2 | - | - | **2** |
-| `contains remove` | - | 2 | - | - | **2** |
-| `has Create` | - | 2 | - | - | **2** |
-| `has_any Create` | - | 2 | - | - | **2** |
-| `has_any Update` | - | 2 | - | - | **2** |
-| `has_any Ip` | - | 2 | - | - | **2** |
-| `has_any Security Rule` | - | 2 | - | - | **2** |
-| `contains Remove` | - | 2 | - | - | **2** |
-| `contains password` | - | 2 | - | - | **2** |
-| `ApplicationGatewayFirewall` | - | 2 | - | - | **2** |
-| `AzureFirewallIDSLog` | - | 2 | - | - | **2** |
-| `AzureFirewallThreatIntelLog` | - | 2 | - | - | **2** |
-| `NetworkSecurityGroupEvents` | - | 2 | - | - | **2** |
-| `contains create access package` | - | 2 | - | - | **2** |
-| `contains permanent` | - | 2 | - | - | **2** |
-| `has User requests access package assignment` | - | 2 | - | - | **2** |
-| `has application` | - | 2 | - | - | **2** |
 | `Add user sponsor` | - | 1 | - | - | **1** |
+| `Update Application` | - | 1 | - | - | **1** |
 | `Authentication Strength Policy Update` | - | 1 | - | - | **1** |
 | `Add owner to application` | - | 1 | - | - | **1** |
 | `Update role setting in PIM` | - | 1 | - | - | **1** |
@@ -922,9 +879,7 @@ References by type: 0 connectors, 217 content items, 0 ASIM parsers, 0 other par
 | `Update security defaults` | - | 1 | - | - | **1** |
 | `has_all member to role` | - | 1 | - | - | **1** |
 | `Add User` | - | 1 | - | - | **1** |
-| `has Add app role assignment to service principal` | - | 1 | - | - | **1** |
 | `has StsRefreshTokenValidFrom` | - | 1 | - | - | **1** |
-| `User updated security info` | - | 1 | - | - | **1** |
 | `User registered all required security info` | - | 1 | - | - | **1** |
 | `User started security info registration` | - | 1 | - | - | **1** |
 | `Approve access package assignment request` | - | 1 | - | - | **1** |
@@ -941,24 +896,22 @@ References by type: 0 connectors, 217 content items, 0 ASIM parsers, 0 other par
 | `Add named location` | - | 1 | - | - | **1** |
 | `Delete named location` | - | 1 | - | - | **1** |
 | `Update named location` | - | 1 | - | - | **1** |
+| `Reset user password` | - | 1 | - | - | **1** |
 | `Reset user password.` | - | 1 | - | - | **1** |
 | `Update service principal` | - | 1 | - | - | **1** |
 | `Add owner to service principal` | - | 1 | - | - | **1** |
 | `Create Temporary Access Pass method for user` | - | 1 | - | - | **1** |
 | `Update authorization policy` | - | 1 | - | - | **1** |
-| `Register device` | - | 1 | - | - | **1** |
-| `has_any Download group members` | - | 1 | - | - | **1** |
-| `has_any Download groups` | - | 1 | - | - | **1** |
-| `has_any Download user registration details` | - | 1 | - | - | **1** |
-| `has_any Download users` | - | 1 | - | - | **1** |
 | `has_any password` | - | 1 | - | - | **1** |
 | `has_any security info` | - | 1 | - | - | **1** |
 | `Disable account` | - | 1 | - | - | **1** |
 | `Enable account` | - | 1 | - | - | **1** |
-| `has_any Add member to role` | - | 1 | - | - | **1** |
+| `has Create` | - | 1 | - | - | **1** |
 | `Remove eligible member from role` | - | 1 | - | - | **1** |
-| `Add registered owner to device` | - | 1 | - | - | **1** |
-| `contains group` | - | 1 | - | - | **1** |
+| `Register device` | - | 1 | - | - | **1** |
+| `Unregister device` | - | 1 | - | - | **1** |
+| `has Add delegated permission grant` | - | 1 | - | - | **1** |
+| `has_any Update user` | - | 1 | - | - | **1** |
 
 ### ResultReason
 

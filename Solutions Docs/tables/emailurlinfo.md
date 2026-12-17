@@ -207,11 +207,11 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [MalantaThreatIntelligence](../content/malanta-pre-attack-intelligence-&-prevention-malantathreatintelligence-d42afbf5.md) |  |
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,TeamsImpersonationDetected,UserSubmission"`<br>`ActionType == "Automated Remediation"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "ZAP"`<br>`ActionType has "ClickAllowed"`<br>`ActionType has "ClickBlocked"`<br>`ActionType has "Malware ZAP"`<br>`ActionType has "Phish ZAP"`<br>`ActionType has "Spam ZAP"`<br>`ActionType has "ZAP"`<br>`ActionType has_any "ClickAllowed"`<br>`ActionType has_any "ClickBlocked"`<br>`ActionType has_any "UrlErrorPage"`<br>`ActionType has_any "UrlScanInProgress"`
 
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [MicrosoftDefenderForOffice365detectionsandinsights](../content/microsoft-defender-xdr-microsoftdefenderforoffice365detectionsandinsights-c34bc8fb.md) |  |
+| Workbook |
+|:-------------|
+| [MicrosoftDefenderForOffice365detectionsandinsights](../content/microsoft-defender-xdr-microsoftdefenderforoffice365detectionsandinsights-c34bc8fb.md) |
 
 **In solution [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md):**
 
@@ -229,18 +229,18 @@ This table is ingested by the following connectors:
 
 ### ISOC Workbooks (3)
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,TeamsImpersonationDetected,UserSubmission"`<br>`ActionType == "Automated Remediation"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "ZAP"`<br>`ActionType has "ClickAllowed"`<br>`ActionType has "ClickBlocked"`<br>`ActionType has "Malware ZAP"`<br>`ActionType has "Phish ZAP"`<br>`ActionType has "Spam ZAP"`<br>`ActionType has "ZAP"`<br>`ActionType has_any "ClickAllowed"`<br>`ActionType has_any "ClickBlocked"`<br>`ActionType has_any "UrlErrorPage"`<br>`ActionType has_any "UrlScanInProgress"`
 
-| Content Item | Selection Criteria |
-|:-------------|:-------------------|
-| [Microsoft Defender for Office 365 Detections and Insights](../content/microsoft-defender-xdr-microsoft-defender-for-office-365-detections-and-insights-e39952df-ba60-50cf-80f6-76f7a2ebf57c-6e21dedc.md) |  |
+| Content Item |
+|:-------------|
+| [Microsoft Defender for Office 365 Detections and Insights](../content/microsoft-defender-xdr-microsoft-defender-for-office-365-detections-and-insights-e39952df-ba60-50cf-80f6-76f7a2ebf57c-6e21dedc.md) |
 
 **In solution [Microsoft Defender for Office 365](../solutions/microsoft-defender-for-office-365.md):**
 
 | Content Item | Selection Criteria |
 |:-------------|:-------------------|
 | [Microsoft Defender For Office 365](../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-3b0f3eee-3047-526b-aae0-e259182d264d-6c3510c0.md) |  |
-| [Microsoft Defender for Office 365 Detections and Insights - ISOC](../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-detections-and-insights-isoc-55a394cc-f0af-55c1-8ff2-ec483e3e68a3-128f10ae.md) |  |
+| [Microsoft Defender for Office 365 Detections and Insights - ISOC](../content/microsoft-defender-for-office-365-microsoft-defender-for-office-365-detections-and-insights-isoc-55a394cc-f0af-55c1-8ff2-ec483e3e68a3-128f10ae.md) | `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,TeamsImpersonationDetected,UserSubmission"`<br>`ActionType == "Automated Remediation"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "ZAP"`<br>`ActionType has "ClickAllowed"`<br>`ActionType has "ClickBlocked"`<br>`ActionType has "Malware ZAP"`<br>`ActionType has "Phish ZAP"`<br>`ActionType has "Spam ZAP"`<br>`ActionType has "ZAP"`<br>`ActionType has_any "ClickAllowed"`<br>`ActionType has_any "ClickBlocked"`<br>`ActionType has_any "UrlErrorPage"`<br>`ActionType has_any "UrlScanInProgress"` |
 
 ## Parsers Using This Table (1)
 
@@ -250,17 +250,50 @@ This table is ingested by the following connectors:
 |:-------|:---------|:-------------------|
 | [MalantaMatches](../parsers/malantamatches.md) | [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) |  |
 
-## Selection Criteria Summary (4 criteria, 5 total references)
+## Selection Criteria Summary (5 criteria, 8 total references)
 
-References by type: 0 connectors, 5 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 8 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `ActionType in "AdminSubmission,AdminSubmissionSubmitted,AttackSimUserSubmission,CallParticipantDetail,CallReported,ClickAllowed,ClickBlocked,ClickBlockedByTenantPolicy,Malware ZAP,Phish ZAP,Spam ZAP,TeamsImpersonationDetected,UserSubmission"`<br>`ActionType == "Automated Remediation"`<br>`ActionType contains "Submission"`<br>`ActionType contains "UserSubmission"`<br>`ActionType contains "ZAP"`<br>`ActionType has "ClickAllowed"`<br>`ActionType has "ClickBlocked"`<br>`ActionType has "Malware ZAP"`<br>`ActionType has "Phish ZAP"`<br>`ActionType has "Spam ZAP"`<br>`ActionType has "ZAP"`<br>`ActionType has_any "ClickAllowed"`<br>`ActionType has_any "ClickBlocked"`<br>`ActionType has_any "UrlErrorPage"`<br>`ActionType has_any "UrlScanInProgress"` | - | 3 | - | - | **3** |
 | `UrlLocation == "QRCode"` | - | 2 | - | - | **2** |
 | `Url startswith "https://docs.google.com/document/"` | - | 1 | - | - | **1** |
 | `UrlDomain has_any "metroscaffingltg.co.uk"` | - | 1 | - | - | **1** |
 | `Url contains "@"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **5** | **0** | **0** | **5** |
+| **Total** | **0** | **8** | **0** | **0** | **8** |
+
+### ActionType
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `AdminSubmission` | - | 3 | - | - | **3** |
+| `AdminSubmissionSubmitted` | - | 3 | - | - | **3** |
+| `AttackSimUserSubmission` | - | 3 | - | - | **3** |
+| `CallParticipantDetail` | - | 3 | - | - | **3** |
+| `CallReported` | - | 3 | - | - | **3** |
+| `ClickAllowed` | - | 3 | - | - | **3** |
+| `ClickBlocked` | - | 3 | - | - | **3** |
+| `ClickBlockedByTenantPolicy` | - | 3 | - | - | **3** |
+| `Malware ZAP` | - | 3 | - | - | **3** |
+| `Phish ZAP` | - | 3 | - | - | **3** |
+| `Spam ZAP` | - | 3 | - | - | **3** |
+| `TeamsImpersonationDetected` | - | 3 | - | - | **3** |
+| `UserSubmission` | - | 3 | - | - | **3** |
+| `Automated Remediation` | - | 3 | - | - | **3** |
+| `contains Submission` | - | 3 | - | - | **3** |
+| `contains UserSubmission` | - | 3 | - | - | **3** |
+| `contains ZAP` | - | 3 | - | - | **3** |
+| `has ClickAllowed` | - | 3 | - | - | **3** |
+| `has ClickBlocked` | - | 3 | - | - | **3** |
+| `has Malware ZAP` | - | 3 | - | - | **3** |
+| `has Phish ZAP` | - | 3 | - | - | **3** |
+| `has Spam ZAP` | - | 3 | - | - | **3** |
+| `has ZAP` | - | 3 | - | - | **3** |
+| `has_any ClickAllowed` | - | 3 | - | - | **3** |
+| `has_any ClickBlocked` | - | 3 | - | - | **3** |
+| `has_any UrlErrorPage` | - | 3 | - | - | **3** |
+| `has_any UrlScanInProgress` | - | 3 | - | - | **3** |
 
 ### Url
 

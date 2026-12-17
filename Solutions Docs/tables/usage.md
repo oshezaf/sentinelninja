@@ -113,11 +113,11 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [BigIDDSPMOverview](../content/bigid-bigiddspmoverview-bc448c44.md) |  |
 
-**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):** `DataType in "ThreatIntelIndicators,ThreatIntelObjects"`
+**In solution [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md):**
 
-| Workbook |
-|:-------------|
-| [MalantaThreatIntelligence](../content/malanta-pre-attack-intelligence-&-prevention-malantathreatintelligence-d42afbf5.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [MalantaThreatIntelligence](../content/malanta-pre-attack-intelligence-&-prevention-malantathreatintelligence-d42afbf5.md) |  |
 
 **In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
@@ -213,20 +213,19 @@ This table is used by the following solutions:
 |:-------------|:-------------------|
 | [ZeroTrust(TIC3.0)](../content/zerotrust-tic3.0-zerotrust-tic3.0-313611b8-81a8-501b-b263-48d117d4259f-cae96189.md) |  |
 
-## Selection Criteria Summary (7 criteria, 10 total references)
+## Selection Criteria Summary (6 criteria, 9 total references)
 
-References by type: 0 connectors, 10 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 9 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"` | - | 4 | - | - | **4** |
-| `DataType in "ThreatIntelIndicators,ThreatIntelObjects"` | - | 1 | - | - | **1** |
 | `DataType !has "_CL"`<br>`DataType !in "SecurityEvent,WindowsEvent,Syslog,CommonSecurityLog,AzureDiagnostics,Anomalies,BehaviorAnalytics"` | - | 1 | - | - | **1** |
 | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"`<br>`IsBillable == "true"` | - | 1 | - | - | **1** |
 | `DataType in "AADManagedIdentitySignInLogs,AADNonInteractiveUserSignInLogs,AADProvisioningLogs,AADServicePrincipalSignInLogs,ADFSSignInLogs,AlertEvidence,AuditLogs,CloudAppEvents,DeviceEvents,DeviceFileCertificateInfo,DeviceFileEvents,DeviceImageLoadEvents,DeviceInfo,DeviceLogonEvents,DeviceNetworkEvents,DeviceNetworkInfo,DeviceProcessEvents,DeviceRegistryEvents,EmailAttachmentInfo,EmailEvents,EmailPostDeliveryEvents,EmailUrlInfo,IdentityDirectoryEvents,IdentityLogonEvents,IdentityQueryEvents,InformationProtectionLogs_CL,McasShadowItReporting,SigninLogs"`<br>`DataType !endswith "_RST"`<br>`DataType !endswith "_SRCH"`<br>`IsBillable == "true"` | - | 1 | - | - | **1** |
 | `DataType !contains "RST"`<br>`DataType !contains "SRCH"` | - | 1 | - | - | **1** |
 | `DataType == "Heartbeat"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **10** | **0** | **0** | **10** |
+| **Total** | **0** | **9** | **0** | **0** | **9** |
 
 ### DataType
 
@@ -260,8 +259,6 @@ References by type: 0 connectors, 10 content items, 0 ASIM parsers, 0 other pars
 | `InformationProtectionLogs_CL` | - | 6 | - | - | **6** |
 | `McasShadowItReporting` | - | 6 | - | - | **6** |
 | `SigninLogs` | - | 6 | - | - | **6** |
-| `ThreatIntelIndicators` | - | 1 | - | - | **1** |
-| `ThreatIntelObjects` | - | 1 | - | - | **1** |
 | `!has _CL` | - | 1 | - | - | **1** |
 | `!= SecurityEvent` | - | 1 | - | - | **1** |
 | `!= WindowsEvent` | - | 1 | - | - | **1** |

@@ -21,7 +21,7 @@
 | **First Published** | 2026-11-01 |
 | **Last Updated** | 2026-11-24 |
 | **Solution Folder** | [QCryptonPQCVPNOverlay](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/QCryptonPQCVPNOverlay) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/qcryptoninc1788706847984.qcrypton-pqc-vpn-overlay-sentinel) · Popularity: ⚪ Very Low (4%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/qcryptoninc1788706847984.qcrypton-pqc-vpn-overlay-sentinel) · Popularity: ⚪ Very Low (6%) |
 
 Hybrid post-quantum WireGuard tunnel telemetry for Microsoft Sentinel. The QCrypton PQC VPN Overlay extends WireGuard with ML-KEM-768 key encapsulation and ML-DSA-65 digital signatures, providing quantum-resistant tunnels with backward compatibility. Ingests tunnel lifecycle events, PQC adoption metrics, HNDL risk indicators, classical fallback warnings, and policy enforcement decisions via the Codeless Connector Framework (RestApiPoller). Ships with 1 data connector, 6 analytic rules, workbook, and Teams-notification playbook.
 

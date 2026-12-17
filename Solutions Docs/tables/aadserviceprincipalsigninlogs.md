@@ -184,17 +184,17 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [HybridAttack-Cloud&Identity](../content/hybrid-attack-cloud-&-identity-hybridattack-cloud&identity-847f4a4f.md) |  |
 
-**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `OperationName in "Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,Reset user password,Update user"`<br>`OperationName !contains "external"`<br>`OperationName !contains "invite"`<br>`OperationName !contains "licnense"`<br>`OperationName contains "group"`<br>`OperationName contains "member"`<br>`OperationName contains "principal"`<br>`OperationName contains "role"`<br>`OperationName contains "user"`
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
-| Workbook |
-|:-------------|
-| [MaturityModelForEventLogManagement_M2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagement-m2131-12ca6fed.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagement_M2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagement-m2131-12ca6fed.md) |  |
 
-**In solution [Microsoft Entra ID](../solutions/microsoft-entra-id.md):** `OperationName in "Add conditional access policy,Add member to group,Add member to restricted management administrative unit,Delete conditional access policy,Remove member from group,Remove member from restricted management administrative unit,Update conditional access policy,Update group"`
+**In solution [Microsoft Entra ID](../solutions/microsoft-entra-id.md):**
 
-| Workbook |
-|:-------------|
-| [ConditionalAccessSISM](../content/microsoft-entra-id-conditionalaccesssism-90abe712.md) |
+| Workbook | Selection Criteria |
+|:-------------|:-------------------|
+| [ConditionalAccessSISM](../content/microsoft-entra-id-conditionalaccesssism-90abe712.md) |  |
 
 **GitHub Only:**
 
@@ -205,15 +205,15 @@ This table is ingested by the following connectors:
 | [Azure Log Coverage](../content/github-only-azure-log-coverage-8fd54311.md) |  |
 | [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
 | [Sentinel Workspace Recon Tools](../content/github-only-sentinel-workspace-recon-tools-a6023dc5.md) |  |
-| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) | `OperationName == "Add member to group"`<br>`OperationName in "Set domain authentication,Set federation settings on domain"`<br>`OperationName has_any "Add service principal,Certificates`<br>`secrets management"` |
+| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) |  |
 
 ### ISOC Workbooks (1)
 
-**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):** `OperationName in "Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,Reset user password,Update user"`<br>`OperationName !contains "external"`<br>`OperationName !contains "invite"`<br>`OperationName !contains "licnense"`<br>`OperationName contains "group"`<br>`OperationName contains "member"`<br>`OperationName contains "principal"`<br>`OperationName contains "role"`<br>`OperationName contains "user"`
+**In solution [MaturityModelForEventLogManagementM2131](../solutions/maturitymodelforeventlogmanagementm2131.md):**
 
-| Content Item |
-|:-------------|
-| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |
+| Content Item | Selection Criteria |
+|:-------------|:-------------------|
+| [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
 
 ## Parsers Using This Table (1)
 
@@ -223,23 +223,20 @@ This table is ingested by the following connectors:
 |:-------|:-------|:--------|:-------------------|
 | [ASimAuthenticationAADServicePrincipalSignInLogs](../asim/asimauthenticationaadserviceprincipalsigninlogs.md) | Authentication | Microsoft Entra ID |  |
 
-## Selection Criteria Summary (10 criteria, 12 total references)
+## Selection Criteria Summary (7 criteria, 8 total references)
 
-References by type: 0 connectors, 12 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 8 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `OperationName == "Remove service principal"`<br>`OperationName has_all "Update application"` | - | 2 | - | - | **2** |
-| `OperationName in "Add member to role,Add user,ApplicationGatewayFirewall,AzureFirewallIDSLog,Reset user password,Update user"`<br>`OperationName !contains "external"`<br>`OperationName !contains "invite"`<br>`OperationName !contains "licnense"`<br>`OperationName contains "group"`<br>`OperationName contains "member"`<br>`OperationName contains "principal"`<br>`OperationName contains "role"`<br>`OperationName contains "user"` | - | 2 | - | - | **2** |
 | `ResultType != "50126"` | - | 1 | - | - | **1** |
 | `OperationName == "Add service principal credentials"` | - | 1 | - | - | **1** |
 | `ConditionalAccessStatus in "failure,notApplied"`<br>`ResultType in "0,Success"` | - | 1 | - | - | **1** |
 | `OperationName in "Add service principal credentials,Update application - Certificates`<br>`secrets management"` | - | 1 | - | - | **1** |
 | `ResultType == "0"` | - | 1 | - | - | **1** |
-| `OperationName in "Add conditional access policy,Add member to group,Add member to restricted management administrative unit,Delete conditional access policy,Remove member from group,Remove member from restricted management administrative unit,Update conditional access policy,Update group"` | - | 1 | - | - | **1** |
 | `ResultType == "0"`<br>`ResultType != "0"` | - | 1 | - | - | **1** |
-| `OperationName == "Add member to group"`<br>`OperationName in "Set domain authentication,Set federation settings on domain"`<br>`OperationName has_any "Add service principal,Certificates`<br>`secrets management"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **12** | **0** | **0** | **12** |
+| **Total** | **0** | **8** | **0** | **0** | **8** |
 
 ### ConditionalAccessStatus
 
@@ -255,33 +252,7 @@ References by type: 0 connectors, 12 content items, 0 ASIM parsers, 0 other pars
 | `Remove service principal` | - | 2 | - | - | **2** |
 | `has_all Update application` | - | 2 | - | - | **2** |
 | `Add service principal credentials` | - | 2 | - | - | **2** |
-| `Add member to role` | - | 2 | - | - | **2** |
-| `Add user` | - | 2 | - | - | **2** |
-| `ApplicationGatewayFirewall` | - | 2 | - | - | **2** |
-| `AzureFirewallIDSLog` | - | 2 | - | - | **2** |
-| `Reset user password` | - | 2 | - | - | **2** |
-| `Update user` | - | 2 | - | - | **2** |
-| `!contains external` | - | 2 | - | - | **2** |
-| `!contains invite` | - | 2 | - | - | **2** |
-| `!contains licnense` | - | 2 | - | - | **2** |
-| `contains group` | - | 2 | - | - | **2** |
-| `contains member` | - | 2 | - | - | **2** |
-| `contains principal` | - | 2 | - | - | **2** |
-| `contains role` | - | 2 | - | - | **2** |
-| `contains user` | - | 2 | - | - | **2** |
-| `Add member to group` | - | 2 | - | - | **2** |
 | `Update application - Certificates` | - | 1 | - | - | **1** |
-| `Add conditional access policy` | - | 1 | - | - | **1** |
-| `Add member to restricted management administrative unit` | - | 1 | - | - | **1** |
-| `Delete conditional access policy` | - | 1 | - | - | **1** |
-| `Remove member from group` | - | 1 | - | - | **1** |
-| `Remove member from restricted management administrative unit` | - | 1 | - | - | **1** |
-| `Update conditional access policy` | - | 1 | - | - | **1** |
-| `Update group` | - | 1 | - | - | **1** |
-| `Set domain authentication` | - | 1 | - | - | **1** |
-| `Set federation settings on domain` | - | 1 | - | - | **1** |
-| `has_any Add service principal` | - | 1 | - | - | **1** |
-| `has_any Certificates` | - | 1 | - | - | **1** |
 
 ### ResultType
 

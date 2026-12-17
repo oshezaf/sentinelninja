@@ -894,7 +894,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-file-copy-and-execution-a27d5cb6-c533-4a81-9d11-d5c0ed257bc7-20375a6a.html">File Copy and Execution</a></td>
-  <td style="text-align:left"><code>ActionType in &quot;FileCreated,FileModified&quot;</code><br><code>LocalPort == &quot;445&quot;</code></td>
+  <td style="text-align:left"><code>LocalPort == &quot;445&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-file-footprint-1-1f80f1cf-97e1-4fb8-ad5a-e573fac7b9e3-599349e2.html">File footprint (1)</a></td>
@@ -1182,7 +1182,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-roasting-17a34f6c-b3ba-42a0-810a-1746281e672d-a36a08fa.html">Roasting</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;LDAP query&quot;</code></td>
+  <td style="text-align:left"></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-rundll-suspicious-network-connection-d0831db3-009f-40bb-9f82-c66b1f9674cd-46ab6288.html">RunDLL Suspicious Network Connection</a></td>
@@ -1399,18 +1399,16 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong></p>
+<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType in &quot;FileCreated,UsbDriveMounted&quot;</code></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Workbook</th>
-  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-microsoftdefenderforendpoint-1735d964.html">MicrosoftDefenderForEndPoint</a></td>
-  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -1429,11 +1427,11 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-exchange-compromise-hunting-5788af99.html">Exchange Compromise Hunting</a></td>
-  <td style="text-align:left"><code>ActionType == &quot;FileCreated&quot;</code><br><code>InitiatingProcessFileName has_any &quot;umworkerprocess.exe&quot;</code><br><code>InitiatingProcessSHA256 == &quot;256&quot;</code></td>
+  <td style="text-align:left"><code>InitiatingProcessFileName has_any &quot;umworkerprocess.exe&quot;</code><br><code>InitiatingProcessSHA256 == &quot;256&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-microsoft-defender-for-endpoint-03b9463c.html">Microsoft Defender For EndPoint</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType in &quot;FileCreated,UsbDriveMounted&quot;</code></td>
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.html">Microsoft Sentinel Deployment and Migration Tracker</a></td>
@@ -1441,7 +1439,7 @@
 </tr>
 <tr>
   <td style="text-align:left"><a href="../content/github-only-solarwinds-post-compromise-hunting-75a81db2.html">SolarWinds Post Compromise Hunting</a></td>
-  <td style="text-align:left"></td>
+  <td style="text-align:left"><code>ActionType == &quot;RemoteInteractiveLogon&quot;</code><br><code>ActionType == &quot;LdapSearch&quot;</code></td>
 </tr>
 </tbody>
 </table>
@@ -1489,18 +1487,16 @@
 </tr>
 </tbody>
 </table>
-<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong></p>
+<p><strong>In solution <a href="../solutions/microsoft-defender-xdr.html">Microsoft Defender XDR</a>:</strong> <code>ActionType in &quot;FileCreated,UsbDriveMounted&quot;</code></p>
 <table>
 <thead>
 <tr>
   <th style="text-align:left">Content Item</th>
-  <th style="text-align:left">Selection Criteria</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td style="text-align:left"><a href="../content/microsoft-defender-xdr-microsoft-defender-for-endpoint-05a7425a-fcda-5e24-823d-f8c9dd7a6215-c59c2033.html">Microsoft Defender For EndPoint</a></td>
-  <td style="text-align:left"></td>
 </tr>
 </tbody>
 </table>
@@ -1539,8 +1535,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="selection-criteria-summary">Selection Criteria Summary (99 criteria, 119 total references)</h2>
-<p>References by type: 0 connectors, 118 content items, 1 ASIM parsers, 0 other parsers.</p>
+<h2 id="selection-criteria-summary">Selection Criteria Summary (99 criteria, 122 total references)</h2>
+<p>References by type: 0 connectors, 121 content items, 1 ASIM parsers, 0 other parsers.</p>
 <table>
 <thead>
 <tr>
@@ -1602,7 +1598,23 @@
   <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
+  <td style="text-align:left"><code>ActionType in &quot;FileCreated,UsbDriveMounted&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
   <td style="text-align:left"><code>InitiatingProcessCommandLine has &quot;rundll32.exe&quot;</code><br><code>InitiatingProcessFileName == &quot;rundll32.exe&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">2</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>2</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>LocalPort == &quot;445&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">2</td>
   <td style="text-align:center">-</td>
@@ -1730,23 +1742,7 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType == &quot;LDAP query&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
   <td style="text-align:left"><code>InitiatingProcessId !in &quot;0,4&quot;</code><br><code>RemotePort == &quot;445&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>ActionType in &quot;FileCreated,FileModified&quot;</code><br><code>LocalPort == &quot;445&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -1763,14 +1759,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>InitiatingProcessFileName == &quot;cmd.exe&quot;</code><br><code>InitiatingProcessParentFileName == &quot;excel.exe&quot;</code><br><code>RemoteUrl endswith &quot;.kr&quot;</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>LocalPort == &quot;445&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2338,7 +2326,15 @@
   <td style="text-align:center"><strong>1</strong></td>
 </tr>
 <tr>
-  <td style="text-align:left"><code>ActionType == &quot;FileCreated&quot;</code><br><code>InitiatingProcessFileName has_any &quot;umworkerprocess.exe&quot;</code><br><code>InitiatingProcessSHA256 == &quot;256&quot;</code></td>
+  <td style="text-align:left"><code>InitiatingProcessFileName has_any &quot;umworkerprocess.exe&quot;</code><br><code>InitiatingProcessSHA256 == &quot;256&quot;</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>ActionType == &quot;RemoteInteractiveLogon&quot;</code><br><code>ActionType == &quot;LdapSearch&quot;</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2348,10 +2344,10 @@
 <tr>
   <td style="text-align:left"><strong>Total</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>118</strong></td>
+  <td style="text-align:center"><strong>121</strong></td>
   <td style="text-align:center"><strong>1</strong></td>
   <td style="text-align:center"><strong>0</strong></td>
-  <td style="text-align:center"><strong>119</strong></td>
+  <td style="text-align:center"><strong>122</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2403,10 +2399,18 @@
 <tr>
   <td style="text-align:left"><code>FileCreated</code></td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center">2</td>
+  <td style="text-align:center">3</td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>2</strong></td>
+  <td style="text-align:center"><strong>3</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>UsbDriveMounted</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>3</strong></td>
 </tr>
 <tr>
   <td style="text-align:left"><code>ExploitGuardNetworkProtectionBlocked</code></td>
@@ -2418,22 +2422,6 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>SmartScreenUrlWarning</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>LDAP query</code></td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">1</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center">-</td>
-  <td style="text-align:center"><strong>1</strong></td>
-</tr>
-<tr>
-  <td style="text-align:left"><code>FileModified</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>
@@ -2466,6 +2454,22 @@
 </tr>
 <tr>
   <td style="text-align:left"><code>ListeningConnectionCreated</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>RemoteInteractiveLogon</code></td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">1</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center">-</td>
+  <td style="text-align:center"><strong>1</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><code>LdapSearch</code></td>
   <td style="text-align:center">-</td>
   <td style="text-align:center">1</td>
   <td style="text-align:center">-</td>

@@ -19,7 +19,7 @@
 | **Version** | 3.2.7 |
 | **Author** | Microsoft |
 | **First Published** | 2023-04-19 |
-| **Last Updated** | 2026-11-30 |
+| **Last Updated** | 2026-12-17 |
 | **Solution Folder** | [Microsoft Business Applications](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Microsoft%20Business%20Applications) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/sentinel4dynamics365.powerplatform) · Popularity: ⚪ Very Low (0%) |
 

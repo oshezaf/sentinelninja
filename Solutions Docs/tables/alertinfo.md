@@ -170,12 +170,12 @@ This table is used by the following solutions:
 
 ### Workbooks (2)
 
-**GitHub Only:**
+**GitHub Only:** `ActionType in "Add member to role,Add user,InteractiveLogon,LogonSuccess,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"`
 
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) |  |
-| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) |  |
+| Workbook |
+|:-------------|
+| [DoD Zero Trust Strategy Workbook](../content/github-only-dod-zero-trust-strategy-workbook-d2fa4719.md) |
+| [Zero Trust Strategy Workbook](../content/github-only-zero-trust-strategy-workbook-ea5dac67.md) |
 
 ### ISOC Workbooks (13)
 
@@ -237,9 +237,9 @@ This table is used by the following solutions:
 |:-------------|
 | [Zscaler Private Access (ZPA)](../content/zscaler-private-access-zpa-zscaler-private-access-zpa-2e550322-63c4-5a6e-8547-980aad2b23e0-e8c00a49.md) |
 
-## Selection Criteria Summary (32 criteria, 45 total references)
+## Selection Criteria Summary (33 criteria, 47 total references)
 
-References by type: 0 connectors, 45 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 47 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -252,6 +252,7 @@ References by type: 0 connectors, 45 content items, 0 ASIM parsers, 0 other pars
 | `Title == "Suspicious script launched"` | - | 2 | - | - | **2** |
 | `Title in "Event log was cleared,File backups were deleted,Suspicious decoded content,\,malware was detected"` | - | 2 | - | - | **2** |
 | `Title == "Suspected delivery of Gootkit malware"` | - | 2 | - | - | **2** |
+| `ActionType in "Add member to role,Add user,InteractiveLogon,LogonSuccess,RemoteInteractiveLogon,Reset user password,ResourceAccess,Sign-in,Update user"` | - | 2 | - | - | **2** |
 | `DetectionSource == "IoTSecurity"`<br>`Title == "Suspicion of Denial Of Service Attack"` | - | 1 | - | - | **1** |
 | `DetectionSource == "IoTSecurity"`<br>`Title in "Excessive Login Attempts,Excessive Number of Sessions,Excessive SMB login attempts,Password Guessing Attempt Detected"` | - | 1 | - | - | **1** |
 | `DetectionSource == "IoTSecurity"`<br>`Title has_any "Beckhoff Software Changed"` | - | 1 | - | - | **1** |
@@ -275,14 +276,22 @@ References by type: 0 connectors, 45 content items, 0 ASIM parsers, 0 other pars
 | `ServiceSource in "Microsoft Cloud App Security,Microsoft Defender for Cloud Apps,Microsoft Sentinel"` | - | 1 | - | - | **1** |
 | `AttackTechniques has "DefenseEvasion"`<br>`AttackTechniques has "Execution"`<br>`AttackTechniques has "InitialAccess"`<br>`AttackTechniques has "Persistence"`<br>`AttackTechniques has "PrivilegeEscalation"`<br>`AttackTechniques has "Reconnaissance"`<br>`AttackTechniques has "ResourceDevelopment"` | - | 1 | - | - | **1** |
 | `Title has "VPN"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **45** | **0** | **0** | **45** |
+| **Total** | **0** | **47** | **0** | **0** | **47** |
 
 ### ActionType
 
 | Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `LogonSuccess` | - | 3 | - | - | **3** |
+| `Add member to role` | - | 2 | - | - | **2** |
+| `Add user` | - | 2 | - | - | **2** |
+| `InteractiveLogon` | - | 2 | - | - | **2** |
+| `RemoteInteractiveLogon` | - | 2 | - | - | **2** |
+| `Reset user password` | - | 2 | - | - | **2** |
+| `ResourceAccess` | - | 2 | - | - | **2** |
+| `Sign-in` | - | 2 | - | - | **2** |
+| `Update user` | - | 2 | - | - | **2** |
 | `BrowserLaunchedToOpenUrl` | - | 1 | - | - | **1** |
-| `LogonSuccess` | - | 1 | - | - | **1** |
 
 ### AttackTechniques
 

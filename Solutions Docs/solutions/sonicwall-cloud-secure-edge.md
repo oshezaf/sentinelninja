@@ -19,7 +19,7 @@
 | **First Published** | 2026-11-17 |
 | **Last Updated** | 2026-12-16 |
 | **Solution Folder** | [SonicWall Cloud Secure Edge](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/SonicWall%20Cloud%20Secure%20Edge) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/sonicwall-inc.azure-sentinel-solution-sonicwall-cse) · Popularity: ⚪ Very Low (3%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/sonicwall-inc.azure-sentinel-solution-sonicwall-cse) · Popularity: 🟡 Low (23%) |
 
 The [SonicWall Cloud Secure Edge](https://www.sonicwall.com/products/cloud-secure-edge) (CSE) solution ingests CSE events into Microsoft Sentinel through the CSE events API, and includes a parser, a workbook, analytic rules, and hunting queries for CSE sign-ins, private access, device trust, and Internet Access.
 

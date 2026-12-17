@@ -740,14 +740,14 @@ References by type: 13 connectors, 36 content items, 0 ASIM parsers, 2 other par
 | `ObservableKey == "url:value"`<br>`SourceSystem == "Google Threat Intelligence"` | - | 2 | - | - | **2** |
 | `ObservableKey contains "file:hashes."`<br>`ObservableKey contains "network-traffic"` | - | 2 | - | - | **2** |
 | `SourceSystem == "TAJ APPS Android C2 Feed"` | - | - | - | 2 | **2** |
-| `LastUpdateMethod == "PolySwarm hunting"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
-| `SourceSystem == "GreyNoise"` | 1 | - | - | - | **1** |
-| `LastUpdateMethod == "PolySwarm curated feed"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
-| `SourceSystem == "MISP"` | 1 | - | - | - | **1** |
-| `SourceSystem !contains "VMRay"`<br>`SourceSystem contains "VMRay"` | 1 | - | - | - | **1** |
-| `SourceSystem == "CrowdStrike Falcon Adversary Intelligence"` | 1 | - | - | - | **1** |
-| `SourceSystem == "Cyjax-IOCs"` | 1 | - | - | - | **1** |
 | `ObservableKey in "domain-name:value,ipv4-addr:value,url:value"`<br>`SourceSystem == "Feedly"` | 1 | - | - | - | **1** |
+| `LastUpdateMethod == "PolySwarm hunting"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
+| `SourceSystem == "MISP"` | 1 | - | - | - | **1** |
+| `SourceSystem == "GreyNoise"` | 1 | - | - | - | **1** |
+| `SourceSystem == "CrowdStrike Falcon Adversary Intelligence"` | 1 | - | - | - | **1** |
+| `LastUpdateMethod == "PolySwarm curated feed"`<br>`SourceSystem == "PolySwarm"` | 1 | - | - | - | **1** |
+| `SourceSystem !contains "VMRay"`<br>`SourceSystem contains "VMRay"` | 1 | - | - | - | **1** |
+| `SourceSystem == "Cyjax-IOCs"` | 1 | - | - | - | **1** |
 | `ObservableKey has "file:hashes"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
 | `ObservableKey == "domain-name:value"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
 | `ObservableKey in "file:hashes.,file:hashes.MD5,file:hashes.SHA-1,file:hashes.SHA-256"`<br>`SourceSystem == "PolySwarm"` | - | 1 | - | - | **1** |
@@ -792,17 +792,17 @@ References by type: 13 connectors, 36 content items, 0 ASIM parsers, 2 other par
 | `Google Threat Intelligence` | - | 8 | - | - | **8** |
 | `PolySwarm` | 2 | 5 | - | - | **7** |
 | `CybleVisionIOC` | 1 | 5 | - | - | **6** |
-| `GreyNoise` | 1 | 1 | - | - | **2** |
 | `Lumen` | 2 | - | - | - | **2** |
+| `GreyNoise` | 1 | 1 | - | - | **2** |
 | `startswith PRODAFT USTA` | 1 | 1 | - | - | **2** |
 | `has DugganUSA` | 1 | 1 | - | - | **2** |
 | `TAJ APPS Android C2 Feed` | - | - | - | 2 | **2** |
+| `Feedly` | 1 | - | - | - | **1** |
 | `MISP` | 1 | - | - | - | **1** |
+| `CrowdStrike Falcon Adversary Intelligence` | 1 | - | - | - | **1** |
 | `!contains VMRay` | 1 | - | - | - | **1** |
 | `contains VMRay` | 1 | - | - | - | **1** |
-| `CrowdStrike Falcon Adversary Intelligence` | 1 | - | - | - | **1** |
 | `Cyjax-IOCs` | 1 | - | - | - | **1** |
-| `Feedly` | 1 | - | - | - | **1** |
 | `startswith HoneyLabs` | - | 1 | - | - | **1** |
 
 ---

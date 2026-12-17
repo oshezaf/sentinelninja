@@ -12,7 +12,7 @@ Data connectors use different collection methods to ingest data into Microsoft S
 
 | Collection Method | Total | Active | Deprecated 🚫 | Unpublished ⚠️ |
 |:------------------|------:|-------:|-------------:|---------------:|
-| [CCF](methods/ccf.md) | **274** | 233 | 5 | 36 |
+| [CCF](methods/ccf.md) | **275** | 234 | 5 | 36 |
 | [AMA](methods/ama.md) | **169** | 37 | 122 | 10 |
 | [Azure Function](methods/azure-function.md) | **131** | 75 | 34 | 22 |
 | [CCF Push](methods/ccf-push.md) | **63** | 57 | 0 | 6 |
@@ -20,12 +20,12 @@ Data connectors use different collection methods to ingest data into Microsoft S
 | [Azure Diagnostics](methods/azure-diagnostics.md) | **18** | 17 | 0 | 1 |
 | [Native](methods/native.md) | **17** | 15 | 1 | 1 |
 | [Azure Function (TI Upload API)](methods/azure-function-ti-upload-api.md) | **15** | 12 | 1 | 2 |
-| [Unknown](methods/unknown.md) | **13** | 12 | 0 | 1 |
+| [Unknown](methods/unknown.md) | **13** | 13 | 0 | 0 |
 | [Unknown (Custom Log)](methods/unknown-custom-log.md) | **2** | 2 | 0 | 0 |
 | [Defender](methods/defender.md) | **1** | 1 | 0 | 0 |
 | [Azure Function (TI Upload API)|Unknown](methods/azure-function-ti-upload-api-unknown.md) | **1** | 1 | 0 | 0 |
 | [MMA](methods/mma.md) | **1** | 1 | 0 | 0 |
-| **Total** | **753** | **494** | **164** | **95** |
+| **Total** | **754** | **496** | **164** | **94** |
 
 ---
 

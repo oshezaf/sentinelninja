@@ -194,7 +194,7 @@ This table is ingested by the following connectors:
 
 | Connector | Selection Criteria |
 |:----------|:-------------------|
-| [Cisco Meraki Events (using REST API) (via Codeless Connector Framework)](../connectors/ciscomerakiconnector.md) |  |
+| [Cisco Meraki Events (using REST API) (via Codeless Connector Framework)](../connectors/ciscomerakiconnector.md) | `EventProduct == "Meraki"`<br>`EventType == "IDS Alert"`<br>`EventVendor == "Cisco"` |
 | [CrowdStrike Falcon Data Replicator (CrowdStrike Managed AWS-S3)](../connectors/crowdstrikereplicatorv2.md) |  |
 | [Synqly Integration Connector](../connectors/synqlyintegrationconnector.md) |  |
 | [Workday User Activity (via Codeless Connector Framework)](../connectors/workdayccpdefinition.md) | `EventProduct == "Workday"` |
@@ -245,15 +245,16 @@ This table collects data from the following Azure resource types:
 
 - `microsoft.securityinsights/auditeventnormalized`
 
-## Selection Criteria Summary (2 criteria, 4 total references)
+## Selection Criteria Summary (3 criteria, 5 total references)
 
-References by type: 1 connectors, 3 content items, 0 ASIM parsers, 0 other parsers.
+References by type: 2 connectors, 3 content items, 0 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 | `EventVendor == "Workday"` | - | 3 | - | - | **3** |
 | `EventProduct == "Workday"` | 1 | - | - | - | **1** |
-| **Total** | **1** | **3** | **0** | **0** | **4** |
+| `EventProduct == "Meraki"`<br>`EventType == "IDS Alert"`<br>`EventVendor == "Cisco"` | 1 | - | - | - | **1** |
+| **Total** | **2** | **3** | **0** | **0** | **5** |
 
 ### EventProduct / EventVendor
 
@@ -261,6 +262,13 @@ References by type: 1 connectors, 3 content items, 0 ASIM parsers, 0 other parse
 |:---------|:---------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
 |  | `Workday` | - | 3 | - | - | **3** |
 | `Workday` |  | 1 | - | - | - | **1** |
+| `Meraki` | `Cisco` | 1 | - | - | - | **1** |
+
+### EventType
+
+| Value | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
+|:------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
+| `IDS Alert` | 1 | - | - | - | **1** |
 
 ---
 

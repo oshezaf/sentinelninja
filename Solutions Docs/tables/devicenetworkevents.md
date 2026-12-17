@@ -309,7 +309,7 @@ This table is ingested by the following connectors:
 | [Download of New File Using Curl](../content/github-only-download-of-new-file-using-curl-96066361-e101-4c8a-ad37-b0f58d75cd2b-761009fc.md) | `InitiatingProcessFileName has "curl"` |
 | [EncodedDomainURL [Nobelium]](../content/github-only-encodeddomainurl-[nobelium]-c561bf69-6a6c-4d0a-960a-b69e0e7c8f51-72f5ce64.md) |  |
 | [Excel file download domain pattern](../content/github-only-excel-file-download-domain-pattern-1dd47f50-d42d-4e2f-9c2b-6e6c22147916-ed8cb6fe.md) |  |
-| [File Copy and Execution](../content/github-only-file-copy-and-execution-a27d5cb6-c533-4a81-9d11-d5c0ed257bc7-20375a6a.md) | `ActionType in "FileCreated,FileModified"`<br>`LocalPort == "445"` |
+| [File Copy and Execution](../content/github-only-file-copy-and-execution-a27d5cb6-c533-4a81-9d11-d5c0ed257bc7-20375a6a.md) | `LocalPort == "445"` |
 | [File footprint (1)](../content/github-only-file-footprint-1-1f80f1cf-97e1-4fb8-ad5a-e573fac7b9e3-599349e2.md) |  |
 | [Firewall Policy Design Assistant](../content/github-only-firewall-policy-design-assistant-7323d9ca-ebf9-42da-a57b-015969fbd660-4982c548.md) | `ActionType in "ConnectionFound,ConnectionRequest,ConnectionSuccess,InboundConnectionAccepted,ListeningConnectionCreated"`<br>`RemoteIPType != "Loopback"` |
 | [Flash-CVE-2018-4848](../content/github-only-flash-cve-2018-4848-8e32bc35-72e6-4bc9-b3bb-2ee346c8acf0-300d8c2d.md) | `InitiatingProcessFileName == "cmd.exe"`<br>`InitiatingProcessParentFileName == "excel.exe"`<br>`RemoteUrl endswith ".kr"` |
@@ -381,7 +381,7 @@ This table is ingested by the following connectors:
 | [Remote Management and Monitoring tool - parsec.app - Network Connection](../content/github-only-remote-management-and-monitoring-tool-parsec.app-network-connection-070b55d3-eb84-4312-a116-1af9965cd6e4-b89bf545.md) | `InitiatingProcessVersionInfoCompanyName has "parsec"`<br>`RemoteUrl has_any "kessel-ws.parsec.app"` |
 | [Remote Management and Montioring tool - Action1 - Network Connection](../content/github-only-remote-management-and-montioring-tool-action1-network-connection-7da76b41-8c1d-4602-91c6-5d99738d38f4-2b2041fc.md) | `InitiatingProcessVersionInfoCompanyName has "Action1"`<br>`InitiatingProcessVersionInfoProductName has "Action1"`<br>`RemoteUrl has "server.action1.com"` |
 | [Remote Management and Montioring tool - Addigy - Network Connection](../content/github-only-remote-management-and-montioring-tool-addigy-network-connection-4f0b3b8d-bde4-4cce-9ff7-1f0c0a7085af-dd1e9d14.md) | `InitiatingProcessFileName has_any "go-agent"`<br>`RemoteUrl has_any "prod.addigy.com"` |
-| [Roasting](../content/github-only-roasting-17a34f6c-b3ba-42a0-810a-1746281e672d-a36a08fa.md) | `ActionType == "LDAP query"` |
+| [Roasting](../content/github-only-roasting-17a34f6c-b3ba-42a0-810a-1746281e672d-a36a08fa.md) |  |
 | [RunDLL Suspicious Network Connection](../content/github-only-rundll-suspicious-network-connection-d0831db3-009f-40bb-9f82-c66b1f9674cd-46ab6288.md) | `InitiatingProcessCommandLine has ",GlobalOut"`<br>`InitiatingProcessFileName == "rundll32.exe"` |
 | [SMB shares discovery](../content/github-only-smb-shares-discovery-a3dc6ecb-d910-467b-844e-a3b87744c4c9-a86d4bee.md) | `InitiatingProcessId !in "0,4"`<br>`RemotePort == "445"` |
 | [SolarWinds -CVE-2021-35211](../content/github-only-solarwinds-cve-2021-35211-ff01fb94-9b27-48b9-a304-2e86108b5ca4-b19d7fb2.md) | `ActionType == "ConnectionSuccess"`<br>`Protocol == "Tcp"`<br>`RemotePort == "443"` |
@@ -452,21 +452,21 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [MaturityModelForEventLogManagement_M2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagement-m2131-12ca6fed.md) |  |
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "FileCreated,UsbDriveMounted"`
 
-| Workbook | Selection Criteria |
-|:-------------|:-------------------|
-| [MicrosoftDefenderForEndPoint](../content/microsoft-defender-xdr-microsoftdefenderforendpoint-1735d964.md) |  |
+| Workbook |
+|:-------------|
+| [MicrosoftDefenderForEndPoint](../content/microsoft-defender-xdr-microsoftdefenderforendpoint-1735d964.md) |
 
 **GitHub Only:**
 
 | Workbook | Selection Criteria |
 |:-------------|:-------------------|
 | [AI Governance](../content/github-only-ai-governance-08f8560f.md) |  |
-| [Exchange Compromise Hunting](../content/github-only-exchange-compromise-hunting-5788af99.md) | `ActionType == "FileCreated"`<br>`InitiatingProcessFileName has_any "umworkerprocess.exe"`<br>`InitiatingProcessSHA256 == "256"` |
-| [Microsoft Defender For EndPoint](../content/github-only-microsoft-defender-for-endpoint-03b9463c.md) |  |
+| [Exchange Compromise Hunting](../content/github-only-exchange-compromise-hunting-5788af99.md) | `InitiatingProcessFileName has_any "umworkerprocess.exe"`<br>`InitiatingProcessSHA256 == "256"` |
+| [Microsoft Defender For EndPoint](../content/github-only-microsoft-defender-for-endpoint-03b9463c.md) | `ActionType in "FileCreated,UsbDriveMounted"` |
 | [Microsoft Sentinel Deployment and Migration Tracker](../content/github-only-microsoft-sentinel-deployment-and-migration-tracker-5b4b379d.md) |  |
-| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) |  |
+| [SolarWinds Post Compromise Hunting](../content/github-only-solarwinds-post-compromise-hunting-75a81db2.md) | `ActionType == "RemoteInteractiveLogon"`<br>`ActionType == "LdapSearch"` |
 
 ### ISOC Workbooks (4)
 
@@ -488,11 +488,11 @@ This table is ingested by the following connectors:
 |:-------------|:-------------------|
 | [MaturityModelForEventLogManagementM2131](../content/maturitymodelforeventlogmanagementm2131-maturitymodelforeventlogmanagementm2131-47996c4d-fc07-5638-b5f4-1ccf9d1e0bc7-bb3f1ffe.md) |  |
 
-**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):**
+**In solution [Microsoft Defender XDR](../solutions/microsoft-defender-xdr.md):** `ActionType in "FileCreated,UsbDriveMounted"`
 
-| Content Item | Selection Criteria |
-|:-------------|:-------------------|
-| [Microsoft Defender For EndPoint](../content/microsoft-defender-xdr-microsoft-defender-for-endpoint-05a7425a-fcda-5e24-823d-f8c9dd7a6215-c59c2033.md) |  |
+| Content Item |
+|:-------------|
+| [Microsoft Defender For EndPoint](../content/microsoft-defender-xdr-microsoft-defender-for-endpoint-05a7425a-fcda-5e24-823d-f8c9dd7a6215-c59c2033.md) |
 
 ## Parsers Using This Table (2)
 
@@ -508,9 +508,9 @@ This table is ingested by the following connectors:
 |:-------|:---------|:-------------------|
 | [MalantaMatches](../parsers/malantamatches.md) | [Malanta Pre-Attack Intelligence & Prevention](../solutions/malanta-pre-attack-intelligence-&-prevention.md) |  |
 
-## Selection Criteria Summary (99 criteria, 119 total references)
+## Selection Criteria Summary (99 criteria, 122 total references)
 
-References by type: 0 connectors, 118 content items, 1 ASIM parsers, 0 other parsers.
+References by type: 0 connectors, 121 content items, 1 ASIM parsers, 0 other parsers.
 
 | Selection Criteria | Connectors | Content Items | ASIM Parsers | Other Parsers | Total |
 |:-------------------|:----------:|:-------------:|:------------:|:-------------:|:-----:|
@@ -520,7 +520,9 @@ References by type: 0 connectors, 118 content items, 1 ASIM parsers, 0 other par
 | `ActionType == "ConnectionSuccess"` | - | 3 | - | - | **3** |
 | `InitiatingProcessFileName has "curl"` | - | 3 | - | - | **3** |
 | `ActionType == "ConnectionFailed"` | - | 2 | 1 | - | **3** |
+| `ActionType in "FileCreated,UsbDriveMounted"` | - | 3 | - | - | **3** |
 | `InitiatingProcessCommandLine has "rundll32.exe"`<br>`InitiatingProcessFileName == "rundll32.exe"` | - | 2 | - | - | **2** |
+| `LocalPort == "445"` | - | 2 | - | - | **2** |
 | `InitiatingProcessCommandLine == "\"`<br>`InitiatingProcessFileName in "InstallUtil.exe,RegAsm.exe,RegSvcs.exe"`<br>`InitiatingProcessParentFileName endswith "powershell.exe"`<br>`InitiatingProcessParentFileName endswith "powershell_ise.exe"`<br>`InitiatingProcessParentFileName endswith "pwsh.exe"` | - | 1 | - | - | **1** |
 | `RemoteUrl == "pandorasong.com"` | - | 1 | - | - | **1** |
 | `RemoteIP in "103.253.12.18,107.150.40.234,130.255.73.90,139.59.208.246,142.0.68.13,144.76.133.38,162.211.64.20,169.239.202.202,185.121.177.177,185.121.177.53,185.97.7.7,193.183.98.154,217.12.210.54,31.3.135.232,5.135.183.146,51.255.167.0,52.174.55.168,62.112.8.85,62.113.203.55,69.164.196.21,87.98.175.85,89.18.27.34,91.121.155.13"` | - | 1 | - | - | **1** |
@@ -536,12 +538,9 @@ References by type: 0 connectors, 118 content items, 1 ASIM parsers, 0 other par
 | `RemotePort == "53"` | - | 1 | - | - | **1** |
 | `RemotePort in "443,80"` | - | 1 | - | - | **1** |
 | `ActionType in "ExploitGuardNetworkProtectionBlocked,SmartScreenUrlWarning"`<br>`InitiatingProcessAccountName contains "Matt"`<br>`InitiatingProcessFileName in "chrome.exe,msedge.exe"`<br>`RemoteUrl contains "facebook"` | - | 1 | - | - | **1** |
-| `ActionType == "LDAP query"` | - | 1 | - | - | **1** |
 | `InitiatingProcessId !in "0,4"`<br>`RemotePort == "445"` | - | 1 | - | - | **1** |
-| `ActionType in "FileCreated,FileModified"`<br>`LocalPort == "445"` | - | 1 | - | - | **1** |
 | `ActionType == "NetworkSignatureInspected"`<br>`AdditionalFields contains ".jsp?cmd="` | - | 1 | - | - | **1** |
 | `InitiatingProcessFileName == "cmd.exe"`<br>`InitiatingProcessParentFileName == "excel.exe"`<br>`RemoteUrl endswith ".kr"` | - | 1 | - | - | **1** |
-| `LocalPort == "445"` | - | 1 | - | - | **1** |
 | `ActionType == "ConnectionSuccess"`<br>`Protocol == "Tcp"`<br>`RemotePort == "443"` | - | 1 | - | - | **1** |
 | `ActionType in "ConnectionFound,ConnectionRequest,ConnectionSuccess,InboundConnectionAccepted,ListeningConnectionCreated"`<br>`RemoteIPType != "Loopback"` | - | 1 | - | - | **1** |
 | `RemotePort == "22"` | - | 1 | - | - | **1** |
@@ -612,8 +611,9 @@ References by type: 0 connectors, 118 content items, 1 ASIM parsers, 0 other par
 | `InitiatingProcessCommandLine endswith "(@($env:COMPUTERNAME,$env:USERNAME,(get-wmiobject Win32_ComputerSystemProduct).UUID,(random))-join"`<br>`InitiatingProcessFileName == "powershell.exe"` | - | 1 | - | - | **1** |
 | `RemoteUrl has_any "trycloudflare"` | - | 1 | - | - | **1** |
 | `InitiatingProcessCommandLine endswith "-OutFile tim.EXE"`<br>`InitiatingProcessFileName == "powershell.exe"` | - | 1 | - | - | **1** |
-| `ActionType == "FileCreated"`<br>`InitiatingProcessFileName has_any "umworkerprocess.exe"`<br>`InitiatingProcessSHA256 == "256"` | - | 1 | - | - | **1** |
-| **Total** | **0** | **118** | **1** | **0** | **119** |
+| `InitiatingProcessFileName has_any "umworkerprocess.exe"`<br>`InitiatingProcessSHA256 == "256"` | - | 1 | - | - | **1** |
+| `ActionType == "RemoteInteractiveLogon"`<br>`ActionType == "LdapSearch"` | - | 1 | - | - | **1** |
+| **Total** | **0** | **121** | **1** | **0** | **122** |
 
 ### ActionType
 
@@ -623,15 +623,16 @@ References by type: 0 connectors, 118 content items, 1 ASIM parsers, 0 other par
 | `!has ConnectionFailed` | - | 6 | - | - | **6** |
 | `InboundConnectionAccepted` | - | 4 | - | - | **4** |
 | `ConnectionFailed` | - | 2 | 1 | - | **3** |
-| `FileCreated` | - | 2 | - | - | **2** |
+| `FileCreated` | - | 3 | - | - | **3** |
+| `UsbDriveMounted` | - | 3 | - | - | **3** |
 | `ExploitGuardNetworkProtectionBlocked` | - | 1 | - | - | **1** |
 | `SmartScreenUrlWarning` | - | 1 | - | - | **1** |
-| `LDAP query` | - | 1 | - | - | **1** |
-| `FileModified` | - | 1 | - | - | **1** |
 | `NetworkSignatureInspected` | - | 1 | - | - | **1** |
 | `ConnectionFound` | - | 1 | - | - | **1** |
 | `ConnectionRequest` | - | 1 | - | - | **1** |
 | `ListeningConnectionCreated` | - | 1 | - | - | **1** |
+| `RemoteInteractiveLogon` | - | 1 | - | - | **1** |
+| `LdapSearch` | - | 1 | - | - | **1** |
 
 ### AdditionalFields
 

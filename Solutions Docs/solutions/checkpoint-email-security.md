@@ -17,7 +17,7 @@
 | **Version** | 3.0.3 |
 | **Author** | Microsoft - support@microsoft.com |
 | **First Published** | 2026-05-20 |
-| **Last Updated** | 2026-10-21 |
+| **Last Updated** | 2026-12-17 |
 | **Solution Folder** | [Checkpoint Email Security](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Checkpoint%20Email%20Security) |
 | **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/azuresentinel.azure-sentinel-solution-checkpoint-email-security) · Popularity: ⚪ Very Low (0%) |
 

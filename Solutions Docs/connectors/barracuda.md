@@ -13,7 +13,7 @@
 | Attribute | Value |
 |:----------|:------|
 | **Connector ID** | `Barracuda` |
-| **Publisher** | Barracuda |
+| **Publisher** | Microsoft |
 | **Used in Solutions** | [Barracuda WAF](../solutions/barracuda-waf.md) |
 | **Collection Method** | [AMA](../methods/ama.md) |
 | **Connector Definition Files** | [template_Barracuda.json](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Barracuda%20WAF/Data%20Connectors/template_Barracuda.json) |
@@ -24,6 +24,10 @@ The Barracuda Web Application Firewall (WAF) connector allows you to easily conn
 
 
 [For more information >​](https://aka.ms/CEF-Barracuda)
+
+
+
+<p><span style='color:red; font-weight:bold;'>NOTE</span>: This legacy agent data connector is deprecated. Microsoft recommends the Barracuda Web Application Firewall (WAF) (via Codeless Connector Framework) connector available in this solution. The CCF connector collects appliance logs through REST API v3.2 into five custom tables, rather than CommonSecurityLog or barracuda_CL. Update queries and alerts before switching, verify CCF ingestion, and then disable overlapping legacy collection to avoid duplicate data and costs. For CEF-based collection, use the CEF via AMA connector from the Common Event Format solution. Barracuda WAF-as-a-Service is not supported by the CCF connector.</p>
 
 ## Additional Information
 
@@ -51,20 +55,11 @@ This connector ingests data into the following tables:
 
 > ⚠️ **Note**: These instructions were automatically generated from the connector's user interface definition file using AI and may not be fully accurate. Please verify all configuration steps in the Microsoft Sentinel portal.
 
-**1. Configure and connect Barracuda WAF**
+**1. Migrate from the deprecated legacy agent connector**
 
-The Barracuda Web Application Firewall can integrate with and export logs directly to Microsoft Sentinel via Azure OMS Server.​
+Do not configure new deployments with the retired Log Analytics agent. Open the Barracuda Web Application Firewall (WAF) (via Codeless Connector Framework) connector in this solution and follow its appliance setup instructions. Verify ingestion into the five custom tables and update existing queries and alerts before disabling overlapping legacy collection.
 
-1.  Go to [Barracuda WAF configuration](https://aka.ms/asi-barracuda-connector), and follow the instructions, using the parameters below to set up the connection:.
-
-2.  Web Firewall logs facility: Go to the advanced settings (link below) for your workspace and on the **Data > Syslog** tabs, make sure that the facility exists.​
-
-> Notice that the data from all regions will be stored in the selected workspace
-- **Workspace ID**: `WorkspaceId`
-  > *Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.*
-- **Primary Key**: `PrimaryKey`
-  > *Note: The value above is dynamically provided when these instructions are presented within Microsoft Sentinel.*
-- **Open Syslog settings**
+For CEF-based collection, install the Common Event Format solution and follow the [CEF via AMA setup instructions](https://learn.microsoft.com/azure/sentinel/connect-cef-syslog-ama). Do not disable shared forwarding used by other sources.
 
 ---
 

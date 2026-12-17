@@ -21,7 +21,7 @@
 | **First Published** | 2026-08-18 |
 | **Last Updated** | 2026-09-14 |
 | **Solution Folder** | [ThinkstCanary](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ThinkstCanary) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/thinkst.azure-sentinel-solution-thinkst-canary) · Popularity: 🔵 Medium (62%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/thinkst.azure-sentinel-solution-thinkst-canary) · Popularity: 🔵 Medium (57%) |
 
 The Thinkst Canary solution for Microsoft Sentinel ingests Canary and Canarytoken incidents through the Codeless Connector Framework and provides normalized parsers, detections and response automation.
 

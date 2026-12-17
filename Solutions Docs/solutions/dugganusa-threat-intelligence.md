@@ -1,6 +1,6 @@
-# ⚠️ DugganUSA Threat Intelligence
+# DugganUSA Threat Intelligence for Microsoft Sentinel
 
-> ⚠️ **Unpublished:** This item is from a solution that is not yet published on Azure Marketplace or not installed in Content Hub.
+*Solution: DugganUSA Threat Intelligence*
 
 <img src="https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Logos/DugganUSA.svg" alt="DugganUSA Threat Intelligence Logo" width="75" height="75">
 
@@ -19,8 +19,9 @@
 | **Version** | 3.2.2 |
 | **Author** | DugganUSA LLC - butterbot@dugganusa.com |
 | **First Published** | 2026-10-19 |
-| **Last Updated** | 2026-12-13 |
+| **Last Updated** | 2026-12-17 |
 | **Solution Folder** | [DugganUSA Threat Intelligence](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/DugganUSA%20Threat%20Intelligence) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/dugganusa.azure-sentinel-solution-dugganusa) · Popularity: ⚪ Very Low (0%) |
 
 The [DugganUSA](https://www.dugganusa.com) solution for Microsoft Sentinel adds a connector page, analytic rules, hunting queries and a workbook for the DugganUSA threat-intelligence feed, published as STIX 2.1 indicators over a TAXII 2.1 server. DugganUSA LLC licenses threat-intelligence data: IPv4 addresses, domains, URLs, file hashes (MD5, SHA-1, SHA-256) and X.509 certificate hashes, each with a confidence score you can filter on. Indicators from third-party sources we redistribute are labeled as such, never as our own observations, and corrections are published openly at [analytics.dugganusa.com/updates](https://analytics.dugganusa.com/updates).
 

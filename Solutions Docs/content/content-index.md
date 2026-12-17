@@ -6,7 +6,7 @@ Content items are the security artifacts that provide value from the data collec
 
 ---
 
-**8,886 content items** across all Microsoft Sentinel solutions. See [📊 Statistics](../statistics.md) for detailed breakdowns by type and source.
+**8,891 content items** across all Microsoft Sentinel solutions. See [📊 Statistics](../statistics.md) for detailed breakdowns by type and source.
 
 ---
 
@@ -20,7 +20,7 @@ Content is organized by type. Click on a content type below to browse all items 
 | [Playbooks](playbooks.md) | 1029 | Automated response and remediation workflows. [Learn more](https://learn.microsoft.com/azure/sentinel/automate-responses-with-playbooks) |
 | [Workbooks](workbooks.md) | 592 | Interactive dashboards and reports. [Learn more](https://learn.microsoft.com/azure/sentinel/monitor-your-data) |
 | [ISOC Workbooks](defender-workbooks.md) | 126 | Defender XDR workbooks with tenant-scoped identity, nested advanced-hunting queries, and package evidence. |
-| [Parsers](../parsers/parsers-index.md) | 730* | Data normalization and transformation functions. [Learn more](https://learn.microsoft.com/azure/sentinel/normalization) |
+| [Parsers](../parsers/parsers-index.md) | 735* | Data normalization and transformation functions. [Learn more](https://learn.microsoft.com/azure/sentinel/normalization) |
 | [Watchlists](watchlists.md) | 66 | Reference data lists for enrichment and filtering. [Learn more](https://learn.microsoft.com/azure/sentinel/watchlists) |
 | [Summary Rules](summary-rules.md) | 27 | Rules for aggregating and summarizing data. [Learn more](https://learn.microsoft.com/azure/sentinel/summary-rules) |
 

@@ -21,7 +21,7 @@
 | **First Published** | 2026-07-08 |
 | **Last Updated** | 2026-11-26 |
 | **Solution Folder** | [TrendAI Vision One(CCF)](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/TrendAI%20Vision%20One%28CCF%29) |
-| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/trendmicro.azure-sentinel-solution-trendai-vision-one) · Popularity: ⚪ Very Low (1%) |
+| **Marketplace** | [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/trendmicro.azure-sentinel-solution-trendai-vision-one) · Popularity: 🟡 Low (36%) |
 
 The [TrendAI Vision One](https://www.trendmicro.com/en_us/business/products/detection-response/xdr.html) solution for Microsoft Sentinel provides two data connectors that ingest security data from the TrendAI Vision One platform using the Codeless Connector Framework (CCF):
 

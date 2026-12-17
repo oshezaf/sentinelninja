@@ -44,7 +44,7 @@ This solution uses **1 table(s)**:
 
 | Table | Used By Connectors | Used By Content |
 |-------|-------------------|----------------|
-| [`CyberArkEPM_Events_CL`](../tables/cyberarkepm-events-cl.md) | [Idira EPM](../connectors/cyberarkepm.md), [Idira EPM](../connectors/cyberarkepmccpdefinition.md) | Analytics, Hunting, Workbooks |
+| [`CyberArkEPM_Events_CL`](../tables/cyberarkepm-events-cl.md) | [Idira EPM](../connectors/cyberarkepmccpdefinition.md), [Idira EPM](../connectors/cyberarkepm.md) | Analytics, Hunting, Workbooks |
 
 ## Content Items
 

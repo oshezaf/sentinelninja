@@ -32,15 +32,15 @@
 <tbody>
 <tr>
   <td style="text-align:left"><strong>Publisher</strong></td>
-  <td style="text-align:left">Barracuda</td>
+  <td style="text-align:left">Microsoft</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Support Tier</strong></td>
-  <td style="text-align:left">Partner</td>
+  <td style="text-align:left">Community</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Support Link</strong></td>
-  <td style="text-align:left"><a href="https://www.barracuda.com/support">https://www.barracuda.com/support</a></td>
+  <td style="text-align:left"><a href="https://github.com/Azure/Azure-Sentinel/issues">https://github.com/Azure/Azure-Sentinel/issues</a></td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Categories</strong></td>
@@ -48,11 +48,11 @@
 </tr>
 <tr>
   <td style="text-align:left"><strong>Version</strong></td>
-  <td style="text-align:left">3.0.0</td>
+  <td style="text-align:left">3.1.0</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>Author</strong></td>
-  <td style="text-align:left">Barracuda</td>
+  <td style="text-align:left">Microsoft - support@microsoft.com</td>
 </tr>
 <tr>
   <td style="text-align:left"><strong>First Published</strong></td>
@@ -72,9 +72,13 @@
 </tr>
 </tbody>
 </table>
-<p>The <a href="https://www.barracuda.com/products/webapplicationfirewall"> Barracuda WAF</a> solution for Microsoft Sentinel enables you to ingest Barracuda firewall logs into Microsoft Sentinel.</p>
-<p>This solution is dependent on the Common Event Format solution containing the CEF via AMA connector to collect the logs. The CEF solution will be installed as part of this solution installation.</p>
-<p><strong>NOTE:</strong> Microsoft recommends installation of CEF via AMA Connector. Legacy connector uses the Log Analytics agent which is about to be deprecated by Aug 31, 2024, and thus should only be installed where AMA is not supported. Using MMA and AMA on same machine can cause log duplication and extra ingestion cost <a href="https://learn.microsoft.com/en-us/azure/sentinel/ama-migrate">more details</a>.</p>
+<p>The <a href="https://www.barracuda.com/products/application-protection/web-application-firewall">Barracuda WAF</a> solution ingests appliance web firewall, access, audit, system, and network firewall logs into Microsoft Sentinel.</p>
+<p><strong>NOTE:</strong> Microsoft recommends the new Codeless Connector Framework (CCF) connector using REST API v3.2. The legacy agent connector is deprecated. CCF uses five custom tables; existing CEF queries require migration. Disable overlapping collection after verifying CCF ingestion to avoid duplicate data and costs. WAF-as-a-Service is not supported.</p>
+<p><strong>Underlying Microsoft Technologies used:</strong></p>
+<p>Preview features and ingestion or operational costs may apply.</p>
+<p>a. <a href="https://learn.microsoft.com/azure/sentinel/isv/create-codeless-connector">Codeless Connector Framework</a></p>
+<p>b. <a href="https://learn.microsoft.com/azure/azure-monitor/logs/logs-ingestion-api-overview">Azure Monitor Logs ingestion</a></p>
+<p>c. <a href="https://learn.microsoft.com/azure/sentinel/connect-cef-syslog-ama">CEF via AMA</a></p>
 <p><strong>Additional Information</strong></p>
 <p>📖 <strong>Vendor Documentation:</strong> <a href="https://campus.barracuda.com/product/webapplicationfirewall/doc/168300161/how-to-export-logs-from-the-barracuda-web-application-firewall">Barracuda WAF Export Logs</a> - How to configure syslog and log settings</p>
 <h2 id="contents">Contents</h2>
@@ -82,6 +86,8 @@
 <li><a href="#pre-requisites">Pre-requisites</a></li>
 <li><a href="#data-connectors">Data Connectors</a></li>
 <li><a href="#tables-used">Tables Used</a></li>
+<li><a href="#content-items">Content Items</a></li>
+<li><a href="#additional-documentation">Additional Documentation</a></li>
 </ul>
 <h2 id="pre-requisites">Pre-requisites</h2>
 <p>This solution depends on <strong>1 other solution(s)</strong>:</p>
@@ -98,9 +104,10 @@
 </tbody>
 </table>
 <h2 id="data-connectors">Data Connectors</h2>
-<p>This solution provides <strong>1 data connector(s)</strong>:</p>
+<p>This solution provides <strong>2 data connector(s)</strong>:</p>
 <ul>
 <li><a href="../connectors/barracuda.html">[Deprecated] Barracuda Web Application Firewall via Legacy Agent</a> 🔶</li>
+<li><a href="../connectors/barracudawafccfconnector.html">Barracuda Web Application Firewall (WAF) (via Codeless Connector Framework)</a></li>
 </ul>
 <p>Connectors from dependency solutions:</p>
 <ul>
@@ -111,7 +118,7 @@
 <p>🔶 <strong>CLv1:</strong> This connector ingests into a table that uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
 <h2 id="tables-used">Tables Used</h2>
-<p>This solution uses <strong>3 table(s)</strong>:</p>
+<p>This solution uses <strong>8 table(s)</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -121,6 +128,31 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td><a href="../tables/barracudawafaccesslogs-cl.html"><code>BarracudaWAFAccessLogs_CL</code></a></td>
+  <td><a href="../connectors/barracudawafccfconnector.html">Barracuda Web Application Firewall (WAF) (via Codeless Connector Framework)</a></td>
+  <td>-</td>
+</tr>
+<tr>
+  <td><a href="../tables/barracudawafauditlogs-cl.html"><code>BarracudaWAFAuditLogs_CL</code></a></td>
+  <td><a href="../connectors/barracudawafccfconnector.html">Barracuda Web Application Firewall (WAF) (via Codeless Connector Framework)</a></td>
+  <td>-</td>
+</tr>
+<tr>
+  <td><a href="../tables/barracudawafnetworkfirewalllogs-cl.html"><code>BarracudaWAFNetworkFirewallLogs_CL</code></a></td>
+  <td><a href="../connectors/barracudawafccfconnector.html">Barracuda Web Application Firewall (WAF) (via Codeless Connector Framework)</a></td>
+  <td>-</td>
+</tr>
+<tr>
+  <td><a href="../tables/barracudawafsystemlogs-cl.html"><code>BarracudaWAFSystemLogs_CL</code></a></td>
+  <td><a href="../connectors/barracudawafccfconnector.html">Barracuda Web Application Firewall (WAF) (via Codeless Connector Framework)</a></td>
+  <td>-</td>
+</tr>
+<tr>
+  <td><a href="../tables/barracudawafwebfirewalllogs-cl.html"><code>BarracudaWAFWebFirewallLogs_CL</code></a></td>
+  <td><a href="../connectors/barracudawafccfconnector.html">Barracuda Web Application Firewall (WAF) (via Codeless Connector Framework)</a></td>
+  <td>-</td>
+</tr>
 <tr>
   <td><a href="../tables/barracuda-cl.html"><code>Barracuda_CL</code></a> 🔶</td>
   <td><a href="../connectors/barracuda.html">[Deprecated] Barracuda Web Application Firewall via Legacy Agent</a></td>
@@ -141,6 +173,122 @@
 <blockquote>
 <p>🔶 <strong>CLv1:</strong> This table uses the legacy Custom Log V1 schema format with type-suffixed column names (e.g. <code>_s</code>, <code>_d</code>, <code>_b</code>, <code>_t</code>, <code>_g</code>). Note: identification is based on column name suffixes which are also permitted in CLv2, so this classification may not always be accurate.</p>
 </blockquote>
+<h2 id="content-items">Content Items</h2>
+<p>This solution includes <strong>5 content item(s)</strong>:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Content Type</th>
+  <th style="text-align:left">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Parsers</td>
+  <td style="text-align:left">5</td>
+</tr>
+</tbody>
+</table>
+<h3 id="parsers">Parsers</h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Name</th>
+  <th style="text-align:left">Description</th>
+  <th style="text-align:left">Tables Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="../parsers/barracudawafaccesslogs.html">BarracudaWAFAccessLogs</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/barracudawafaccesslogs-cl.html"><code>BarracudaWAFAccessLogs_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/barracudawafauditlogs.html">BarracudaWAFAuditLogs</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/barracudawafauditlogs-cl.html"><code>BarracudaWAFAuditLogs_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/barracudawafnetworkfirewalllogs.html">BarracudaWAFNetworkFirewallLogs</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/barracudawafnetworkfirewalllogs-cl.html"><code>BarracudaWAFNetworkFirewallLogs_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/barracudawafsystemlogs.html">BarracudaWAFSystemLogs</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/barracudawafsystemlogs-cl.html"><code>BarracudaWAFSystemLogs_CL</code></a> <em>(read)</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="../parsers/barracudawafwebfirewalllogs.html">BarracudaWAFWebFirewallLogs</a></td>
+  <td style="text-align:left">-</td>
+  <td style="text-align:left"><a href="../tables/barracudawafwebfirewalllogs-cl.html"><code>BarracudaWAFWebFirewallLogs_CL</code></a> <em>(read)</em></td>
+</tr>
+</tbody>
+</table>
+<h2 id="additional-documentation">Additional Documentation</h2>
+<blockquote>
+<p>📄 <em>Source: <a href="https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Barracuda%20WAF/README.md">Barracuda WAF/README.md</a></em></p>
+</blockquote>
+<p>This solution collects logs from Barracuda Web Application Firewall hardware and virtual appliances through REST API v3.2 using the Microsoft Sentinel Codeless Connector Framework (CCF). It does not require a log forwarder, agent, or Azure Functions.</p>
+<p>Barracuda WAF-as-a-Service (WAAS) is <strong>not supported</strong> by the CCF connector. The CCF connector and the deprecated legacy agent connector are included in this single solution. Microsoft recommends the CCF connector for appliance REST API collection; CEF via AMA remains available through the dependent Common Event Format solution.</p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li>One customizable CCF connector with multi-appliance connections.</li>
+<li>Five REST API pollers, one for each log type, using five-minute query windows and offset pagination.</li>
+<li>A data collection rule (DCR), ingestion transformations, and five custom tables.</li>
+<li>Five query alias parsers.</li>
+<li>The deprecated legacy agent connector, retained for migration guidance.</li>
+<li>Generated deployment assets in <a href="./Package">Package</a>, including <code>mainTemplate.json</code>, <code>createUiDefinition.json</code>, and the versioned solution ZIP.</li>
+</ul>
+<table>
+<thead>
+<tr>
+  <th>Log type</th>
+  <th>Destination table</th>
+  <th>Query alias</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Web firewall</td>
+  <td><code>BarracudaWAFWebFirewallLogs_CL</code></td>
+  <td><code>BarracudaWAFWebFirewallLogs</code></td>
+</tr>
+<tr>
+  <td>Access</td>
+  <td><code>BarracudaWAFAccessLogs_CL</code></td>
+  <td><code>BarracudaWAFAccessLogs</code></td>
+</tr>
+<tr>
+  <td>Audit</td>
+  <td><code>BarracudaWAFAuditLogs_CL</code></td>
+  <td><code>BarracudaWAFAuditLogs</code></td>
+</tr>
+<tr>
+  <td>System</td>
+  <td><code>BarracudaWAFSystemLogs_CL</code></td>
+  <td><code>BarracudaWAFSystemLogs</code></td>
+</tr>
+<tr>
+  <td>Network firewall</td>
+  <td><code>BarracudaWAFNetworkFirewallLogs_CL</code></td>
+  <td><code>BarracudaWAFNetworkFirewallLogs</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="migrate-from-legacy-collection">Migrate from legacy collection</h2>
+<p>The legacy agent connector remains marked <strong>[Deprecated]</strong>. Do not configure new deployments with the retired Log Analytics agent.</p>
+<ol>
+<li>Connect the appliance using the CCF connector below and verify all required log types.</li>
+<li>Update queries, alerts, and workbooks that reference <code>CommonSecurityLog</code> or <code>barracuda_CL</code> to use the appropriate custom tables or query aliases. CCF does not migrate historical data or existing analytics automatically.</li>
+<li>Disable overlapping legacy collection after verification to avoid duplicate ingestion and additional costs. Do not disable shared forwarding used by other sources.</li>
+</ol>
+<p>For deployments that need CEF rather than the appliance REST API, use <strong>CEF via AMA</strong> from the <strong>Common Event Format</strong> solution. That dependency is retained; CCF itself does not require an agent or forwarder.</p>
+<h2 id="publishing-identity">Publishing identity</h2>
+<p>The solution source declares Microsoft publishing with <code>publisherId</code> <code>azuresentinel</code> and <code>offerId</code> <code>azure-sentinel-solution-barracuda-waf</code>. This differs from the historical <code>barracudanetworks.barracuda_web_application_firewall_mss</code> offer. Changing repository metadata does not transfer Marketplace ownership or automatically upgrade existing installations; publication and any transition from the historical offer require Marketplace coordination.</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<p><em>[Content truncated...]</em></p>
 <h2 id="release-notes">Release Notes</h2>
 <table>
 <thead>
@@ -151,6 +299,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>3.1.0</td>
+  <td>11-12-2026</td>
+  <td>Added the REST API v3.2 CCF <strong>Data Connector</strong> and five <strong>Parsers</strong>, with migration guidance for the deprecated legacy agent connector. Updated solution publishing metadata to Microsoft.</td>
+</tr>
 <tr>
   <td>3.0.0</td>
   <td>09-07-2024</td>

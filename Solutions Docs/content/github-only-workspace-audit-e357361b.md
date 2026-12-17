@@ -34,7 +34,7 @@ This content item queries data from the following tables:
 
 | Table | Selection Criteria | Transformations | Ingestion API | Lake-Only |
 |:------|:-------------|:---------------:|:-------------:|:---------:|
-| [`AzureActivity`](../tables/azureactivity.md) | `ActivityStatusValue contains "Failed"`<br>`ActivityStatusValue contains "Succeeded"`<br>`OperationName contains "Create"`<br>`OperationName contains "Delete"`<br>`OperationName contains "Update"`<br>`OperationNameValue contains "SecurityInsights"` | ✗ | ✗ | ✗ |
+| [`AzureActivity`](../tables/azureactivity.md) | `ActivityStatusValue contains "Failed"`<br>`ActivityStatusValue contains "Succeeded"`<br>`OperationNameValue contains "SecurityInsights"` | ✗ | ✗ | ✗ |
 | [`LAQueryLogs`](../tables/laquerylogs.md) | `ResponseCode != "200"` | ✓ | ✗ | ✓ |
 
 ## Associated Connectors
